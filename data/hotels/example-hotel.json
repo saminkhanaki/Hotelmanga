@@ -1,0 +1,55 @@
+{
+  "id": "example-hotel",
+  "type": "hotel",
+  "country": "JP",
+  "status": "draft",
+  "verified_by": null,
+  "verified_on": null,
+  "updated": "2026-12-02",
+  "sources": [
+    {
+      "url": "https://example.org/hotel",
+      "supports": "example only",
+      "accessed": "2026-12-02"
+    }
+  ],
+  "name_en": "Example Hotel",
+  "name_jp": "例ホテル",
+  "categories": [
+    "anime-pilgrimage",
+    "ryokan"
+  ],
+  "interests": [
+    "traditional-culture"
+  ],
+  "prefecture": "Tokyo",
+  "city": "Shinjuku",
+  "neighbourhood": "Shinjuku",
+  "lat": 35.6896,
+  "lng": 139.7006,
+  "address": "",
+  "price_band": "mid",
+  "price_note": "",
+  "amenities": [
+    "breakfast"
+  ],
+  "anime_ids": [
+    "example-anime"
+  ],
+  "location_ids": [
+    {
+      "id": "example-location",
+      "minutes_walk": 12
+    }
+  ],
+  "page": null,
+  "listed_on_stay": false,
+  "booking": {
+    "booking_url": null,
+    "agoda_url": null,
+    "trip_url": null,
+    "hotels_url": null
+  },
+  "own_photos": [],
+  "notes": "Example record."
+}

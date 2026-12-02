@@ -1,0 +1,32 @@
+{
+  "id": "example-anime",
+  "type": "anime",
+  "country": "JP",
+  "status": "draft",
+  "verified_by": null,
+  "verified_on": null,
+  "updated": "2026-12-02",
+  "sources": [
+    {
+      "url": "https://example.org/anime",
+      "supports": "example only",
+      "accessed": "2026-12-02"
+    }
+  ],
+  "title_en": "Example Anime",
+  "title_jp": "例",
+  "year": 2020,
+  "studio": "Example Studio",
+  "kind": "tv",
+  "popularity_tier": 2,
+  "pilgrimage_value": 2,
+  "regions": [
+    "Kanto"
+  ],
+  "traditional_culture_tie": false,
+  "location_ids": [
+    "example-location"
+  ],
+  "article_ids": [],
+  "notes": "Example record. Delete before the first real import."
+}

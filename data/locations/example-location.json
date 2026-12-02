@@ -1,0 +1,42 @@
+{
+  "id": "example-location",
+  "type": "location",
+  "country": "JP",
+  "status": "draft",
+  "verified_by": null,
+  "verified_on": null,
+  "updated": "2026-12-02",
+  "sources": [
+    {
+      "url": "https://example.org/place",
+      "supports": "example only",
+      "accessed": "2026-12-02"
+    }
+  ],
+  "interests": [
+    "anime-pilgrimage"
+  ],
+  "anime_ids": [
+    "example-anime"
+  ],
+  "name_en": "Example Shrine Steps",
+  "name_jp": "例神社",
+  "place_type": "shrine",
+  "prefecture": "Tokyo",
+  "city": "Shinjuku",
+  "lat": 35.6852,
+  "lng": 139.7101,
+  "address": "",
+  "scene_note": "Example scene description in our own words.",
+  "match_confidence": "fan-reported",
+  "how_to_get_there": "",
+  "best_time": "",
+  "visit_minutes": 30,
+  "free_entry": true,
+  "photo_rules": "",
+  "nearest_hotel_ids": [
+    "example-hotel"
+  ],
+  "images": [],
+  "notes": "Example record."
+}

@@ -1,0 +1,218 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Location",
+  "type": "object",
+  "required": [
+    "id",
+    "type",
+    "country",
+    "status",
+    "sources",
+    "verified_by",
+    "verified_on",
+    "updated",
+    "interests",
+    "anime_ids",
+    "name_en",
+    "place_type",
+    "prefecture",
+    "city",
+    "lat",
+    "lng"
+  ],
+  "additionalProperties": false,
+  "properties": {
+    "id": {
+      "type": "string",
+      "pattern": "^[a-z0-9]+(-[a-z0-9]+)*$"
+    },
+    "type": {
+      "const": "location"
+    },
+    "country": {
+      "type": "string",
+      "pattern": "^[A-Z]{2}$"
+    },
+    "status": {
+      "enum": [
+        "draft",
+        "checked",
+        "verified"
+      ]
+    },
+    "sources": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "url",
+          "supports",
+          "accessed"
+        ],
+        "additionalProperties": false,
+        "properties": {
+          "url": {
+            "type": "string",
+            "pattern": "^https?://\\S+$"
+          },
+          "supports": {
+            "type": "string",
+            "minLength": 1
+          },
+          "accessed": {
+            "type": "string",
+            "pattern": "^\\d{4}-\\d{2}-\\d{2}$"
+          }
+        }
+      }
+    },
+    "verified_by": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "verified_on": {
+      "type": [
+        "string",
+        "null"
+      ],
+      "pattern": "^\\d{4}-\\d{2}-\\d{2}$"
+    },
+    "updated": {
+      "type": "string",
+      "pattern": "^\\d{4}-\\d{2}-\\d{2}$"
+    },
+    "notes": {
+      "type": "string"
+    },
+    "interests": {
+      "type": "array",
+      "minItems": 1,
+      "uniqueItems": true,
+      "items": {
+        "enum": [
+          "anime-pilgrimage",
+          "traditional-culture",
+          "otaku-shopping",
+          "nature",
+          "food",
+          "onsen",
+          "manga-culture",
+          "nightlife",
+          "museum",
+          "other"
+        ]
+      }
+    },
+    "anime_ids": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "pattern": "^[a-z0-9]+(-[a-z0-9]+)*$"
+      },
+      "uniqueItems": true
+    },
+    "name_en": {
+      "type": "string",
+      "minLength": 1
+    },
+    "name_jp": {
+      "type": "string"
+    },
+    "place_type": {
+      "enum": [
+        "shrine",
+        "temple",
+        "station",
+        "school",
+        "street",
+        "museum",
+        "shop",
+        "nature",
+        "onsen",
+        "landmark",
+        "other"
+      ]
+    },
+    "prefecture": {
+      "type": "string",
+      "minLength": 1
+    },
+    "city": {
+      "type": "string",
+      "minLength": 1
+    },
+    "lat": {
+      "type": "number",
+      "minimum": -90,
+      "maximum": 90
+    },
+    "lng": {
+      "type": "number",
+      "minimum": -180,
+      "maximum": 180
+    },
+    "address": {
+      "type": "string"
+    },
+    "scene_note": {
+      "type": "string"
+    },
+    "match_confidence": {
+      "enum": [
+        "official",
+        "well-documented",
+        "fan-reported"
+      ]
+    },
+    "how_to_get_there": {
+      "type": "string"
+    },
+    "best_time": {
+      "type": "string"
+    },
+    "visit_minutes": {
+      "type": "integer",
+      "minimum": 0
+    },
+    "free_entry": {
+      "type": "boolean"
+    },
+    "photo_rules": {
+      "type": "string"
+    },
+    "nearest_hotel_ids": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "pattern": "^[a-z0-9]+(-[a-z0-9]+)*$"
+      },
+      "uniqueItems": true
+    },
+    "images": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "file",
+          "source_and_licence"
+        ],
+        "additionalProperties": false,
+        "properties": {
+          "file": {
+            "type": "string",
+            "minLength": 1
+          },
+          "alt": {
+            "type": "string"
+          },
+          "source_and_licence": {
+            "type": "string",
+            "minLength": 1
+          }
+        }
+      }
+    }
+  }
+}
