@@ -1,0 +1,58 @@
+{
+  "id": "hotel-fusui-shikaribetsu",
+  "type": "hotel",
+  "country": "JP",
+  "status": "draft",
+  "sources": [
+    {
+      "url": "https://hotelmanga.com/stay/hotel-fusui-shikaribetsu.html",
+      "supports": "Our own stay page: name, address, price, categories, amenities, nearby places.",
+      "accessed": "2026-12-02"
+    }
+  ],
+  "verified_by": null,
+  "verified_on": null,
+  "updated": "2026-12-02",
+  "name_en": "Hotel Fusui",
+  "name_jp": "然別湖畔温泉ホテル風水",
+  "categories": [
+    "anime-pilgrimage",
+    "ryokan"
+  ],
+  "interests": [
+    "traditional-culture"
+  ],
+  "prefecture": "Hokkaido",
+  "city": "Shikaoi",
+  "neighbourhood": "Lake Shikaribetsu",
+  "lat": null,
+  "lng": null,
+  "address": "Shikaribetsukohan, Shikaoi-cho, Kato-gun, Hokkaido",
+  "price_band": "mid",
+  "price_note": "Price not stated on the page; band estimated from the hotel type.",
+  "amenities": [
+    "onsen",
+    "restaurant",
+    "breakfast",
+    "parking",
+    "shuttle"
+  ],
+  "anime_ids": [],
+  "location_ids": [],
+  "page": "stay/hotel-fusui-shikaribetsu.html",
+  "listed_on_stay": true,
+  "booking": {
+    "booking_url": null,
+    "agoda_url": null,
+    "trip_url": null,
+    "hotels_url": null
+  },
+  "own_photos": [
+    {
+      "file": "assets/stay/fusui-hero.webp",
+      "alt": "Shikaribetsu Kohan Onsen Hotel Fusui on the shore of Lake Shikaribetsu Hokkaido — Daisetsuzan National Park lake view",
+      "source_and_licence": "Existing image of our own site; licence to be confirmed in Part 5."
+    }
+  ],
+  "notes": "No price line on the page: price band estimated from the hotel type on the page - check in 2-m4. Access (from page): Obihiro Station — Takushoku Bus 51 to Shikaribetsu-kohan-onsen (~1h 40min) · Hotel at bus terminus · Complimentary shuttle to Shintoku on request Listing tagline from stay.html: Spirited Away · The Only Hotel on the Sea Train Lake Page tags: Spirited Away, Hokkaido lat/lng not on the page - 2-m4 fills them. anime_ids and location_ids are filled in 2-m3 and 2-m6."
+}

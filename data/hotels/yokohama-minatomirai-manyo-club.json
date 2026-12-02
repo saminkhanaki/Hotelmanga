@@ -1,0 +1,54 @@
+{
+  "id": "yokohama-minatomirai-manyo-club",
+  "type": "hotel",
+  "country": "JP",
+  "status": "draft",
+  "sources": [
+    {
+      "url": "https://hotelmanga.com/stay/yokohama-minatomirai-manyo-club.html",
+      "supports": "Our own stay page: name, address, price, categories, amenities, nearby places.",
+      "accessed": "2026-12-02"
+    }
+  ],
+  "verified_by": null,
+  "verified_on": null,
+  "updated": "2026-12-02",
+  "name_en": "Yokohama Minatomirai Manyo-Club",
+  "name_jp": "横浜みなとみらい万葉倶楽部",
+  "categories": [
+    "manga-sleepover",
+    "anime-pilgrimage"
+  ],
+  "interests": [],
+  "prefecture": "Kanagawa",
+  "city": "Yokohama",
+  "neighbourhood": "Minatomirai",
+  "lat": null,
+  "lng": null,
+  "address": "2-7-1 Shinko, Naka-ku, Yokohama, Kanagawa 231-0001",
+  "price_band": "mid",
+  "price_note": "Price not stated on the page; band estimated from the hotel type.",
+  "amenities": [
+    "onsen",
+    "sauna",
+    "shuttle"
+  ],
+  "anime_ids": [],
+  "location_ids": [],
+  "page": "stay/yokohama-minatomirai-manyo-club.html",
+  "listed_on_stay": true,
+  "booking": {
+    "booking_url": null,
+    "agoda_url": null,
+    "trip_url": "https://www.trip.com/t/O9FRMiKzEU2",
+    "hotels_url": "https://www.hotels.com/affiliate/fwfmYsz"
+  },
+  "own_photos": [
+    {
+      "file": "assets/stay/manyo-hero.webp",
+      "alt": "Yokohama Minatomirai Manyo-Club at night with the Cosmo World Ferris wheel and Yokohama Bay in the background",
+      "source_and_licence": "Existing image of our own site; licence to be confirmed in Part 5."
+    }
+  ],
+  "notes": "No price line on the page: price band estimated from the hotel type on the page - check in 2-m4. Old Booking.com affiliate link (cancelled aid): https://tidd.ly/4dDpXSD Access (from page): Minatomirai Station (Minatomirai Line) 5 min walk; free shuttle from Yokohama Station West Exit Listing tagline from stay.html: Death Note · Manga Library · Onsen · Cosmo Wheel Page tags: Yokohama lat/lng not on the page - 2-m4 fills them. anime_ids and location_ids are filled in 2-m3 and 2-m6."
+}

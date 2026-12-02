@@ -1,0 +1,54 @@
+{
+  "id": "oshioso-ryokan",
+  "type": "hotel",
+  "country": "JP",
+  "status": "draft",
+  "sources": [
+    {
+      "url": "https://hotelmanga.com/stay/oshioso-ryokan.html",
+      "supports": "Our own stay page: name, address, price, categories, amenities, nearby places.",
+      "accessed": "2026-12-02"
+    }
+  ],
+  "verified_by": null,
+  "verified_on": null,
+  "updated": "2026-12-02",
+  "name_en": "Oshio-so",
+  "name_jp": "大潮荘",
+  "categories": [
+    "ryokan"
+  ],
+  "interests": [
+    "traditional-culture"
+  ],
+  "prefecture": "Hyogo",
+  "city": "Minamiawaji",
+  "neighbourhood": "",
+  "lat": null,
+  "lng": null,
+  "address": "892 Anaga, Minamiawaji-shi, Hyogo Prefecture 656-0661, Japan",
+  "price_band": "premium",
+  "price_note": "From ¥35,200 for 2 guests (dinner + breakfast included) / From ¥35,200 for 2 guests (dinner + breakfast included; ~¥17,600/person)",
+  "amenities": [
+    "restaurant",
+    "breakfast"
+  ],
+  "anime_ids": [],
+  "location_ids": [],
+  "page": "stay/oshioso-ryokan.html",
+  "listed_on_stay": false,
+  "booking": {
+    "booking_url": null,
+    "agoda_url": null,
+    "trip_url": null,
+    "hotels_url": null
+  },
+  "own_photos": [
+    {
+      "file": "assets/stay/oshioso/oshioso-hero.webp",
+      "alt": "Oshio-so 大潮荘 — traditional Japanese fisherman’s minshuku guesthouse at 892 Anaga, located on the southern tip of Awaji Island, featuring a clean white exterior building under blue skies near the Naruto Strait and Onaruto Bridge. | Hotel Manga",
+      "source_and_licence": "Existing image of our own site; licence to be confirmed in Part 5."
+    }
+  ],
+  "notes": "Price band set to premium by hand (page price would give luxury) - check in 2-m4. Nearby (from page): Ibi Harbor & uzushio sightseeing boat departure (walking distance); Michi-no-Eki Uzushio (~5 min); Onaruto Bridge / Uzu-no-Michi (~10 min); Uzu no Oka Museum (~10 min); Otsuka Art Museum, Naruto (~15 min) Access (from page): Awajishima Minami IC ~900m (~3 min by car); Ibi bus stop ~200m (2-min walk); from Kobe: ~90 min; from Tokushima via Onaruto Bridge: ~35 min Page tags: Minamiawaji, Hyogo Official site on page: No official website — phone reservation only lat/lng not on the page - 2-m4 fills them. anime_ids and location_ids are filled in 2-m3 and 2-m6."
+}

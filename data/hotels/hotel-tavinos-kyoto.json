@@ -1,0 +1,52 @@
+{
+  "id": "hotel-tavinos-kyoto",
+  "type": "hotel",
+  "country": "JP",
+  "status": "draft",
+  "sources": [
+    {
+      "url": "https://hotelmanga.com/stay/hotel-tavinos-kyoto.html",
+      "supports": "Our own stay page: name, address, price, categories, amenities, nearby places.",
+      "accessed": "2026-12-02"
+    }
+  ],
+  "verified_by": null,
+  "verified_on": null,
+  "updated": "2026-12-02",
+  "name_en": "Hotel Tavinos Kyoto",
+  "name_jp": "ホテルタビノス京都",
+  "categories": [
+    "anime-pilgrimage",
+    "manga-sleepover"
+  ],
+  "interests": [],
+  "prefecture": "Kyoto",
+  "city": "Kyoto",
+  "neighbourhood": "Shimogyo",
+  "lat": null,
+  "lng": null,
+  "address": "199 Higashikujo Nishisannocho, Minami Ward, Kyoto 601-8004",
+  "price_band": "mid",
+  "price_note": "Price not stated on the page; band estimated from the hotel type.",
+  "amenities": [
+    "manga-library"
+  ],
+  "anime_ids": [],
+  "location_ids": [],
+  "page": "stay/hotel-tavinos-kyoto.html",
+  "listed_on_stay": true,
+  "booking": {
+    "booking_url": null,
+    "agoda_url": null,
+    "trip_url": null,
+    "hotels_url": null
+  },
+  "own_photos": [
+    {
+      "file": "assets/stay/tavinos-kyoto-hero.webp",
+      "alt": "Hotel Tavinos Kyoto — manga-themed rooms, sumo, public bath and moon-viewing designs, Kiyomizu-gojo Kyoto",
+      "source_and_licence": "Existing image of our own site; licence to be confirmed in Part 5."
+    }
+  ],
+  "notes": "No price line on the page: price band estimated from the hotel type on the page - check in 2-m4. Access (from page): Kiyomizu-gojo Station (Keihan Main Line) — 3-min walk Listing tagline from stay.html: Demon Slayer · Mugen Train Base · Manga Rooms Page tags: Demon Slayer lat/lng not on the page - 2-m4 fills them. anime_ids and location_ids are filled in 2-m3 and 2-m6."
+}

@@ -1,0 +1,53 @@
+{
+  "id": "dormy-inn-express-meguro-aobadai",
+  "type": "hotel",
+  "country": "JP",
+  "status": "draft",
+  "sources": [
+    {
+      "url": "https://hotelmanga.com/stay/dormy-inn-express-meguro-aobadai.html",
+      "supports": "Our own stay page: name, address, price, categories, amenities, nearby places.",
+      "accessed": "2026-12-02"
+    }
+  ],
+  "verified_by": null,
+  "verified_on": null,
+  "updated": "2026-12-02",
+  "name_en": "Dormy Inn Express Meguro Aobadai",
+  "name_jp": "",
+  "categories": [
+    "anime-pilgrimage",
+    "manga-sleepover"
+  ],
+  "interests": [],
+  "prefecture": "Tokyo",
+  "city": "Meguro",
+  "neighbourhood": "Aobadai",
+  "lat": null,
+  "lng": null,
+  "address": "3-21-8 Aobadai, Meguro-ku, Tokyo (directly on the Meguro River)",
+  "price_band": "mid",
+  "price_note": "¥10,000–¥20,000/night depending on season and room type / From approx. ¥10,000–¥20,000/night (breakfast sometimes included; varies by season)",
+  "amenities": [
+    "sauna",
+    "breakfast"
+  ],
+  "anime_ids": [],
+  "location_ids": [],
+  "page": "stay/dormy-inn-express-meguro-aobadai.html",
+  "listed_on_stay": true,
+  "booking": {
+    "booking_url": null,
+    "agoda_url": null,
+    "trip_url": null,
+    "hotels_url": null
+  },
+  "own_photos": [
+    {
+      "file": "assets/stay/dormy-inn-meguro-aobadai-hero.webp",
+      "alt": "Meguro River cherry blossom tunnel in Nakameguro at night, Tokyo — pink sakura trees reflected in the canal",
+      "source_and_licence": "Existing image of our own site; licence to be confirmed in Part 5."
+    }
+  ],
+  "notes": "Access (from page): Nakameguro Station — 10 min on foot (Tokyu Toyoko / Hibiya Lines → Shibuya: 4 min) Listing tagline from stay.html: Spirited Away · Manga Library · Sakura River Page tags: Nakameguro lat/lng not on the page - 2-m4 fills them. anime_ids and location_ids are filled in 2-m3 and 2-m6."
+}

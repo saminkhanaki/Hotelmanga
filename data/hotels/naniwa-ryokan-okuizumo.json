@@ -1,0 +1,57 @@
+{
+  "id": "naniwa-ryokan-okuizumo",
+  "type": "hotel",
+  "country": "JP",
+  "status": "draft",
+  "sources": [
+    {
+      "url": "https://hotelmanga.com/stay/naniwa-ryokan-okuizumo.html",
+      "supports": "Our own stay page: name, address, price, categories, amenities, nearby places.",
+      "accessed": "2026-12-02"
+    }
+  ],
+  "verified_by": null,
+  "verified_on": null,
+  "updated": "2026-12-02",
+  "name_en": "Naniwa Ryokan",
+  "name_jp": "浪花旅館",
+  "categories": [
+    "anime-pilgrimage",
+    "ryokan"
+  ],
+  "interests": [
+    "traditional-culture"
+  ],
+  "prefecture": "Shimane",
+  "city": "Okuizumo",
+  "neighbourhood": "",
+  "lat": null,
+  "lng": null,
+  "address": "1024-3 Yokota, Nita District, Okuizumo-cho, Shimane Prefecture 699-1832",
+  "price_band": "budget",
+  "price_note": "From ¥5,500 per person/night (breakfast ¥1,100 additional) / From ¥5,500 per person/night; breakfast ¥1,100 additional",
+  "amenities": [
+    "restaurant",
+    "breakfast",
+    "parking",
+    "laundry"
+  ],
+  "anime_ids": [],
+  "location_ids": [],
+  "page": "stay/naniwa-ryokan-okuizumo.html",
+  "listed_on_stay": true,
+  "booking": {
+    "booking_url": null,
+    "agoda_url": null,
+    "trip_url": null,
+    "hotels_url": null
+  },
+  "own_photos": [
+    {
+      "file": "assets/stay/naniwa-ryokan-hero.webp",
+      "alt": "Naniwa Ryokan Okuizumo — family-run tatami inn one minute from Izumo-Yokota Station, Shimane Prefecture",
+      "source_and_licence": "Existing image of our own site; licence to be confirmed in Part 5."
+    }
+  ],
+  "notes": "Access (from page): JR Izumo-Yokota Station (JR Kisuki Line) — 1-min walk Listing tagline from stay.html: Demon Slayer · Birthplace of the Nichirin Blade Page tags: Demon Slayer lat/lng not on the page - 2-m4 fills them. anime_ids and location_ids are filled in 2-m3 and 2-m6."
+}

@@ -1,0 +1,56 @@
+{
+  "id": "wakashio-ryokan",
+  "type": "hotel",
+  "country": "JP",
+  "status": "draft",
+  "sources": [
+    {
+      "url": "https://hotelmanga.com/stay/wakashio-ryokan.html",
+      "supports": "Our own stay page: name, address, price, categories, amenities, nearby places.",
+      "accessed": "2026-12-02"
+    }
+  ],
+  "verified_by": null,
+  "verified_on": null,
+  "updated": "2026-12-02",
+  "name_en": "Wakashio Ryokan (Katsugyo Ryori Ryokan Wakashio)",
+  "name_jp": "活魚料理旅館 若潮 / 旅館 若潮",
+  "categories": [
+    "ryokan"
+  ],
+  "interests": [
+    "traditional-culture"
+  ],
+  "prefecture": "Hyogo",
+  "city": "Minamiawaji",
+  "neighbourhood": "",
+  "lat": null,
+  "lng": null,
+  "address": "1060 Anaga, Minamiawaji-shi, Hyogo Prefecture 656-0661",
+  "price_band": "luxury",
+  "price_note": "¥38,500–¥42,900 per person/night (dinner + breakfast); seasonal plan variations / ¥38,500–¥42,900 / person per night (dinner and breakfast included; seasonal plans vary)",
+  "amenities": [
+    "onsen",
+    "restaurant",
+    "breakfast",
+    "shuttle"
+  ],
+  "anime_ids": [],
+  "location_ids": [],
+  "page": "stay/wakashio-ryokan.html",
+  "listed_on_stay": false,
+  "booking": {
+    "booking_url": null,
+    "agoda_url": null,
+    "trip_url": null,
+    "hotels_url": null
+  },
+  "own_photos": [
+    {
+      "file": "assets/stay/wakashio/wakashio-hero.webp",
+      "alt": "Wakashio Ryokan — full exterior view of the multi-story ryokan building situated against a lush, green hillside in Minamiawaji, Japan, featuring distinct rounded top-floor windows and a prominent rooftop sign in Japanese kanji. | Hotel Manga",
+      "source_and_licence": "Existing image of our own site; licence to be confirmed in Part 5."
+    }
+  ],
+  "notes": "Nearby (from page): Onaruto Bridge / Uzu-no-Michi (~5 min by car); Uzunomichi no Oka Museum (adjacent); Ibi Beach & uzushio sightseeing boat departure; Anaga Park (walking distance); Otsuka Museum of Art (~15 min by car) Access (from page): By car from Kobe: ~90 min (Akashi Kaikyo Bridge → Awaji Expressway); from Tokushima: ~35 min; Tokushima Airport: ~31 min; taxi from nearest bus terminal (shuttle discontinued Apr 2024) Page tags: Minamiawaji, Hyogo Official site on page: awaji-wakashio.com lat/lng not on the page - 2-m4 fills them. anime_ids and location_ids are filled in 2-m3 and 2-m6."
+}

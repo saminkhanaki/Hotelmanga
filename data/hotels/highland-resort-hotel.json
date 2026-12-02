@@ -1,0 +1,53 @@
+{
+  "id": "highland-resort-hotel",
+  "type": "hotel",
+  "country": "JP",
+  "status": "draft",
+  "sources": [
+    {
+      "url": "https://hotelmanga.com/stay/highland-resort-hotel.html",
+      "supports": "Our own stay page: name, address, price, categories, amenities, nearby places.",
+      "accessed": "2026-12-02"
+    }
+  ],
+  "verified_by": null,
+  "verified_on": null,
+  "updated": "2026-12-02",
+  "name_en": "Highland Resort Hotel & Spa",
+  "name_jp": "",
+  "categories": [
+    "character-themed",
+    "anime-pilgrimage"
+  ],
+  "interests": [],
+  "prefecture": "Yamanashi",
+  "city": "Fujiyoshida",
+  "neighbourhood": "",
+  "lat": null,
+  "lng": null,
+  "address": "5-6-1 Shin-Nishihara, Fujiyoshida, Yamanashi Prefecture 403-0017",
+  "price_band": "premium",
+  "price_note": "From ¥17,500 per person (4 guests) — varies by season",
+  "amenities": [
+    "restaurant",
+    "shuttle"
+  ],
+  "anime_ids": [],
+  "location_ids": [],
+  "page": "stay/highland-resort-hotel.html",
+  "listed_on_stay": true,
+  "booking": {
+    "booking_url": null,
+    "agoda_url": null,
+    "trip_url": null,
+    "hotels_url": null
+  },
+  "own_photos": [
+    {
+      "file": "assets/stay/highland-hero.webp",
+      "alt": "Highland Resort Hotel & Spa with Mount Fuji in the background",
+      "source_and_licence": "Existing image of our own site; licence to be confirmed in Part 5."
+    }
+  ],
+  "notes": "Access (from page): Fujisan Station or Fuji-Q Highland Station — free shuttle available Listing tagline from stay.html: Naruto · Official Collaboration Rooms Page tags: Naruto lat/lng not on the page - 2-m4 fills them. anime_ids and location_ids are filled in 2-m3 and 2-m6."
+}

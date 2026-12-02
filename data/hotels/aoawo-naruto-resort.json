@@ -1,0 +1,55 @@
+{
+  "id": "aoawo-naruto-resort",
+  "type": "hotel",
+  "country": "JP",
+  "status": "draft",
+  "sources": [
+    {
+      "url": "https://hotelmanga.com/stay/aoawo-naruto-resort.html",
+      "supports": "Our own stay page: name, address, price, categories, amenities, nearby places.",
+      "accessed": "2026-12-02"
+    }
+  ],
+  "verified_by": null,
+  "verified_on": null,
+  "updated": "2026-12-02",
+  "name_en": "AoAwo Naruto Resort",
+  "name_jp": "アオアヲ ナルト リゾート",
+  "categories": [
+    "anime-pilgrimage"
+  ],
+  "interests": [],
+  "prefecture": "Tokushima",
+  "city": "Naruto",
+  "neighbourhood": "",
+  "lat": null,
+  "lng": null,
+  "address": "Oge-16-45 Narutocho Tosadomariura, Naruto, Tokushima 772-0053",
+  "price_band": "mid",
+  "price_note": "¥15,000–¥35,000 / person per night (meal plans vary; seasonal pricing)",
+  "amenities": [
+    "onsen",
+    "restaurant",
+    "parking",
+    "pool",
+    "shuttle"
+  ],
+  "anime_ids": [],
+  "location_ids": [],
+  "page": "stay/aoawo-naruto-resort.html",
+  "listed_on_stay": false,
+  "booking": {
+    "booking_url": null,
+    "agoda_url": null,
+    "trip_url": "https://www.trip.com/t/XhOKwDUrJU2",
+    "hotels_url": "https://www.hotels.com/affiliate/lgl1igF"
+  },
+  "own_photos": [
+    {
+      "file": "assets/stay/aoawo-naruto/aoawo-naruto-hero.webp",
+      "alt": "AoAwo Naruto Resort — oceanfront resort hotel in the Seto Inland Sea National Park, Tokushima, with panoramic views of the Naruto Strait.",
+      "source_and_licence": "Existing image of our own site; licence to be confirmed in Part 5."
+    }
+  ],
+  "notes": "Old Booking.com affiliate link (cancelled aid): https://tidd.ly/4sGeqps Nearby (from page): Naruto Whirlpools (~5 min by car); Otsuka Art Museum (adjacent); Ryozenji Temple / Shikoku 88 Pilgrimage Temple 1 (~10 min) Access (from page): JR Naruto Station (hotel shuttle ~15 min); Tokushima Airport (hotel shuttle ~25 min); Kosoku Naruto bus stop (shuttle ~10 min) Page tags: Naruto, Tokushima Official site on page: aoawo-naruto.com lat/lng not on the page - 2-m4 fills them. anime_ids and location_ids are filled in 2-m3 and 2-m6."
+}

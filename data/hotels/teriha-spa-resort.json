@@ -1,0 +1,57 @@
+{
+  "id": "teriha-spa-resort",
+  "type": "hotel",
+  "country": "JP",
+  "status": "draft",
+  "sources": [
+    {
+      "url": "https://hotelmanga.com/stay/teriha-spa-resort.html",
+      "supports": "Our own stay page: name, address, price, categories, amenities, nearby places.",
+      "accessed": "2026-12-02"
+    }
+  ],
+  "verified_by": null,
+  "verified_on": null,
+  "updated": "2026-12-02",
+  "name_en": "Teriha Spa Resort",
+  "name_jp": "照葉スパリゾート 本店 HOTEL & SPA",
+  "categories": [
+    "manga-kissa"
+  ],
+  "interests": [],
+  "prefecture": "Fukuoka",
+  "city": "Fukuoka",
+  "neighbourhood": "Island City",
+  "lat": null,
+  "lng": null,
+  "address": "5-2-15 Kashii Teriha, Higashi-ku, Fukuoka-shi, Fukuoka 813-0017 (inside Teriha Garden Square)",
+  "price_band": "mid",
+  "price_note": "Price not stated on the page; band estimated from the hotel type.",
+  "amenities": [
+    "sauna",
+    "manga-library",
+    "restaurant",
+    "breakfast",
+    "parking",
+    "shuttle",
+    "spa"
+  ],
+  "anime_ids": [],
+  "location_ids": [],
+  "page": "stay/teriha-spa-resort.html",
+  "listed_on_stay": false,
+  "booking": {
+    "booking_url": null,
+    "agoda_url": "https://www.agoda.com/partners/partnersearch.aspx?pcs=1&cid=1961509&hid=47122749",
+    "trip_url": "https://www.trip.com/t/jrar6ITmOU2",
+    "hotels_url": null
+  },
+  "own_photos": [
+    {
+      "file": "assets/stay/teriha-spa-resort/teriha-hero.webp",
+      "alt": "Teriha Spa Resort 照葉スパリゾート 本店 — Japan's largest integrated spa resort in Fukuoka Island City, featuring illuminated outdoor bath gardens and stone-walled relaxation wings. | Hotel Manga",
+      "source_and_licence": "Existing image of our own site; licence to be confirmed in Part 5."
+    }
+  ],
+  "notes": "No price line on the page: price band estimated from the hotel type on the page - check in 2-m4. Nearby (from page): Marine World Uminonakamichi (~10 min by car); Uminonakamichi Seaside Park; Shikanoshima Island; Teriha Garden Square retail; Fukuoka Airport (~13 km) Page tags: Island City, Fukuoka Official site on page: terihaspa.jp / terihaspa.jp/fukuoka-stay/ (hotel) lat/lng not on the page - 2-m4 fills them. anime_ids and location_ids are filled in 2-m3 and 2-m6."
+}

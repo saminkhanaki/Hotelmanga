@@ -1,0 +1,50 @@
+{
+  "id": "webase-takamatsu",
+  "type": "hotel",
+  "country": "JP",
+  "status": "draft",
+  "sources": [
+    {
+      "url": "https://hotelmanga.com/stay/webase-takamatsu.html",
+      "supports": "Our own stay page: name, address, price, categories, amenities, nearby places.",
+      "accessed": "2026-12-02"
+    }
+  ],
+  "verified_by": null,
+  "verified_on": null,
+  "updated": "2026-12-02",
+  "name_en": "WeBase Takamatsu",
+  "name_jp": "",
+  "categories": [
+    "otaku-districts",
+    "anime-pilgrimage"
+  ],
+  "interests": [],
+  "prefecture": "Kagawa",
+  "city": "Takamatsu",
+  "neighbourhood": "",
+  "lat": null,
+  "lng": null,
+  "address": "1-2-3 Kawaramachi-cho, Takamatsu-shi, Kagawa 760-0028",
+  "price_band": "mid",
+  "price_note": "Price not stated on the page; band estimated from the hotel type.",
+  "amenities": [],
+  "anime_ids": [],
+  "location_ids": [],
+  "page": "stay/webase-takamatsu.html",
+  "listed_on_stay": true,
+  "booking": {
+    "booking_url": null,
+    "agoda_url": null,
+    "trip_url": null,
+    "hotels_url": null
+  },
+  "own_photos": [
+    {
+      "file": "assets/stay/webase-takamatsu-hero.webp",
+      "alt": "WeBase Takamatsu — modern hostel-hotel in central Takamatsu",
+      "source_and_licence": "Existing image of our own site; licence to be confirmed in Part 5."
+    }
+  ],
+  "notes": "No price line on the page: price band estimated from the hotel type on the page - check in 2-m4. Access (from page): Kawaramachi Station (Kotohira Line) — 6 min walk Listing tagline from stay.html: Setouchi Art Islands · Naoshima Gateway Page tags: Takamatsu · Art Islands lat/lng not on the page - 2-m4 fills them. anime_ids and location_ids are filled in 2-m3 and 2-m6."
+}

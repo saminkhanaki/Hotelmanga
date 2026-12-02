@@ -1,0 +1,53 @@
+{
+  "id": "hotel-gajoen-tokyo",
+  "type": "hotel",
+  "country": "JP",
+  "status": "draft",
+  "sources": [
+    {
+      "url": "https://hotelmanga.com/stay/hotel-gajoen-tokyo.html",
+      "supports": "Our own stay page: name, address, price, categories, amenities, nearby places.",
+      "accessed": "2026-12-02"
+    }
+  ],
+  "verified_by": null,
+  "verified_on": null,
+  "updated": "2026-12-02",
+  "name_en": "Hotel Gajoen Tokyo",
+  "name_jp": "",
+  "categories": [
+    "anime-pilgrimage"
+  ],
+  "interests": [],
+  "prefecture": "Tokyo",
+  "city": "Tokyo",
+  "neighbourhood": "Meguro",
+  "lat": null,
+  "lng": null,
+  "address": "Meguro, Tokyo (1-8-1 Shimo-Meguro, Meguro-ku)",
+  "price_band": "luxury",
+  "price_note": "From approx. $770/night (suites); breakfast available separately or on package / From approx. $770/night for standard suites; larger suites significantly higher",
+  "amenities": [
+    "sauna",
+    "restaurant",
+    "breakfast"
+  ],
+  "anime_ids": [],
+  "location_ids": [],
+  "page": "stay/hotel-gajoen-tokyo.html",
+  "listed_on_stay": true,
+  "booking": {
+    "booking_url": null,
+    "agoda_url": null,
+    "trip_url": null,
+    "hotels_url": null
+  },
+  "own_photos": [
+    {
+      "file": "assets/stay/hotel-gajoen-tokyo-hero.webp",
+      "alt": "Hotel Gajoen Tokyo facade and entrance gate at night, Meguro Tokyo — illuminated corridor and Invitation Gate",
+      "source_and_licence": "Existing image of our own site; licence to be confirmed in Part 5."
+    }
+  ],
+  "notes": "Access (from page): Meguro Station — 5–6 min on foot Listing tagline from stay.html: Spirited Away · Palace of the Dragon God Page tags: Spirited Away lat/lng not on the page - 2-m4 fills them. anime_ids and location_ids are filled in 2-m3 and 2-m6."
+}
