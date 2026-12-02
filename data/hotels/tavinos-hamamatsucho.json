@@ -1,0 +1,53 @@
+{
+  "id": "tavinos-hamamatsucho",
+  "type": "hotel",
+  "country": "JP",
+  "status": "draft",
+  "sources": [
+    {
+      "url": "https://hotelmanga.com/stay/tavinos-hamamatsucho.html",
+      "supports": "Our own stay page: name, address, price, categories, amenities, nearby places.",
+      "accessed": "2026-12-02"
+    }
+  ],
+  "verified_by": null,
+  "verified_on": null,
+  "updated": "2026-12-02",
+  "name_en": "Hotel Tavinos Hamamatsucho",
+  "name_jp": "",
+  "categories": [
+    "manga-sleepover",
+    "otaku-districts"
+  ],
+  "interests": [],
+  "prefecture": "Tokyo",
+  "city": "Minato",
+  "neighbourhood": "Hamamatsucho",
+  "lat": null,
+  "lng": null,
+  "address": "Hamamatsucho, Minato, Tokyo",
+  "price_band": "mid",
+  "price_note": "¥7,000–¥18,000 per room per night (varies by season and room type)",
+  "amenities": [
+    "manga-library",
+    "breakfast"
+  ],
+  "anime_ids": [],
+  "location_ids": [],
+  "page": "stay/tavinos-hamamatsucho.html",
+  "listed_on_stay": true,
+  "booking": {
+    "booking_url": null,
+    "agoda_url": null,
+    "trip_url": null,
+    "hotels_url": null
+  },
+  "own_photos": [
+    {
+      "file": "assets/stay/tavinos-hamamatsucho-hero.webp",
+      "alt": "Hotel Tavinos Hamamatsucho exterior — manga-themed hotel near Tokyo Bay",
+      "source_and_licence": "Existing image of our own site; licence to be confirmed in Part 5."
+    }
+  ],
+  "notes": "Price band set to mid by hand (page price would give budget) - check in 2-m4. Access (from page): Takeshiba Station (Yurikamome) — 30 sec walk · Hamamatsucho Station (JR/Monorail) — 8–9 min walk Listing tagline from stay.html: Manga Rooms · Tokyo Bay Views · Haneda Access Page tags: Manga Hotel, Hamamatsucho lat/lng not on the page - 2-m4 fills them. anime_ids and location_ids are filled in 2-m3 and 2-m6."
+}

@@ -1,0 +1,54 @@
+{
+  "id": "capsule-net-gran-ueno",
+  "type": "hotel",
+  "country": "JP",
+  "status": "draft",
+  "sources": [
+    {
+      "url": "https://hotelmanga.com/stay/capsule-net-gran-ueno.html",
+      "supports": "Our own stay page: name, address, price, categories, amenities, nearby places.",
+      "accessed": "2026-12-02"
+    }
+  ],
+  "verified_by": null,
+  "verified_on": null,
+  "updated": "2026-12-02",
+  "name_en": "Capsule Net Gran Ueno",
+  "name_jp": "カプセルネットグランカスタマ上野店",
+  "categories": [
+    "manga-sleepover",
+    "capsule-cyberpunk",
+    "anime-pilgrimage"
+  ],
+  "interests": [],
+  "prefecture": "Tokyo",
+  "city": "Taito",
+  "neighbourhood": "Ueno",
+  "lat": null,
+  "lng": null,
+  "address": "6-8-20 Ueno, Taito-ku, Tokyo 110-0005",
+  "price_band": "budget",
+  "price_note": "¥2,500–¥4,500 / night (seasonal variation)",
+  "amenities": [
+    "onsen",
+    "sauna"
+  ],
+  "anime_ids": [],
+  "location_ids": [],
+  "page": "stay/capsule-net-gran-ueno.html",
+  "listed_on_stay": true,
+  "booking": {
+    "booking_url": null,
+    "agoda_url": null,
+    "trip_url": "https://www.trip.com/t/gUbIRgfKFU2",
+    "hotels_url": null
+  },
+  "own_photos": [
+    {
+      "file": "assets/stay/capsule-gran-hero.webp",
+      "alt": "Grancustoma Ueno - Affordable and clean capsule accommodation in the heart of Taito, Tokyo.",
+      "source_and_licence": "Existing image of our own site; licence to be confirmed in Part 5."
+    }
+  ],
+  "notes": "Old Booking.com affiliate link (cancelled aid): https://tidd.ly/4sop1oA Access (from page): JR Ueno Station (Hirokoji Exit) 3 min walk; Keisei-Ueno Station 3 min walk Listing tagline from stay.html: 30,000 Manga Volumes · Public Bath · Death Note Base Page tags: Capsule / Cyberpunk, Ueno, Tokyo lat/lng not on the page - 2-m4 fills them. anime_ids and location_ids are filled in 2-m3 and 2-m6."
+}

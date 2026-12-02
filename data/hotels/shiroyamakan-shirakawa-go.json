@@ -1,0 +1,54 @@
+{
+  "id": "shiroyamakan-shirakawa-go",
+  "type": "hotel",
+  "country": "JP",
+  "status": "draft",
+  "sources": [
+    {
+      "url": "https://hotelmanga.com/stay/shiroyamakan-shirakawa-go.html",
+      "supports": "Our own stay page: name, address, price, categories, amenities, nearby places.",
+      "accessed": "2026-12-02"
+    }
+  ],
+  "verified_by": null,
+  "verified_on": null,
+  "updated": "2026-12-02",
+  "name_en": "Shiroyamakan",
+  "name_jp": "白山館",
+  "categories": [
+    "anime-pilgrimage",
+    "ryokan"
+  ],
+  "interests": [
+    "traditional-culture"
+  ],
+  "prefecture": "Gifu",
+  "city": "Shirakawa",
+  "neighbourhood": "Shirakawa-go",
+  "lat": null,
+  "lng": null,
+  "address": "Ogimachi 1168-1, Shirakawa-mura, Ono-gun, Gifu 501-5627",
+  "price_band": "premium",
+  "price_note": "Price not stated on the page; band estimated from the hotel type.",
+  "amenities": [
+    "breakfast"
+  ],
+  "anime_ids": [],
+  "location_ids": [],
+  "page": "stay/shiroyamakan-shirakawa-go.html",
+  "listed_on_stay": true,
+  "booking": {
+    "booking_url": null,
+    "agoda_url": null,
+    "trip_url": null,
+    "hotels_url": null
+  },
+  "own_photos": [
+    {
+      "file": "assets/stay/shiroyamakan-hero.webp",
+      "alt": "Shiroyamakan ryokan — 1884 historic building inside Shirakawa-go World Heritage village",
+      "source_and_licence": "Existing image of our own site; licence to be confirmed in Part 5."
+    }
+  ],
+  "notes": "No price line on the page: price band estimated from the hotel type on the page - check in 2-m4. Access (from page): 1 min from Shirakawa-go Bus Terminal · Bus from Kanazawa ~60 min · Takayama ~50 min Listing tagline from stay.html: Higurashi When They Cry · Real Hinamizawa Page tags: Higurashi · UNESCO lat/lng not on the page - 2-m4 fills them. anime_ids and location_ids are filled in 2-m3 and 2-m6."
+}

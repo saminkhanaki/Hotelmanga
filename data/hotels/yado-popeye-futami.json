@@ -1,0 +1,51 @@
+{
+  "id": "yado-popeye-futami",
+  "type": "hotel",
+  "country": "JP",
+  "status": "draft",
+  "sources": [
+    {
+      "url": "https://hotelmanga.com/stay/yado-popeye-futami.html",
+      "supports": "Our own stay page: name, address, price, categories, amenities, nearby places.",
+      "accessed": "2026-12-02"
+    }
+  ],
+  "verified_by": null,
+  "verified_on": null,
+  "updated": "2026-12-02",
+  "name_en": "Yado Popeye",
+  "name_jp": "海に恋する泊まれる喫茶店 ポパイ",
+  "categories": [
+    "anime-pilgrimage"
+  ],
+  "interests": [],
+  "prefecture": "Ehime",
+  "city": "Iyo",
+  "neighbourhood": "Futami-cho",
+  "lat": null,
+  "lng": null,
+  "address": "956-5 Takagishi-ko, Futami-cho, Iyo City, Ehime Prefecture 〒799-3207",
+  "price_band": "budget",
+  "price_note": "Price not stated on the page; band estimated from the hotel type.",
+  "amenities": [
+    "parking"
+  ],
+  "anime_ids": [],
+  "location_ids": [],
+  "page": "stay/yado-popeye-futami.html",
+  "listed_on_stay": true,
+  "booking": {
+    "booking_url": null,
+    "agoda_url": null,
+    "trip_url": null,
+    "hotels_url": null
+  },
+  "own_photos": [
+    {
+      "file": "assets/stay/popeye-hero.webp",
+      "alt": "Yado Popeye retro kissaten and guesthouse in Futami-cho Ehime facing Iyo-Kaminada Station with Seto Inland Sea view",
+      "source_and_licence": "Existing image of our own site; licence to be confirmed in Part 5."
+    }
+  ],
+  "notes": "No price line on the page: price band estimated from the hotel type on the page - check in 2-m4. Access (from page): JR Iyo-Kaminada Station (Yosan Iyonada Line) — directly in front of the building Listing tagline from stay.html: Spirited Away · The Kissaten You Sleep In Page tags: Spirited Away, Showa Retro lat/lng not on the page - 2-m4 fills them. anime_ids and location_ids are filled in 2-m3 and 2-m6."
+}

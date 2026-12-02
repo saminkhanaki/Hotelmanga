@@ -1,0 +1,54 @@
+{
+  "id": "sekizenkan-ryokan",
+  "type": "hotel",
+  "country": "JP",
+  "status": "draft",
+  "sources": [
+    {
+      "url": "https://hotelmanga.com/stay/sekizenkan-ryokan.html",
+      "supports": "Our own stay page: name, address, price, categories, amenities, nearby places.",
+      "accessed": "2026-12-02"
+    }
+  ],
+  "verified_by": null,
+  "verified_on": null,
+  "updated": "2026-12-02",
+  "name_en": "Sekizenkan Ryokan",
+  "name_jp": "",
+  "categories": [
+    "anime-pilgrimage",
+    "ryokan"
+  ],
+  "interests": [
+    "traditional-culture"
+  ],
+  "prefecture": "Gunma",
+  "city": "Shima",
+  "neighbourhood": "Shima Onsen",
+  "lat": null,
+  "lng": null,
+  "address": "4236 Shima, Nakanojo, Agatsuma District, Gunma Prefecture",
+  "price_band": "premium",
+  "price_note": "¥20,000–¥45,000 per person per night (dinner + breakfast)",
+  "amenities": [
+    "breakfast"
+  ],
+  "anime_ids": [],
+  "location_ids": [],
+  "page": "stay/sekizenkan-ryokan.html",
+  "listed_on_stay": true,
+  "booking": {
+    "booking_url": null,
+    "agoda_url": null,
+    "trip_url": null,
+    "hotels_url": null
+  },
+  "own_photos": [
+    {
+      "file": "assets/stay/sekizenkan-hero.webp",
+      "alt": "Sekizenkan Ryokan at night, the real Spirited Away bathhouse in Japan",
+      "source_and_licence": "Existing image of our own site; licence to be confirmed in Part 5."
+    }
+  ],
+  "notes": "Access (from page): Nakanojo Station (Agatsuma Line) — ~40 min by bus · Transfer at Takasaki (Shinkansen) Listing tagline from stay.html: Spirited Away · Real-Life Bathhouse Inspiration Page tags: Spirited Away lat/lng not on the page - 2-m4 fills them. anime_ids and location_ids are filled in 2-m3 and 2-m6."
+}

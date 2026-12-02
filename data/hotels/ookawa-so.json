@@ -1,0 +1,55 @@
+{
+  "id": "ookawa-so",
+  "type": "hotel",
+  "country": "JP",
+  "status": "draft",
+  "sources": [
+    {
+      "url": "https://hotelmanga.com/stay/ookawa-so.html",
+      "supports": "Our own stay page: name, address, price, categories, amenities, nearby places.",
+      "accessed": "2026-12-02"
+    }
+  ],
+  "verified_by": null,
+  "verified_on": null,
+  "updated": "2026-12-02",
+  "name_en": "Ookawa-so",
+  "name_jp": "",
+  "categories": [
+    "anime-pilgrimage",
+    "ryokan"
+  ],
+  "interests": [
+    "traditional-culture"
+  ],
+  "prefecture": "Fukushima",
+  "city": "Aizuwakamatsu",
+  "neighbourhood": "",
+  "lat": null,
+  "lng": null,
+  "address": "984 Shimodaira, Ashinomaki, Oto-machi, Aizu Wakamatsu City, Fukushima 969-5147",
+  "price_band": "premium",
+  "price_note": "From ¥15,400 per person per night (dinner + breakfast included)",
+  "amenities": [
+    "breakfast",
+    "shuttle"
+  ],
+  "anime_ids": [],
+  "location_ids": [],
+  "page": "stay/ookawa-so.html",
+  "listed_on_stay": true,
+  "booking": {
+    "booking_url": null,
+    "agoda_url": null,
+    "trip_url": null,
+    "hotels_url": null
+  },
+  "own_photos": [
+    {
+      "file": "assets/stay/ookawa-hero.webp",
+      "alt": "Ashinomaki Onsen Ookawaso — the real Infinity Castle from Demon Slayer",
+      "source_and_licence": "Existing image of our own site; licence to be confirmed in Part 5."
+    }
+  ],
+  "notes": "Access (from page): Ashinomaki Onsen Station — 5 min by free shuttle (advance reservation) Listing tagline from stay.html: Demon Slayer · Infinity Castle Inspiration Page tags: Demon Slayer lat/lng not on the page - 2-m4 fills them. anime_ids and location_ids are filled in 2-m3 and 2-m6."
+}

@@ -1,0 +1,54 @@
+{
+  "id": "anshin-oyado-akihabara",
+  "type": "hotel",
+  "country": "JP",
+  "status": "draft",
+  "sources": [
+    {
+      "url": "https://hotelmanga.com/stay/anshin-oyado-akihabara.html",
+      "supports": "Our own stay page: name, address, price, categories, amenities, nearby places.",
+      "accessed": "2026-12-02"
+    }
+  ],
+  "verified_by": null,
+  "verified_on": null,
+  "updated": "2026-12-02",
+  "name_en": "Anshin Oyado Akihabara",
+  "name_jp": "安心お宿 秋葉原店",
+  "categories": [
+    "capsule-cyberpunk",
+    "otaku-districts",
+    "manga-sleepover",
+    "manga-kissa"
+  ],
+  "interests": [],
+  "prefecture": "Tokyo",
+  "city": "Tokyo",
+  "neighbourhood": "Akihabara",
+  "lat": null,
+  "lng": null,
+  "address": "Akihabara Building, 1-2-12 Sotokanda, Chiyoda-ku, Tokyo 101-0021",
+  "price_band": "budget",
+  "price_note": "Approximately ¥3,000–¥5,000 per night — check official website for current rates",
+  "amenities": [
+    "breakfast"
+  ],
+  "anime_ids": [],
+  "location_ids": [],
+  "page": "stay/anshin-oyado-akihabara.html",
+  "listed_on_stay": true,
+  "booking": {
+    "booking_url": null,
+    "agoda_url": null,
+    "trip_url": null,
+    "hotels_url": null
+  },
+  "own_photos": [
+    {
+      "file": "assets/stay/anshin-hero.webp",
+      "alt": "Anshin Oyado Akihabara — luxury capsule hotel 2 minutes from Akihabara Station",
+      "source_and_licence": "Existing image of our own site; licence to be confirmed in Part 5."
+    }
+  ],
+  "notes": "Access (from page): JR Akihabara Electric Town Exit — 2 min walk Listing tagline from stay.html: Otaku Paradise · Tech-Loaded Capsule Gender policy (from page): Men only Page tags: Akihabara · Men Only lat/lng not on the page - 2-m4 fills them. anime_ids and location_ids are filled in 2-m3 and 2-m6."
+}

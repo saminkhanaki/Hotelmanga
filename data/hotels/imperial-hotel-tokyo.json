@@ -1,0 +1,52 @@
+{
+  "id": "imperial-hotel-tokyo",
+  "type": "hotel",
+  "country": "JP",
+  "status": "draft",
+  "sources": [
+    {
+      "url": "https://hotelmanga.com/stay/imperial-hotel-tokyo.html",
+      "supports": "Our own stay page: name, address, price, categories, amenities, nearby places.",
+      "accessed": "2026-12-02"
+    }
+  ],
+  "verified_by": null,
+  "verified_on": null,
+  "updated": "2026-12-02",
+  "name_en": "Imperial Hotel Tokyo",
+  "name_jp": "",
+  "categories": [
+    "anime-pilgrimage"
+  ],
+  "interests": [],
+  "prefecture": "Tokyo",
+  "city": "Chiyoda",
+  "neighbourhood": "Hibiya",
+  "lat": null,
+  "lng": null,
+  "address": "1-1-1 Uchisaiwaicho, Chiyoda, Tokyo 100-8558",
+  "price_band": "luxury",
+  "price_note": "¥50,000–¥120,000+ per room per night · Suites from ¥200,000",
+  "amenities": [
+    "restaurant",
+    "pool"
+  ],
+  "anime_ids": [],
+  "location_ids": [],
+  "page": "stay/imperial-hotel-tokyo.html",
+  "listed_on_stay": true,
+  "booking": {
+    "booking_url": null,
+    "agoda_url": null,
+    "trip_url": null,
+    "hotels_url": null
+  },
+  "own_photos": [
+    {
+      "file": "assets/stay/imperial-hotel-tokyo-hero.webp",
+      "alt": "Imperial Hotel Tokyo main building — Death Note anime pilgrimage site, Location 08 in the Kira investigation route",
+      "source_and_licence": "Existing image of our own site; licence to be confirmed in Part 5."
+    }
+  ],
+  "notes": "Listing tagline from stay.html: Death Note · Hibiya Park · NPA Kasumigaseki Page tags: Death Note lat/lng not on the page - 2-m4 fills them. anime_ids and location_ids are filled in 2-m3 and 2-m6."
+}

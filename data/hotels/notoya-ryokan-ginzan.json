@@ -1,0 +1,56 @@
+{
+  "id": "notoya-ryokan-ginzan",
+  "type": "hotel",
+  "country": "JP",
+  "status": "draft",
+  "sources": [
+    {
+      "url": "https://hotelmanga.com/stay/notoya-ryokan-ginzan.html",
+      "supports": "Our own stay page: name, address, price, categories, amenities, nearby places.",
+      "accessed": "2026-12-02"
+    }
+  ],
+  "verified_by": null,
+  "verified_on": null,
+  "updated": "2026-12-02",
+  "name_en": "Notoya Ryokan",
+  "name_jp": "銀山温泉 能登屋旅館",
+  "categories": [
+    "anime-pilgrimage",
+    "ryokan"
+  ],
+  "interests": [
+    "traditional-culture"
+  ],
+  "prefecture": "Yamagata",
+  "city": "Obanazawa",
+  "neighbourhood": "Ginzan Onsen",
+  "lat": null,
+  "lng": null,
+  "address": "446 Ginzan Shinhata, Obanazawa City, Yamagata Prefecture 999-4333",
+  "price_band": "premium",
+  "price_note": "Price not stated on the page; band estimated from the hotel type.",
+  "amenities": [
+    "breakfast",
+    "parking",
+    "shuttle"
+  ],
+  "anime_ids": [],
+  "location_ids": [],
+  "page": "stay/notoya-ryokan-ginzan.html",
+  "listed_on_stay": true,
+  "booking": {
+    "booking_url": null,
+    "agoda_url": null,
+    "trip_url": null,
+    "hotels_url": null
+  },
+  "own_photos": [
+    {
+      "file": "assets/stay/notoya-hero.webp",
+      "alt": "Notoya Ryokan at night in winter — Taisho-era wooden four-storey building glowing on the gas-lit Ginzan River street, Ginzan Onsen Yamagata",
+      "source_and_licence": "Existing image of our own site; licence to be confirmed in Part 5."
+    }
+  ],
+  "notes": "No price line on the page: price band estimated from the hotel type on the page - check in 2-m4. Access (from page): JR Oishida Station (Tohoku Shinkansen) → shuttle or bus ~35–40 min → Ginzan Onsen · 6-min walk to Notoya Listing tagline from stay.html: Spirited Away · Demon Slayer · Taisho-Era Icon Page tags: Spirited Away, Taisho Era lat/lng not on the page - 2-m4 fills them. anime_ids and location_ids are filled in 2-m3 and 2-m6."
+}

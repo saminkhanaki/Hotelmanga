@@ -1,0 +1,57 @@
+{
+  "id": "sankosou-nukabira",
+  "type": "hotel",
+  "country": "JP",
+  "status": "draft",
+  "sources": [
+    {
+      "url": "https://hotelmanga.com/stay/sankosou-nukabira.html",
+      "supports": "Our own stay page: name, address, price, categories, amenities, nearby places.",
+      "accessed": "2026-12-02"
+    }
+  ],
+  "verified_by": null,
+  "verified_on": null,
+  "updated": "2026-12-02",
+  "name_en": "Sankosou",
+  "name_jp": "山の旅籠山湖荘 Sankosou",
+  "categories": [
+    "anime-pilgrimage",
+    "ryokan"
+  ],
+  "interests": [
+    "traditional-culture"
+  ],
+  "prefecture": "Hokkaido",
+  "city": "Kamishihoro",
+  "neighbourhood": "Nukabira Onsen",
+  "lat": null,
+  "lng": null,
+  "address": "Nukabira Gensenkyo 14-kita, Kamishihoro-cho, Kato-gun, Hokkaido 080-1403",
+  "price_band": "mid",
+  "price_note": "Price not stated on the page; band estimated from the hotel type.",
+  "amenities": [
+    "onsen",
+    "restaurant",
+    "breakfast",
+    "parking"
+  ],
+  "anime_ids": [],
+  "location_ids": [],
+  "page": "stay/sankosou-nukabira.html",
+  "listed_on_stay": true,
+  "booking": {
+    "booking_url": null,
+    "agoda_url": null,
+    "trip_url": null,
+    "hotels_url": null
+  },
+  "own_photos": [
+    {
+      "file": "assets/stay/sankosou-hero.webp",
+      "alt": "Sankosou ryokan 山湖荘 in Nukabira Onsen Hokkaido — irori hearth inn with cave hot spring bath and Daisetsuzan mountain backdrop",
+      "source_and_licence": "Existing image of our own site; licence to be confirmed in Part 5."
+    }
+  ],
+  "notes": "No price line on the page: price band estimated from the hotel type on the page - check in 2-m4. Access (from page): Nukabira Gensenkyo bus terminal — 2-min walk · Obihiro Station ~1h 40min by bus Listing tagline from stay.html: Spirited Away · Irori Ryokan · Lake Shikaribetsu Base Page tags: Spirited Away, Hokkaido lat/lng not on the page - 2-m4 fills them. anime_ids and location_ids are filled in 2-m3 and 2-m6."
+}

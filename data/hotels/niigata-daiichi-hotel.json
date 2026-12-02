@@ -1,0 +1,53 @@
+{
+  "id": "niigata-daiichi-hotel",
+  "type": "hotel",
+  "country": "JP",
+  "status": "draft",
+  "sources": [
+    {
+      "url": "https://hotelmanga.com/stay/niigata-daiichi-hotel.html",
+      "supports": "Our own stay page: name, address, price, categories, amenities, nearby places.",
+      "accessed": "2026-12-02"
+    }
+  ],
+  "verified_by": null,
+  "verified_on": null,
+  "updated": "2026-12-02",
+  "name_en": "Niigata Daiichi Hotel",
+  "name_jp": "新潟第一ホテル",
+  "categories": [
+    "manga-sleepover",
+    "anime-pilgrimage"
+  ],
+  "interests": [],
+  "prefecture": "Niigata",
+  "city": "Niigata",
+  "neighbourhood": "",
+  "lat": null,
+  "lng": null,
+  "address": "1-3-12 Hanazono, Chuo Ward, Niigata City, Niigata 950-0088",
+  "price_band": "mid",
+  "price_note": "Price not stated on the page; band estimated from the hotel type.",
+  "amenities": [
+    "restaurant",
+    "laundry"
+  ],
+  "anime_ids": [],
+  "location_ids": [],
+  "page": "stay/niigata-daiichi-hotel.html",
+  "listed_on_stay": true,
+  "booking": {
+    "booking_url": null,
+    "agoda_url": null,
+    "trip_url": null,
+    "hotels_url": null
+  },
+  "own_photos": [
+    {
+      "file": "assets/stay/niigata-daiichi-hero.webp",
+      "alt": "Niigata Daiichi Hotel — exterior and comic room",
+      "source_and_licence": "Existing image of our own site; licence to be confirmed in Part 5."
+    }
+  ],
+  "notes": "No price line on the page: price band estimated from the hotel type on the page - check in 2-m4. Access (from page): Niigata Station (JR Joetsu Shinkansen) — 3 min walk (Bandai Exit) Listing tagline from stay.html: 15,000 Comics · Japan's Manga Capital Page tags: Niigata · Comics lat/lng not on the page - 2-m4 fills them. anime_ids and location_ids are filled in 2-m3 and 2-m6."
+}

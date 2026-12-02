@@ -1,0 +1,52 @@
+{
+  "id": "hotel-amanogawa-shirabiso",
+  "type": "hotel",
+  "country": "JP",
+  "status": "draft",
+  "sources": [
+    {
+      "url": "https://hotelmanga.com/stay/hotel-amanogawa-shirabiso.html",
+      "supports": "Our own stay page: name, address, price, categories, amenities, nearby places.",
+      "accessed": "2026-12-02"
+    }
+  ],
+  "verified_by": null,
+  "verified_on": null,
+  "updated": "2026-12-02",
+  "name_en": "Hotel Amanogawa",
+  "name_jp": "しらびそ高原天の川",
+  "categories": [
+    "anime-pilgrimage"
+  ],
+  "interests": [],
+  "prefecture": "Nagano",
+  "city": "Iida",
+  "neighbourhood": "Shirabiso Highlands",
+  "lat": null,
+  "lng": null,
+  "address": "979-53 Kamimura, Iida City, Nagano Prefecture 399-1403",
+  "price_band": "premium",
+  "price_note": "Price not stated on the page; band estimated from the hotel type.",
+  "amenities": [
+    "onsen",
+    "breakfast"
+  ],
+  "anime_ids": [],
+  "location_ids": [],
+  "page": "stay/hotel-amanogawa-shirabiso.html",
+  "listed_on_stay": true,
+  "booking": {
+    "booking_url": null,
+    "agoda_url": null,
+    "trip_url": null,
+    "hotels_url": null
+  },
+  "own_photos": [
+    {
+      "file": "assets/stay/amanogawa-hero.webp",
+      "alt": "Hotel Amanogawa Shirabiso Highlands at night — Milky Way over Southern Alps Nagano Japan",
+      "source_and_licence": "Existing image of our own site; licence to be confirmed in Part 5."
+    }
+  ],
+  "notes": "No price line on the page: price band estimated from the hotel type on the page - check in 2-m4. Access (from page): Iida Station → ~1h 15min by car (no public transport) · From Iida IC (Chuo Expwy) ~1h 15min Listing tagline from stay.html: Spirited Away · Milky Way · 1,918m Southern Alps Page tags: Spirited Away, Southern Alps lat/lng not on the page - 2-m4 fills them. anime_ids and location_ids are filled in 2-m3 and 2-m6."
+}

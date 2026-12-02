@@ -1,0 +1,54 @@
+{
+  "id": "musashi-koganei-ryokan",
+  "type": "hotel",
+  "country": "JP",
+  "status": "draft",
+  "sources": [
+    {
+      "url": "https://hotelmanga.com/stay/musashi-koganei-ryokan.html",
+      "supports": "Our own stay page: name, address, price, categories, amenities, nearby places.",
+      "accessed": "2026-12-02"
+    }
+  ],
+  "verified_by": null,
+  "verified_on": null,
+  "updated": "2026-12-02",
+  "name_en": "Ryokan Niko",
+  "name_jp": "旅館二幸",
+  "categories": [
+    "anime-pilgrimage",
+    "ryokan"
+  ],
+  "interests": [
+    "traditional-culture"
+  ],
+  "prefecture": "Tokyo",
+  "city": "Tokyo",
+  "neighbourhood": "Musashi-Koganei",
+  "lat": null,
+  "lng": null,
+  "address": "Musashi-Koganei, Tokyo (7 min walk from Musashi-Koganei Station, JR Chuo Line)",
+  "price_band": "budget",
+  "price_note": "From ¥6,000–¥12,000 per person per night / From approximately ¥6,000–¥12,000 per person per night",
+  "amenities": [
+    "breakfast"
+  ],
+  "anime_ids": [],
+  "location_ids": [],
+  "page": "stay/musashi-koganei-ryokan.html",
+  "listed_on_stay": true,
+  "booking": {
+    "booking_url": null,
+    "agoda_url": null,
+    "trip_url": null,
+    "hotels_url": null
+  },
+  "own_photos": [
+    {
+      "file": "assets/stay/musashi-koganei-ryokan-hero.webp",
+      "alt": "Ryokan Niko exterior, Musashi-Koganei Tokyo — traditional clay roof tiles and green noren entrance",
+      "source_and_licence": "Existing image of our own site; licence to be confirmed in Part 5."
+    }
+  ],
+  "notes": "Access (from page): Musashi-Koganei Station (JR Chuo Line) — 7 min walk · 28 min from Shinjuku Listing tagline from stay.html: Spirited Away · The Interior World Base Camp Page tags: Spirited Away lat/lng not on the page - 2-m4 fills them. anime_ids and location_ids are filled in 2-m3 and 2-m6."
+}

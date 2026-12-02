@@ -1,0 +1,54 @@
+{
+  "id": "tokyo-station-hotel",
+  "type": "hotel",
+  "country": "JP",
+  "status": "draft",
+  "sources": [
+    {
+      "url": "https://hotelmanga.com/stay/tokyo-station-hotel.html",
+      "supports": "Our own stay page: name, address, price, categories, amenities, nearby places.",
+      "accessed": "2026-12-02"
+    }
+  ],
+  "verified_by": null,
+  "verified_on": null,
+  "updated": "2026-12-02",
+  "name_en": "The Tokyo Station Hotel",
+  "name_jp": "",
+  "categories": [
+    "anime-pilgrimage"
+  ],
+  "interests": [],
+  "prefecture": "Tokyo",
+  "city": "Tokyo",
+  "neighbourhood": "Marunouchi",
+  "lat": null,
+  "lng": null,
+  "address": "1-9-1 Marunouchi, Chiyoda-ku, Tokyo 100-0005",
+  "price_band": "luxury",
+  "price_note": "From approximately ¥65,000 per night (varies by season and room type)",
+  "amenities": [
+    "onsen",
+    "restaurant",
+    "pool",
+    "spa"
+  ],
+  "anime_ids": [],
+  "location_ids": [],
+  "page": "stay/tokyo-station-hotel.html",
+  "listed_on_stay": true,
+  "booking": {
+    "booking_url": null,
+    "agoda_url": null,
+    "trip_url": null,
+    "hotels_url": null
+  },
+  "own_photos": [
+    {
+      "file": "assets/stay/tokyo-station-hero.webp",
+      "alt": "The Tokyo Station Hotel — inside the 1914 red-brick Marunouchi building",
+      "source_and_licence": "Existing image of our own site; licence to be confirmed in Part 5."
+    }
+  ],
+  "notes": "Access (from page): Tokyo Station — Marunouchi South Exit (directly connected) Listing tagline from stay.html: Anime Character Street · Tokyo's Grand Central Page tags: Luxury · Historic lat/lng not on the page - 2-m4 fills them. anime_ids and location_ids are filled in 2-m3 and 2-m6."
+}

@@ -129,12 +129,18 @@
       "type": "string"
     },
     "lat": {
-      "type": "number",
+      "type": [
+        "number",
+        "null"
+      ],
       "minimum": -90,
       "maximum": 90
     },
     "lng": {
-      "type": "number",
+      "type": [
+        "number",
+        "null"
+      ],
       "minimum": -180,
       "maximum": 180
     },
