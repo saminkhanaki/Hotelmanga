@@ -1,0 +1,167 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Event",
+  "type": "object",
+  "required": [
+    "id",
+    "type",
+    "country",
+    "status",
+    "sources",
+    "verified_by",
+    "verified_on",
+    "updated",
+    "name",
+    "kind",
+    "anime_ids",
+    "city",
+    "prefecture",
+    "recurrence",
+    "typical_month"
+  ],
+  "additionalProperties": false,
+  "properties": {
+    "id": {
+      "type": "string",
+      "pattern": "^[a-z0-9]+(-[a-z0-9]+)*$"
+    },
+    "type": {
+      "const": "event"
+    },
+    "country": {
+      "type": "string",
+      "pattern": "^[A-Z]{2}$"
+    },
+    "status": {
+      "enum": [
+        "draft",
+        "checked",
+        "verified"
+      ]
+    },
+    "sources": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "url",
+          "supports",
+          "accessed"
+        ],
+        "additionalProperties": false,
+        "properties": {
+          "url": {
+            "type": "string",
+            "pattern": "^https?://\\S+$"
+          },
+          "supports": {
+            "type": "string",
+            "minLength": 1
+          },
+          "accessed": {
+            "type": "string",
+            "pattern": "^\\d{4}-\\d{2}-\\d{2}$"
+          }
+        }
+      }
+    },
+    "verified_by": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "verified_on": {
+      "type": [
+        "string",
+        "null"
+      ],
+      "pattern": "^\\d{4}-\\d{2}-\\d{2}$"
+    },
+    "updated": {
+      "type": "string",
+      "pattern": "^\\d{4}-\\d{2}-\\d{2}$"
+    },
+    "notes": {
+      "type": "string"
+    },
+    "name": {
+      "type": "string",
+      "minLength": 1
+    },
+    "kind": {
+      "enum": [
+        "convention",
+        "festival",
+        "exhibition",
+        "collab-cafe",
+        "pilgrimage-stamp-rally"
+      ]
+    },
+    "anime_ids": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "pattern": "^[a-z0-9]+(-[a-z0-9]+)*$"
+      },
+      "uniqueItems": true
+    },
+    "city": {
+      "type": "string"
+    },
+    "prefecture": {
+      "type": "string"
+    },
+    "venue": {
+      "type": "string"
+    },
+    "lat": {
+      "type": "number",
+      "minimum": -90,
+      "maximum": 90
+    },
+    "lng": {
+      "type": "number",
+      "minimum": -180,
+      "maximum": 180
+    },
+    "recurrence": {
+      "enum": [
+        "annual",
+        "one-off"
+      ]
+    },
+    "start": {
+      "type": [
+        "string",
+        "null"
+      ],
+      "pattern": "^\\d{4}-\\d{2}-\\d{2}$"
+    },
+    "end": {
+      "type": [
+        "string",
+        "null"
+      ],
+      "pattern": "^\\d{4}-\\d{2}-\\d{2}$"
+    },
+    "typical_month": {
+      "type": "integer",
+      "minimum": 1,
+      "maximum": 12
+    },
+    "official_url": {
+      "type": [
+        "string",
+        "null"
+      ],
+      "pattern": "^https?://\\S+$"
+    },
+    "confirmed_for_year": {
+      "type": [
+        "integer",
+        "null"
+      ]
+    }
+  }
+}

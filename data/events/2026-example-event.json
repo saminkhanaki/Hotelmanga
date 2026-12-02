@@ -1,0 +1,33 @@
+{
+  "id": "2026-example-event",
+  "type": "event",
+  "country": "JP",
+  "status": "draft",
+  "verified_by": null,
+  "verified_on": null,
+  "updated": "2026-12-02",
+  "sources": [
+    {
+      "url": "https://example.org/event",
+      "supports": "example only",
+      "accessed": "2026-12-02"
+    }
+  ],
+  "name": "Example Convention",
+  "kind": "convention",
+  "anime_ids": [
+    "example-anime"
+  ],
+  "city": "Chiba",
+  "prefecture": "Chiba",
+  "venue": "Example Hall",
+  "lat": 35.648,
+  "lng": 140.034,
+  "recurrence": "annual",
+  "start": null,
+  "end": null,
+  "typical_month": 7,
+  "official_url": null,
+  "confirmed_for_year": null,
+  "notes": "Example record."
+}
