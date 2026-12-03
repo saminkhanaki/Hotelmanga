@@ -8,16 +8,11 @@
       "url": "https://hotelmanga.com/stay/book-and-bed-tokyo.html",
       "supports": "Our own stay page: name, address, price, categories, amenities, nearby places.",
       "accessed": "2026-12-02"
-    },
-    {
-      "url": "https://www.openstreetmap.org/node/6466401219",
-      "supports": "Coordinates: OpenStreetMap object \"Book and Bed Shinjuku\" (© OpenStreetMap contributors, ODbL).",
-      "accessed": "2026-12-02"
     }
   ],
   "verified_by": null,
   "verified_on": null,
-  "updated": "2026-12-03",
+  "updated": "2026-12-02",
   "name_en": "Book and Bed Tokyo Shinjuku",
   "name_jp": "",
   "categories": [
@@ -28,8 +23,8 @@
   "prefecture": "Tokyo",
   "city": "Shinjuku",
   "neighbourhood": "Kabukicho",
-  "lat": 35.695305,
-  "lng": 139.700797,
+  "lat": null,
+  "lng": null,
   "address": "1-27-5 Kabukicho APM Building 8F, Shinjuku-ku, Tokyo 160-0021",
   "price_band": "mid",
   "price_note": "From ¥5,000 per night (Single)",
@@ -53,5 +48,5 @@
       "source_and_licence": "Existing image of our own site; licence to be confirmed in Part 5."
     }
   ],
-  "notes": "Price band set to mid by hand (page price would give budget) - check in 2-m4. Access (from page): Seibu Shinjuku Station — steps away Listing tagline from stay.html: 泊まれる本屋 · The Bookstore You Sleep In Page tags: Shinjuku · Books anime_ids and location_ids are filled in 2-m3 and 2-m6. [coords] Coordinates from OpenStreetMap; Google Maps agrees within 13 m (2-m4 check)."
+  "notes": "Price band set to mid by hand (page price would give budget) - check in 2-m4. Access (from page): Seibu Shinjuku Station — steps away Listing tagline from stay.html: 泊まれる本屋 · The Bookstore You Sleep In Page tags: Shinjuku · Books lat/lng not on the page - 2-m4 fills them. anime_ids and location_ids are filled in 2-m3 and 2-m6."
 }

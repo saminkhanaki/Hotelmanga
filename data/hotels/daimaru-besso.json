@@ -8,16 +8,11 @@
       "url": "https://hotelmanga.com/stay/daimaru-besso.html",
       "supports": "Our own stay page: name, address, price, categories, amenities, nearby places.",
       "accessed": "2026-12-02"
-    },
-    {
-      "url": "https://www.openstreetmap.org/way/1151608789",
-      "supports": "Coordinates: OpenStreetMap object \"二日市温泉 大丸別荘\" (© OpenStreetMap contributors, ODbL).",
-      "accessed": "2026-12-02"
     }
   ],
   "verified_by": null,
   "verified_on": null,
-  "updated": "2026-12-03",
+  "updated": "2026-12-02",
   "name_en": "Futsukaichi Onsen Daimaru Besso",
   "name_jp": "二日市温泉 大丸別荘",
   "categories": [
@@ -29,8 +24,8 @@
   "prefecture": "Fukuoka",
   "city": "Chikushino",
   "neighbourhood": "Futsukaichi Onsen",
-  "lat": 33.489822,
-  "lng": 130.514067,
+  "lat": null,
+  "lng": null,
   "address": "1-20-1 Yumachi, Chikushino-shi, Fukuoka-ken 818-0058",
   "price_band": "premium",
   "price_note": "Approx. ¥30,000+ per person per night (meals included); rates vary by wing, season, and plan",
@@ -57,5 +52,5 @@
       "source_and_licence": "Existing image of our own site; licence to be confirmed in Part 5."
     }
   ],
-  "notes": "Old Booking.com affiliate link (cancelled aid): https://tidd.ly/42uRGhm Nearby (from page): Dazaifu Tenmangu (~10 min by car); Buzoji Temple (~500m); Mount Tenpai (~3km); Kyushu National Museum (~10 min by car); Kanzeonji Temple (~4km); Fukuoka Airport (~8km, 25 min) Access (from page): Futsukaichi Station (JR Kagoshima Line) — 15 min walk or 5 min taxi; Chikushino IC (Kyushu Expressway) — approx. 5 min by car Page tags: Futsukaichi Onsen, Chikushino Official site on page: daimarubesso.com/en/ anime_ids and location_ids are filled in 2-m3 and 2-m6. [coords] Coordinates from OpenStreetMap; Google Maps agrees within 53 m (2-m4 check)."
+  "notes": "Old Booking.com affiliate link (cancelled aid): https://tidd.ly/42uRGhm Nearby (from page): Dazaifu Tenmangu (~10 min by car); Buzoji Temple (~500m); Mount Tenpai (~3km); Kyushu National Museum (~10 min by car); Kanzeonji Temple (~4km); Fukuoka Airport (~8km, 25 min) Access (from page): Futsukaichi Station (JR Kagoshima Line) — 15 min walk or 5 min taxi; Chikushino IC (Kyushu Expressway) — approx. 5 min by car Page tags: Futsukaichi Onsen, Chikushino Official site on page: daimarubesso.com/en/ lat/lng not on the page - 2-m4 fills them. anime_ids and location_ids are filled in 2-m3 and 2-m6."
 }
