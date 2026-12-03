@@ -8,21 +8,11 @@
       "url": "https://hotelmanga.com/stay/tokyo-station-hotel.html",
       "supports": "Our own stay page: name, address, price, categories, amenities, nearby places.",
       "accessed": "2026-12-02"
-    },
-    {
-      "url": "https://msearch.gsi.go.jp/address-search/AddressSearch?q=%E6%9D%B1%E4%BA%AC%E9%83%BD%E5%8D%83%E4%BB%A3%E7%94%B0%E5%8C%BA%E4%B8%B8%E3%81%AE%E5%86%851-9-1",
-      "supports": "Coordinates: GSI address search (出典：国土地理院), matched \"東京都千代田区丸の内一丁目９番\" (block (ban)).",
-      "accessed": "2026-12-03"
-    },
-    {
-      "url": "https://www.openstreetmap.org/?mlat=35.681252&mlon=139.767242#map=18/35.681252/139.767242",
-      "supports": "OpenStreetMap map at the stored coordinates (hotel not mapped by name in OSM).",
-      "accessed": "2026-12-03"
     }
   ],
   "verified_by": null,
   "verified_on": null,
-  "updated": "2026-12-03",
+  "updated": "2026-12-02",
   "name_en": "The Tokyo Station Hotel",
   "name_jp": "",
   "categories": [
@@ -32,8 +22,8 @@
   "prefecture": "Tokyo",
   "city": "Tokyo",
   "neighbourhood": "Marunouchi",
-  "lat": 35.681252,
-  "lng": 139.767242,
+  "lat": null,
+  "lng": null,
   "address": "1-9-1 Marunouchi, Chiyoda-ku, Tokyo 100-0005",
   "price_band": "luxury",
   "price_note": "From approximately ¥65,000 per night (varies by season and room type)",
@@ -60,5 +50,5 @@
       "source_and_licence": "Existing image of our own site; licence to be confirmed in Part 5."
     }
   ],
-  "notes": "Access (from page): Tokyo Station — Marunouchi South Exit (directly connected) Listing tagline from stay.html: Anime Character Street · Tokyo's Grand Central Page tags: Luxury · Historic anime_ids and location_ids are filled in 2-m3 and 2-m6. [coords] Coordinates from the GSI address search (block (ban)); 198 m from the Google Maps position - rural/area-level match, accepted by Samin 2026-12-03."
+  "notes": "Access (from page): Tokyo Station — Marunouchi South Exit (directly connected) Listing tagline from stay.html: Anime Character Street · Tokyo's Grand Central Page tags: Luxury · Historic lat/lng not on the page - 2-m4 fills them. anime_ids and location_ids are filled in 2-m3 and 2-m6."
 }

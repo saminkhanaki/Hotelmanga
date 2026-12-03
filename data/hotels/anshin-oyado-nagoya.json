@@ -8,16 +8,11 @@
       "url": "https://hotelmanga.com/stay/anshin-oyado-nagoya.html",
       "supports": "Our own stay page: name, address, price, categories, amenities, nearby places.",
       "accessed": "2026-12-02"
-    },
-    {
-      "url": "https://www.openstreetmap.org/way/1148123786",
-      "supports": "Coordinates: OpenStreetMap object \"Anshin Oyado Premier Nagoya Sakae\" (© OpenStreetMap contributors, ODbL).",
-      "accessed": "2026-12-02"
     }
   ],
   "verified_by": null,
   "verified_on": null,
-  "updated": "2026-12-03",
+  "updated": "2026-12-02",
   "name_en": "Anshin Oyado Nagoya Sakae",
   "name_jp": "安心お宿 名古屋栄店",
   "categories": [
@@ -28,8 +23,8 @@
   "prefecture": "Aichi",
   "city": "Nagoya",
   "neighbourhood": "Sakae",
-  "lat": 35.170003,
-  "lng": 136.903769,
+  "lat": null,
+  "lng": null,
   "address": "3-19-21 Nishiki, Naka Ward, Nagoya, Aichi 460-0003",
   "price_band": "budget",
   "price_note": "Price not stated on the page; band estimated from the hotel type.",
@@ -56,5 +51,5 @@
       "source_and_licence": "Existing image of our own site; licence to be confirmed in Part 5."
     }
   ],
-  "notes": "No price line on the page: price band estimated from the hotel type on the page - check in 2-m4. Access (from page): Sakae Station (Higashiyama/Meijo Lines) — 3-min walk from Exit 8 Listing tagline from stay.html: Demon Slayer · Butterfly Mansion Base Camp Page tags: Demon Slayer anime_ids and location_ids are filled in 2-m3 and 2-m6. [coords] Coordinates from OpenStreetMap; Google Maps agrees within 14 m (2-m4 check)."
+  "notes": "No price line on the page: price band estimated from the hotel type on the page - check in 2-m4. Access (from page): Sakae Station (Higashiyama/Meijo Lines) — 3-min walk from Exit 8 Listing tagline from stay.html: Demon Slayer · Butterfly Mansion Base Camp Page tags: Demon Slayer lat/lng not on the page - 2-m4 fills them. anime_ids and location_ids are filled in 2-m3 and 2-m6."
 }

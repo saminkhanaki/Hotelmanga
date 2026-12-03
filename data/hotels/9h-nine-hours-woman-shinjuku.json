@@ -8,16 +8,11 @@
       "url": "https://hotelmanga.com/stay/9h-nine-hours-woman-shinjuku.html",
       "supports": "Our own stay page: name, address, price, categories, amenities, nearby places.",
       "accessed": "2026-12-02"
-    },
-    {
-      "url": "https://www.openstreetmap.org/way/169840512",
-      "supports": "Coordinates: OpenStreetMap object \"9h nine hours woman\" (© OpenStreetMap contributors, ODbL).",
-      "accessed": "2026-12-02"
     }
   ],
   "verified_by": null,
   "verified_on": null,
-  "updated": "2026-12-03",
+  "updated": "2026-12-02",
   "name_en": "9h Nine Hours Woman Shinjuku",
   "name_jp": "",
   "categories": [
@@ -28,8 +23,8 @@
   "prefecture": "Tokyo",
   "city": "Tokyo",
   "neighbourhood": "Shinjuku",
-  "lat": 35.690293,
-  "lng": 139.708284,
+  "lat": null,
+  "lng": null,
   "address": "2-13-7 Shinjuku, Shinjuku-ku, Tokyo",
   "price_band": "budget",
   "price_note": "From approximately ¥3,000–¥5,000 per night",
@@ -51,5 +46,5 @@
       "source_and_licence": "Existing image of our own site; licence to be confirmed in Part 5."
     }
   ],
-  "notes": "Access (from page): Shinjuku Sanchome — 5 min walk (300m) Listing tagline from stay.html: Women Only · Sleep Science Capsule Gender policy (from page): Women only Page tags: Shinjuku · Women Only anime_ids and location_ids are filled in 2-m3 and 2-m6. [coords] Coordinates from OpenStreetMap; Google Maps agrees within 22 m (2-m4 check)."
+  "notes": "Access (from page): Shinjuku Sanchome — 5 min walk (300m) Listing tagline from stay.html: Women Only · Sleep Science Capsule Gender policy (from page): Women only Page tags: Shinjuku · Women Only lat/lng not on the page - 2-m4 fills them. anime_ids and location_ids are filled in 2-m3 and 2-m6."
 }

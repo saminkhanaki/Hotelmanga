@@ -8,16 +8,11 @@
       "url": "https://hotelmanga.com/stay/quintessa-osaka-shinsaibashi.html",
       "supports": "Our own stay page: name, address, price, categories, amenities, nearby places.",
       "accessed": "2026-12-02"
-    },
-    {
-      "url": "https://www.openstreetmap.org/node/14016675001",
-      "supports": "Coordinates: OpenStreetMap object \"Quintessa\" (© OpenStreetMap contributors, ODbL).",
-      "accessed": "2026-12-02"
     }
   ],
   "verified_by": null,
   "verified_on": null,
-  "updated": "2026-12-03",
+  "updated": "2026-12-02",
   "name_en": "Quintessa Hotel Osaka Shinsaibashi",
   "name_jp": "",
   "categories": [
@@ -28,8 +23,8 @@
   "prefecture": "Osaka",
   "city": "Osaka",
   "neighbourhood": "Shinsaibashi",
-  "lat": 34.67405,
-  "lng": 135.504499,
+  "lat": null,
+  "lng": null,
   "address": "1-8-21 Higashishinsaibashi, Chuo Ward, Osaka City, Osaka 542-0083",
   "price_band": "mid",
   "price_note": "Price not stated on the page; band estimated from the hotel type.",
@@ -53,5 +48,5 @@
       "source_and_licence": "Existing image of our own site; licence to be confirmed in Part 5."
     }
   ],
-  "notes": "No price line on the page: price band estimated from the hotel type on the page - check in 2-m4. Access (from page): Shinsaibashi Station (Midosuji Line) — 5 min walk Listing tagline from stay.html: 8,000 Manga Volumes · Comic & Books Page tags: Osaka · Shinsaibashi anime_ids and location_ids are filled in 2-m3 and 2-m6. [coords] Coordinates from OpenStreetMap; Google Maps agrees within 4 m (2-m4 check)."
+  "notes": "No price line on the page: price band estimated from the hotel type on the page - check in 2-m4. Access (from page): Shinsaibashi Station (Midosuji Line) — 5 min walk Listing tagline from stay.html: 8,000 Manga Volumes · Comic & Books Page tags: Osaka · Shinsaibashi lat/lng not on the page - 2-m4 fills them. anime_ids and location_ids are filled in 2-m3 and 2-m6."
 }
