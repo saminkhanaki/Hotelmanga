@@ -1,0 +1,44 @@
+{
+  "id": "yanagawa",
+  "type": "location",
+  "country": "JP",
+  "status": "verified",
+  "verified_by": "Samin",
+  "verified_on": "2026-12-03",
+  "updated": "2026-12-03",
+  "sources": [
+    {
+      "url": "https://ja.wikipedia.org/wiki/%E6%9F%B3%E5%B7%9D%E5%B8%82",
+      "supports": "Japanese Wikipedia article on the place: name, location and background",
+      "accessed": "2026-12-03"
+    },
+    {
+      "url": "https://www.openstreetmap.org/node/5543105952",
+      "supports": "OpenStreetMap object used for the coordinates and the address - © OpenStreetMap contributors",
+      "accessed": "2026-12-02"
+    }
+  ],
+  "interests": [
+    "traditional-culture",
+    "nature"
+  ],
+  "anime_ids": [],
+  "name_en": "Yanagawa Boat Tour and Canals",
+  "name_jp": "柳川",
+  "place_type": "street",
+  "prefecture": "Fukuoka",
+  "city": "Yanagawa",
+  "lat": 33.1669287,
+  "lng": 130.4163717,
+  "address": "",
+  "scene_note": "A canal town of willow trees and small rowing boats, with a four-hundred-year-old merchant house and a famous water shrine.",
+  "match_confidence": "well-documented",
+  "how_to_get_there": "JR Yanagawa Station, 10 min walk",
+  "best_time": "Late afternoon into the evening, when the lanterns are lit",
+  "visit_minutes": 120,
+  "free_entry": true,
+  "photo_rules": "The canal and streets are free; the boat tour and the gardens are ticketed.",
+  "nearest_hotel_ids": [],
+  "images": [],
+  "notes": "Traditional culture / otaku-area location (no anime link). OSM name: 柳川."
+}

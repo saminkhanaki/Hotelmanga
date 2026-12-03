@@ -1,0 +1,47 @@
+{
+  "id": "attack-on-titan",
+  "type": "anime",
+  "country": "JP",
+  "status": "verified",
+  "verified_by": "Samin",
+  "verified_on": "2026-12-03",
+  "updated": "2026-12-03",
+  "sources": [
+    {
+      "url": "https://shingeki.tv/",
+      "supports": "Official anime site (title, year, studio)",
+      "accessed": "2026-12-02"
+    },
+    {
+      "url": "https://anilist.co/anime/16498",
+      "supports": "AniList record used for the popularity number (1,085,448 members), the score and the studio",
+      "accessed": "2026-12-02"
+    },
+    {
+      "url": "https://animetourism88.com/en/places/attack-on-titan-in-hita-museum/",
+      "supports": "Anime Tourism Association list entry no. 174 for the Attack on Titan in HITA Museum",
+      "accessed": "2026-12-02"
+    }
+  ],
+  "title_en": "Attack on Titan",
+  "title_jp": "進撃の巨人",
+  "year": 2013,
+  "studio": "WIT STUDIO",
+  "kind": "tv",
+  "popularity_tier": 3,
+  "pilgrimage_value": 3,
+  "regions": [
+    "Kyushu",
+    "Chubu"
+  ],
+  "traditional_culture_tie": false,
+  "location_ids": [
+    "attack-on-titan-hita-museum",
+    "fuji-q-aot-ride",
+    "levi-statue-hita-station",
+    "ooyama-dam-statues",
+    "shingeki-no-hita-cafe"
+  ],
+  "article_ids": [],
+  "notes": "Popularity 1,085,448 members on MyAnimeList (AniList mirror, checked 2026-12-02). Scored in 03-Phase2-Build/anime-scoring.md."
+}

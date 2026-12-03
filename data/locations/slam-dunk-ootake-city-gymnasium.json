@@ -1,0 +1,55 @@
+{
+  "id": "slam-dunk-ootake-city-gymnasium",
+  "type": "location",
+  "country": "JP",
+  "status": "verified",
+  "verified_by": "Samin",
+  "verified_on": "2026-12-03",
+  "updated": "2026-12-03",
+  "sources": [
+    {
+      "url": "https://hiroshima-slamdunk.com/",
+      "supports": "The Hiroshima pilgrimage preservation group's site, which lists this arena among the three headline locations",
+      "accessed": "2026-12-02"
+    },
+    {
+      "url": "https://note.com/fast_allium2595/n/n204c6b81df6f",
+      "supports": "Source given by Samin in the 2-m4 review: names the place as a pilgrimage spot for the anime",
+      "accessed": "2026-12-03"
+    },
+    {
+      "url": "https://www.city.otake.hiroshima.jp/soshiki/kyoikuiinkai/shogai/syogaigakusyu_shisetsu/202207.html",
+      "supports": "Source given by Samin in the 2-m4 review: names the place as a pilgrimage spot for the anime",
+      "accessed": "2026-12-03"
+    },
+    {
+      "url": "https://www.openstreetmap.org/relation/2889614",
+      "supports": "OpenStreetMap object used for the coordinates - © OpenStreetMap contributors",
+      "accessed": "2026-12-03"
+    }
+  ],
+  "interests": [
+    "anime-pilgrimage"
+  ],
+  "anime_ids": [
+    "slam-dunk"
+  ],
+  "name_en": "Otake City General Gymnasium",
+  "name_jp": "大竹市総合体育館",
+  "place_type": "landmark",
+  "prefecture": "Hiroshima",
+  "city": "Otake",
+  "lat": 34.2224746,
+  "lng": 132.2193407,
+  "address": "広島県大竹市",
+  "scene_note": "The arena where the manga's Toyotama match is played in the inter-high arc, treated by the local preservation group as one of the three headline Hiroshima locations of the manga.",
+  "match_confidence": "official",
+  "how_to_get_there": "Aki Railway to Shin-Otake Station, then the local bus towards the arena",
+  "best_time": "Weekdays, when the arena is between sessions; match days attract large crowds",
+  "visit_minutes": 45,
+  "free_entry": true,
+  "photo_rules": "The exterior can be viewed at any time; entry to the hall depends on the schedule and photography is often restricted during organised events.",
+  "nearest_hotel_ids": [],
+  "images": [],
+  "notes": ""
+}

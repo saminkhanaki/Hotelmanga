@@ -1,0 +1,60 @@
+{
+  "id": "kaminarimon",
+  "type": "location",
+  "country": "JP",
+  "status": "verified",
+  "verified_by": "Samin",
+  "verified_on": "2026-12-03",
+  "updated": "2026-12-03",
+  "sources": [
+    {
+      "url": "https://t-navi.city.taito.lg.jp/spot/1003",
+      "supports": "Official Taito City tourism site with the history of the gate and the size of the lantern",
+      "accessed": "2026-12-02"
+    },
+    {
+      "url": "https://e-asakusa.jp/photos/76444",
+      "supports": "Asakusa Tourism Federation announcement of the Demon Slayer x Sensoji special project at Kaminarimon",
+      "accessed": "2026-12-02"
+    },
+    {
+      "url": "https://kimetsu.com/anime//news/?id=62413",
+      "supports": "Official Demon Slayer anime site announcing the Demon Slayer x Sensoji project at the Kaminarimon gate",
+      "accessed": "2026-12-02"
+    },
+    {
+      "url": "https://www.anitabi.jp/works/2",
+      "supports": "AniTabi anime pilgrimage map: lists the Asakusa streets around Kaminarimon for the entertainment district episodes",
+      "accessed": "2026-12-02"
+    },
+    {
+      "url": "https://www.openstreetmap.org/way/173154849",
+      "supports": "OpenStreetMap object used for the coordinates - © OpenStreetMap contributors",
+      "accessed": "2026-12-02"
+    }
+  ],
+  "interests": [
+    "anime-pilgrimage"
+  ],
+  "anime_ids": [
+    "demon-slayer"
+  ],
+  "name_en": "Kaminarimon Gate (Sensoji)",
+  "name_jp": "雷門",
+  "place_type": "landmark",
+  "prefecture": "Tokyo",
+  "city": "Taito",
+  "lat": 35.7111333,
+  "lng": 139.7963683,
+  "address": "東京都台東区浅草一丁目2-3",
+  "scene_note": "The gate with the huge red lantern that opens the road to Sensoji, and the street the series shows in its entertainment district episodes. The official Demon Slayer x Sensoji project put character costumes at this exact gate.",
+  "match_confidence": "official",
+  "how_to_get_there": "Toei Asakusa Station, 5 min on foot",
+  "best_time": "Early morning before the shops open; the lantern is lit until about 23:00",
+  "visit_minutes": 25,
+  "free_entry": true,
+  "photo_rules": "Very busy - do not stand in the middle of the road, keep the shop entrances clear and never block the traffic lights.",
+  "nearest_hotel_ids": [],
+  "images": [],
+  "notes": "scene reference: opening sequence and entertainment district episodes (AniTabi anime pilgrimage map, Anime Pilgrimage spot list)"
+}

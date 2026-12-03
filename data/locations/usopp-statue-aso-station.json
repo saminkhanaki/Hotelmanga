@@ -1,0 +1,50 @@
+{
+  "id": "usopp-statue-aso-station",
+  "type": "location",
+  "country": "JP",
+  "status": "verified",
+  "verified_by": "Samin",
+  "verified_on": "2026-12-03",
+  "updated": "2026-12-03",
+  "sources": [
+    {
+      "url": "https://op-kumamoto.com",
+      "supports": "Official project site listing the Usopp statue at Aso Station, installed 8 December 2019",
+      "accessed": "2026-12-02"
+    },
+    {
+      "url": "https://kumamoto-guide.jp/spots/detail/368",
+      "supports": "Kumamoto City official tourism page listing Aso City among the statue towns",
+      "accessed": "2026-12-02"
+    },
+    {
+      "url": "https://www.openstreetmap.org/node/9567288039",
+      "supports": "OpenStreetMap object used for the coordinates - © OpenStreetMap contributors",
+      "accessed": "2026-12-03"
+    }
+  ],
+  "interests": [
+    "anime-pilgrimage"
+  ],
+  "anime_ids": [
+    "one-piece"
+  ],
+  "name_en": "Usopp Statue at Aso Station",
+  "name_jp": "ウソップ像（阿蘇駅前）",
+  "place_type": "landmark",
+  "prefecture": "Kumamoto",
+  "city": "Aso",
+  "lat": 32.9370045,
+  "lng": 131.0803791,
+  "address": "阿蘇市黒川1444-2",
+  "scene_note": "The sharpshooter stands on the plaza in front of Aso Station with the caldera grasslands behind him - the landscape his character is meant to protect.",
+  "match_confidence": "official",
+  "how_to_get_there": "JR Hohi Main Line Aso Station, the statue is right outside",
+  "best_time": "Morning, when the platform is quiet",
+  "visit_minutes": 15,
+  "free_entry": true,
+  "photo_rules": "Keep the entrance and taxi rank clear; no tripods on the busy pavement.",
+  "nearest_hotel_ids": [],
+  "images": [],
+  "notes": "Point fixed in 2-m4 round 2: point was a traffic light; now the statue."
+}

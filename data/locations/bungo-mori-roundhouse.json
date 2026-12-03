@@ -1,0 +1,70 @@
+{
+  "id": "bungo-mori-roundhouse",
+  "type": "location",
+  "country": "JP",
+  "status": "verified",
+  "verified_by": "Samin",
+  "verified_on": "2026-12-03",
+  "updated": "2026-12-03",
+  "sources": [
+    {
+      "url": "https://www.town.kusu.oita.jp/",
+      "supports": "Official Kusu Town site - the town runs the roundhouse park and the Bungo Mori steam locomotive museum",
+      "accessed": "2026-12-02"
+    },
+    {
+      "url": "https://ja.wikipedia.org/wiki/%E8%B1%8A%E5%BE%8C%E6%A3%AE%E6%A9%9F%E9%96%A2%E5%BA%AB",
+      "supports": "Japanese Wikipedia entry with the address, the modern-heritage registration and the museum details",
+      "accessed": "2026-12-02"
+    },
+    {
+      "url": "https://www.animepilgrimage.com/maps/anime/owwojmBeyqQxduqOgajN/suzume",
+      "supports": "Anime Pilgrimage spot list, cross-checked: lists Bungo Mori Roundhouse in Kusu among the Suzume locations",
+      "accessed": "2026-12-02"
+    },
+    {
+      "url": "https://ja.wikipedia.org/wiki/%E3%81%99%E3%81%9A%E3%82%81%E3%81%AE%E6%88%B8%E7%B7%A0%E3%81%BE%E3%82%8A",
+      "supports": "Reference entry for the model's location list",
+      "accessed": "2026-12-03"
+    },
+    {
+      "url": "https://www.asahi.com/articles/ASR8H0D60R88TPJB00J.html",
+      "supports": "Source given by Samin in the 2-m4 review: names the place as a pilgrimage spot for the anime",
+      "accessed": "2026-12-03"
+    },
+    {
+      "url": "https://animenture.com/ja/anime/20/1614",
+      "supports": "Source given by Samin in the 2-m4 review: names the place as a pilgrimage spot for the anime",
+      "accessed": "2026-12-03"
+    },
+    {
+      "url": "https://www.openstreetmap.org/way/727010414",
+      "supports": "OpenStreetMap object used for the coordinates - © OpenStreetMap contributors",
+      "accessed": "2026-12-02"
+    }
+  ],
+  "interests": [
+    "anime-pilgrimage"
+  ],
+  "anime_ids": [
+    "suzume"
+  ],
+  "name_en": "Bungo Mori Roundhouse (former Bungo Mori engine shed)",
+  "name_jp": "旧豊後森機関庫",
+  "place_type": "landmark",
+  "prefecture": "Oita",
+  "city": "Kusu",
+  "lat": 33.2815069,
+  "lng": 131.1575859,
+  "address": "大分県玖珠郡玖珠町大字森ノ原",
+  "scene_note": "The fan-shaped engine shed whose concrete walls and broken roof are the building Suzume and Souta find in the film. The real shed is larger than the drawing, and the little park around it keeps the open-air museum feel.",
+  "match_confidence": "official",
+  "how_to_get_there": "JR Hita Line to Bungo-Mori Station, then 2 min on foot",
+  "best_time": "Weekday daytime; a small steam train runs on some days",
+  "visit_minutes": 45,
+  "free_entry": true,
+  "photo_rules": "Photography is fine outside. Do not climb the museum structures and keep clear of the track while the little train runs.",
+  "nearest_hotel_ids": [],
+  "images": [],
+  "notes": "scene reference: film - Suzume (Anime Pilgrimage spot list) Merged with duplicate record \"suzume-bungo-mori-roundhouse\" (same place) in 2-m4."
+}

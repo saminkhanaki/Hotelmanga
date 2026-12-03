@@ -1,0 +1,50 @@
+{
+  "id": "ikaho-onsen-steps",
+  "type": "location",
+  "country": "JP",
+  "status": "verified",
+  "verified_by": "Samin",
+  "verified_on": "2026-12-03",
+  "updated": "2026-12-03",
+  "sources": [
+    {
+      "url": "https://www.anitabi.jp/works/15",
+      "supports": "AniTabi anime pilgrimage map: lists the stepped hot spring street as one of the models for the road to the bathhouse",
+      "accessed": "2026-12-02"
+    },
+    {
+      "url": "https://ja.wikipedia.org/wiki/%E4%BC%8A%E9%A6%99%E4%BF%9D%E6%B8%A9%E6%B3%89",
+      "supports": "Japanese Wikipedia entry with the street and the town",
+      "accessed": "2026-12-02"
+    },
+    {
+      "url": "https://www.openstreetmap.org/node/9224019810",
+      "supports": "OpenStreetMap object used for the coordinates - © OpenStreetMap contributors",
+      "accessed": "2026-12-02"
+    }
+  ],
+  "interests": [
+    "anime-pilgrimage"
+  ],
+  "anime_ids": [
+    "spirited-away"
+  ],
+  "name_en": "Ikaho Onsen Stone Stair Street",
+  "name_jp": "伊香保温泉 石段街",
+  "place_type": "street",
+  "prefecture": "Gunma",
+  "city": "Shibukawa",
+  "lat": 36.4971021,
+  "lng": 138.9189433,
+  "address": "群馬県渋川市伊香保町伊香保",
+  "scene_note": "The stone stair street of the hot spring town, with the inns and shops on both sides, the kind of road that leads up to the bathhouse in the film.",
+  "match_confidence": "well-documented",
+  "how_to_get_there": "JR Shibukawa Station, then a bus to Ikaho Onsen",
+  "best_time": "Late afternoon, when the lamps come on; autumn is the busiest season",
+  "visit_minutes": 60,
+  "free_entry": true,
+  "photo_rules": "The street is narrow - walk on the side and do not block the shops.",
+  "nearest_hotel_ids": [],
+  "images": [],
+  "notes": "scene reference: the road to the bathhouse (AniTabi anime pilgrimage map)"
+}

@@ -1,0 +1,44 @@
+{
+  "id": "gujo-hachiman",
+  "type": "location",
+  "country": "JP",
+  "status": "verified",
+  "verified_by": "Samin",
+  "verified_on": "2026-12-03",
+  "updated": "2026-12-03",
+  "sources": [
+    {
+      "url": "https://ja.wikipedia.org/wiki/%E5%85%AB%E5%B9%A1%E7%94%BA_(%E5%B2%90%E9%98%9C%E7%9C%8C)",
+      "supports": "Japanese Wikipedia article on the place: name, location and background",
+      "accessed": "2026-12-03"
+    },
+    {
+      "url": "https://www.openstreetmap.org/node/4829451724",
+      "supports": "OpenStreetMap object used for the coordinates and the address - © OpenStreetMap contributors",
+      "accessed": "2026-12-02"
+    }
+  ],
+  "interests": [
+    "traditional-culture",
+    "food"
+  ],
+  "anime_ids": [],
+  "name_en": "Gujo Hachiman",
+  "name_jp": "郡上八幡",
+  "place_type": "street",
+  "prefecture": "Gifu",
+  "city": "Gujo",
+  "lat": 35.749491,
+  "lng": 136.9587515,
+  "address": "",
+  "scene_note": "A mountain town of water channels, wooden houses and the famous gujo-mochi dance, held through the night in summer.",
+  "match_confidence": "well-documented",
+  "how_to_get_there": "JR Gujo-Hachiman Station, 10 min walk",
+  "best_time": "August for the all-night mochibun dance festival",
+  "visit_minutes": 150,
+  "free_entry": true,
+  "photo_rules": "Free to walk the old town; ask before photographing inside the food shops.",
+  "nearest_hotel_ids": [],
+  "images": [],
+  "notes": "Traditional culture / otaku-area location (no anime link). OSM name: 郡上八幡樂藝館 Gujo Hachiman Rakugeikan Museum."
+}

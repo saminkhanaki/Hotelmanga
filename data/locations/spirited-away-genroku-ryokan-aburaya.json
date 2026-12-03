@@ -1,0 +1,55 @@
+{
+  "id": "spirited-away-genroku-ryokan-aburaya",
+  "type": "location",
+  "country": "JP",
+  "status": "verified",
+  "verified_by": "Samin",
+  "verified_on": "2026-12-03",
+  "updated": "2026-12-03",
+  "sources": [
+    {
+      "url": "https://www.okayama-kanko.jp/okatabi/1331/page",
+      "supports": "Okayama official tourism feature asking whether this 330-year-old lodging is the film's model",
+      "accessed": "2026-12-02"
+    },
+    {
+      "url": "https://www.okayama-kanko.jp/spot/detail_12079.html",
+      "supports": "Okayama official tourism spot page with the property's map position",
+      "accessed": "2026-12-02"
+    },
+    {
+      "url": "https://msearch.gsi.go.jp/address-search/AddressSearch?q=%E5%B2%A1%E5%B1%B1%E7%9C%8C%E7%9C%9F%E5%BA%AD%E5%B8%82%E6%B9%AF%E5%8E%9F%E6%B8%A9%E6%B3%8927",
+      "supports": "GSI address search (出典：国土地理院) used for the coordinates",
+      "accessed": "2026-12-03"
+    },
+    {
+      "url": "https://www.openstreetmap.org/?mlat=35.203938&mlon=133.733826#map=17/35.203938/133.733826",
+      "supports": "OpenStreetMap object used for the coordinates - © OpenStreetMap contributors",
+      "accessed": "2026-12-03"
+    }
+  ],
+  "interests": [
+    "anime-pilgrimage"
+  ],
+  "anime_ids": [
+    "spirited-away"
+  ],
+  "name_en": "Genroku Ryokan Aburaya (Yunohara Onsen)",
+  "name_jp": "元禄旅籠 油屋",
+  "place_type": "onsen",
+  "prefecture": "Okayama",
+  "city": "Maniwa",
+  "lat": 35.203938,
+  "lng": 133.733826,
+  "address": "岡山県真庭市湯原温泉27",
+  "scene_note": "The two timber buildings here - the day-bathing hall and the inn - are the real-life referent for the sake shop and bathhouse facades seen in the film, and the prefecture's tourism site runs a feature asking exactly that question.",
+  "match_confidence": "official",
+  "how_to_get_there": "Chugoku Expressway to Yunohara IC then about five minutes by car, or the bus for Hachimantai from JR Katsuyama Station",
+  "best_time": "Weekday mornings, when the day-bathing hall is quiet; the hall is closed on Thursdays",
+  "visit_minutes": 120,
+  "free_entry": false,
+  "photo_rules": "The day-bathing hall and the lobby may be photographed; not the private or reservable baths or the guest rooms.",
+  "nearest_hotel_ids": [],
+  "images": [],
+  "notes": "Point fixed in 2-m4 round 3: OSM name check: the point was the Yubara Onsen area node; GSI finds the inn's address at house-number level (300 m away)."
+}

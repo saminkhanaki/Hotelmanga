@@ -1,0 +1,50 @@
+{
+  "id": "shoji-lake-campground",
+  "type": "location",
+  "country": "JP",
+  "status": "verified",
+  "verified_by": "Samin",
+  "verified_on": "2026-12-03",
+  "updated": "2026-12-03",
+  "sources": [
+    {
+      "url": "https://www.yamanashi-kankou.jp/special/sp_yurucamp_map/",
+      "supports": "Official Yamanashi tourism model-location map listing the campground with its address",
+      "accessed": "2026-12-02"
+    },
+    {
+      "url": "https://www.yamanashi-kankou.jp/kankou/topics/yurucamp_mission25.html",
+      "supports": "Yamanashi official announcement of the series town mission and stamp campaign",
+      "accessed": "2026-12-02"
+    },
+    {
+      "url": "https://www.openstreetmap.org/relation/2313177",
+      "supports": "OpenStreetMap object used for the coordinates - © OpenStreetMap contributors",
+      "accessed": "2026-12-02"
+    }
+  ],
+  "interests": [
+    "anime-pilgrimage"
+  ],
+  "anime_ids": [
+    "laid-back-camp"
+  ],
+  "name_en": "Shoji Lake Lakeside Campground",
+  "name_jp": "精進湖 湖畔のキャンプ場",
+  "place_type": "nature",
+  "prefecture": "Yamanashi",
+  "city": "Fujikawaguchiko",
+  "lat": 35.4887422,
+  "lng": 138.6066302,
+  "address": "山梨県南巨摩郡富士河口湖町精進255",
+  "scene_note": "The lakeside campground on the shore of Lake Shoji, listed by the prefecture as a model site - the kind of waterside pitch the series is set against.",
+  "match_confidence": "official",
+  "how_to_get_there": "Fujikawaguchiko Station, then about 15 min by taxi to the lakeside",
+  "best_time": "Summer for the campsite, autumn for the reflections of Fuji",
+  "visit_minutes": 120,
+  "free_entry": false,
+  "photo_rules": "Paid facility; photograph from the public path and the viewing area and follow the campground rules.",
+  "nearest_hotel_ids": [],
+  "images": [],
+  "notes": ""
+}

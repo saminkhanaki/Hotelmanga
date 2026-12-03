@@ -1,0 +1,44 @@
+{
+  "id": "nijo-castle",
+  "type": "location",
+  "country": "JP",
+  "status": "verified",
+  "verified_by": "Samin",
+  "verified_on": "2026-12-03",
+  "updated": "2026-12-03",
+  "sources": [
+    {
+      "url": "https://www.openstreetmap.org/way/57111281",
+      "supports": "OpenStreetMap object used for the coordinates and the address - © OpenStreetMap contributors",
+      "accessed": "2026-12-02"
+    },
+    {
+      "url": "https://nijo-jocastle.city.kyoto.lg.jp/",
+      "supports": "Official page of the place itself",
+      "accessed": "2026-12-02"
+    }
+  ],
+  "interests": [
+    "other",
+    "traditional-culture"
+  ],
+  "anime_ids": [],
+  "name_en": "Nijo Castle",
+  "name_jp": "二条城",
+  "place_type": "other",
+  "prefecture": "Kyoto",
+  "city": "Kyoto",
+  "lat": 35.0139647,
+  "lng": 135.7485092,
+  "address": "",
+  "scene_note": "A 1601 palace of the Tokugawa shoguns, with painted screens, 'nightingale' floors and a long defensive corridor.",
+  "match_confidence": "well-documented",
+  "how_to_get_there": "Subway Tozai Line, Nijojo-mae Station, 3 min walk",
+  "best_time": "Morning, right after opening",
+  "visit_minutes": 90,
+  "free_entry": false,
+  "photo_rules": "Paid entry; indoor photography without flash is allowed in the palace rooms.",
+  "nearest_hotel_ids": [],
+  "images": [],
+  "notes": "Traditional culture / otaku-area location (no anime link). OSM name: 二条城."
+}

@@ -1,0 +1,44 @@
+{
+  "id": "dotonbori",
+  "type": "location",
+  "country": "JP",
+  "status": "verified",
+  "verified_by": "Samin",
+  "verified_on": "2026-12-03",
+  "updated": "2026-12-03",
+  "sources": [
+    {
+      "url": "https://ja.wikipedia.org/wiki/%E9%81%93%E9%A0%93%E5%A0%80",
+      "supports": "Japanese Wikipedia article on the place: name, location and background",
+      "accessed": "2026-12-03"
+    },
+    {
+      "url": "https://www.openstreetmap.org/way/174727837",
+      "supports": "OpenStreetMap object used for the coordinates - © OpenStreetMap contributors",
+      "accessed": "2026-12-03"
+    }
+  ],
+  "interests": [
+    "food",
+    "nightlife"
+  ],
+  "anime_ids": [],
+  "name_en": "Dotonbori",
+  "name_jp": "道頓堀",
+  "place_type": "street",
+  "prefecture": "Osaka",
+  "city": "Osaka",
+  "lat": 34.6687239,
+  "lng": 135.503184,
+  "address": "",
+  "scene_note": "Osaka's best-known entertainment street: giant shop signs, canal-side restaurants and takoyaki stands.",
+  "match_confidence": "well-documented",
+  "how_to_get_there": "Subway Midosuji Line to Nihonbashi or Sennichimae Station",
+  "best_time": "Evening, when the signs are lit",
+  "visit_minutes": 90,
+  "free_entry": true,
+  "photo_rules": "Street photography is fine; the crowds are heavy, so watch your belongings.",
+  "nearest_hotel_ids": [],
+  "images": [],
+  "notes": "Traditional culture / otaku-area location (no anime link). OSM name: 道頓堀. Point fixed in 2-m4 round 2: point was a bus stop; now the Dotonbori street."
+}

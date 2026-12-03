@@ -1,0 +1,50 @@
+{
+  "id": "shimoguri-no-sato",
+  "type": "location",
+  "country": "JP",
+  "status": "verified",
+  "verified_by": "Samin",
+  "verified_on": "2026-12-03",
+  "updated": "2026-12-03",
+  "sources": [
+    {
+      "url": "https://ja.wikipedia.org/wiki/%E9%81%A0%E5%B1%B1%E9%83%B7",
+      "supports": "Japanese Wikipedia entry with the town and the mountain area",
+      "accessed": "2026-12-03"
+    },
+    {
+      "url": "https://centrip-japan.com/article/1633.html",
+      "supports": "Source given by Samin in the 2-m4 review: names the place as a pilgrimage spot for the anime",
+      "accessed": "2026-12-03"
+    },
+    {
+      "url": "https://www.openstreetmap.org/node/7642408172",
+      "supports": "OpenStreetMap object used for the coordinates - © OpenStreetMap contributors",
+      "accessed": "2026-12-03"
+    }
+  ],
+  "interests": [
+    "anime-pilgrimage"
+  ],
+  "anime_ids": [
+    "spirited-away"
+  ],
+  "name_en": "Shimoguri no Sato (Shimoguri village)",
+  "name_jp": "下栗の里",
+  "place_type": "other",
+  "prefecture": "Nagano",
+  "city": "Iida",
+  "lat": 35.3739729,
+  "lng": 137.9850753,
+  "address": "長野県飯田市下郷",
+  "scene_note": "The mountain village of the Shinshu highlands where the festival of the 281 gods is held, the ritual behind the idea that spirits need to be washed clean.",
+  "match_confidence": "official",
+  "how_to_get_there": "Nagano Station, then a bus towards Iida and a taxi up into the valley",
+  "best_time": "Early December for the festival; summer for the mountain roads",
+  "visit_minutes": 120,
+  "free_entry": true,
+  "photo_rules": "The festival nights are a local ceremony - ask the organisers before photographing, and never enter the shrine grounds uninvited.",
+  "nearest_hotel_ids": [],
+  "images": [],
+  "notes": "scene reference: the ritual of the gods bathing (our own article)"
+}

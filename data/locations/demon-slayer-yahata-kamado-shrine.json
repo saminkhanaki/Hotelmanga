@@ -1,0 +1,60 @@
+{
+  "id": "demon-slayer-yahata-kamado-shrine",
+  "type": "location",
+  "country": "JP",
+  "status": "verified",
+  "verified_by": "Samin",
+  "verified_on": "2026-12-03",
+  "updated": "2026-12-03",
+  "sources": [
+    {
+      "url": "https://anitabi.jp/spots/2734",
+      "supports": "Source given by Samin in the 2-m4 review: names the place as a pilgrimage spot for the anime",
+      "accessed": "2026-12-03"
+    },
+    {
+      "url": "https://oita-katete.pref.oita.jp/web_magazine/hachimannkamado/",
+      "supports": "Source given by Samin in the 2-m4 review: names the place as a pilgrimage spot for the anime",
+      "accessed": "2026-12-03"
+    },
+    {
+      "url": "https://ja.wikipedia.org/wiki/%E5%85%AB%E5%B9%A1%E7%AB%88%E9%96%80%E7%A5%9E%E7%A4%BE",
+      "supports": "Japanese Wikipedia entry with the shrine, its address and the legend of the ninety-nine steps",
+      "accessed": "2026-12-02"
+    },
+    {
+      "url": "https://www.anitabi.jp/works/2",
+      "supports": "AniTabi anime pilgrimage map for the same series, used as a cross-check on the Demon Slayer locations",
+      "accessed": "2026-12-02"
+    },
+    {
+      "url": "https://www.openstreetmap.org/node/13422412857",
+      "supports": "OpenStreetMap object used for the coordinates - © OpenStreetMap contributors",
+      "accessed": "2026-12-02"
+    }
+  ],
+  "interests": [
+    "anime-pilgrimage"
+  ],
+  "anime_ids": [
+    "demon-slayer"
+  ],
+  "name_en": "Yahata Kamado Shrine",
+  "name_jp": "八幡竈門神社",
+  "place_type": "shrine",
+  "prefecture": "Oita",
+  "city": "Beppu",
+  "lat": 33.3324043,
+  "lng": 131.483268,
+  "address": "大分県別府市北浜",
+  "scene_note": "The tight stone-walled approach with the gate tucked between houses matches the shrine on the way into the demon-infested town, and Beppu's hot-spring town is the series' recurring backdrop for the Kamado family estates.",
+  "match_confidence": "official",
+  "how_to_get_there": "From Beppu Station walk about fifteen minutes north through the hot spring town, or take a bus for Kitahama",
+  "best_time": "Early morning, before the steam and the crowds; the lanes are beautiful at night with the bathhouse lanterns",
+  "visit_minutes": 45,
+  "free_entry": true,
+  "photo_rules": "Free to enter the grounds. Respect the no-photo signs at the sanctuary and avoid flash during ceremonies.",
+  "nearest_hotel_ids": [],
+  "images": [],
+  "notes": ""
+}

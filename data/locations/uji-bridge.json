@@ -1,0 +1,65 @@
+{
+  "id": "uji-bridge",
+  "type": "location",
+  "country": "JP",
+  "status": "verified",
+  "verified_by": "Samin",
+  "verified_on": "2026-12-03",
+  "updated": "2026-12-03",
+  "sources": [
+    {
+      "url": "https://www.city.uji.kyoto.jp/site/murasaki/73332.html",
+      "supports": "Official Uji City page of the collaboration with Kyoto Animation: the shopping street of Uji Bridge is part of the project",
+      "accessed": "2026-12-02"
+    },
+    {
+      "url": "https://www.anitabi.jp/works/17",
+      "supports": "AniTabi anime pilgrimage map: lists the bridge used for the key visual and the school walk",
+      "accessed": "2026-12-02"
+    },
+    {
+      "url": "https://ja.wikipedia.org/wiki/%E5%AE%87%E6%B2%BB%E6%A9%8B",
+      "supports": "Japanese Wikipedia entry with the bridge and its history",
+      "accessed": "2026-12-02"
+    },
+    {
+      "url": "https://www.city.uji.kyoto.jp/site/murasaki/70217.html",
+      "supports": "Uji City's official pages for its collaboration with the animation studio",
+      "accessed": "2026-12-02"
+    },
+    {
+      "url": "https://www.keihan.co.jp/euphonium",
+      "supports": "Keihan Group's official page for the series, naming the bridge and the riverside",
+      "accessed": "2026-12-02"
+    },
+    {
+      "url": "https://www.openstreetmap.org/way/174839484",
+      "supports": "OpenStreetMap object used for the coordinates - © OpenStreetMap contributors",
+      "accessed": "2026-12-02"
+    }
+  ],
+  "interests": [
+    "anime-pilgrimage"
+  ],
+  "anime_ids": [
+    "sound-euphonium"
+  ],
+  "name_en": "Uji Bridge",
+  "name_jp": "宇治橋",
+  "place_type": "landmark",
+  "prefecture": "Kyoto",
+  "city": "Uji",
+  "lat": 34.8928016,
+  "lng": 135.805996,
+  "address": "京都府宇治市宇治",
+  "scene_note": "The bridge over the Uji river that the schoolgirls cross on their way to school, and the town that the official city collaboration with the studio uses in its own material.",
+  "match_confidence": "official",
+  "how_to_get_there": "JR Uji Station or Keihan Uji Station, 5 min on foot",
+  "best_time": "Early morning or at dusk, when the river is quiet",
+  "visit_minutes": 25,
+  "free_entry": true,
+  "photo_rules": "Public bridge - keep the middle free for bikes and pedestrians.",
+  "nearest_hotel_ids": [],
+  "images": [],
+  "notes": "scene reference: the walk to school (AniTabi anime pilgrimage map, Uji City collaboration page)"
+}

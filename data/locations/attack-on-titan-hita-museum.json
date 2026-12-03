@@ -1,0 +1,55 @@
+{
+  "id": "attack-on-titan-hita-museum",
+  "type": "location",
+  "country": "JP",
+  "status": "verified",
+  "verified_by": "Samin",
+  "verified_on": "2026-12-03",
+  "updated": "2026-12-03",
+  "sources": [
+    {
+      "url": "https://shingeki-hita.com/spot/017.html",
+      "supports": "Official project site stating the museum is inside the roadside station and giving the bus route from Hita Station",
+      "accessed": "2026-12-02"
+    },
+    {
+      "url": "https://animetourism88.com/en/places/attack-on-titan-in-hita-museum/",
+      "supports": "Anime Tourism Association list entry no. 174 for the museum",
+      "accessed": "2026-12-02"
+    },
+    {
+      "url": "https://edit.pref.oita.jp/news-columns/783",
+      "supports": "Oita Prefecture tourism editorial on the Hita pilgrimage circuit",
+      "accessed": "2026-12-02"
+    },
+    {
+      "url": "https://www.openstreetmap.org/way/1149010879",
+      "supports": "OpenStreetMap object used for the coordinates - © OpenStreetMap contributors",
+      "accessed": "2026-12-02"
+    }
+  ],
+  "interests": [
+    "anime-pilgrimage"
+  ],
+  "anime_ids": [
+    "attack-on-titan"
+  ],
+  "name_en": "Attack on Titan in HITA Museum",
+  "name_jp": "進撃の巨人 in HITA ミュージアム",
+  "place_type": "museum",
+  "prefecture": "Oita",
+  "city": "Hita",
+  "lat": 33.2482479,
+  "lng": 130.9719697,
+  "address": "大分県日田市大山町西大山4106（道の駅 水辺の郷おおやま内）",
+  "scene_note": "The dedicated museum holds an oversized titan figure with original drawings and early works by the author; a second annex in town shows immersive digital comics.",
+  "match_confidence": "official",
+  "how_to_get_there": "Hita bus on the Tsutate line to Mizunokuni-no-Sato-Oyamasan-mae, about 30 min from JR Hita Station",
+  "best_time": "Weekday morning; closed on the third Wednesday and over New Year",
+  "visit_minutes": 60,
+  "free_entry": false,
+  "photo_rules": "Check the rules on each panel; original art is usually fine without flash. The annex is a separate ticket.",
+  "nearest_hotel_ids": [],
+  "images": [],
+  "notes": ""
+}

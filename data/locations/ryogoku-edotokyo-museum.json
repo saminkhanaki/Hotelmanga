@@ -1,0 +1,44 @@
+{
+  "id": "ryogoku-edotokyo-museum",
+  "type": "location",
+  "country": "JP",
+  "status": "verified",
+  "verified_by": "Samin",
+  "verified_on": "2026-12-03",
+  "updated": "2026-12-03",
+  "sources": [
+    {
+      "url": "https://ja.wikipedia.org/wiki/%E6%9D%B1%E4%BA%AC%E9%83%BD%E6%B1%9F%E6%88%B8%E6%9D%B1%E4%BA%AC%E5%8D%9A%E7%89%A9%E9%A4%A8",
+      "supports": "Japanese Wikipedia article on the place: name, location and background",
+      "accessed": "2026-12-03"
+    },
+    {
+      "url": "https://www.openstreetmap.org/way/76187056",
+      "supports": "OpenStreetMap object used for the coordinates - © OpenStreetMap contributors",
+      "accessed": "2026-12-03"
+    }
+  ],
+  "interests": [
+    "museum",
+    "traditional-culture"
+  ],
+  "anime_ids": [],
+  "name_en": "Edo-Tokyo Museum",
+  "name_jp": "江戸東京博物館",
+  "place_type": "museum",
+  "prefecture": "Tokyo",
+  "city": "Sumida",
+  "lat": 35.6964453,
+  "lng": 139.7960776,
+  "address": "",
+  "scene_note": "A museum about the history of Edo and Tokyo, with scale models of the old city and period houses you can walk into.",
+  "match_confidence": "well-documented",
+  "how_to_get_there": "JR Ryogoku Station, 10 min walk",
+  "best_time": "Weekday afternoon; closed on Mondays",
+  "visit_minutes": 120,
+  "free_entry": false,
+  "photo_rules": "Paid entry. Photography is allowed except in some special exhibitions.",
+  "nearest_hotel_ids": [],
+  "images": [],
+  "notes": "Traditional culture / otaku-area location (no anime link). OSM name: 江戸東京博前. Point fixed in 2-m4 round 2: point was a traffic light; now the museum."
+}

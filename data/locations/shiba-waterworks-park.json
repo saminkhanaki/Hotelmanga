@@ -1,0 +1,50 @@
+{
+  "id": "shiba-waterworks-park",
+  "type": "location",
+  "country": "JP",
+  "status": "verified",
+  "verified_by": "Samin",
+  "verified_on": "2026-12-03",
+  "updated": "2026-12-03",
+  "sources": [
+    {
+      "url": "https://www.city.minato.tokyo.jp/citypromotion/manhole.html",
+      "supports": "Minato City's official page giving the address for the guardians manhole",
+      "accessed": "2026-12-02"
+    },
+    {
+      "url": "https://sailormoon-official.com/information/post_1297.php",
+      "supports": "Official Sailor Moon project page listing the same spot",
+      "accessed": "2026-12-02"
+    },
+    {
+      "url": "https://www.openstreetmap.org/way/1334526494",
+      "supports": "OpenStreetMap object used for the coordinates - © OpenStreetMap contributors",
+      "accessed": "2026-12-02"
+    }
+  ],
+  "interests": [
+    "anime-pilgrimage"
+  ],
+  "anime_ids": [
+    "sailor-moon"
+  ],
+  "name_en": "Shiba Waterworks Park (Tokyo Tower)",
+  "name_jp": "芝給水所前",
+  "place_type": "landmark",
+  "prefecture": "Tokyo",
+  "city": "Minato",
+  "lat": 35.6606245,
+  "lng": 139.7453988,
+  "address": "東京都港区芝公園3丁目6番7号先",
+  "scene_note": "A patch of green right below Tokyo Tower with a manhole of the guardians in front of the waterworks building - the tower is even a character in the story, so it is easy to pair with the real view.",
+  "match_confidence": "official",
+  "how_to_get_there": "Toei Asakusa line Shimbashi or JR Hamamatsucho, about 10 min on foot",
+  "best_time": "Late afternoon, with the tower lit up behind the manhole",
+  "visit_minutes": 15,
+  "free_entry": true,
+  "photo_rules": "Keep the area clear and do not climb on the structure.",
+  "nearest_hotel_ids": [],
+  "images": [],
+  "notes": ""
+}

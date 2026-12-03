@@ -1,0 +1,44 @@
+{
+  "id": "dogo-onsen",
+  "type": "location",
+  "country": "JP",
+  "status": "verified",
+  "verified_by": "Samin",
+  "verified_on": "2026-12-03",
+  "updated": "2026-12-03",
+  "sources": [
+    {
+      "url": "https://ja.wikipedia.org/wiki/%E9%81%93%E5%BE%8C%E6%B8%A9%E6%B3%89",
+      "supports": "Japanese Wikipedia article on the place: name, location and background",
+      "accessed": "2026-12-03"
+    },
+    {
+      "url": "https://www.openstreetmap.org/node/3631894947",
+      "supports": "OpenStreetMap object used for the coordinates and the address - © OpenStreetMap contributors",
+      "accessed": "2026-12-02"
+    }
+  ],
+  "interests": [
+    "onsen",
+    "traditional-culture"
+  ],
+  "anime_ids": [],
+  "name_en": "Dogo Onsen",
+  "name_jp": "道後温泉",
+  "place_type": "onsen",
+  "prefecture": "Ehime",
+  "city": "Matsuyama",
+  "lat": 33.8504258,
+  "lng": 132.7850817,
+  "address": "",
+  "scene_note": "One of Japan's oldest and most famous public bathhouses, with a wooden building from the Meiji period and a three-storey pagoda next door.",
+  "match_confidence": "well-documented",
+  "how_to_get_there": "JR Matsuyama Station, then a tram to Dogo Onsen Station, 25 min",
+  "best_time": "Late afternoon; the building and the pagoda look best in the evening lights",
+  "visit_minutes": 120,
+  "free_entry": true,
+  "photo_rules": "The bath building is ticketed. Inside, no photography; never photograph other bathers.",
+  "nearest_hotel_ids": [],
+  "images": [],
+  "notes": "Traditional culture / otaku-area location (no anime link). OSM name: 道後温泉."
+}

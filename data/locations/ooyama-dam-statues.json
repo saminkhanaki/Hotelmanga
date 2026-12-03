@@ -1,0 +1,50 @@
+{
+  "id": "ooyama-dam-statues",
+  "type": "location",
+  "country": "JP",
+  "status": "verified",
+  "verified_by": "Samin",
+  "verified_on": "2026-12-03",
+  "updated": "2026-12-03",
+  "sources": [
+    {
+      "url": "https://www.city.hita.oita.jp/site/hitanioideyo/1280.html",
+      "supports": "Hita City's official page stating the statues were unveiled on 8 Nov 2020 and that the dam wall evokes the wall in the series",
+      "accessed": "2026-12-02"
+    },
+    {
+      "url": "https://shingeki-hita.com/spot/001.html",
+      "supports": "Official project site describing the dam as the first statue project",
+      "accessed": "2026-12-02"
+    },
+    {
+      "url": "https://www.openstreetmap.org/way/216758780",
+      "supports": "OpenStreetMap object used for the coordinates - © OpenStreetMap contributors",
+      "accessed": "2026-12-02"
+    }
+  ],
+  "interests": [
+    "anime-pilgrimage"
+  ],
+  "anime_ids": [
+    "attack-on-titan"
+  ],
+  "name_en": "Ooyama Dam Statues",
+  "name_jp": "大山ダム エレン・ミカサ・アルミンの少年期の銅像",
+  "place_type": "landmark",
+  "prefecture": "Oita",
+  "city": "Hita",
+  "lat": 33.2430082,
+  "lng": 130.9566374,
+  "address": "大分県日田市大山町西大山2991",
+  "scene_note": "Three life-size bronzes of the children at the foot of a 94-metre concrete wall, looking up at it. The scale of the dam does the storytelling, and an augmented-reality giant appears on the wall.",
+  "match_confidence": "official",
+  "how_to_get_there": "About 20 min by car from JR Hita Station or from the Hita IC; taxi and shuttle options listed by the project",
+  "best_time": "Late afternoon for the light on the wall",
+  "visit_minutes": 40,
+  "free_entry": true,
+  "photo_rules": "Keep to the paved zone and check the framing, because a giant-scale figure appears on the wall.",
+  "nearest_hotel_ids": [],
+  "images": [],
+  "notes": ""
+}

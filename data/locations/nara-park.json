@@ -1,0 +1,52 @@
+{
+  "id": "nara-park",
+  "type": "location",
+  "country": "JP",
+  "status": "verified",
+  "verified_by": "Samin",
+  "verified_on": "2026-12-03",
+  "updated": "2026-12-03",
+  "sources": [
+    {
+      "url": "https://www.anitabi.jp/works/28",
+      "supports": "AniTabi anime pilgrimage map: lists Nara Park as the model for the Hidden Leaf Village of the series",
+      "accessed": "2026-12-02"
+    },
+    {
+      "url": "https://ja.wikipedia.org/wiki/%E5%A5%88%E8%89%AF%E5%85%AC%E5%9C%92",
+      "supports": "Japanese Wikipedia entry with the park and the landmarks around it",
+      "accessed": "2026-12-03"
+    },
+    {
+      "url": "https://www.openstreetmap.org/way/456314269",
+      "supports": "OpenStreetMap object used for the coordinates - © OpenStreetMap contributors",
+      "accessed": "2026-12-02"
+    }
+  ],
+  "interests": [
+    "traditional-culture",
+    "nature",
+    "anime-pilgrimage"
+  ],
+  "anime_ids": [
+    "naruto"
+  ],
+  "name_en": "Nara Park",
+  "name_jp": "奈良公園",
+  "place_type": "nature",
+  "prefecture": "Nara",
+  "city": "Nara",
+  "lat": 34.6829008,
+  "lng": 135.8545975,
+  "address": "奈良県奈良市登大路町",
+  "scene_note": "The park with the free-roaming deer and the old temples, the real place that the Hidden Leaf Village of the series is modelled on.",
+  "match_confidence": "well-documented",
+  "how_to_get_there": "JR Nara Station, 10 min on foot",
+  "best_time": "Early morning or late afternoon; the park is calmest on weekdays",
+  "visit_minutes": 120,
+  "free_entry": true,
+  "photo_rules": "Public park - do not feed the deer and keep to the marked paths.",
+  "nearest_hotel_ids": [],
+  "images": [],
+  "notes": "moved from the non-anime list in 2-m3b because Nara Park is the model of the Hidden Leaf Village"
+}

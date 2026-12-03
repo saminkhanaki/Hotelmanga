@@ -1,0 +1,50 @@
+{
+  "id": "shiokawa-dam-lookout",
+  "type": "location",
+  "country": "JP",
+  "status": "verified",
+  "verified_by": "Samin",
+  "verified_on": "2026-12-03",
+  "updated": "2026-12-03",
+  "sources": [
+    {
+      "url": "https://www.yamanashi-kankou.jp/special/sp_yurucamp_map/",
+      "supports": "Official Yamanashi tourism model-location map listing the lookout with its address",
+      "accessed": "2026-12-02"
+    },
+    {
+      "url": "https://www.minobu-newtourism.com/",
+      "supports": "Official Minobu tourism council site confirming the wider model-location promotion",
+      "accessed": "2026-12-02"
+    },
+    {
+      "url": "https://www.openstreetmap.org/way/763011375",
+      "supports": "OpenStreetMap object used for the coordinates - © OpenStreetMap contributors",
+      "accessed": "2026-12-02"
+    }
+  ],
+  "interests": [
+    "anime-pilgrimage"
+  ],
+  "anime_ids": [
+    "laid-back-camp"
+  ],
+  "name_en": "Shiokawa Dam Lookout",
+  "name_jp": "塩川ダム展望所",
+  "place_type": "nature",
+  "prefecture": "Yamanashi",
+  "city": "Hokuto",
+  "lat": 35.8585304,
+  "lng": 138.4975833,
+  "address": "山梨県北都留郡小菅村",
+  "scene_note": "The dam lookout with its view over the lake and the surrounding hills, listed by the prefecture as a model site in the northern part of the prefecture.",
+  "match_confidence": "official",
+  "how_to_get_there": "Car is the practical option; nearest station Kofu with a bus or taxi on to the plateau",
+  "best_time": "Early morning for a still lake and clear views of Fuji",
+  "visit_minutes": 60,
+  "free_entry": true,
+  "photo_rules": "Public viewing area; follow the local parking rules and do not walk on the embankment.",
+  "nearest_hotel_ids": [],
+  "images": [],
+  "notes": ""
+}

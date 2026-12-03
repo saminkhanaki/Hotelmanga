@@ -1,0 +1,44 @@
+{
+  "id": "ginkakuji",
+  "type": "location",
+  "country": "JP",
+  "status": "verified",
+  "verified_by": "Samin",
+  "verified_on": "2026-12-03",
+  "updated": "2026-12-03",
+  "sources": [
+    {
+      "url": "https://www.openstreetmap.org/way/105817561",
+      "supports": "OpenStreetMap object used for the coordinates and the address - © OpenStreetMap contributors",
+      "accessed": "2026-12-02"
+    },
+    {
+      "url": "http://www.shokoku-ji.jp/g_about.html",
+      "supports": "Official page of the place itself",
+      "accessed": "2026-12-02"
+    }
+  ],
+  "interests": [
+    "traditional-culture",
+    "nature"
+  ],
+  "anime_ids": [],
+  "name_en": "Ginkaku-ji (Silver Pavilion)",
+  "name_jp": "銀閣寺",
+  "place_type": "temple",
+  "prefecture": "Kyoto",
+  "city": "Kyoto",
+  "lat": 35.0269122,
+  "lng": 135.7984287,
+  "address": "京都市 左京区",
+  "scene_note": "A temple of white walls and a silver hall, with a famous footpath of gravel called the path of the moon.",
+  "match_confidence": "well-documented",
+  "how_to_get_there": "Bus 204/205 from Kyoto Station to Ginkakuji-michi, 10 min walk",
+  "best_time": "Late afternoon, when the raked gravel catches the light",
+  "visit_minutes": 45,
+  "free_entry": false,
+  "photo_rules": "Paid entry; the garden paths and moss areas are protected.",
+  "nearest_hotel_ids": [],
+  "images": [],
+  "notes": "Traditional culture / otaku-area location (no anime link). OSM name: 銀閣寺."
+}

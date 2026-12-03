@@ -8,11 +8,16 @@
       "url": "https://hotelmanga.com/stay/webase-takamatsu.html",
       "supports": "Our own stay page: name, address, price, categories, amenities, nearby places.",
       "accessed": "2026-12-02"
+    },
+    {
+      "url": "https://www.openstreetmap.org/way/380024397",
+      "supports": "Coordinates: OpenStreetMap object \"WeBase Takamatsu\" (© OpenStreetMap contributors, ODbL).",
+      "accessed": "2026-12-02"
     }
   ],
   "verified_by": null,
   "verified_on": null,
-  "updated": "2026-12-02",
+  "updated": "2026-12-03",
   "name_en": "WeBase Takamatsu",
   "name_jp": "",
   "categories": [
@@ -23,8 +28,8 @@
   "prefecture": "Kagawa",
   "city": "Takamatsu",
   "neighbourhood": "",
-  "lat": null,
-  "lng": null,
+  "lat": 34.341793,
+  "lng": 134.050807,
   "address": "1-2-3 Kawaramachi-cho, Takamatsu-shi, Kagawa 760-0028",
   "price_band": "mid",
   "price_note": "Price not stated on the page; band estimated from the hotel type.",
@@ -46,5 +51,5 @@
       "source_and_licence": "Existing image of our own site; licence to be confirmed in Part 5."
     }
   ],
-  "notes": "No price line on the page: price band estimated from the hotel type on the page - check in 2-m4. Access (from page): Kawaramachi Station (Kotohira Line) — 6 min walk Listing tagline from stay.html: Setouchi Art Islands · Naoshima Gateway Page tags: Takamatsu · Art Islands lat/lng not on the page - 2-m4 fills them. anime_ids and location_ids are filled in 2-m3 and 2-m6."
+  "notes": "No price line on the page: price band estimated from the hotel type on the page - check in 2-m4. Access (from page): Kawaramachi Station (Kotohira Line) — 6 min walk Listing tagline from stay.html: Setouchi Art Islands · Naoshima Gateway Page tags: Takamatsu · Art Islands anime_ids and location_ids are filled in 2-m3 and 2-m6. [coords] Coordinates from OpenStreetMap; Google Maps agrees within 1 m (2-m4 check)."
 }

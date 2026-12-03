@@ -1,0 +1,65 @@
+{
+  "id": "numazu-station",
+  "type": "location",
+  "country": "JP",
+  "status": "verified",
+  "verified_by": "Samin",
+  "verified_on": "2026-12-03",
+  "updated": "2026-12-03",
+  "sources": [
+    {
+      "url": "https://numazukanko.jp/course/50030",
+      "supports": "Official Numazu tourism site: the Love Live! Sunshine!! location course starts at JR Numazu Station",
+      "accessed": "2026-12-02"
+    },
+    {
+      "url": "https://animetourism88.com/en/places/love-live-sunshine-2/",
+      "supports": "Anime Spot 88 entry no. 101 (Anime Tourism Association with Numazu City) with the official city guide",
+      "accessed": "2026-12-02"
+    },
+    {
+      "url": "https://www.anitabi.jp/works/19",
+      "supports": "AniTabi anime pilgrimage map: lists the station as the place where the members travel and change trains",
+      "accessed": "2026-12-02"
+    },
+    {
+      "url": "https://group.kadokawa.co.jp/information/promotional_topics/article-16025.html",
+      "supports": "KADOKAWA's official release on the franchise's collaboration with Numazu",
+      "accessed": "2026-12-02"
+    },
+    {
+      "url": "https://fragments-lovelive.com/",
+      "supports": "The franchise's official portal listing the model's locations in the town",
+      "accessed": "2026-12-02"
+    },
+    {
+      "url": "https://www.openstreetmap.org/node/14283810007",
+      "supports": "OpenStreetMap object used for the coordinates - © OpenStreetMap contributors",
+      "accessed": "2026-12-02"
+    }
+  ],
+  "interests": [
+    "anime-pilgrimage"
+  ],
+  "anime_ids": [
+    "love-live-sunshine"
+  ],
+  "name_en": "JR Numazu Station",
+  "name_jp": "JR沼津駅",
+  "place_type": "station",
+  "prefecture": "Shizuoka",
+  "city": "Numazu",
+  "lat": 35.1019758,
+  "lng": 138.8602754,
+  "address": "静岡県沼津市大手町一丁目",
+  "scene_note": "The station the school girls use in the series, and the start of the official sightseeing route through Numazu that the city itself publishes.",
+  "match_confidence": "official",
+  "how_to_get_there": "JR Tokaido Line and Shizuoka-Shimizu Line",
+  "best_time": "Weekday morning",
+  "visit_minutes": 20,
+  "free_entry": true,
+  "photo_rules": "Do not block the gates; the character posters and the local shops around the station are the fan-friendly part.",
+  "nearest_hotel_ids": [],
+  "images": [],
+  "notes": "scene reference: the route through Numazu (AniTabi anime pilgrimage map, Anime Spot 88 no. 101) Merged with duplicate record \"love-live-numazu-station\" (same place) in 2-m4."
+}

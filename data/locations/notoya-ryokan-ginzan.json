@@ -1,0 +1,60 @@
+{
+  "id": "notoya-ryokan-ginzan",
+  "type": "location",
+  "country": "JP",
+  "status": "verified",
+  "verified_by": "Samin",
+  "verified_on": "2026-12-03",
+  "updated": "2026-12-03",
+  "sources": [
+    {
+      "url": "https://www.ginzan-sento.jp/",
+      "supports": "Official Ginzan Onsen tourism site for the town and its inns",
+      "accessed": "2026-12-02"
+    },
+    {
+      "url": "https://thelast-word.blog/2017/05/28/spirited-away-to-ginzan/",
+      "supports": "Source given by Samin in the 2-m4 review: names the place as a pilgrimage spot for the anime",
+      "accessed": "2026-12-03"
+    },
+    {
+      "url": "https://www.japan.travel/en/sg/jbyj-blog/ginzan-onsen/",
+      "supports": "Source given by Samin in the 2-m4 review: names the place as a pilgrimage spot for the anime",
+      "accessed": "2026-12-03"
+    },
+    {
+      "url": "https://allabout-japan.com/en/article/120/",
+      "supports": "Source given by Samin in the 2-m4 review: names the place as a pilgrimage spot for the anime",
+      "accessed": "2026-12-03"
+    },
+    {
+      "url": "https://www.openstreetmap.org/node/3489717993",
+      "supports": "OpenStreetMap object used for the coordinates - © OpenStreetMap contributors",
+      "accessed": "2026-12-02"
+    }
+  ],
+  "interests": [
+    "anime-pilgrimage"
+  ],
+  "anime_ids": [
+    "spirited-away"
+  ],
+  "name_en": "Notoya Ryokan, Ginzan Onsen",
+  "name_jp": "能登屋旅館（銀山温泉）",
+  "place_type": "onsen",
+  "prefecture": "Yamagata",
+  "city": "Obanazawa",
+  "lat": 38.5704194,
+  "lng": 140.5300687,
+  "address": "山形県尾花沢市銀山新花100",
+  "scene_note": "A wooden inn in the hot-spring street of Ginzan, with the dark corridors, paper screens and timber of the era the film drew on for its bathhouse world.",
+  "match_confidence": "official",
+  "how_to_get_there": "JR Yamagata Line to Shinjō-Shinjo, then a bus to Ginzan Onsen",
+  "best_time": "Late afternoon in autumn, when the town is busiest and the wooden street is lit",
+  "visit_minutes": 90,
+  "free_entry": false,
+  "photo_rules": "It is a working ryokan - ask before photographing the interior or the guests.",
+  "nearest_hotel_ids": [],
+  "images": [],
+  "notes": ""
+}

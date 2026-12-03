@@ -1,0 +1,50 @@
+{
+  "id": "keta-wakamiya-shrine",
+  "type": "location",
+  "country": "JP",
+  "status": "verified",
+  "verified_by": "Samin",
+  "verified_on": "2026-12-03",
+  "updated": "2026-12-03",
+  "sources": [
+    {
+      "url": "https://hida-kankou.jp/courses/73",
+      "supports": "Official Hida tourism course naming the shrine steps as the model for the scene where the characters ask residents for information",
+      "accessed": "2026-12-02"
+    },
+    {
+      "url": "https://hida.travel/itineraries/1-day-anime-tour/3",
+      "supports": "Hida City official English guide describing the shrine as one of the best-known places connected with the film",
+      "accessed": "2026-12-02"
+    },
+    {
+      "url": "https://www.openstreetmap.org/node/4641864635",
+      "supports": "OpenStreetMap object used for the coordinates - © OpenStreetMap contributors",
+      "accessed": "2026-12-02"
+    }
+  ],
+  "interests": [
+    "anime-pilgrimage"
+  ],
+  "anime_ids": [
+    "your-name"
+  ],
+  "name_en": "Keta Wakamiya Shrine",
+  "name_jp": "気多若宮神社",
+  "place_type": "shrine",
+  "prefecture": "Gifu",
+  "city": "Hida",
+  "lat": 36.2392502,
+  "lng": 137.1976293,
+  "address": "岐阜県飛騨市古川町上気多1297",
+  "scene_note": "A long straight flight of stone steps climbing to the main hall. In the film this is where the two characters stop people to ask the way, and walking up gives the same upward reveal of the precinct.",
+  "match_confidence": "official",
+  "how_to_get_there": "About 14 min on foot from Hida-Furukawa Station",
+  "best_time": "Morning, before the festival crowds",
+  "visit_minutes": 25,
+  "free_entry": true,
+  "photo_rules": "The steps and torii can be photographed freely; keep quiet in the worship area and never block the steps.",
+  "nearest_hotel_ids": [],
+  "images": [],
+  "notes": ""
+}

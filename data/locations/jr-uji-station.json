@@ -1,0 +1,55 @@
+{
+  "id": "jr-uji-station",
+  "type": "location",
+  "country": "JP",
+  "status": "verified",
+  "verified_by": "Samin",
+  "verified_on": "2026-12-03",
+  "updated": "2026-12-03",
+  "sources": [
+    {
+      "url": "https://www.city.uji.kyoto.jp/site/murasaki/73332.html",
+      "supports": "Official Uji City collaboration page - the station area is part of the town project with Kyoto Animation",
+      "accessed": "2026-12-02"
+    },
+    {
+      "url": "https://www.anitabi.jp/works/17",
+      "supports": "AniTabi anime pilgrimage map: lists the station and the rotary in front of it",
+      "accessed": "2026-12-02"
+    },
+    {
+      "url": "https://ja.wikipedia.org/wiki/%E5%AE%87%E6%B2%BB%E9%A7%85",
+      "supports": "Japanese Wikipedia entry with the JR and Keihan stations of the town",
+      "accessed": "2026-12-02"
+    },
+    {
+      "url": "https://www.openstreetmap.org/N/4780274729",
+      "supports": "OpenStreetMap object used for the coordinates - © OpenStreetMap contributors",
+      "accessed": "2026-12-02"
+    }
+  ],
+  "interests": [
+    "anime-pilgrimage"
+  ],
+  "anime_ids": [
+    "sound-euphonium"
+  ],
+  "name_en": "JR Uji Station",
+  "name_jp": "JR宇治駅",
+  "place_type": "station",
+  "prefecture": "Kyoto",
+  "city": "Uji",
+  "lat": 34.8900612,
+  "lng": 135.8007005,
+  "address": "京都府宇治市宇治宇文字",
+  "scene_note": "The JR station of the town with the rotary in front, one of the two stations the girls use in the series.",
+  "match_confidence": "official",
+  "how_to_get_there": "JR Nara Line from Kyoto",
+  "best_time": "Weekday morning",
+  "visit_minutes": 15,
+  "free_entry": true,
+  "photo_rules": "Do not block the gates or the rotary - it is a busy square.",
+  "nearest_hotel_ids": [],
+  "images": [],
+  "notes": "scene reference: the commuting scenes (AniTabi anime pilgrimage map)"
+}

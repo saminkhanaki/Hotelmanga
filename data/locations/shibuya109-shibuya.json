@@ -1,0 +1,50 @@
+{
+  "id": "shibuya109-shibuya",
+  "type": "location",
+  "country": "JP",
+  "status": "verified",
+  "verified_by": "Samin",
+  "verified_on": "2026-12-03",
+  "updated": "2026-12-03",
+  "sources": [
+    {
+      "url": "https://jujutsukaisen.jp/news/20230904_01.php",
+      "supports": "Official anime site announcing the whole-building collaboration and the pop-up store",
+      "accessed": "2026-12-02"
+    },
+    {
+      "url": "https://www.tokyu.co.jp/company/news/detail/_pop-up_store.html",
+      "supports": "Tokyu official release confirming the Shibuya campaign",
+      "accessed": "2026-12-02"
+    },
+    {
+      "url": "https://www.openstreetmap.org/way/55895868",
+      "supports": "OpenStreetMap object used for the coordinates - © OpenStreetMap contributors",
+      "accessed": "2026-12-02"
+    }
+  ],
+  "interests": [
+    "anime-pilgrimage"
+  ],
+  "anime_ids": [
+    "jujutsu-kaisen"
+  ],
+  "name_en": "SHIBUYA109 Shibuya Store",
+  "name_jp": "SHIBUYA109 渋谷店",
+  "place_type": "shop",
+  "prefecture": "Tokyo",
+  "city": "Shibuya",
+  "lat": 35.6596004,
+  "lng": 139.6986799,
+  "address": "東京都渋谷区宇田川町21-6",
+  "scene_note": "The department store that anchored the official Shibuya city campaign, dressed in the anime's art with pop-up stalls on the upper floors.",
+  "match_confidence": "official",
+  "how_to_get_there": "JR Shibuya Station, Hachiko exit, about 1 min on foot",
+  "best_time": "Afternoon; events are announced a few weeks ahead and run a couple of weeks",
+  "visit_minutes": 45,
+  "free_entry": true,
+  "photo_rules": "Photograph the decoration rather than other shoppers; ask staff before posing with props.",
+  "nearest_hotel_ids": [],
+  "images": [],
+  "notes": ""
+}

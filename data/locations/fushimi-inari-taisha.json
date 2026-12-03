@@ -1,0 +1,51 @@
+{
+  "id": "fushimi-inari-taisha",
+  "type": "location",
+  "country": "JP",
+  "status": "verified",
+  "verified_by": "Samin",
+  "verified_on": "2026-12-03",
+  "updated": "2026-12-03",
+  "sources": [
+    {
+      "url": "https://www.anitabi.jp/works/2",
+      "supports": "AniTabi anime pilgrimage map: lists the shrine with its thousand torii as the holy road that leads to the corps headquarters in the series",
+      "accessed": "2026-12-02"
+    },
+    {
+      "url": "https://ja.wikipedia.org/wiki/%E4%BC%8F%E8%A6%8B%E7%A8%B2%E8%8D%B7%E5%A4%A7%E7%A4%BE",
+      "supports": "Japanese Wikipedia entry with the shrine and the torii walk",
+      "accessed": "2026-12-03"
+    },
+    {
+      "url": "https://www.openstreetmap.org/way/96291583",
+      "supports": "OpenStreetMap object used for the coordinates - © OpenStreetMap contributors",
+      "accessed": "2026-12-02"
+    }
+  ],
+  "interests": [
+    "traditional-culture",
+    "anime-pilgrimage"
+  ],
+  "anime_ids": [
+    "demon-slayer"
+  ],
+  "name_en": "Fushimi Inari Taisha",
+  "name_jp": "伏見稲荷大社",
+  "place_type": "shrine",
+  "prefecture": "Kyoto",
+  "city": "Kyoto",
+  "lat": 34.9675192,
+  "lng": 135.7797101,
+  "address": "京都府京都市伏見区深草薮之内町68",
+  "scene_note": "The shrine with the endless corridor of red torii, the kind of holy road the series uses on the way to the corps headquarters.",
+  "match_confidence": "well-documented",
+  "how_to_get_there": "JR Nara Line to Inari Station, 5 min on foot",
+  "best_time": "Early morning, before the tour groups",
+  "visit_minutes": 90,
+  "free_entry": true,
+  "photo_rules": "Public shrine - do not climb the torii and keep the small shrines tidy.",
+  "nearest_hotel_ids": [],
+  "images": [],
+  "notes": "moved from the non-anime list in 2-m3b because the shrine appears in the Demon Slayer series"
+}

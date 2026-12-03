@@ -1,0 +1,50 @@
+{
+  "id": "hyouka-hida-high-school",
+  "type": "location",
+  "country": "JP",
+  "status": "verified",
+  "verified_by": "Samin",
+  "verified_on": "2026-12-03",
+  "updated": "2026-12-03",
+  "sources": [
+    {
+      "url": "https://www.hidatakayama.or.jp/modelCourse/detail_35.html",
+      "supports": "Hida-Takayama Tourism Association's official pilgrimage course, where the school is a stop",
+      "accessed": "2026-12-02"
+    },
+    {
+      "url": "https://animetourism88.com/places/%E6%B0%B7%E8%8F%93",
+      "supports": "Anime Tourism Association certification of the town under its Anime Pilgrimage 88 scheme",
+      "accessed": "2026-12-02"
+    },
+    {
+      "url": "https://www.openstreetmap.org/way/191043808",
+      "supports": "OpenStreetMap object used for the coordinates - © OpenStreetMap contributors",
+      "accessed": "2026-12-02"
+    }
+  ],
+  "interests": [
+    "anime-pilgrimage"
+  ],
+  "anime_ids": [
+    "hyouka"
+  ],
+  "name_en": "Hida High School",
+  "name_jp": "岐阜県立斐太高等学校",
+  "place_type": "school",
+  "prefecture": "Gifu",
+  "city": "Takayama",
+  "lat": 36.1568468,
+  "lng": 137.2576922,
+  "address": "岐阜県高山市 Ladies町",
+  "scene_note": "The school building stands in for the anime's high school, and it is one stop on the official pilgrimage route published by the town's tourism association. The Anime Tourism Association has also certified the whole city under its Anime Pilgrimage 88 scheme.",
+  "match_confidence": "official",
+  "how_to_get_there": "From JR Takayama Station take the local bus for the high school and get off at the school stop",
+  "best_time": "Term-time weekday mornings, when the classroom scenes can be matched against the real building",
+  "visit_minutes": 40,
+  "free_entry": true,
+  "photo_rules": "A working school: view it from outside, do not enter the grounds or photograph students and teachers.",
+  "nearest_hotel_ids": [],
+  "images": [],
+  "notes": "Scene reference: hyouka EP5 (Anime Pilgrimage spot list)."
+}

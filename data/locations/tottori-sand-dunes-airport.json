@@ -1,0 +1,60 @@
+{
+  "id": "tottori-sand-dunes-airport",
+  "type": "location",
+  "country": "JP",
+  "status": "verified",
+  "verified_by": "Samin",
+  "verified_on": "2026-12-03",
+  "updated": "2026-12-03",
+  "sources": [
+    {
+      "url": "https://www.anitabi.jp/works/29",
+      "supports": "AniTabi anime pilgrimage map: lists the airport with the Conan objects, the exhibition and the limited goods shop",
+      "accessed": "2026-12-02"
+    },
+    {
+      "url": "https://ja.wikipedia.org/wiki/%E9%B3%A5%E5%8F%96%E7%A9%BA%E6%B8%AF",
+      "supports": "Japanese Wikipedia entry with the airport and its address",
+      "accessed": "2026-12-03"
+    },
+    {
+      "url": "https://www.pref.tottori.lg.jp/241895.htm",
+      "supports": "Tottori Prefecture's own page on the Conan Airport decorations",
+      "accessed": "2026-12-02"
+    },
+    {
+      "url": "https://www.pref.tottori.lg.jp/321863.htm",
+      "supports": "Tottori Prefecture's Mystery Tour page",
+      "accessed": "2026-12-02"
+    },
+    {
+      "url": "https://www.openstreetmap.org/way/57010905",
+      "supports": "OpenStreetMap object used for the coordinates - © OpenStreetMap contributors",
+      "accessed": "2026-12-02"
+    }
+  ],
+  "interests": [
+    "anime-pilgrimage"
+  ],
+  "anime_ids": [
+    "detective-conan"
+  ],
+  "name_en": "Conan objects at Tottori Sand Dunes Airport",
+  "name_jp": "鳥取砂丘コナン空港",
+  "place_type": "other",
+  "prefecture": "Tottori",
+  "city": "Tottori",
+  "lat": 35.5287531,
+  "lng": 134.1684669,
+  "address": "鳥取県鳥取市湖山町西4丁目110-5",
+  "scene_note": "The airport of the prefecture that carries character objects, an exhibition and a small shop, so the series greets you from the moment you land.",
+  "match_confidence": "official",
+  "how_to_get_there": "Bus or taxi from Tottori Station, about 20 min",
+  "best_time": "Weekday, outside the arrival times of the flights",
+  "visit_minutes": 20,
+  "free_entry": true,
+  "photo_rules": "Public terminal - photograph the objects from the corridor and do not disturb travellers.",
+  "nearest_hotel_ids": [],
+  "images": [],
+  "notes": "scene reference: prefecture tourism tie-in (AniTabi anime pilgrimage map) Merged with duplicate record \"detective-conan-conan-airport\" (same place) in 2-m4."
+}

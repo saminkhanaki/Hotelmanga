@@ -1,0 +1,60 @@
+{
+  "id": "naruto-fuji-q-konoha-village",
+  "type": "location",
+  "country": "JP",
+  "status": "verified",
+  "verified_by": "Samin",
+  "verified_on": "2026-12-03",
+  "updated": "2026-12-03",
+  "sources": [
+    {
+      "url": "https://www.fujikyu.co.jp/",
+      "supports": "Official Fuji-Q Highland site describing the themed area and the series rides",
+      "accessed": "2026-12-02"
+    },
+    {
+      "url": "https://nijigennomori.com/2026/11/13/narutoboruto-1274",
+      "supports": "Official collaboration announcement for the hidden-leaf village area",
+      "accessed": "2026-12-02"
+    },
+    {
+      "url": "https://www.anitabi.jp/works/28",
+      "supports": "AniTabi anime pilgrimage map: lists the permanent Naruto area of Fuji-Q Highland with the village street and the Hokage rock",
+      "accessed": "2026-12-02"
+    },
+    {
+      "url": "https://ja.wikipedia.org/wiki/%E5%AF%8C%E5%A3%AB%E6%80%A5%E3%83%8F%E3%82%A4%E3%83%A9%E3%83%B3%E3%83%89",
+      "supports": "Japanese Wikipedia entry with the park and its address",
+      "accessed": "2026-12-03"
+    },
+    {
+      "url": "https://www.openstreetmap.org/node/14142780315",
+      "supports": "OpenStreetMap object used for the coordinates - © OpenStreetMap contributors",
+      "accessed": "2026-12-02"
+    }
+  ],
+  "interests": [
+    "anime-pilgrimage"
+  ],
+  "anime_ids": [
+    "naruto"
+  ],
+  "name_en": "Konoha Village Area at Fuji-Q Highland",
+  "name_jp": "富士急ハイランド 木ノ葉隠れの里",
+  "place_type": "landmark",
+  "prefecture": "Yamanashi",
+  "city": "Fujiyoshida",
+  "lat": 35.4879236,
+  "lng": 138.7818814,
+  "address": "山梨県富士吉田市富士急ハイランド",
+  "scene_note": "The hidden-leaf village has a permanent themed area at this park, with the leaf-village emblem over the gate on the woodland path and the series' artefacts used for the rides around it.",
+  "match_confidence": "official",
+  "how_to_get_there": "Fuji-Yoshida Station, then the park shuttle bus for about ten minutes",
+  "best_time": "Weekday afternoons outside the summer holidays; in blossom season the park is very busy",
+  "visit_minutes": 180,
+  "free_entry": false,
+  "photo_rules": "The themed area can be walked for free, but the rides are ticketed and the park needs an admission ticket. Do not climb the themed structures.",
+  "nearest_hotel_ids": [],
+  "images": [],
+  "notes": "Merged with duplicate record \"fujiq-konoha-hideout\" (same place) in 2-m4."
+}

@@ -1,0 +1,60 @@
+{
+  "id": "yawatahama-port",
+  "type": "location",
+  "country": "JP",
+  "status": "verified",
+  "verified_by": "Samin",
+  "verified_on": "2026-12-03",
+  "updated": "2026-12-03",
+  "sources": [
+    {
+      "url": "https://www.animepilgrimage.com/maps/anime/owwojmBeyqQxduqOgajN/suzume",
+      "supports": "Anime Pilgrimage spot list, cross-checked: lists Yawatahama Port and Yawatahama Station as Suzume locations",
+      "accessed": "2026-12-02"
+    },
+    {
+      "url": "https://ja.wikipedia.org/wiki/%E5%85%AB%E5%B9%A1%E6%B5%9C%E6%B8%AF",
+      "supports": "Japanese Wikipedia entry with the port layout and the ferry connection across the strait",
+      "accessed": "2026-12-02"
+    },
+    {
+      "url": "https://ehime-en.mytabi.net/dogo-onsen.php",
+      "supports": "Ehime official English tourism guide with the model's location list",
+      "accessed": "2026-12-02"
+    },
+    {
+      "url": "https://ja.wikipedia.org/wiki/%E3%81%99%E3%81%9A%E3%82%81%E3%81%AE%E6%88%B8%E7%B7%A0%E3%81%BE%E3%82%8A",
+      "supports": "Reference entry for the model's location list",
+      "accessed": "2026-12-03"
+    },
+    {
+      "url": "https://www.openstreetmap.org/node/4072844948",
+      "supports": "OpenStreetMap object used for the coordinates - © OpenStreetMap contributors",
+      "accessed": "2026-12-02"
+    }
+  ],
+  "interests": [
+    "anime-pilgrimage"
+  ],
+  "anime_ids": [
+    "suzume"
+  ],
+  "name_en": "Yawatahama Port",
+  "name_jp": "八幡浜港",
+  "place_type": "landmark",
+  "prefecture": "Ehime",
+  "city": "Yawatahama",
+  "lat": 33.4584076,
+  "lng": 132.4146795,
+  "address": "愛媛県八幡浜市汐田町",
+  "scene_note": "The harbour where the pair board the ferry in the film. The morning market and the fishing boats along the quay give the same busy port look.",
+  "match_confidence": "well-documented",
+  "how_to_get_there": "JR Yawatahama Station, 10 min on foot down to the port",
+  "best_time": "Early morning, when the fish market is open",
+  "visit_minutes": 45,
+  "free_entry": true,
+  "photo_rules": "Working port - keep off the working area and do not photograph crews at work without asking.",
+  "nearest_hotel_ids": [],
+  "images": [],
+  "notes": "scene reference: film - Suzume (Anime Pilgrimage spot list) Merged with duplicate record \"suzume-yahatahama-port\" (same place) in 2-m4."
+}

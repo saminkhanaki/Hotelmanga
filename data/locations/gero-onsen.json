@@ -1,0 +1,43 @@
+{
+  "id": "gero-onsen",
+  "type": "location",
+  "country": "JP",
+  "status": "verified",
+  "verified_by": "Samin",
+  "verified_on": "2026-12-03",
+  "updated": "2026-12-03",
+  "sources": [
+    {
+      "url": "https://www.geroyamagataya.com/",
+      "supports": "Official page of the place itself",
+      "accessed": "2026-12-02"
+    },
+    {
+      "url": "https://www.openstreetmap.org/node/5255414316",
+      "supports": "OpenStreetMap object used for the coordinates - © OpenStreetMap contributors",
+      "accessed": "2026-12-03"
+    }
+  ],
+  "interests": [
+    "onsen"
+  ],
+  "anime_ids": [],
+  "name_en": "Gero Onsen",
+  "name_jp": "下呂温泉",
+  "place_type": "onsen",
+  "prefecture": "Gifu",
+  "city": "Gero",
+  "lat": 35.8075858,
+  "lng": 137.2408768,
+  "address": "下呂市 1",
+  "scene_note": "One of Japan's three oldest hot-spring towns, in a valley of wooden ryokan along the river.",
+  "match_confidence": "well-documented",
+  "how_to_get_there": "JR Hida-Kanayama Station, then a bus to Gero Onsen, 45 min",
+  "best_time": "Weekday afternoon; the free outdoor foot bath is by the river",
+  "visit_minutes": 120,
+  "free_entry": true,
+  "photo_rules": "The town streets are open; inside the ryokan baths follow the house rules and never photograph bathers.",
+  "nearest_hotel_ids": [],
+  "images": [],
+  "notes": "Traditional culture / otaku-area location (no anime link). OSM name: 下呂温泉山形屋. Point fixed in 2-m4 round 2: point was one hotel; now the Gero Onsen open-air spring by the river (噴泉池)."
+}

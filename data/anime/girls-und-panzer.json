@@ -1,0 +1,49 @@
+{
+  "id": "girls-und-panzer",
+  "type": "anime",
+  "country": "JP",
+  "status": "verified",
+  "verified_by": "Samin",
+  "verified_on": "2026-12-03",
+  "updated": "2026-12-03",
+  "sources": [
+    {
+      "url": "https://girls-und-panzer-finale.jp/",
+      "supports": "Official anime site (title, year, studio)",
+      "accessed": "2026-12-02"
+    },
+    {
+      "url": "https://anilist.co/anime/14131",
+      "supports": "AniList record used for the popularity number (89,392 members), the score and the studio",
+      "accessed": "2026-12-02"
+    },
+    {
+      "url": "https://animetourism88.com/en/places/girls-und-panzer-das-finale/",
+      "supports": "Anime Tourism Association list entry no. 11 for Girls und Panzer das Finale in Oarai",
+      "accessed": "2026-12-02"
+    }
+  ],
+  "title_en": "Girls und Panzer",
+  "title_jp": "ガールズ&パンツァー",
+  "year": 2012,
+  "studio": "Actas",
+  "kind": "tv",
+  "popularity_tier": 1,
+  "pilgrimage_value": 2,
+  "regions": [
+    "Kanto"
+  ],
+  "traditional_culture_tie": false,
+  "location_ids": [
+    "aqua-world-oarai",
+    "girls-und-panzer-galpan-cafe-panzer-vor",
+    "girls-und-panzer-kamioka-school",
+    "oarai-isosaki-shrine",
+    "oarai-seaside-station",
+    "oarai-station",
+    "oarai-marine-tower",
+    "sakanaya-honten"
+  ],
+  "article_ids": [],
+  "notes": "Popularity 89,392 members on MyAnimeList (AniList mirror, checked 2026-12-02). Scored in 03-Phase2-Build/anime-scoring.md."
+}

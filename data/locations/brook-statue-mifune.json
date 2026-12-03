@@ -1,0 +1,50 @@
+{
+  "id": "brook-statue-mifune",
+  "type": "location",
+  "country": "JP",
+  "status": "verified",
+  "verified_by": "Samin",
+  "verified_on": "2026-12-03",
+  "updated": "2026-12-03",
+  "sources": [
+    {
+      "url": "https://op-kumamoto.com",
+      "supports": "Official project site listing the Brook statue at Mifune's Fureai Square, installed 8 November 2020",
+      "accessed": "2026-12-02"
+    },
+    {
+      "url": "https://kumamoto-guide.jp/spots/detail/368",
+      "supports": "Kumamoto City official tourism page confirming Mifune Town",
+      "accessed": "2026-12-02"
+    },
+    {
+      "url": "https://www.openstreetmap.org/way/447015910",
+      "supports": "OpenStreetMap object used for the coordinates - © OpenStreetMap contributors",
+      "accessed": "2026-12-03"
+    }
+  ],
+  "interests": [
+    "anime-pilgrimage"
+  ],
+  "anime_ids": [
+    "one-piece"
+  ],
+  "name_en": "Brook Statue, Mifune Fureai Square",
+  "name_jp": "ブルック像（御船町ふれあい広場）",
+  "place_type": "landmark",
+  "prefecture": "Kumamoto",
+  "city": "Mifune",
+  "lat": 32.7139647,
+  "lng": 130.8048788,
+  "address": "上益城郡御船町大字辺田見100",
+  "scene_note": "The skeleton musician with his violin stands in a square in a town with a music college, and the town runs a music festival around him each year.",
+  "match_confidence": "official",
+  "how_to_get_there": "JR Kagoshima Main Line Mifune Station, about 15 min on foot",
+  "best_time": "Late November or December for the music festival, otherwise any daylight",
+  "visit_minutes": 20,
+  "free_entry": true,
+  "photo_rules": "Avoid blocking the event stage area when the festival is on.",
+  "nearest_hotel_ids": [],
+  "images": [],
+  "notes": "Point fixed in 2-m4 round 3: Samin gave the real spot; the point is the small park (御船町ふれあい広場) where the statue stands, 36 m from Samin's point."
+}

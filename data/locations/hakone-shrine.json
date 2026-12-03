@@ -1,0 +1,44 @@
+{
+  "id": "hakone-shrine",
+  "type": "location",
+  "country": "JP",
+  "status": "verified",
+  "verified_by": "Samin",
+  "verified_on": "2026-12-03",
+  "updated": "2026-12-03",
+  "sources": [
+    {
+      "url": "https://www.openstreetmap.org/way/553740875",
+      "supports": "OpenStreetMap object used for the coordinates and the address - © OpenStreetMap contributors",
+      "accessed": "2026-12-02"
+    },
+    {
+      "url": "https://hakonejinja.or.jp/",
+      "supports": "Official page of the place itself",
+      "accessed": "2026-12-02"
+    }
+  ],
+  "interests": [
+    "traditional-culture",
+    "nature"
+  ],
+  "anime_ids": [],
+  "name_en": "Hakone Shrine",
+  "name_jp": "箱根神社",
+  "place_type": "shrine",
+  "prefecture": "Kanagawa",
+  "city": "Hakone",
+  "lat": 35.2039578,
+  "lng": 139.0255666,
+  "address": "",
+  "scene_note": "A lakeside shrine on the shore of Lake Ashi with a torii that stands in the water, framed by mountains.",
+  "match_confidence": "well-documented",
+  "how_to_get_there": "From Hakone-Yumoto or Moto-Hakone, a short bus ride to the shrine",
+  "best_time": "Morning, before the tour buses; the lakeside is beautiful in autumn",
+  "visit_minutes": 45,
+  "free_entry": true,
+  "photo_rules": "Free to enter. The torii in the water is photographed from the pier - do not enter the water or block the pier.",
+  "nearest_hotel_ids": [],
+  "images": [],
+  "notes": "Traditional culture / otaku-area location (no anime link). OSM name: 箱根神社."
+}

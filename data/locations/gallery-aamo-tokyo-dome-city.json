@@ -1,0 +1,50 @@
+{
+  "id": "gallery-aamo-tokyo-dome-city",
+  "type": "location",
+  "country": "JP",
+  "status": "verified",
+  "verified_by": "Samin",
+  "verified_on": "2026-12-03",
+  "updated": "2026-12-03",
+  "sources": [
+    {
+      "url": "https://www.tokyo-dome.co.jp/aamo/event/deathnote_ex",
+      "supports": "Official venue page for the licensed Death Note exhibition run",
+      "accessed": "2026-12-02"
+    },
+    {
+      "url": "https://deathnote-exhibition.com/",
+      "supports": "Official exhibition site listing the Japanese tour dates",
+      "accessed": "2026-12-02"
+    },
+    {
+      "url": "https://www.openstreetmap.org/way/372685794",
+      "supports": "OpenStreetMap object used for the coordinates - © OpenStreetMap contributors",
+      "accessed": "2026-12-02"
+    }
+  ],
+  "interests": [
+    "anime-pilgrimage"
+  ],
+  "anime_ids": [
+    "death-note"
+  ],
+  "name_en": "Gallery AaMo, Tokyo Dome City",
+  "name_jp": "東京ドームシティ Gallery AaMo",
+  "place_type": "other",
+  "prefecture": "Tokyo",
+  "city": "Bunkyo",
+  "lat": 35.704961,
+  "lng": 139.7525594,
+  "address": "東京都文京区後楽1丁目3-61",
+  "scene_note": "The gallery where the original manga artwork was put on show in Tokyo. It is a temporary exhibition venue rather than a permanent museum, so check the exhibition site for the next dates.",
+  "match_confidence": "official",
+  "how_to_get_there": "Metro Marunouchi or Toei Mita line Kasuga, about 5 min on foot",
+  "best_time": "Weekday late afternoon; opening weekends sell out",
+  "visit_minutes": 75,
+  "free_entry": false,
+  "photo_rules": "Many original-art sections restrict photography - follow the signage on each wall.",
+  "nearest_hotel_ids": [],
+  "images": [],
+  "notes": ""
+}

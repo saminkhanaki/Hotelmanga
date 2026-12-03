@@ -1,0 +1,50 @@
+{
+  "id": "blue-note-tokyo",
+  "type": "location",
+  "country": "JP",
+  "status": "verified",
+  "verified_by": "Samin",
+  "verified_on": "2026-12-03",
+  "updated": "2026-12-03",
+  "sources": [
+    {
+      "url": "https://ajin-movie.com/deathnote-seitijyunrei",
+      "supports": "Guide identifying the jazz club where the main character works",
+      "accessed": "2026-12-02"
+    },
+    {
+      "url": "http://jokken.blog.2nt.com/blog-entry-323.html",
+      "supports": "Independent pilgrimage log photographing the same frontage",
+      "accessed": "2026-12-02"
+    },
+    {
+      "url": "https://www.openstreetmap.org/node/3556759294",
+      "supports": "OpenStreetMap object used for the coordinates - © OpenStreetMap contributors",
+      "accessed": "2026-12-02"
+    }
+  ],
+  "interests": [
+    "anime-pilgrimage"
+  ],
+  "anime_ids": [
+    "death-note"
+  ],
+  "name_en": "BLUE NOTE TOKYO",
+  "name_jp": "BLUE NOTE TOKYO",
+  "place_type": "other",
+  "prefecture": "Tokyo",
+  "city": "Minato",
+  "lat": 35.6612178,
+  "lng": 139.7161915,
+  "address": "東京都港区南青山6丁目3-16",
+  "scene_note": "The basement jazz club of the episode 13 part-time job, still a real venue with live performances and the same close, low-lit feel.",
+  "match_confidence": "well-documented",
+  "how_to_get_there": "Metro Omotesando or Meiji-jingumae Station, about 8 min on foot",
+  "best_time": "Between sets in the evening; entry depends on the schedule",
+  "visit_minutes": 60,
+  "free_entry": false,
+  "photo_rules": "No photography during performances; ask the venue before shooting inside.",
+  "nearest_hotel_ids": [],
+  "images": [],
+  "notes": ""
+}

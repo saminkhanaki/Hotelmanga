@@ -1,0 +1,50 @@
+{
+  "id": "demon-slayer-mizoguchi-kamado-shrine",
+  "type": "location",
+  "country": "JP",
+  "status": "verified",
+  "verified_by": "Samin",
+  "verified_on": "2026-12-03",
+  "updated": "2026-12-03",
+  "sources": [
+    {
+      "url": "https://chikugo.net/mizokuchikamadojinja-2",
+      "supports": "Chikugo City tourism association feature on this shrine and the series' training arc",
+      "accessed": "2026-12-02"
+    },
+    {
+      "url": "https://www.fukuoka-navi.jp/232096",
+      "supports": "Fukuoka official tourist portal listing the Kamado shrines",
+      "accessed": "2026-12-02"
+    },
+    {
+      "url": "https://www.openstreetmap.org/node/9665065851",
+      "supports": "OpenStreetMap object used for the coordinates - © OpenStreetMap contributors",
+      "accessed": "2026-12-03"
+    }
+  ],
+  "interests": [
+    "anime-pilgrimage"
+  ],
+  "anime_ids": [
+    "demon-slayer"
+  ],
+  "name_en": "Mizoguchi Kamado Shrine",
+  "name_jp": "溝口竈門神社",
+  "place_type": "shrine",
+  "prefecture": "Fukuoka",
+  "city": "Chikugo",
+  "lat": 33.185161,
+  "lng": 130.5325296,
+  "address": "福岡県筑後市大字溝口",
+  "scene_note": "The vermilion gate, the four-pillar gatehouse and the stepped approach here are the ones shown when the two brothers train under the waterfall and the Kamado family is introduced.",
+  "match_confidence": "official",
+  "how_to_get_there": "Kyushu Railway Hitahikosan Line to Chikugo Station, then the local bus toward Mizoguchi",
+  "best_time": "Weekday morning, when the shrine is empty and the gate is the only thing in the frame",
+  "visit_minutes": 45,
+  "free_entry": true,
+  "photo_rules": "Free to enter the precincts. Photograph the gate and the approach from outside the worship area; the main hall is generally closed to photography.",
+  "nearest_hotel_ids": [],
+  "images": [],
+  "notes": "Point fixed in 2-m4 round 2: Samin: point 500 m off. The shrine is mapped in OSM (unnamed Shinto shrine node, 19 m from Samin's point)."
+}

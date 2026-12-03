@@ -1,0 +1,43 @@
+{
+  "id": "koyasan",
+  "type": "location",
+  "country": "JP",
+  "status": "verified",
+  "verified_by": "Samin",
+  "verified_on": "2026-12-03",
+  "updated": "2026-12-03",
+  "sources": [
+    {
+      "url": "https://www.nankai.co.jp/traffic/station/koyasan.html",
+      "supports": "Official page of the place itself",
+      "accessed": "2026-12-02"
+    },
+    {
+      "url": "https://www.openstreetmap.org/way/1363855538",
+      "supports": "OpenStreetMap object used for the coordinates - © OpenStreetMap contributors",
+      "accessed": "2026-12-03"
+    }
+  ],
+  "interests": [
+    "traditional-culture"
+  ],
+  "anime_ids": [],
+  "name_en": "Mount Koya (Koyasan)",
+  "name_jp": "高野山",
+  "place_type": "temple",
+  "prefecture": "Wakayama",
+  "city": "Koya",
+  "lat": 34.2138822,
+  "lng": 135.5836872,
+  "address": "",
+  "scene_note": "A mountaintop temple town of Buddhist monasteries, with 3,000 cedar trees and the world's largest wooden pagoda.",
+  "match_confidence": "well-documented",
+  "how_to_get_there": "Koyasan Station on the Nankai Koya line, then a shuttle bus, 45 min",
+  "best_time": "Autumn for the leaves, and early morning for the morning prayers",
+  "visit_minutes": 180,
+  "free_entry": true,
+  "photo_rules": "The town is free to walk; temple interiors are usually visible from the doorway - do not enter during services.",
+  "nearest_hotel_ids": [],
+  "images": [],
+  "notes": "Traditional culture / otaku-area location (no anime link). OSM name: 高野山. Point fixed in 2-m4 round 2: Samin: the point was Koyasan cable-car station, 2 km from the temples and nothing to see. Now Kongobu-ji (金剛峯寺), the head temple in the middle of the town."
+}

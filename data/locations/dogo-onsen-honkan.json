@@ -1,0 +1,50 @@
+{
+  "id": "dogo-onsen-honkan",
+  "type": "location",
+  "country": "JP",
+  "status": "verified",
+  "verified_by": "Samin",
+  "verified_on": "2026-12-03",
+  "updated": "2026-12-03",
+  "sources": [
+    {
+      "url": "https://www.dogo-onsen.or.jp/",
+      "supports": "Official Dogo Onsen site for the building and its opening hours",
+      "accessed": "2026-12-02"
+    },
+    {
+      "url": "https://anitabi.jp/spots/1571",
+      "supports": "Source given by Samin in the 2-m4 review: names the place as a pilgrimage spot for the anime",
+      "accessed": "2026-12-03"
+    },
+    {
+      "url": "https://www.openstreetmap.org/way/235751036",
+      "supports": "OpenStreetMap object used for the coordinates - © OpenStreetMap contributors",
+      "accessed": "2026-12-02"
+    }
+  ],
+  "interests": [
+    "anime-pilgrimage"
+  ],
+  "anime_ids": [
+    "spirited-away"
+  ],
+  "name_en": "Dogo Onsen Honkan",
+  "name_jp": "道後温泉本館",
+  "place_type": "onsen",
+  "prefecture": "Ehime",
+  "city": "Matsuyama",
+  "lat": 33.8520617,
+  "lng": 132.7864036,
+  "address": "愛媛県松山市道後温泉町5-8",
+  "scene_note": "A three-storey wooden bathhouse from 1894 whose steep layered roofs match the silhouette of the bathhouse in the film. It is the building usually named as the main model behind that world.",
+  "match_confidence": "fan-reported",
+  "how_to_get_there": "JR Matsuyama Station, then the tram to Dogo Onsen Station, about 5 min walk",
+  "best_time": "Late afternoon; the building and the pagoda opposite look best in the evening lights",
+  "visit_minutes": 60,
+  "free_entry": false,
+  "photo_rules": "The building is ticketed. No photography inside the bath, and never photograph other bathers.",
+  "nearest_hotel_ids": [],
+  "images": [],
+  "notes": ""
+}

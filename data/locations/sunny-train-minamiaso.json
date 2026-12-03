@@ -1,0 +1,50 @@
+{
+  "id": "sunny-train-minamiaso",
+  "type": "location",
+  "country": "JP",
+  "status": "verified",
+  "verified_by": "Samin",
+  "verified_on": "2026-12-03",
+  "updated": "2026-12-03",
+  "sources": [
+    {
+      "url": "https://op-kumamoto.com/train/",
+      "supports": "Official project page documenting the Sunny Train with photo spots at both end stations and the timetable",
+      "accessed": "2026-12-02"
+    },
+    {
+      "url": "https://op-kumamoto.com",
+      "supports": "Official project site explaining the train celebrates the reopening of the line damaged in the 2016 earthquake",
+      "accessed": "2026-12-02"
+    },
+    {
+      "url": "https://www.openstreetmap.org/node/265863392",
+      "supports": "OpenStreetMap object used for the coordinates - © OpenStreetMap contributors",
+      "accessed": "2026-12-02"
+    }
+  ],
+  "interests": [
+    "anime-pilgrimage"
+  ],
+  "anime_ids": [
+    "one-piece"
+  ],
+  "name_en": "Sunny Train, Minamiaso Railway",
+  "name_jp": "サニー号トレイン（南阿蘇鉄道）",
+  "place_type": "other",
+  "prefecture": "Kumamoto",
+  "city": "Minamiaso",
+  "lat": 32.877493,
+  "lng": 130.9655332,
+  "address": "阿蘇郡南阿蘇村河陽（立野駅）",
+  "scene_note": "A real train painted as the Thousand Sunny, running through the caldera farmland between Takamori and Chino, with characters hidden along the route as a spotting game.",
+  "match_confidence": "official",
+  "how_to_get_there": "Minamiaso Railway, board at Takamori or Chino (Tatsuno); photo spots at both ends",
+  "best_time": "Check the posted timetable; daylight runs in the afternoon are best",
+  "visit_minutes": 90,
+  "free_entry": false,
+  "photo_rules": "Normal train rules: no flash, do not block the aisles, leave nothing on the seats.",
+  "nearest_hotel_ids": [],
+  "images": [],
+  "notes": ""
+}

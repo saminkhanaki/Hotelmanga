@@ -1,0 +1,55 @@
+{
+  "id": "kuki-chamber-washimiya",
+  "type": "location",
+  "country": "JP",
+  "status": "verified",
+  "verified_by": "Samin",
+  "verified_on": "2026-12-03",
+  "updated": "2026-12-03",
+  "sources": [
+    {
+      "url": "https://www.city.kuki.lg.jp/miryoku/anime_character/1006013.html",
+      "supports": "Kuki City official page stating the Anime Tourism Association seal and the stamp rally are run here",
+      "accessed": "2026-12-02"
+    },
+    {
+      "url": "https://www.wasimiya.org/",
+      "supports": "Chamber of commerce site listing the anime ticket, the portable shrine association and the seal counter",
+      "accessed": "2026-12-02"
+    },
+    {
+      "url": "https://msearch.gsi.go.jp/address-search/AddressSearch?q=%E5%9F%BC%E7%8E%89%E7%9C%8C%E4%B9%85%E5%96%9C%E5%B8%82%E9%B7%B2%E5%AE%AE4%E4%B8%81%E7%9B%AE8-8",
+      "supports": "Coordinates: GSI address search (出典：国土地理院), matched \"埼玉県久喜市鷲宮四丁目８番８号\"",
+      "accessed": "2026-12-03"
+    },
+    {
+      "url": "https://www.openstreetmap.org/?mlat=36.100677&mlon=139.666321#map=17/36.100677/139.666321",
+      "supports": "OpenStreetMap map at the stored coordinates (place not mapped by name in OSM)",
+      "accessed": "2026-12-03"
+    }
+  ],
+  "interests": [
+    "anime-pilgrimage"
+  ],
+  "anime_ids": [
+    "lucky-star"
+  ],
+  "name_en": "Kuki City Chamber of Commerce, Washimiya Branch",
+  "name_jp": "久喜市商工会鷲宮支所",
+  "place_type": "other",
+  "prefecture": "Saitama",
+  "city": "Kuki",
+  "lat": 36.100677,
+  "lng": 139.666321,
+  "address": "埼玉県久喜市鷲宮4丁目8-8",
+  "scene_note": "The office that organises the town's anime tourism: it issues the Anime Tourism Association seal and runs the digital stamp rally across the local shops.",
+  "match_confidence": "official",
+  "how_to_get_there": "About 4 min walk from Washimiya Station towards the shrine",
+  "best_time": "Weekday opening hours; the rally runs on a seasonal cycle",
+  "visit_minutes": 20,
+  "free_entry": true,
+  "photo_rules": "A working office - ask before photographing inside.",
+  "nearest_hotel_ids": [],
+  "images": [],
+  "notes": "Coordinates from the GSI address search (\"埼玉県久喜市鷲宮四丁目８番８号\")."
+}

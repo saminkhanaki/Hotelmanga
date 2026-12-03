@@ -1,0 +1,55 @@
+{
+  "id": "suzume",
+  "type": "anime",
+  "country": "JP",
+  "status": "verified",
+  "verified_by": "Samin",
+  "verified_on": "2026-12-03",
+  "updated": "2026-12-03",
+  "sources": [
+    {
+      "url": "https://suzume-anime.com/",
+      "supports": "Official film site (title, year, studio)",
+      "accessed": "2026-12-02"
+    },
+    {
+      "url": "https://anilist.co/anime/142770",
+      "supports": "AniList record used for the popularity number (208,733 members), the score and the studio",
+      "accessed": "2026-12-02"
+    },
+    {
+      "url": "https://www.pref.fukushima.lg.jp/",
+      "supports": "Fukushima Prefecture tourism material naming the Kiyotaki Tunnel area used in the film's promotion",
+      "accessed": "2026-12-02"
+    }
+  ],
+  "title_en": "Suzume",
+  "title_jp": "すずめの戸締まり",
+  "year": 2022,
+  "studio": "CoMix Wave",
+  "kind": "film",
+  "popularity_tier": 2,
+  "pilgrimage_value": 3,
+  "regions": [
+    "Tohoku",
+    "Kansai",
+    "Kyushu",
+    "Chubu",
+    "Kanto"
+  ],
+  "traditional_culture_tie": true,
+  "location_ids": [
+    "bungo-mori-roundhouse",
+    "chidorigafuchi-police-box",
+    "kurashiki-station",
+    "ochanomizu-station",
+    "orikasa-station",
+    "suzume-michi-no-eki-otani-kaigan",
+    "suzume-orikasa-river-gate",
+    "washuzan-highland",
+    "yawatahama-port",
+    "suzume-yumura-onsen"
+  ],
+  "article_ids": [],
+  "notes": "Popularity 208,733 members on MyAnimeList (AniList mirror, checked 2026-12-02). Scored in 03-Phase2-Build/anime-scoring.md."
+}

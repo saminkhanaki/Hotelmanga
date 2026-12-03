@@ -1,0 +1,55 @@
+{
+  "id": "isawa-foot-bath",
+  "type": "location",
+  "country": "JP",
+  "status": "verified",
+  "verified_by": "Samin",
+  "verified_on": "2026-12-03",
+  "updated": "2026-12-03",
+  "sources": [
+    {
+      "url": "https://www.yamanashi-kankou.jp/special/sp_yurucamp_map/",
+      "supports": "Official Yamanashi tourism model-location map listing the foot bath plaza",
+      "accessed": "2026-12-02"
+    },
+    {
+      "url": "https://www.minolove.jp/soshiki/1/101940.html",
+      "supports": "Minobu tourism site describing the running collaboration campaign across local facilities",
+      "accessed": "2026-12-02"
+    },
+    {
+      "url": "https://msearch.gsi.go.jp/address-search/AddressSearch?q=%E5%B1%B1%E6%A2%A8%E7%9C%8C%E7%AC%9B%E5%90%B9%E5%B8%82%E7%9F%B3%E5%92%8C%E7%94%BA%E5%B7%9D%E4%B8%AD%E5%B3%B61607",
+      "supports": "GSI address search (出典：国土地理院) used for the coordinates",
+      "accessed": "2026-12-03"
+    },
+    {
+      "url": "https://www.openstreetmap.org/?mlat=35.658363&mlon=138.64798#map=17/35.658363/138.64798",
+      "supports": "OpenStreetMap object used for the coordinates - © OpenStreetMap contributors",
+      "accessed": "2026-12-03"
+    }
+  ],
+  "interests": [
+    "anime-pilgrimage"
+  ],
+  "anime_ids": [
+    "laid-back-camp"
+  ],
+  "name_en": "Isawa Source Foot Bath Plaza",
+  "name_jp": "石和源泉足湯ひろば",
+  "place_type": "onsen",
+  "prefecture": "Yamanashi",
+  "city": "Fuefuki",
+  "lat": 35.658363,
+  "lng": 138.64798,
+  "address": "山梨県笛吹市石和町川中島1607",
+  "scene_note": "The free foot-bath plaza fed by the hot spring source, listed by the prefecture as a model site and standing in for the hot-spring towns of the series.",
+  "match_confidence": "official",
+  "how_to_get_there": "JR Chuo Line Isawa-Onsen Station, about 5 min walk",
+  "best_time": "Late afternoon or early evening; steamy in summer",
+  "visit_minutes": 45,
+  "free_entry": true,
+  "photo_rules": "Shoes off at the foot baths; keep towels and belongings tidy and do not photograph other bathers closely.",
+  "nearest_hotel_ids": [],
+  "images": [],
+  "notes": "Point fixed in 2-m4 round 3: OSM name check: the old OSM object is gone; GSI finds the address 川中島1607 at house-number level, in the Isawa Onsen hot-spring town, 1.1 km east of the old point."
+}

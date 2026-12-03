@@ -1,0 +1,50 @@
+{
+  "id": "kotohira-hachiman-shrine",
+  "type": "location",
+  "country": "JP",
+  "status": "verified",
+  "verified_by": "Samin",
+  "verified_on": "2026-12-03",
+  "updated": "2026-12-03",
+  "sources": [
+    {
+      "url": "https://www.city.ube.yamaguchi.jp/kyouyou/event/1029387.html",
+      "supports": "Ube City's official festival page listing the shrine and the park as stamp spots",
+      "accessed": "2026-12-02"
+    },
+    {
+      "url": "https://anitabi.jp/works/14",
+      "supports": "AniTabi listing the shrine as a place fans visit",
+      "accessed": "2026-12-02"
+    },
+    {
+      "url": "https://www.openstreetmap.org/way/561022358",
+      "supports": "OpenStreetMap object used for the coordinates - © OpenStreetMap contributors",
+      "accessed": "2026-12-02"
+    }
+  ],
+  "interests": [
+    "anime-pilgrimage"
+  ],
+  "anime_ids": [
+    "neon-genesis-evangelion"
+  ],
+  "name_en": "Kotohira Hachiman Shrine, Tokiwa Park",
+  "name_jp": "琴崎八幡宮",
+  "place_type": "shrine",
+  "prefecture": "Yamaguchi",
+  "city": "Ube",
+  "lat": 33.9718837,
+  "lng": 131.2704763,
+  "address": "山口県宇部市大字上宇部大小路571",
+  "scene_note": "The town's guardian shrine sits in the middle of the festival's stamp rally, and the park around it holds the installations and food stalls.",
+  "match_confidence": "official",
+  "how_to_get_there": "JR Ube-Shinkawa Station, about 15 min on foot or 10 min by taxi",
+  "best_time": "Daytime during the festival, early morning otherwise",
+  "visit_minutes": 45,
+  "free_entry": true,
+  "photo_rules": "Keep quiet in the worship area; buy your own themed seal before photographing it. No drones in the park.",
+  "nearest_hotel_ids": [],
+  "images": [],
+  "notes": ""
+}

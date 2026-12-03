@@ -1,0 +1,55 @@
+{
+  "id": "sumida-park",
+  "type": "location",
+  "country": "JP",
+  "status": "verified",
+  "verified_by": "Samin",
+  "verified_on": "2026-12-03",
+  "updated": "2026-12-03",
+  "sources": [
+    {
+      "url": "https://t-navi.city.taito.lg.jp/spot/1011",
+      "supports": "Official Taito City tourism site describing Taito Ward Sumida Park and its riverside walk",
+      "accessed": "2026-12-02"
+    },
+    {
+      "url": "https://ja.wikipedia.org/wiki/%E9%9A%85%E7%94%B0%E5%85%AC%E5%9C%92",
+      "supports": "Japanese Wikipedia entry with the park, the river and the cherry trees",
+      "accessed": "2026-12-02"
+    },
+    {
+      "url": "https://www.animepilgrimage.com/maps/anime/e2eUeiRSW5QyEbEOq8k6/yaiba",
+      "supports": "Anime Pilgrimage spot list, cross-checked: lists Sumida Park and Kototoi Bridge for the ending sequence",
+      "accessed": "2026-12-02"
+    },
+    {
+      "url": "https://www.openstreetmap.org/relation/14235095",
+      "supports": "OpenStreetMap object used for the coordinates - © OpenStreetMap contributors",
+      "accessed": "2026-12-02"
+    }
+  ],
+  "interests": [
+    "anime-pilgrimage"
+  ],
+  "anime_ids": [
+    "demon-slayer"
+  ],
+  "name_en": "Sumida Park",
+  "name_jp": "隅田公園",
+  "place_type": "nature",
+  "prefecture": "Tokyo",
+  "city": "Taito",
+  "lat": 35.7155065,
+  "lng": 139.8031428,
+  "address": "東京都台東区浅草花川戸1-1-24",
+  "scene_note": "The riverside park on both banks of the Sumida river where the ending sequence of the series is filmed, with cherry trees over the water and the Tokyo Skytree in the background.",
+  "match_confidence": "well-documented",
+  "how_to_get_there": "Toei Asakusa Station, 10 min on foot",
+  "best_time": "Late March and early April for the cherry trees; weekday morning otherwise",
+  "visit_minutes": 40,
+  "free_entry": true,
+  "photo_rules": "Public park - do not climb the river wall and keep away from the water's edge.",
+  "nearest_hotel_ids": [],
+  "images": [],
+  "notes": "scene reference: ED - ending sequence (Anime Pilgrimage spot list)"
+}

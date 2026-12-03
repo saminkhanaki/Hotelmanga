@@ -8,11 +8,21 @@
       "url": "https://hotelmanga.com/stay/hotel-fusui-shikaribetsu.html",
       "supports": "Our own stay page: name, address, price, categories, amenities, nearby places.",
       "accessed": "2026-12-02"
+    },
+    {
+      "url": "https://msearch.gsi.go.jp/address-search/AddressSearch?q=%E5%8C%97%E6%B5%B7%E9%81%93%E6%B2%B3%E6%9D%B1%E9%83%A1%E9%B9%BF%E8%BF%BD%E7%94%BA%E5%8C%97%E7%93%9C%E5%B9%95%E5%AD%97%E7%84%B6%E5%88%A5%E6%B9%96%E7%95%94",
+      "supports": "Coordinates: GSI address search (出典：国土地理院), matched \"北海道鹿追町北瓜幕\" (town/village area only).",
+      "accessed": "2026-12-03"
+    },
+    {
+      "url": "https://www.openstreetmap.org/?mlat=43.209167&mlon=143.027679#map=18/43.209167/143.027679",
+      "supports": "OpenStreetMap map at the stored coordinates (hotel not mapped by name in OSM).",
+      "accessed": "2026-12-03"
     }
   ],
   "verified_by": null,
   "verified_on": null,
-  "updated": "2026-12-02",
+  "updated": "2026-12-03",
   "name_en": "Hotel Fusui",
   "name_jp": "然別湖畔温泉ホテル風水",
   "categories": [
@@ -25,8 +35,8 @@
   "prefecture": "Hokkaido",
   "city": "Shikaoi",
   "neighbourhood": "Lake Shikaribetsu",
-  "lat": null,
-  "lng": null,
+  "lat": 43.209167,
+  "lng": 143.027679,
   "address": "Shikaribetsukohan, Shikaoi-cho, Kato-gun, Hokkaido",
   "price_band": "mid",
   "price_note": "Price not stated on the page; band estimated from the hotel type.",
@@ -54,5 +64,5 @@
       "source_and_licence": "Existing image of our own site; licence to be confirmed in Part 5."
     }
   ],
-  "notes": "No price line on the page: price band estimated from the hotel type on the page - check in 2-m4. Access (from page): Obihiro Station — Takushoku Bus 51 to Shikaribetsu-kohan-onsen (~1h 40min) · Hotel at bus terminus · Complimentary shuttle to Shintoku on request Listing tagline from stay.html: Spirited Away · The Only Hotel on the Sea Train Lake Page tags: Spirited Away, Hokkaido lat/lng not on the page - 2-m4 fills them. anime_ids and location_ids are filled in 2-m3 and 2-m6."
+  "notes": "No price line on the page: price band estimated from the hotel type on the page - check in 2-m4. Access (from page): Obihiro Station — Takushoku Bus 51 to Shikaribetsu-kohan-onsen (~1h 40min) · Hotel at bus terminus · Complimentary shuttle to Shintoku on request Listing tagline from stay.html: Spirited Away · The Only Hotel on the Sea Train Lake Page tags: Spirited Away, Hokkaido anime_ids and location_ids are filled in 2-m3 and 2-m6. [coords] Coordinates from the GSI address search (town/village area only); 9540 m from the Google Maps position - rural/area-level match, accepted by Samin 2026-12-03."
 }

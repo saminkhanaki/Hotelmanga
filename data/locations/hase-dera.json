@@ -1,0 +1,44 @@
+{
+  "id": "hase-dera",
+  "type": "location",
+  "country": "JP",
+  "status": "verified",
+  "verified_by": "Samin",
+  "verified_on": "2026-12-03",
+  "updated": "2026-12-03",
+  "sources": [
+    {
+      "url": "https://www.openstreetmap.org/way/695597656",
+      "supports": "OpenStreetMap object used for the coordinates and the address - © OpenStreetMap contributors",
+      "accessed": "2026-12-02"
+    },
+    {
+      "url": "https://www.hasedera.jp/",
+      "supports": "Official page of the place itself",
+      "accessed": "2026-12-02"
+    }
+  ],
+  "interests": [
+    "traditional-culture",
+    "nature"
+  ],
+  "anime_ids": [],
+  "name_en": "Hase-dera Temple",
+  "name_jp": "長谷寺",
+  "place_type": "temple",
+  "prefecture": "Kanagawa",
+  "city": "Kamakura",
+  "lat": 35.3123395,
+  "lng": 139.5332494,
+  "address": "鎌倉市 2",
+  "scene_note": "A hillside temple with a long stairway and a view over Sagami Bay; it has its own small treasure museum.",
+  "match_confidence": "well-documented",
+  "how_to_get_there": "JR Kamakura Station, 15 min walk",
+  "best_time": "Late afternoon; the view over the bay is best then",
+  "visit_minutes": 60,
+  "free_entry": false,
+  "photo_rules": "The grounds are free, the museum is ticketed. Keep quiet in the main hall.",
+  "nearest_hotel_ids": [],
+  "images": [],
+  "notes": "Traditional culture / otaku-area location (no anime link). OSM name: 長谷寺."
+}

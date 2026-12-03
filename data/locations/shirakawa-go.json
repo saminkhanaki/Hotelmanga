@@ -1,0 +1,44 @@
+{
+  "id": "shirakawa-go",
+  "type": "location",
+  "country": "JP",
+  "status": "verified",
+  "verified_by": "Samin",
+  "verified_on": "2026-12-03",
+  "updated": "2026-12-03",
+  "sources": [
+    {
+      "url": "https://www.vill.shirakawa.lg.jp/1469.htm",
+      "supports": "Official page of the place itself",
+      "accessed": "2026-12-02"
+    },
+    {
+      "url": "https://www.openstreetmap.org/node/683765481",
+      "supports": "OpenStreetMap object used for the coordinates - © OpenStreetMap contributors",
+      "accessed": "2026-12-03"
+    }
+  ],
+  "interests": [
+    "nature",
+    "traditional-culture"
+  ],
+  "anime_ids": [],
+  "name_en": "Shirakawa-go",
+  "name_jp": "白川郷",
+  "place_type": "nature",
+  "prefecture": "Gifu",
+  "city": "Shirakawa",
+  "lat": 36.2573454,
+  "lng": 136.9068317,
+  "address": "",
+  "scene_note": "A mountain village of steep thatched-roof houses that has been a UNESCO World Heritage Site since 1995.",
+  "match_confidence": "well-documented",
+  "how_to_get_there": "Bus from Takayama Station to the Ogimachi village bus stop, 1 h",
+  "best_time": "Early morning, before the day-trippers",
+  "visit_minutes": 180,
+  "free_entry": true,
+  "photo_rules": "The view point closes at 17:00 and is ticketed in season. These are real houses - be respectful.",
+  "nearest_hotel_ids": [],
+  "images": [],
+  "notes": "Traditional culture / otaku-area location (no anime link). OSM name: 白川郷（荻町）. Point fixed in 2-m4 round 2: point was the bus terminal; now the village."
+}

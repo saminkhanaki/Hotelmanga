@@ -1,0 +1,44 @@
+{
+  "id": "hirosaki-bukeyashiki",
+  "type": "location",
+  "country": "JP",
+  "status": "verified",
+  "verified_by": "Samin",
+  "verified_on": "2026-12-03",
+  "updated": "2026-12-03",
+  "sources": [
+    {
+      "url": "https://www.openstreetmap.org/way/757850283",
+      "supports": "OpenStreetMap object used for the coordinates and the address - © OpenStreetMap contributors",
+      "accessed": "2026-12-02"
+    },
+    {
+      "url": "http://www.hirosakipark.jp/",
+      "supports": "Official page of the place itself",
+      "accessed": "2026-12-02"
+    }
+  ],
+  "interests": [
+    "other",
+    "nature"
+  ],
+  "anime_ids": [],
+  "name_en": "Hirosaki Castle (Bukeyashiki)",
+  "name_jp": "弘前城",
+  "place_type": "other",
+  "prefecture": "Aomori",
+  "city": "Hirosaki",
+  "lat": 40.6079383,
+  "lng": 140.463659,
+  "address": "青森県弘前市下白銀町１",
+  "scene_note": "A moated castle keep from the Edo period, famous for the lanterns floated on the moat at the cherry-blossom festival.",
+  "match_confidence": "well-documented",
+  "how_to_get_there": "JR Hirosaki Station, 20 min walk",
+  "best_time": "Late April to early May for the hanami lantern festival",
+  "visit_minutes": 90,
+  "free_entry": false,
+  "photo_rules": "Paid entry to the castle park and keep; the moat lanterns are best seen at night.",
+  "nearest_hotel_ids": [],
+  "images": [],
+  "notes": "Traditional culture / otaku-area location (no anime link). OSM name: 弘前城."
+}

@@ -1,0 +1,50 @@
+{
+  "id": "suga-shrine-otokozaka",
+  "type": "location",
+  "country": "JP",
+  "status": "verified",
+  "verified_by": "Samin",
+  "verified_on": "2026-12-03",
+  "updated": "2026-12-03",
+  "sources": [
+    {
+      "url": "https://bunkakanko-annai.city.shinjuku.lg.jp/shosai3?id=B084",
+      "supports": "Shinjuku City's official cultural guide describing the steep steps as the stairway from the 2016 film",
+      "accessed": "2026-12-02"
+    },
+    {
+      "url": "https://libert.co.jp/pilgrimage-guild/kiminona",
+      "supports": "Independent guide confirming the stairway as the model for the final meeting scene",
+      "accessed": "2026-12-02"
+    },
+    {
+      "url": "https://www.openstreetmap.org/way/390405317",
+      "supports": "OpenStreetMap object used for the coordinates - © OpenStreetMap contributors",
+      "accessed": "2026-12-02"
+    }
+  ],
+  "interests": [
+    "anime-pilgrimage"
+  ],
+  "anime_ids": [
+    "your-name"
+  ],
+  "name_en": "Suga Shrine, Otokozaka Steps",
+  "name_jp": "須賀神社 男坂",
+  "place_type": "shrine",
+  "prefecture": "Tokyo",
+  "city": "Shinjuku",
+  "lat": 35.6853339,
+  "lng": 139.7225263,
+  "address": "東京都新宿区須賀町5-6",
+  "scene_note": "The steep stone stair between houses beside the shrine is the frame everybody remembers: the moment the two grown-up strangers finally stop and ask each other their names.",
+  "match_confidence": "official",
+  "how_to_get_there": "Metro Marunouchi line Yotsuya-sanchome Station, about 7 min walk",
+  "best_time": "Early morning or late evening, when the residential street is quiet",
+  "visit_minutes": 20,
+  "free_entry": true,
+  "photo_rules": "This is a residential street: do not linger on the steps and avoid photographing neighbours' houses or faces.",
+  "nearest_hotel_ids": [],
+  "images": [],
+  "notes": ""
+}

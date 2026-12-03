@@ -8,11 +8,16 @@
       "url": "https://hotelmanga.com/stay/the-millennials-shibuya.html",
       "supports": "Our own stay page: name, address, price, categories, amenities, nearby places.",
       "accessed": "2026-12-02"
+    },
+    {
+      "url": "https://www.openstreetmap.org/node/13612875960",
+      "supports": "Coordinates: OpenStreetMap object \"The Millennials Shibuya\" (© OpenStreetMap contributors, ODbL).",
+      "accessed": "2026-12-02"
     }
   ],
   "verified_by": null,
   "verified_on": null,
-  "updated": "2026-12-02",
+  "updated": "2026-12-03",
   "name_en": "The Millennials Shibuya",
   "name_jp": "",
   "categories": [
@@ -23,8 +28,8 @@
   "prefecture": "Tokyo",
   "city": "Tokyo",
   "neighbourhood": "Shibuya",
-  "lat": null,
-  "lng": null,
+  "lat": 35.662236,
+  "lng": 139.699795,
   "address": "Shibuya, Tokyo — 6 min walk from Shibuya Crossing",
   "price_band": "budget",
   "price_note": "Approximately ¥5,000–¥10,000 per night — varies by season",
@@ -46,5 +51,5 @@
       "source_and_licence": "Existing image of our own site; licence to be confirmed in Part 5."
     }
   ],
-  "notes": "Access (from page): Shibuya Station — 6-minute walk Listing tagline from stay.html: Smart Pod · Capsule/Cyberpunk · Shibuya Gender policy (from page): Mixed — men and women welcome · Ages 20+ only Page tags: Shibuya · Mixed lat/lng not on the page - 2-m4 fills them. anime_ids and location_ids are filled in 2-m3 and 2-m6."
+  "notes": "Access (from page): Shibuya Station — 6-minute walk Listing tagline from stay.html: Smart Pod · Capsule/Cyberpunk · Shibuya Gender policy (from page): Mixed — men and women welcome · Ages 20+ only Page tags: Shibuya · Mixed anime_ids and location_ids are filled in 2-m3 and 2-m6. [coords] Coordinates from OpenStreetMap; Google Maps agrees within 6 m (2-m4 check)."
 }

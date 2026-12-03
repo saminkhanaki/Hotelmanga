@@ -1,0 +1,50 @@
+{
+  "id": "village-vanguard-shimokitazawa",
+  "type": "location",
+  "country": "JP",
+  "status": "verified",
+  "verified_by": "Samin",
+  "verified_on": "2026-12-03",
+  "updated": "2026-12-03",
+  "sources": [
+    {
+      "url": "https://vvstore.jp/feature/detail/22050",
+      "supports": "The retailer's own announcement of the anime collaboration",
+      "accessed": "2026-12-02"
+    },
+    {
+      "url": "https://prtimes.jp/main/html/rd/p/000000048.000056349.html",
+      "supports": "Official festival press release naming the shop front as a model location",
+      "accessed": "2026-12-02"
+    },
+    {
+      "url": "https://www.openstreetmap.org/node/10833998306",
+      "supports": "OpenStreetMap object used for the coordinates - © OpenStreetMap contributors",
+      "accessed": "2026-12-03"
+    }
+  ],
+  "interests": [
+    "anime-pilgrimage"
+  ],
+  "anime_ids": [
+    "bocchi-the-rock"
+  ],
+  "name_en": "Village Vanguard Shimokitazawa Store",
+  "name_jp": "ヴィレッジヴァンガード下北沢店",
+  "place_type": "shop",
+  "prefecture": "Tokyo",
+  "city": "Setagaya",
+  "lat": 35.6617452,
+  "lng": 139.6685598,
+  "address": "東京都世田谷区北沢2-10-15",
+  "scene_note": "The second-hand and cult-goods shop the characters walk past on the way to the live house, and the site of a real branded tie-in.",
+  "match_confidence": "official",
+  "how_to_get_there": "Shimokitazawa Station, about 3 min walk, inside the Marche arcade",
+  "best_time": "Afternoon; open late on Fridays and Saturdays",
+  "visit_minutes": 30,
+  "free_entry": true,
+  "photo_rules": "Ask staff before shooting the shop floor and do not block the aisles.",
+  "nearest_hotel_ids": [],
+  "images": [],
+  "notes": "Point fixed in 2-m4 round 3: OSM name check: the point was a street; now the shop itself."
+}

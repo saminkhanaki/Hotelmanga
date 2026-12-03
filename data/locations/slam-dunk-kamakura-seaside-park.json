@@ -1,0 +1,50 @@
+{
+  "id": "slam-dunk-kamakura-seaside-park",
+  "type": "location",
+  "country": "JP",
+  "status": "verified",
+  "verified_by": "Samin",
+  "verified_on": "2026-12-03",
+  "updated": "2026-12-03",
+  "sources": [
+    {
+      "url": "https://ja.wikipedia.org/wiki/%E9%8E%8C%E5%80%89%E9%AB%98%E6%A0%A1%E5%89%8D%E9%A7%85",
+      "supports": "Reference entry documenting the beach as the cover location of the new edition",
+      "accessed": "2026-12-03"
+    },
+    {
+      "url": "https://www.city.kamakura.kanagawa.jp/",
+      "supports": "Kamakura City official site for the area",
+      "accessed": "2026-12-02"
+    },
+    {
+      "url": "https://www.openstreetmap.org/way/265353648",
+      "supports": "OpenStreetMap object used for the coordinates - © OpenStreetMap contributors",
+      "accessed": "2026-12-03"
+    }
+  ],
+  "interests": [
+    "anime-pilgrimage"
+  ],
+  "anime_ids": [
+    "slam-dunk"
+  ],
+  "name_en": "Kamakura Seaside Park, Saka-no-shita",
+  "name_jp": "鎌倉海浜公園 坂ノ下地区",
+  "place_type": "nature",
+  "prefecture": "Kanagawa",
+  "city": "Kamakura",
+  "lat": 35.3076883,
+  "lng": 139.5337251,
+  "address": "神奈川県鎌倉市坂ノ下",
+  "scene_note": "The sand below the coastal cliff is the setting for the cover of the new edition of volume 2 and for the beach scenes, with the rock wall behind it matching the jacket almost exactly.",
+  "match_confidence": "well-documented",
+  "how_to_get_there": "From Kamakura Koukou-mae walk west along the coast road for about ten minutes, or take the municipal bus to Saka-no-shita",
+  "best_time": "Sunset in summer, when the sand and the surf match the cover; spring mornings are quiet",
+  "visit_minutes": 60,
+  "free_entry": true,
+  "photo_rules": "Free public park and beach. Keep off the erosion-control fences and the cliff edges, and be careful around swimmers.",
+  "nearest_hotel_ids": [],
+  "images": [],
+  "notes": "Point fixed in 2-m4 round 2: point was an information board; now the park."
+}

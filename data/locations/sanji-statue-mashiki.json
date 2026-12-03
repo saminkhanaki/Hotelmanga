@@ -1,0 +1,55 @@
+{
+  "id": "sanji-statue-mashiki",
+  "type": "location",
+  "country": "JP",
+  "status": "verified",
+  "verified_by": "Samin",
+  "verified_on": "2026-12-03",
+  "updated": "2026-12-03",
+  "sources": [
+    {
+      "url": "https://op-kumamoto.com",
+      "supports": "Official project site listing the Sanji statue at Minaterasu, installed 7 December 2019",
+      "accessed": "2026-12-02"
+    },
+    {
+      "url": "https://kumamoto-guide.jp/spots/detail/368",
+      "supports": "Kumamoto City official tourism page confirming Mashiki Town",
+      "accessed": "2026-12-02"
+    },
+    {
+      "url": "https://msearch.gsi.go.jp/address-search/AddressSearch?q=%E7%86%8A%E6%9C%AC%E7%9C%8C%E4%B8%8A%E7%9B%8A%E5%9F%8E%E9%83%A1%E7%9B%8A%E5%9F%8E%E7%94%BA%E6%9C%A8%E5%B1%B1236",
+      "supports": "GSI address search (出典：国土地理院) used for the coordinates",
+      "accessed": "2026-12-03"
+    },
+    {
+      "url": "https://www.openstreetmap.org/?mlat=32.786907&mlon=130.822021#map=17/32.786907/130.822021",
+      "supports": "OpenStreetMap object used for the coordinates - © OpenStreetMap contributors",
+      "accessed": "2026-12-03"
+    }
+  ],
+  "interests": [
+    "anime-pilgrimage"
+  ],
+  "anime_ids": [
+    "one-piece"
+  ],
+  "name_en": "Sanji Statue, Minaterasu, Mashiki",
+  "name_jp": "サンジ像（ミナテラス、益城町）",
+  "place_type": "landmark",
+  "prefecture": "Kumamoto",
+  "city": "Mashiki",
+  "lat": 32.786907,
+  "lng": 130.822021,
+  "address": "上益城郡益城町木山236",
+  "scene_note": "The cook stands beside a food-and-farm complex in a farming town, which fits both the character and the local story of a school kitchen rebuilt after the quake.",
+  "match_confidence": "official",
+  "how_to_get_there": "JR Kagoshima Main Line Shin-Suizenji Station, then about 10 min by car or 15 min on foot",
+  "best_time": "Daytime; an easy stop on the way to the airport",
+  "visit_minutes": 15,
+  "free_entry": true,
+  "photo_rules": "Keep the car park entrance clear.",
+  "nearest_hotel_ids": [],
+  "images": [],
+  "notes": "Point fixed in 2-m4 round 2: point was the Kiyama district centre (650 m off); now the statue's address (木山236) at house-number level."
+}

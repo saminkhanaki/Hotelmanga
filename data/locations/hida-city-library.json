@@ -1,0 +1,50 @@
+{
+  "id": "hida-city-library",
+  "type": "location",
+  "country": "JP",
+  "status": "verified",
+  "verified_by": "Samin",
+  "verified_on": "2026-12-03",
+  "updated": "2026-12-03",
+  "sources": [
+    {
+      "url": "https://hida-kankou.jp/courses/73",
+      "supports": "Official Hida tourism course describing the library and the permanent film corner inside it",
+      "accessed": "2026-12-02"
+    },
+    {
+      "url": "https://libert.co.jp/pilgrimage-guild/kiminona",
+      "supports": "Independent pilgrimage guide identifying the library as the model for the scene where Taki searches for Itomori's history",
+      "accessed": "2026-12-02"
+    },
+    {
+      "url": "https://www.openstreetmap.org/way/479056924",
+      "supports": "OpenStreetMap object used for the coordinates - © OpenStreetMap contributors",
+      "accessed": "2026-12-02"
+    }
+  ],
+  "interests": [
+    "anime-pilgrimage"
+  ],
+  "anime_ids": [
+    "your-name"
+  ],
+  "name_en": "Hida City Library",
+  "name_jp": "飛騨市図書館",
+  "place_type": "other",
+  "prefecture": "Gifu",
+  "city": "Hida",
+  "lat": 36.2381173,
+  "lng": 137.1854688,
+  "address": "岐阜県飛騨市古川町本町2-22",
+  "scene_note": "The building Taki walks into while trying to find out what happened in Itomori three years earlier. A small permanent corner about the film sits inside, so you can stand in the actual room.",
+  "match_confidence": "official",
+  "how_to_get_there": "About 7 min on foot from Hida-Furukawa Station, north-west of the station",
+  "best_time": "Weekday daytime; closed on Mondays and the last Friday of the month",
+  "visit_minutes": 20,
+  "free_entry": true,
+  "photo_rules": "Ask at the counter before taking interior photos, and do not photograph other readers.",
+  "nearest_hotel_ids": [],
+  "images": [],
+  "notes": ""
+}

@@ -1,0 +1,55 @@
+{
+  "id": "eishodo-minobu-manju",
+  "type": "location",
+  "country": "JP",
+  "status": "verified",
+  "verified_by": "Samin",
+  "verified_on": "2026-12-03",
+  "updated": "2026-12-03",
+  "sources": [
+    {
+      "url": "https://www.yamanashi-kankou.jp/special/sp_yurucamp_map/",
+      "supports": "Official Yamanashi tourism model-location map listing the bun shop with its address",
+      "accessed": "2026-12-02"
+    },
+    {
+      "url": "https://www.oku-minobusan.com/2022yurucamp-minobu.html",
+      "supports": "Official Minobu campaign page describing the town as a model area",
+      "accessed": "2026-12-02"
+    },
+    {
+      "url": "https://msearch.gsi.go.jp/address-search/AddressSearch?q=%E5%B1%B1%E6%A2%A8%E7%9C%8C%E5%8D%97%E5%B7%A8%E6%91%A9%E9%83%A1%E8%BA%AB%E5%BB%B6%E7%94%BA%E8%A7%92%E6%89%933024",
+      "supports": "GSI address search (出典：国土地理院) used for the coordinates",
+      "accessed": "2026-12-03"
+    },
+    {
+      "url": "https://www.openstreetmap.org/?mlat=35.359417&mlon=138.450943#map=17/35.359417/138.450943",
+      "supports": "OpenStreetMap object used for the coordinates - © OpenStreetMap contributors",
+      "accessed": "2026-12-03"
+    }
+  ],
+  "interests": [
+    "anime-pilgrimage"
+  ],
+  "anime_ids": [
+    "laid-back-camp"
+  ],
+  "name_en": "Eishodo Minobu Manju",
+  "name_jp": "栄昇堂 みのぶまんじゅう",
+  "place_type": "shop",
+  "prefecture": "Yamanashi",
+  "city": "Minobu",
+  "lat": 35.359417,
+  "lng": 138.450943,
+  "address": "山梨県南巨摩郡身延町角打3024",
+  "scene_note": "The two-hundred-year-old steamed bun shop in Minobu town that the series uses as the place where the characters eat their favourite buns.",
+  "match_confidence": "official",
+  "how_to_get_there": "Minobu Station area, about 10 min walk",
+  "best_time": "Morning, when the buns come out of the steamer",
+  "visit_minutes": 20,
+  "free_entry": true,
+  "photo_rules": "Small shop: take turns at the counter and do not photograph other customers closely.",
+  "nearest_hotel_ids": [],
+  "images": [],
+  "notes": "Coordinates from the GSI address search (\"山梨県南巨摩郡身延町\"), area level. Point fixed in 2-m4 round 2: Samin: point was the Minobu town centre (12 km off). Address corrected to 角打3024 near Minobu Station; GSI finds it at house-number level (270 m from Samin's point)."
+}

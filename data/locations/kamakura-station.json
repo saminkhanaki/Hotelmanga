@@ -1,0 +1,55 @@
+{
+  "id": "kamakura-station",
+  "type": "location",
+  "country": "JP",
+  "status": "verified",
+  "verified_by": "Samin",
+  "verified_on": "2026-12-03",
+  "updated": "2026-12-03",
+  "sources": [
+    {
+      "url": "https://www.anitabi.jp/works/6",
+      "supports": "AniTabi anime pilgrimage map: lists the station the team uses to travel to the matches",
+      "accessed": "2026-12-02"
+    },
+    {
+      "url": "https://www.trip-kamakura.com/",
+      "supports": "Official Kamakura City Tourism Association guide with the station as the base of the city",
+      "accessed": "2026-12-02"
+    },
+    {
+      "url": "https://ja.wikipedia.org/wiki/%E9%8E%8C%E5%80%89%E9%A7%85",
+      "supports": "Japanese Wikipedia entry with the station and its layout",
+      "accessed": "2026-12-02"
+    },
+    {
+      "url": "https://www.openstreetmap.org/W/447007288",
+      "supports": "OpenStreetMap object used for the coordinates - © OpenStreetMap contributors",
+      "accessed": "2026-12-02"
+    }
+  ],
+  "interests": [
+    "anime-pilgrimage"
+  ],
+  "anime_ids": [
+    "slam-dunk"
+  ],
+  "name_en": "JR Kamakura Station",
+  "name_jp": "JR鎌倉駅",
+  "place_type": "station",
+  "prefecture": "Kanagawa",
+  "city": "Kamakura",
+  "lat": 35.3190331,
+  "lng": 139.5501674,
+  "address": "神奈川県鎌倉市小町一丁目",
+  "scene_note": "The main station of Kamakura where the team changes trains for the match venues, and where the red-haired character runs after the train.",
+  "match_confidence": "well-documented",
+  "how_to_get_there": "JR Kamakura Station, on the Tokaido, Yokosuka and Enoshima lines",
+  "best_time": "Weekday morning",
+  "visit_minutes": 20,
+  "free_entry": true,
+  "photo_rules": "Do not block the gates; the west exit is the side the series shows.",
+  "nearest_hotel_ids": [],
+  "images": [],
+  "notes": "scene reference: the match trips (AniTabi anime pilgrimage map)"
+}

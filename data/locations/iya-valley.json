@@ -1,0 +1,44 @@
+{
+  "id": "iya-valley",
+  "type": "location",
+  "country": "JP",
+  "status": "verified",
+  "verified_by": "Samin",
+  "verified_on": "2026-12-03",
+  "updated": "2026-12-03",
+  "sources": [
+    {
+      "url": "https://ja.wikipedia.org/wiki/%E7%A5%96%E8%B0%B7%E5%B1%B1",
+      "supports": "Japanese Wikipedia article on the place: name, location and background",
+      "accessed": "2026-12-03"
+    },
+    {
+      "url": "https://www.openstreetmap.org/way/258405234",
+      "supports": "OpenStreetMap object used for the coordinates - © OpenStreetMap contributors",
+      "accessed": "2026-12-03"
+    }
+  ],
+  "interests": [
+    "nature",
+    "traditional-culture"
+  ],
+  "anime_ids": [],
+  "name_en": "Iya Valley",
+  "name_jp": "祖谷渓",
+  "place_type": "nature",
+  "prefecture": "Tokushima",
+  "city": "Miyoshi",
+  "lat": 33.8750942,
+  "lng": 133.8354225,
+  "address": "",
+  "scene_note": "A deep green mountain valley with thatched-roof houses and the ropeway over the river.",
+  "match_confidence": "well-documented",
+  "how_to_get_there": "Bus from Iyo-Iwaki Station, 35 min",
+  "best_time": "Late spring and autumn; the valley is very quiet in the week",
+  "visit_minutes": 180,
+  "free_entry": true,
+  "photo_rules": "Free to walk the valley road; the ropeway is ticketed. These are private homes - ask before photographing.",
+  "nearest_hotel_ids": [],
+  "images": [],
+  "notes": "Traditional culture / otaku-area location (no anime link). OSM name: Oboke station (Iya valley). Point fixed in 2-m4 round 2: point was Oboke Station, about 10 km away; now the Iya vine bridge (かずら橋)."
+}

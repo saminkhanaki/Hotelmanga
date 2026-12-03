@@ -1,0 +1,55 @@
+{
+  "id": "shiba-park",
+  "type": "location",
+  "country": "JP",
+  "status": "verified",
+  "verified_by": "Samin",
+  "verified_on": "2026-12-03",
+  "updated": "2026-12-03",
+  "sources": [
+    {
+      "url": "https://anitabi.jp/works/7",
+      "supports": "AniTabi identifying the park as the place of the final run, with the tower in the background",
+      "accessed": "2026-12-02"
+    },
+    {
+      "url": "https://anitabi.jp/news/121",
+      "supports": "AniTabi guide repeating the park in the film's Tokyo circuit",
+      "accessed": "2026-12-02"
+    },
+    {
+      "url": "https://makotoshinkai.fandom.com/wiki/Shiba_Park",
+      "supports": "Source given by Samin in the 2-m4 review: names the place as a pilgrimage spot for the anime",
+      "accessed": "2026-12-03"
+    },
+    {
+      "url": "https://www.openstreetmap.org/way/30520683",
+      "supports": "OpenStreetMap object used for the coordinates - © OpenStreetMap contributors",
+      "accessed": "2026-12-02"
+    }
+  ],
+  "interests": [
+    "anime-pilgrimage"
+  ],
+  "anime_ids": [
+    "weathering-with-you"
+  ],
+  "name_en": "Shiba Park",
+  "name_jp": "芝公園",
+  "place_type": "nature",
+  "prefecture": "Tokyo",
+  "city": "Minato",
+  "lat": 35.6603088,
+  "lng": 139.7500395,
+  "address": "東京都港区芝公園4丁目",
+  "scene_note": "The sloping lawn of the final run with the tower rising behind the trees; the alignment of slope and tower is close enough to line up the same shot.",
+  "match_confidence": "well-documented",
+  "how_to_get_there": "Toei Asakusa line Shimbashi or JR Hamamatsucho Station, 10-15 min on foot",
+  "best_time": "Late afternoon into sunset, when the tower lights up behind the lawn",
+  "visit_minutes": 25,
+  "free_entry": true,
+  "photo_rules": "No drones over Tokyo; do not set up tripods on the lawns where people picnic.",
+  "nearest_hotel_ids": [],
+  "images": [],
+  "notes": ""
+}

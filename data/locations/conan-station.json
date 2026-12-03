@@ -1,0 +1,55 @@
+{
+  "id": "conan-station",
+  "type": "location",
+  "country": "JP",
+  "status": "verified",
+  "verified_by": "Samin",
+  "verified_on": "2026-12-03",
+  "updated": "2026-12-03",
+  "sources": [
+    {
+      "url": "https://www.pref.tottori.lg.jp/289023.htm",
+      "supports": "Official Tottori Prefecture page for the Conan route, which starts at Conan Station (JR Yura Station)",
+      "accessed": "2026-12-02"
+    },
+    {
+      "url": "https://www.hokuei-kankou.jp/",
+      "supports": "Official Hokuei Town Tourism Association site - the town is known as the place where you can meet Detective Conan",
+      "accessed": "2026-12-02"
+    },
+    {
+      "url": "https://www.anitabi.jp/works/29",
+      "supports": "AniTabi anime pilgrimage map: lists the station whose nickname comes from the series and the start of the Conan avenue",
+      "accessed": "2026-12-02"
+    },
+    {
+      "url": "https://www.openstreetmap.org/N/1423633953",
+      "supports": "OpenStreetMap object used for the coordinates - © OpenStreetMap contributors",
+      "accessed": "2026-12-02"
+    }
+  ],
+  "interests": [
+    "anime-pilgrimage"
+  ],
+  "anime_ids": [
+    "detective-conan"
+  ],
+  "name_en": "JR Conan Station (Yura Station)",
+  "name_jp": "コナン駅（JR由良駅）",
+  "place_type": "station",
+  "prefecture": "Tottori",
+  "city": "Hokuei",
+  "lat": 35.4917141,
+  "lng": 133.7557512,
+  "address": "鳥取県東伯郡北栄町由良宿",
+  "scene_note": "The station that was renamed Conan Station in 2013, with the stained glass of the characters and the start of the road that leads to the museum.",
+  "match_confidence": "official",
+  "how_to_get_there": "JR San'in Main Line, about 2 hours from Yonago",
+  "best_time": "Weekday morning",
+  "visit_minutes": 30,
+  "free_entry": true,
+  "photo_rules": "Small rural station - do not block the ticket gate and ask staff before photographing the platform.",
+  "nearest_hotel_ids": [],
+  "images": [],
+  "notes": "scene reference: pilgrimage start (AniTabi anime pilgrimage map)"
+}

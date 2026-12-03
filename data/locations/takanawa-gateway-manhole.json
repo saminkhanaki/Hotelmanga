@@ -1,0 +1,50 @@
+{
+  "id": "takanawa-gateway-manhole",
+  "type": "location",
+  "country": "JP",
+  "status": "verified",
+  "verified_by": "Samin",
+  "verified_on": "2026-12-03",
+  "updated": "2026-12-03",
+  "sources": [
+    {
+      "url": "https://www.city.minato.tokyo.jp/citypromotion/manhole.html",
+      "supports": "Minato City's official page recording this seventh manhole, installed 25 May 2026",
+      "accessed": "2026-12-02"
+    },
+    {
+      "url": "https://sailormoon-official.com/information/post_1297.php",
+      "supports": "Official Sailor Moon project page confirming the design and date",
+      "accessed": "2026-12-02"
+    },
+    {
+      "url": "https://www.openstreetmap.org/way/781446220",
+      "supports": "OpenStreetMap object used for the coordinates - © OpenStreetMap contributors",
+      "accessed": "2026-12-02"
+    }
+  ],
+  "interests": [
+    "anime-pilgrimage"
+  ],
+  "anime_ids": [
+    "sailor-moon"
+  ],
+  "name_en": "Takanawa Gateway Station Manhole",
+  "name_jp": "高輪ゲートウェイ駅前 デザインマンホール",
+  "place_type": "station",
+  "prefecture": "Tokyo",
+  "city": "Minato",
+  "lat": 35.635237,
+  "lng": 139.7405712,
+  "address": "東京都港区高輪2丁目21番1号先",
+  "scene_note": "The newest of the seven installations, a rainbow set of the ten guardians outside the newest complex - and the least crowded of the seven.",
+  "match_confidence": "official",
+  "how_to_get_there": "JR Takanawa Gateway Station, 1-2 min on foot",
+  "best_time": "Early evening; the area is busy at rush hour",
+  "visit_minutes": 15,
+  "free_entry": true,
+  "photo_rules": "Do not stand in the pedestrian flow or in front of the ticket gates.",
+  "nearest_hotel_ids": [],
+  "images": [],
+  "notes": ""
+}

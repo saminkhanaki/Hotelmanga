@@ -1,0 +1,50 @@
+{
+  "id": "slam-dunk-hiratsuka-gymnasium",
+  "type": "location",
+  "country": "JP",
+  "status": "verified",
+  "verified_by": "Samin",
+  "verified_on": "2026-12-03",
+  "updated": "2026-12-03",
+  "sources": [
+    {
+      "url": "https://ja.wikipedia.org/wiki/%E5%B9%B3%E5%A1%9A%E7%B7%8F%E5%90%88%E4%BD%93%E8%82%B2%E9%A4%A8",
+      "supports": "Reference entry recording that the building appears in the manga",
+      "accessed": "2026-12-03"
+    },
+    {
+      "url": "https://www.city.hiratsuka.kanagawa.jp/",
+      "supports": "Hiratsuka City official site for the area",
+      "accessed": "2026-12-02"
+    },
+    {
+      "url": "https://www.openstreetmap.org/way/393987392",
+      "supports": "OpenStreetMap object used for the coordinates - © OpenStreetMap contributors",
+      "accessed": "2026-12-02"
+    }
+  ],
+  "interests": [
+    "anime-pilgrimage"
+  ],
+  "anime_ids": [
+    "slam-dunk"
+  ],
+  "name_en": "Hiratsuka General Gymnasium",
+  "name_jp": "平塚総合体育館",
+  "place_type": "landmark",
+  "prefecture": "Kanagawa",
+  "city": "Hiratsuka",
+  "lat": 35.3414098,
+  "lng": 139.3388614,
+  "address": "神奈川県平塚市豊田",
+  "scene_note": "The municipal gymnasium that stands in for the school practice court in the manga, with the same seating rake and balcony line as the court shown in the series.",
+  "match_confidence": "well-documented",
+  "how_to_get_there": "JR Tokaido Line to Hiratsuka Station, then about fifteen minutes on foot, or the local bus to the gymnasium stop",
+  "best_time": "Weekday mornings, when the courts are quiet",
+  "visit_minutes": 45,
+  "free_entry": true,
+  "photo_rules": "Usually open to the public outside club hours. Photography from the stands is fine; ask the staff before shooting during club sessions.",
+  "nearest_hotel_ids": [],
+  "images": [],
+  "notes": ""
+}

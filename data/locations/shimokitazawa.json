@@ -1,0 +1,44 @@
+{
+  "id": "shimokitazawa",
+  "type": "location",
+  "country": "JP",
+  "status": "verified",
+  "verified_by": "Samin",
+  "verified_on": "2026-12-03",
+  "updated": "2026-12-03",
+  "sources": [
+    {
+      "url": "https://www.openstreetmap.org/node/2217212323",
+      "supports": "OpenStreetMap object used for the coordinates and the address - © OpenStreetMap contributors",
+      "accessed": "2026-12-02"
+    },
+    {
+      "url": "https://www.odakyu.jp/station/shimo_kitazawa/",
+      "supports": "Official page of the place itself",
+      "accessed": "2026-12-02"
+    }
+  ],
+  "interests": [
+    "otaku-shopping",
+    "manga-culture"
+  ],
+  "anime_ids": [],
+  "name_en": "Shimokitazawa Old Town",
+  "name_jp": "下北沢",
+  "place_type": "street",
+  "prefecture": "Tokyo",
+  "city": "Setagaya",
+  "lat": 35.6611356,
+  "lng": 139.666822,
+  "address": "",
+  "scene_note": "A neighbourhood of small live houses, second-hand record shops and vintage clothes stores, known as the indie music and anime district.",
+  "match_confidence": "well-documented",
+  "how_to_get_there": "Odakyu or Keio Inokashira Line, Shimokitazawa Station",
+  "best_time": "Weekday afternoon; the live houses fill up in the evening",
+  "visit_minutes": 120,
+  "free_entry": true,
+  "photo_rules": "Street photos are fine; the live houses ask visitors not to gather in groups during performances.",
+  "nearest_hotel_ids": [],
+  "images": [],
+  "notes": "Traditional culture / otaku-area location (no anime link). OSM name: 下北沢."
+}

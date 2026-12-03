@@ -1,0 +1,50 @@
+{
+  "id": "washimiya-shrine",
+  "type": "location",
+  "country": "JP",
+  "status": "verified",
+  "verified_by": "Samin",
+  "verified_on": "2026-12-03",
+  "updated": "2026-12-03",
+  "sources": [
+    {
+      "url": "https://www.city.kuki.lg.jp/miryoku/kanko_tokusan/1005985.html",
+      "supports": "Kuki City official page describing the shrine as the setting of the anime and a pilgrimage site",
+      "accessed": "2026-12-02"
+    },
+    {
+      "url": "https://www.mofa.go.jp/mofaj/gaiko/local/page24_002273.html",
+      "supports": "Ministry of Foreign Affairs article on Washimiya and the anime as a content-tourism case",
+      "accessed": "2026-12-02"
+    },
+    {
+      "url": "https://www.openstreetmap.org/node/970264074",
+      "supports": "OpenStreetMap object used for the coordinates - © OpenStreetMap contributors",
+      "accessed": "2026-12-02"
+    }
+  ],
+  "interests": [
+    "anime-pilgrimage"
+  ],
+  "anime_ids": [
+    "lucky-star"
+  ],
+  "name_en": "Washimiya Shrine",
+  "name_jp": "鷲宮神社",
+  "place_type": "shrine",
+  "prefecture": "Saitama",
+  "city": "Kuki",
+  "lat": 36.0999753,
+  "lng": 139.6548687,
+  "address": "埼玉県久喜市鷲宮1丁目6-1",
+  "scene_note": "The shrine whose torii and approach stand in for the family home in the opening; it is the origin point of anime pilgrimage in Japan and still carries the series' votive plaques.",
+  "match_confidence": "official",
+  "how_to_get_there": "Tobu Isesaki Line Washimiya Station, about 8 min walk",
+  "best_time": "Quiet weekday mornings; the shrine festival with the anime's portable shrine is the first Sunday of September",
+  "visit_minutes": 60,
+  "free_entry": true,
+  "photo_rules": "Do not disturb worshippers; the shrine bans unapproved commercial filming, leafleting and drones.",
+  "nearest_hotel_ids": [],
+  "images": [],
+  "notes": ""
+}

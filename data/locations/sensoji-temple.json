@@ -1,0 +1,56 @@
+{
+  "id": "sensoji-temple",
+  "type": "location",
+  "country": "JP",
+  "status": "verified",
+  "verified_by": "Samin",
+  "verified_on": "2026-12-03",
+  "updated": "2026-12-03",
+  "sources": [
+    {
+      "url": "https://t-navi.city.taito.lg.jp/spot/1003",
+      "supports": "Official Taito City tourism site with the temple and the Kaminarimon gate in front of it",
+      "accessed": "2026-12-02"
+    },
+    {
+      "url": "https://e-asakusa.jp/photos/76444",
+      "supports": "Asakusa Tourism Federation announcement of the Demon Slayer x Sensoji special project",
+      "accessed": "2026-12-02"
+    },
+    {
+      "url": "https://www.anitabi.jp/works/2",
+      "supports": "AniTabi anime pilgrimage map: lists the streets around the temple for the entertainment district episodes",
+      "accessed": "2026-12-02"
+    },
+    {
+      "url": "https://www.openstreetmap.org/way/173154847",
+      "supports": "OpenStreetMap object used for the coordinates - © OpenStreetMap contributors",
+      "accessed": "2026-12-02"
+    }
+  ],
+  "interests": [
+    "traditional-culture",
+    "anime-pilgrimage"
+  ],
+  "anime_ids": [
+    "demon-slayer"
+  ],
+  "name_en": "Sensoji Temple (Asakusa Kannon)",
+  "name_jp": "浅草寺",
+  "place_type": "temple",
+  "prefecture": "Tokyo",
+  "city": "Taito",
+  "lat": 35.7134032,
+  "lng": 139.7955265,
+  "address": "東京都台東区浅草2-3-1",
+  "scene_note": "Tokyo's oldest temple and the gate with the great lantern that opens the road to it. The official Demon Slayer x Sensoji project used the gate and the temple ground for its character costumes.",
+  "match_confidence": "official",
+  "how_to_get_there": "Toei Asakusa Station, 5 min on foot from the Kaminarimon gate",
+  "best_time": "Early morning before the shops open; the lantern-lit approach is best after dark",
+  "visit_minutes": 60,
+  "free_entry": true,
+  "photo_rules": "Free to enter. Photography is fine in the grounds; do not photograph inside the main hall without permission and do not block the prayer hall.",
+  "nearest_hotel_ids": [],
+  "images": [],
+  "notes": "moved from the non-anime list in 2-m3b because the temple is the base of the official Demon Slayer collaboration in Asakusa"
+}

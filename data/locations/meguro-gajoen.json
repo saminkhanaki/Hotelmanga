@@ -1,0 +1,50 @@
+{
+  "id": "meguro-gajoen",
+  "type": "location",
+  "country": "JP",
+  "status": "verified",
+  "verified_by": "Samin",
+  "verified_on": "2026-12-03",
+  "updated": "2026-12-03",
+  "sources": [
+    {
+      "url": "https://www.gajoen-tokyo.co.jp/",
+      "supports": "Official hotel site with the history of the building",
+      "accessed": "2026-12-02"
+    },
+    {
+      "url": "https://anitabi.jp/spots/2501",
+      "supports": "Source given by Samin in the 2-m4 review: names the place as a pilgrimage spot for the anime",
+      "accessed": "2026-12-03"
+    },
+    {
+      "url": "https://www.openstreetmap.org/way/329610782",
+      "supports": "OpenStreetMap object used for the coordinates - © OpenStreetMap contributors",
+      "accessed": "2026-12-02"
+    }
+  ],
+  "interests": [
+    "anime-pilgrimage"
+  ],
+  "anime_ids": [
+    "spirited-away"
+  ],
+  "name_en": "Meguro Gajoen",
+  "name_jp": "目黒雅叙園",
+  "place_type": "other",
+  "prefecture": "Tokyo",
+  "city": "Meguro",
+  "lat": 35.6320698,
+  "lng": 139.7136444,
+  "address": "東京都目黒区下目黒1丁目8-1",
+  "scene_note": "A 1930s hotel with stained glass, marble and a vast entrance hall - the architecture that comes closest to the bathhouse interior in the film.",
+  "match_confidence": "fan-reported",
+  "how_to_get_there": "JR Meguro Station, about 3 min walk",
+  "best_time": "Late afternoon; the hall is lit in the afternoon",
+  "visit_minutes": 45,
+  "free_entry": false,
+  "photo_rules": "It is a working hotel: ask at the desk before photographing the lobby.",
+  "nearest_hotel_ids": [],
+  "images": [],
+  "notes": ""
+}

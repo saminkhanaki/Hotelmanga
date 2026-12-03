@@ -1,0 +1,50 @@
+{
+  "id": "shimokitazawa-curry-festival",
+  "type": "location",
+  "country": "JP",
+  "status": "verified",
+  "verified_by": "Samin",
+  "verified_on": "2026-12-03",
+  "updated": "2026-12-03",
+  "sources": [
+    {
+      "url": "https://prtimes.jp/main/html/rd/p/000000048.000056349.html",
+      "supports": "Official press release announcing the festival's collaboration with the series and the model-location curry map",
+      "accessed": "2026-12-02"
+    },
+    {
+      "url": "https://libert.co.jp/pilgrimage-guild/bocchitherock-pilgrimage",
+      "supports": "Independent pilgrimage guide archiving the collaboration and the map",
+      "accessed": "2026-12-02"
+    },
+    {
+      "url": "https://www.openstreetmap.org/way/161041763",
+      "supports": "OpenStreetMap object used for the coordinates - © OpenStreetMap contributors",
+      "accessed": "2026-12-02"
+    }
+  ],
+  "interests": [
+    "anime-pilgrimage"
+  ],
+  "anime_ids": [
+    "bocchi-the-rock"
+  ],
+  "name_en": "Shimokitazawa Curry Festival",
+  "name_jp": "下北沢カレーフェスティバル",
+  "place_type": "other",
+  "prefecture": "Tokyo",
+  "city": "Setagaya",
+  "lat": 35.6613,
+  "lng": 139.6669,
+  "address": "下北沢駅周辺",
+  "scene_note": "The annual October curry festival where the band's members became the town's ambassadors and a special map of anime model spots was published, turning the pilgrimage into a food crawl.",
+  "match_confidence": "official",
+  "how_to_get_there": "Around Shimokitazawa Station; the map and stamp rally come from the participating shops",
+  "best_time": "First half of October, about 18 days",
+  "visit_minutes": 120,
+  "free_entry": true,
+  "photo_rules": "Street event - follow the organiser's guidance on photographing inside participating shops.",
+  "nearest_hotel_ids": [],
+  "images": [],
+  "notes": ""
+}

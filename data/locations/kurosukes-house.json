@@ -1,0 +1,50 @@
+{
+  "id": "kurosukes-house",
+  "type": "location",
+  "country": "JP",
+  "status": "verified",
+  "verified_by": "Samin",
+  "verified_on": "2026-12-03",
+  "updated": "2026-12-03",
+  "sources": [
+    {
+      "url": "https://www.totoro.or.jp/kurosuke/",
+      "supports": "Official foundation site: the house is a traditional farmhouse it manages, visited by advance reservation only",
+      "accessed": "2026-12-02"
+    },
+    {
+      "url": "https://kunishitei.bunka.go.jp/bsys/maindetails/101/00009581",
+      "supports": "Agency for Cultural Affairs register listing the house as an Important Cultural Property owned by the foundation",
+      "accessed": "2026-12-02"
+    },
+    {
+      "url": "https://www.openstreetmap.org/node/2319161782",
+      "supports": "OpenStreetMap object used for the coordinates - © OpenStreetMap contributors",
+      "accessed": "2026-12-02"
+    }
+  ],
+  "interests": [
+    "anime-pilgrimage"
+  ],
+  "anime_ids": [
+    "my-neighbor-totoro"
+  ],
+  "name_en": "Kurosuke's House",
+  "name_jp": "クロスケの家",
+  "place_type": "other",
+  "prefecture": "Saitama",
+  "city": "Tokorozawa",
+  "lat": 35.7912073,
+  "lng": 139.4070947,
+  "address": "埼玉県所沢市三ヶ島3丁目1169-1",
+  "scene_note": "A genuine hundred-year-old farmhouse moved here in 1957 and now owned by the foundation, so it is the base camp for protecting the film's model landscape.",
+  "match_confidence": "official",
+  "how_to_get_there": "Bus from Kodogaya Station to Oinido, about 5 min on foot",
+  "best_time": "Open Tuesdays, Wednesdays and Saturdays, 10:00-12:00 and 13:00-15:00",
+  "visit_minutes": 60,
+  "free_entry": false,
+  "photo_rules": "Advance reservation and check-in required; only admitted guests may photograph. Cash only.",
+  "nearest_hotel_ids": [],
+  "images": [],
+  "notes": ""
+}

@@ -1,0 +1,50 @@
+{
+  "id": "washimiya-station",
+  "type": "location",
+  "country": "JP",
+  "status": "verified",
+  "verified_by": "Samin",
+  "verified_on": "2026-12-03",
+  "updated": "2026-12-03",
+  "sources": [
+    {
+      "url": "https://luckystar.wasimiya.com/ja/history/3/",
+      "supports": "Official portable-shrine site stating it has been displayed in the station concourse since April 2009",
+      "accessed": "2026-12-02"
+    },
+    {
+      "url": "https://www.city.kuki.lg.jp/miryoku/anime_character/1006013.html",
+      "supports": "Kuki City official anime page describing the town as the model location",
+      "accessed": "2026-12-02"
+    },
+    {
+      "url": "https://www.openstreetmap.org/node/7291879394",
+      "supports": "OpenStreetMap object used for the coordinates - © OpenStreetMap contributors",
+      "accessed": "2026-12-02"
+    }
+  ],
+  "interests": [
+    "anime-pilgrimage"
+  ],
+  "anime_ids": [
+    "lucky-star"
+  ],
+  "name_en": "Washimiya Station",
+  "name_jp": "東武鷲宮駅",
+  "place_type": "station",
+  "prefecture": "Saitama",
+  "city": "Kuki",
+  "lat": 36.0964431,
+  "lng": 139.656791,
+  "address": "埼玉県久喜市鷲宮1丁目2-1",
+  "scene_note": "The gate concourse where the fan-made portable shrine has stood since 2009, with twin-sister street banners running from the east exit towards the shrine.",
+  "match_confidence": "official",
+  "how_to_get_there": "Tobu Isesaki / Urban Park Line Washimiya Station",
+  "best_time": "Any time - the display is indoors and lit, so it works in bad weather",
+  "visit_minutes": 20,
+  "free_entry": true,
+  "photo_rules": "Public passage: keep clear of the ticket gates and the escalators.",
+  "nearest_hotel_ids": [],
+  "images": [],
+  "notes": ""
+}

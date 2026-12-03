@@ -8,11 +8,21 @@
       "url": "https://hotelmanga.com/stay/wakashio-ryokan.html",
       "supports": "Our own stay page: name, address, price, categories, amenities, nearby places.",
       "accessed": "2026-12-02"
+    },
+    {
+      "url": "https://msearch.gsi.go.jp/address-search/AddressSearch?q=%E5%85%B5%E5%BA%AB%E7%9C%8C%E5%8D%97%E3%81%82%E3%82%8F%E3%81%98%E5%B8%82%E9%98%BF%E9%82%A3%E8%B3%801060",
+      "supports": "Coordinates: GSI address search (出典：国土地理院), matched \"兵庫県南あわじ市阿那賀１０６０番地\" (lot (banchi)).",
+      "accessed": "2026-12-03"
+    },
+    {
+      "url": "https://www.openstreetmap.org/?mlat=34.272881&mlon=134.669876#map=18/34.272881/134.669876",
+      "supports": "OpenStreetMap map at the stored coordinates (hotel not mapped by name in OSM).",
+      "accessed": "2026-12-03"
     }
   ],
   "verified_by": null,
   "verified_on": null,
-  "updated": "2026-12-02",
+  "updated": "2026-12-03",
   "name_en": "Wakashio Ryokan (Katsugyo Ryori Ryokan Wakashio)",
   "name_jp": "活魚料理旅館 若潮 / 旅館 若潮",
   "categories": [
@@ -24,8 +34,8 @@
   "prefecture": "Hyogo",
   "city": "Minamiawaji",
   "neighbourhood": "",
-  "lat": null,
-  "lng": null,
+  "lat": 34.272881,
+  "lng": 134.669876,
   "address": "1060 Anaga, Minamiawaji-shi, Hyogo Prefecture 656-0661",
   "price_band": "luxury",
   "price_note": "¥38,500–¥42,900 per person/night (dinner + breakfast); seasonal plan variations / ¥38,500–¥42,900 / person per night (dinner and breakfast included; seasonal plans vary)",
@@ -52,5 +62,5 @@
       "source_and_licence": "Existing image of our own site; licence to be confirmed in Part 5."
     }
   ],
-  "notes": "Nearby (from page): Onaruto Bridge / Uzu-no-Michi (~5 min by car); Uzunomichi no Oka Museum (adjacent); Ibi Beach & uzushio sightseeing boat departure; Anaga Park (walking distance); Otsuka Museum of Art (~15 min by car) Access (from page): By car from Kobe: ~90 min (Akashi Kaikyo Bridge → Awaji Expressway); from Tokushima: ~35 min; Tokushima Airport: ~31 min; taxi from nearest bus terminal (shuttle discontinued Apr 2024) Page tags: Minamiawaji, Hyogo Official site on page: awaji-wakashio.com lat/lng not on the page - 2-m4 fills them. anime_ids and location_ids are filled in 2-m3 and 2-m6."
+  "notes": "Nearby (from page): Onaruto Bridge / Uzu-no-Michi (~5 min by car); Uzunomichi no Oka Museum (adjacent); Ibi Beach & uzushio sightseeing boat departure; Anaga Park (walking distance); Otsuka Museum of Art (~15 min by car) Access (from page): By car from Kobe: ~90 min (Akashi Kaikyo Bridge → Awaji Expressway); from Tokushima: ~35 min; Tokushima Airport: ~31 min; taxi from nearest bus terminal (shuttle discontinued Apr 2024) Page tags: Minamiawaji, Hyogo Official site on page: awaji-wakashio.com anime_ids and location_ids are filled in 2-m3 and 2-m6. [coords] Coordinates from the GSI address search (lot (banchi)); 54 m from the Google Maps position."
 }

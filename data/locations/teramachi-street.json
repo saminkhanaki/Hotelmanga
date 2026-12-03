@@ -1,0 +1,44 @@
+{
+  "id": "teramachi-street",
+  "type": "location",
+  "country": "JP",
+  "status": "verified",
+  "verified_by": "Samin",
+  "verified_on": "2026-12-03",
+  "updated": "2026-12-03",
+  "sources": [
+    {
+      "url": "https://ja.wikipedia.org/wiki/%E5%AF%BA%E7%94%BA%E9%80%9A",
+      "supports": "Japanese Wikipedia article on the place: name, location and background",
+      "accessed": "2026-12-03"
+    },
+    {
+      "url": "https://www.openstreetmap.org/way/481603641",
+      "supports": "OpenStreetMap object used for the coordinates and the address - © OpenStreetMap contributors",
+      "accessed": "2026-12-02"
+    }
+  ],
+  "interests": [
+    "traditional-culture",
+    "manga-culture"
+  ],
+  "anime_ids": [],
+  "name_en": "Teramachi Shopping Street",
+  "name_jp": "寺町通",
+  "place_type": "street",
+  "prefecture": "Kyoto",
+  "city": "Kyoto",
+  "lat": 35.0061636,
+  "lng": 135.7669418,
+  "address": "",
+  "scene_note": "A covered shopping street running north from Kyoto Imperial Palace, with old craft shops and several second-hand book and manga shops.",
+  "match_confidence": "well-documented",
+  "how_to_get_there": "Subway Karasuma Line, Karasuma Oike Station, 3 min walk",
+  "best_time": "Weekday morning",
+  "visit_minutes": 60,
+  "free_entry": true,
+  "photo_rules": "Keep to one side of the street so shoppers can pass.",
+  "nearest_hotel_ids": [],
+  "images": [],
+  "notes": "Traditional culture / otaku-area location (no anime link). OSM name: 寺町通."
+}

@@ -1,0 +1,55 @@
+{
+  "id": "noshiyado-kanaguya",
+  "type": "location",
+  "country": "JP",
+  "status": "verified",
+  "verified_by": "Samin",
+  "verified_on": "2026-12-03",
+  "updated": "2026-12-03",
+  "sources": [
+    {
+      "url": "https://ja.wikipedia.org/wiki/%E6%B8%8B%E6%B8%A9%E6%B3%89",
+      "supports": "Japanese Wikipedia entry about the group of old inns that includes Kanaguya",
+      "accessed": "2026-12-03"
+    },
+    {
+      "url": "https://rica0867.livedoor.blog/archives/9089132.html",
+      "supports": "Source given by Samin in the 2-m4 review: names the place as a pilgrimage spot for the anime",
+      "accessed": "2026-12-03"
+    },
+    {
+      "url": "https://anitabi.jp/spots/1931",
+      "supports": "Source given by Samin in the 2-m4 review: names the place as a pilgrimage spot for the anime",
+      "accessed": "2026-12-03"
+    },
+    {
+      "url": "https://www.openstreetmap.org/node/6622278085",
+      "supports": "OpenStreetMap object used for the coordinates - © OpenStreetMap contributors",
+      "accessed": "2026-12-03"
+    }
+  ],
+  "interests": [
+    "anime-pilgrimage"
+  ],
+  "anime_ids": [
+    "spirited-away"
+  ],
+  "name_en": "Rekishi-no-Yado Kanaguya",
+  "name_jp": "歴史の宿 金具屋",
+  "place_type": "other",
+  "prefecture": "Nagano",
+  "city": "Yamanouchi",
+  "lat": 36.73473,
+  "lng": 138.432931,
+  "address": "長野県下高井郡山ノ内町平穏2202",
+  "scene_note": "The old inn of the historic inn group, known for the narrow corridors and the multi-storey wooden guest house that stand in for the confusing inside of the bathhouse.",
+  "match_confidence": "official",
+  "how_to_get_there": "Nagano Station, then a bus and a taxi to the inn",
+  "best_time": "Weekday; book well ahead for a room",
+  "visit_minutes": 90,
+  "free_entry": false,
+  "photo_rules": "A working inn - ask the staff before photographing the corridors and the rooms.",
+  "nearest_hotel_ids": [],
+  "images": [],
+  "notes": "our own article puts this inn in Shibu Onsen, our hotel record in Yamanouchi, Nagano - 2-m4 must settle which town it is"
+}

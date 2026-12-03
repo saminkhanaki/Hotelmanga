@@ -1,0 +1,50 @@
+{
+  "id": "hakone-yumoto-eva-ya",
+  "type": "location",
+  "country": "JP",
+  "status": "verified",
+  "verified_by": "Samin",
+  "verified_on": "2026-12-03",
+  "updated": "2026-12-03",
+  "sources": [
+    {
+      "url": "http://www.hakoneyumoto.com/shopping/15",
+      "supports": "Hakone-Yumoto Tourism Association page stating the store is the official Evangelion shop on the station's first floor",
+      "accessed": "2026-12-02"
+    },
+    {
+      "url": "https://anitabi.jp/works/14",
+      "supports": "AniTabi pilgrimage map listing the official shop as the first stop for fans",
+      "accessed": "2026-12-02"
+    },
+    {
+      "url": "https://www.openstreetmap.org/way/235933667",
+      "supports": "OpenStreetMap object used for the coordinates - © OpenStreetMap contributors",
+      "accessed": "2026-12-02"
+    }
+  ],
+  "interests": [
+    "anime-pilgrimage"
+  ],
+  "anime_ids": [
+    "neon-genesis-evangelion"
+  ],
+  "name_en": "Hakone-Yumoto E va Ya (official Evangelion store)",
+  "name_jp": "箱根湯本えゔぁ屋",
+  "place_type": "shop",
+  "prefecture": "Kanagawa",
+  "city": "Hakone",
+  "lat": 35.2331952,
+  "lng": 139.1034651,
+  "address": "神奈川県足柄下郡箱根町湯本字白石下707-1（箱根湯本駅1F）",
+  "scene_note": "A small official merchandise counter on the station concourse with a NERV-marked curtain and soft-serve in the colours of the main robot - the easiest place to pick up location-only goods on the way into the area the film calls Tokyo-3.",
+  "match_confidence": "official",
+  "how_to_get_there": "Hakone Tozan Railway Hakone-Yumoto Station, first floor right by the platform",
+  "best_time": "Weekday morning; the station is a bottleneck at weekends",
+  "visit_minutes": 20,
+  "free_entry": true,
+  "photo_rules": "Photograph the goods and the curtain, not other customers.",
+  "nearest_hotel_ids": [],
+  "images": [],
+  "notes": ""
+}

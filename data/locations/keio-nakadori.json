@@ -1,0 +1,50 @@
+{
+  "id": "keio-nakadori",
+  "type": "location",
+  "country": "JP",
+  "status": "verified",
+  "verified_by": "Samin",
+  "verified_on": "2026-12-03",
+  "updated": "2026-12-03",
+  "sources": [
+    {
+      "url": "https://www.city.minato.tokyo.jp/citypromotion/manhole.html",
+      "supports": "Minato City's official page listing the street entrance as one of the seven manhole sites",
+      "accessed": "2026-12-02"
+    },
+    {
+      "url": "https://sailormoon-official.com/information/post_1297.php",
+      "supports": "Official Sailor Moon project page giving the same address",
+      "accessed": "2026-12-02"
+    },
+    {
+      "url": "https://www.openstreetmap.org/way/207527847",
+      "supports": "OpenStreetMap object used for the coordinates - © OpenStreetMap contributors",
+      "accessed": "2026-12-02"
+    }
+  ],
+  "interests": [
+    "anime-pilgrimage"
+  ],
+  "anime_ids": [
+    "sailor-moon"
+  ],
+  "name_en": "Keio Nakadori Shopping Street",
+  "name_jp": "慶應仲通り商店街",
+  "place_type": "street",
+  "prefecture": "Tokyo",
+  "city": "Minato",
+  "lat": 35.6478009,
+  "lng": 139.7460299,
+  "address": "東京都港区芝5丁目20番先",
+  "scene_note": "A covered shopping street near the old school of the author, where the character first appeared in an earlier series; the lemon-yellow manhole outside marks one of the earliest locations in Tokyo.",
+  "match_confidence": "official",
+  "how_to_get_there": "JR Shimbashi Station, about 10 min on foot",
+  "best_time": "Late afternoon on a weekday",
+  "visit_minutes": 15,
+  "free_entry": true,
+  "photo_rules": "Do not block the entrance; ask before photographing inside the shops.",
+  "nearest_hotel_ids": [],
+  "images": [],
+  "notes": ""
+}

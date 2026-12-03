@@ -1,0 +1,50 @@
+{
+  "id": "shugakuin-station",
+  "type": "location",
+  "country": "JP",
+  "status": "verified",
+  "verified_by": "Samin",
+  "verified_on": "2026-12-03",
+  "updated": "2026-12-03",
+  "sources": [
+    {
+      "url": "https://www.animepilgrimage.com/ja/maps/anime/nDcjBFyJt97tX0kT9a3i/k-on",
+      "supports": "Discovery cross-check: the scene-to-place database lists this station in the anime's commute sequence",
+      "accessed": "2026-12-02"
+    },
+    {
+      "url": "https://libert.co.jp/pilgrimage-guild/keion-anime-pilgrimage",
+      "supports": "Independent pilgrimage guide describing the same station as the commute spot",
+      "accessed": "2026-12-02"
+    },
+    {
+      "url": "https://www.openstreetmap.org/node/3964246752",
+      "supports": "OpenStreetMap object used for the coordinates - © OpenStreetMap contributors",
+      "accessed": "2026-12-02"
+    }
+  ],
+  "interests": [
+    "anime-pilgrimage"
+  ],
+  "anime_ids": [
+    "k-on"
+  ],
+  "name_en": "Shugakuin Station",
+  "name_jp": "修学院駅",
+  "place_type": "station",
+  "prefecture": "Kyoto",
+  "city": "Kyoto",
+  "lat": 35.0502462,
+  "lng": 135.7904061,
+  "address": "京都市左京区山端一期町14-10",
+  "scene_note": "The quiet hillside halt on the Eizan line used for the girls' school commute, with the same residential streets and bridge around it.",
+  "match_confidence": "well-documented",
+  "how_to_get_there": "Eizan Eizan Main Line Shugakuin Station, 4 min from Demachiyanagi",
+  "best_time": "Weekday morning, when a local train is arriving",
+  "visit_minutes": 20,
+  "free_entry": true,
+  "photo_rules": "Stand behind the yellow line and keep the platform clear.",
+  "nearest_hotel_ids": [],
+  "images": [],
+  "notes": ""
+}

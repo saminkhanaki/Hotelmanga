@@ -1,0 +1,50 @@
+{
+  "id": "sound-euphonium-ikawa-waterworks",
+  "type": "location",
+  "country": "JP",
+  "status": "verified",
+  "verified_by": "Samin",
+  "verified_on": "2026-12-03",
+  "updated": "2026-12-03",
+  "sources": [
+    {
+      "url": "https://www.city.uji.kyoto.jp/site/murasaki/70217.html",
+      "supports": "Uji City's official series page including the waterworks in the location material",
+      "accessed": "2026-12-02"
+    },
+    {
+      "url": "https://www.keihan.co.jp/euphonium",
+      "supports": "Keihan Group's official series page",
+      "accessed": "2026-12-02"
+    },
+    {
+      "url": "https://www.openstreetmap.org/way/1032923225",
+      "supports": "OpenStreetMap object used for the coordinates - © OpenStreetMap contributors",
+      "accessed": "2026-12-02"
+    }
+  ],
+  "interests": [
+    "anime-pilgrimage"
+  ],
+  "anime_ids": [
+    "sound-euphonium"
+  ],
+  "name_en": "Ikawa Waterworks (former pumping station)",
+  "name_jp": "井川用水機場（井川排水機場）",
+  "place_type": "landmark",
+  "prefecture": "Kyoto",
+  "city": "Uji",
+  "lat": 34.8955576,
+  "lng": 135.8020214,
+  "address": "京都府宇治市木幡",
+  "scene_note": "The brick-lined water channel and the pumping house on the Ikawa river, which carried mountain water down to the town, are the industrial-countryside setting the series uses for the old aqueduct walks.",
+  "match_confidence": "official",
+  "how_to_get_there": "From Keihan Uji Station walk about fifteen minutes north along the river to the wooden bridge over the channel",
+  "best_time": "Early morning or late afternoon, when the light falls into the channel",
+  "visit_minutes": 45,
+  "free_entry": true,
+  "photo_rules": "Free to view from the public paths and the bridge. Do not climb down onto the channel bed or the machinery.",
+  "nearest_hotel_ids": [],
+  "images": [],
+  "notes": ""
+}

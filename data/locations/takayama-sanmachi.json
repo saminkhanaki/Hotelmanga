@@ -1,0 +1,56 @@
+{
+  "id": "takayama-sanmachi",
+  "type": "location",
+  "country": "JP",
+  "status": "verified",
+  "verified_by": "Samin",
+  "verified_on": "2026-12-03",
+  "updated": "2026-12-03",
+  "sources": [
+    {
+      "url": "https://www.hidatakayama.or.jp/spot/detail_1101.html",
+      "supports": "Official Takayama City Tourism Association guide to the three preserved blocks of the old town",
+      "accessed": "2026-12-02"
+    },
+    {
+      "url": "https://animetourism88.com/en/places/hyouka/",
+      "supports": "Anime Spot 88 entry no. 95 (Anime Tourism Association with Takayama City): the historic district of the town is the area of the series",
+      "accessed": "2026-12-02"
+    },
+    {
+      "url": "https://www.animepilgrimage.com/maps/anime/EOXrs8aYwsclgT0TcA91/hyouka",
+      "supports": "Anime Pilgrimage spot list, cross-checked: lists the old town streets of Takayama for the opening sequence",
+      "accessed": "2026-12-02"
+    },
+    {
+      "url": "https://www.openstreetmap.org/node/4341705794",
+      "supports": "OpenStreetMap object used for the coordinates - © OpenStreetMap contributors",
+      "accessed": "2026-12-03"
+    }
+  ],
+  "interests": [
+    "traditional-culture",
+    "anime-pilgrimage"
+  ],
+  "anime_ids": [
+    "hyouka"
+  ],
+  "name_en": "Takayama Old Town (Sanmachi)",
+  "name_jp": "高山市 古い町並",
+  "place_type": "street",
+  "prefecture": "Gifu",
+  "city": "Takayama",
+  "lat": 36.1408745,
+  "lng": 137.2596623,
+  "address": "岐阜県高山市本町・上三之町",
+  "scene_note": "Three preserved blocks of wooden merchant houses from the Edo period, with the festival floats passing through in spring and autumn. The series walks its main characters through these streets in the opening.",
+  "match_confidence": "official",
+  "how_to_get_there": "JR Takayama Station, 10 min on foot",
+  "best_time": "Early morning, and on Sunday mornings for the market street",
+  "visit_minutes": 90,
+  "free_entry": true,
+  "photo_rules": "Private houses and small museums - do not photograph inside without paying or permission.",
+  "nearest_hotel_ids": [],
+  "images": [],
+  "notes": "moved from the non-anime list in 2-m3b because the old town is the main setting of Hyouka Point fixed in 2-m4 round 2: point was the middle of the Takayama city boundary; now the old streets themselves."
+}

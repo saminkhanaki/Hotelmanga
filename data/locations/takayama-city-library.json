@@ -1,0 +1,65 @@
+{
+  "id": "takayama-city-library",
+  "type": "location",
+  "country": "JP",
+  "status": "verified",
+  "verified_by": "Samin",
+  "verified_on": "2026-12-03",
+  "updated": "2026-12-03",
+  "sources": [
+    {
+      "url": "https://ja.wikipedia.org/wiki/%E9%AB%98%E5%B1%B1%E5%B8%82%E5%9B%B3%E6%9B%B8%E9%A4%A8",
+      "supports": "Japanese Wikipedia entry with the library building, the modern literature museum and the opening hours",
+      "accessed": "2026-12-02"
+    },
+    {
+      "url": "https://www.animepilgrimage.com/maps/anime/EOXrs8aYwsclgT0TcA91/hyouka",
+      "supports": "Anime Pilgrimage spot list, cross-checked: lists Takayama City Main Library for episode 18",
+      "accessed": "2026-12-02"
+    },
+    {
+      "url": "https://www.city.takayama.lg.jp/",
+      "supports": "Official Takayama City site - the library runs in the Kanshokan building with the modern literature museum",
+      "accessed": "2026-12-02"
+    },
+    {
+      "url": "https://www.hidatakayama.or.jp/spot/detail_1173.html",
+      "supports": "Official Takayama spot page stating the library is a stage of the anime and a popular pilgrimage stop",
+      "accessed": "2026-12-02"
+    },
+    {
+      "url": "https://www.hidatakayama.or.jp/modelCourse/detail_35.html",
+      "supports": "The city's official pilgrimage course with the library as a stop",
+      "accessed": "2026-12-02"
+    },
+    {
+      "url": "https://www.openstreetmap.org/node/1421002910",
+      "supports": "OpenStreetMap object used for the coordinates - © OpenStreetMap contributors",
+      "accessed": "2026-12-02"
+    }
+  ],
+  "interests": [
+    "anime-pilgrimage"
+  ],
+  "anime_ids": [
+    "hyouka"
+  ],
+  "name_en": "Takayama City Library (Kanshokan)",
+  "name_jp": "高山市図書館",
+  "place_type": "other",
+  "prefecture": "Gifu",
+  "city": "Takayama",
+  "lat": 36.1434919,
+  "lng": 137.2624274,
+  "address": "岐阜県高山市馬場町2丁目",
+  "scene_note": "The library where the club spends its evenings in episode 18, standing in the same building as the modern literature museum of the town.",
+  "match_confidence": "official",
+  "how_to_get_there": "JR Takayama Station, 12 min on foot",
+  "best_time": "Weekday daytime; closed on Mondays and some holidays",
+  "visit_minutes": 30,
+  "free_entry": true,
+  "photo_rules": "Reading room - keep quiet and do not photograph other readers.",
+  "nearest_hotel_ids": [],
+  "images": [],
+  "notes": "scene reference: EP18 - the library (Anime Pilgrimage spot list)"
+}

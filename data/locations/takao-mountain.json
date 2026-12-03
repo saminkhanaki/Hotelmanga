@@ -1,0 +1,55 @@
+{
+  "id": "takao-mountain",
+  "type": "location",
+  "country": "JP",
+  "status": "verified",
+  "verified_by": "Samin",
+  "verified_on": "2026-12-03",
+  "updated": "2026-12-03",
+  "sources": [
+    {
+      "url": "https://www.anitabi.jp/works/2",
+      "supports": "AniTabi anime pilgrimage map: lists Mt Takao as the model for the mountain training where the breathing technique is learnt",
+      "accessed": "2026-12-02"
+    },
+    {
+      "url": "https://ja.wikipedia.org/wiki/%E9%AB%98%E5%B0%BE%E5%B1%B1",
+      "supports": "Japanese Wikipedia entry with the mountain, the trail and the access from the city",
+      "accessed": "2026-12-02"
+    },
+    {
+      "url": "https://www.gotokyo.org/en/spot/21/index.html",
+      "supports": "Official Tokyo tourism guide (GO TOKYO) - Takao is a Tokyo nature destination with official walking routes",
+      "accessed": "2026-12-02"
+    },
+    {
+      "url": "https://www.openstreetmap.org/node/676637945",
+      "supports": "OpenStreetMap object used for the coordinates - © OpenStreetMap contributors",
+      "accessed": "2026-12-02"
+    }
+  ],
+  "interests": [
+    "anime-pilgrimage"
+  ],
+  "anime_ids": [
+    "demon-slayer"
+  ],
+  "name_en": "Mt Takao",
+  "name_jp": "高尾山",
+  "place_type": "nature",
+  "prefecture": "Tokyo",
+  "city": "Hachioji",
+  "lat": 35.6310943,
+  "lng": 139.2560936,
+  "address": "東京都八王子市高尾町",
+  "scene_note": "The forested mountain west of Tokyo that stands in for the long mountain training in the first episodes, when the main character has to master his breathing.",
+  "match_confidence": "well-documented",
+  "how_to_get_there": "JR Takachuo Station, then the cable car or the walk up",
+  "best_time": "Weekday morning; the leaves are best in late autumn",
+  "visit_minutes": 180,
+  "free_entry": true,
+  "photo_rules": "Keep to the marked trails, take your rubbish with you and do not use loudspeakers.",
+  "nearest_hotel_ids": [],
+  "images": [],
+  "notes": "scene reference: EP1-EP5 - the mountain training (AniTabi anime pilgrimage map)"
+}

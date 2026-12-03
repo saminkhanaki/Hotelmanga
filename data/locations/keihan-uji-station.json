@@ -1,0 +1,55 @@
+{
+  "id": "keihan-uji-station",
+  "type": "location",
+  "country": "JP",
+  "status": "verified",
+  "verified_by": "Samin",
+  "verified_on": "2026-12-03",
+  "updated": "2026-12-03",
+  "sources": [
+    {
+      "url": "https://www.city.uji.kyoto.jp/site/murasaki/62972.html",
+      "supports": "Official Uji City page of the collaboration between the city, Keihan and the series",
+      "accessed": "2026-12-02"
+    },
+    {
+      "url": "https://www.anitabi.jp/works/17",
+      "supports": "AniTabi anime pilgrimage map: lists the modern station building that is drawn faithfully in the series",
+      "accessed": "2026-12-02"
+    },
+    {
+      "url": "https://ja.wikipedia.org/wiki/%E4%BA%AC%E9%98%AA%E5%AE%87%E6%B2%BB%E9%A7%85",
+      "supports": "Japanese Wikipedia entry with the station and its line",
+      "accessed": "2026-12-02"
+    },
+    {
+      "url": "https://www.openstreetmap.org/node/3889014811",
+      "supports": "OpenStreetMap object used for the coordinates - © OpenStreetMap contributors",
+      "accessed": "2026-12-03"
+    }
+  ],
+  "interests": [
+    "anime-pilgrimage"
+  ],
+  "anime_ids": [
+    "sound-euphonium"
+  ],
+  "name_en": "Keihan Uji Station",
+  "name_jp": "京阪宇治駅",
+  "place_type": "station",
+  "prefecture": "Kyoto",
+  "city": "Uji",
+  "lat": 34.8945835,
+  "lng": 135.8063336,
+  "address": "京都府宇治市宇治乙方",
+  "scene_note": "The station the girls use for their school trip, drawn almost exactly as the modern building stands today, and the town and the railway company run joint series events.",
+  "match_confidence": "official",
+  "how_to_get_there": "Keihan Uji Line from Kyoto",
+  "best_time": "Weekday morning",
+  "visit_minutes": 15,
+  "free_entry": true,
+  "photo_rules": "Do not block the gates and keep off the tracks.",
+  "nearest_hotel_ids": [],
+  "images": [],
+  "notes": "scene reference: the school trip (AniTabi anime pilgrimage map, Uji City collaboration page) Point fixed in 2-m4 round 2: point was a bike rental; now the station."
+}

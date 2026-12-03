@@ -1,0 +1,50 @@
+{
+  "id": "sakuragaoka-hachiman-shrine",
+  "type": "location",
+  "country": "JP",
+  "status": "verified",
+  "verified_by": "Samin",
+  "verified_on": "2026-12-03",
+  "updated": "2026-12-03",
+  "sources": [
+    {
+      "url": "https://www.hidatakayama.or.jp/spot/",
+      "supports": "Official Takayama City Tourism Association guide: the shrine at the end of the old town with the float museum and the festival museum inside its grounds",
+      "accessed": "2026-12-02"
+    },
+    {
+      "url": "https://www.animepilgrimage.com/maps/anime/EOXrs8aYwsclgT0TcA91/hyouka",
+      "supports": "Anime Pilgrimage spot list, cross-checked: lists Sakuragaoka Hachiman Shrine for episode 4",
+      "accessed": "2026-12-02"
+    },
+    {
+      "url": "https://www.openstreetmap.org/W/490918181",
+      "supports": "OpenStreetMap object used for the coordinates - © OpenStreetMap contributors",
+      "accessed": "2026-12-02"
+    }
+  ],
+  "interests": [
+    "anime-pilgrimage"
+  ],
+  "anime_ids": [
+    "hyouka"
+  ],
+  "name_en": "Sakuragaoka Hachiman Shrine",
+  "name_jp": "櫻山八幡宮",
+  "place_type": "shrine",
+  "prefecture": "Gifu",
+  "city": "Takayama",
+  "lat": 36.1486053,
+  "lng": 137.2604178,
+  "address": "岐阜県高山市本町1丁目",
+  "scene_note": "The shrine where the autumn festival of the town is held, at the end of the old street with the biggest festival floats kept in its grounds.",
+  "match_confidence": "well-documented",
+  "how_to_get_there": "JR Takayama Station, 20 min on foot or a short bus",
+  "best_time": "Weekday; the autumn festival in October is the busiest time",
+  "visit_minutes": 40,
+  "free_entry": true,
+  "photo_rules": "A working shrine - keep the approach clear and be quiet during the ceremonies.",
+  "nearest_hotel_ids": [],
+  "images": [],
+  "notes": "scene reference: EP4 (Anime Pilgrimage spot list)"
+}

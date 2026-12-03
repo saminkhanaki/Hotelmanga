@@ -1,0 +1,52 @@
+{
+  "id": "slam-dunk",
+  "type": "anime",
+  "country": "JP",
+  "status": "verified",
+  "verified_by": "Samin",
+  "verified_on": "2026-12-03",
+  "updated": "2026-12-03",
+  "sources": [
+    {
+      "url": "https://slamdunk-movie.jp/",
+      "supports": "Official site (title, year, studio)",
+      "accessed": "2026-12-02"
+    },
+    {
+      "url": "https://anilist.co/anime/170",
+      "supports": "AniList record used for the popularity number (75,388 members), the score and the studio",
+      "accessed": "2026-12-02"
+    },
+    {
+      "url": "https://animetourism88.com/en/places/yowamushi-pedal/",
+      "supports": "Anime Tourism Association list entry no. 80 for Yowamushi Pedal (Slam Dunk) in Hakone/Kawagoe",
+      "accessed": "2026-12-02"
+    }
+  ],
+  "title_en": "Slam Dunk",
+  "title_jp": "SLAM DUNK",
+  "year": 1990,
+  "studio": "Toei Animation",
+  "kind": "tv",
+  "popularity_tier": 1,
+  "pilgrimage_value": 2,
+  "regions": [
+    "Kanto"
+  ],
+  "traditional_culture_tie": false,
+  "location_ids": [
+    "eno-shima",
+    "inamuragasaki",
+    "slam-dunk-kamakura-koukou-mae-crossing",
+    "kamakura-kokomae-station",
+    "kamakura-station",
+    "katase-eno-shima-station",
+    "shichirigahama-beach",
+    "slam-dunk-hiratsuka-gymnasium",
+    "slam-dunk-ishida-kinen-gymnasium",
+    "slam-dunk-kamakura-seaside-park",
+    "slam-dunk-ootake-city-gymnasium"
+  ],
+  "article_ids": [],
+  "notes": "Popularity 75,388 members on MyAnimeList (AniList mirror, checked 2026-12-02). Scored in 03-Phase2-Build/anime-scoring.md."
+}

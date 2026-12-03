@@ -1,0 +1,60 @@
+{
+  "id": "yakusugi-museum",
+  "type": "location",
+  "country": "JP",
+  "status": "verified",
+  "verified_by": "Samin",
+  "verified_on": "2026-12-03",
+  "updated": "2026-12-03",
+  "sources": [
+    {
+      "url": "https://www.town.yakushima.kagoshima.jp/soshiki/kanko_machizukuri/kankosushin/kankospot/kankoshisetu/826.html",
+      "supports": "Yakushima Town official tourism page describing the museum and its tree exhibit",
+      "accessed": "2026-12-02"
+    },
+    {
+      "url": "https://yakukan.jp/spot/6995.html",
+      "supports": "Official Yakushima Tourism Association listing the museum",
+      "accessed": "2026-12-02"
+    },
+    {
+      "url": "https://www.out.com/photography/princess-mononoke-japanese-forest-inspiration-explained-pictures",
+      "supports": "Source given by Samin in the 2-m4 review: names the place as a pilgrimage spot for the anime",
+      "accessed": "2026-12-03"
+    },
+    {
+      "url": "https://anitabi.jp/works/47",
+      "supports": "Source given by Samin in the 2-m4 review: names the place as a pilgrimage spot for the anime",
+      "accessed": "2026-12-03"
+    },
+    {
+      "url": "https://www.openstreetmap.org/way/772120363",
+      "supports": "OpenStreetMap object used for the coordinates - © OpenStreetMap contributors",
+      "accessed": "2026-12-02"
+    }
+  ],
+  "interests": [
+    "anime-pilgrimage"
+  ],
+  "anime_ids": [
+    "princess-mononoke"
+  ],
+  "name_en": "Yakusugi Museum",
+  "name_jp": "屋久杉自然館",
+  "place_type": "museum",
+  "prefecture": "Kagoshima",
+  "city": "Yakushima",
+  "lat": 30.3090547,
+  "lng": 130.6328709,
+  "address": "鹿児島県熊毛郡屋久島町安房2739-343",
+  "scene_note": "The island's own museum about the primeval forest the film's art direction drew on; the exhibits set up the climb and the shop sells island goods.",
+  "match_confidence": "official",
+  "how_to_get_there": "About 10 min walk from Yakushima Airport",
+  "best_time": "Before the Jomon Sugi trek, or on a rainy day",
+  "visit_minutes": 60,
+  "free_entry": false,
+  "photo_rules": "Photography allowed; no flash where exhibits are protected.",
+  "nearest_hotel_ids": [],
+  "images": [],
+  "notes": ""
+}

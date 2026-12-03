@@ -1,0 +1,50 @@
+{
+  "id": "chidorigafuchi-police-box",
+  "type": "location",
+  "country": "JP",
+  "status": "verified",
+  "verified_by": "Samin",
+  "verified_on": "2026-12-03",
+  "updated": "2026-12-03",
+  "sources": [
+    {
+      "url": "https://www.city.chiyoda.lg.jp/",
+      "supports": "Official Chiyoda City site - the police box and its purification booth stand in the Chidorigafuchi park",
+      "accessed": "2026-12-02"
+    },
+    {
+      "url": "https://www.animepilgrimage.com/maps/anime/owwojmBeyqQxduqOgajN/suzume",
+      "supports": "Anime Pilgrimage spot list, cross-checked: lists Chidorigafuchi Police Box as a Suzume location",
+      "accessed": "2026-12-02"
+    },
+    {
+      "url": "https://www.openstreetmap.org/way/43941104",
+      "supports": "OpenStreetMap object used for the coordinates - © OpenStreetMap contributors",
+      "accessed": "2026-12-02"
+    }
+  ],
+  "interests": [
+    "anime-pilgrimage"
+  ],
+  "anime_ids": [
+    "suzume"
+  ],
+  "name_en": "Chidorigafuchi Police Box",
+  "name_jp": "千鳥ヶ淵交番",
+  "place_type": "other",
+  "prefecture": "Tokyo",
+  "city": "Chiyoda",
+  "lat": 35.6857061,
+  "lng": 139.7448892,
+  "address": "東京都千代田区神田猿楽町",
+  "scene_note": "The little police box with the purification chime, used by Suzume when she has to clean herself after crawling out of the ground. The real booth still has the chime and the small garden in front of it.",
+  "match_confidence": "well-documented",
+  "how_to_get_there": "JR Akihabara Station, 10 min on foot",
+  "best_time": "Weekday morning; the park is quietest before 10:00",
+  "visit_minutes": 20,
+  "free_entry": true,
+  "photo_rules": "This is a working police box - keep the entrance clear, do not photograph officers, and keep noise down in the park.",
+  "nearest_hotel_ids": [],
+  "images": [],
+  "notes": "scene reference: film - Suzume (Anime Pilgrimage spot list)"
+}

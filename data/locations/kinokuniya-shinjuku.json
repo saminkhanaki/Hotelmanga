@@ -1,0 +1,50 @@
+{
+  "id": "kinokuniya-shinjuku",
+  "type": "location",
+  "country": "JP",
+  "status": "verified",
+  "verified_by": "Samin",
+  "verified_on": "2026-12-03",
+  "updated": "2026-12-03",
+  "sources": [
+    {
+      "url": "https://prtimes.jp/main/html/rd/p/000000260.000048489.html",
+      "supports": "Official publisher press release announcing the licensed tarot pop-up in the Shinjuku store",
+      "accessed": "2026-12-02"
+    },
+    {
+      "url": "https://store.kinokuniya.co.jp/event/dnshinjuku/",
+      "supports": "The store's own event page for the pop-up",
+      "accessed": "2026-12-02"
+    },
+    {
+      "url": "https://www.openstreetmap.org/way/55798488",
+      "supports": "OpenStreetMap object used for the coordinates - © OpenStreetMap contributors",
+      "accessed": "2026-12-02"
+    }
+  ],
+  "interests": [
+    "anime-pilgrimage"
+  ],
+  "anime_ids": [
+    "death-note"
+  ],
+  "name_en": "Kinokuniya Bookstore Shinjuku Main Store",
+  "name_jp": "紀伊國屋書店 新宿本店",
+  "place_type": "shop",
+  "prefecture": "Tokyo",
+  "city": "Shinjuku",
+  "lat": 35.6922368,
+  "lng": 139.7030236,
+  "address": "東京都新宿区新宿3丁目17-7",
+  "scene_note": "A licensed pop-up that rebuilt the visual world of the series through tarot merchandise on the ground floor of the Shinjuku branch, with the same format run in Osaka and Fukuoka.",
+  "match_confidence": "official",
+  "how_to_get_there": "JR Shinjuku Station, 1-2 min on foot",
+  "best_time": "During the pop-up window; check the store page for current dates",
+  "visit_minutes": 30,
+  "free_entry": true,
+  "photo_rules": "Photograph the display, not other customers.",
+  "nearest_hotel_ids": [],
+  "images": [],
+  "notes": ""
+}

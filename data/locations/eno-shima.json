@@ -1,0 +1,57 @@
+{
+  "id": "eno-shima",
+  "type": "location",
+  "country": "JP",
+  "status": "verified",
+  "verified_by": "Samin",
+  "verified_on": "2026-12-03",
+  "updated": "2026-12-03",
+  "sources": [
+    {
+      "url": "https://www.anitabi.jp/works/6",
+      "supports": "AniTabi anime pilgrimage map: lists the island and its shrine as the Shonan landmark that appears again and again in the series",
+      "accessed": "2026-12-02"
+    },
+    {
+      "url": "https://www.trip-kamakura.com/",
+      "supports": "Official Kamakura City Tourism Association guide with the Enoshima line and the island",
+      "accessed": "2026-12-02"
+    },
+    {
+      "url": "https://ja.wikipedia.org/wiki/%E6%B1%9F%E3%83%8E%E5%B3%B6",
+      "supports": "Japanese Wikipedia entry with the island, its shrine and the sea cave",
+      "accessed": "2026-12-02"
+    },
+    {
+      "url": "https://www.openstreetmap.org/relation/7397603",
+      "supports": "OpenStreetMap object used for the coordinates - © OpenStreetMap contributors",
+      "accessed": "2026-12-02"
+    }
+  ],
+  "interests": [
+    "nature",
+    "traditional-culture",
+    "anime-pilgrimage"
+  ],
+  "anime_ids": [
+    "slam-dunk"
+  ],
+  "name_en": "Enoshima Island",
+  "name_jp": "江ノ島",
+  "place_type": "nature",
+  "prefecture": "Kanagawa",
+  "city": "Fujisawa",
+  "lat": 35.3003396,
+  "lng": 139.4798445,
+  "address": "神奈川県藤沢市江の島",
+  "scene_note": "The island with its shrine above the sea, the Shonan landmark that stands behind the beach scenes of the series and behind the walk on the sand after the final match.",
+  "match_confidence": "well-documented",
+  "how_to_get_there": "JR Fujisawa Station, then Enoshima Electric Railway to Enoshima Station",
+  "best_time": "Weekday morning; summer evenings for the beach",
+  "visit_minutes": 180,
+  "free_entry": true,
+  "photo_rules": "Free to walk onto the island. The sea cave is ticketed; do not climb the rocks.",
+  "nearest_hotel_ids": [],
+  "images": [],
+  "notes": "moved from the non-anime list in 2-m3b because Enoshima is a Slam Dunk location as well"
+}

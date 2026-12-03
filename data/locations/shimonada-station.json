@@ -1,0 +1,60 @@
+{
+  "id": "shimonada-station",
+  "type": "location",
+  "country": "JP",
+  "status": "verified",
+  "verified_by": "Samin",
+  "verified_on": "2026-12-03",
+  "updated": "2026-12-03",
+  "sources": [
+    {
+      "url": "https://www.iyonet.jp/",
+      "supports": "Official Iyo City site for the area and the station",
+      "accessed": "2026-12-02"
+    },
+    {
+      "url": "https://anitabi.jp/spots/3445",
+      "supports": "Source given by Samin in the 2-m4 review: names the place as a pilgrimage spot for the anime",
+      "accessed": "2026-12-03"
+    },
+    {
+      "url": "https://www.rexby.com/colorcrrush/ttd/spirited-away-seaside-railway-station",
+      "supports": "Source given by Samin in the 2-m4 review: names the place as a pilgrimage spot for the anime",
+      "accessed": "2026-12-03"
+    },
+    {
+      "url": "https://en.japantravel.com/guide/5-spirited-away-locations-you-can-visit-in-japan/70235",
+      "supports": "Source given by Samin in the 2-m4 review: names the place as a pilgrimage spot for the anime",
+      "accessed": "2026-12-03"
+    },
+    {
+      "url": "https://www.openstreetmap.org/node/7834237031",
+      "supports": "OpenStreetMap object used for the coordinates - © OpenStreetMap contributors",
+      "accessed": "2026-12-02"
+    }
+  ],
+  "interests": [
+    "anime-pilgrimage"
+  ],
+  "anime_ids": [
+    "spirited-away"
+  ],
+  "name_en": "Shimonada Station",
+  "name_jp": "下灘駅",
+  "place_type": "station",
+  "prefecture": "Ehime",
+  "city": "Iyo",
+  "lat": 33.6554175,
+  "lng": 132.5894116,
+  "address": "愛媛県伊予市双海町大久保",
+  "scene_note": "A single-platform rural station above the sea, with nothing scheduled and nothing to do but watch the water - the closest thing in Japan to the railway platform by the ocean in the film.",
+  "match_confidence": "official",
+  "how_to_get_there": "JR Yosan Line to Shimonada Station (unstaffed); a taxi from Iyo is easier",
+  "best_time": "Late afternoon, with the light on the Seto Inland Sea",
+  "visit_minutes": 30,
+  "free_entry": true,
+  "photo_rules": "Stay on the platform and do not block the single track.",
+  "nearest_hotel_ids": [],
+  "images": [],
+  "notes": ""
+}

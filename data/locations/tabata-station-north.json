@@ -1,0 +1,50 @@
+{
+  "id": "tabata-station-north",
+  "type": "location",
+  "country": "JP",
+  "status": "verified",
+  "verified_by": "Samin",
+  "verified_on": "2026-12-03",
+  "updated": "2026-12-03",
+  "sources": [
+    {
+      "url": "https://anitabi.jp/works/7",
+      "supports": "AniTabi pilgrimage map listing the north exit as the station where the boy arrives in Tokyo",
+      "accessed": "2026-12-02"
+    },
+    {
+      "url": "https://anitabi.jp/news/121",
+      "supports": "AniTabi route guide repeating the station in the Tokyo walk for the film",
+      "accessed": "2026-12-02"
+    },
+    {
+      "url": "https://www.openstreetmap.org/way/934181414",
+      "supports": "OpenStreetMap object used for the coordinates - © OpenStreetMap contributors",
+      "accessed": "2026-12-02"
+    }
+  ],
+  "interests": [
+    "anime-pilgrimage"
+  ],
+  "anime_ids": [
+    "weathering-with-you"
+  ],
+  "name_en": "JR Tabata Station North Exit",
+  "name_jp": "JR田端駅北口",
+  "place_type": "station",
+  "prefecture": "Tokyo",
+  "city": "Kita",
+  "lat": 35.7383219,
+  "lng": 139.7606875,
+  "address": "東京都北区東田端1丁目",
+  "scene_note": "The first sight of Tokyo in the film: a suburban station with elevated tracks and a low-rise shopping street, still anonymous in the same way.",
+  "match_confidence": "fan-reported",
+  "how_to_get_there": "JR Joban Line Tabata Station, north exit",
+  "best_time": "Late afternoon on a weekday",
+  "visit_minutes": 15,
+  "free_entry": true,
+  "photo_rules": "The forecourt is a public street; do not stand in the roadway.",
+  "nearest_hotel_ids": [],
+  "images": [],
+  "notes": ""
+}

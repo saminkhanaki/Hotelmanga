@@ -1,0 +1,55 @@
+{
+  "id": "toyo-eiwa-jogakuin",
+  "type": "location",
+  "country": "JP",
+  "status": "verified",
+  "verified_by": "Samin",
+  "verified_on": "2026-12-03",
+  "updated": "2026-12-03",
+  "sources": [
+    {
+      "url": "https://www.city.minato.tokyo.jp/citypromotion/manhole.html",
+      "supports": "Minato City's official page stating this school is the model for the academy in the series",
+      "accessed": "2026-12-02"
+    },
+    {
+      "url": "https://sailormoon-official.com/information/post_1297.php",
+      "supports": "Official Sailor Moon project page giving the same address",
+      "accessed": "2026-12-02"
+    },
+    {
+      "url": "https://msearch.gsi.go.jp/address-search/AddressSearch?q=%E6%9D%B1%E4%BA%AC%E9%83%BD%E6%B8%AF%E5%8C%BA%E5%85%AD%E6%9C%AC%E6%9C%A85-6-14",
+      "supports": "GSI address search (出典：国土地理院) used for the coordinates",
+      "accessed": "2026-12-03"
+    },
+    {
+      "url": "https://www.openstreetmap.org/?mlat=35.660358&mlon=139.733932#map=17/35.660358/139.733932",
+      "supports": "OpenStreetMap object used for the coordinates - © OpenStreetMap contributors",
+      "accessed": "2026-12-03"
+    }
+  ],
+  "interests": [
+    "anime-pilgrimage"
+  ],
+  "anime_ids": [
+    "sailor-moon"
+  ],
+  "name_en": "Toyo Eiwa Jogakuin (model of T.A. Academy)",
+  "name_jp": "東洋英和女学院",
+  "place_type": "school",
+  "prefecture": "Tokyo",
+  "city": "Minato",
+  "lat": 35.660358,
+  "lng": 139.733932,
+  "address": "東京都港区六本木5丁目6番14号先",
+  "scene_note": "The private girls' school widely treated as the model for the academy in the series, with a manhole of the character and her guardians set into the pavement outside the entrance.",
+  "match_confidence": "official",
+  "how_to_get_there": "Metro Hanzomon or Toei Oedo line Roppongi, 8-10 min on foot",
+  "best_time": "Mornings before 8:00 or at weekends are calmer than school-run times",
+  "visit_minutes": 15,
+  "free_entry": true,
+  "photo_rules": "Outside a working school: do not enter the grounds and do not photograph pupils, teachers or parents.",
+  "nearest_hotel_ids": [],
+  "images": [],
+  "notes": "Point fixed in 2-m4 round 2: point was a bus stop; now the school's block."
+}

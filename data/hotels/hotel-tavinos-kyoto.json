@@ -8,11 +8,16 @@
       "url": "https://hotelmanga.com/stay/hotel-tavinos-kyoto.html",
       "supports": "Our own stay page: name, address, price, categories, amenities, nearby places.",
       "accessed": "2026-12-02"
+    },
+    {
+      "url": "https://www.openstreetmap.org/way/576805857",
+      "supports": "Coordinates: OpenStreetMap object \"Hotel Tavinos 京都\" (© OpenStreetMap contributors, ODbL).",
+      "accessed": "2026-12-02"
     }
   ],
   "verified_by": null,
   "verified_on": null,
-  "updated": "2026-12-02",
+  "updated": "2026-12-03",
   "name_en": "Hotel Tavinos Kyoto",
   "name_jp": "ホテルタビノス京都",
   "categories": [
@@ -23,8 +28,8 @@
   "prefecture": "Kyoto",
   "city": "Kyoto",
   "neighbourhood": "Shimogyo",
-  "lat": null,
-  "lng": null,
+  "lat": 34.996374,
+  "lng": 135.766303,
   "address": "199 Higashikujo Nishisannocho, Minami Ward, Kyoto 601-8004",
   "price_band": "mid",
   "price_note": "Price not stated on the page; band estimated from the hotel type.",
@@ -48,5 +53,5 @@
       "source_and_licence": "Existing image of our own site; licence to be confirmed in Part 5."
     }
   ],
-  "notes": "No price line on the page: price band estimated from the hotel type on the page - check in 2-m4. Access (from page): Kiyomizu-gojo Station (Keihan Main Line) — 3-min walk Listing tagline from stay.html: Demon Slayer · Mugen Train Base · Manga Rooms Page tags: Demon Slayer lat/lng not on the page - 2-m4 fills them. anime_ids and location_ids are filled in 2-m3 and 2-m6."
+  "notes": "No price line on the page: price band estimated from the hotel type on the page - check in 2-m4. Access (from page): Kiyomizu-gojo Station (Keihan Main Line) — 3-min walk Listing tagline from stay.html: Demon Slayer · Mugen Train Base · Manga Rooms Page tags: Demon Slayer anime_ids and location_ids are filled in 2-m3 and 2-m6. [coords] Coordinates from OpenStreetMap; Google Maps agrees within 17 m (2-m4 check). ADDRESS CONFLICT: OSM and Google both place the hotel on Kawaramachi-dori, Shimogyo Ward; the address above (Higashikujo, Minami Ward) is 1.6 km away and needs a human check against the hotel's official site."
 }

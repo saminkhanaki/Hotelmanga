@@ -1,0 +1,47 @@
+{
+  "id": "lucky-star",
+  "type": "anime",
+  "country": "JP",
+  "status": "verified",
+  "verified_by": "Samin",
+  "verified_on": "2026-12-03",
+  "updated": "2026-12-03",
+  "sources": [
+    {
+      "url": "https://www.kyotoanimation.co.jp/works/luckystar/",
+      "supports": "Official studio works page (title, year, studio)",
+      "accessed": "2026-12-03"
+    },
+    {
+      "url": "https://anilist.co/anime/1887",
+      "supports": "AniList record used for the popularity number (148,841 members), the score and the studio",
+      "accessed": "2026-12-02"
+    },
+    {
+      "url": "https://animetourism88.com/en/places/lucky-star/",
+      "supports": "Anime Tourism Association list entry no. 29 for Lucky Star in Kuki (Washimiya)",
+      "accessed": "2026-12-02"
+    }
+  ],
+  "title_en": "Lucky Star",
+  "title_jp": "らき☆すた",
+  "year": 2007,
+  "studio": "Kyoto Animation",
+  "kind": "tv",
+  "popularity_tier": 1,
+  "pilgrimage_value": 3,
+  "regions": [
+    "Kanto",
+    "Kansai"
+  ],
+  "traditional_culture_tie": true,
+  "location_ids": [
+    "kuki-chamber-washimiya",
+    "seven-eleven-washimiya",
+    "washimiya-shopping-street",
+    "washimiya-shrine",
+    "washimiya-station"
+  ],
+  "article_ids": [],
+  "notes": "Popularity 148,841 members on MyAnimeList (AniList mirror, checked 2026-12-02). Scored in 03-Phase2-Build/anime-scoring.md."
+}

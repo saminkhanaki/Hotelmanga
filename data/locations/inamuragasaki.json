@@ -1,0 +1,55 @@
+{
+  "id": "inamuragasaki",
+  "type": "location",
+  "country": "JP",
+  "status": "verified",
+  "verified_by": "Samin",
+  "verified_on": "2026-12-03",
+  "updated": "2026-12-03",
+  "sources": [
+    {
+      "url": "https://www.anitabi.jp/works/6",
+      "supports": "AniTabi anime pilgrimage map: lists the cape as the model for the sunset and shore scenes",
+      "accessed": "2026-12-02"
+    },
+    {
+      "url": "https://www.trip-kamakura.com/",
+      "supports": "Official Kamakura City Tourism Association guide - the cape is a listed seaside spot with the view over Enoshima and Fuji",
+      "accessed": "2026-12-02"
+    },
+    {
+      "url": "https://ja.wikipedia.org/wiki/%E7%A8%B2%E6%9D%91%E3%83%B6%E5%B4%8E",
+      "supports": "Japanese Wikipedia entry with the cape and its walking path",
+      "accessed": "2026-12-02"
+    },
+    {
+      "url": "https://www.openstreetmap.org/node/6308019819",
+      "supports": "OpenStreetMap object used for the coordinates - © OpenStreetMap contributors",
+      "accessed": "2026-12-03"
+    }
+  ],
+  "interests": [
+    "anime-pilgrimage"
+  ],
+  "anime_ids": [
+    "slam-dunk"
+  ],
+  "name_en": "Inamuragasaki Cape",
+  "name_jp": "稲村ヶ崎",
+  "place_type": "nature",
+  "prefecture": "Kanagawa",
+  "city": "Kamakura",
+  "lat": 35.3016962,
+  "lng": 139.5254624,
+  "address": "神奈川県鎌倉市稲村ガ崎一丁目",
+  "scene_note": "The headland above the beach where the two characters talk in the series, with Enoshima and Mount Fuji in the same view as the drawing.",
+  "match_confidence": "well-documented",
+  "how_to_get_there": "Enoshima Electric Railway to Inamuragasaki Station, 5 min on foot",
+  "best_time": "Sunset; the path is lit until about 22:00",
+  "visit_minutes": 40,
+  "free_entry": true,
+  "photo_rules": "Cliff path - keep away from the edge in wind and do not climb the fence.",
+  "nearest_hotel_ids": [],
+  "images": [],
+  "notes": "scene reference: the sunset conversation scenes (AniTabi anime pilgrimage map) Point fixed in 2-m4 round 2: point had no OSM object; now the cape (稲村ガ崎)."
+}

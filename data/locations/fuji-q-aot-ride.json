@@ -1,0 +1,50 @@
+{
+  "id": "fuji-q-aot-ride",
+  "type": "location",
+  "country": "JP",
+  "status": "verified",
+  "verified_by": "Samin",
+  "verified_on": "2026-12-03",
+  "updated": "2026-12-03",
+  "sources": [
+    {
+      "url": "https://shingeki.tv/news/archives/8516",
+      "supports": "Official anime site announcing the ride opening 17 September 2024",
+      "accessed": "2026-12-02"
+    },
+    {
+      "url": "https://www.fujiq.jp/attraction/attack_on_taitan_2023.html",
+      "supports": "Fuji-Q Highland's own attraction page with price and rules",
+      "accessed": "2026-12-02"
+    },
+    {
+      "url": "https://www.openstreetmap.org/way/436975530",
+      "supports": "OpenStreetMap object used for the coordinates - © OpenStreetMap contributors",
+      "accessed": "2026-12-02"
+    }
+  ],
+  "interests": [
+    "anime-pilgrimage"
+  ],
+  "anime_ids": [
+    "attack-on-titan"
+  ],
+  "name_en": "Attack on Titan THE RIDE at Fuji-Q Highland",
+  "name_jp": "富士急ハイランド「進撃の巨人 THE RIDE -レベリオの決戦-」",
+  "place_type": "other",
+  "prefecture": "Yamanashi",
+  "city": "Fujiyoshida",
+  "lat": 35.4872817,
+  "lng": 138.7815551,
+  "address": "山梨県富士吉田市富士急ハイランド",
+  "scene_note": "A permanent ride inside the dome where you board as a new recruit and fight the titans on a 20-metre screen with footage made for Japan - the most substantial official anime ride in the country.",
+  "match_confidence": "official",
+  "how_to_get_there": "Fujikyu Line from JR Otsuka Station, about 50 min",
+  "best_time": "Weekday; queues are long at weekends",
+  "visit_minutes": 60,
+  "free_entry": false,
+  "photo_rules": "No photography during the ride; use the free lockers before boarding. Height limit 110 cm.",
+  "nearest_hotel_ids": [],
+  "images": [],
+  "notes": ""
+}

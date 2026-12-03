@@ -1,0 +1,50 @@
+{
+  "id": "conan-bridge",
+  "type": "location",
+  "country": "JP",
+  "status": "verified",
+  "verified_by": "Samin",
+  "verified_on": "2026-12-03",
+  "updated": "2026-12-03",
+  "sources": [
+    {
+      "url": "https://www.pref.tottori.lg.jp/289023.htm",
+      "supports": "Official Tottori Prefecture page for the Conan route, which passes the bridge with the character panels",
+      "accessed": "2026-12-02"
+    },
+    {
+      "url": "https://www.anitabi.jp/works/29",
+      "supports": "AniTabi anime pilgrimage map: lists the bridge with the panels on the railings",
+      "accessed": "2026-12-02"
+    },
+    {
+      "url": "https://www.openstreetmap.org/way/128950012",
+      "supports": "OpenStreetMap object used for the coordinates - © OpenStreetMap contributors",
+      "accessed": "2026-12-02"
+    }
+  ],
+  "interests": [
+    "anime-pilgrimage"
+  ],
+  "anime_ids": [
+    "detective-conan"
+  ],
+  "name_en": "Conan Bridge",
+  "name_jp": "コナン大橋",
+  "place_type": "landmark",
+  "prefecture": "Tottori",
+  "city": "Hokuei",
+  "lat": 35.4922025,
+  "lng": 133.7591709,
+  "address": "鳥取県東伯郡北栄町由良宿",
+  "scene_note": "The bridge on Conan Avenue whose railings carry panels of the detective and his friends, one of the favourite photo spots of the route.",
+  "match_confidence": "official",
+  "how_to_get_there": "On Conan Avenue, about 10 min on foot from Conan Station",
+  "best_time": "Weekday daytime",
+  "visit_minutes": 10,
+  "free_entry": true,
+  "photo_rules": "Road bridge - stand on the pavement and keep the traffic clear.",
+  "nearest_hotel_ids": [],
+  "images": [],
+  "notes": "scene reference: pilgrimage route (AniTabi anime pilgrimage map)"
+}

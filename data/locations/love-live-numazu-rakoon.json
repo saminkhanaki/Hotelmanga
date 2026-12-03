@@ -1,0 +1,50 @@
+{
+  "id": "love-live-numazu-rakoon",
+  "type": "location",
+  "country": "JP",
+  "status": "verified",
+  "verified_by": "Samin",
+  "verified_on": "2026-12-03",
+  "updated": "2026-12-03",
+  "sources": [
+    {
+      "url": "https://group.kadokawa.co.jp/information/promotional_topics/article-16025.html",
+      "supports": "KADOKAWA's official release on the collaboration with the building",
+      "accessed": "2026-12-02"
+    },
+    {
+      "url": "https://fragments-lovelive.com/",
+      "supports": "The franchise's official portal with the location walk",
+      "accessed": "2026-12-02"
+    },
+    {
+      "url": "https://www.openstreetmap.org/way/485968280",
+      "supports": "OpenStreetMap object used for the coordinates - © OpenStreetMap contributors",
+      "accessed": "2026-12-02"
+    }
+  ],
+  "interests": [
+    "anime-pilgrimage"
+  ],
+  "anime_ids": [
+    "love-live-sunshine"
+  ],
+  "name_en": "Numazu Rakoon (Yoshimoto Theatre)",
+  "name_jp": "沼津ラクーン",
+  "place_type": "landmark",
+  "prefecture": "Shizuoka",
+  "city": "Numazu",
+  "lat": 35.1013874,
+  "lng": 138.8596895,
+  "address": "静岡県沼津市大手町",
+  "scene_note": "The old department store right in front of the station, with the theatre inside it, is the setting of the official collaboration, with the pop-up shop, the themed theatre programme and the dedicated tie-up floor.",
+  "match_confidence": "official",
+  "how_to_get_there": "Directly opposite the north exit of Numazu Station",
+  "best_time": "Evenings during a collaboration period, when the exterior is lit up",
+  "visit_minutes": 60,
+  "free_entry": true,
+  "photo_rules": "The exterior and the street are free to photograph; the pop-up shop and the theatre have their own rules and performances may not be photographed.",
+  "nearest_hotel_ids": [],
+  "images": [],
+  "notes": ""
+}

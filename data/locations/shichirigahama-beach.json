@@ -1,0 +1,55 @@
+{
+  "id": "shichirigahama-beach",
+  "type": "location",
+  "country": "JP",
+  "status": "verified",
+  "verified_by": "Samin",
+  "verified_on": "2026-12-03",
+  "updated": "2026-12-03",
+  "sources": [
+    {
+      "url": "https://www.anitabi.jp/works/6",
+      "supports": "AniTabi anime pilgrimage map: lists the Shonan beach that appears repeatedly in the series, with the walk along the shore at sunset",
+      "accessed": "2026-12-02"
+    },
+    {
+      "url": "https://www.trip-kamakura.com/",
+      "supports": "Official Kamakura City Tourism Association guide - Shichirigahama is one of the main beaches of the city",
+      "accessed": "2026-12-02"
+    },
+    {
+      "url": "https://ja.wikipedia.org/wiki/%E4%B8%83%E9%87%8C%E3%83%B6%E6%B5%9C",
+      "supports": "Japanese Wikipedia entry with the beach and the train line above it",
+      "accessed": "2026-12-02"
+    },
+    {
+      "url": "https://www.openstreetmap.org/way/53750907",
+      "supports": "OpenStreetMap object used for the coordinates - © OpenStreetMap contributors",
+      "accessed": "2026-12-02"
+    }
+  ],
+  "interests": [
+    "anime-pilgrimage"
+  ],
+  "anime_ids": [
+    "slam-dunk"
+  ],
+  "name_en": "Shichirigahama Beach",
+  "name_jp": "七里ヶ浜海岸",
+  "place_type": "nature",
+  "prefecture": "Kanagawa",
+  "city": "Kamakura",
+  "lat": 35.3039934,
+  "lng": 139.5140657,
+  "address": "神奈川県鎌倉市七里ガ浜東一丁目",
+  "scene_note": "The long Shonan beach with the railway line on the sea side, used for the sunset conversations and the talks after a match in the series.",
+  "match_confidence": "well-documented",
+  "how_to_get_there": "Enoshima Electric Railway to Shichirigahama Station, then 5 min on foot",
+  "best_time": "Late afternoon and sunset; the beach is busy in July and August",
+  "visit_minutes": 45,
+  "free_entry": true,
+  "photo_rules": "Public beach - do not photograph close-up on the beach without consent and take your rubbish with you.",
+  "nearest_hotel_ids": [],
+  "images": [],
+  "notes": "scene reference: the beach scenes (AniTabi anime pilgrimage map)"
+}

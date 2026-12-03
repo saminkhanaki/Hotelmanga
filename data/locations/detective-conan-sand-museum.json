@@ -1,0 +1,50 @@
+{
+  "id": "detective-conan-sand-museum",
+  "type": "location",
+  "country": "JP",
+  "status": "verified",
+  "verified_by": "Samin",
+  "verified_on": "2026-12-03",
+  "updated": "2026-12-03",
+  "sources": [
+    {
+      "url": "https://www.pref.tottori.lg.jp/321863.htm",
+      "supports": "Tottori Prefecture's Mystery Tour page listing the museum as a stop",
+      "accessed": "2026-12-02"
+    },
+    {
+      "url": "https://www.pref.tottori.lg.jp/321874.htm",
+      "supports": "Tottori Prefecture's official route description",
+      "accessed": "2026-12-02"
+    },
+    {
+      "url": "https://www.openstreetmap.org/way/1420969865",
+      "supports": "OpenStreetMap object used for the coordinates - © OpenStreetMap contributors",
+      "accessed": "2026-12-02"
+    }
+  ],
+  "interests": [
+    "anime-pilgrimage"
+  ],
+  "anime_ids": [
+    "detective-conan"
+  ],
+  "name_en": "Tottori Sand Museum",
+  "name_jp": "砂の美術館",
+  "place_type": "museum",
+  "prefecture": "Tottori",
+  "city": "Tottori",
+  "lat": 35.5400934,
+  "lng": 134.2377854,
+  "address": "鳥取県鳥取市松上",
+  "scene_note": "The sand sculpture museum, whose exhibitions are rebuilt each year, is one of the stops on the prefectural Mystery Tour and belongs to the wider cluster of locations the series uses in this prefecture.",
+  "match_confidence": "official",
+  "how_to_get_there": "From Tottori Station take the bus for Kamakura-en or the city tour bus to the museum stop, just north of the dunes",
+  "best_time": "Late afternoon, when the hall's lighting is strongest; check the current exhibition first",
+  "visit_minutes": 75,
+  "free_entry": false,
+  "photo_rules": "Paid admission. Photography is generally permitted but flash is often restricted, and the hall is quiet by design.",
+  "nearest_hotel_ids": [],
+  "images": [],
+  "notes": ""
+}

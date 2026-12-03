@@ -1,0 +1,60 @@
+{
+  "id": "yasudaya-inn",
+  "type": "location",
+  "country": "JP",
+  "status": "verified",
+  "verified_by": "Samin",
+  "verified_on": "2026-12-03",
+  "updated": "2026-12-03",
+  "sources": [
+    {
+      "url": "https://numazukanko.jp/course/50030",
+      "supports": "Official Numazu tourism site - the ryokan in the Uchiura district is on the series route",
+      "accessed": "2026-12-02"
+    },
+    {
+      "url": "https://www.anitabi.jp/works/19",
+      "supports": "AniTabi anime pilgrimage map: lists the inn that appears in the series and the place where the writer of the novel wrote it",
+      "accessed": "2026-12-02"
+    },
+    {
+      "url": "https://group.kadokawa.co.jp/information/promotional_topics/article-16025.html",
+      "supports": "KADOKAWA's official release listing the inn among the model's locations",
+      "accessed": "2026-12-02"
+    },
+    {
+      "url": "https://fragments-lovelive.com/",
+      "supports": "The franchise's official portal with the location walk",
+      "accessed": "2026-12-02"
+    },
+    {
+      "url": "https://www.openstreetmap.org/way/403663193",
+      "supports": "OpenStreetMap object used for the coordinates - © OpenStreetMap contributors",
+      "accessed": "2026-12-02"
+    }
+  ],
+  "interests": [
+    "anime-pilgrimage"
+  ],
+  "anime_ids": [
+    "love-live-sunshine"
+  ],
+  "name_en": "Yasudaya Inn",
+  "name_jp": "安田屋旅館",
+  "place_type": "other",
+  "prefecture": "Shizuoka",
+  "city": "Numazu",
+  "lat": 35.0203068,
+  "lng": 138.8974099,
+  "address": "静岡県沼津市内浦三津19",
+  "scene_note": "The old inn of the Uchiura district that appears in the series, and the same inn where the writer of the novel that the series is based on stayed.",
+  "match_confidence": "official",
+  "how_to_get_there": "JR Numazu Station, then a bus to Uchiura and a short walk",
+  "best_time": "Weekday, with a booking if you want to stay",
+  "visit_minutes": 30,
+  "free_entry": false,
+  "photo_rules": "Ask the staff before photographing inside the building.",
+  "nearest_hotel_ids": [],
+  "images": [],
+  "notes": "scene reference: the inn of the series (AniTabi anime pilgrimage map)"
+}

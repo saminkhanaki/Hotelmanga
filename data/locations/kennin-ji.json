@@ -1,0 +1,43 @@
+{
+  "id": "kennin-ji",
+  "type": "location",
+  "country": "JP",
+  "status": "verified",
+  "verified_by": "Samin",
+  "verified_on": "2026-12-03",
+  "updated": "2026-12-03",
+  "sources": [
+    {
+      "url": "https://www.openstreetmap.org/way/760889100",
+      "supports": "OpenStreetMap object used for the coordinates and the address - © OpenStreetMap contributors",
+      "accessed": "2026-12-02"
+    },
+    {
+      "url": "https://www.kenninji.jp/",
+      "supports": "Official page of the place itself",
+      "accessed": "2026-12-02"
+    }
+  ],
+  "interests": [
+    "traditional-culture"
+  ],
+  "anime_ids": [],
+  "name_en": "Kennin-ji Temple",
+  "name_jp": "建仁寺",
+  "place_type": "temple",
+  "prefecture": "Kyoto",
+  "city": "Kyoto",
+  "lat": 35.0001782,
+  "lng": 135.7746022,
+  "address": "",
+  "scene_note": "The oldest Zen temple in Kyoto, with a garden of moss and stones in a narrow lot in the middle of the city.",
+  "match_confidence": "well-documented",
+  "how_to_get_there": "JR Kyoto Station, 15 min walk",
+  "best_time": "Late afternoon; the small garden is at its best then",
+  "visit_minutes": 30,
+  "free_entry": false,
+  "photo_rules": "Paid entry to the garden. Quiet is expected in the halls; do not photograph the monks.",
+  "nearest_hotel_ids": [],
+  "images": [],
+  "notes": "Traditional culture / otaku-area location (no anime link). OSM name: 建仁寺."
+}

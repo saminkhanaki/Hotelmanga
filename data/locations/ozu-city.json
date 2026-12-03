@@ -1,0 +1,43 @@
+{
+  "id": "ozu-city",
+  "type": "location",
+  "country": "JP",
+  "status": "verified",
+  "verified_by": "Samin",
+  "verified_on": "2026-12-03",
+  "updated": "2026-12-03",
+  "sources": [
+    {
+      "url": "https://ja.wikipedia.org/wiki/%E5%A4%A7%E6%B4%B2%E5%B8%82",
+      "supports": "Japanese Wikipedia article on the place: name, location and background",
+      "accessed": "2026-12-03"
+    },
+    {
+      "url": "https://www.openstreetmap.org/node/4946461825",
+      "supports": "OpenStreetMap object used for the coordinates - © OpenStreetMap contributors",
+      "accessed": "2026-12-03"
+    }
+  ],
+  "interests": [
+    "traditional-culture"
+  ],
+  "anime_ids": [],
+  "name_en": "Ozu Old Town",
+  "name_jp": "大洲市",
+  "place_type": "street",
+  "prefecture": "Ehime",
+  "city": "Ozu",
+  "lat": 33.5078159,
+  "lng": 132.5469291,
+  "address": "",
+  "scene_note": "A quiet castle town on the Shikoku coast, known for its Tora-san film museum and preserved merchant houses.",
+  "match_confidence": "well-documented",
+  "how_to_get_there": "JR Iyo-Ozu Station, 10 min walk; buses run from Matsuyama",
+  "best_time": "Weekday morning",
+  "visit_minutes": 120,
+  "free_entry": true,
+  "photo_rules": "Old houses and the film museum; buy a ticket for the museum interiors.",
+  "nearest_hotel_ids": [],
+  "images": [],
+  "notes": "Traditional culture / otaku-area location (no anime link). OSM name: 大洲市. Point fixed in 2-m4 round 2: point was the city node; now the old town (おおず赤煉瓦館 on Ohanahan-dori)."
+}

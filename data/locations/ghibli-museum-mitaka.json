@@ -1,0 +1,50 @@
+{
+  "id": "ghibli-museum-mitaka",
+  "type": "location",
+  "country": "JP",
+  "status": "verified",
+  "verified_by": "Samin",
+  "verified_on": "2026-12-03",
+  "updated": "2026-12-03",
+  "sources": [
+    {
+      "url": "https://www.ghibli-museum.jp/howtogo",
+      "supports": "Official museum site with the address, the walk from Mitaka Station and the dated ticket system",
+      "accessed": "2026-12-02"
+    },
+    {
+      "url": "https://www.ghibli-museum-shop.jp/contents/totoro_fund2026",
+      "supports": "Official museum shop page explaining the connection with the Totoro landscape",
+      "accessed": "2026-12-02"
+    },
+    {
+      "url": "https://www.openstreetmap.org/way/155535768",
+      "supports": "OpenStreetMap object used for the coordinates - © OpenStreetMap contributors",
+      "accessed": "2026-12-02"
+    }
+  ],
+  "interests": [
+    "anime-pilgrimage"
+  ],
+  "anime_ids": [
+    "my-neighbor-totoro"
+  ],
+  "name_en": "Ghibli Museum, Mitaka",
+  "name_jp": "三鷹の森ジブリ美術館",
+  "place_type": "museum",
+  "prefecture": "Tokyo",
+  "city": "Mitaka",
+  "lat": 35.6962391,
+  "lng": 139.5704493,
+  "address": "東京都三鷹市下連雀1丁目1-83",
+  "scene_note": "Miyazaki's own museum, the one place where the Ghibli world exists as a built space rather than a landscape; the satellite theatre usually shows Totoro shorts.",
+  "match_confidence": "official",
+  "how_to_get_there": "JR Chuo Line Mitaka Station south exit, about 15 min on foot, or the city bus",
+  "best_time": "Entry is by dated timed ticket released on the 10th of each month",
+  "visit_minutes": 150,
+  "free_entry": false,
+  "photo_rules": "Photography is generally allowed but no flash or video, and not in some areas.",
+  "nearest_hotel_ids": [],
+  "images": [],
+  "notes": ""
+}

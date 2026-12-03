@@ -1,0 +1,55 @@
+{
+  "id": "kamakura-kokomae-station",
+  "type": "location",
+  "country": "JP",
+  "status": "verified",
+  "verified_by": "Samin",
+  "verified_on": "2026-12-03",
+  "updated": "2026-12-03",
+  "sources": [
+    {
+      "url": "https://www.anitabi.jp/works/6",
+      "supports": "AniTabi anime pilgrimage map: lists the station the characters use every morning and the confession walk in the series",
+      "accessed": "2026-12-02"
+    },
+    {
+      "url": "https://www.trip-kamakura.com/",
+      "supports": "Official Kamakura City Tourism Association guide with the station and the surrounding walking route",
+      "accessed": "2026-12-02"
+    },
+    {
+      "url": "https://ja.wikipedia.org/wiki/%E9%8E%8C%E5%80%89%E9%AB%98%E6%A0%A1%E5%89%8D%E9%A7%85",
+      "supports": "Japanese Wikipedia entry with the station, its platforms and its award in the station hundred selection",
+      "accessed": "2026-12-02"
+    },
+    {
+      "url": "https://www.openstreetmap.org/node/8063964899",
+      "supports": "OpenStreetMap object used for the coordinates - © OpenStreetMap contributors",
+      "accessed": "2026-12-02"
+    }
+  ],
+  "interests": [
+    "anime-pilgrimage"
+  ],
+  "anime_ids": [
+    "slam-dunk"
+  ],
+  "name_en": "Enoshima Electric Railway Kamakura-Koko-mae Station",
+  "name_jp": "江ノ島電鉄 鎌倉高校前駅",
+  "place_type": "station",
+  "prefecture": "Kanagawa",
+  "city": "Kamakura",
+  "lat": 35.3067209,
+  "lng": 139.5007098,
+  "address": "神奈川県鎌倉市腰越一丁目",
+  "scene_note": "The little Enoshima Electric Railway station next to the crossing that the school students use in the series, and the place where one of the two leads calls the other.",
+  "match_confidence": "well-documented",
+  "how_to_get_there": "JR Kamakura Station, then 5 min on foot to the Enoshima Electric Railway",
+  "best_time": "Weekday morning",
+  "visit_minutes": 15,
+  "free_entry": true,
+  "photo_rules": "Small platform - photograph from the end of the platform and do not block the boarding point.",
+  "nearest_hotel_ids": [],
+  "images": [],
+  "notes": "scene reference: EP1 and the confession walk (AniTabi anime pilgrimage map)"
+}

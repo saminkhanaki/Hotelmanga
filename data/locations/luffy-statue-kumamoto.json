@@ -1,0 +1,50 @@
+{
+  "id": "luffy-statue-kumamoto",
+  "type": "location",
+  "country": "JP",
+  "status": "verified",
+  "verified_by": "Samin",
+  "verified_on": "2026-12-03",
+  "updated": "2026-12-03",
+  "sources": [
+    {
+      "url": "https://op-kumamoto.com",
+      "supports": "Official ONE PIECE Kumamoto Revival Project site stating the statue was erected in November 2018 on the prefectural promenade",
+      "accessed": "2026-12-02"
+    },
+    {
+      "url": "https://kumamoto-guide.jp/spots/detail/368",
+      "supports": "Kumamoto City official tourism page listing the statue as a spot",
+      "accessed": "2026-12-02"
+    },
+    {
+      "url": "https://www.openstreetmap.org/node/6429193506",
+      "supports": "OpenStreetMap object used for the coordinates - © OpenStreetMap contributors",
+      "accessed": "2026-12-03"
+    }
+  ],
+  "interests": [
+    "anime-pilgrimage"
+  ],
+  "anime_ids": [
+    "one-piece"
+  ],
+  "name_en": "Luffy Statue, Kumamoto Prefectural Government Promenade",
+  "name_jp": "ルフィ像（熊本県庁プロムナード）",
+  "place_type": "landmark",
+  "prefecture": "Kumamoto",
+  "city": "Kumamoto",
+  "lat": 32.7891547,
+  "lng": 130.7412664,
+  "address": "熊本県熊本市中央区水前寺6丁目18番1号",
+  "scene_note": "A life-size bronze of the captain of the straw hat crew, arm raised, under an avenue of ginkgo trees. The pedestal carries the author's own handprint.",
+  "match_confidence": "official",
+  "how_to_get_there": "Bus to Kumamoto-kencho-mae, or tram to Ichiqaibashi-mae and 10 min on foot",
+  "best_time": "Late afternoon, when the ginkgo avenue and the lake catch the light",
+  "visit_minutes": 20,
+  "free_entry": true,
+  "photo_rules": "Take turns at the pose spot, do not climb the statue and keep the walkway clear.",
+  "nearest_hotel_ids": [],
+  "images": [],
+  "notes": "Point fixed in 2-m4 round 2: point was the prefectural office; now the statue."
+}

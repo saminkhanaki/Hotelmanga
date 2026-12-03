@@ -1,0 +1,50 @@
+{
+  "id": "shimokitazawa-station",
+  "type": "location",
+  "country": "JP",
+  "status": "verified",
+  "verified_by": "Samin",
+  "verified_on": "2026-12-03",
+  "updated": "2026-12-03",
+  "sources": [
+    {
+      "url": "https://animetourism88.com/en/places/bocchi-the-rock_draft/",
+      "supports": "Anime Tourism Association list entry no. 50 for the series in Setagaya",
+      "accessed": "2026-12-02"
+    },
+    {
+      "url": "https://prtimes.jp/main/html/rd/p/000000048.000056349.html",
+      "supports": "Official festival press release describing the ward and shopping association hosting the collaboration",
+      "accessed": "2026-12-02"
+    },
+    {
+      "url": "https://www.openstreetmap.org/way/161041763",
+      "supports": "OpenStreetMap object used for the coordinates - © OpenStreetMap contributors",
+      "accessed": "2026-12-02"
+    }
+  ],
+  "interests": [
+    "anime-pilgrimage"
+  ],
+  "anime_ids": [
+    "bocchi-the-rock"
+  ],
+  "name_en": "Shimokitazawa Station",
+  "name_jp": "下北沢駅",
+  "place_type": "station",
+  "prefecture": "Tokyo",
+  "city": "Setagaya",
+  "lat": 35.6612659,
+  "lng": 139.6669207,
+  "address": "東京都世田谷区北沢2-1",
+  "scene_note": "The station forecourt and ticket gates where the band assembles for the artist photo scene, in the town that officially took the band on as its ambassadors.",
+  "match_confidence": "official",
+  "how_to_get_there": "Odakyu / Keio Inokashira line Shimokitazawa Station",
+  "best_time": "Weekday late morning; very crowded at weekends and during the October curry festival",
+  "visit_minutes": 30,
+  "free_entry": true,
+  "photo_rules": "Keep out of the gate queues; the anime's official side asks visitors to avoid weekend and holiday shooting in the neighbourhood.",
+  "nearest_hotel_ids": [],
+  "images": [],
+  "notes": ""
+}

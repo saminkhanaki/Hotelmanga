@@ -1,0 +1,50 @@
+{
+  "id": "love-live-numazu-gojo-tei-park",
+  "type": "location",
+  "country": "JP",
+  "status": "verified",
+  "verified_by": "Samin",
+  "verified_on": "2026-12-03",
+  "updated": "2026-12-03",
+  "sources": [
+    {
+      "url": "https://group.kadokawa.co.jp/information/promotional_topics/article-16025.html",
+      "supports": "KADOKAWA's official release naming the park among the model's locations",
+      "accessed": "2026-12-02"
+    },
+    {
+      "url": "https://www.city.numazu.shizuoka.jp/",
+      "supports": "Numazu City's official pages for the park",
+      "accessed": "2026-12-02"
+    },
+    {
+      "url": "https://www.openstreetmap.org/way/403876890",
+      "supports": "OpenStreetMap object used for the coordinates - © OpenStreetMap contributors",
+      "accessed": "2026-12-02"
+    }
+  ],
+  "interests": [
+    "anime-pilgrimage"
+  ],
+  "anime_ids": [
+    "love-live-sunshine"
+  ],
+  "name_en": "Numazu Gojo-tei Memorial Park",
+  "name_jp": "沼津御用邸記念公園",
+  "place_type": "nature",
+  "prefecture": "Shizuoka",
+  "city": "Numazu",
+  "lat": 35.0710806,
+  "lng": 138.8732553,
+  "address": "静岡県沼津市大手町",
+  "scene_note": "The park laid out on the site of the old villa, with its broad lawn and the surviving gate and boundary wall, is the green space the school scenes are set against.",
+  "match_confidence": "official",
+  "how_to_get_there": "From Numazu Station walk north for about fifteen minutes through the town, or take the local bus for the park",
+  "best_time": "Mid-morning in spring or early autumn",
+  "visit_minutes": 45,
+  "free_entry": true,
+  "photo_rules": "Free public park. Photograph the historic gate and the wall from the path; do not climb on the stonework.",
+  "nearest_hotel_ids": [],
+  "images": [],
+  "notes": ""
+}

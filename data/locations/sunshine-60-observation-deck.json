@@ -1,0 +1,55 @@
+{
+  "id": "sunshine-60-observation-deck",
+  "type": "location",
+  "country": "JP",
+  "status": "verified",
+  "verified_by": "Samin",
+  "verified_on": "2026-12-03",
+  "updated": "2026-12-03",
+  "sources": [
+    {
+      "url": "https://anitabi.jp/works/7",
+      "supports": "AniTabi listing the observation deck as the model for the sky view in the film",
+      "accessed": "2026-12-02"
+    },
+    {
+      "url": "https://anitabi.jp/news/121",
+      "supports": "AniTabi route guide recommending the deck for the same sky imagery",
+      "accessed": "2026-12-02"
+    },
+    {
+      "url": "https://msearch.gsi.go.jp/address-search/AddressSearch?q=%E6%9D%B1%E4%BA%AC%E9%83%BD%E8%B1%8A%E5%B3%B6%E5%8C%BA%E6%9D%B1%E6%B1%A0%E8%A2%8B3-1-1",
+      "supports": "GSI address search (出典：国土地理院) used for the coordinates",
+      "accessed": "2026-12-03"
+    },
+    {
+      "url": "https://www.openstreetmap.org/?mlat=35.727703&mlon=139.720245#map=17/35.727703/139.720245",
+      "supports": "OpenStreetMap object used for the coordinates - © OpenStreetMap contributors",
+      "accessed": "2026-12-03"
+    }
+  ],
+  "interests": [
+    "anime-pilgrimage"
+  ],
+  "anime_ids": [
+    "weathering-with-you"
+  ],
+  "name_en": "Sunshine 60 Observation Deck",
+  "name_jp": "池袋サンシャインシティ サンシャイン60",
+  "place_type": "landmark",
+  "prefecture": "Tokyo",
+  "city": "Toshima",
+  "lat": 35.727703,
+  "lng": 139.720245,
+  "address": "東京都豊島区東池袋3-1-1",
+  "scene_note": "The film's widest view of the Tokyo sky comes from this tower, and the deck still gives the same hazy panorama over Ikebukuro.",
+  "match_confidence": "well-documented",
+  "how_to_get_there": "JR Yamanote Line Ikebukuro Station, east exit, about 5 min on foot",
+  "best_time": "Late afternoon to evening for sunset; avoid cloudy days",
+  "visit_minutes": 60,
+  "free_entry": false,
+  "photo_rules": "Use the area away from the glass edge; tripods may be restricted.",
+  "nearest_hotel_ids": [],
+  "images": [],
+  "notes": "Point fixed in 2-m4 round 2: point was a bus stop; now the building's address at house-number level."
+}

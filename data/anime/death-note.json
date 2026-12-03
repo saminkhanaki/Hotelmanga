@@ -1,0 +1,50 @@
+{
+  "id": "death-note",
+  "type": "anime",
+  "country": "JP",
+  "status": "verified",
+  "verified_by": "Samin",
+  "verified_on": "2026-12-03",
+  "updated": "2026-12-03",
+  "sources": [
+    {
+      "url": "https://www.ntv.co.jp/deathnote/",
+      "supports": "Official anime page held by the producing broadcaster NTV",
+      "accessed": "2026-12-02"
+    },
+    {
+      "url": "https://anilist.co/anime/1535",
+      "supports": "AniList record used for the popularity number (989,089 members), the score and the studio",
+      "accessed": "2026-12-02"
+    },
+    {
+      "url": "https://deathnote-exhibition.com/",
+      "supports": "Official exhibition site for the licensed Death Note art exhibitions in Japan",
+      "accessed": "2026-12-02"
+    }
+  ],
+  "title_en": "Death Note",
+  "title_jp": "デスノート",
+  "year": 2006,
+  "studio": "MADHOUSE",
+  "kind": "tv",
+  "popularity_tier": 3,
+  "pilgrimage_value": 2,
+  "regions": [
+    "Kanto"
+  ],
+  "traditional_culture_tie": false,
+  "location_ids": [
+    "blue-note-tokyo",
+    "gallery-aamo-tokyo-dome-city",
+    "kinokuniya-shinjuku",
+    "national-police-agency",
+    "shibuya-scramble-crossing",
+    "takeshita-dori",
+    "university-of-tokyo-hongo"
+  ],
+  "article_ids": [
+    "death-note-real-locations"
+  ],
+  "notes": "Popularity 989,089 members on MyAnimeList (AniList mirror, checked 2026-12-02). Scored in 03-Phase2-Build/anime-scoring.md."
+}

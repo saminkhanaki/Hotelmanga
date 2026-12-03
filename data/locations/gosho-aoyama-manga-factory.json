@@ -1,0 +1,65 @@
+{
+  "id": "gosho-aoyama-manga-factory",
+  "type": "location",
+  "country": "JP",
+  "status": "verified",
+  "verified_by": "Samin",
+  "verified_on": "2026-12-03",
+  "updated": "2026-12-03",
+  "sources": [
+    {
+      "url": "https://www.gamf.jp/english/",
+      "supports": "Official museum site with the address, opening hours and admission",
+      "accessed": "2026-12-02"
+    },
+    {
+      "url": "https://animetourism88.com/en/places/gosho-aoyama-manga-factory/",
+      "supports": "Anime Spot 88 entry no. 169 (Anime Tourism Association with Hokuei Town) with the official town guides",
+      "accessed": "2026-12-02"
+    },
+    {
+      "url": "https://www.anitabi.jp/works/29",
+      "supports": "AniTabi anime pilgrimage map: lists the museum in the creator's home town with the exhibits and the shop",
+      "accessed": "2026-12-02"
+    },
+    {
+      "url": "https://www.pref.tottori.lg.jp/321863.htm",
+      "supports": "Tottori Prefecture's Mystery Tour page naming the museum as the first stop",
+      "accessed": "2026-12-02"
+    },
+    {
+      "url": "https://www.pref.tottori.lg.jp/321874.htm",
+      "supports": "Tottori Prefecture's official route description",
+      "accessed": "2026-12-02"
+    },
+    {
+      "url": "https://www.openstreetmap.org/way/428283830",
+      "supports": "OpenStreetMap object used for the coordinates - © OpenStreetMap contributors",
+      "accessed": "2026-12-02"
+    }
+  ],
+  "interests": [
+    "anime-pilgrimage"
+  ],
+  "anime_ids": [
+    "detective-conan"
+  ],
+  "name_en": "Gosho Aoyama Manga Factory",
+  "name_jp": "青山剛昌ふるさと館",
+  "place_type": "museum",
+  "prefecture": "Tottori",
+  "city": "Hokuei",
+  "lat": 35.4981815,
+  "lng": 133.7619219,
+  "address": "鳥取県東伯郡北栄町由良宿1414",
+  "scene_note": "The museum dedicated to the manga artist who created Detective Conan, in the town where he was born. It shows his early life, the making of the series and a replica of his studio.",
+  "match_confidence": "official",
+  "how_to_get_there": "JR Conan Station, about 10 min on foot down Conan Avenue",
+  "best_time": "Weekday, 09:30 to 17:30; closed on some days",
+  "visit_minutes": 60,
+  "free_entry": false,
+  "photo_rules": "Admission ticket needed; ask before photographing inside the rooms and do not use flash.",
+  "nearest_hotel_ids": [],
+  "images": [],
+  "notes": "scene reference: the creator's own town (AniTabi anime pilgrimage map, Anime Spot 88 no. 169) Merged with duplicate record \"detective-conan-gosho-aoyama-manga-factory\" (same place) in 2-m4."
+}

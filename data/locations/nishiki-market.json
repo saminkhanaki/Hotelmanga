@@ -1,0 +1,44 @@
+{
+  "id": "nishiki-market",
+  "type": "location",
+  "country": "JP",
+  "status": "verified",
+  "verified_by": "Samin",
+  "verified_on": "2026-12-03",
+  "updated": "2026-12-03",
+  "sources": [
+    {
+      "url": "https://www.openstreetmap.org/way/772134672",
+      "supports": "OpenStreetMap object used for the coordinates and the address - © OpenStreetMap contributors",
+      "accessed": "2026-12-02"
+    },
+    {
+      "url": "https://www.kyoto-nishiki.or.jp/",
+      "supports": "Official page of the place itself",
+      "accessed": "2026-12-03"
+    }
+  ],
+  "interests": [
+    "food",
+    "traditional-culture"
+  ],
+  "anime_ids": [],
+  "name_en": "Nishiki Market",
+  "name_jp": "錦市場",
+  "place_type": "street",
+  "prefecture": "Kyoto",
+  "city": "Kyoto",
+  "lat": 35.0050295,
+  "lng": 135.7647092,
+  "address": "錦小路通",
+  "scene_note": "A five-block covered kitchen street of about 400 metres with pickles, tofu, knives and sweets.",
+  "match_confidence": "well-documented",
+  "how_to_get_there": "Kyoto City Subway Tozai Line, Kyoto Shiyakusho-mae Station, 5 min walk",
+  "best_time": "Late morning; the market rests on Wednesdays and Sundays in many parts",
+  "visit_minutes": 60,
+  "free_entry": true,
+  "photo_rules": "Ask the traders before photographing their stalls and do not buy without tasting first.",
+  "nearest_hotel_ids": [],
+  "images": [],
+  "notes": "Traditional culture / otaku-area location (no anime link). OSM name: 錦市場."
+}

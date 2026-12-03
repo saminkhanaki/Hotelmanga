@@ -1,0 +1,55 @@
+{
+  "id": "kurashiki-station",
+  "type": "location",
+  "country": "JP",
+  "status": "verified",
+  "verified_by": "Samin",
+  "verified_on": "2026-12-03",
+  "updated": "2026-12-03",
+  "sources": [
+    {
+      "url": "https://www.city.kurashiki.okayama.jp/culture/tourism/1001881/index.html",
+      "supports": "Official Kurashiki City tourism page for the sightseeing area around the station",
+      "accessed": "2026-12-02"
+    },
+    {
+      "url": "https://ja.wikipedia.org/wiki/%E5%80%89%E6%95%B7%E9%A7%85",
+      "supports": "Japanese Wikipedia entry with the station layout and address",
+      "accessed": "2026-12-02"
+    },
+    {
+      "url": "https://www.animepilgrimage.com/maps/anime/owwojmBeyqQxduqOgajN/suzume",
+      "supports": "Anime Pilgrimage spot list, cross-checked: the Kurashiki area is listed among the Suzume locations",
+      "accessed": "2026-12-02"
+    },
+    {
+      "url": "https://www.openstreetmap.org/way/276242605",
+      "supports": "OpenStreetMap object used for the coordinates - © OpenStreetMap contributors",
+      "accessed": "2026-12-02"
+    }
+  ],
+  "interests": [
+    "anime-pilgrimage"
+  ],
+  "anime_ids": [
+    "suzume"
+  ],
+  "name_en": "JR Kurashiki Station",
+  "name_jp": "JR倉敷駅",
+  "place_type": "station",
+  "prefecture": "Okayama",
+  "city": "Kurashiki",
+  "lat": 34.6018741,
+  "lng": 133.7660016,
+  "address": "岡山県倉敷市阿知一丁目",
+  "scene_note": "The station the pair get off at when they reach the Kurashiki part of the road trip. The old wooden station building and the wide forecourt make it easy to picture the film version.",
+  "match_confidence": "well-documented",
+  "how_to_get_there": "JR Kurashiki Station sits on the Kurashiki Line and the Hakubi Line",
+  "best_time": "Weekday morning, before the day-trip groups arrive",
+  "visit_minutes": 20,
+  "free_entry": true,
+  "photo_rules": "Public station area - do not block the ticket gates and ask staff before photographing inside the station building.",
+  "nearest_hotel_ids": [],
+  "images": [],
+  "notes": "scene reference: film - Suzume (Anime Pilgrimage spot list)"
+}

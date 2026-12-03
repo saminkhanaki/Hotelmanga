@@ -1,0 +1,44 @@
+{
+  "id": "hakone-yumoto-onsen",
+  "type": "location",
+  "country": "JP",
+  "status": "verified",
+  "verified_by": "Samin",
+  "verified_on": "2026-12-03",
+  "updated": "2026-12-03",
+  "sources": [
+    {
+      "url": "https://ja.wikipedia.org/wiki/%E7%AE%B1%E6%A0%B9%E6%B8%A9%E6%B3%89",
+      "supports": "Japanese Wikipedia article on the place: name, location and background",
+      "accessed": "2026-12-03"
+    },
+    {
+      "url": "https://www.openstreetmap.org/node/2440021673",
+      "supports": "OpenStreetMap object used for the coordinates and the address - © OpenStreetMap contributors",
+      "accessed": "2026-12-02"
+    }
+  ],
+  "interests": [
+    "onsen",
+    "food"
+  ],
+  "anime_ids": [],
+  "name_en": "Hakone-Yumoto Onsen Town",
+  "name_jp": "箱根湯本",
+  "place_type": "onsen",
+  "prefecture": "Kanagawa",
+  "city": "Hakone",
+  "lat": 35.2333709,
+  "lng": 139.1036639,
+  "address": "",
+  "scene_note": "The main hot-spring town of Hakone, with several ryokan, a steamy street and a foot soak.",
+  "match_confidence": "well-documented",
+  "how_to_get_there": "Odakyu Line to Hakone-Yumoto, 1 min walk",
+  "best_time": "Late afternoon; the steam rises clearly in the evening",
+  "visit_minutes": 90,
+  "free_entry": true,
+  "photo_rules": "Street photography is fine. Inside a bath or ryokan, check the rules and never photograph other bathers.",
+  "nearest_hotel_ids": [],
+  "images": [],
+  "notes": "Traditional culture / otaku-area location (no anime link). OSM name: 箱根湯本."
+}

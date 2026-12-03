@@ -1,0 +1,50 @@
+{
+  "id": "hyouka-kissa-o-katsu",
+  "type": "location",
+  "country": "JP",
+  "status": "verified",
+  "verified_by": "Samin",
+  "verified_on": "2026-12-03",
+  "updated": "2026-12-03",
+  "sources": [
+    {
+      "url": "https://www.hidatakayama.or.jp/spot/detail_3114.html",
+      "supports": "Official Takayama spot page stating that the shop's interior was reproduced in the anime",
+      "accessed": "2026-12-02"
+    },
+    {
+      "url": "https://www.hidatakayama.or.jp/modelCourse/detail_35.html",
+      "supports": "The city's official pilgrimage course listing the cafe as a stop",
+      "accessed": "2026-12-02"
+    },
+    {
+      "url": "https://www.openstreetmap.org/node/6164768190",
+      "supports": "OpenStreetMap object used for the coordinates - © OpenStreetMap contributors",
+      "accessed": "2026-12-02"
+    }
+  ],
+  "interests": [
+    "anime-pilgrimage"
+  ],
+  "anime_ids": [
+    "hyouka"
+  ],
+  "name_en": "Kissa O Katsu",
+  "name_jp": "喫茶去 かつて",
+  "place_type": "shop",
+  "prefecture": "Gifu",
+  "city": "Takayama",
+  "lat": 36.1415911,
+  "lng": 137.2596341,
+  "address": "岐阜県高山市上三之町92",
+  "scene_note": "The small sweets cafe the club visits in the series; the town's own page says the interior was reproduced faithfully, and the shop's menu of soft-serve and parfaits is part of the tie.",
+  "match_confidence": "official",
+  "how_to_get_there": "A fifteen-minute walk from JR Takayama Station along the old merchant street; no car parking",
+  "best_time": "Late afternoon, when the light through the shopfront is warm; closed on Wednesdays",
+  "visit_minutes": 30,
+  "free_entry": false,
+  "photo_rules": "Entry is free unless you buy something. Ask before using flash or a tripod and do not shoot other customers.",
+  "nearest_hotel_ids": [],
+  "images": [],
+  "notes": ""
+}

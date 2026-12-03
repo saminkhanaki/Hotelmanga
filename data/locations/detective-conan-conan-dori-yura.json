@@ -1,0 +1,65 @@
+{
+  "id": "detective-conan-conan-dori-yura",
+  "type": "location",
+  "country": "JP",
+  "status": "verified",
+  "verified_by": "Samin",
+  "verified_on": "2026-12-03",
+  "updated": "2026-12-03",
+  "sources": [
+    {
+      "url": "https://www.pref.tottori.lg.jp/321863.htm",
+      "supports": "Tottori Prefecture's Mystery Tour page describing the street and the panels in the creator's home village",
+      "accessed": "2026-12-02"
+    },
+    {
+      "url": "https://www.pref.tottori.lg.jp/321874.htm",
+      "supports": "Tottori Prefecture's official route description",
+      "accessed": "2026-12-02"
+    },
+    {
+      "url": "https://www.pref.tottori.lg.jp/289023.htm",
+      "supports": "Official Tottori Prefecture page for the Conan route through the town",
+      "accessed": "2026-12-02"
+    },
+    {
+      "url": "https://animetourism88.com/en/places/gosho-aoyama-manga-factory/",
+      "supports": "Anime Spot 88 entry no. 169: the avenue from the station to the museum with the bronze objects along it",
+      "accessed": "2026-12-02"
+    },
+    {
+      "url": "https://www.anitabi.jp/works/29",
+      "supports": "AniTabi anime pilgrimage map: lists the 1.4 km road with the bronze statues of the characters",
+      "accessed": "2026-12-02"
+    },
+    {
+      "url": "https://www.openstreetmap.org/way/708204310",
+      "supports": "OpenStreetMap object used for the coordinates - © OpenStreetMap contributors",
+      "accessed": "2026-12-02"
+    }
+  ],
+  "interests": [
+    "anime-pilgrimage"
+  ],
+  "anime_ids": [
+    "detective-conan"
+  ],
+  "name_en": "Conan-dori, Yura",
+  "name_jp": "コナン通り（由良）",
+  "place_type": "street",
+  "prefecture": "Tottori",
+  "city": "Hokuei",
+  "lat": 35.49229,
+  "lng": 133.75925,
+  "address": "鳥取県東伯郡北栄町由良",
+  "scene_note": "The harbour-front street in the creator's home village, where the local panels and the copper signs are installed, is presented as the series' own town street. The nearby Great Conan Bridge carries the name the area has taken from the series.",
+  "match_confidence": "official",
+  "how_to_get_there": "JR Kurayoshi Line to Yura Station, then about ten minutes towards the harbour",
+  "best_time": "Late afternoon on a weekday, when the panels read best in raking light",
+  "visit_minutes": 45,
+  "free_entry": true,
+  "photo_rules": "Free to walk and photograph. Keep out of the slipways and do not obstruct the road while photographing the panels.",
+  "nearest_hotel_ids": [],
+  "images": [],
+  "notes": "Merged with duplicate record \"conan-dori\" (same place) in 2-m4."
+}

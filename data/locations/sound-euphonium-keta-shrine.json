@@ -1,0 +1,50 @@
+{
+  "id": "sound-euphonium-keta-shrine",
+  "type": "location",
+  "country": "JP",
+  "status": "verified",
+  "verified_by": "Samin",
+  "verified_on": "2026-12-03",
+  "updated": "2026-12-03",
+  "sources": [
+    {
+      "url": "https://www.city.uji.kyoto.jp/site/murasaki/70217.html",
+      "supports": "Uji City's official series page naming the shrine",
+      "accessed": "2026-12-02"
+    },
+    {
+      "url": "https://www.keihan.co.jp/euphonium",
+      "supports": "Keihan Group's official series page",
+      "accessed": "2026-12-02"
+    },
+    {
+      "url": "https://www.openstreetmap.org/way/497475255",
+      "supports": "OpenStreetMap object \"Agata Shrine\" used for the coordinates - © OpenStreetMap contributors",
+      "accessed": "2026-12-03"
+    }
+  ],
+  "interests": [
+    "anime-pilgrimage"
+  ],
+  "anime_ids": [
+    "sound-euphonium"
+  ],
+  "name_en": "Keta Shrine",
+  "name_jp": "縣神社",
+  "place_type": "shrine",
+  "prefecture": "Kyoto",
+  "city": "Uji",
+  "lat": 34.8885411,
+  "lng": 135.8057702,
+  "address": "京都府宇治市宇治",
+  "scene_note": "The long shrine with its massive wooden gate at the foot of the bridge is the shrine the characters pass and pray at, and it frames the town the same way it does in the anime.",
+  "match_confidence": "official",
+  "how_to_get_there": "On the south side of the Uji Bridge, a couple of minutes from Keihan Uji Station",
+  "best_time": "Early morning, when the approach is quiet; the cherry trees at the end of March are spectacular",
+  "visit_minutes": 40,
+  "free_entry": true,
+  "photo_rules": "Free entry. The main sanctuary is out of bounds for photography - the gate and the approach are the photographable parts.",
+  "nearest_hotel_ids": [],
+  "images": [],
+  "notes": ""
+}

@@ -1,0 +1,50 @@
+{
+  "id": "kisho-jinja-koenji",
+  "type": "location",
+  "country": "JP",
+  "status": "verified",
+  "verified_by": "Samin",
+  "verified_on": "2026-12-03",
+  "updated": "2026-12-03",
+  "sources": [
+    {
+      "url": "https://koenji-hikawa.com/kisho_jinja/",
+      "supports": "Official shrine page describing the Weather Shrine, its prayer for clear skies and the geta-shaped votive plaques",
+      "accessed": "2026-12-02"
+    },
+    {
+      "url": "https://www.47news.jp/4067811.html",
+      "supports": "Tokyo Shimbun report on fans visiting the shrine modelled on the one in the film",
+      "accessed": "2026-12-02"
+    },
+    {
+      "url": "https://www.openstreetmap.org/way/308023767",
+      "supports": "OpenStreetMap object used for the coordinates - © OpenStreetMap contributors",
+      "accessed": "2026-12-02"
+    }
+  ],
+  "interests": [
+    "anime-pilgrimage"
+  ],
+  "anime_ids": [
+    "weathering-with-you"
+  ],
+  "name_en": "Weather Shrine at Koenji Hikawa Shrine",
+  "name_jp": "気象神社（高円寺氷川神社）",
+  "place_type": "shrine",
+  "prefecture": "Tokyo",
+  "city": "Suginami",
+  "lat": 35.7047184,
+  "lng": 139.6510099,
+  "address": "東京都杉並区高円寺南4-44-19",
+  "scene_note": "A tiny outdoor sanctuary inside a larger shrine, built in 1944 by the army weather service. Because the heroine of the film sells sunshine, fans come here to pray for clear skies and to leave the wooden geta-shaped plaques.",
+  "match_confidence": "well-documented",
+  "how_to_get_there": "JR Chuo/Sobu Line Koenji Station, about 2 min walk",
+  "best_time": "Morning, and around 1 June for the weather festival",
+  "visit_minutes": 30,
+  "free_entry": true,
+  "photo_rules": "Keep the entrance clear, do not obstruct worshippers, and never handle or stack the votive plaques.",
+  "nearest_hotel_ids": [],
+  "images": [],
+  "notes": ""
+}

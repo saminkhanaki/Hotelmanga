@@ -1,0 +1,55 @@
+{
+  "id": "katase-eno-shima-station",
+  "type": "location",
+  "country": "JP",
+  "status": "verified",
+  "verified_by": "Samin",
+  "verified_on": "2026-12-03",
+  "updated": "2026-12-03",
+  "sources": [
+    {
+      "url": "https://www.anitabi.jp/works/6",
+      "supports": "AniTabi anime pilgrimage map: lists the station the team uses when they travel for the tournament, with the dragon-palace style station building",
+      "accessed": "2026-12-02"
+    },
+    {
+      "url": "https://www.trip-kamakura.com/",
+      "supports": "Official Kamakura City Tourism Association guide with the Enoshima line and the sea view from the platform",
+      "accessed": "2026-12-02"
+    },
+    {
+      "url": "https://ja.wikipedia.org/wiki/%E7%89%87%E7%80%AC%E6%B1%9F%E3%83%8E%E5%B3%B6%E9%A7%85",
+      "supports": "Japanese Wikipedia entry with the station and its design",
+      "accessed": "2026-12-03"
+    },
+    {
+      "url": "https://www.openstreetmap.org/node/264240233",
+      "supports": "OpenStreetMap object used for the coordinates - © OpenStreetMap contributors",
+      "accessed": "2026-12-02"
+    }
+  ],
+  "interests": [
+    "anime-pilgrimage"
+  ],
+  "anime_ids": [
+    "slam-dunk"
+  ],
+  "name_en": "Enoshima Electric Railway Katase Enoshima Station",
+  "name_jp": "江ノ島電鉄 片瀬江ノ島駅",
+  "place_type": "station",
+  "prefecture": "Kanagawa",
+  "city": "Fujisawa",
+  "lat": 35.308873,
+  "lng": 139.483502,
+  "address": "神奈川県藤沢市片瀬海岸一丁目",
+  "scene_note": "The station with the small castle-like station building that the team passes on the way to the tournament, drawn almost exactly as it stands.",
+  "match_confidence": "well-documented",
+  "how_to_get_there": "Enoshima Electric Railway from Fujisawa Station, 5 min on foot",
+  "best_time": "Weekday morning; the sea view from the platform is best in the afternoon",
+  "visit_minutes": 15,
+  "free_entry": true,
+  "photo_rules": "Do not lean over the platform edge for photos - the trains arrive fast and often.",
+  "nearest_hotel_ids": [],
+  "images": [],
+  "notes": "scene reference: the trip for the tournament (AniTabi anime pilgrimage map)"
+}

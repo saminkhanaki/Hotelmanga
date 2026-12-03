@@ -1,0 +1,50 @@
+{
+  "id": "chichibu-shrine",
+  "type": "location",
+  "country": "JP",
+  "status": "verified",
+  "verified_by": "Samin",
+  "verified_on": "2026-12-03",
+  "updated": "2026-12-03",
+  "sources": [
+    {
+      "url": "https://navi.city.chichibu.lg.jp/anime/2023/04/2586",
+      "supports": "Chichibu City's official tourist guide naming the town as the model setting and the shrine as a pilgrimage spot",
+      "accessed": "2026-12-02"
+    },
+    {
+      "url": "https://www.pref.saitama.lg.jp/b0112/kanko-tiiki-info/bus1.html",
+      "supports": "Saitama Prefecture official pilgrimage course with the shrine as a stop",
+      "accessed": "2026-12-02"
+    },
+    {
+      "url": "https://www.openstreetmap.org/way/293866479",
+      "supports": "OpenStreetMap object \"Chichibu Shrine\" used for the coordinates - © OpenStreetMap contributors",
+      "accessed": "2026-12-03"
+    }
+  ],
+  "interests": [
+    "anime-pilgrimage"
+  ],
+  "anime_ids": [
+    "anohana"
+  ],
+  "name_en": "Chichibu Shrine",
+  "name_jp": "秩父神社",
+  "place_type": "shrine",
+  "prefecture": "Saitama",
+  "city": "Chichibu",
+  "lat": 35.9975821,
+  "lng": 139.0842446,
+  "address": "埼玉県秩父市番場町1-3",
+  "scene_note": "The 2,100-year-old shrine whose approach and gates frame several key scenes, and the anchor of the official pilgrimage route; the main hall is a prefectural cultural property with the famous chained-dragon carving.",
+  "match_confidence": "official",
+  "how_to_get_there": "Chichibu Railway Chichibu Station, about 3 min walk; Seibu Chichibu Station 15 min",
+  "best_time": "Any time; the night festival on 2-3 December lights the grounds",
+  "visit_minutes": 60,
+  "free_entry": true,
+  "photo_rules": "Free to enter the grounds; behave as a visitor at a place of worship and do not block the approach during the festival.",
+  "nearest_hotel_ids": [],
+  "images": [],
+  "notes": ""
+}

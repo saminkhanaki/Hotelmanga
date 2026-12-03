@@ -1,0 +1,56 @@
+{
+  "id": "kyoto-animation-hq",
+  "type": "location",
+  "country": "JP",
+  "status": "verified",
+  "verified_by": "Samin",
+  "verified_on": "2026-12-03",
+  "updated": "2026-12-03",
+  "sources": [
+    {
+      "url": "https://www.city.uji.kyoto.jp/site/murasaki/70217.html",
+      "supports": "Uji City's official page documenting the city's joint project with the studio",
+      "accessed": "2026-12-02"
+    },
+    {
+      "url": "https://www.kyotoanimation.co.jp/works/k-on",
+      "supports": "Studio works page confirming it produced the anime",
+      "accessed": "2026-12-02"
+    },
+    {
+      "url": "https://www.keihan.co.jp/euphonium",
+      "supports": "Keihan Group's official series page",
+      "accessed": "2026-12-02"
+    },
+    {
+      "url": "https://www.openstreetmap.org/node/6628534395",
+      "supports": "OpenStreetMap object used for the coordinates - © OpenStreetMap contributors",
+      "accessed": "2026-12-02"
+    }
+  ],
+  "interests": [
+    "anime-pilgrimage"
+  ],
+  "anime_ids": [
+    "k-on",
+    "sound-euphonium"
+  ],
+  "name_en": "Kyoto Animation Head Office",
+  "name_jp": "京都アニメーション 本社",
+  "place_type": "other",
+  "prefecture": "Kyoto",
+  "city": "Uji",
+  "lat": 34.9247486,
+  "lng": 135.7986143,
+  "address": "京都府宇治市木ノ原 OSA32",
+  "scene_note": "The studio campus in Uji that produced the anime; Uji's tourism office runs an official collaboration with the studio, but this is a workplace rather than a visitor attraction.",
+  "match_confidence": "official",
+  "how_to_get_there": "JR Nara Line Kihata Station, about 1 min walk",
+  "best_time": "Not open to visitors; combine with the periodic anime-art exhibitions in Uji bookshops",
+  "visit_minutes": 15,
+  "free_entry": false,
+  "photo_rules": "The studio asks the public not to treat the grounds as a photo spot - do not block the entrance or photograph staff.",
+  "nearest_hotel_ids": [],
+  "images": [],
+  "notes": ""
+}

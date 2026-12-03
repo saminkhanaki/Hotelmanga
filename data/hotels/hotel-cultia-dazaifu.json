@@ -8,11 +8,16 @@
       "url": "https://hotelmanga.com/stay/hotel-cultia-dazaifu.html",
       "supports": "Our own stay page: name, address, price, categories, amenities, nearby places.",
       "accessed": "2026-12-02"
+    },
+    {
+      "url": "https://www.openstreetmap.org/way/1154513318",
+      "supports": "Coordinates: OpenStreetMap object \"HOTEL CULTIA DAZAIFU\" (© OpenStreetMap contributors, ODbL).",
+      "accessed": "2026-12-02"
     }
   ],
   "verified_by": null,
   "verified_on": null,
-  "updated": "2026-12-02",
+  "updated": "2026-12-03",
   "name_en": "Hotel Cultia Dazaifu",
   "name_jp": "ホテルカルティア太宰府",
   "categories": [
@@ -22,8 +27,8 @@
   "prefecture": "Fukuoka",
   "city": "Dazaifu",
   "neighbourhood": "",
-  "lat": null,
-  "lng": null,
+  "lat": 33.520934,
+  "lng": 130.533659,
   "address": "4-7-1 Saifu, Dazaifu City, Fukuoka Prefecture 818-0117",
   "price_band": "mid",
   "price_note": "Price not stated on the page; band estimated from the hotel type.",
@@ -48,5 +53,5 @@
       "source_and_licence": "Existing image of our own site; licence to be confirmed in Part 5."
     }
   ],
-  "notes": "No price line on the page: price band estimated from the hotel type on the page - check in 2-m4. Access (from page): Dazaifu Station (Nishitetsu) — 1-min walk to shrine, 30 min to Kamado Shrine Listing tagline from stay.html: Demon Slayer · Real Kamado Shrine · Kyushu Page tags: Demon Slayer lat/lng not on the page - 2-m4 fills them. anime_ids and location_ids are filled in 2-m3 and 2-m6."
+  "notes": "No price line on the page: price band estimated from the hotel type on the page - check in 2-m4. Access (from page): Dazaifu Station (Nishitetsu) — 1-min walk to shrine, 30 min to Kamado Shrine Listing tagline from stay.html: Demon Slayer · Real Kamado Shrine · Kyushu Page tags: Demon Slayer anime_ids and location_ids are filled in 2-m3 and 2-m6. [coords] Coordinates from OpenStreetMap; Google Maps agrees within 114 m (2-m4 check)."
 }

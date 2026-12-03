@@ -1,0 +1,58 @@
+{
+  "id": "spirited-away",
+  "type": "anime",
+  "country": "JP",
+  "status": "verified",
+  "verified_by": "Samin",
+  "verified_on": "2026-12-03",
+  "updated": "2026-12-03",
+  "sources": [
+    {
+      "url": "https://www.ghibli.jp/works/chihiro/",
+      "supports": "Official Studio Ghibli works page (title, year, studio)",
+      "accessed": "2026-12-03"
+    },
+    {
+      "url": "https://anilist.co/anime/199",
+      "supports": "AniList record used for the popularity number (492,385 members), the score and the studio",
+      "accessed": "2026-12-02"
+    },
+    {
+      "url": "https://www.dogo-onsen.or.jp/",
+      "supports": "Dogo Onsen official site — the bathhouse town the film's bathhouse is usually compared with",
+      "accessed": "2026-12-02"
+    }
+  ],
+  "title_en": "Spirited Away",
+  "title_jp": "千と千尋の神隠し",
+  "year": 2001,
+  "studio": "Studio Ghibli",
+  "kind": "film",
+  "popularity_tier": 2,
+  "pilgrimage_value": 2,
+  "regions": [
+    "Shikoku",
+    "Kanto",
+    "Chubu",
+    "Hokkaido"
+  ],
+  "traditional_culture_tie": true,
+  "location_ids": [
+    "dogo-onsen-honkan",
+    "edo-tokyo-open-air-museum",
+    "ikaho-onsen-steps",
+    "lake-shikaribetsu",
+    "meguro-gajoen",
+    "musashi-koganei-station",
+    "noshiyado-kanaguya",
+    "notoya-ryokan-ginzan",
+    "spirited-away-sekizenkan",
+    "shimoguri-no-sato",
+    "shimonada-station",
+    "spirited-away-genroku-ryokan-aburaya"
+  ],
+  "article_ids": [
+    "spirited-away-real-locations"
+  ],
+  "notes": "Popularity 492,385 members on MyAnimeList (AniList mirror, checked 2026-12-02). Scored in 03-Phase2-Build/anime-scoring.md."
+}

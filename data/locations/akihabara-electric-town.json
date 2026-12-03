@@ -1,0 +1,44 @@
+{
+  "id": "akihabara-electric-town",
+  "type": "location",
+  "country": "JP",
+  "status": "verified",
+  "verified_by": "Samin",
+  "verified_on": "2026-12-03",
+  "updated": "2026-12-03",
+  "sources": [
+    {
+      "url": "https://ja.wikipedia.org/wiki/%E7%A7%8B%E8%91%89%E5%8E%9F",
+      "supports": "Japanese Wikipedia article on the place: name, location and background",
+      "accessed": "2026-12-03"
+    },
+    {
+      "url": "https://www.openstreetmap.org/way/328531802",
+      "supports": "OpenStreetMap object used for the coordinates - © OpenStreetMap contributors",
+      "accessed": "2026-12-03"
+    }
+  ],
+  "interests": [
+    "otaku-shopping",
+    "manga-culture"
+  ],
+  "anime_ids": [],
+  "name_en": "Akihabara Electric Town",
+  "name_jp": "秋葉原",
+  "place_type": "street",
+  "prefecture": "Tokyo",
+  "city": "Chiyoda",
+  "lat": 35.7007918,
+  "lng": 139.7715859,
+  "address": "",
+  "scene_note": "The best-known otaku district in Japan: multi-storey shops selling figures, manga, games, radio gear and parts.",
+  "match_confidence": "well-documented",
+  "how_to_get_there": "JR Akihabara Station (Yamanote, Keihin-Tohoku) or Tokyo Metro Akihabara Station",
+  "best_time": "Afternoon to evening; many shops close earlier on Sundays and holidays",
+  "visit_minutes": 120,
+  "free_entry": true,
+  "photo_rules": "Street photography is fine; ask before shooting inside a shop or photographing staff.",
+  "nearest_hotel_ids": [],
+  "images": [],
+  "notes": "Traditional culture / otaku-area location (no anime link). OSM name: 秋葉原. Point fixed in 2-m4 round 2: Samin: the point was a plain park. Now Chuo-dori in Sotokanda, the street of the electric-town and anime shops."
+}

@@ -1,0 +1,55 @@
+{
+  "id": "seven-eleven-washimiya",
+  "type": "location",
+  "country": "JP",
+  "status": "verified",
+  "verified_by": "Samin",
+  "verified_on": "2026-12-03",
+  "updated": "2026-12-03",
+  "sources": [
+    {
+      "url": "https://libert.co.jp/pilgrimage-guild/rakisuta-anime-pilgrimage",
+      "supports": "Pilgrimage guide listing the store as a seller of the town's anime goods and a participant in the stamp rally",
+      "accessed": "2026-12-02"
+    },
+    {
+      "url": "https://www.wasimiya.org/",
+      "supports": "Chamber of commerce site confirming the local anime merchandise scheme",
+      "accessed": "2026-12-02"
+    },
+    {
+      "url": "https://msearch.gsi.go.jp/address-search/AddressSearch?q=%E5%9F%BC%E7%8E%89%E7%9C%8C%E4%B9%85%E5%96%9C%E5%B8%82%E9%B7%B2%E5%AE%AE%E4%BA%94%E4%B8%81%E7%9B%AE",
+      "supports": "Coordinates: GSI address search (出典：国土地理院), matched \"埼玉県久喜市鷲宮五丁目\"",
+      "accessed": "2026-12-03"
+    },
+    {
+      "url": "https://www.openstreetmap.org/?mlat=36.098202&mlon=139.66478#map=17/36.098202/139.66478",
+      "supports": "OpenStreetMap map at the stored coordinates (place not mapped by name in OSM)",
+      "accessed": "2026-12-03"
+    }
+  ],
+  "interests": [
+    "anime-pilgrimage"
+  ],
+  "anime_ids": [
+    "lucky-star"
+  ],
+  "name_en": "Seven-Eleven Washimiya 5-chome Store",
+  "name_jp": "セブンイレブン久喜鷲宮5丁目店",
+  "place_type": "shop",
+  "prefecture": "Saitama",
+  "city": "Kuki",
+  "lat": 36.098202,
+  "lng": 139.66478,
+  "address": "埼玉県久喜市鷲宮五丁目",
+  "scene_note": "The chain convenience store that has carried the town's own anime goods and joined the stamp rally - the everyday face of the pilgrimage.",
+  "match_confidence": "official",
+  "how_to_get_there": "6-8 min walk from Washimiya Station",
+  "best_time": "Any time; the character goods are seasonal and sell out",
+  "visit_minutes": 10,
+  "free_entry": true,
+  "photo_rules": "Ordinary shop: stay on the sales floor and do not block other customers.",
+  "nearest_hotel_ids": [],
+  "images": [],
+  "notes": "Coordinates from the GSI address search (\"埼玉県久喜市鷲宮五丁目\"), area level."
+}

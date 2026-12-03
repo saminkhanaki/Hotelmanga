@@ -1,0 +1,55 @@
+{
+  "id": "ochanomizu-station",
+  "type": "location",
+  "country": "JP",
+  "status": "verified",
+  "verified_by": "Samin",
+  "verified_on": "2026-12-03",
+  "updated": "2026-12-03",
+  "sources": [
+    {
+      "url": "https://www.gotokyo.org/en/spot/21/index.html",
+      "supports": "Official Tokyo tourism guide (GO TOKYO) - the station is listed as a Tokyo destination",
+      "accessed": "2026-12-02"
+    },
+    {
+      "url": "https://ja.wikipedia.org/wiki/%E5%BE%A1%E8%8C%B6%E3%83%8E%E6%B0%B4%E9%A7%85",
+      "supports": "Japanese Wikipedia entry with the station structure and address",
+      "accessed": "2026-12-02"
+    },
+    {
+      "url": "https://www.animepilgrimage.com/maps/anime/owwojmBeyqQxduqOgajN/suzume",
+      "supports": "Anime Pilgrimage spot list, cross-checked: lists Ochanomizu Station as a Suzume location",
+      "accessed": "2026-12-02"
+    },
+    {
+      "url": "https://www.openstreetmap.org/node/2559434143",
+      "supports": "OpenStreetMap object used for the coordinates - © OpenStreetMap contributors",
+      "accessed": "2026-12-02"
+    }
+  ],
+  "interests": [
+    "anime-pilgrimage"
+  ],
+  "anime_ids": [
+    "suzume"
+  ],
+  "name_en": "JR Ochanomizu Station",
+  "name_jp": "JR御茶ノ水駅",
+  "place_type": "station",
+  "prefecture": "Tokyo",
+  "city": "Bunkyo",
+  "lat": 35.699598,
+  "lng": 139.7650173,
+  "address": "東京都文京区湯島一丁目4番",
+  "scene_note": "The station Suzume comes out of before she runs into Souta in Tokyo. The bridges over the tracks and the Kanda River below carry the same view as the film.",
+  "match_confidence": "well-documented",
+  "how_to_get_there": "JR Chuo and Chuo-Sobu lines",
+  "best_time": "Weekday morning",
+  "visit_minutes": 15,
+  "free_entry": true,
+  "photo_rules": "Busy station - photograph from the footbridge, not from the middle of the concourse.",
+  "nearest_hotel_ids": [],
+  "images": [],
+  "notes": "scene reference: film - Suzume (Anime Pilgrimage spot list)"
+}

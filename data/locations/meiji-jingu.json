@@ -1,0 +1,44 @@
+{
+  "id": "meiji-jingu",
+  "type": "location",
+  "country": "JP",
+  "status": "verified",
+  "verified_by": "Samin",
+  "verified_on": "2026-12-03",
+  "updated": "2026-12-03",
+  "sources": [
+    {
+      "url": "https://ja.wikipedia.org/wiki/%E6%98%8E%E6%B2%BB%E7%A5%9E%E5%AE%AE",
+      "supports": "Japanese Wikipedia article on the place: name, location and background",
+      "accessed": "2026-12-03"
+    },
+    {
+      "url": "https://www.openstreetmap.org/way/469908925",
+      "supports": "OpenStreetMap object used for the coordinates - © OpenStreetMap contributors",
+      "accessed": "2026-12-03"
+    }
+  ],
+  "interests": [
+    "traditional-culture",
+    "nature"
+  ],
+  "anime_ids": [],
+  "name_en": "Meiji Jingu Shrine",
+  "name_jp": "明治神宮",
+  "place_type": "shrine",
+  "prefecture": "Tokyo",
+  "city": "Shibuya",
+  "lat": 35.6748417,
+  "lng": 139.6996266,
+  "address": "",
+  "scene_note": "A large forested shrine in the middle of the city, built in 1920 to honour Emperor Meiji.",
+  "match_confidence": "well-documented",
+  "how_to_get_there": "Harajuku Station or Meiji-jingumae Station, 5-10 min walk",
+  "best_time": "Early morning on a weekday; the forest path is beautiful in autumn",
+  "visit_minutes": 60,
+  "free_entry": true,
+  "photo_rules": "Free entry. Keep quiet in the worship area; no photography inside the shrine buildings.",
+  "nearest_hotel_ids": [],
+  "images": [],
+  "notes": "Traditional culture / otaku-area location (no anime link). OSM name: 明治神宮(原宿駅). Point fixed in 2-m4 round 2: point was a bus stop at Harajuku Station; now the shrine."
+}

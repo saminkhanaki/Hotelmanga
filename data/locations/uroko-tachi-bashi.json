@@ -1,0 +1,55 @@
+{
+  "id": "uroko-tachi-bashi",
+  "type": "location",
+  "country": "JP",
+  "status": "verified",
+  "verified_by": "Samin",
+  "verified_on": "2026-12-03",
+  "updated": "2026-12-03",
+  "sources": [
+    {
+      "url": "https://www.animepilgrimage.com/maps/anime/e2eUeiRSW5QyEbEOq8k6/yaiba",
+      "supports": "Anime Pilgrimage spot list, cross-checked: lists Kototoi Bridge for the ending sequence",
+      "accessed": "2026-12-02"
+    },
+    {
+      "url": "https://ja.wikipedia.org/wiki/%E8%A8%80%E5%95%8F%E6%A9%8B",
+      "supports": "Japanese Wikipedia entry with the Sumida river bridges",
+      "accessed": "2026-12-03"
+    },
+    {
+      "url": "https://t-navi.city.taito.lg.jp/spot/1011",
+      "supports": "Official Taito City tourism site on the Sumida river park area where the bridge stands",
+      "accessed": "2026-12-02"
+    },
+    {
+      "url": "https://www.openstreetmap.org/way/1013424064",
+      "supports": "OpenStreetMap object used for the coordinates - © OpenStreetMap contributors",
+      "accessed": "2026-12-03"
+    }
+  ],
+  "interests": [
+    "anime-pilgrimage"
+  ],
+  "anime_ids": [
+    "demon-slayer"
+  ],
+  "name_en": "Kototoi Bridge",
+  "name_jp": "言問橋",
+  "place_type": "landmark",
+  "prefecture": "Tokyo",
+  "city": "Taito",
+  "lat": 35.7141975,
+  "lng": 139.8033931,
+  "address": "東京都台東区花川戸",
+  "scene_note": "The small red bridge over the Sumida river near Asakusa that the ending sequence of the series crosses, with the ryokan street behind it.",
+  "match_confidence": "well-documented",
+  "how_to_get_there": "Toei Asakusa Station, 8 min on foot",
+  "best_time": "Late afternoon, when the light is on the bridge",
+  "visit_minutes": 15,
+  "free_entry": true,
+  "photo_rules": "Small bridge with traffic - photograph from the bank, not from the middle of the road.",
+  "nearest_hotel_ids": [],
+  "images": [],
+  "notes": "scene reference: ED - ending sequence (Anime Pilgrimage spot list)"
+}

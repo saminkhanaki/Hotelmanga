@@ -1,0 +1,50 @@
+{
+  "id": "takeshita-dori",
+  "type": "location",
+  "country": "JP",
+  "status": "verified",
+  "verified_by": "Samin",
+  "verified_on": "2026-12-03",
+  "updated": "2026-12-03",
+  "sources": [
+    {
+      "url": "https://ajin-movie.com/deathnote-seitijyunrei",
+      "supports": "Guide identifying the street as the scene of the episode 11 walk",
+      "accessed": "2026-12-02"
+    },
+    {
+      "url": "http://jokken.blog.2nt.com/blog-entry-323.html",
+      "supports": "Independent pilgrimage log documenting the same street location",
+      "accessed": "2026-12-02"
+    },
+    {
+      "url": "https://www.openstreetmap.org/way/26604007",
+      "supports": "OpenStreetMap object used for the coordinates - © OpenStreetMap contributors",
+      "accessed": "2026-12-03"
+    }
+  ],
+  "interests": [
+    "anime-pilgrimage"
+  ],
+  "anime_ids": [
+    "death-note"
+  ],
+  "name_en": "Takeshita-dori",
+  "name_jp": "竹下通り",
+  "place_type": "street",
+  "prefecture": "Tokyo",
+  "city": "Shibuya",
+  "lat": 35.6711612,
+  "lng": 139.7049553,
+  "address": "東京都渋谷区神宮前1丁目",
+  "scene_note": "The covered, neon-signed street where the character walks with the disguised reaper in episode 11; the shopfronts have changed over the years, the layout has not.",
+  "match_confidence": "well-documented",
+  "how_to_get_there": "JR Harajuku Station, Takeshita exit, 1 min on foot",
+  "best_time": "Early morning to avoid the crush, or evening for the lights",
+  "visit_minutes": 25,
+  "free_entry": true,
+  "photo_rules": "Keep to the edges of the street and be careful with selfie sticks in a packed walkway.",
+  "nearest_hotel_ids": [],
+  "images": [],
+  "notes": "Point fixed in 2-m4 round 2: point was the station exit; now the street."
+}

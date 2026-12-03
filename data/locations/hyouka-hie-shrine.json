@@ -1,0 +1,65 @@
+{
+  "id": "hyouka-hie-shrine",
+  "type": "location",
+  "country": "JP",
+  "status": "verified",
+  "verified_by": "Samin",
+  "verified_on": "2026-12-03",
+  "updated": "2026-12-03",
+  "sources": [
+    {
+      "url": "https://www.hidatakayama.or.jp/spot/detail_1180.html",
+      "supports": "Official Takayama spot page for the shrine",
+      "accessed": "2026-12-02"
+    },
+    {
+      "url": "https://www.hidatakayama.or.jp/modelCourse/detail_35.html",
+      "supports": "The city's official pilgrimage course with the shrine as a stop",
+      "accessed": "2026-12-02"
+    },
+    {
+      "url": "https://www.hidatakayama.or.jp/spot/detail_1108.html",
+      "supports": "Official Takayama City Tourism Association guide: the float museum stands next to the shrine whose festival is the spring Takayama festival",
+      "accessed": "2026-12-02"
+    },
+    {
+      "url": "https://www.animepilgrimage.com/maps/anime/EOXrs8aYwsclgT0TcA91/hyouka",
+      "supports": "Anime Pilgrimage spot list, cross-checked: lists Hie Shrine for the opening sequence",
+      "accessed": "2026-12-02"
+    },
+    {
+      "url": "https://ja.wikipedia.org/wiki/%E6%97%A5%E6%9E%9D%E7%A5%9E%E7%A4%BE",
+      "supports": "Japanese Wikipedia entry about the shrine and the mountain worship it belongs to",
+      "accessed": "2026-12-02"
+    },
+    {
+      "url": "https://www.openstreetmap.org/way/1321794803",
+      "supports": "OpenStreetMap object used for the coordinates - © OpenStreetMap contributors",
+      "accessed": "2026-12-02"
+    }
+  ],
+  "interests": [
+    "anime-pilgrimage"
+  ],
+  "anime_ids": [
+    "hyouka"
+  ],
+  "name_en": "Hie Shrine",
+  "name_jp": "日枝神社",
+  "place_type": "shrine",
+  "prefecture": "Gifu",
+  "city": "Takayama",
+  "lat": 36.1330015,
+  "lng": 137.2611906,
+  "address": "岐阜県高山市城山156",
+  "scene_note": "The shrine on Shiroyama hill, reached by the stone steps from the old town, is the shrine whose approach and cypress avenue appear in the series, and it is a stop on the official course.",
+  "match_confidence": "official",
+  "how_to_get_there": "A twenty-five minute walk uphill from JR Takayama Station, or the bus to the Shiroyama stop",
+  "best_time": "Late October to November for the autumn colour, and early morning for the quiet of the steps",
+  "visit_minutes": 60,
+  "free_entry": true,
+  "photo_rules": "Free to walk. The sanctuary itself is generally not photographed - follow the no-photo signs and shoot the approach and the torii.",
+  "nearest_hotel_ids": [],
+  "images": [],
+  "notes": "Scene reference: hyouka EP20 (Anime Pilgrimage spot list). Merged with duplicate record \"hie-shrine-takayama\" (same place) in 2-m4."
+}

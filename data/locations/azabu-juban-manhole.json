@@ -1,0 +1,50 @@
+{
+  "id": "azabu-juban-manhole",
+  "type": "location",
+  "country": "JP",
+  "status": "verified",
+  "verified_by": "Samin",
+  "verified_on": "2026-12-03",
+  "updated": "2026-12-03",
+  "sources": [
+    {
+      "url": "https://www.city.minato.tokyo.jp/citypromotion/manhole.html",
+      "supports": "Minato City's official page giving the exact spot and explaining the scene",
+      "accessed": "2026-12-02"
+    },
+    {
+      "url": "https://sailormoon-official.com/information/post_1297.php",
+      "supports": "Official Sailor Moon project page listing the same address",
+      "accessed": "2026-12-02"
+    },
+    {
+      "url": "https://www.openstreetmap.org/node/6509432921",
+      "supports": "OpenStreetMap object used for the coordinates - © OpenStreetMap contributors",
+      "accessed": "2026-12-02"
+    }
+  ],
+  "interests": [
+    "anime-pilgrimage"
+  ],
+  "anime_ids": [
+    "sailor-moon"
+  ],
+  "name_en": "Azabu-Juban Shopping Street Manhole",
+  "name_jp": "麻布十番商店街入口 デザインマンホール",
+  "place_type": "street",
+  "prefecture": "Tokyo",
+  "city": "Minato",
+  "lat": 35.6564518,
+  "lng": 139.7361199,
+  "address": "麻布十番2丁目1番先",
+  "scene_note": "Japan's first anime-themed manhole, set into the pavement where the shopping street meets the main road - the place where the two characters meet again in the story.",
+  "match_confidence": "official",
+  "how_to_get_there": "Metro Nanazumi/Namboku/Oedo line Azabu-Juban Station, 3-5 min on foot",
+  "best_time": "Daylight so the painted detail shows; the street is quietest mid-morning on weekdays",
+  "visit_minutes": 20,
+  "free_entry": true,
+  "photo_rules": "Stand on the pavement, do not block the entrance, and never lie down on the road for a shot.",
+  "nearest_hotel_ids": [],
+  "images": [],
+  "notes": ""
+}

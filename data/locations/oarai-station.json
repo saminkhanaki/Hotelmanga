@@ -1,0 +1,60 @@
+{
+  "id": "oarai-station",
+  "type": "location",
+  "country": "JP",
+  "status": "verified",
+  "verified_by": "Samin",
+  "verified_on": "2026-12-03",
+  "updated": "2026-12-03",
+  "sources": [
+    {
+      "url": "https://www.oarai-info.jp/essay/postid_4868/",
+      "supports": "Official Oarai Tourism Association page: the station with the terrace is one of the eight stamp spots of the official series rally",
+      "accessed": "2026-12-02"
+    },
+    {
+      "url": "https://animetourism88.com/en/places/girls-und-panzer-das-finale/",
+      "supports": "Anime Spot 88 entry no. 11 (Anime Tourism Association with Oarai Town)",
+      "accessed": "2026-12-02"
+    },
+    {
+      "url": "https://www.anitabi.jp/works/26",
+      "supports": "AniTabi anime pilgrimage map: lists the station with the series wrapping and the display in the station building",
+      "accessed": "2026-12-02"
+    },
+    {
+      "url": "https://www.oarai-info.jp/spot/postid_3126",
+      "supports": "The association's own spot page for the station and the terrace",
+      "accessed": "2026-12-02"
+    },
+    {
+      "url": "https://www.openstreetmap.org/node/4172324312",
+      "supports": "OpenStreetMap object used for the coordinates - © OpenStreetMap contributors",
+      "accessed": "2026-12-02"
+    }
+  ],
+  "interests": [
+    "anime-pilgrimage"
+  ],
+  "anime_ids": [
+    "girls-und-panzer"
+  ],
+  "name_en": "Oarai Station (Kashima Rinkai Railway)",
+  "name_jp": "大洗駅",
+  "place_type": "station",
+  "prefecture": "Ibaraki",
+  "city": "Oarai",
+  "lat": 36.3152216,
+  "lng": 140.5631962,
+  "address": "茨城県東茨城郡大洗町桜道301",
+  "scene_note": "The station the girls arrive at, with the series wrapping on the train and the displays in the station building. The town calls the place in front of it the seaside terrace.",
+  "match_confidence": "official",
+  "how_to_get_there": "JR Oarai Station on the Joban Line, then the Kashima Rinkai Railway",
+  "best_time": "Weekday morning",
+  "visit_minutes": 25,
+  "free_entry": true,
+  "photo_rules": "Do not block the gates; photograph the platform decorations from the side.",
+  "nearest_hotel_ids": [],
+  "images": [],
+  "notes": "scene reference: EP7 - the arrival at Oarai (AniTabi anime pilgrimage map) Merged with duplicate record \"girls-und-panzer-oarai-station\" (same place) in 2-m4."
+}

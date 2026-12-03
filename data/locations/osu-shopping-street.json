@@ -1,0 +1,44 @@
+{
+  "id": "osu-shopping-street",
+  "type": "location",
+  "country": "JP",
+  "status": "verified",
+  "verified_by": "Samin",
+  "verified_on": "2026-12-03",
+  "updated": "2026-12-03",
+  "sources": [
+    {
+      "url": "https://ja.wikipedia.org/wiki/%E5%A4%A7%E9%A0%88_(%E5%90%8D%E5%8F%A4%E5%B1%8B%E5%B8%82)",
+      "supports": "Japanese Wikipedia article on the place: name, location and background",
+      "accessed": "2026-12-03"
+    },
+    {
+      "url": "https://www.openstreetmap.org/node/5212664518",
+      "supports": "OpenStreetMap object used for the coordinates and the address - © OpenStreetMap contributors",
+      "accessed": "2026-12-02"
+    }
+  ],
+  "interests": [
+    "otaku-shopping",
+    "traditional-culture"
+  ],
+  "anime_ids": [],
+  "name_en": "Osu Shopping Street",
+  "name_jp": "大須商店街",
+  "place_type": "street",
+  "prefecture": "Aichi",
+  "city": "Nagoya",
+  "lat": 35.1593589,
+  "lng": 136.901099,
+  "address": "",
+  "scene_note": "A covered arcade near Nagoya station with electronics, anime shops, arcades and cheap street food.",
+  "match_confidence": "well-documented",
+  "how_to_get_there": "Nagoya Station, 10 min walk (or the Osu Kannon tram stop)",
+  "best_time": "Afternoon; many electronics shops rest on Sundays and holidays",
+  "visit_minutes": 90,
+  "free_entry": true,
+  "photo_rules": "Street photography is fine; ask before photographing inside shops and arcades.",
+  "nearest_hotel_ids": [],
+  "images": [],
+  "notes": "Traditional culture / otaku-area location (no anime link). OSM name: 大須."
+}

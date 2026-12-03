@@ -1,0 +1,50 @@
+{
+  "id": "shiratani-unsuikyo",
+  "type": "location",
+  "country": "JP",
+  "status": "verified",
+  "verified_by": "Samin",
+  "verified_on": "2026-12-03",
+  "updated": "2026-12-03",
+  "sources": [
+    {
+      "url": "https://www.pref.kagoshima.jp/kids/shizen/kouen.html",
+      "supports": "Kagoshima Prefecture official page stating this valley is the origin of the forest imagery in the film",
+      "accessed": "2026-12-02"
+    },
+    {
+      "url": "https://www.kagoshima-kankou.com/feature/shimatabi/yakushima",
+      "supports": "Official Kagoshima tourism feature describing the valley as the film's forest",
+      "accessed": "2026-12-02"
+    },
+    {
+      "url": "https://www.openstreetmap.org/way/611777528",
+      "supports": "OpenStreetMap object used for the coordinates - © OpenStreetMap contributors",
+      "accessed": "2026-12-03"
+    }
+  ],
+  "interests": [
+    "anime-pilgrimage"
+  ],
+  "anime_ids": [
+    "princess-mononoke"
+  ],
+  "name_en": "Shiratani Unsuikyo",
+  "name_jp": "白谷雲水峡",
+  "place_type": "nature",
+  "prefecture": "Kagoshima",
+  "city": "Yakushima",
+  "lat": 30.380809,
+  "lng": 130.5750227,
+  "address": "鹿児島県熊毛郡屋久島町宮之浦",
+  "scene_note": "The moss-covered ravine whose primeval forest inspired the film's forest scenes; the walk runs through the moss woodland that fans read as the forest of the wolf god.",
+  "match_confidence": "official",
+  "how_to_get_there": "Bus from Yakushima Airport or the Miyanoura port to the Shiratani entrance, then the walking course",
+  "best_time": "Early morning to avoid coach groups; the moss is greenest from spring to early summer",
+  "visit_minutes": 180,
+  "free_entry": false,
+  "photo_rules": "Entry fee applies; stay on the marked trails and do not touch the moss.",
+  "nearest_hotel_ids": [],
+  "images": [],
+  "notes": "Point fixed in 2-m4 round 3: OSM name check: the old OSM object is gone; now the gorge entrance car park, where the trails start."
+}

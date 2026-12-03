@@ -1,0 +1,60 @@
+{
+  "id": "oarai-isosaki-shrine",
+  "type": "location",
+  "country": "JP",
+  "status": "verified",
+  "verified_by": "Samin",
+  "verified_on": "2026-12-03",
+  "updated": "2026-12-03",
+  "sources": [
+    {
+      "url": "https://www.oarai-info.jp/essay/postid_4868/",
+      "supports": "Official Oarai Tourism Association page: the shrine with the sea gate is on the official stamp rally of the series",
+      "accessed": "2026-12-02"
+    },
+    {
+      "url": "https://animetourism88.com/en/places/girls-und-panzer-das-finale/",
+      "supports": "Anime Spot 88 entry no. 11 (Anime Tourism Association with Oarai Town): the shrine is the shrine of the opening of the series",
+      "accessed": "2026-12-02"
+    },
+    {
+      "url": "https://www.anitabi.jp/works/26",
+      "supports": "AniTabi anime pilgrimage map: lists the shrine as the symbol of Oarai in the opening of the series",
+      "accessed": "2026-12-02"
+    },
+    {
+      "url": "https://www.oarai-info.jp/spot/postid_3126",
+      "supports": "The association's own spot page",
+      "accessed": "2026-12-02"
+    },
+    {
+      "url": "https://www.openstreetmap.org/way/416524886",
+      "supports": "OpenStreetMap object used for the coordinates - © OpenStreetMap contributors",
+      "accessed": "2026-12-02"
+    }
+  ],
+  "interests": [
+    "anime-pilgrimage"
+  ],
+  "anime_ids": [
+    "girls-und-panzer"
+  ],
+  "name_en": "Oarai Isosaki Shrine",
+  "name_jp": "大洗磯前神社",
+  "place_type": "shrine",
+  "prefecture": "Ibaraki",
+  "city": "Oarai",
+  "lat": 36.3158072,
+  "lng": 140.5877519,
+  "address": "茨城県東茨城郡大洗町磯浜町6890",
+  "scene_note": "The shrine on the sand at Oarai whose sea gate stands in the opening of the series. It is a prefectural cultural property and the first stop of the official stamp rally.",
+  "match_confidence": "official",
+  "how_to_get_there": "From Oarai Station, about 15 min on foot along the coast",
+  "best_time": "Early morning for the sunrise over the sea gate; January is busy with the new year",
+  "visit_minutes": 45,
+  "free_entry": true,
+  "photo_rules": "Keep the worship area quiet and do not block the gate for other visitors.",
+  "nearest_hotel_ids": [],
+  "images": [],
+  "notes": "scene reference: OP - the shrine at the start of the series (Anime Spot 88 no. 11, AniTabi anime pilgrimage map) Merged with duplicate record \"girls-und-panzer-oarai-isobe-shrine\" (same place) in 2-m4."
+}

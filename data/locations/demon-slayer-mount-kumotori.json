@@ -1,0 +1,50 @@
+{
+  "id": "demon-slayer-mount-kumotori",
+  "type": "location",
+  "country": "JP",
+  "status": "verified",
+  "verified_by": "Samin",
+  "verified_on": "2026-12-03",
+  "updated": "2026-12-03",
+  "sources": [
+    {
+      "url": "https://kimetsu.com/news",
+      "supports": "Official series site material naming the mountain where the main character lives before the story starts",
+      "accessed": "2026-12-02"
+    },
+    {
+      "url": "https://ja.wikipedia.org/wiki/%E9%9B%B2%E5%8F%96%E5%B1%B1",
+      "supports": "Reference entry on the mountain and the series connection",
+      "accessed": "2026-12-02"
+    },
+    {
+      "url": "https://www.openstreetmap.org/node/531000790",
+      "supports": "OpenStreetMap object used for the coordinates - © OpenStreetMap contributors",
+      "accessed": "2026-12-02"
+    }
+  ],
+  "interests": [
+    "anime-pilgrimage"
+  ],
+  "anime_ids": [
+    "demon-slayer"
+  ],
+  "name_en": "Mount Kumotori",
+  "name_jp": "雲取山",
+  "place_type": "nature",
+  "prefecture": "Tokyo",
+  "city": "Okutama",
+  "lat": 35.8555351,
+  "lng": 138.9439287,
+  "address": "東京都西多摩郡奥多摩町〜山梨県甲州市",
+  "scene_note": "This forested massif is the mountain where the main character is shown living as a charcoal burner before the story begins. The ridge runs through three prefectures, which is why accounts of the pilgrimage so often disagree about where to start.",
+  "match_confidence": "official",
+  "how_to_get_there": "The practical base is the Musashi Mine Park in Ome, Tokyo, from where the summit marker is about a three-hour climb each way",
+  "best_time": "Late May for the new green, or early October for clear views; this is a real hike, not a roadside photo spot",
+  "visit_minutes": 300,
+  "free_entry": true,
+  "photo_rules": "Free access to the mountain and the trailhead. Follow the trail markers, do not take shortcuts on the steep sections and leave no litter.",
+  "nearest_hotel_ids": [],
+  "images": [],
+  "notes": ""
+}

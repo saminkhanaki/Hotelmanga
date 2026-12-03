@@ -1,0 +1,50 @@
+{
+  "id": "totoro-no-mori-no1",
+  "type": "location",
+  "country": "JP",
+  "status": "verified",
+  "verified_by": "Samin",
+  "verified_on": "2026-12-03",
+  "updated": "2026-12-03",
+  "sources": [
+    {
+      "url": "https://www.totoro.or.jp/intro",
+      "supports": "Official site of the foundation that says the Sayama Hills are one of the models for the film's setting and has protected the woods since 1990",
+      "accessed": "2026-12-02"
+    },
+    {
+      "url": "https://www.ghibli-museum-shop.jp/contents/totoro_fund2026",
+      "supports": "Ghibli Museum official shop page describing the preservation work",
+      "accessed": "2026-12-02"
+    },
+    {
+      "url": "https://www.openstreetmap.org/way/607260044",
+      "supports": "OpenStreetMap object used for the coordinates - © OpenStreetMap contributors",
+      "accessed": "2026-12-03"
+    }
+  ],
+  "interests": [
+    "anime-pilgrimage"
+  ],
+  "anime_ids": [
+    "my-neighbor-totoro"
+  ],
+  "name_en": "Totoro Forest Plot No.1",
+  "name_jp": "トトロの森 1号地",
+  "place_type": "nature",
+  "prefecture": "Saitama",
+  "city": "Tokorozawa",
+  "lat": 35.7792786,
+  "lng": 139.4228253,
+  "address": "埼玉県所沢市上山口",
+  "scene_note": "The film's valley was never one literal place, so what fans walk is the real countryside the film grew out of, protected as a series of small woodlands with guided walks.",
+  "match_confidence": "official",
+  "how_to_get_there": "Seibu Ikebukuro Line Kodogaya Station, then the bus to Oinido and about 5 min on foot",
+  "best_time": "Late morning on a weekday; deep green in summer",
+  "visit_minutes": 120,
+  "free_entry": true,
+  "photo_rules": "Private conservation land: stay on the marked paths, do not enter the woods, no drones, no commercial photo use.",
+  "nearest_hotel_ids": [],
+  "images": [],
+  "notes": "Coordinates from the GSI address search (\"埼玉県所沢市上山口\"), area level. Point fixed in 2-m4 round 2: Samin: borderline (590 m). The plot is not in OSM; the point is the lane beside it (40 m from Samin's point)."
+}
