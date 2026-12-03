@@ -1,0 +1,38 @@
+{
+  "id": "2026-gup-aquaworld-oarai",
+  "type": "event",
+  "country": "JP",
+  "status": "verified",
+  "verified_by": "Samin",
+  "verified_on": "2026-12-04",
+  "updated": "2026-12-04",
+  "sources": [
+    {
+      "url": "https://www.aquaworld-oarai.com/2026/12/03/girls-und-panzer/",
+      "supports": "The aquarium's own page: the collaboration runs 19 December 2026 - 31 March 2027, with panels, a town stamp rally and a voice-cast talk show on 26 December",
+      "accessed": "2026-12-03"
+    },
+    {
+      "url": "https://www.openstreetmap.org/way/416524885",
+      "supports": "OpenStreetMap object used for the coordinates - © OpenStreetMap contributors",
+      "accessed": "2026-12-03"
+    }
+  ],
+  "name": "Girls und Panzer x Aqua World Oarai",
+  "kind": "exhibition",
+  "anime_ids": [
+    "girls-und-panzer"
+  ],
+  "city": "Oarai",
+  "prefecture": "Ibaraki",
+  "venue": "アクアワールド茨城県大洗水族館",
+  "lat": 36.3333185,
+  "lng": 140.593871,
+  "recurrence": "one-off",
+  "start": "2026-12-19",
+  "end": "2027-03-31",
+  "typical_month": 12,
+  "official_url": "https://www.aquaworld-oarai.com/2026/12/03/girls-und-panzer/",
+  "confirmed_for_year": 2026,
+  "notes": "Marks the aquarium's 25th anniversary. Stamp spots include the shrine at Oarai Seaside Station and the Galpan gallery at Seaside Station."
+}

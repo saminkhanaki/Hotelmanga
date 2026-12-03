@@ -1,0 +1,43 @@
+{
+  "id": "one-piece-day",
+  "type": "event",
+  "country": "JP",
+  "status": "verified",
+  "verified_by": "Samin",
+  "verified_on": "2026-12-04",
+  "updated": "2026-12-04",
+  "sources": [
+    {
+      "url": "https://one-piece.com/news/82424/index.html",
+      "supports": "The series' own site: ONE PIECE DAY'26 was held on 22 and 23 August 2026 at Makuhari Messe with a special exhibition, an anime corner, character greetings and stages",
+      "accessed": "2026-12-03"
+    },
+    {
+      "url": "https://onepiece-day.com/",
+      "supports": "The event site: the yearly anniversary event on 22 and 23 August 2026 at Makuhari Messe",
+      "accessed": "2026-12-03"
+    },
+    {
+      "url": "https://www.openstreetmap.org/relation/16117426",
+      "supports": "OpenStreetMap object used for the coordinates - © OpenStreetMap contributors",
+      "accessed": "2026-12-03"
+    }
+  ],
+  "name": "ONE PIECE DAY",
+  "kind": "convention",
+  "anime_ids": [
+    "one-piece"
+  ],
+  "city": "Chiba",
+  "prefecture": "Chiba",
+  "venue": "幕張メッセ",
+  "lat": 35.6473019,
+  "lng": 140.0346524,
+  "recurrence": "annual",
+  "start": "2026-08-22",
+  "end": "2026-08-23",
+  "typical_month": 8,
+  "official_url": "https://onepiece-day.com/",
+  "confirmed_for_year": 2026,
+  "notes": "The yearly anniversary celebration of the manga's first issue on 22 July. Venue as printed by the organiser: 幕張メッセ 国際展示場 展示ホール4〜6."
+}

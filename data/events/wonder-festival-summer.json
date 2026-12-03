@@ -1,0 +1,41 @@
+{
+  "id": "wonder-festival-summer",
+  "type": "event",
+  "country": "JP",
+  "status": "verified",
+  "verified_by": "Samin",
+  "verified_on": "2026-12-04",
+  "updated": "2026-12-04",
+  "sources": [
+    {
+      "url": "https://wonfes.jp/info?cat=cat_general",
+      "supports": "The organiser's notice: the summer edition 2026 was held on 26 July 2026, 10:00 to 17:00, in halls 1 to 8 of Makuhari Messe",
+      "accessed": "2026-12-03"
+    },
+    {
+      "url": "https://wonfes.jp/pastlist",
+      "supports": "The organiser's list of past editions with the dates and the halls",
+      "accessed": "2026-12-03"
+    },
+    {
+      "url": "https://www.openstreetmap.org/relation/16117426",
+      "supports": "OpenStreetMap object used for the coordinates - © OpenStreetMap contributors",
+      "accessed": "2026-12-03"
+    }
+  ],
+  "name": "Wonder Festival (summer edition)",
+  "kind": "convention",
+  "anime_ids": [],
+  "city": "Chiba",
+  "prefecture": "Chiba",
+  "venue": "幕張メッセ",
+  "lat": 35.6473019,
+  "lng": 140.0346524,
+  "recurrence": "annual",
+  "start": null,
+  "end": null,
+  "typical_month": 7,
+  "official_url": "https://wonfes.jp/",
+  "confirmed_for_year": 2026,
+  "notes": "The 2027 summer dates are not published yet; the summer edition is normally the last Sunday of July. Venue as printed by the organiser: 幕張メッセ 国際展示場 1〜8ホール."
+}

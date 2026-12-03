@@ -1,0 +1,41 @@
+{
+  "id": "wonder-festival-winter",
+  "type": "event",
+  "country": "JP",
+  "status": "verified",
+  "verified_by": "Samin",
+  "verified_on": "2026-12-04",
+  "updated": "2026-12-04",
+  "sources": [
+    {
+      "url": "https://wonfes.jp/specialsite/",
+      "supports": "The official special site: the winter edition 2027 runs on 13 and 14 February 2027 in halls 1 to 8 of Makuhari Messe",
+      "accessed": "2026-12-03"
+    },
+    {
+      "url": "https://wonfes.jp/info/9258",
+      "supports": "The organiser's notice announcing the dates and that the edition runs two days for the first time in 36 years",
+      "accessed": "2026-12-03"
+    },
+    {
+      "url": "https://www.openstreetmap.org/relation/16117426",
+      "supports": "OpenStreetMap object used for the coordinates - © OpenStreetMap contributors",
+      "accessed": "2026-12-03"
+    }
+  ],
+  "name": "Wonder Festival (winter edition)",
+  "kind": "convention",
+  "anime_ids": [],
+  "city": "Chiba",
+  "prefecture": "Chiba",
+  "venue": "幕張メッセ",
+  "lat": 35.6473019,
+  "lng": 140.0346524,
+  "recurrence": "annual",
+  "start": "2027-02-13",
+  "end": "2027-02-14",
+  "typical_month": 2,
+  "official_url": "https://wonfes.jp/specialsite/",
+  "confirmed_for_year": 2027,
+  "notes": "The 2027 edition adds a Sunday to the winter show. Venue as printed by the organiser: 幕張メッセ 国際展示場 1〜8ホール."
+}

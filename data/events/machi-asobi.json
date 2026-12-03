@@ -1,0 +1,41 @@
+{
+  "id": "machi-asobi",
+  "type": "event",
+  "country": "JP",
+  "status": "verified",
+  "verified_by": "Samin",
+  "verified_on": "2026-12-04",
+  "updated": "2026-12-04",
+  "sources": [
+    {
+      "url": "https://www.machiasobi.com/",
+      "supports": "The organiser's site: Machi Asobi vol.31 on 17 and 18 October 2026 in Tokushima city, with the list of venues",
+      "accessed": "2026-12-03"
+    },
+    {
+      "url": "https://www.machiasobi.com/news/42",
+      "supports": "The organiser's news with the dates and the evening festival before it",
+      "accessed": "2026-12-03"
+    },
+    {
+      "url": "https://www.openstreetmap.org/way/171231484",
+      "supports": "OpenStreetMap object used for the coordinates - © OpenStreetMap contributors",
+      "accessed": "2026-12-03"
+    }
+  ],
+  "name": "Machi Asobi",
+  "kind": "festival",
+  "anime_ids": [],
+  "city": "Tokushima",
+  "prefecture": "Tokushima",
+  "venue": "藍場浜公園",
+  "lat": 34.0729068,
+  "lng": 134.5480874,
+  "recurrence": "annual",
+  "start": "2026-10-17",
+  "end": "2026-10-18",
+  "typical_month": 10,
+  "official_url": "https://www.machiasobi.com/",
+  "confirmed_for_year": 2026,
+  "notes": "A city-wide anime event with stages in many places in central Tokushima; volumes come twice a year, in May and October. Venue as printed by the organiser: 徳島県徳島市（藍場浜公園・新町橋東公園・両国橋西公園・アミコドーム・ufotable CINEMA ほか）."
+}

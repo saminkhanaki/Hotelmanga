@@ -1,0 +1,38 @@
+{
+  "id": "chichibu-ryusei-sai",
+  "type": "event",
+  "country": "JP",
+  "status": "verified",
+  "verified_by": "Samin",
+  "verified_on": "2026-12-04",
+  "updated": "2026-12-04",
+  "sources": [
+    {
+      "url": "https://navi.city.chichibu.lg.jp/anime/2023/04/2586/",
+      "supports": "Chichibu City's official anime tourism page: the Ryusei Festival on 11 October 2026 and the Anohana dragon launch (no.9, 10:40)",
+      "accessed": "2026-12-03"
+    },
+    {
+      "url": "https://www.openstreetmap.org/node/2488975335",
+      "supports": "OpenStreetMap object used for the coordinates - © OpenStreetMap contributors",
+      "accessed": "2026-12-03"
+    }
+  ],
+  "name": "Chichibu Ryusei Festival",
+  "kind": "festival",
+  "anime_ids": [
+    "anohana"
+  ],
+  "city": "Chichibu",
+  "prefecture": "Saitama",
+  "venue": "椋神社",
+  "lat": 36.0452223,
+  "lng": 139.0329552,
+  "recurrence": "annual",
+  "start": "2026-10-11",
+  "end": "2026-10-11",
+  "typical_month": 10,
+  "official_url": "https://navi.city.chichibu.lg.jp/anime/2023/04/2586/",
+  "confirmed_for_year": 2026,
+  "notes": "Fireworks-style rocket festival; the town launches an Anohana dragon every year, which has been running since 2011. Venue as printed by the organiser: 椋神社 (Muk Shrine) and the streets of 下吉田."
+}

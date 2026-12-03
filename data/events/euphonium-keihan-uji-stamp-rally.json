@@ -1,0 +1,38 @@
+{
+  "id": "euphonium-keihan-uji-stamp-rally",
+  "type": "event",
+  "country": "JP",
+  "status": "verified",
+  "verified_by": "Samin",
+  "verified_on": "2026-12-04",
+  "updated": "2026-12-04",
+  "sources": [
+    {
+      "url": "https://www.keihan.co.jp/euphonium",
+      "supports": "The railway's own page: the digital stamp rally in two terms (1 September to 31 October and 1 November to 20 December 2026) over the model spots of Uji, the map made with Uji city and the character photo-frame prizes",
+      "accessed": "2026-12-03"
+    },
+    {
+      "url": "https://www.openstreetmap.org/way/174839484",
+      "supports": "OpenStreetMap object used for the coordinates - © OpenStreetMap contributors",
+      "accessed": "2026-12-03"
+    }
+  ],
+  "name": "Keihan Railway x Sound! Euphonium Uji Digital Stamp Rally",
+  "kind": "pilgrimage-stamp-rally",
+  "anime_ids": [
+    "sound-euphonium"
+  ],
+  "city": "Uji",
+  "prefecture": "Kyoto",
+  "venue": "宇治橋",
+  "lat": 34.8928016,
+  "lng": 135.805996,
+  "recurrence": "annual",
+  "start": "2026-09-01",
+  "end": "2026-12-20",
+  "typical_month": 9,
+  "official_url": "https://www.keihan.co.jp/euphonium",
+  "confirmed_for_year": 2026,
+  "notes": "The project runs roughly twice a year; a spring edition existed in 2026. Trains and stations are decorated until 20 December 2026. Venue as printed by the organiser: 宇治市内（井川用水機場前・宇治橋・大吉山展望台・縣神社 ほか）."
+}

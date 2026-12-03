@@ -1,0 +1,41 @@
+{
+  "id": "comic-market-winter",
+  "type": "event",
+  "country": "JP",
+  "status": "verified",
+  "verified_by": "Samin",
+  "verified_on": "2026-12-04",
+  "updated": "2026-12-04",
+  "sources": [
+    {
+      "url": "https://www.comiket.co.jp/info-a/C109/C109Info.html",
+      "supports": "The committee's page: Comic Market 109 runs 29 to 31 December 2026 at Tokyo Big Sight, with the halls and the opening hours",
+      "accessed": "2026-12-03"
+    },
+    {
+      "url": "https://www.comiket.co.jp/info-a/TAFO/C109TAFO/",
+      "supports": "The official English page confirming the dates and the wristband system",
+      "accessed": "2026-12-03"
+    },
+    {
+      "url": "https://www.openstreetmap.org/node/1882511338",
+      "supports": "OpenStreetMap object used for the coordinates - © OpenStreetMap contributors",
+      "accessed": "2026-12-03"
+    }
+  ],
+  "name": "Comic Market (winter edition)",
+  "kind": "convention",
+  "anime_ids": [],
+  "city": "Koto",
+  "prefecture": "Tokyo",
+  "venue": "東京ビッグサイト",
+  "lat": 35.6297628,
+  "lng": 139.7939817,
+  "recurrence": "annual",
+  "start": "2026-12-29",
+  "end": "2026-12-31",
+  "typical_month": 12,
+  "official_url": "https://www.comiket.co.jp/",
+  "confirmed_for_year": 2026,
+  "notes": "First three-day winter edition since 2019; halls 4 to 6 of the East building are closed for building work. Venue as printed by the organiser: 東京ビッグサイト（東京国際展示場）."
+}

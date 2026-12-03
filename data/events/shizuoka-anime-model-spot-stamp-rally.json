@@ -1,0 +1,45 @@
+{
+  "id": "shizuoka-anime-model-spot-stamp-rally",
+  "type": "event",
+  "country": "JP",
+  "status": "verified",
+  "verified_by": "Samin",
+  "verified_on": "2026-12-04",
+  "updated": "2026-12-04",
+  "sources": [
+    {
+      "url": "https://shizuoka-anime.com/stamprally2026",
+      "supports": "The prefectural site's page: the 16 stamp spots grouped by work, how to join with the TIPS app and the prizes",
+      "accessed": "2026-12-03"
+    },
+    {
+      "url": "https://shizuoka-anime.com/",
+      "supports": "The official site: the rally and the FamilyMart campaign run from 6 November 2026 to 28 February 2027, run by the Shizuoka Tourism Association and the prefecture",
+      "accessed": "2026-12-03"
+    },
+    {
+      "url": "https://www.openstreetmap.org/node/5076933622",
+      "supports": "OpenStreetMap object used for the coordinates - © OpenStreetMap contributors",
+      "accessed": "2026-12-03"
+    }
+  ],
+  "name": "Shizuoka Anime Model Spot Stamp Rally",
+  "kind": "pilgrimage-stamp-rally",
+  "anime_ids": [
+    "neon-genesis-evangelion",
+    "laid-back-camp",
+    "love-live-sunshine"
+  ],
+  "city": "Numazu",
+  "prefecture": "Shizuoka",
+  "venue": "沼津港",
+  "lat": 35.0841659,
+  "lng": 138.8570931,
+  "recurrence": "annual",
+  "start": "2026-11-06",
+  "end": "2027-02-28",
+  "typical_month": 11,
+  "official_url": "https://shizuoka-anime.com/stamprally2026",
+  "confirmed_for_year": 2026,
+  "notes": "Free, digital stamps. The rally also covers works that are not on our anime list. Venue as printed by the organiser: 静岡県内16か所（沼津観光案内所・天竜二俣駅・浜松市渚園 ほか）. The rally covers 16 spots across the prefecture and starts at the Numazu tourist information centre."
+}

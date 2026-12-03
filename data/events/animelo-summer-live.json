@@ -1,0 +1,41 @@
+{
+  "id": "animelo-summer-live",
+  "type": "event",
+  "country": "JP",
+  "status": "verified",
+  "verified_by": "Samin",
+  "verified_on": "2026-12-04",
+  "updated": "2026-12-04",
+  "sources": [
+    {
+      "url": "https://anisama.tv/2026/news/article26071201.html",
+      "supports": "The organiser's news: the summer 2027 edition is decided for 27 to 29 August 2027 at GMO Arena Saitama",
+      "accessed": "2026-12-03"
+    },
+    {
+      "url": "https://dwango.co.jp/news/5090677788508160/",
+      "supports": "The organiser (Dwango) release with the 2027 dates and venue",
+      "accessed": "2026-12-03"
+    },
+    {
+      "url": "https://www.openstreetmap.org/way/23876795",
+      "supports": "OpenStreetMap object used for the coordinates - © OpenStreetMap contributors",
+      "accessed": "2026-12-03"
+    }
+  ],
+  "name": "Animelo Summer Live (Anisama)",
+  "kind": "festival",
+  "anime_ids": [],
+  "city": "Saitama",
+  "prefecture": "Saitama",
+  "venue": "さいたまスーパーアリーナ",
+  "lat": 35.8951196,
+  "lng": 139.630753,
+  "recurrence": "annual",
+  "start": "2027-08-27",
+  "end": "2027-08-29",
+  "typical_month": 8,
+  "official_url": "https://anisama.tv/",
+  "confirmed_for_year": 2027,
+  "notes": "The world's largest anime song live. The 2026 edition ran in July for the first time at Makuhari Messe. The hall was renamed GMOアリーナさいたま in 2024; OpenStreetMap still carries the old name."
+}

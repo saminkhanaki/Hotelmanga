@@ -1,0 +1,43 @@
+{
+  "id": "2026-jujutsu-kaisen-final-exhibition-shinjuku",
+  "type": "event",
+  "country": "JP",
+  "status": "verified",
+  "verified_by": "Samin",
+  "verified_on": "2026-12-04",
+  "updated": "2026-12-04",
+  "sources": [
+    {
+      "url": "https://jujutsuten.com/",
+      "supports": "The exhibition's own site: the final Shinjuku session from 25 December 2026 to 25 January 2027 at the Sankaku Hiroba of the Shinjuku Sumitomo Building, 10:00 to 20:00, organiser 呪術廻戦展プロジェクト委員会",
+      "accessed": "2026-12-03"
+    },
+    {
+      "url": "https://jujutsuten.com/topics",
+      "supports": "The site's news: the Shinjuku finale opens on 25 December 2026 and the other venues have ended",
+      "accessed": "2026-12-03"
+    },
+    {
+      "url": "https://www.openstreetmap.org/node/10647801745",
+      "supports": "OpenStreetMap object used for the coordinates - © OpenStreetMap contributors",
+      "accessed": "2026-12-03"
+    }
+  ],
+  "name": "Jujutsu Kaisen Final Exhibition",
+  "kind": "exhibition",
+  "anime_ids": [
+    "jujutsu-kaisen"
+  ],
+  "city": "Shinjuku",
+  "prefecture": "Tokyo",
+  "venue": "新宿住友ビル 三角広場",
+  "lat": 35.6924283,
+  "lng": 139.6925408,
+  "recurrence": "one-off",
+  "start": "2026-12-25",
+  "end": "2027-01-25",
+  "typical_month": 12,
+  "official_url": "https://jujutsuten.com/",
+  "confirmed_for_year": 2026,
+  "notes": "Last stop of the touring exhibition, with timed-entry tickets and no further tour announced."
+}

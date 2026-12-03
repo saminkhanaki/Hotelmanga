@@ -1,0 +1,38 @@
+{
+  "id": "kisho-jinja-reitaisai",
+  "type": "event",
+  "country": "JP",
+  "status": "verified",
+  "verified_by": "Samin",
+  "verified_on": "2026-12-04",
+  "updated": "2026-12-04",
+  "sources": [
+    {
+      "url": "https://koenji-hikawa.com/kisho_jinja/",
+      "supports": "The shrine's own page: the annual festival (例大祭) held every year on 1 June for the weather memorial day",
+      "accessed": "2026-12-03"
+    },
+    {
+      "url": "https://www.openstreetmap.org/node/4381933793",
+      "supports": "OpenStreetMap object used for the coordinates - © OpenStreetMap contributors",
+      "accessed": "2026-12-03"
+    }
+  ],
+  "name": "Weather Shrine Annual Festival (Tenki Shrine)",
+  "kind": "festival",
+  "anime_ids": [
+    "weathering-with-you"
+  ],
+  "city": "Suginami",
+  "prefecture": "Tokyo",
+  "venue": "高円寺氷川神社",
+  "lat": 35.7045264,
+  "lng": 139.6510145,
+  "recurrence": "annual",
+  "start": null,
+  "end": null,
+  "typical_month": 6,
+  "official_url": "https://koenji-hikawa.com/kisho_jinja/",
+  "confirmed_for_year": null,
+  "notes": "Held every year on 1 June; the 2027 date is not printed separately. Fans of Weathering With You come to the geta-shaped votive plaques. Venue as printed by the organiser: 気象神社 (Weather Shrine, Koenji Hikawa Shrine)."
+}

@@ -1,0 +1,41 @@
+{
+  "id": "comic-market-summer",
+  "type": "event",
+  "country": "JP",
+  "status": "verified",
+  "verified_by": "Samin",
+  "verified_on": "2026-12-04",
+  "updated": "2026-12-04",
+  "sources": [
+    {
+      "url": "https://www.comiket.co.jp/info-a/C109/C109Info.html",
+      "supports": "The committee's page with the dates of Comic Market 110: 14 and 15 August 2027 at Tokyo Big Sight",
+      "accessed": "2026-12-03"
+    },
+    {
+      "url": "https://www.comiket.co.jp/info-a/TAFO/C109TAFO/",
+      "supports": "The official English page: Comic Market 110 on 14 and 15 August 2027 and Comic Market 109 on 29 to 31 December 2026",
+      "accessed": "2026-12-03"
+    },
+    {
+      "url": "https://www.openstreetmap.org/node/1882511338",
+      "supports": "OpenStreetMap object used for the coordinates - © OpenStreetMap contributors",
+      "accessed": "2026-12-03"
+    }
+  ],
+  "name": "Comic Market (summer edition)",
+  "kind": "convention",
+  "anime_ids": [],
+  "city": "Koto",
+  "prefecture": "Tokyo",
+  "venue": "東京ビッグサイト",
+  "lat": 35.6297628,
+  "lng": 139.7939817,
+  "recurrence": "annual",
+  "start": "2027-08-14",
+  "end": "2027-08-15",
+  "typical_month": 8,
+  "official_url": "https://www.comiket.co.jp/",
+  "confirmed_for_year": 2027,
+  "notes": "Held on the Obon weekend in August. The summer edition is the busiest one. Venue as printed by the organiser: 東京ビッグサイト（東京国際展示場）."
+}

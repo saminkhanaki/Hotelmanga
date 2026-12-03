@@ -1,0 +1,38 @@
+{
+  "id": "hida-takayama-autumn-matsuri",
+  "type": "event",
+  "country": "JP",
+  "status": "verified",
+  "verified_by": "Samin",
+  "verified_on": "2026-12-04",
+  "updated": "2026-12-04",
+  "sources": [
+    {
+      "url": "https://www.kankou-gifu.jp/event/detail_1074.html",
+      "supports": "The Gifu prefecture tourism page: the autumn festival is held every year on 9 and 10 October, with the 2026 schedule of the float parade, the karakuri performance and the evening festival at 桜町178 in Takayama",
+      "accessed": "2026-12-03"
+    },
+    {
+      "url": "https://www.openstreetmap.org/way/490918181",
+      "supports": "OpenStreetMap object used for the coordinates - © OpenStreetMap contributors",
+      "accessed": "2026-12-03"
+    }
+  ],
+  "name": "Hida Takayama Autumn Festival (Autumn Hachiman Festival)",
+  "kind": "festival",
+  "anime_ids": [
+    "hyouka"
+  ],
+  "city": "Takayama",
+  "prefecture": "Gifu",
+  "venue": "櫻山八幡宮",
+  "lat": 36.1408847,
+  "lng": 137.2525315,
+  "recurrence": "annual",
+  "start": "2026-10-09",
+  "end": "2026-10-10",
+  "typical_month": 10,
+  "official_url": "https://www.kankou-gifu.jp/event/detail_1074.html",
+  "confirmed_for_year": 2026,
+  "notes": "The town's biggest festival; the floats are kept in the Sakurayama Hachiman shrine grounds. A separate spring festival is held in April at Hie shrine. The tie is by place: this is a town festival in the town the anime is set in, not an anime event. OpenStreetMap note: The shrine's own name uses the old form 櫻, OpenStreetMap the new one 桜 (same shrine, 桜山八幡宮). Same place."
+}

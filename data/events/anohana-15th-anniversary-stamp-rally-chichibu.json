@@ -1,0 +1,38 @@
+{
+  "id": "anohana-15th-anniversary-stamp-rally-chichibu",
+  "type": "event",
+  "country": "JP",
+  "status": "verified",
+  "verified_by": "Samin",
+  "verified_on": "2026-12-04",
+  "updated": "2026-12-04",
+  "sources": [
+    {
+      "url": "https://navi.city.chichibu.lg.jp/anime/2023/04/2586",
+      "supports": "Chichibu City's tourism page: the 15th anniversary stamp rally from 10 April 2026 with five stamp points and three goal facilities, plus the other Anohana events of the year",
+      "accessed": "2026-12-03"
+    },
+    {
+      "url": "https://www.openstreetmap.org/node/9135894984",
+      "supports": "OpenStreetMap object used for the coordinates - © OpenStreetMap contributors",
+      "accessed": "2026-12-03"
+    }
+  ],
+  "name": "Anohana 15th Anniversary Stamp Rally (Chichibu)",
+  "kind": "pilgrimage-stamp-rally",
+  "anime_ids": [
+    "anohana"
+  ],
+  "city": "Chichibu",
+  "prefecture": "Saitama",
+  "venue": "秩父観光情報館",
+  "lat": 35.989261,
+  "lng": 139.0837663,
+  "recurrence": "annual",
+  "start": "2026-04-10",
+  "end": "2026-05-05",
+  "typical_month": 4,
+  "official_url": "https://navi.city.chichibu.lg.jp/anime/2023/04/2586",
+  "confirmed_for_year": 2026,
+  "notes": "The rally closed early on 5 May 2026 when the badges ran out. Chichibu keeps Anohana tie-ups through the year. Venue as printed by the organiser: 秩父観光情報館・秩父まつり会館・道の駅ちちぶ・秩父市地場産業センター・ほっとすぽっと秩父館."
+}

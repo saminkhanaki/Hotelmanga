@@ -1,0 +1,38 @@
+{
+  "id": "naruto-jump-festa-stage",
+  "type": "event",
+  "country": "JP",
+  "status": "verified",
+  "verified_by": "Samin",
+  "verified_on": "2026-12-04",
+  "updated": "2026-12-04",
+  "sources": [
+    {
+      "url": "https://naruto-official.com/news/01_2696",
+      "supports": "The series' own news: the NARUTO stage at Jump Festa 2027 on 19 and 20 December 2026 at Makuhari Messe",
+      "accessed": "2026-12-03"
+    },
+    {
+      "url": "https://www.openstreetmap.org/relation/16117426",
+      "supports": "OpenStreetMap object used for the coordinates - © OpenStreetMap contributors",
+      "accessed": "2026-12-03"
+    }
+  ],
+  "name": "Jump Festa NARUTO Super Stage",
+  "kind": "convention",
+  "anime_ids": [
+    "naruto"
+  ],
+  "city": "Chiba",
+  "prefecture": "Chiba",
+  "venue": "幕張メッセ",
+  "lat": 35.6473019,
+  "lng": 140.0346524,
+  "recurrence": "annual",
+  "start": "2026-12-19",
+  "end": "2026-12-20",
+  "typical_month": 12,
+  "official_url": "https://naruto-official.com/news/01_2696",
+  "confirmed_for_year": 2026,
+  "notes": "A stage inside Jump Festa. The dedicated NARUTO exhibition was last held in 2015-2016 and no new one is announced. Venue as printed by the organiser: 幕張メッセ 国際展示場."
+}

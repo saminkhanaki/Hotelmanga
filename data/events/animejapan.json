@@ -1,0 +1,41 @@
+{
+  "id": "animejapan",
+  "type": "event",
+  "country": "JP",
+  "status": "verified",
+  "verified_by": "Samin",
+  "verified_on": "2026-12-04",
+  "updated": "2026-12-04",
+  "sources": [
+    {
+      "url": "https://anime-japan.jp/about/",
+      "supports": "The event's own overview page: public days 27 and 28 March 2027 in halls 2-6AB of INTEX Osaka, business days 26 and 27 March in hall 1, organiser 一般社団法人アニメジャパン",
+      "accessed": "2026-12-03"
+    },
+    {
+      "url": "https://anime-japan.jp/",
+      "supports": "The official top page announcing AnimeJapan 2027 at INTEX Osaka",
+      "accessed": "2026-12-03"
+    },
+    {
+      "url": "https://www.openstreetmap.org/way/493551116",
+      "supports": "OpenStreetMap object used for the coordinates - © OpenStreetMap contributors",
+      "accessed": "2026-12-03"
+    }
+  ],
+  "name": "AnimeJapan",
+  "kind": "convention",
+  "anime_ids": [],
+  "city": "Osaka",
+  "prefecture": "Osaka",
+  "venue": "インテックス大阪 (INTEX Osaka)",
+  "lat": 34.637259,
+  "lng": 135.4200149,
+  "recurrence": "annual",
+  "start": "2027-03-27",
+  "end": "2027-03-28",
+  "typical_month": 3,
+  "official_url": "https://anime-japan.jp/",
+  "confirmed_for_year": 2027,
+  "notes": "Venue change: the show ran at Tokyo Big Sight for 13 years; 2027 and 2028 are the first editions in Osaka, on 27 and 28 March 2027."
+}

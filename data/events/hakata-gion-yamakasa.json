@@ -1,0 +1,41 @@
+{
+  "id": "hakata-gion-yamakasa",
+  "type": "event",
+  "country": "JP",
+  "status": "verified",
+  "verified_by": "Samin",
+  "verified_on": "2026-12-04",
+  "updated": "2026-12-04",
+  "sources": [
+    {
+      "url": "https://www.hakatayamakasa.com/162358.html",
+      "supports": "The organisers' own 2026 schedule: the floats are put up on 1 July and the run ends before dawn on 15 July",
+      "accessed": "2026-12-03"
+    },
+    {
+      "url": "https://www.hakatayamakasa.com/",
+      "supports": "The official top page: the festival is run by the Hakata Gion Yamakasa association inside Kushida shrine, with the floats shown at 13 places",
+      "accessed": "2026-12-03"
+    },
+    {
+      "url": "https://www.openstreetmap.org/way/45779975",
+      "supports": "OpenStreetMap object used for the coordinates - © OpenStreetMap contributors",
+      "accessed": "2026-12-03"
+    }
+  ],
+  "name": "Hakata Gion Yamakasa",
+  "kind": "festival",
+  "anime_ids": [],
+  "city": "Fukuoka",
+  "prefecture": "Fukuoka",
+  "venue": "櫛田神社",
+  "lat": 33.59307,
+  "lng": 130.4106837,
+  "recurrence": "annual",
+  "start": "2026-07-01",
+  "end": "2026-07-15",
+  "typical_month": 7,
+  "official_url": "https://www.hakatayamakasa.com/162358.html",
+  "confirmed_for_year": 2026,
+  "notes": "Fukuoka city is in the same prefecture as the Dazaifu and Yanagawa places of the database."
+}
