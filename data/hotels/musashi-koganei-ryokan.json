@@ -8,21 +8,11 @@
       "url": "https://hotelmanga.com/stay/musashi-koganei-ryokan.html",
       "supports": "Our own stay page: name, address, price, categories, amenities, nearby places.",
       "accessed": "2026-12-02"
-    },
-    {
-      "url": "https://msearch.gsi.go.jp/address-search/AddressSearch?q=%E6%9D%B1%E4%BA%AC%E9%83%BD%E5%B0%8F%E9%87%91%E4%BA%95%E5%B8%82%E6%9C%AC%E7%94%BA5-24-28",
-      "supports": "Coordinates: GSI address search (出典：国土地理院), matched \"東京都小金井市本町五丁目２４番２８号\" (building (go)).",
-      "accessed": "2026-12-03"
-    },
-    {
-      "url": "https://www.openstreetmap.org/?mlat=35.703754&mlon=139.503738#map=18/35.703754/139.503738",
-      "supports": "OpenStreetMap map at the stored coordinates (hotel not mapped by name in OSM).",
-      "accessed": "2026-12-03"
     }
   ],
   "verified_by": null,
   "verified_on": null,
-  "updated": "2026-12-03",
+  "updated": "2026-12-02",
   "name_en": "Ryokan Niko",
   "name_jp": "旅館二幸",
   "categories": [
@@ -33,11 +23,11 @@
     "traditional-culture"
   ],
   "prefecture": "Tokyo",
-  "city": "Koganei",
+  "city": "Tokyo",
   "neighbourhood": "Musashi-Koganei",
-  "lat": 35.703754,
-  "lng": 139.503738,
-  "address": "5-24-28 Honcho, Koganei, Tokyo 184-0004",
+  "lat": null,
+  "lng": null,
+  "address": "Musashi-Koganei, Tokyo (7 min walk from Musashi-Koganei Station, JR Chuo Line)",
   "price_band": "budget",
   "price_note": "From ¥6,000–¥12,000 per person per night / From approximately ¥6,000–¥12,000 per person per night",
   "amenities": [
@@ -60,5 +50,5 @@
       "source_and_licence": "Existing image of our own site; licence to be confirmed in Part 5."
     }
   ],
-  "notes": "Access (from page): Musashi-Koganei Station (JR Chuo Line) — 7 min walk · 28 min from Shinjuku Listing tagline from stay.html: Spirited Away · The Interior World Base Camp Page tags: Spirited Away anime_ids and location_ids are filled in 2-m3 and 2-m6. [coords] Coordinates from the GSI address search (building (go)); 12 m from the Google Maps position. City/address filled from the Google and GSI match for 旅館二幸 (2-m4)."
+  "notes": "Access (from page): Musashi-Koganei Station (JR Chuo Line) — 7 min walk · 28 min from Shinjuku Listing tagline from stay.html: Spirited Away · The Interior World Base Camp Page tags: Spirited Away lat/lng not on the page - 2-m4 fills them. anime_ids and location_ids are filled in 2-m3 and 2-m6."
 }

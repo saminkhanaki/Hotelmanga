@@ -8,16 +8,11 @@
       "url": "https://hotelmanga.com/stay/hotel-gracery-shinjuku.html",
       "supports": "Our own stay page: name, address, price, categories, amenities, nearby places.",
       "accessed": "2026-12-02"
-    },
-    {
-      "url": "https://www.openstreetmap.org/node/3623054193",
-      "supports": "Coordinates: OpenStreetMap object \"Hotel Gracery Shinjuku\" (© OpenStreetMap contributors, ODbL).",
-      "accessed": "2026-12-02"
     }
   ],
   "verified_by": null,
   "verified_on": null,
-  "updated": "2026-12-03",
+  "updated": "2026-12-02",
   "name_en": "Hotel Gracery Shinjuku",
   "name_jp": "ホテルグレイスリー新宿",
   "categories": [
@@ -27,8 +22,8 @@
   "prefecture": "Tokyo",
   "city": "Shinjuku",
   "neighbourhood": "",
-  "lat": 35.695563,
-  "lng": 139.702277,
+  "lat": null,
+  "lng": null,
   "address": "1-19-1 Kabukicho, Shinjuku-ku, Tokyo 160-0021",
   "price_band": "mid",
   "price_note": "¥12,000–¥35,000 / night (Godzilla View rooms at premium)",
@@ -50,5 +45,5 @@
       "source_and_licence": "Existing image of our own site; licence to be confirmed in Part 5."
     }
   ],
-  "notes": "Access (from page): Shinjuku Station East Exit — 5 min walk; Higashi-Shinjuku Station A1 — 5 min walk Listing tagline from stay.html: Godzilla · Iconic Tokyo Landmark Page tags: Godzilla Official site on page: shinjuku.gracery.com anime_ids and location_ids are filled in 2-m3 and 2-m6. [coords] Coordinates from OpenStreetMap; Google Maps agrees within 49 m (2-m4 check)."
+  "notes": "Access (from page): Shinjuku Station East Exit — 5 min walk; Higashi-Shinjuku Station A1 — 5 min walk Listing tagline from stay.html: Godzilla · Iconic Tokyo Landmark Page tags: Godzilla Official site on page: shinjuku.gracery.com lat/lng not on the page - 2-m4 fills them. anime_ids and location_ids are filled in 2-m3 and 2-m6."
 }

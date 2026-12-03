@@ -8,21 +8,11 @@
       "url": "https://hotelmanga.com/stay/yado-popeye-futami.html",
       "supports": "Our own stay page: name, address, price, categories, amenities, nearby places.",
       "accessed": "2026-12-02"
-    },
-    {
-      "url": "https://msearch.gsi.go.jp/address-search/AddressSearch?q=%E6%84%9B%E5%AA%9B%E7%9C%8C%E4%BC%8A%E4%BA%88%E5%B8%82%E5%8F%8C%E6%B5%B7%E7%94%BA%E9%AB%98%E5%B2%B8%E7%94%B2956-5",
-      "supports": "Coordinates: GSI address search (出典：国土地理院), matched \"愛媛県伊予市双海町高岸\" (town/village area only).",
-      "accessed": "2026-12-03"
-    },
-    {
-      "url": "https://www.openstreetmap.org/?mlat=33.670082&mlon=132.630463#map=18/33.670082/132.630463",
-      "supports": "OpenStreetMap map at the stored coordinates (hotel not mapped by name in OSM).",
-      "accessed": "2026-12-03"
     }
   ],
   "verified_by": null,
   "verified_on": null,
-  "updated": "2026-12-03",
+  "updated": "2026-12-02",
   "name_en": "Yado Popeye",
   "name_jp": "海に恋する泊まれる喫茶店 ポパイ",
   "categories": [
@@ -32,8 +22,8 @@
   "prefecture": "Ehime",
   "city": "Iyo",
   "neighbourhood": "Futami-cho",
-  "lat": 33.670082,
-  "lng": 132.630463,
+  "lat": null,
+  "lng": null,
   "address": "956-5 Takagishi-ko, Futami-cho, Iyo City, Ehime Prefecture 〒799-3207",
   "price_band": "budget",
   "price_note": "Price not stated on the page; band estimated from the hotel type.",
@@ -57,5 +47,5 @@
       "source_and_licence": "Existing image of our own site; licence to be confirmed in Part 5."
     }
   ],
-  "notes": "No price line on the page: price band estimated from the hotel type on the page - check in 2-m4. Access (from page): JR Iyo-Kaminada Station (Yosan Iyonada Line) — directly in front of the building Listing tagline from stay.html: Spirited Away · The Kissaten You Sleep In Page tags: Spirited Away, Showa Retro anime_ids and location_ids are filled in 2-m3 and 2-m6. [coords] Coordinates from the GSI address search (town/village area only); 1552 m from the Google Maps position - rural/area-level match, accepted by Samin 2026-12-03."
+  "notes": "No price line on the page: price band estimated from the hotel type on the page - check in 2-m4. Access (from page): JR Iyo-Kaminada Station (Yosan Iyonada Line) — directly in front of the building Listing tagline from stay.html: Spirited Away · The Kissaten You Sleep In Page tags: Spirited Away, Showa Retro lat/lng not on the page - 2-m4 fills them. anime_ids and location_ids are filled in 2-m3 and 2-m6."
 }

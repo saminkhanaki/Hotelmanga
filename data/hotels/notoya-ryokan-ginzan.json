@@ -8,16 +8,11 @@
       "url": "https://hotelmanga.com/stay/notoya-ryokan-ginzan.html",
       "supports": "Our own stay page: name, address, price, categories, amenities, nearby places.",
       "accessed": "2026-12-02"
-    },
-    {
-      "url": "https://www.openstreetmap.org/way/339299646",
-      "supports": "Coordinates: OpenStreetMap object \"Notoya Ryokan\" (© OpenStreetMap contributors, ODbL).",
-      "accessed": "2026-12-02"
     }
   ],
   "verified_by": null,
   "verified_on": null,
-  "updated": "2026-12-03",
+  "updated": "2026-12-02",
   "name_en": "Notoya Ryokan",
   "name_jp": "銀山温泉 能登屋旅館",
   "categories": [
@@ -30,8 +25,8 @@
   "prefecture": "Yamagata",
   "city": "Obanazawa",
   "neighbourhood": "Ginzan Onsen",
-  "lat": 38.569371,
-  "lng": 140.531532,
+  "lat": null,
+  "lng": null,
   "address": "446 Ginzan Shinhata, Obanazawa City, Yamagata Prefecture 999-4333",
   "price_band": "premium",
   "price_note": "Price not stated on the page; band estimated from the hotel type.",
@@ -57,5 +52,5 @@
       "source_and_licence": "Existing image of our own site; licence to be confirmed in Part 5."
     }
   ],
-  "notes": "No price line on the page: price band estimated from the hotel type on the page - check in 2-m4. Access (from page): JR Oishida Station (Tohoku Shinkansen) → shuttle or bus ~35–40 min → Ginzan Onsen · 6-min walk to Notoya Listing tagline from stay.html: Spirited Away · Demon Slayer · Taisho-Era Icon Page tags: Spirited Away, Taisho Era anime_ids and location_ids are filled in 2-m3 and 2-m6. [coords] Coordinates from OpenStreetMap; Google Maps agrees within 19 m (2-m4 check)."
+  "notes": "No price line on the page: price band estimated from the hotel type on the page - check in 2-m4. Access (from page): JR Oishida Station (Tohoku Shinkansen) → shuttle or bus ~35–40 min → Ginzan Onsen · 6-min walk to Notoya Listing tagline from stay.html: Spirited Away · Demon Slayer · Taisho-Era Icon Page tags: Spirited Away, Taisho Era lat/lng not on the page - 2-m4 fills them. anime_ids and location_ids are filled in 2-m3 and 2-m6."
 }

@@ -8,16 +8,11 @@
       "url": "https://hotelmanga.com/stay/highland-resort-hotel.html",
       "supports": "Our own stay page: name, address, price, categories, amenities, nearby places.",
       "accessed": "2026-12-02"
-    },
-    {
-      "url": "https://www.openstreetmap.org/node/5606316921",
-      "supports": "Coordinates: OpenStreetMap object \"Highland Resort Hotel & Spa\" (© OpenStreetMap contributors, ODbL).",
-      "accessed": "2026-12-02"
     }
   ],
   "verified_by": null,
   "verified_on": null,
-  "updated": "2026-12-03",
+  "updated": "2026-12-02",
   "name_en": "Highland Resort Hotel & Spa",
   "name_jp": "",
   "categories": [
@@ -28,8 +23,8 @@
   "prefecture": "Yamanashi",
   "city": "Fujiyoshida",
   "neighbourhood": "",
-  "lat": 35.484862,
-  "lng": 138.777877,
+  "lat": null,
+  "lng": null,
   "address": "5-6-1 Shin-Nishihara, Fujiyoshida, Yamanashi Prefecture 403-0017",
   "price_band": "premium",
   "price_note": "From ¥17,500 per person (4 guests) — varies by season",
@@ -54,5 +49,5 @@
       "source_and_licence": "Existing image of our own site; licence to be confirmed in Part 5."
     }
   ],
-  "notes": "Access (from page): Fujisan Station or Fuji-Q Highland Station — free shuttle available Listing tagline from stay.html: Naruto · Official Collaboration Rooms Page tags: Naruto anime_ids and location_ids are filled in 2-m3 and 2-m6. [coords] Coordinates from OpenStreetMap; Google Maps agrees within 34 m (2-m4 check)."
+  "notes": "Access (from page): Fujisan Station or Fuji-Q Highland Station — free shuttle available Listing tagline from stay.html: Naruto · Official Collaboration Rooms Page tags: Naruto lat/lng not on the page - 2-m4 fills them. anime_ids and location_ids are filled in 2-m3 and 2-m6."
 }

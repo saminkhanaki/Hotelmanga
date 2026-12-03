@@ -8,16 +8,11 @@
       "url": "https://hotelmanga.com/stay/business-hotel-pocket.html",
       "supports": "Our own stay page: name, address, price, categories, amenities, nearby places.",
       "accessed": "2026-12-02"
-    },
-    {
-      "url": "https://www.openstreetmap.org/way/369606248",
-      "supports": "Coordinates: OpenStreetMap object \"Business Hotel Pocket\" (© OpenStreetMap contributors, ODbL).",
-      "accessed": "2026-12-02"
     }
   ],
   "verified_by": null,
   "verified_on": null,
-  "updated": "2026-12-03",
+  "updated": "2026-12-02",
   "name_en": "Business Hotel Pocket",
   "name_jp": "ビジネスホテル ポケット",
   "categories": [
@@ -27,8 +22,8 @@
   "prefecture": "Tokushima",
   "city": "Matsushige",
   "neighbourhood": "",
-  "lat": 34.13918,
-  "lng": 134.59078,
+  "lat": null,
+  "lng": null,
   "address": "207-1 Sasagino Hachinokitakaitaku, Matsushige-cho, Itano-gun, Tokushima 771-0219",
   "price_band": "budget",
   "price_note": "¥4,400–¥6,050 / person per night (room only); breakfast add-on ¥550/person",
@@ -55,5 +50,5 @@
       "source_and_licence": "Existing image of our own site; licence to be confirmed in Part 5."
     }
   ],
-  "notes": "Nearby (from page): Naruto city (~10 min); Naruto Whirlpools / Uzu-no-Michi (~20 min); Otsuka Art Museum (~25 min); Ryozenji Temple / Shikoku 88 Pilgrimage Temple 1 (~25 min); Tokushima city (~15 min) Access (from page): Tokushima Airport (~3 min by car); Sasagino bus stop (1 min walk — Tokushima Bus) Page tags: Matsushige, Tokushima Official site on page: business-hotel-pocket.com anime_ids and location_ids are filled in 2-m3 and 2-m6. [coords] Coordinates from OpenStreetMap; Google Maps agrees within 8 m (2-m4 check)."
+  "notes": "Nearby (from page): Naruto city (~10 min); Naruto Whirlpools / Uzu-no-Michi (~20 min); Otsuka Art Museum (~25 min); Ryozenji Temple / Shikoku 88 Pilgrimage Temple 1 (~25 min); Tokushima city (~15 min) Access (from page): Tokushima Airport (~3 min by car); Sasagino bus stop (1 min walk — Tokushima Bus) Page tags: Matsushige, Tokushima Official site on page: business-hotel-pocket.com lat/lng not on the page - 2-m4 fills them. anime_ids and location_ids are filled in 2-m3 and 2-m6."
 }
