@@ -1,0 +1,50 @@
+{
+  "id": "toyosato-old-school",
+  "type": "location",
+  "country": "JP",
+  "status": "verified",
+  "verified_by": "Samin",
+  "verified_on": "2026-12-03",
+  "updated": "2026-12-03",
+  "sources": [
+    {
+      "url": "https://ja.biwako-visitors.jp/spot/detail/228",
+      "supports": "Shiga tourism bureau page: the school buildings fans know from the anime can be visited, 10 min on foot from the station",
+      "accessed": "2026-12-02"
+    },
+    {
+      "url": "https://www.gov-online.go.jp/eng/publicity/book/hlj/html/201606/201606_05_jp.html",
+      "supports": "Government magazine stating fans identified the old school as the model for the school in the anime",
+      "accessed": "2026-12-02"
+    },
+    {
+      "url": "https://www.openstreetmap.org/way/239775634",
+      "supports": "OpenStreetMap object used for the coordinates - © OpenStreetMap contributors",
+      "accessed": "2026-12-02"
+    }
+  ],
+  "interests": [
+    "anime-pilgrimage"
+  ],
+  "anime_ids": [
+    "k-on"
+  ],
+  "name_en": "Former Toyosato Elementary School Buildings",
+  "name_jp": "旧豊郷小学校旧校舎群",
+  "place_type": "school",
+  "prefecture": "Shiga",
+  "city": "Toyosato",
+  "lat": 35.2036085,
+  "lng": 136.2325671,
+  "address": "滋賀県犬上郡豊郷町石田375",
+  "scene_note": "The 1937 concrete school the anime used for the girls' school; the music preparation room that became the club room is still in place. The town turned the building into a visitor centre with a guided tour and a cosplay-friendly policy.",
+  "match_confidence": "official",
+  "how_to_get_there": "Ohmi Railway Toyosato Station, about 10 min walk downhill",
+  "best_time": "Late morning on a weekday; a band festival is staged in the hall each November",
+  "visit_minutes": 90,
+  "free_entry": true,
+  "photo_rules": "Cosplay is tolerated; stay in the visitor areas and do not disturb the library or childcare centre.",
+  "nearest_hotel_ids": [],
+  "images": [],
+  "notes": ""
+}

@@ -73,8 +73,11 @@ for (const [type, folder] of Object.entries(folders)) {
     }
     if ((rec.status === 'checked' || rec.status === 'verified') && (!rec.sources || rec.sources.length === 0))
       err(label, `${rec.status} record needs at least one source`);
-    if (type === 'location' && rec.status === 'verified' && rec.anime_ids?.length && rec.match_confidence !== 'official' && rec.match_confidence !== 'well-documented')
-      err(label, 'verified anime location needs match_confidence official or well-documented (got ' + rec.match_confidence + ')');
+    // Decision 2026-12-03: a pilgrimage spot is confirmed by what fans broadly accept; a listing on anitabi.jp,
+    // animetourism88.com or seichi-map.com is enough on its own. So a verified fan-reported anime location must cite one of those three.
+    const trustedFan = (rec.sources || []).some((s) => /^https?:\/\/(www\.)?(anitabi\.jp|animetourism88\.com|seichi-map\.com)\//.test(s.url || ''));
+    if (type === 'location' && rec.status === 'verified' && rec.anime_ids?.length && rec.match_confidence !== 'official' && rec.match_confidence !== 'well-documented' && !trustedFan)
+      err(label, 'verified anime location needs match_confidence official or well-documented, or an anitabi.jp / animetourism88.com / seichi-map.com source (got ' + rec.match_confidence + ')');
     if (type === 'location' && rec.anime_ids?.length && !rec.interests?.includes('anime-pilgrimage'))
       err(label, 'location with anime_ids should list interest "anime-pilgrimage"');
   }

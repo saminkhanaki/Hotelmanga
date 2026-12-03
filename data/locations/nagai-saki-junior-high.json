@@ -1,0 +1,55 @@
+{
+  "id": "nagai-saki-junior-high",
+  "type": "location",
+  "country": "JP",
+  "status": "verified",
+  "verified_by": "Samin",
+  "verified_on": "2026-12-03",
+  "updated": "2026-12-03",
+  "sources": [
+    {
+      "url": "https://numazukanko.jp/course/50030",
+      "supports": "Official Numazu tourism site - the school that models the school of the series is on the route",
+      "accessed": "2026-12-02"
+    },
+    {
+      "url": "https://www.anitabi.jp/works/19",
+      "supports": "AniTabi anime pilgrimage map: lists the former school as the model of the school of the series",
+      "accessed": "2026-12-02"
+    },
+    {
+      "url": "https://ja.wikipedia.org/wiki/%E6%B2%BC%E6%B4%A5%E5%B8%82%E7%AB%8B%E9%95%B7%E4%BA%95%E5%B4%8E%E5%B0%8F%E4%B8%AD%E4%B8%80%E8%B2%AB%E5%AD%A6%E6%A0%A1",
+      "supports": "Japanese Wikipedia entry about the school",
+      "accessed": "2026-12-03"
+    },
+    {
+      "url": "https://www.openstreetmap.org/node/4071623317",
+      "supports": "OpenStreetMap object used for the coordinates - © OpenStreetMap contributors",
+      "accessed": "2026-12-02"
+    }
+  ],
+  "interests": [
+    "anime-pilgrimage"
+  ],
+  "anime_ids": [
+    "love-live-sunshine"
+  ],
+  "name_en": "Former Nagai-saki Junior High School",
+  "name_jp": "長井崎中学校跡",
+  "place_type": "school",
+  "prefecture": "Shizuoka",
+  "city": "Numazu",
+  "lat": 35.0245552,
+  "lng": 138.8851333,
+  "address": "静岡県沼津市内浦重須60",
+  "scene_note": "The old school building that the series uses for its school, still standing with the same outside look. Fans come mainly for the photograph.",
+  "match_confidence": "official",
+  "how_to_get_there": "JR Numazu Station, then a bus to the Mito area",
+  "best_time": "Weekday daylight; the building is a working school area, so keep quiet",
+  "visit_minutes": 20,
+  "free_entry": true,
+  "photo_rules": "This is a school - do not photograph students and keep the gate area clear.",
+  "nearest_hotel_ids": [],
+  "images": [],
+  "notes": "scene reference: the school of the series (AniTabi anime pilgrimage map)"
+}

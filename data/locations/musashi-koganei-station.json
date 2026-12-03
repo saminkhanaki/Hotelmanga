@@ -1,0 +1,50 @@
+{
+  "id": "musashi-koganei-station",
+  "type": "location",
+  "country": "JP",
+  "status": "verified",
+  "verified_by": "Samin",
+  "verified_on": "2026-12-03",
+  "updated": "2026-12-03",
+  "sources": [
+    {
+      "url": "https://www.anitabi.jp/works/15",
+      "supports": "AniTabi anime pilgrimage map: lists the station area as the model for the street where the family moves to",
+      "accessed": "2026-12-02"
+    },
+    {
+      "url": "https://ja.wikipedia.org/wiki/%E6%AD%A6%E8%94%B5%E5%B0%8F%E9%87%91%E4%BA%95%E9%A7%85",
+      "supports": "Japanese Wikipedia entry with the station and the town",
+      "accessed": "2026-12-03"
+    },
+    {
+      "url": "https://www.openstreetmap.org/way/1053538124",
+      "supports": "OpenStreetMap object used for the coordinates - © OpenStreetMap contributors",
+      "accessed": "2026-12-02"
+    }
+  ],
+  "interests": [
+    "anime-pilgrimage"
+  ],
+  "anime_ids": [
+    "spirited-away"
+  ],
+  "name_en": "Musashi-Koganei Station area",
+  "name_jp": "武蔵小金井駅",
+  "place_type": "station",
+  "prefecture": "Tokyo",
+  "city": "Koganei",
+  "lat": 35.701108,
+  "lng": 139.5067886,
+  "address": "東京都小金井市本町一丁目",
+  "scene_note": "The western Tokyo town where the family moves to in the opening of the film. The station square and the low houses around it are the ones the camera follows.",
+  "match_confidence": "well-documented",
+  "how_to_get_there": "JR Chuo Line, about 25 min from Shinjuku",
+  "best_time": "Weekday morning",
+  "visit_minutes": 30,
+  "free_entry": true,
+  "photo_rules": "A normal town square - do not block the station gates and keep the noise down.",
+  "nearest_hotel_ids": [],
+  "images": [],
+  "notes": "scene reference: the moving scene (AniTabi anime pilgrimage map)"
+}

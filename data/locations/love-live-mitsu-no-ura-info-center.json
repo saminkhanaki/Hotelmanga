@@ -1,0 +1,50 @@
+{
+  "id": "love-live-mitsu-no-ura-info-center",
+  "type": "location",
+  "country": "JP",
+  "status": "verified",
+  "verified_by": "Samin",
+  "verified_on": "2026-12-03",
+  "updated": "2026-12-03",
+  "sources": [
+    {
+      "url": "https://group.kadokawa.co.jp/information/promotional_topics/article-16025.html",
+      "supports": "KADOKAWA's official release naming the visitor centre among the model's locations",
+      "accessed": "2026-12-02"
+    },
+    {
+      "url": "https://www.city.numazu.shizuoka.jp/",
+      "supports": "Numazu City's official pages",
+      "accessed": "2026-12-02"
+    },
+    {
+      "url": "https://www.openstreetmap.org/way/403670361",
+      "supports": "OpenStreetMap object used for the coordinates - © OpenStreetMap contributors",
+      "accessed": "2026-12-02"
+    }
+  ],
+  "interests": [
+    "anime-pilgrimage"
+  ],
+  "anime_ids": [
+    "love-live-sunshine"
+  ],
+  "name_en": "Mitsu-no-ura Information Center",
+  "name_jp": "三の浦総合案内所",
+  "place_type": "landmark",
+  "prefecture": "Shizuoka",
+  "city": "Numazu",
+  "lat": 35.0177512,
+  "lng": 138.8934145,
+  "address": "静岡県沼津市三の浦",
+  "scene_note": "The visitor centre on the headland, where the sea and the old stone lighthouse wall meet, is the harbour-side spot used in the coastal scenes and one of the stops in the official walk.",
+  "match_confidence": "official",
+  "how_to_get_there": "From Numazu Station take the bus for Mitsu-no-ura",
+  "best_time": "Late afternoon, when the light comes across the harbour",
+  "visit_minutes": 45,
+  "free_entry": true,
+  "photo_rules": "Free entry to the centre and its viewing deck. Stay inside the railings on the exposed headland, the wind is strong.",
+  "nearest_hotel_ids": [],
+  "images": [],
+  "notes": ""
+}

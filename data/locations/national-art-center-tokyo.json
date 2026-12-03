@@ -1,0 +1,50 @@
+{
+  "id": "national-art-center-tokyo",
+  "type": "location",
+  "country": "JP",
+  "status": "verified",
+  "verified_by": "Samin",
+  "verified_on": "2026-12-03",
+  "updated": "2026-12-03",
+  "sources": [
+    {
+      "url": "https://libert.co.jp/pilgrimage-guild/kiminona",
+      "supports": "Independent guide naming the museum and its second-floor cafe as the model for the restaurant in the film",
+      "accessed": "2026-12-02"
+    },
+    {
+      "url": "https://anitabi.jp/works/1",
+      "supports": "AniTabi pilgrimage map listing the museum cafe",
+      "accessed": "2026-12-02"
+    },
+    {
+      "url": "https://www.openstreetmap.org/way/103425086",
+      "supports": "OpenStreetMap object used for the coordinates - © OpenStreetMap contributors",
+      "accessed": "2026-12-02"
+    }
+  ],
+  "interests": [
+    "anime-pilgrimage"
+  ],
+  "anime_ids": [
+    "your-name"
+  ],
+  "name_en": "The National Art Center, Tokyo",
+  "name_jp": "国立新美術館",
+  "place_type": "museum",
+  "prefecture": "Tokyo",
+  "city": "Minato",
+  "lat": 35.6653369,
+  "lng": 139.7264411,
+  "address": "東京都港区六本木7-22-2",
+  "scene_note": "The inverted cone of glass and concrete over the museum is drawn straight into the film, and the cafe on the second floor stands in for the place where the boy works his shifts.",
+  "match_confidence": "well-documented",
+  "how_to_get_there": "Metro Hanzomon line Roppongi Station; Nogizaka Station exit 6 connects to the building",
+  "best_time": "Late afternoon, when the glass cone looks best against the sky",
+  "visit_minutes": 45,
+  "free_entry": false,
+  "photo_rules": "Photography is usually allowed in the halls; the cafe asks guests not to shoot during busy hours.",
+  "nearest_hotel_ids": [],
+  "images": [],
+  "notes": ""
+}

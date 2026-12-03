@@ -1,0 +1,70 @@
+{
+  "id": "kamado-shrine-dazaifu",
+  "type": "location",
+  "country": "JP",
+  "status": "verified",
+  "verified_by": "Samin",
+  "verified_on": "2026-12-03",
+  "updated": "2026-12-03",
+  "sources": [
+    {
+      "url": "https://www.city.dazaifu.lg.jp/",
+      "supports": "Official Dazaifu City site - the shrine sits on Mt Homan and is one of the town's best known sights",
+      "accessed": "2026-12-02"
+    },
+    {
+      "url": "https://ja.wikipedia.org/wiki/%E7%AB%88%E9%96%80%E7%A5%9E%E7%A4%BE",
+      "supports": "Japanese Wikipedia entry with the shrine history, the mountain trail and the address",
+      "accessed": "2026-12-03"
+    },
+    {
+      "url": "https://www.anitabi.jp/works/2",
+      "supports": "AniTabi anime pilgrimage map: lists Houman-gu Kamado Shrine as the place behind the name of the main character",
+      "accessed": "2026-12-02"
+    },
+    {
+      "url": "https://www.fukuoka-navi.jp/232096",
+      "supports": "Fukuoka official tourist portal presenting the shrine as a recognised pilgrimage site",
+      "accessed": "2026-12-02"
+    },
+    {
+      "url": "https://www.kamenkougaku.com",
+      "supports": "The shrine's own materials on the connection with the series",
+      "accessed": "2026-12-02"
+    },
+    {
+      "url": "https://anitabi.jp/spots/1560",
+      "supports": "Source given by Samin in the 2-m4 review: names the place as a pilgrimage spot for the anime",
+      "accessed": "2026-12-03"
+    },
+    {
+      "url": "https://www.openstreetmap.org/way/1180032939",
+      "supports": "OpenStreetMap object used for the coordinates - © OpenStreetMap contributors",
+      "accessed": "2026-12-02"
+    }
+  ],
+  "interests": [
+    "anime-pilgrimage"
+  ],
+  "anime_ids": [
+    "demon-slayer"
+  ],
+  "name_en": "Houman-gu Kamado Shrine",
+  "name_jp": "竈門神社",
+  "place_type": "shrine",
+  "prefecture": "Fukuoka",
+  "city": "Dazaifu",
+  "lat": 33.5288297,
+  "lng": 130.5524449,
+  "address": "福岡県太宰府市内山883",
+  "scene_note": "The shrine whose name matches the family name of the main characters, standing below Mt Homan with the training trail up the mountain behind it. The stepping stones and the wooded path are the ones the series shows.",
+  "match_confidence": "well-documented",
+  "how_to_get_there": "Nishitetsu Dazaifu Station, then the community bus to Uchiyama (about 10 min)",
+  "best_time": "Weekday morning; the leaves are best in November",
+  "visit_minutes": 60,
+  "free_entry": true,
+  "photo_rules": "A working shrine - keep quiet in the worship area and do not block the stone approach.",
+  "nearest_hotel_ids": [],
+  "images": [],
+  "notes": "scene reference: EP1 - the training on Mt Homan (AniTabi anime pilgrimage map) Merged with duplicate record \"demon-slayer-kamado-mangu-shrine\" (same place) in 2-m4."
+}

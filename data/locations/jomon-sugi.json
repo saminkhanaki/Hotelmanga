@@ -1,0 +1,50 @@
+{
+  "id": "jomon-sugi",
+  "type": "location",
+  "country": "JP",
+  "status": "verified",
+  "verified_by": "Samin",
+  "verified_on": "2026-12-03",
+  "updated": "2026-12-03",
+  "sources": [
+    {
+      "url": "https://yakukan.jp/spot/6995.html",
+      "supports": "Official Yakushima Tourism Association guide to the walk and the primeval cedars",
+      "accessed": "2026-12-02"
+    },
+    {
+      "url": "https://www.kagoshima-kankou.com/feature/shimatabi/yakushima",
+      "supports": "Official Kagoshima tourism feature listing the island's giant cedars",
+      "accessed": "2026-12-02"
+    },
+    {
+      "url": "https://www.openstreetmap.org/node/2579982408",
+      "supports": "OpenStreetMap object used for the coordinates - © OpenStreetMap contributors",
+      "accessed": "2026-12-02"
+    }
+  ],
+  "interests": [
+    "anime-pilgrimage"
+  ],
+  "anime_ids": [
+    "princess-mononoke"
+  ],
+  "name_en": "Jomon Sugi",
+  "name_jp": "縄文杉",
+  "place_type": "nature",
+  "prefecture": "Kagoshima",
+  "city": "Yakushima",
+  "lat": 30.3609667,
+  "lng": 130.5319,
+  "address": "鹿児島県熊毛郡屋久島町",
+  "scene_note": "The two-thousand-year-old cedar that is the icon of the same primeval forest the film drew on; the same walk passes the moss forest and the iron rock features fans connect with the movie.",
+  "match_confidence": "official",
+  "how_to_get_there": "Bus from Yakushima Airport to the Arakawa entrance, then a long round trip on foot",
+  "best_time": "Start before 7 am; spring and autumn, and take a guide if you want it in one day",
+  "visit_minutes": 600,
+  "free_entry": false,
+  "photo_rules": "Use the official trail and viewing platform; the tree is protected - no climbing.",
+  "nearest_hotel_ids": [],
+  "images": [],
+  "notes": ""
+}

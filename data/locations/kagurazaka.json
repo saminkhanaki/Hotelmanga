@@ -1,0 +1,43 @@
+{
+  "id": "kagurazaka",
+  "type": "location",
+  "country": "JP",
+  "status": "verified",
+  "verified_by": "Samin",
+  "verified_on": "2026-12-03",
+  "updated": "2026-12-03",
+  "sources": [
+    {
+      "url": "https://ja.wikipedia.org/wiki/%E7%A5%9E%E6%A5%BD%E5%9D%82",
+      "supports": "Japanese Wikipedia article on the place: name, location and background",
+      "accessed": "2026-12-03"
+    },
+    {
+      "url": "https://www.openstreetmap.org/node/57519541",
+      "supports": "OpenStreetMap object used for the coordinates and the address - © OpenStreetMap contributors",
+      "accessed": "2026-12-02"
+    }
+  ],
+  "interests": [
+    "traditional-culture"
+  ],
+  "anime_ids": [],
+  "name_en": "Kagurazaka",
+  "name_jp": "神楽坂",
+  "place_type": "street",
+  "prefecture": "Tokyo",
+  "city": "Shinjuku",
+  "lat": 35.7010851,
+  "lng": 139.7412287,
+  "address": "",
+  "scene_note": "A sloping street of old wooden shops, small bars and geisha houses, one of the most atmospheric neighbourhoods in Tokyo.",
+  "match_confidence": "well-documented",
+  "how_to_get_there": "Kagurazaka Station (Tozai Line), 3 min walk; or JR Iidabashi Station, 12 min walk",
+  "best_time": "Early evening, when the lanterns come on",
+  "visit_minutes": 60,
+  "free_entry": true,
+  "photo_rules": "Private houses and geisha houses are off limits; do not photograph residents or doorways of houses.",
+  "nearest_hotel_ids": [],
+  "images": [],
+  "notes": "Traditional culture / otaku-area location (no anime link). OSM name: 神楽坂."
+}

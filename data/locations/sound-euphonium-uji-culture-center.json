@@ -1,0 +1,50 @@
+{
+  "id": "sound-euphonium-uji-culture-center",
+  "type": "location",
+  "country": "JP",
+  "status": "verified",
+  "verified_by": "Samin",
+  "verified_on": "2026-12-03",
+  "updated": "2026-12-03",
+  "sources": [
+    {
+      "url": "https://www.city.uji.kyoto.jp/site/murasaki/70217.html",
+      "supports": "Uji City's official series pages including the culture centre",
+      "accessed": "2026-12-02"
+    },
+    {
+      "url": "https://www.keihan.co.jp/euphonium",
+      "supports": "Keihan Group's official series page",
+      "accessed": "2026-12-02"
+    },
+    {
+      "url": "https://www.openstreetmap.org/node/4892544592",
+      "supports": "OpenStreetMap object used for the coordinates - © OpenStreetMap contributors",
+      "accessed": "2026-12-03"
+    }
+  ],
+  "interests": [
+    "anime-pilgrimage"
+  ],
+  "anime_ids": [
+    "sound-euphonium"
+  ],
+  "name_en": "Uji City Culture Center",
+  "name_jp": "宇治市文化センター",
+  "place_type": "landmark",
+  "prefecture": "Kyoto",
+  "city": "Uji",
+  "lat": 34.8797468,
+  "lng": 135.8045769,
+  "address": "京都府宇治市宇治",
+  "scene_note": "The city's cultural centre, whose halls are used for the series' concert events, is part of the official Uji location list and the community venue the characters pass in town.",
+  "match_confidence": "official",
+  "how_to_get_there": "On the north side of the Uji river, about ten minutes on foot from Keihan Uji Station",
+  "best_time": "Check the city's event calendar; weekday afternoons are quiet",
+  "visit_minutes": 45,
+  "free_entry": true,
+  "photo_rules": "Entry is normally free outside performances. During events the organisers' rules apply and photography inside is usually prohibited.",
+  "nearest_hotel_ids": [],
+  "images": [],
+  "notes": "Point fixed in 2-m4 round 2: point was an information board; now the hall."
+}

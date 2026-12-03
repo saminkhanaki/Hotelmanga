@@ -1,0 +1,56 @@
+{
+  "id": "arashiyama-bamboo-grove",
+  "type": "location",
+  "country": "JP",
+  "status": "verified",
+  "verified_by": "Samin",
+  "verified_on": "2026-12-03",
+  "updated": "2026-12-03",
+  "sources": [
+    {
+      "url": "https://ja.wikipedia.org/wiki/%E5%B5%90%E5%B1%B1",
+      "supports": "Japanese Wikipedia article on the place: name, location and background",
+      "accessed": "2026-12-03"
+    },
+    {
+      "url": "https://www.anitabi.jp/works/2",
+      "supports": "AniTabi anime pilgrimage map: lists the Arashiyama bamboo path as the model for the first episode training scene",
+      "accessed": "2026-12-02"
+    },
+    {
+      "url": "https://www.city.kyoto.lg.jp/",
+      "supports": "Official Kyoto City site - Arashiyama is one of the city's most visited sightseeing areas",
+      "accessed": "2026-12-02"
+    },
+    {
+      "url": "https://www.openstreetmap.org/relation/17656638",
+      "supports": "OpenStreetMap object used for the coordinates and the address - © OpenStreetMap contributors",
+      "accessed": "2026-12-02"
+    }
+  ],
+  "interests": [
+    "nature",
+    "anime-pilgrimage"
+  ],
+  "anime_ids": [
+    "demon-slayer"
+  ],
+  "name_en": "Arashiyama Bamboo Grove",
+  "name_jp": "嵐山竹林",
+  "place_type": "nature",
+  "prefecture": "Kyoto",
+  "city": "Kyoto",
+  "lat": 35.0176471,
+  "lng": 135.6730827,
+  "address": "",
+  "scene_note": "A path of tall bamboo on the hillside, walked by the Arashiyama monkeys and by crowds at the same hours.",
+  "match_confidence": "well-documented",
+  "how_to_get_there": "JR Saga-Arashiyama Station, 10 min walk; or Randen tram to Arashiyama",
+  "best_time": "Before 8:00 or after 16:00 to avoid the crowds",
+  "visit_minutes": 45,
+  "free_entry": true,
+  "photo_rules": "Free to walk. Keep to the path and do not block the narrow walkway for other visitors.",
+  "nearest_hotel_ids": [],
+  "images": [],
+  "notes": "Traditional culture / otaku-area location (no anime link). OSM name: 嵐山竹林. Merged with duplicate record \"asagiri-bamboo-grove\" (same place) in 2-m4."
+}

@@ -1,0 +1,46 @@
+{
+  "id": "princess-mononoke",
+  "type": "anime",
+  "country": "JP",
+  "status": "verified",
+  "verified_by": "Samin",
+  "verified_on": "2026-12-03",
+  "updated": "2026-12-03",
+  "sources": [
+    {
+      "url": "https://www.ghibli.jp/works/mononoke/",
+      "supports": "Official Studio Ghibli works page (title, year, studio)",
+      "accessed": "2026-12-02"
+    },
+    {
+      "url": "https://anilist.co/anime/164",
+      "supports": "AniList record used for the popularity number (309,643 members), the score and the studio",
+      "accessed": "2026-12-02"
+    },
+    {
+      "url": "https://www.pref.kagoshima.jp/kids/shizen/kouen.html",
+      "supports": "Kagoshima Prefecture official page naming Shiratani Unsuikyo as the origin of the film's forest imagery",
+      "accessed": "2026-12-02"
+    }
+  ],
+  "title_en": "Princess Mononoke",
+  "title_jp": "もののけ姫",
+  "year": 1997,
+  "studio": "Studio Ghibli",
+  "kind": "film",
+  "popularity_tier": 2,
+  "pilgrimage_value": 2,
+  "regions": [
+    "Kyushu",
+    "Chubu"
+  ],
+  "traditional_culture_tie": true,
+  "location_ids": [
+    "ghibli-park-mononoke",
+    "jomon-sugi",
+    "shiratani-unsuikyo",
+    "yakusugi-museum"
+  ],
+  "article_ids": [],
+  "notes": "Popularity 309,643 members on MyAnimeList (AniList mirror, checked 2026-12-02). Scored in 03-Phase2-Build/anime-scoring.md."
+}

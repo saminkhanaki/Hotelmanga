@@ -1,0 +1,50 @@
+{
+  "id": "hyouka-bagpipe",
+  "type": "location",
+  "country": "JP",
+  "status": "verified",
+  "verified_by": "Samin",
+  "verified_on": "2026-12-03",
+  "updated": "2026-12-03",
+  "sources": [
+    {
+      "url": "https://www.hidatakayama.or.jp/spot/detail_5128.html",
+      "supports": "Official Takayama spot page stating the shop appears in the anime and its interior was reproduced",
+      "accessed": "2026-12-02"
+    },
+    {
+      "url": "https://www.hidatakayama.or.jp/modelCourse/detail_35.html",
+      "supports": "The city's official pilgrimage course listing the cafe as a stop",
+      "accessed": "2026-12-02"
+    },
+    {
+      "url": "https://www.openstreetmap.org/node/6419666990",
+      "supports": "OpenStreetMap object used for the coordinates - © OpenStreetMap contributors",
+      "accessed": "2026-12-02"
+    }
+  ],
+  "interests": [
+    "anime-pilgrimage"
+  ],
+  "anime_ids": [
+    "hyouka"
+  ],
+  "name_en": "Bagpipe coffee shop",
+  "name_jp": "バグパイプ",
+  "place_type": "shop",
+  "prefecture": "Gifu",
+  "city": "Takayama",
+  "lat": 36.1411129,
+  "lng": 137.2590778,
+  "address": "岐阜県高山市片原町75",
+  "scene_note": "The old coffee shop with a long-standing reputation among local readers is the second cafe the club uses, and the town's page states plainly that it appears in the anime with its interior reproduced.",
+  "match_confidence": "official",
+  "how_to_get_there": "About ten minutes on foot from JR Takayama Station, just off the old town",
+  "best_time": "Morning, when the low sun comes through the front windows",
+  "visit_minutes": 30,
+  "free_entry": false,
+  "photo_rules": "A coffee charge applies. Photography inside is fine when the shop is quiet; avoid flash.",
+  "nearest_hotel_ids": [],
+  "images": [],
+  "notes": "Scene reference: hyouka EP2 (Anime Pilgrimage spot list)."
+}

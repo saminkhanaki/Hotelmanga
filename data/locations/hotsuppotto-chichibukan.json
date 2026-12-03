@@ -1,0 +1,55 @@
+{
+  "id": "hotsuppotto-chichibukan",
+  "type": "location",
+  "country": "JP",
+  "status": "verified",
+  "verified_by": "Samin",
+  "verified_on": "2026-12-03",
+  "updated": "2026-12-03",
+  "sources": [
+    {
+      "url": "https://animetourism88.com/en/places/anohanathe-flower-we-saw-that-day/",
+      "supports": "Anime Tourism Association list entry no. 22 naming this building as the seal and stamp point",
+      "accessed": "2026-12-02"
+    },
+    {
+      "url": "https://navi.city.chichibu.lg.jp/anime/2023/04/2586",
+      "supports": "Chichibu City's official page listing the place among those handing out the pilgrimage map",
+      "accessed": "2026-12-02"
+    },
+    {
+      "url": "https://msearch.gsi.go.jp/address-search/AddressSearch?q=%E5%9F%BC%E7%8E%89%E7%9C%8C%E7%A7%A9%E7%88%B6%E5%B8%82%E5%AE%AE%E5%81%B4%E7%94%BA18-2",
+      "supports": "Coordinates: GSI address search (出典：国土地理院), matched \"埼玉県秩父市宮側町１８番２号\"",
+      "accessed": "2026-12-03"
+    },
+    {
+      "url": "https://www.openstreetmap.org/?mlat=35.998749&mlon=139.083496#map=17/35.998749/139.083496",
+      "supports": "OpenStreetMap map at the stored coordinates (place not mapped by name in OSM)",
+      "accessed": "2026-12-03"
+    }
+  ],
+  "interests": [
+    "anime-pilgrimage"
+  ],
+  "anime_ids": [
+    "anohana"
+  ],
+  "name_en": "Hotsuppotto Chichibukan",
+  "name_jp": "ほっとすぽっと秩父館",
+  "place_type": "other",
+  "prefecture": "Saitama",
+  "city": "Chichibu",
+  "lat": 35.998749,
+  "lng": 139.083496,
+  "address": "埼玉県秩父市宮側町18-2",
+  "scene_note": "A restored Meiji-era merchant inn that works as the city's visitor hub - the official seal point for the series and one of the places handing out the pilgrimage map.",
+  "match_confidence": "official",
+  "how_to_get_there": "Chichibu Railway Chichibu Station, about 3 min walk",
+  "best_time": "Weekday morning; the ground floor is a free rest lounge with local crafts",
+  "visit_minutes": 30,
+  "free_entry": true,
+  "photo_rules": "Public facility; the stamp counter and map are free to use and photographing the interior is fine.",
+  "nearest_hotel_ids": [],
+  "images": [],
+  "notes": "Coordinates from the GSI address search (\"埼玉県秩父市宮側町１８番２号\")."
+}

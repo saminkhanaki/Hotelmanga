@@ -1,0 +1,50 @@
+{
+  "id": "detective-conan-tottori-sand-dunes",
+  "type": "location",
+  "country": "JP",
+  "status": "verified",
+  "verified_by": "Samin",
+  "verified_on": "2026-12-03",
+  "updated": "2026-12-03",
+  "sources": [
+    {
+      "url": "https://www.pref.tottori.lg.jp/321863.htm",
+      "supports": "Tottori Prefecture's Mystery Tour page, whose route is built around the dunes",
+      "accessed": "2026-12-02"
+    },
+    {
+      "url": "https://www.pref.tottori.lg.jp/321874.htm",
+      "supports": "Tottori Prefecture's official route description",
+      "accessed": "2026-12-02"
+    },
+    {
+      "url": "https://www.openstreetmap.org/way/55954342",
+      "supports": "OpenStreetMap object used for the coordinates - © OpenStreetMap contributors",
+      "accessed": "2026-12-02"
+    }
+  ],
+  "interests": [
+    "anime-pilgrimage"
+  ],
+  "anime_ids": [
+    "detective-conan"
+  ],
+  "name_en": "Tottori Sand Dunes",
+  "name_jp": "鳥取砂丘",
+  "place_type": "nature",
+  "prefecture": "Tottori",
+  "city": "Tottori",
+  "lat": 35.5420886,
+  "lng": 134.2279781,
+  "address": "鳥取県鳥取市両用浜",
+  "scene_note": "The dune field south of the city is the landscape that anchors the prefecture's chapter of the series, and the prefectural Mystery Tour route is built around it.",
+  "match_confidence": "official",
+  "how_to_get_there": "From Tottori Station take the bus for Saihaku or the Kamakura-en line and get off near the dune entrance",
+  "best_time": "Sunrise or sunset, when the ridges cast long shadows across the sand",
+  "visit_minutes": 120,
+  "free_entry": true,
+  "photo_rules": "The dunes are free to enter. Stay on the marked routes, do not climb the protected dune faces, and protect your camera from the sand.",
+  "nearest_hotel_ids": [],
+  "images": [],
+  "notes": ""
+}

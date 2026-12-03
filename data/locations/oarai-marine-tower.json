@@ -1,0 +1,55 @@
+{
+  "id": "oarai-marine-tower",
+  "type": "location",
+  "country": "JP",
+  "status": "verified",
+  "verified_by": "Samin",
+  "verified_on": "2026-12-03",
+  "updated": "2026-12-03",
+  "sources": [
+    {
+      "url": "https://www.oarai-info.jp/essay/postid_4868/",
+      "supports": "Official Oarai Tourism Association page: the tower is one of the eight stamp spots of the official series rally",
+      "accessed": "2026-12-02"
+    },
+    {
+      "url": "https://www.anitabi.jp/works/26",
+      "supports": "AniTabi anime pilgrimage map: lists the tower where the tank battle is watched in the series",
+      "accessed": "2026-12-02"
+    },
+    {
+      "url": "https://www.oarai-info.jp/spot/postid_3079",
+      "supports": "The association's own spot page for the tower and the collaboration cafe",
+      "accessed": "2026-12-02"
+    },
+    {
+      "url": "https://www.openstreetmap.org/way/390555911",
+      "supports": "OpenStreetMap object used for the coordinates - © OpenStreetMap contributors",
+      "accessed": "2026-12-02"
+    }
+  ],
+  "interests": [
+    "anime-pilgrimage"
+  ],
+  "anime_ids": [
+    "girls-und-panzer"
+  ],
+  "name_en": "Oarai Marine Tower",
+  "name_jp": "大洗マリンタワー",
+  "place_type": "landmark",
+  "prefecture": "Ibaraki",
+  "city": "Oarai",
+  "lat": 36.3103845,
+  "lng": 140.5707396,
+  "address": "茨城県東茨城郡大洗町港中央10",
+  "scene_note": "The white observation tower on the harbour, the place from where the tank battle is watched in the series. The view from the top takes in the whole town and the sea.",
+  "match_confidence": "official",
+  "how_to_get_there": "From Oarai Station, 10 min on foot",
+  "best_time": "Late afternoon, before the sunset over the Pacific",
+  "visit_minutes": 60,
+  "free_entry": false,
+  "photo_rules": "Ticketed tower - follow the staff instructions and do not lean over the rail.",
+  "nearest_hotel_ids": [],
+  "images": [],
+  "notes": "scene reference: the tank battle seen from the tower (AniTabi anime pilgrimage map)"
+}

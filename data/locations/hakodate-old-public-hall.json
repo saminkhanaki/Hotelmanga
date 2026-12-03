@@ -1,0 +1,55 @@
+{
+  "id": "hakodate-old-public-hall",
+  "type": "location",
+  "country": "JP",
+  "status": "verified",
+  "verified_by": "Samin",
+  "verified_on": "2026-12-03",
+  "updated": "2026-12-03",
+  "sources": [
+    {
+      "url": "https://animetourism88.com/en/places/love-live-sunshine/",
+      "supports": "Anime Spot 88 entry no. 2 (Anime Tourism Association with Hakodate City): the hall carries the certification plate of the series",
+      "accessed": "2026-12-02"
+    },
+    {
+      "url": "https://www.hakobura.jp/",
+      "supports": "Official Hakodate City tourism guide - the hall is one of the historic buildings around Motomachi",
+      "accessed": "2026-12-02"
+    },
+    {
+      "url": "https://ja.wikipedia.org/wiki/%E6%97%A7%E5%87%BD%E9%A4%A8%E5%8C%BA%E5%85%AC%E4%BC%9A%E5%A0%82",
+      "supports": "Japanese Wikipedia entry with the hall and its address",
+      "accessed": "2026-12-03"
+    },
+    {
+      "url": "https://www.openstreetmap.org/node/2519645005",
+      "supports": "OpenStreetMap object used for the coordinates - © OpenStreetMap contributors",
+      "accessed": "2026-12-02"
+    }
+  ],
+  "interests": [
+    "anime-pilgrimage"
+  ],
+  "anime_ids": [
+    "love-live-sunshine"
+  ],
+  "name_en": "Old Public Hall of Hakodate Ward",
+  "name_jp": "函館市公会堂",
+  "place_type": "other",
+  "prefecture": "Hokkaido",
+  "city": "Hakodate",
+  "lat": 41.7650377,
+  "lng": 140.7089208,
+  "address": "北海道函館市元町11-13",
+  "scene_note": "The red-brick hall of the old harbour district that carries the Anime Spot 88 plate for the series, a short walk from the morning market.",
+  "match_confidence": "official",
+  "how_to_get_there": "JR Hakodate Station, 15 min on foot",
+  "best_time": "Weekday morning, together with the market",
+  "visit_minutes": 40,
+  "free_entry": false,
+  "photo_rules": "The hall can be entered with a fee - follow the museum rules and do not block the entrance for other visitors.",
+  "nearest_hotel_ids": [],
+  "images": [],
+  "notes": "scene reference: Anime Spot 88 no. 2 - Love Live! Sunshine!! x Hakodate City"
+}

@@ -1,0 +1,60 @@
+{
+  "id": "orikasa-station",
+  "type": "location",
+  "country": "JP",
+  "status": "verified",
+  "verified_by": "Samin",
+  "verified_on": "2026-12-03",
+  "updated": "2026-12-03",
+  "sources": [
+    {
+      "url": "https://www.animepilgrimage.com/maps/anime/owwojmBeyqQxduqOgajN/suzume",
+      "supports": "Anime Pilgrimage spot list, cross-checked: lists Orikasa Station as a Suzume location",
+      "accessed": "2026-12-02"
+    },
+    {
+      "url": "https://ja.wikipedia.org/wiki/%E7%B9%94%E7%AC%A0%E9%A7%85",
+      "supports": "Japanese Wikipedia entry with the station details and its place on the Sanriku railway line",
+      "accessed": "2026-12-03"
+    },
+    {
+      "url": "https://www.yamada-kankou.jp/suzume-tojimari",
+      "supports": "Yamada Town tourism association: model location 1 of the film, with the rebuilt station after the tsunami",
+      "accessed": "2026-12-02"
+    },
+    {
+      "url": "https://ja.wikipedia.org/wiki/%E3%81%99%E3%81%9A%E3%82%81%E3%81%AE%E6%88%B8%E7%B7%A0%E3%81%BE%E3%82%8A",
+      "supports": "Japanese reference entry listing the model locations of the film",
+      "accessed": "2026-12-03"
+    },
+    {
+      "url": "https://www.openstreetmap.org/node/264240774",
+      "supports": "OpenStreetMap object used for the coordinates - © OpenStreetMap contributors",
+      "accessed": "2026-12-03"
+    }
+  ],
+  "interests": [
+    "anime-pilgrimage"
+  ],
+  "anime_ids": [
+    "suzume"
+  ],
+  "name_en": "Orikasa Station",
+  "name_jp": "織笠駅",
+  "place_type": "station",
+  "prefecture": "Iwate",
+  "city": "Yamada",
+  "lat": 39.4540258,
+  "lng": 141.9552778,
+  "address": "岩手県上閉郡広野町折笠",
+  "scene_note": "A tiny Sanriku station on the coast, one of the last stops of the trip in the film. The platform view over the sea is the one the characters step out onto.",
+  "match_confidence": "official",
+  "how_to_get_there": "JR Sanriku railway line to Orikasa Station",
+  "best_time": "Late summer or autumn; the platform is exposed to wind",
+  "visit_minutes": 20,
+  "free_entry": true,
+  "photo_rules": "Small rural station - do not block the platform and do not photograph inside the waiting room without asking.",
+  "nearest_hotel_ids": [],
+  "images": [],
+  "notes": "scene reference: film - Suzume (Anime Pilgrimage spot list)"
+}

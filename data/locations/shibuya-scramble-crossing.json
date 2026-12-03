@@ -1,0 +1,62 @@
+{
+  "id": "shibuya-scramble-crossing",
+  "type": "location",
+  "country": "JP",
+  "status": "verified",
+  "verified_by": "Samin",
+  "verified_on": "2026-12-03",
+  "updated": "2026-12-03",
+  "sources": [
+    {
+      "url": "https://jujutsukaisen.jp/news/20230904_01.php",
+      "supports": "Official anime site describing the campaign that turned the streets of Shibuya into the world of the series' Shibuya arc",
+      "accessed": "2026-12-02"
+    },
+    {
+      "url": "https://www.tokyu.co.jp/company/news/detail/_pop-up_store.html",
+      "supports": "Tokyu official release on the Shibuya city collaboration",
+      "accessed": "2026-12-02"
+    },
+    {
+      "url": "https://ajin-movie.com/deathnote-seitijyunrei",
+      "supports": "Pilgrimage guide identifying the crossing as the scene of the walk home in episode 1 of Death Note",
+      "accessed": "2026-12-02"
+    },
+    {
+      "url": "https://ja.wikipedia.org/wiki/%E6%B8%8B%E8%B0%B7%E3%82%B9%E3%82%AF%E3%83%A9%E3%83%B3%E3%83%96%E3%83%AB%E4%BA%A4%E5%B7%AE%E7%82%B9",
+      "supports": "Japanese Wikipedia article on the place: name, location and background",
+      "accessed": "2026-12-03"
+    },
+    {
+      "url": "https://www.openstreetmap.org/way/1335178864",
+      "supports": "OpenStreetMap object used for the coordinates - © OpenStreetMap contributors",
+      "accessed": "2026-12-02"
+    }
+  ],
+  "interests": [
+    "anime-pilgrimage",
+    "other"
+  ],
+  "anime_ids": [
+    "jujutsu-kaisen",
+    "death-note"
+  ],
+  "name_en": "Shibuya Scramble Crossing",
+  "name_jp": "渋谷スクランブル交差点",
+  "place_type": "street",
+  "prefecture": "Tokyo",
+  "city": "Shibuya",
+  "lat": 35.6594951,
+  "lng": 139.7004982,
+  "address": "東京都渋谷区宇田川町・神南",
+  "scene_note": "The crossing that two different series use as their Tokyo centre: the battlefield of the cursed incident in one, and the walk home from school in the other.",
+  "match_confidence": "official",
+  "how_to_get_there": "JR Yamanote and Metro Ginza lines, Shibuya Station; the crossing is directly outside",
+  "best_time": "Evening when the billboards light up, early morning for empty shots",
+  "visit_minutes": 30,
+  "free_entry": true,
+  "photo_rules": "Never stand in the crossing itself - use the corners and the pedestrian decks.",
+  "nearest_hotel_ids": [],
+  "images": [],
+  "notes": "Merged with duplicate record \"shibuya-crossing\" (same place) in 2-m4."
+}

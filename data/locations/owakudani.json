@@ -1,0 +1,55 @@
+{
+  "id": "owakudani",
+  "type": "location",
+  "country": "JP",
+  "status": "verified",
+  "verified_by": "Samin",
+  "verified_on": "2026-12-03",
+  "updated": "2026-12-03",
+  "sources": [
+    {
+      "url": "https://anitabi.jp/works/14",
+      "supports": "AniTabi listing the crater as the basis for the underground spaces in the series",
+      "accessed": "2026-12-02"
+    },
+    {
+      "url": "https://anitabi.jp/news/70",
+      "supports": "AniTabi Hakone guide treating the sulphur vents as a key location",
+      "accessed": "2026-12-02"
+    },
+    {
+      "url": "https://alljapantours.com/japan/anime/anime-tours/hakone-evangelion/",
+      "supports": "Source given by Samin in the 2-m4 review: names the place as a pilgrimage spot for the anime",
+      "accessed": "2026-12-03"
+    },
+    {
+      "url": "https://www.openstreetmap.org/node/9927349202",
+      "supports": "OpenStreetMap object used for the coordinates - © OpenStreetMap contributors",
+      "accessed": "2026-12-02"
+    }
+  ],
+  "interests": [
+    "anime-pilgrimage"
+  ],
+  "anime_ids": [
+    "neon-genesis-evangelion"
+  ],
+  "name_en": "Owakudani",
+  "name_jp": "大涌谷",
+  "place_type": "nature",
+  "prefecture": "Kanagawa",
+  "city": "Hakone",
+  "lat": 35.2443742,
+  "lng": 139.0190672,
+  "address": "神奈川県足柄下郡箱根町仙石原1251",
+  "scene_note": "The steaming sulphur crater in the middle of the caldera, the visual basis for the underground base of the series. The smell of hydrogen sulphide is part of the experience.",
+  "match_confidence": "official",
+  "how_to_get_there": "Hakone Tozan Railway to Sengokuhara, about 3 min walk",
+  "best_time": "Early morning before the tour buses, or winter when the steam is strongest",
+  "visit_minutes": 45,
+  "free_entry": true,
+  "photo_rules": "Stay on the marked boardwalk; the fumes are strong and the ground is unstable.",
+  "nearest_hotel_ids": [],
+  "images": [],
+  "notes": ""
+}

@@ -1,0 +1,45 @@
+{
+  "id": "demon-slayer-kinugawa-onsen",
+  "type": "location",
+  "country": "JP",
+  "status": "verified",
+  "verified_by": "Samin",
+  "verified_on": "2026-12-03",
+  "updated": "2026-12-03",
+  "sources": [
+    {
+      "url": "https://www.jtbcorp.jp/jp/newsroom/2024/03/07_jtb-KimetsunoYaiba.html",
+      "supports": "JTB's official press release for the licensed onsen travel campaign with the series",
+      "accessed": "2026-12-02"
+    },
+    {
+      "url": "https://www.openstreetmap.org/node/8022247393",
+      "supports": "OpenStreetMap object used for the coordinates - © OpenStreetMap contributors",
+      "accessed": "2026-12-02"
+    }
+  ],
+  "interests": [
+    "anime-pilgrimage"
+  ],
+  "anime_ids": [
+    "demon-slayer"
+  ],
+  "name_en": "Kinugawa Onsen",
+  "name_jp": "鬼怒川温泉",
+  "place_type": "onsen",
+  "prefecture": "Tochigi",
+  "city": "Nikko",
+  "lat": 36.8226312,
+  "lng": 139.716559,
+  "address": "栃木県日光市鬼怒川温泉",
+  "scene_note": "The second stop on the same licensed onsen tour, and the deep river valley with wooden ryokan balconies over the water is the landscape used for the mountain-village sequences in the later arcs.",
+  "match_confidence": "official",
+  "how_to_get_there": "Tobu Nikko Line to Kinugawa-Onsen Station; the resort strip is a short walk along the river",
+  "best_time": "Weekday late afternoon in autumn, when the maple leaves over the ravine are at their peak",
+  "visit_minutes": 120,
+  "free_entry": false,
+  "photo_rules": "The riverside promenade is free. Ryokan baths are private and photography is normally forbidden.",
+  "nearest_hotel_ids": [],
+  "images": [],
+  "notes": ""
+}

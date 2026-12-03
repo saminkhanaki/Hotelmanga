@@ -1,0 +1,44 @@
+{
+  "id": "miyajima-itsukushima-shrine",
+  "type": "location",
+  "country": "JP",
+  "status": "verified",
+  "verified_by": "Samin",
+  "verified_on": "2026-12-03",
+  "updated": "2026-12-03",
+  "sources": [
+    {
+      "url": "https://ja.wikipedia.org/wiki/%E5%8E%B3%E5%B3%B6%E7%A5%9E%E7%A4%BE",
+      "supports": "Japanese Wikipedia article on the place: name, location and background",
+      "accessed": "2026-12-03"
+    },
+    {
+      "url": "https://www.openstreetmap.org/way/1306168429",
+      "supports": "OpenStreetMap object used for the coordinates and the address - © OpenStreetMap contributors",
+      "accessed": "2026-12-02"
+    }
+  ],
+  "interests": [
+    "traditional-culture",
+    "nature"
+  ],
+  "anime_ids": [],
+  "name_en": "Itsukushima Shrine",
+  "name_jp": "厳島神社",
+  "place_type": "shrine",
+  "prefecture": "Hiroshima",
+  "city": "Hatsukaichi",
+  "lat": 34.2965274,
+  "lng": 132.3190065,
+  "address": "",
+  "scene_note": "A Shinto shrine built on stilts in the sea, with the great torii that appears to stand in the water at high tide.",
+  "match_confidence": "well-documented",
+  "how_to_get_there": "JR Sanyo Line to Miyajima-guchi, then a 10 min ferry crossing",
+  "best_time": "Early morning or late afternoon; the torii is best around high tide",
+  "visit_minutes": 120,
+  "free_entry": false,
+  "photo_rules": "The inner shrine is ticketed. The crowd is enormous at sunset in autumn - keep moving.",
+  "nearest_hotel_ids": [],
+  "images": [],
+  "notes": "Traditional culture / otaku-area location (no anime link). OSM name: Itsukushima Shrine."
+}

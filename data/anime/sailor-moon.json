@@ -1,0 +1,47 @@
+{
+  "id": "sailor-moon",
+  "type": "anime",
+  "country": "JP",
+  "status": "verified",
+  "verified_by": "Samin",
+  "verified_on": "2026-12-03",
+  "updated": "2026-12-03",
+  "sources": [
+    {
+      "url": "https://sailormoon-official.com/",
+      "supports": "Official 30th anniversary project site (title, year, studio)",
+      "accessed": "2026-12-02"
+    },
+    {
+      "url": "https://anilist.co/anime/530",
+      "supports": "AniList record used for the popularity number (107,582 members), the score and the studio",
+      "accessed": "2026-12-02"
+    },
+    {
+      "url": "https://www.city.minato.tokyo.jp/citypromotion/manhole.html",
+      "supports": "Minato City official page for the Sailor Moon design manholes (Japan's first anime manholes)",
+      "accessed": "2026-12-02"
+    }
+  ],
+  "title_en": "Sailor Moon",
+  "title_jp": "美少女戦士セーラームーン",
+  "year": 1992,
+  "studio": "Toei Animation",
+  "kind": "tv",
+  "popularity_tier": 1,
+  "pilgrimage_value": 2,
+  "regions": [
+    "Kanto"
+  ],
+  "traditional_culture_tie": true,
+  "location_ids": [
+    "azabu-juban-manhole",
+    "keio-nakadori",
+    "minato-tourist-info-center",
+    "shiba-waterworks-park",
+    "takanawa-gateway-manhole",
+    "toyo-eiwa-jogakuin"
+  ],
+  "article_ids": [],
+  "notes": "Popularity 107,582 members on MyAnimeList (AniList mirror, checked 2026-12-02). Scored in 03-Phase2-Build/anime-scoring.md."
+}

@@ -8,11 +8,16 @@
       "url": "https://hotelmanga.com/stay/nohga-hotel-akihabara.html",
       "supports": "Our own stay page: name, address, price, categories, amenities, nearby places.",
       "accessed": "2026-12-02"
+    },
+    {
+      "url": "https://www.openstreetmap.org/way/1269262972",
+      "supports": "Coordinates: OpenStreetMap object \"NOHGA hotel\" (© OpenStreetMap contributors, ODbL).",
+      "accessed": "2026-12-02"
     }
   ],
   "verified_by": null,
   "verified_on": null,
-  "updated": "2026-12-02",
+  "updated": "2026-12-03",
   "name_en": "Nohga Hotel Akihabara",
   "name_jp": "",
   "categories": [
@@ -22,8 +27,8 @@
   "prefecture": "Tokyo",
   "city": "Tokyo",
   "neighbourhood": "Akihabara",
-  "lat": null,
-  "lng": null,
+  "lat": 35.701043,
+  "lng": 139.770652,
   "address": "3-10-11 Sotokanda, Chiyoda-ku, Tokyo 101-0021",
   "price_band": "premium",
   "price_note": "Price not stated on the page; band estimated from the hotel type.",
@@ -48,5 +53,5 @@
       "source_and_licence": "Existing image of our own site; licence to be confirmed in Part 5."
     }
   ],
-  "notes": "No price line on the page: price band estimated from the hotel type on the page - check in 2-m4. Access (from page): Suehirocho Station (Ginza Line) — 4 min walk · JR Akihabara — 6 min walk Listing tagline from stay.html: Electric Town · Premium Akihabara Base Page tags: Akihabara · Premium lat/lng not on the page - 2-m4 fills them. anime_ids and location_ids are filled in 2-m3 and 2-m6."
+  "notes": "No price line on the page: price band estimated from the hotel type on the page - check in 2-m4. Access (from page): Suehirocho Station (Ginza Line) — 4 min walk · JR Akihabara — 6 min walk Listing tagline from stay.html: Electric Town · Premium Akihabara Base Page tags: Akihabara · Premium anime_ids and location_ids are filled in 2-m3 and 2-m6. [coords] Coordinates from OpenStreetMap; Google Maps agrees within 1 m (2-m4 check)."
 }

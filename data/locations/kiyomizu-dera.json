@@ -1,0 +1,44 @@
+{
+  "id": "kiyomizu-dera",
+  "type": "location",
+  "country": "JP",
+  "status": "verified",
+  "verified_by": "Samin",
+  "verified_on": "2026-12-03",
+  "updated": "2026-12-03",
+  "sources": [
+    {
+      "url": "https://www.openstreetmap.org/way/336641107",
+      "supports": "OpenStreetMap object used for the coordinates and the address - © OpenStreetMap contributors",
+      "accessed": "2026-12-02"
+    },
+    {
+      "url": "https://www.kiyomizudera.or.jp/",
+      "supports": "Official page of the place itself",
+      "accessed": "2026-12-02"
+    }
+  ],
+  "interests": [
+    "traditional-culture",
+    "nature"
+  ],
+  "anime_ids": [],
+  "name_en": "Kiyomizu-dera",
+  "name_jp": "清水寺",
+  "place_type": "temple",
+  "prefecture": "Kyoto",
+  "city": "Kyoto",
+  "lat": 34.9944239,
+  "lng": 135.7844825,
+  "address": "",
+  "scene_note": "A hillside temple on a wooden stage that looks out over the whole of Kyoto, with its own night-time lantern lighting.",
+  "match_confidence": "well-documented",
+  "how_to_get_there": "Keihan Kiyomizu-Gojo Station, 20 min walk, or bus 206/100 from Kyoto Station",
+  "best_time": "Early morning; in spring and autumn the special evening illuminations are worth planning for",
+  "visit_minutes": 90,
+  "free_entry": false,
+  "photo_rules": "Paid entry. Photography inside the main hall is not allowed.",
+  "nearest_hotel_ids": [],
+  "images": [],
+  "notes": "Traditional culture / otaku-area location (no anime link). OSM name: 清水寺."
+}

@@ -8,11 +8,21 @@
       "url": "https://hotelmanga.com/stay/quintessa-fukuoka-tenjin.html",
       "supports": "Our own stay page: name, address, price, categories, amenities, nearby places.",
       "accessed": "2026-12-02"
+    },
+    {
+      "url": "https://msearch.gsi.go.jp/address-search/AddressSearch?q=%E7%A6%8F%E5%B2%A1%E7%9C%8C%E7%A6%8F%E5%B2%A1%E5%B8%82%E4%B8%AD%E5%A4%AE%E5%8C%BA%E5%A4%A9%E7%A5%9E3-2-10",
+      "supports": "Coordinates: GSI address search (出典：国土地理院), matched \"福岡県福岡市中央区天神三丁目２番１０号\" (building (go)).",
+      "accessed": "2026-12-03"
+    },
+    {
+      "url": "https://www.openstreetmap.org/?mlat=33.592392&mlon=130.396729#map=18/33.592392/130.396729",
+      "supports": "OpenStreetMap map at the stored coordinates (hotel not mapped by name in OSM).",
+      "accessed": "2026-12-03"
     }
   ],
   "verified_by": null,
   "verified_on": null,
-  "updated": "2026-12-02",
+  "updated": "2026-12-03",
   "name_en": "Quintessa Hotel Fukuoka Tenjin Comic & Books",
   "name_jp": "クインテッサホテル福岡天神 Comic & Books",
   "categories": [
@@ -22,8 +32,8 @@
   "prefecture": "Fukuoka",
   "city": "Fukuoka",
   "neighbourhood": "Tenjin",
-  "lat": null,
-  "lng": null,
+  "lat": 33.592392,
+  "lng": 130.396729,
   "address": "3-2-10 Tenjin, Chuo-ku, Fukuoka-shi, Fukuoka 810-0001",
   "price_band": "mid",
   "price_note": "¥9,000–¥15,000 / room per night; breakfast ¥2,000 / adult",
@@ -50,5 +60,5 @@
       "source_and_licence": "Existing image of our own site; licence to be confirmed in Part 5."
     }
   ],
-  "notes": "Old Booking.com affiliate link (cancelled aid): https://tidd.ly/48cfERQ Nearby (from page): Tenjin Underground Shopping Center (~3 min); Naka River yatai strip (~10 min walk); Canal City Hakata (~2 subway stops); Fukuoka Airport (~11 min by subway); Dazaifu Tenmangu (~30 min by train) Access (from page): Tenjin Station West Exit 1 (Fukuoka City Subway Airport Line) — 2 min walk; Tenjin-Minami Station Exit 6 (Nanakuma Line) — 5 min walk Page tags: Tenjin, Fukuoka Official site on page: quintessahotels.com/fukuoka-tenjin/en/ lat/lng not on the page - 2-m4 fills them. anime_ids and location_ids are filled in 2-m3 and 2-m6."
+  "notes": "Old Booking.com affiliate link (cancelled aid): https://tidd.ly/48cfERQ Nearby (from page): Tenjin Underground Shopping Center (~3 min); Naka River yatai strip (~10 min walk); Canal City Hakata (~2 subway stops); Fukuoka Airport (~11 min by subway); Dazaifu Tenmangu (~30 min by train) Access (from page): Tenjin Station West Exit 1 (Fukuoka City Subway Airport Line) — 2 min walk; Tenjin-Minami Station Exit 6 (Nanakuma Line) — 5 min walk Page tags: Tenjin, Fukuoka Official site on page: quintessahotels.com/fukuoka-tenjin/en/ anime_ids and location_ids are filled in 2-m3 and 2-m6. [coords] Coordinates from the GSI address search (building (go)); 56 m from the Google Maps position."
 }

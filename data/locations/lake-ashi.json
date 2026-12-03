@@ -1,0 +1,55 @@
+{
+  "id": "lake-ashi",
+  "type": "location",
+  "country": "JP",
+  "status": "verified",
+  "verified_by": "Samin",
+  "verified_on": "2026-12-03",
+  "updated": "2026-12-03",
+  "sources": [
+    {
+      "url": "https://anitabi.jp/works/14",
+      "supports": "AniTabi identifying the lake as the city basin used in the series and the films",
+      "accessed": "2026-12-02"
+    },
+    {
+      "url": "https://anitabi.jp/news/70",
+      "supports": "AniTabi pilgrimage guide for Hakone repeating the lake circuit as the core route",
+      "accessed": "2026-12-02"
+    },
+    {
+      "url": "https://alljapantours.com/japan/anime/anime-tours/hakone-evangelion/",
+      "supports": "Source given by Samin in the 2-m4 review: names the place as a pilgrimage spot for the anime",
+      "accessed": "2026-12-03"
+    },
+    {
+      "url": "https://www.openstreetmap.org/way/90322129",
+      "supports": "OpenStreetMap object used for the coordinates - © OpenStreetMap contributors",
+      "accessed": "2026-12-02"
+    }
+  ],
+  "interests": [
+    "anime-pilgrimage"
+  ],
+  "anime_ids": [
+    "neon-genesis-evangelion"
+  ],
+  "name_en": "Lake Ashi",
+  "name_jp": "芦ノ湖",
+  "place_type": "nature",
+  "prefecture": "Kanagawa",
+  "city": "Hakone",
+  "lat": 35.235438,
+  "lng": 138.9880755,
+  "address": "神奈川県足柄下郡箱根町元箱根",
+  "scene_note": "The lake that fills the crater is the series' city basin: the water, the volcanic rim and the ruined hotel along the shore are all used in the films.",
+  "match_confidence": "official",
+  "how_to_get_there": "Hakone Tozan Railway to Moto-Hakone, then the cruise or the ropeway",
+  "best_time": "Early morning for clear reflections, autumn for the foliage",
+  "visit_minutes": 120,
+  "free_entry": true,
+  "photo_rules": "Respect the shore habitat, do not climb the ruins; no drones in the national park.",
+  "nearest_hotel_ids": [],
+  "images": [],
+  "notes": ""
+}

@@ -1,0 +1,50 @@
+{
+  "id": "shimokitazawa-shelter",
+  "type": "location",
+  "country": "JP",
+  "status": "verified",
+  "verified_by": "Samin",
+  "verified_on": "2026-12-03",
+  "updated": "2026-12-03",
+  "sources": [
+    {
+      "url": "https://prtimes.jp/main/html/rd/p/000000048.000056349.html",
+      "supports": "Official festival press release naming the venue as one of the four anime model locations",
+      "accessed": "2026-12-02"
+    },
+    {
+      "url": "https://libert.co.jp/pilgrimage-guild/bocchitherock-pilgrimage",
+      "supports": "Independent pilgrimage guide describing it as the basis for the band's home live house",
+      "accessed": "2026-12-02"
+    },
+    {
+      "url": "https://www.openstreetmap.org/node/13556616621",
+      "supports": "OpenStreetMap object used for the coordinates - © OpenStreetMap contributors",
+      "accessed": "2026-12-02"
+    }
+  ],
+  "interests": [
+    "anime-pilgrimage"
+  ],
+  "anime_ids": [
+    "bocchi-the-rock"
+  ],
+  "name_en": "Shimokitazawa SHELTER",
+  "name_jp": "下北沢SHELTER",
+  "place_type": "other",
+  "prefecture": "Tokyo",
+  "city": "Setagaya",
+  "lat": 35.6615298,
+  "lng": 139.6695032,
+  "address": "東京都世田谷区北沢2-6-10 仙石ビル B1F",
+  "scene_note": "The 1990s basement live house whose exterior, staircase and interior were used for the band's home venue; the venue has also run its own anniversary tie-in.",
+  "match_confidence": "official",
+  "how_to_get_there": "Odakyu / Keio Inokashira line Shimokitazawa Station, about 3 min walk",
+  "best_time": "Weekday afternoon for a calm look at the staircase",
+  "visit_minutes": 20,
+  "free_entry": true,
+  "photo_rules": "Street photos of the stairway are fine; the venue asks that groups and weekend photo sessions be avoided.",
+  "nearest_hotel_ids": [],
+  "images": [],
+  "notes": ""
+}

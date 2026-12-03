@@ -1,0 +1,50 @@
+{
+  "id": "hitsuyama-park",
+  "type": "location",
+  "country": "JP",
+  "status": "verified",
+  "verified_by": "Samin",
+  "verified_on": "2026-12-03",
+  "updated": "2026-12-03",
+  "sources": [
+    {
+      "url": "https://navi.city.chichibu.lg.jp/anime/2023/04/2586",
+      "supports": "Chichibu City's official anime tourism page tying the parks and the blossom hill to the pilgrimage",
+      "accessed": "2026-12-02"
+    },
+    {
+      "url": "https://animetourism88.com/en/places/anohanathe-flower-we-saw-that-day/",
+      "supports": "Anime Tourism Association list entry no. 22 describing the shrine, park and blossom hill",
+      "accessed": "2026-12-02"
+    },
+    {
+      "url": "https://www.openstreetmap.org/way/475809878",
+      "supports": "OpenStreetMap object used for the coordinates - © OpenStreetMap contributors",
+      "accessed": "2026-12-02"
+    }
+  ],
+  "interests": [
+    "anime-pilgrimage"
+  ],
+  "anime_ids": [
+    "anohana"
+  ],
+  "name_en": "Hitsuyama Park",
+  "name_jp": "羊山公園",
+  "place_type": "nature",
+  "prefecture": "Saitama",
+  "city": "Chichibu",
+  "lat": 35.9853196,
+  "lng": 139.0883125,
+  "address": "埼玉県秩父市羊山町",
+  "scene_note": "The hill park with the town's best-known cherry-blossom viewpoint and a panorama over the Chichibu basin, standing in for the hilltop scenery of the series.",
+  "match_confidence": "official",
+  "how_to_get_there": "Chichibu Railway Chichibu Station, about 15 min uphill; a taxi is easier in summer",
+  "best_time": "Late March to early April for the blossom; clear autumn evenings for the view",
+  "visit_minutes": 90,
+  "free_entry": true,
+  "photo_rules": "Use the designated viewing areas and do not climb the barriers on the blossom hill.",
+  "nearest_hotel_ids": [],
+  "images": [],
+  "notes": ""
+}

@@ -1,0 +1,50 @@
+{
+  "id": "shibuya-excel-hotel-tokyu",
+  "type": "location",
+  "country": "JP",
+  "status": "verified",
+  "verified_by": "Samin",
+  "verified_on": "2026-12-03",
+  "updated": "2026-12-03",
+  "sources": [
+    {
+      "url": "https://jujutsukaisen.jp/news/20230904_01.php",
+      "supports": "Official anime site describing the themed rooms and menus of the hotel collaboration",
+      "accessed": "2026-12-02"
+    },
+    {
+      "url": "https://www.tokyu.co.jp/company/news/detail/_pop-up_store.html",
+      "supports": "Tokyu official release listing the hotel part of the campaign",
+      "accessed": "2026-12-02"
+    },
+    {
+      "url": "https://www.openstreetmap.org/node/6191909382",
+      "supports": "OpenStreetMap object used for the coordinates - © OpenStreetMap contributors",
+      "accessed": "2026-12-03"
+    }
+  ],
+  "interests": [
+    "anime-pilgrimage"
+  ],
+  "anime_ids": [
+    "jujutsu-kaisen"
+  ],
+  "name_en": "Shibuya Excel Hotel Tokyu",
+  "name_jp": "渋谷エクセルホテル東急",
+  "place_type": "other",
+  "prefecture": "Tokyo",
+  "city": "Shibuya",
+  "lat": 35.6586784,
+  "lng": 139.6997166,
+  "address": "東京都渋谷区道玄坂1-5-6",
+  "scene_note": "The hotel at the top of the Dogenzaka slope was turned into a sealed-city hotel for the campaign, with decorated concept rooms and themed food.",
+  "match_confidence": "official",
+  "how_to_get_there": "JR Shibuya Station, Dogenzaka side, about 3 min on foot",
+  "best_time": "Evening, when the themed lobby and restaurant are open",
+  "visit_minutes": 40,
+  "free_entry": false,
+  "photo_rules": "Public areas can be photographed; the themed rooms are for guests only.",
+  "nearest_hotel_ids": [],
+  "images": [],
+  "notes": "Point fixed in 2-m4 round 2: point was an emergency assembly point; now the hotel."
+}

@@ -1,0 +1,60 @@
+{
+  "id": "daikichiyama-observation-deck",
+  "type": "location",
+  "country": "JP",
+  "status": "verified",
+  "verified_by": "Samin",
+  "verified_on": "2026-12-03",
+  "updated": "2026-12-03",
+  "sources": [
+    {
+      "url": "https://www.city.uji.kyoto.jp/site/murasaki/73332.html",
+      "supports": "Official Uji City page of the collaboration with Kyoto Animation, in the series town",
+      "accessed": "2026-12-02"
+    },
+    {
+      "url": "https://www.anitabi.jp/works/17",
+      "supports": "AniTabi anime pilgrimage map: lists the lookout where the two main characters have the scene on the hillside",
+      "accessed": "2026-12-02"
+    },
+    {
+      "url": "https://ja.wikipedia.org/wiki/%E5%AE%87%E6%B2%BB",
+      "supports": "Japanese Wikipedia entry about the town and the mountain above it",
+      "accessed": "2026-12-02"
+    },
+    {
+      "url": "https://www.keihan.co.jp/euphonium",
+      "supports": "Keihan Group's official series page",
+      "accessed": "2026-12-02"
+    },
+    {
+      "url": "https://www.openstreetmap.org/node/4907314281",
+      "supports": "OpenStreetMap object used for the coordinates - © OpenStreetMap contributors",
+      "accessed": "2026-12-03"
+    }
+  ],
+  "interests": [
+    "anime-pilgrimage"
+  ],
+  "anime_ids": [
+    "sound-euphonium"
+  ],
+  "name_en": "Daikichiyama Observation Deck",
+  "name_jp": "大吉山展望台",
+  "place_type": "nature",
+  "prefecture": "Kyoto",
+  "city": "Uji",
+  "lat": 34.8929378,
+  "lng": 135.8129342,
+  "address": "京都府宇治市宇治山田",
+  "scene_note": "The hill above Uji with the wooden lookout over the whole town, the place of the scene with the two characters on the slope.",
+  "match_confidence": "official",
+  "how_to_get_there": "From Uji Station, 30 min on foot on the mountain path",
+  "best_time": "Late afternoon; the town lights up below in the evening",
+  "visit_minutes": 90,
+  "free_entry": true,
+  "photo_rules": "Mountain path - watch your step in the dark and take your rubbish with you.",
+  "nearest_hotel_ids": [],
+  "images": [],
+  "notes": "scene reference: the hillside scene (AniTabi anime pilgrimage map) Merged with duplicate record \"sound-euphonium-daikichi-yama\" (same place) in 2-m4. Point fixed in 2-m4 round 2: point was a signpost; now the lookout itself."
+}

@@ -1,0 +1,50 @@
+{
+  "id": "naruto-nagi-moca",
+  "type": "location",
+  "country": "JP",
+  "status": "verified",
+  "verified_by": "Samin",
+  "verified_on": "2026-12-03",
+  "updated": "2026-12-03",
+  "sources": [
+    {
+      "url": "https://www.town.nagi.okayama.jp/moca",
+      "supports": "Nagi Town official museum pages",
+      "accessed": "2026-12-02"
+    },
+    {
+      "url": "https://www.naruto-official.com/news/01_2686",
+      "supports": "Official series site news about the exhibition",
+      "accessed": "2026-12-02"
+    },
+    {
+      "url": "https://www.openstreetmap.org/way/606654709",
+      "supports": "OpenStreetMap object used for the coordinates - © OpenStreetMap contributors",
+      "accessed": "2026-12-02"
+    }
+  ],
+  "interests": [
+    "anime-pilgrimage"
+  ],
+  "anime_ids": [
+    "naruto"
+  ],
+  "name_en": "Nagi Museum of Contemporary Art (MOCA)",
+  "name_jp": "奈義町現代美術館",
+  "place_type": "museum",
+  "prefecture": "Okayama",
+  "city": "Nagi",
+  "lat": 35.1243664,
+  "lng": 134.1748316,
+  "address": "岡山県奈義町馬場",
+  "scene_note": "The manga's author was born in this town, and the local contemporary art museum has mounted a dedicated series exhibition under the franchise's own banner. The rolling farmland around it is the countryside the story's villages are set in.",
+  "match_confidence": "official",
+  "how_to_get_there": "JR Kishin Line to Tsubojiri Station, then about ten minutes by car; by bus, the JR bus to the Nagi Maichi stop and change to the local town bus",
+  "best_time": "Late spring and early autumn, when the hills around the museum are green",
+  "visit_minutes": 90,
+  "free_entry": false,
+  "photo_rules": "Paid admission, and the series exhibition may be ticketed separately. Photography is generally permitted; no flash where the works on paper are shown.",
+  "nearest_hotel_ids": [],
+  "images": [],
+  "notes": ""
+}

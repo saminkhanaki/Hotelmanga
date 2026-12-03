@@ -1,0 +1,44 @@
+{
+  "id": "nanki-shirahama",
+  "type": "location",
+  "country": "JP",
+  "status": "verified",
+  "verified_by": "Samin",
+  "verified_on": "2026-12-03",
+  "updated": "2026-12-03",
+  "sources": [
+    {
+      "url": "https://ja.wikipedia.org/wiki/%E7%99%BD%E6%B5%9C%E6%B8%A9%E6%B3%89",
+      "supports": "Japanese Wikipedia article on the place: name, location and background",
+      "accessed": "2026-12-03"
+    },
+    {
+      "url": "https://www.openstreetmap.org/way/545628442",
+      "supports": "OpenStreetMap object used for the coordinates and the address - © OpenStreetMap contributors",
+      "accessed": "2026-12-02"
+    }
+  ],
+  "interests": [
+    "onsen",
+    "nature"
+  ],
+  "anime_ids": [],
+  "name_en": "Nanki-Shirahama Onsen",
+  "name_jp": "白浜",
+  "place_type": "onsen",
+  "prefecture": "Wakayama",
+  "city": "Shirahama",
+  "lat": 33.6757781,
+  "lng": 135.3871671,
+  "address": "",
+  "scene_note": "A hot-spring resort with a long white sand beach, pine-covered hills and a sand-drawn 'yakuriga' pattern every summer.",
+  "match_confidence": "well-documented",
+  "how_to_get_there": "JR Kii-Tanabe or JR Shirahama Station, then a bus",
+  "best_time": "Summer evening, when the sand drawings are lit up",
+  "visit_minutes": 120,
+  "free_entry": true,
+  "photo_rules": "Beaches and streets are open; the sand drawings are a public artwork - do not walk on them at night.",
+  "nearest_hotel_ids": [],
+  "images": [],
+  "notes": "Traditional culture / otaku-area location (no anime link). OSM name: Shirahama Station."
+}

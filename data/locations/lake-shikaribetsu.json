@@ -1,0 +1,55 @@
+{
+  "id": "lake-shikaribetsu",
+  "type": "location",
+  "country": "JP",
+  "status": "verified",
+  "verified_by": "Samin",
+  "verified_on": "2026-12-03",
+  "updated": "2026-12-03",
+  "sources": [
+    {
+      "url": "https://www.kamishihoro.jp/",
+      "supports": "Official Kamishihoro town tourism site for the lake area",
+      "accessed": "2026-12-02"
+    },
+    {
+      "url": "https://www.visit-hokkaido.jp/en/feature/photogenic-shikaribetsuko",
+      "supports": "Source given by Samin in the 2-m4 review: names the place as a pilgrimage spot for the anime",
+      "accessed": "2026-12-03"
+    },
+    {
+      "url": "https://www.asahi.com/ajw/articles/15412466",
+      "supports": "Source given by Samin in the 2-m4 review: names the place as a pilgrimage spot for the anime",
+      "accessed": "2026-12-03"
+    },
+    {
+      "url": "https://www.openstreetmap.org/relation/1341596",
+      "supports": "OpenStreetMap object used for the coordinates - © OpenStreetMap contributors",
+      "accessed": "2026-12-02"
+    }
+  ],
+  "interests": [
+    "anime-pilgrimage"
+  ],
+  "anime_ids": [
+    "spirited-away"
+  ],
+  "name_en": "Lake Shikaribetsu",
+  "name_jp": "然別湖",
+  "place_type": "nature",
+  "prefecture": "Hokkaido",
+  "city": "Kamishihoro",
+  "lat": 43.2815389,
+  "lng": 143.1167518,
+  "address": "北海道上士幌町",
+  "scene_note": "A cold northern lake where the rails of an old rail line run into the water - the image behind the drowned train in the film.",
+  "match_confidence": "official",
+  "how_to_get_there": "JR Shihoro Line to Shihoro Station, then about 25 min by car",
+  "best_time": "Autumn for the colours; the area has snow caves in winter",
+  "visit_minutes": 120,
+  "free_entry": true,
+  "photo_rules": "The old rail line in the water is on private land - ask before walking on it.",
+  "nearest_hotel_ids": [],
+  "images": [],
+  "notes": ""
+}

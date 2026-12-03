@@ -1,0 +1,44 @@
+{
+  "id": "nakano-broadway",
+  "type": "location",
+  "country": "JP",
+  "status": "verified",
+  "verified_by": "Samin",
+  "verified_on": "2026-12-03",
+  "updated": "2026-12-03",
+  "sources": [
+    {
+      "url": "https://cit-skytree.jp",
+      "supports": "Official page of the place itself",
+      "accessed": "2026-12-02"
+    },
+    {
+      "url": "https://www.openstreetmap.org/way/743181007",
+      "supports": "OpenStreetMap object \"Nakano Broadway\" used for the coordinates - © OpenStreetMap contributors",
+      "accessed": "2026-12-03"
+    }
+  ],
+  "interests": [
+    "otaku-shopping",
+    "manga-culture"
+  ],
+  "anime_ids": [],
+  "name_en": "Nakano Broadway",
+  "name_jp": "中野ブロードウェイ",
+  "place_type": "street",
+  "prefecture": "Tokyo",
+  "city": "Nakano",
+  "lat": 35.7092407,
+  "lng": 139.6656853,
+  "address": "",
+  "scene_note": "A covered shopping block packed with second-hand manga, anime figures and vintage goods; a favourite for treasure hunting.",
+  "match_confidence": "well-documented",
+  "how_to_get_there": "JR Nakano Station, North Exit, right outside",
+  "best_time": "Weekday afternoon; the best shops open around noon",
+  "visit_minutes": 120,
+  "free_entry": true,
+  "photo_rules": "Photographing the signboards from the street is fine; ask inside the shops before taking pictures.",
+  "nearest_hotel_ids": [],
+  "images": [],
+  "notes": "Traditional culture / otaku-area location (no anime link)."
+}

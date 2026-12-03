@@ -1,0 +1,60 @@
+{
+  "id": "takayama-miyagawa-morning-market",
+  "type": "location",
+  "country": "JP",
+  "status": "verified",
+  "verified_by": "Samin",
+  "verified_on": "2026-12-03",
+  "updated": "2026-12-03",
+  "sources": [
+    {
+      "url": "https://www.hidatakayama.or.jp/spot/detail_1127.html",
+      "supports": "Official Takayama City Tourism Association guide to the morning market street",
+      "accessed": "2026-12-02"
+    },
+    {
+      "url": "https://animetourism88.com/en/places/hyouka/",
+      "supports": "Anime Spot 88 entry no. 95 (Anime Tourism Association with Takayama City): the festival floats pass through the historic district",
+      "accessed": "2026-12-02"
+    },
+    {
+      "url": "https://www.animepilgrimage.com/maps/anime/EOXrs8aYwsclgT0TcA91/hyouka",
+      "supports": "Anime Pilgrimage spot list, cross-checked: lists Miyagawa Morning Market for the opening sequence",
+      "accessed": "2026-12-02"
+    },
+    {
+      "url": "https://www.hidatakayama.or.jp/modelCourse/detail_35.html",
+      "supports": "The city's official pilgrimage course listing the market as a stop",
+      "accessed": "2026-12-02"
+    },
+    {
+      "url": "https://www.openstreetmap.org/node/2291055940",
+      "supports": "OpenStreetMap object used for the coordinates - © OpenStreetMap contributors",
+      "accessed": "2026-12-02"
+    }
+  ],
+  "interests": [
+    "anime-pilgrimage"
+  ],
+  "anime_ids": [
+    "hyouka"
+  ],
+  "name_en": "Miyagawa Morning Market",
+  "name_jp": "宮川朝市",
+  "place_type": "street",
+  "prefecture": "Gifu",
+  "city": "Takayama",
+  "lat": 36.1446938,
+  "lng": 137.2578518,
+  "address": "岐阜県高山市本町1-1",
+  "scene_note": "The market street of the old town where the festival floats pass, and the street shown in the opening of the series with the stalls and the wooden houses.",
+  "match_confidence": "official",
+  "how_to_get_there": "JR Takayama Station, 10 min on foot",
+  "best_time": "Sunday and Wednesday mornings, when the market runs from 8:00 to noon",
+  "visit_minutes": 45,
+  "free_entry": true,
+  "photo_rules": "Private houses and small museums - do not photograph inside without paying or asking.",
+  "nearest_hotel_ids": [],
+  "images": [],
+  "notes": "scene reference: OP - the market street (Anime Pilgrimage spot list, Anime Spot 88 no. 95)"
+}

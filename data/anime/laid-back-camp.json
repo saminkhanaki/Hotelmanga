@@ -1,0 +1,47 @@
+{
+  "id": "laid-back-camp",
+  "type": "anime",
+  "country": "JP",
+  "status": "verified",
+  "verified_by": "Samin",
+  "verified_on": "2026-12-03",
+  "updated": "2026-12-03",
+  "sources": [
+    {
+      "url": "https://yurucamp.jp/",
+      "supports": "Official anime site (title, year, studio)",
+      "accessed": "2026-12-02"
+    },
+    {
+      "url": "https://anilist.co/anime/98444",
+      "supports": "AniList record used for the popularity number (169,415 members), the score and the studio",
+      "accessed": "2026-12-02"
+    },
+    {
+      "url": "https://www.yamanashi-kankou.jp/special/sp_yurucamp_map/",
+      "supports": "Yamanashi Prefecture official model-location map for the series",
+      "accessed": "2026-12-02"
+    }
+  ],
+  "title_en": "Laid-Back Camp",
+  "title_jp": "ゆるキャン△",
+  "year": 2018,
+  "studio": "C-Station",
+  "kind": "tv",
+  "popularity_tier": 2,
+  "pilgrimage_value": 3,
+  "regions": [
+    "Chubu",
+    "Tokai"
+  ],
+  "traditional_culture_tie": false,
+  "location_ids": [
+    "eishodo-minobu-manju",
+    "isawa-foot-bath",
+    "shimo-bu-school",
+    "shiokawa-dam-lookout",
+    "shoji-lake-campground"
+  ],
+  "article_ids": [],
+  "notes": "Popularity 169,415 members on MyAnimeList (AniList mirror, checked 2026-12-02). Scored in 03-Phase2-Build/anime-scoring.md."
+}

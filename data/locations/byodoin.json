@@ -1,0 +1,55 @@
+{
+  "id": "byodoin",
+  "type": "location",
+  "country": "JP",
+  "status": "verified",
+  "verified_by": "Samin",
+  "verified_on": "2026-12-03",
+  "updated": "2026-12-03",
+  "sources": [
+    {
+      "url": "https://www.byodoin.or.jp/",
+      "supports": "Official site of the temple with the opening hours and the admission",
+      "accessed": "2026-12-02"
+    },
+    {
+      "url": "https://www.anitabi.jp/works/17",
+      "supports": "AniTabi anime pilgrimage map: lists the temple that appears again and again in the background of the series",
+      "accessed": "2026-12-02"
+    },
+    {
+      "url": "https://www.city.uji.kyoto.jp/site/murasaki/73332.html",
+      "supports": "Official Uji City collaboration page with Kyoto Animation - the temple street is part of the project",
+      "accessed": "2026-12-02"
+    },
+    {
+      "url": "https://www.openstreetmap.org/way/332883349",
+      "supports": "OpenStreetMap object used for the coordinates - © OpenStreetMap contributors",
+      "accessed": "2026-12-02"
+    }
+  ],
+  "interests": [
+    "anime-pilgrimage"
+  ],
+  "anime_ids": [
+    "sound-euphonium"
+  ],
+  "name_en": "Byodo-in",
+  "name_jp": "平等院",
+  "place_type": "temple",
+  "prefecture": "Kyoto",
+  "city": "Uji",
+  "lat": 34.8895001,
+  "lng": 135.8074525,
+  "address": "京都府宇治市宇治蓮華116",
+  "scene_note": "The temple with the phoenix hall that stands in the background of many scenes and is the destination of the last part of the story.",
+  "match_confidence": "official",
+  "how_to_get_there": "JR Uji Station, 10 min on foot",
+  "best_time": "Late afternoon, when the light falls on the phoenix hall",
+  "visit_minutes": 60,
+  "free_entry": false,
+  "photo_rules": "Ticketed temple - do not photograph inside the hall where it is forbidden, and keep the paths clear.",
+  "nearest_hotel_ids": [],
+  "images": [],
+  "notes": "scene reference: the background of the series and the final episode (AniTabi anime pilgrimage map)"
+}

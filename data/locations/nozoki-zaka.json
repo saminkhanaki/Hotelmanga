@@ -1,0 +1,60 @@
+{
+  "id": "nozoki-zaka",
+  "type": "location",
+  "country": "JP",
+  "status": "verified",
+  "verified_by": "Samin",
+  "verified_on": "2026-12-03",
+  "updated": "2026-12-03",
+  "sources": [
+    {
+      "url": "https://anitabi.jp/works/7",
+      "supports": "AniTabi listing the slope as the scene where the two characters run up the hill",
+      "accessed": "2026-12-02"
+    },
+    {
+      "url": "https://anitabi.jp/news/121",
+      "supports": "AniTabi route guide repeating the slope in the same walking circuit",
+      "accessed": "2026-12-02"
+    },
+    {
+      "url": "https://www.travel.co.jp/guide/article/45843/",
+      "supports": "Source given by Samin in the 2-m4 review: names the place as a pilgrimage spot for the anime",
+      "accessed": "2026-12-03"
+    },
+    {
+      "url": "https://www.tour.ne.jp/matome/articles/j1213/",
+      "supports": "Source given by Samin in the 2-m4 review: names the place as a pilgrimage spot for the anime",
+      "accessed": "2026-12-03"
+    },
+    {
+      "url": "https://www.openstreetmap.org/node/12644659598",
+      "supports": "OpenStreetMap object used for the coordinates - © OpenStreetMap contributors",
+      "accessed": "2026-12-02"
+    }
+  ],
+  "interests": [
+    "anime-pilgrimage"
+  ],
+  "anime_ids": [
+    "weathering-with-you"
+  ],
+  "name_en": "Nozoki-zaka (Fujimi-zaka)",
+  "name_jp": "のぞき坂（富士見坂）",
+  "place_type": "street",
+  "prefecture": "Tokyo",
+  "city": "Toshima",
+  "lat": 35.7173734,
+  "lng": 139.7170696,
+  "address": "東京都豊島区高田1丁目",
+  "scene_note": "One of the steepest streets in Tokyo, the slope the two of them run up in the drizzle. Climbing it in wet weather reproduces the breathless pace of that scene.",
+  "match_confidence": "official",
+  "how_to_get_there": "About 10 min on foot from JR Otsuka Station, also close to JR Sugamo Station",
+  "best_time": "Late evening when the lamps are on; very slippery in rain",
+  "visit_minutes": 20,
+  "free_entry": true,
+  "photo_rules": "Stand on the pavement, keep out of the way of cars and do not block the road for residents.",
+  "nearest_hotel_ids": [],
+  "images": [],
+  "notes": ""
+}

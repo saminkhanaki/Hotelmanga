@@ -1,0 +1,44 @@
+{
+  "id": "kinkakuji",
+  "type": "location",
+  "country": "JP",
+  "status": "verified",
+  "verified_by": "Samin",
+  "verified_on": "2026-12-03",
+  "updated": "2026-12-03",
+  "sources": [
+    {
+      "url": "https://www.openstreetmap.org/way/98115917",
+      "supports": "OpenStreetMap object used for the coordinates and the address - © OpenStreetMap contributors",
+      "accessed": "2026-12-02"
+    },
+    {
+      "url": "https://www.shokoku-ji.jp/kinkakuji/",
+      "supports": "Official page of the place itself",
+      "accessed": "2026-12-02"
+    }
+  ],
+  "interests": [
+    "traditional-culture",
+    "nature"
+  ],
+  "anime_ids": [],
+  "name_en": "Kinkaku-ji (Golden Pavilion)",
+  "name_jp": "金閣寺",
+  "place_type": "temple",
+  "prefecture": "Kyoto",
+  "city": "Kyoto",
+  "lat": 35.0395853,
+  "lng": 135.7295062,
+  "address": "京都市 北区",
+  "scene_note": "A three-storey pavilion covered in gold leaf on the edge of a pond with a pine tree in front of it.",
+  "match_confidence": "well-documented",
+  "how_to_get_there": "From Kyoto Station, bus 205 to Kinkakuji, or Randen tram to Kitano-Hakubaicho",
+  "best_time": "Morning; the gold catches the light at the start of the day",
+  "visit_minutes": 45,
+  "free_entry": false,
+  "photo_rules": "Paid entry. Keep to the marked path around the pond.",
+  "nearest_hotel_ids": [],
+  "images": [],
+  "notes": "Traditional culture / otaku-area location (no anime link). OSM name: 金閣寺."
+}

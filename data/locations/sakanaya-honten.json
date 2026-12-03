@@ -1,0 +1,50 @@
+{
+  "id": "sakanaya-honten",
+  "type": "location",
+  "country": "JP",
+  "status": "verified",
+  "verified_by": "Samin",
+  "verified_on": "2026-12-03",
+  "updated": "2026-12-03",
+  "sources": [
+    {
+      "url": "https://www.anitabi.jp/works/26",
+      "supports": "AniTabi anime pilgrimage map: lists the old inn of the series that also runs a stay plan for fans",
+      "accessed": "2026-12-02"
+    },
+    {
+      "url": "https://www.sakanaya-honten.com/sightseeing/",
+      "supports": "Official site of the inn with its sightseeing guide for the area",
+      "accessed": "2026-12-02"
+    },
+    {
+      "url": "https://www.openstreetmap.org/W/293377685",
+      "supports": "OpenStreetMap object used for the coordinates - © OpenStreetMap contributors",
+      "accessed": "2026-12-02"
+    }
+  ],
+  "interests": [
+    "anime-pilgrimage"
+  ],
+  "anime_ids": [
+    "girls-und-panzer"
+  ],
+  "name_en": "Sakanaya Honten (ryokan)",
+  "name_jp": "肴屋本店",
+  "place_type": "other",
+  "prefecture": "Ibaraki",
+  "city": "Oarai",
+  "lat": 36.3149555,
+  "lng": 140.574194,
+  "address": "茨城県東茨城郡大洗町磯浜町987",
+  "scene_note": "The inn that appears in the series as the place the girls stay, and one of the base camps of the pilgrimage because it runs a stay plan for fans.",
+  "match_confidence": "official",
+  "how_to_get_there": "From Oarai Station, 15 min on foot",
+  "best_time": "Weekday, with a booking if you want to stay the night",
+  "visit_minutes": 45,
+  "free_entry": false,
+  "photo_rules": "A working inn - ask the staff before photographing inside.",
+  "nearest_hotel_ids": [],
+  "images": [],
+  "notes": "scene reference: the inn of the series (AniTabi anime pilgrimage map)"
+}

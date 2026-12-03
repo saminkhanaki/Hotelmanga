@@ -1,0 +1,43 @@
+{
+  "id": "ryoan-ji",
+  "type": "location",
+  "country": "JP",
+  "status": "verified",
+  "verified_by": "Samin",
+  "verified_on": "2026-12-03",
+  "updated": "2026-12-03",
+  "sources": [
+    {
+      "url": "https://ja.wikipedia.org/wiki/%E9%BE%8D%E5%AE%89%E5%AF%BA",
+      "supports": "Japanese Wikipedia article on the place: name, location and background",
+      "accessed": "2026-12-03"
+    },
+    {
+      "url": "https://www.openstreetmap.org/way/98103477",
+      "supports": "OpenStreetMap object used for the coordinates and the address - © OpenStreetMap contributors",
+      "accessed": "2026-12-02"
+    }
+  ],
+  "interests": [
+    "traditional-culture"
+  ],
+  "anime_ids": [],
+  "name_en": "Ryoan-ji Rock Garden",
+  "name_jp": "龍安寺",
+  "place_type": "temple",
+  "prefecture": "Kyoto",
+  "city": "Kyoto",
+  "lat": 35.0334933,
+  "lng": 135.7180571,
+  "address": "",
+  "scene_note": "A flat garden of fifteen stones on white gravel, one of the most famous dry gardens in Japan.",
+  "match_confidence": "well-documented",
+  "how_to_get_there": "JR Sanjo Station, 10 min walk",
+  "best_time": "Early morning",
+  "visit_minutes": 40,
+  "free_entry": false,
+  "photo_rules": "Paid entry; the garden is viewed from a covered balcony, so stay behind the rail.",
+  "nearest_hotel_ids": [],
+  "images": [],
+  "notes": "Traditional culture / otaku-area location (no anime link). OSM name: 龍安寺."
+}

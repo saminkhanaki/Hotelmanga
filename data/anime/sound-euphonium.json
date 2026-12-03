@@ -1,0 +1,54 @@
+{
+  "id": "sound-euphonium",
+  "type": "anime",
+  "country": "JP",
+  "status": "verified",
+  "verified_by": "Samin",
+  "verified_on": "2026-12-03",
+  "updated": "2026-12-03",
+  "sources": [
+    {
+      "url": "https://www.kyotoanimation.co.jp/works/eupho/",
+      "supports": "Official studio works page (title, year, studio)",
+      "accessed": "2026-12-03"
+    },
+    {
+      "url": "https://anilist.co/anime/20912",
+      "supports": "AniList record used for the popularity number (155,048 members), the score and the studio",
+      "accessed": "2026-12-02"
+    },
+    {
+      "url": "https://www.city.uji.kyoto.jp/site/murasaki/70217.html",
+      "supports": "Uji City official page on its joint project with Kyoto Animation",
+      "accessed": "2026-12-02"
+    }
+  ],
+  "title_en": "Sound! Euphonium",
+  "title_jp": "響け！ユーフォニアム",
+  "year": 2015,
+  "studio": "Kyoto Animation",
+  "kind": "tv",
+  "popularity_tier": 2,
+  "pilgrimage_value": 3,
+  "regions": [
+    "Kansai",
+    "Chubu"
+  ],
+  "traditional_culture_tie": true,
+  "location_ids": [
+    "byodoin",
+    "daikichiyama-observation-deck",
+    "jr-uji-station",
+    "keihan-uji-station",
+    "kyoto-animation-hq",
+    "sound-euphonium-ikawa-waterworks",
+    "sound-euphonium-kehada-shrine",
+    "sound-euphonium-keta-shrine",
+    "sound-euphonium-uji-culture-center",
+    "sound-euphonium-uji-riverbed",
+    "uji-bridge",
+    "uji-shrine"
+  ],
+  "article_ids": [],
+  "notes": "Popularity 155,048 members on MyAnimeList (AniList mirror, checked 2026-12-02). Scored in 03-Phase2-Build/anime-scoring.md."
+}

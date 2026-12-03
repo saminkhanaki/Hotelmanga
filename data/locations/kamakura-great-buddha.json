@@ -1,0 +1,44 @@
+{
+  "id": "kamakura-great-buddha",
+  "type": "location",
+  "country": "JP",
+  "status": "verified",
+  "verified_by": "Samin",
+  "verified_on": "2026-12-03",
+  "updated": "2026-12-03",
+  "sources": [
+    {
+      "url": "https://www.openstreetmap.org/way/606025831",
+      "supports": "OpenStreetMap object used for the coordinates and the address - © OpenStreetMap contributors",
+      "accessed": "2026-12-02"
+    },
+    {
+      "url": "https://www.kotoku-in.jp/",
+      "supports": "Official page of the place itself",
+      "accessed": "2026-12-02"
+    }
+  ],
+  "interests": [
+    "other",
+    "traditional-culture"
+  ],
+  "anime_ids": [],
+  "name_en": "Great Buddha of Kamakura (Kotoku-in)",
+  "name_jp": "高徳院",
+  "place_type": "other",
+  "prefecture": "Kanagawa",
+  "city": "Kamakura",
+  "lat": 35.3165116,
+  "lng": 139.5358246,
+  "address": "鎌倉市 28",
+  "scene_note": "A 13-metre bronze Buddha from 1252 that has stood against the sea for eight centuries.",
+  "match_confidence": "well-documented",
+  "how_to_get_there": "JR Kamakura Station, 25 min walk; or bus 1 from the east exit",
+  "best_time": "Early morning; the sea view behind the Buddha is best in winter",
+  "visit_minutes": 60,
+  "free_entry": false,
+  "photo_rules": "Paid entry to the hall. The path up to the Buddha was rebuilt in 2024 - follow the new route.",
+  "nearest_hotel_ids": [],
+  "images": [],
+  "notes": "Traditional culture / otaku-area location (no anime link). OSM name: 高徳院."
+}

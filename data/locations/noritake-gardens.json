@@ -1,0 +1,43 @@
+{
+  "id": "noritake-gardens",
+  "type": "location",
+  "country": "JP",
+  "status": "verified",
+  "verified_by": "Samin",
+  "verified_on": "2026-12-03",
+  "updated": "2026-12-03",
+  "sources": [
+    {
+      "url": "https://ja.wikipedia.org/wiki/%E3%83%8E%E3%83%AA%E3%82%BF%E3%82%B1%E3%81%AE%E6%A3%AE",
+      "supports": "Japanese Wikipedia article on the place: name, location and background",
+      "accessed": "2026-12-03"
+    },
+    {
+      "url": "https://www.openstreetmap.org/way/184291575",
+      "supports": "OpenStreetMap object used for the coordinates and the address - © OpenStreetMap contributors",
+      "accessed": "2026-12-02"
+    }
+  ],
+  "interests": [
+    "nature"
+  ],
+  "anime_ids": [],
+  "name_en": "Noritake Garden",
+  "name_jp": "ノリタケの森",
+  "place_type": "nature",
+  "prefecture": "Aichi",
+  "city": "Nagoya",
+  "lat": 35.1782053,
+  "lng": 136.8798448,
+  "address": "名古屋市 西区 36",
+  "scene_note": "A green park built on the grounds of the old Noritake china factory, with the original kilns and museum in the middle.",
+  "match_confidence": "well-documented",
+  "how_to_get_there": "Sako Station (Meitetsu) or Nagoya Station, 15 min walk",
+  "best_time": "Late afternoon, when the lights come on in the kilns",
+  "visit_minutes": 90,
+  "free_entry": true,
+  "photo_rules": "The park is free; the Noritake Museum is ticketed.",
+  "nearest_hotel_ids": [],
+  "images": [],
+  "notes": "Traditional culture / otaku-area location (no anime link). OSM name: ノリタケの森 ウェルカムセンター."
+}

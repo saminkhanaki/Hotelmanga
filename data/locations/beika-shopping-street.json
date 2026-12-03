@@ -1,0 +1,55 @@
+{
+  "id": "beika-shopping-street",
+  "type": "location",
+  "country": "JP",
+  "status": "verified",
+  "verified_by": "Samin",
+  "verified_on": "2026-12-03",
+  "updated": "2026-12-03",
+  "sources": [
+    {
+      "url": "https://www.hokuei-kankou.jp/",
+      "supports": "Official Hokuei Town Tourism Association site - the shopping street built with the Conan motif and opened in 2017",
+      "accessed": "2026-12-02"
+    },
+    {
+      "url": "https://animetourism88.com/en/places/gosho-aoyama-manga-factory/",
+      "supports": "Anime Spot 88 entry no. 169: the only shopping street with the Conan motif",
+      "accessed": "2026-12-02"
+    },
+    {
+      "url": "https://www.anitabi.jp/works/29",
+      "supports": "AniTabi anime pilgrimage map: lists the shops that copy the Beika street of the series",
+      "accessed": "2026-12-02"
+    },
+    {
+      "url": "https://www.openstreetmap.org/way/648882702",
+      "supports": "OpenStreetMap object used for the coordinates - © OpenStreetMap contributors",
+      "accessed": "2026-12-02"
+    }
+  ],
+  "interests": [
+    "anime-pilgrimage"
+  ],
+  "anime_ids": [
+    "detective-conan"
+  ],
+  "name_en": "Beika Shopping Street (home of Conan)",
+  "name_jp": "コナンの家 米花商店街",
+  "place_type": "shop",
+  "prefecture": "Tottori",
+  "city": "Hokuei",
+  "lat": 35.4927032,
+  "lng": 133.7592322,
+  "address": "鳥取県東伯郡北栄町由良宿1293",
+  "scene_note": "The shopping street built as a copy of the Beika street of the series, with a coffee shop, a department store and the model of the detective's usual cafe.",
+  "match_confidence": "official",
+  "how_to_get_there": "About 5 min on foot from Conan Station, along Conan Avenue",
+  "best_time": "Weekday, when the shops are open",
+  "visit_minutes": 30,
+  "free_entry": true,
+  "photo_rules": "Real shops - ask the owner before photographing inside and do not block the narrow street.",
+  "nearest_hotel_ids": [],
+  "images": [],
+  "notes": "scene reference: the Beika street of the series (AniTabi anime pilgrimage map)"
+}

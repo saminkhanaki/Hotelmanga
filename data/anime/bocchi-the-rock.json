@@ -1,0 +1,46 @@
+{
+  "id": "bocchi-the-rock",
+  "type": "anime",
+  "country": "JP",
+  "status": "verified",
+  "verified_by": "Samin",
+  "verified_on": "2026-12-03",
+  "updated": "2026-12-03",
+  "sources": [
+    {
+      "url": "https://bocchi.rocks/",
+      "supports": "Official anime site (title, year, studio)",
+      "accessed": "2026-12-02"
+    },
+    {
+      "url": "https://anilist.co/anime/130003",
+      "supports": "AniList record used for the popularity number (276,267 members), the score and the studio",
+      "accessed": "2026-12-02"
+    },
+    {
+      "url": "https://animetourism88.com/en/places/bocchi-the-rock_draft/",
+      "supports": "Anime Tourism Association list entry no. 50 for BOCCHI THE ROCK! in Setagaya",
+      "accessed": "2026-12-02"
+    }
+  ],
+  "title_en": "Bocchi the Rock!",
+  "title_jp": "ぼっち・ざ・ろっく！",
+  "year": 2022,
+  "studio": "CloverWorks",
+  "kind": "tv",
+  "popularity_tier": 2,
+  "pilgrimage_value": 3,
+  "regions": [
+    "Kanto"
+  ],
+  "traditional_culture_tie": false,
+  "location_ids": [
+    "donguri-hiroba-park",
+    "shimokitazawa-curry-festival",
+    "shimokitazawa-shelter",
+    "shimokitazawa-station",
+    "village-vanguard-shimokitazawa"
+  ],
+  "article_ids": [],
+  "notes": "Popularity 276,267 members on MyAnimeList (AniList mirror, checked 2026-12-02). Scored in 03-Phase2-Build/anime-scoring.md."
+}

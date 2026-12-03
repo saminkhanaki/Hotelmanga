@@ -8,11 +8,21 @@
       "url": "https://hotelmanga.com/stay/henn-na-hotel.html",
       "supports": "Our own stay page: name, address, price, categories, amenities, nearby places.",
       "accessed": "2026-12-02"
+    },
+    {
+      "url": "https://msearch.gsi.go.jp/address-search/AddressSearch?q=%E6%9D%B1%E4%BA%AC%E9%83%BD%E6%B8%AF%E5%8C%BA%E8%B5%A4%E5%9D%822-6-14",
+      "supports": "Coordinates: GSI address search (出典：国土地理院), matched \"東京都港区赤坂二丁目６番\" (block (ban)).",
+      "accessed": "2026-12-03"
+    },
+    {
+      "url": "https://www.openstreetmap.org/?mlat=35.672611&mlon=139.738983#map=18/35.672611/139.738983",
+      "supports": "OpenStreetMap map at the stored coordinates (hotel not mapped by name in OSM).",
+      "accessed": "2026-12-03"
     }
   ],
   "verified_by": null,
   "verified_on": null,
-  "updated": "2026-12-02",
+  "updated": "2026-12-03",
   "name_en": "Henn na Hotel Akasaka",
   "name_jp": "",
   "categories": [
@@ -22,8 +32,8 @@
   "prefecture": "Tokyo",
   "city": "Tokyo",
   "neighbourhood": "Akasaka",
-  "lat": null,
-  "lng": null,
+  "lat": 35.672611,
+  "lng": 139.738983,
   "address": "2-6-14 Akasaka, Minato-ku, Tokyo 107-0052",
   "price_band": "mid",
   "price_note": "¥10,000–¥13,000 per night (~$65–$85 USD)",
@@ -45,5 +55,5 @@
       "source_and_licence": "Existing image of our own site; licence to be confirmed in Part 5."
     }
   ],
-  "notes": "Access (from page): Tameike-Sanno Station — 4-minute walk (Exit 11) Listing tagline from stay.html: Sci-Fi · World's First Robot-Staffed Hotel Page tags: Sci-Fi · Robot Hotel lat/lng not on the page - 2-m4 fills them. anime_ids and location_ids are filled in 2-m3 and 2-m6."
+  "notes": "Access (from page): Tameike-Sanno Station — 4-minute walk (Exit 11) Listing tagline from stay.html: Sci-Fi · World's First Robot-Staffed Hotel Page tags: Sci-Fi · Robot Hotel anime_ids and location_ids are filled in 2-m3 and 2-m6. [coords] Coordinates from the GSI address search (block (ban)); 52 m from the Google Maps position."
 }

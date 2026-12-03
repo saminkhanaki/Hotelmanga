@@ -1,0 +1,44 @@
+{
+  "id": "kurokawa-onsen",
+  "type": "location",
+  "country": "JP",
+  "status": "verified",
+  "verified_by": "Samin",
+  "verified_on": "2026-12-03",
+  "updated": "2026-12-03",
+  "sources": [
+    {
+      "url": "https://www.openstreetmap.org/node/2753566590",
+      "supports": "OpenStreetMap object used for the coordinates and the address - © OpenStreetMap contributors",
+      "accessed": "2026-12-02"
+    },
+    {
+      "url": "https://www.kurokawaonsen.or.jp/",
+      "supports": "Official page of the place itself",
+      "accessed": "2026-12-02"
+    }
+  ],
+  "interests": [
+    "onsen",
+    "nature"
+  ],
+  "anime_ids": [],
+  "name_en": "Kurokawa Onsen",
+  "name_jp": "黒川温泉",
+  "place_type": "onsen",
+  "prefecture": "Kumamoto",
+  "city": "Minamioguni",
+  "lat": 33.0777131,
+  "lng": 131.1419381,
+  "address": "",
+  "scene_note": "A mountain hot-spring village in a narrow valley, with wooden bridges over the stream and an open-air bath in the riverbed.",
+  "match_confidence": "well-documented",
+  "how_to_get_there": "JR Aso Station, then a bus to the hotel area, 1 h",
+  "best_time": "Autumn, when the leaves colour; the open-air bath closes in the evening",
+  "visit_minutes": 180,
+  "free_entry": true,
+  "photo_rules": "The outdoor bath is naked and private - do not photograph it. Ryokan guests only for the onsen itself.",
+  "nearest_hotel_ids": [],
+  "images": [],
+  "notes": "Traditional culture / otaku-area location (no anime link). OSM name: 黒川温泉."
+}

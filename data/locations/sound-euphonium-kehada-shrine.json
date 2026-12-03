@@ -1,0 +1,50 @@
+{
+  "id": "sound-euphonium-kehada-shrine",
+  "type": "location",
+  "country": "JP",
+  "status": "verified",
+  "verified_by": "Samin",
+  "verified_on": "2026-12-03",
+  "updated": "2026-12-03",
+  "sources": [
+    {
+      "url": "https://www.city.uji.kyoto.jp/site/murasaki/73332.html",
+      "supports": "Uji City's official series page naming the shrine",
+      "accessed": "2026-12-02"
+    },
+    {
+      "url": "https://www.keihan.co.jp/euphonium",
+      "supports": "Keihan Group's official series page",
+      "accessed": "2026-12-02"
+    },
+    {
+      "url": "https://www.openstreetmap.org/way/661727174",
+      "supports": "OpenStreetMap object used for the coordinates - © OpenStreetMap contributors",
+      "accessed": "2026-12-02"
+    }
+  ],
+  "interests": [
+    "anime-pilgrimage"
+  ],
+  "anime_ids": [
+    "sound-euphonium"
+  ],
+  "name_en": "Kehada Shrine",
+  "name_jp": "許波多神社",
+  "place_type": "shrine",
+  "prefecture": "Kyoto",
+  "city": "Uji",
+  "lat": 34.9168138,
+  "lng": 135.7939385,
+  "address": "京都府宇治市木幡",
+  "scene_note": "The small hillside shrine above the river and its long approach is the quiet, older Uji the series uses for its more reflective passages.",
+  "match_confidence": "official",
+  "how_to_get_there": "From Keihan Uji Station walk north-east uphill for about fifteen minutes, following the river and then the hillside road",
+  "best_time": "Late afternoon, when the shrine's hill is in shade and the valley below is still lit",
+  "visit_minutes": 40,
+  "free_entry": true,
+  "photo_rules": "Free to enter. The sanctuary is not to be photographed, and the approach is a residential lane - keep quiet.",
+  "nearest_hotel_ids": [],
+  "images": [],
+  "notes": ""
+}

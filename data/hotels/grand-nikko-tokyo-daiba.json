@@ -8,11 +8,16 @@
       "url": "https://hotelmanga.com/stay/grand-nikko-tokyo-daiba.html",
       "supports": "Our own stay page: name, address, price, categories, amenities, nearby places.",
       "accessed": "2026-12-02"
+    },
+    {
+      "url": "https://www.openstreetmap.org/relation/5807214",
+      "supports": "Coordinates: OpenStreetMap object \"GRAND NIKKO TOKYO DAIBA\" (© OpenStreetMap contributors, ODbL).",
+      "accessed": "2026-12-02"
     }
   ],
   "verified_by": null,
   "verified_on": null,
-  "updated": "2026-12-02",
+  "updated": "2026-12-03",
   "name_en": "Grand Nikko Tokyo Daiba",
   "name_jp": "",
   "categories": [
@@ -22,8 +27,8 @@
   "prefecture": "Tokyo",
   "city": "Minato",
   "neighbourhood": "Daiba",
-  "lat": null,
-  "lng": null,
+  "lat": 35.625093,
+  "lng": 139.771854,
   "address": "2-6-1 Daiba, Minato-ku, Tokyo 135-8701",
   "price_band": "premium",
   "price_note": "¥25,000–¥80,000+ per room per night (varies by floor and season)",
@@ -48,5 +53,5 @@
       "source_and_licence": "Existing image of our own site; licence to be confirmed in Part 5."
     }
   ],
-  "notes": "Access (from page): Daiba Station (Yurikamome monorail) — 3 min walk · Shimbashi ~25 min Listing tagline from stay.html: Death Note · Sakura TV · Gundam · Tokyo Bay Page tags: Death Note · Gundam lat/lng not on the page - 2-m4 fills them. anime_ids and location_ids are filled in 2-m3 and 2-m6."
+  "notes": "Access (from page): Daiba Station (Yurikamome monorail) — 3 min walk · Shimbashi ~25 min Listing tagline from stay.html: Death Note · Sakura TV · Gundam · Tokyo Bay Page tags: Death Note · Gundam anime_ids and location_ids are filled in 2-m3 and 2-m6. [coords] Coordinates from OpenStreetMap; Google Maps agrees within 26 m (2-m4 check)."
 }

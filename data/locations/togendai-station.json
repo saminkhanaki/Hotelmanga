@@ -1,0 +1,50 @@
+{
+  "id": "togendai-station",
+  "type": "location",
+  "country": "JP",
+  "status": "verified",
+  "verified_by": "Samin",
+  "verified_on": "2026-12-03",
+  "updated": "2026-12-03",
+  "sources": [
+    {
+      "url": "https://anitabi.jp/works/14",
+      "supports": "AniTabi listing the station as the headquarters station of the series",
+      "accessed": "2026-12-02"
+    },
+    {
+      "url": "https://odakyu.jp/news/o5oaa1000001nge6-att/o5oaa1000001nged.pdf",
+      "supports": "Odakyu Group official release on the Evangelion x Hakone campaign that wrapped the station",
+      "accessed": "2026-12-02"
+    },
+    {
+      "url": "https://www.openstreetmap.org/node/2465117648",
+      "supports": "OpenStreetMap object used for the coordinates - © OpenStreetMap contributors",
+      "accessed": "2026-12-02"
+    }
+  ],
+  "interests": [
+    "anime-pilgrimage"
+  ],
+  "anime_ids": [
+    "neon-genesis-evangelion"
+  ],
+  "name_en": "Togendai Station",
+  "name_jp": "桃源台駅",
+  "place_type": "station",
+  "prefecture": "Kanagawa",
+  "city": "Hakone",
+  "lat": 35.237936,
+  "lng": 138.9948533,
+  "address": "神奈川県足柄下郡箱根町宮ノ下",
+  "scene_note": "In the series this is the headquarters station, reached by the ropeway above the lake; the 2020 city campaign wrapped the station and the whole bus route, so the place still reads as the show's military hub.",
+  "match_confidence": "well-documented",
+  "how_to_get_there": "Hakone Tozan Railway or the sightseeing cruise to Togendai, about 45 min by bus from Hakone-Yumoto",
+  "best_time": "Weekday morning; queues for the ropeway are long at weekends",
+  "visit_minutes": 40,
+  "free_entry": true,
+  "photo_rules": "Do not obstruct passengers boarding; the ropeway platform gets very busy in peak season.",
+  "nearest_hotel_ids": [],
+  "images": [],
+  "notes": ""
+}

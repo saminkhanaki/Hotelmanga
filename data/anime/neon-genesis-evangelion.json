@@ -1,0 +1,47 @@
+{
+  "id": "neon-genesis-evangelion",
+  "type": "anime",
+  "country": "JP",
+  "status": "verified",
+  "verified_by": "Samin",
+  "verified_on": "2026-12-03",
+  "updated": "2026-12-03",
+  "sources": [
+    {
+      "url": "https://www.evangelion.co.jp/",
+      "supports": "Official franchise site (title, year, studio)",
+      "accessed": "2026-12-02"
+    },
+    {
+      "url": "https://anilist.co/anime/30",
+      "supports": "AniList record used for the popularity number (509,142 members), the score and the studio",
+      "accessed": "2026-12-02"
+    },
+    {
+      "url": "https://animetourism88.com/en/places/evangelion/",
+      "supports": "Anime Tourism Association list entry no. 79 for the EVANGELION series in Hakone",
+      "accessed": "2026-12-02"
+    }
+  ],
+  "title_en": "Neon Genesis Evangelion",
+  "title_jp": "新世紀エヴァンゲリオン",
+  "year": 1995,
+  "studio": "GAINAX, Tatsunoko Production",
+  "kind": "tv",
+  "popularity_tier": 3,
+  "pilgrimage_value": 2,
+  "regions": [
+    "Kanto"
+  ],
+  "traditional_culture_tie": false,
+  "location_ids": [
+    "hakone-yumoto-eva-ya",
+    "kotohira-hachiman-shrine",
+    "lake-ashi",
+    "owakudani",
+    "togendai-station",
+    "ube-shinkawa-station"
+  ],
+  "article_ids": [],
+  "notes": "Popularity 509,142 members on MyAnimeList (AniList mirror, checked 2026-12-02). Scored in 03-Phase2-Build/anime-scoring.md."
+}

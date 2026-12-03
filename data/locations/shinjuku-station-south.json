@@ -1,0 +1,60 @@
+{
+  "id": "shinjuku-station-south",
+  "type": "location",
+  "country": "JP",
+  "status": "verified",
+  "verified_by": "Samin",
+  "verified_on": "2026-12-03",
+  "updated": "2026-12-03",
+  "sources": [
+    {
+      "url": "https://anitabi.jp/works/7",
+      "supports": "AniTabi listing the south exit as the view used repeatedly for the protagonist's life in Tokyo",
+      "accessed": "2026-12-02"
+    },
+    {
+      "url": "https://anitabi.jp/news/121",
+      "supports": "AniTabi route guide repeating the south exit in the recommended walk",
+      "accessed": "2026-12-02"
+    },
+    {
+      "url": "https://commons.wikimedia.org/wiki/File:Shinjuku-Station-Weathering-With-You-Gate.jpg",
+      "supports": "Source given by Samin in the 2-m4 review: names the place as a pilgrimage spot for the anime",
+      "accessed": "2026-12-03"
+    },
+    {
+      "url": "https://mipon.org/weathering-with-you-pilgrimage/",
+      "supports": "Source given by Samin in the 2-m4 review: names the place as a pilgrimage spot for the anime",
+      "accessed": "2026-12-03"
+    },
+    {
+      "url": "https://www.openstreetmap.org/way/887779302",
+      "supports": "OpenStreetMap object used for the coordinates - © OpenStreetMap contributors",
+      "accessed": "2026-12-02"
+    }
+  ],
+  "interests": [
+    "anime-pilgrimage"
+  ],
+  "anime_ids": [
+    "weathering-with-you"
+  ],
+  "name_en": "JR Shinjuku Station South Exit",
+  "name_jp": "JR新宿駅南口",
+  "place_type": "station",
+  "prefecture": "Tokyo",
+  "city": "Shinjuku",
+  "lat": 35.6891842,
+  "lng": 139.7003388,
+  "address": "東京都新宿区新宿3丁目",
+  "scene_note": "The wall of gates, buses and tall facades that the boy sees on his first morning in the city, and the slightly overwhelming impression the film opens with.",
+  "match_confidence": "official",
+  "how_to_get_there": "JR Chuo, Yamanote, Sobu and Shonan-Shinjuku lines, south exit side",
+  "best_time": "Early morning before the buses get busy, or evening when the signs come on",
+  "visit_minutes": 20,
+  "free_entry": true,
+  "photo_rules": "Do not stop in the concourse to photograph, and never enter the platforms without a ticket.",
+  "nearest_hotel_ids": [],
+  "images": [],
+  "notes": ""
+}

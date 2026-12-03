@@ -1,0 +1,55 @@
+{
+  "id": "takayama-matsuri-float-museum",
+  "type": "location",
+  "country": "JP",
+  "status": "verified",
+  "verified_by": "Samin",
+  "verified_on": "2026-12-03",
+  "updated": "2026-12-03",
+  "sources": [
+    {
+      "url": "https://www.hidatakayama.or.jp/spot/detail_1108.html",
+      "supports": "Official Takayama City Tourism Association guide to the float museum next to Sakuragaoka Hachiman Shrine",
+      "accessed": "2026-12-02"
+    },
+    {
+      "url": "https://animetourism88.com/en/places/hyouka/",
+      "supports": "Anime Spot 88 entry no. 95: the float festival of Takayama is part of the UNESCO list of festivals",
+      "accessed": "2026-12-02"
+    },
+    {
+      "url": "https://www.animepilgrimage.com/maps/anime/EOXrs8aYwsclgT0TcA91/hyouka",
+      "supports": "Anime Pilgrimage spot list, cross-checked: lists the festival floats of Takayama",
+      "accessed": "2026-12-02"
+    },
+    {
+      "url": "https://www.openstreetmap.org/way/490918179",
+      "supports": "OpenStreetMap object used for the coordinates - © OpenStreetMap contributors",
+      "accessed": "2026-12-03"
+    }
+  ],
+  "interests": [
+    "anime-pilgrimage"
+  ],
+  "anime_ids": [
+    "hyouka"
+  ],
+  "name_en": "Takayama Festival Float Museum",
+  "name_jp": "高山祭屋台会館",
+  "place_type": "museum",
+  "prefecture": "Gifu",
+  "city": "Takayama",
+  "lat": 36.1484179,
+  "lng": 137.2600988,
+  "address": "岐阜県高山市本町1-2-1",
+  "scene_note": "The hall where the festival floats of the town are kept, so you can walk around the same carved floats that drive through the streets twice a year and stand in the opening of the series.",
+  "match_confidence": "official",
+  "how_to_get_there": "JR Takayama Station, 15 min on foot",
+  "best_time": "Weekday morning; the town is best avoided on festival days if you want quiet",
+  "visit_minutes": 45,
+  "free_entry": false,
+  "photo_rules": "Ticketed museum - ask before photographing inside the hall.",
+  "nearest_hotel_ids": [],
+  "images": [],
+  "notes": "scene reference: OP - the festival floats (Anime Pilgrimage spot list, Anime Spot 88 no. 95)"
+}

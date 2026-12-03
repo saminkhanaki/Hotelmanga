@@ -1,0 +1,44 @@
+{
+  "id": "yanaka-ginza",
+  "type": "location",
+  "country": "JP",
+  "status": "verified",
+  "verified_by": "Samin",
+  "verified_on": "2026-12-03",
+  "updated": "2026-12-03",
+  "sources": [
+    {
+      "url": "https://www.openstreetmap.org/node/8691137817",
+      "supports": "OpenStreetMap object used for the coordinates and the address - © OpenStreetMap contributors",
+      "accessed": "2026-12-02"
+    },
+    {
+      "url": "https://www.yanakaginza.com",
+      "supports": "Official page of the place itself",
+      "accessed": "2026-12-02"
+    }
+  ],
+  "interests": [
+    "traditional-culture",
+    "food"
+  ],
+  "anime_ids": [],
+  "name_en": "Yanaka Ginza Shopping Street",
+  "name_jp": "谷中銀座",
+  "place_type": "street",
+  "prefecture": "Tokyo",
+  "city": "Taito",
+  "lat": 35.727657,
+  "lng": 139.7669682,
+  "address": "台東区 1",
+  "scene_note": "A nostalgic shopping street of small family shops behind a brick wall, right next to Ueno Park.",
+  "match_confidence": "well-documented",
+  "how_to_get_there": "Sendagi Station (Chiyoda Line), 5 min walk",
+  "best_time": "Weekday mid-morning",
+  "visit_minutes": 45,
+  "free_entry": true,
+  "photo_rules": "A working street; photograph the fronts, not the people inside.",
+  "nearest_hotel_ids": [],
+  "images": [],
+  "notes": "Traditional culture / otaku-area location (no anime link). OSM name: 谷中銀座."
+}

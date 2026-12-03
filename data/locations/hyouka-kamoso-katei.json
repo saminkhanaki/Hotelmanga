@@ -1,0 +1,50 @@
+{
+  "id": "hyouka-kamoso-katei",
+  "type": "location",
+  "country": "JP",
+  "status": "verified",
+  "verified_by": "Samin",
+  "verified_on": "2026-12-03",
+  "updated": "2026-12-03",
+  "sources": [
+    {
+      "url": "https://www.city.kakegawa.shizuoka.jp/kanko/spot-list/kamoso-katyoen.html",
+      "supports": "Kakegawa City's official tourism page describing the merchant house and iris garden",
+      "accessed": "2026-12-02"
+    },
+    {
+      "url": "https://anime-culture.com/ja/pilgrimage/hyouka/879.html",
+      "supports": "Anime-location database identifying the house as the family home in the series",
+      "accessed": "2026-12-02"
+    },
+    {
+      "url": "https://www.openstreetmap.org/way/419410674",
+      "supports": "OpenStreetMap object used for the coordinates - © OpenStreetMap contributors",
+      "accessed": "2026-12-02"
+    }
+  ],
+  "interests": [
+    "anime-pilgrimage"
+  ],
+  "anime_ids": [
+    "hyouka"
+  ],
+  "name_en": "Kamo-so Merchant House and Iris Garden",
+  "name_jp": "加茂荘花鳥園（庄屋屋敷 加茂荘）",
+  "place_type": "landmark",
+  "prefecture": "Shizuoka",
+  "city": "Kakegawa",
+  "lat": 34.8260326,
+  "lng": 137.965699,
+  "address": "静岡県掛川市原里110番地",
+  "scene_note": "The one place where the series deliberately leaves Takayama: the merchant house and iris garden here are the model for the heroine's family home.",
+  "match_confidence": "well-documented",
+  "how_to_get_there": "From JR Kakegawa Station take a bus for Kamo-so and get off there; about ten minutes by car",
+  "best_time": "Late May to mid June, when the iris garden is in full bloom",
+  "visit_minutes": 90,
+  "free_entry": false,
+  "photo_rules": "Paid admission, and opening days vary with the iris season. Avoid touching the tatami and the furnishings.",
+  "nearest_hotel_ids": [],
+  "images": [],
+  "notes": ""
+}

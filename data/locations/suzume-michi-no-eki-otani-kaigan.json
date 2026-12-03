@@ -1,0 +1,55 @@
+{
+  "id": "suzume-michi-no-eki-otani-kaigan",
+  "type": "location",
+  "country": "JP",
+  "status": "verified",
+  "verified_by": "Samin",
+  "verified_on": "2026-12-03",
+  "updated": "2026-12-03",
+  "sources": [
+    {
+      "url": "https://kesennuma-kanko.jp/suzumenotojiarimitinoeki",
+      "supports": "Kesennuma City tourism bureau page documenting the roadside station as a model location, with the matching details",
+      "accessed": "2026-12-02"
+    },
+    {
+      "url": "https://www.animepilgrimage.com/maps/anime/owwojmBeyqQxduqOgajN/suzume",
+      "supports": "Anime Pilgrimage spot list, cross-checked: lists Road Station Oya Kaigan as a Suzume location",
+      "accessed": "2026-12-02"
+    },
+    {
+      "url": "https://ja.wikipedia.org/wiki/%E9%81%93%E3%81%AE%E9%A7%85%E5%A4%A7%E8%B0%B7%E6%B5%B7%E5%B2%B8",
+      "supports": "Japanese Wikipedia entry with the address and the road station list of Miyagi",
+      "accessed": "2026-12-02"
+    },
+    {
+      "url": "https://www.openstreetmap.org/way/961452555",
+      "supports": "OpenStreetMap object used for the coordinates - © OpenStreetMap contributors",
+      "accessed": "2026-12-02"
+    }
+  ],
+  "interests": [
+    "anime-pilgrimage"
+  ],
+  "anime_ids": [
+    "suzume"
+  ],
+  "name_en": "Michi-no-Eki Otani Coast",
+  "name_jp": "道の駅大谷海岸",
+  "place_type": "landmark",
+  "prefecture": "Miyagi",
+  "city": "Kesennuma",
+  "lat": 38.8148377,
+  "lng": 141.5632247,
+  "address": "宮城県気仙沼市大字本吉町字大谷浜",
+  "scene_note": "The roadside station is the film's rest stop where the two travellers shelter from the rain: the corridor by the information counter with its crane game, the cafeteria, and the seafood ramen she eats. The shop even sells a limited bread package named after the film.",
+  "match_confidence": "official",
+  "how_to_get_there": "By car, Sanriku Expressway to the Kesennuma IC then about ten minutes along the coast road; buses from Kesennuma Station stop at the terminal's own bay",
+  "best_time": "Late afternoon, for the dim wet light of the film's scene; try the seafood ramen and the soft ice cream",
+  "visit_minutes": 45,
+  "free_entry": true,
+  "photo_rules": "Free entry to the facility and the view area. Keep the counters clear of tripods and be considerate when photographing the cafeteria and the crane game.",
+  "nearest_hotel_ids": [],
+  "images": [],
+  "notes": "Merged with duplicate record \"oya-kaigan-road-station\" (same place) in 2-m4."
+}

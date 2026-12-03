@@ -1,0 +1,50 @@
+{
+  "id": "university-of-tokyo-hongo",
+  "type": "location",
+  "country": "JP",
+  "status": "verified",
+  "verified_by": "Samin",
+  "verified_on": "2026-12-03",
+  "updated": "2026-12-03",
+  "sources": [
+    {
+      "url": "https://ajin-movie.com/deathnote-seitijyunrei",
+      "supports": "Pilgrimage guide identifying the university as the one the main character studies at",
+      "accessed": "2026-12-02"
+    },
+    {
+      "url": "http://jokken.blog.2nt.com/blog-entry-323.html",
+      "supports": "Independent pilgrimage log documenting the same campus location with episode references",
+      "accessed": "2026-12-02"
+    },
+    {
+      "url": "https://www.openstreetmap.org/relation/5414648",
+      "supports": "OpenStreetMap object used for the coordinates - © OpenStreetMap contributors",
+      "accessed": "2026-12-02"
+    }
+  ],
+  "interests": [
+    "anime-pilgrimage"
+  ],
+  "anime_ids": [
+    "death-note"
+  ],
+  "name_en": "University of Tokyo, Hongo Campus",
+  "name_jp": "東京大学 本郷キャンパス",
+  "place_type": "school",
+  "prefecture": "Tokyo",
+  "city": "Bunkyo",
+  "lat": 35.7117157,
+  "lng": 139.7637457,
+  "address": "東京都文京区本郷7丁目3-1",
+  "scene_note": "The university that appears in the series, with the entrance exam scene shot in the brick-and-stone main building area.",
+  "match_confidence": "well-documented",
+  "how_to_get_there": "JR Akihabara or Ochanomizu Station, about 15 min on foot",
+  "best_time": "Weekday morning",
+  "visit_minutes": 45,
+  "free_entry": true,
+  "photo_rules": "Respect campus rules: no tripods, do not enter restricted areas, avoid photographing students.",
+  "nearest_hotel_ids": [],
+  "images": [],
+  "notes": ""
+}

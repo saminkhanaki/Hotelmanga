@@ -1,0 +1,43 @@
+{
+  "id": "miho-no-matsubara",
+  "type": "location",
+  "country": "JP",
+  "status": "verified",
+  "verified_by": "Samin",
+  "verified_on": "2026-12-03",
+  "updated": "2026-12-03",
+  "sources": [
+    {
+      "url": "https://ja.wikipedia.org/wiki/%E4%B8%89%E4%BF%9D%E3%81%AE%E6%9D%BE%E5%8E%9F",
+      "supports": "Japanese Wikipedia article on the place: name, location and background",
+      "accessed": "2026-12-03"
+    },
+    {
+      "url": "https://www.openstreetmap.org/node/4359477662",
+      "supports": "OpenStreetMap object used for the coordinates and the address - © OpenStreetMap contributors",
+      "accessed": "2026-12-02"
+    }
+  ],
+  "interests": [
+    "nature"
+  ],
+  "anime_ids": [],
+  "name_en": "Miho no Matsubara",
+  "name_jp": "三保の松原",
+  "place_type": "nature",
+  "prefecture": "Shizuoka",
+  "city": "Shimizu",
+  "lat": 34.9947415,
+  "lng": 138.5238018,
+  "address": "",
+  "scene_note": "A coastline of old pine trees with Mount Fuji framed behind them, one of the classic views of Japan.",
+  "match_confidence": "well-documented",
+  "how_to_get_there": "JR Shizuoka Station, 40 min by bus to Miho-no-Matsubara",
+  "best_time": "Clear winter mornings for the best view of Fuji",
+  "visit_minutes": 90,
+  "free_entry": true,
+  "photo_rules": "Free to walk along the shore path. Do not climb or tie things to the old pine trees.",
+  "nearest_hotel_ids": [],
+  "images": [],
+  "notes": "Traditional culture / otaku-area location (no anime link). OSM name: 三保の松原."
+}

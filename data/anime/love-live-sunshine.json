@@ -1,0 +1,53 @@
+{
+  "id": "love-live-sunshine",
+  "type": "anime",
+  "country": "JP",
+  "status": "verified",
+  "verified_by": "Samin",
+  "verified_on": "2026-12-03",
+  "updated": "2026-12-03",
+  "sources": [
+    {
+      "url": "https://www.lovelive-anime.jp/uranohoshi/worldwide/",
+      "supports": "Official anime site (title, year, studio)",
+      "accessed": "2026-12-02"
+    },
+    {
+      "url": "https://anilist.co/anime/21584",
+      "supports": "AniList record used for the popularity number (60,833 members), the score and the studio",
+      "accessed": "2026-12-02"
+    },
+    {
+      "url": "https://animetourism88.com/en/places/love-live-sunshine/",
+      "supports": "Anime Tourism Association list entry no. 2 for Love Live! Sunshine!! (Hakodate)",
+      "accessed": "2026-12-02"
+    }
+  ],
+  "title_en": "Love Live! Sunshine!!",
+  "title_jp": "ラブライブ！サンシャイン!!",
+  "year": 2016,
+  "studio": "Sunrise",
+  "kind": "tv",
+  "popularity_tier": 1,
+  "pilgrimage_value": 3,
+  "regions": [
+    "Chubu",
+    "Hokkaido"
+  ],
+  "traditional_culture_tie": false,
+  "location_ids": [
+    "awashima-marine-park",
+    "hakodate-old-public-hall",
+    "love-live-mitsu-no-ura-info-center",
+    "love-live-nagasaki-school",
+    "love-live-numazu-gojo-tei-park",
+    "love-live-numazu-rakoon",
+    "numazu-station",
+    "mizu-sea-paradise",
+    "nagai-saki-junior-high",
+    "numazu-port",
+    "yasudaya-inn"
+  ],
+  "article_ids": [],
+  "notes": "Popularity 60,833 members on MyAnimeList (AniList mirror, checked 2026-12-02). Scored in 03-Phase2-Build/anime-scoring.md."
+}

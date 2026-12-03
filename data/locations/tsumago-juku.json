@@ -1,0 +1,43 @@
+{
+  "id": "tsumago-juku",
+  "type": "location",
+  "country": "JP",
+  "status": "verified",
+  "verified_by": "Samin",
+  "verified_on": "2026-12-03",
+  "updated": "2026-12-03",
+  "sources": [
+    {
+      "url": "https://www.openstreetmap.org/node/2481029864",
+      "supports": "OpenStreetMap object used for the coordinates and the address - © OpenStreetMap contributors",
+      "accessed": "2026-12-02"
+    },
+    {
+      "url": "https://tsumago.jp/",
+      "supports": "Official page of the place itself",
+      "accessed": "2026-12-02"
+    }
+  ],
+  "interests": [
+    "traditional-culture"
+  ],
+  "anime_ids": [],
+  "name_en": "Tsumago-juku Post Town",
+  "name_jp": "妻籠宿",
+  "place_type": "street",
+  "prefecture": "Nagano",
+  "city": "Nagano",
+  "lat": 35.5769907,
+  "lng": 137.595421,
+  "address": "",
+  "scene_note": "A preserved post town on the old Nakasendo road, with wooden inns lined up along one street.",
+  "match_confidence": "well-documented",
+  "how_to_get_there": "Bus or car from Nagoya / Kiso-Fukushima; nearest station Magome Station",
+  "best_time": "Late afternoon, after the tour buses leave",
+  "visit_minutes": 90,
+  "free_entry": true,
+  "photo_rules": "A living village of shops and houses; keep the street clear for delivery vans.",
+  "nearest_hotel_ids": [],
+  "images": [],
+  "notes": "Traditional culture / otaku-area location (no anime link). OSM name: 妻籠宿."
+}

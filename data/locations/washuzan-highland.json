@@ -1,0 +1,65 @@
+{
+  "id": "washuzan-highland",
+  "type": "location",
+  "country": "JP",
+  "status": "verified",
+  "verified_by": "Samin",
+  "verified_on": "2026-12-03",
+  "updated": "2026-12-03",
+  "sources": [
+    {
+      "url": "https://www.w-highland.co.jp/",
+      "supports": "Official site of the amusement park itself",
+      "accessed": "2026-12-02"
+    },
+    {
+      "url": "https://ja.wikipedia.org/wiki/%E9%B7%B2%E7%BE%BD%E5%B1%B1%E3%83%8F%E3%82%A4%E3%83%A9%E3%83%B3%E3%83%89",
+      "supports": "Japanese Wikipedia entry with the address and the history of the Brazilian theme park",
+      "accessed": "2026-12-02"
+    },
+    {
+      "url": "https://www.animepilgrimage.com/maps/anime/owwojmBeyqQxduqOgajN/suzume",
+      "supports": "Anime Pilgrimage spot list, cross-checked: lists the road up to the abandoned amusement park in Kurashiki as a Suzume location",
+      "accessed": "2026-12-02"
+    },
+    {
+      "url": "https://www.okayama-kanko.jp/okatabi/1331/page",
+      "supports": "Okayama official tourism feature on the model's locations",
+      "accessed": "2026-12-02"
+    },
+    {
+      "url": "https://anitabi.jp/spots/3485",
+      "supports": "Source given by Samin in the 2-m4 review: names the place as a pilgrimage spot for the anime",
+      "accessed": "2026-12-03"
+    },
+    {
+      "url": "https://www.openstreetmap.org/way/353640317",
+      "supports": "OpenStreetMap object used for the coordinates - © OpenStreetMap contributors",
+      "accessed": "2026-12-02"
+    }
+  ],
+  "interests": [
+    "anime-pilgrimage"
+  ],
+  "anime_ids": [
+    "suzume"
+  ],
+  "name_en": "Washuzan Highland (Brazilian Park)",
+  "name_jp": "鷲羽山ハイランド",
+  "place_type": "other",
+  "prefecture": "Okayama",
+  "city": "Kurashiki",
+  "lat": 34.4463569,
+  "lng": 133.7981857,
+  "address": "岡山県倉敷市下津井吹上303-1",
+  "scene_note": "The hill road the pair run up towards the ruined amusement park, and the park with its roller coaster on the ridge. The real park still runs part of its rides, so the view from the entrance hill is close to the shot in the film.",
+  "match_confidence": "well-documented",
+  "how_to_get_there": "JR Kurashiki Station, then a bus to Shimotsui and a walk uphill",
+  "best_time": "Weekday morning; the rides run only in season",
+  "visit_minutes": 90,
+  "free_entry": false,
+  "photo_rules": "The hill road is a public road - keep to the side. Inside the park follow the park rules.",
+  "nearest_hotel_ids": [],
+  "images": [],
+  "notes": "scene reference: film - Suzume (Anime Pilgrimage spot list) Merged with duplicate record \"suzume-washuzan-highland-road\" (same place) in 2-m4."
+}

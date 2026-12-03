@@ -1,0 +1,50 @@
+{
+  "id": "teirinji",
+  "type": "location",
+  "country": "JP",
+  "status": "verified",
+  "verified_by": "Samin",
+  "verified_on": "2026-12-03",
+  "updated": "2026-12-03",
+  "sources": [
+    {
+      "url": "https://www.pref.saitama.lg.jp/b0112/kanko-tiiki-info/bus1.html",
+      "supports": "Saitama Prefecture official pilgrimage course listing the temple on the route with its address",
+      "accessed": "2026-12-02"
+    },
+    {
+      "url": "https://www.pref.saitama.lg.jp/b0112/kanko-tiiki-info/koco5.html",
+      "supports": "Saitama Prefecture feature quoting the tourism officer on the votive plaques at this temple",
+      "accessed": "2026-12-02"
+    },
+    {
+      "url": "https://www.openstreetmap.org/way/1513865577",
+      "supports": "OpenStreetMap object used for the coordinates - © OpenStreetMap contributors",
+      "accessed": "2026-12-02"
+    }
+  ],
+  "interests": [
+    "anime-pilgrimage"
+  ],
+  "anime_ids": [
+    "anohana"
+  ],
+  "name_en": "Teirinji Temple",
+  "name_jp": "札所17番 定林寺",
+  "place_type": "temple",
+  "prefecture": "Saitama",
+  "city": "Chichibu",
+  "lat": 36.0057798,
+  "lng": 139.0843212,
+  "address": "埼玉県秩父市桜木町21-3",
+  "scene_note": "The hillside temple near the station whose grounds carry the votive plaques pilgrims leave, with the cedars and the town view behind it that match several scenes.",
+  "match_confidence": "official",
+  "how_to_get_there": "Chichibu Railway Chichibu Station, about 10 min walk; next to Keyaki Park",
+  "best_time": "Spring for the blossom, autumn for the maple next door",
+  "visit_minutes": 45,
+  "free_entry": true,
+  "photo_rules": "The grounds are free to walk; keep quiet in the worship area and do not photograph the main hall interior without permission.",
+  "nearest_hotel_ids": [],
+  "images": [],
+  "notes": ""
+}

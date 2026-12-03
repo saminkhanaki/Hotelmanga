@@ -1,0 +1,65 @@
+{
+  "id": "slam-dunk-kamakura-koukou-mae-crossing",
+  "type": "location",
+  "country": "JP",
+  "status": "verified",
+  "verified_by": "Samin",
+  "verified_on": "2026-12-03",
+  "updated": "2026-12-03",
+  "sources": [
+    {
+      "url": "https://ja.wikipedia.org/wiki/%E9%8E%8C%E5%80%89%E9%AB%98%E6%A0%A1%E5%89%8D%E9%A7%85",
+      "supports": "Reference entry on the crossing and its role in the series' opening",
+      "accessed": "2026-12-03"
+    },
+    {
+      "url": "https://www.city.kamakura.kanagawa.jp/",
+      "supports": "Kamakura City official site for the surrounding area and access",
+      "accessed": "2026-12-02"
+    },
+    {
+      "url": "https://trip.pref.kanagawa.jp/destination/kamakurakokomae-station/988",
+      "supports": "Official Kanagawa Prefecture tourism guide: the railway crossing in front of Kamakura High School is named as a famous Slam Dunk site",
+      "accessed": "2026-12-02"
+    },
+    {
+      "url": "https://www.anitabi.jp/works/6",
+      "supports": "AniTabi anime pilgrimage map: lists the crossing as the best known Slam Dunk location, with the two main characters standing at the barrier",
+      "accessed": "2026-12-02"
+    },
+    {
+      "url": "https://www.city.kamakura.kanagawa.jp/kisya/data/2025/20251219.html",
+      "supports": "Official Kamakura City page on visitor numbers and congestion around Kamakura Koko-mae Station",
+      "accessed": "2026-12-02"
+    },
+    {
+      "url": "https://www.openstreetmap.org/node/3937261506",
+      "supports": "OpenStreetMap object used for the coordinates - © OpenStreetMap contributors",
+      "accessed": "2026-12-02"
+    }
+  ],
+  "interests": [
+    "anime-pilgrimage"
+  ],
+  "anime_ids": [
+    "slam-dunk"
+  ],
+  "name_en": "Kamakura Koukou-mae Crossing",
+  "name_jp": "鎌倉高校前1号踏切",
+  "place_type": "street",
+  "prefecture": "Kanagawa",
+  "city": "Kamakura",
+  "lat": 35.3066013,
+  "lng": 139.5020923,
+  "address": "神奈川県鎌倉市腰越1丁目",
+  "scene_note": "This is the crossing used in the series' opening: the train runs behind the hero's silhouette as he stands at the barrier, and the same shot closes the show. The map itself names the spot after the manga.",
+  "match_confidence": "official",
+  "how_to_get_there": "Enoshima Electric Railway from Fujisawa to Kamakura Koukou-mae; the crossing is a one-minute walk from the platform",
+  "best_time": "Weekday mornings for the crossing with the sea behind, sunset for the manga's atmosphere",
+  "visit_minutes": 45,
+  "free_entry": true,
+  "photo_rules": "A working railway and a public road: never stand on the tracks, do not lean into the crossing, and keep the shot brief so the roadway stays clear.",
+  "nearest_hotel_ids": [],
+  "images": [],
+  "notes": ""
+}

@@ -1,0 +1,55 @@
+{
+  "id": "numazu-port",
+  "type": "location",
+  "country": "JP",
+  "status": "verified",
+  "verified_by": "Samin",
+  "verified_on": "2026-12-03",
+  "updated": "2026-12-03",
+  "sources": [
+    {
+      "url": "https://numazukanko.jp/feature/proudnumazu-lovelivesunshine/proudnumazu-lovelivesunshine",
+      "supports": "Official Numazu tourism feature on the city and the series, with the port as part of the town",
+      "accessed": "2026-12-02"
+    },
+    {
+      "url": "https://animetourism88.com/en/places/love-live-sunshine-2/",
+      "supports": "Anime Spot 88 entry no. 101 (Anime Tourism Association with Numazu City)",
+      "accessed": "2026-12-02"
+    },
+    {
+      "url": "https://www.anitabi.jp/works/19",
+      "supports": "AniTabi anime pilgrimage map: lists the port as the main stage of the series",
+      "accessed": "2026-12-02"
+    },
+    {
+      "url": "https://www.openstreetmap.org/node/6176057469",
+      "supports": "OpenStreetMap object used for the coordinates - © OpenStreetMap contributors",
+      "accessed": "2026-12-03"
+    }
+  ],
+  "interests": [
+    "anime-pilgrimage"
+  ],
+  "anime_ids": [
+    "love-live-sunshine"
+  ],
+  "name_en": "Numazu Port",
+  "name_jp": "沼津港",
+  "place_type": "landmark",
+  "prefecture": "Shizuoka",
+  "city": "Numazu",
+  "lat": 35.0835817,
+  "lng": 138.8515199,
+  "address": "静岡県沼津市千本港町",
+  "scene_note": "The fishing harbour of the coastal town where the series is set, with the market lanes and the boats that fill the background of many scenes.",
+  "match_confidence": "official",
+  "how_to_get_there": "From JR Numazu Station, 15 min on foot",
+  "best_time": "Morning, when the market is open",
+  "visit_minutes": 45,
+  "free_entry": true,
+  "photo_rules": "Working harbour - keep off the working area and ask before photographing the market stalls.",
+  "nearest_hotel_ids": [],
+  "images": [],
+  "notes": "scene reference: the main stage of the series (AniTabi anime pilgrimage map) Point fixed in 2-m4 round 2: point was a bus stop 500 m away; now the port."
+}

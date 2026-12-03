@@ -1,0 +1,50 @@
+{
+  "id": "hida-furukawa-station",
+  "type": "location",
+  "country": "JP",
+  "status": "verified",
+  "verified_by": "Samin",
+  "verified_on": "2026-12-03",
+  "updated": "2026-12-03",
+  "sources": [
+    {
+      "url": "https://hida-kankou.jp/courses/73",
+      "supports": "Hida City official tourism course naming the station as the arrival scene of the film",
+      "accessed": "2026-12-02"
+    },
+    {
+      "url": "https://hida.travel/itineraries/1-day-anime-tour/3",
+      "supports": "Hida City official English guide calling the station recognisable to fans of the film",
+      "accessed": "2026-12-02"
+    },
+    {
+      "url": "https://www.openstreetmap.org/way/478848236",
+      "supports": "OpenStreetMap object used for the coordinates - © OpenStreetMap contributors",
+      "accessed": "2026-12-02"
+    }
+  ],
+  "interests": [
+    "anime-pilgrimage"
+  ],
+  "anime_ids": [
+    "your-name"
+  ],
+  "name_en": "Hida-Furukawa Station",
+  "name_jp": "JR飛騨古川駅",
+  "place_type": "station",
+  "prefecture": "Gifu",
+  "city": "Hida",
+  "lat": 36.2367306,
+  "lng": 137.1896089,
+  "address": "岐阜県飛騨市古川町金森町8",
+  "scene_note": "The station and its bus rotary were rebuilt close to the way they are drawn, so the shot of the three of them stepping off a train still reads the same. The footbridge over the tracks gives the same view down onto the platform roof.",
+  "match_confidence": "official",
+  "how_to_get_there": "JR Takayama Main Line, about 15 min from Takayama Station",
+  "best_time": "Early morning or a weekday; the 09:57 local train is said to use the same platform as in the film",
+  "visit_minutes": 25,
+  "free_entry": true,
+  "photo_rules": "Outdoor and platform photos are fine; do not block the ticket gates and keep noise down in this residential town.",
+  "nearest_hotel_ids": [],
+  "images": [],
+  "notes": ""
+}

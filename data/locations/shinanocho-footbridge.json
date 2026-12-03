@@ -1,0 +1,50 @@
+{
+  "id": "shinanocho-footbridge",
+  "type": "location",
+  "country": "JP",
+  "status": "verified",
+  "verified_by": "Samin",
+  "verified_on": "2026-12-03",
+  "updated": "2026-12-03",
+  "sources": [
+    {
+      "url": "https://anitabi.jp/works/1",
+      "supports": "AniTabi pilgrimage map listing the footbridge in front of the station",
+      "accessed": "2026-12-02"
+    },
+    {
+      "url": "https://libert.co.jp/pilgrimage-guild/kiminona",
+      "supports": "Independent guide describing the same bridge as the model for the parting scene",
+      "accessed": "2026-12-02"
+    },
+    {
+      "url": "https://www.openstreetmap.org/way/381567526",
+      "supports": "OpenStreetMap object used for the coordinates - © OpenStreetMap contributors",
+      "accessed": "2026-12-03"
+    }
+  ],
+  "interests": [
+    "anime-pilgrimage"
+  ],
+  "anime_ids": [
+    "your-name"
+  ],
+  "name_en": "Shinanocho Station Footbridge",
+  "name_jp": "信濃町駅前歩道橋",
+  "place_type": "station",
+  "prefecture": "Tokyo",
+  "city": "Shinjuku",
+  "lat": 35.6795259,
+  "lng": 139.7197477,
+  "address": "東京都新宿区信濃町34",
+  "scene_note": "From the walkway you get the same view of the surrounding blocks and the tall Docomo tower that the film uses for its quiet Tokyo passages.",
+  "match_confidence": "well-documented",
+  "how_to_get_there": "JR Chuo/Sobu Line Shinanocho Station; the footbridge is right outside the entrance",
+  "best_time": "Weekday morning or late evening, not during rush hour",
+  "visit_minutes": 15,
+  "free_entry": true,
+  "photo_rules": "Keep out of the walkway and avoid photographing passers-by.",
+  "nearest_hotel_ids": [],
+  "images": [],
+  "notes": "Point fixed in 2-m4 round 2: now the footbridge itself."
+}

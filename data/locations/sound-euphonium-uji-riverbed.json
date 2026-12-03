@@ -1,0 +1,50 @@
+{
+  "id": "sound-euphonium-uji-riverbed",
+  "type": "location",
+  "country": "JP",
+  "status": "verified",
+  "verified_by": "Samin",
+  "verified_on": "2026-12-03",
+  "updated": "2026-12-03",
+  "sources": [
+    {
+      "url": "https://www.city.uji.kyoto.jp/site/murasaki/73332.html",
+      "supports": "Uji City's official series page naming the riverbed as the band's practice ground",
+      "accessed": "2026-12-02"
+    },
+    {
+      "url": "https://www.keihan.co.jp/euphonium",
+      "supports": "Keihan Group's official series page",
+      "accessed": "2026-12-02"
+    },
+    {
+      "url": "https://www.openstreetmap.org/way/1001513625",
+      "supports": "OpenStreetMap object used for the coordinates - © OpenStreetMap contributors",
+      "accessed": "2026-12-03"
+    }
+  ],
+  "interests": [
+    "anime-pilgrimage"
+  ],
+  "anime_ids": [
+    "sound-euphonium"
+  ],
+  "name_en": "Uji Riverbed and the old water-pipe bridge",
+  "name_jp": "宇治川河川敷（水管橋）",
+  "place_type": "nature",
+  "prefecture": "Kyoto",
+  "city": "Uji",
+  "lat": 34.9002598,
+  "lng": 135.8008344,
+  "address": "京都府宇治市宇治",
+  "scene_note": "The open gravel riverbed with the old iron water-pipe bridge is where the brass band practises in the open air between rehearsals.",
+  "match_confidence": "official",
+  "how_to_get_there": "From the Uji Bridge, walk south along the west bank to the riverside park and the old pipe bridge",
+  "best_time": "Late afternoon, when the light comes through the trees onto the riverbed",
+  "visit_minutes": 45,
+  "free_entry": true,
+  "photo_rules": "Free public riverside park. The gravel is awkward underfoot and the pipe bridge is a historic structure - do not climb on it.",
+  "nearest_hotel_ids": [],
+  "images": [],
+  "notes": "Coordinates from the GSI address search (\"京都府宇治市宇治\"), area level. Point fixed in 2-m4 round 2: Samin: point 2 km off. Now the Uji River water-pipe bridge (宇治川水管橋) itself."
+}

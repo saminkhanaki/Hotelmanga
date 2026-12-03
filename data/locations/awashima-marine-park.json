@@ -1,0 +1,55 @@
+{
+  "id": "awashima-marine-park",
+  "type": "location",
+  "country": "JP",
+  "status": "verified",
+  "verified_by": "Samin",
+  "verified_on": "2026-12-03",
+  "updated": "2026-12-03",
+  "sources": [
+    {
+      "url": "https://numazukanko.jp/course/50030",
+      "supports": "Official Numazu tourism site: the marine park and its frog museum are named as the model for the diving shop of the series",
+      "accessed": "2026-12-02"
+    },
+    {
+      "url": "https://animetourism88.com/en/places/love-live-sunshine-2/",
+      "supports": "Anime Spot 88 entry no. 101: the official city entry names the frog museum of the marine park as the model",
+      "accessed": "2026-12-02"
+    },
+    {
+      "url": "https://www.anitabi.jp/works/19",
+      "supports": "AniTabi anime pilgrimage map: lists the former marine park as a pilgrimage spot",
+      "accessed": "2026-12-02"
+    },
+    {
+      "url": "https://www.openstreetmap.org/node/4441605990",
+      "supports": "OpenStreetMap object used for the coordinates - © OpenStreetMap contributors",
+      "accessed": "2026-12-02"
+    }
+  ],
+  "interests": [
+    "anime-pilgrimage"
+  ],
+  "anime_ids": [
+    "love-live-sunshine"
+  ],
+  "name_en": "Awashima Marine Park (former site) and the Frog House",
+  "name_jp": "あわしまマリンパーク跡地（カエル館）",
+  "place_type": "other",
+  "prefecture": "Shizuoka",
+  "city": "Numazu",
+  "lat": 35.0335761,
+  "lng": 138.8900153,
+  "address": "静岡県沼津市内浦重寺186",
+  "scene_note": "The seafront park on Awashima island where the frog museum - the diving shop in the series - used to stand. The park itself is still there, the aquarium moved inland.",
+  "match_confidence": "official",
+  "how_to_get_there": "JR Numazu Station, then a bus to Awashima and a walk up the hill",
+  "best_time": "Weekday morning; the sea view is best on a clear day",
+  "visit_minutes": 45,
+  "free_entry": true,
+  "photo_rules": "Public park - do not climb the sea wall.",
+  "nearest_hotel_ids": [],
+  "images": [],
+  "notes": "scene reference: the diving shop of the series (AniTabi anime pilgrimage map, Anime Spot 88 no. 101)"
+}

@@ -1,0 +1,57 @@
+{
+  "id": "yufuin",
+  "type": "location",
+  "country": "JP",
+  "status": "verified",
+  "verified_by": "Samin",
+  "verified_on": "2026-12-03",
+  "updated": "2026-12-03",
+  "sources": [
+    {
+      "url": "https://yufuin.gr.jp/",
+      "supports": "Official Yufu City tourism guide for the Yufuin hot spring town",
+      "accessed": "2026-12-02"
+    },
+    {
+      "url": "https://www.animepilgrimage.com/maps/anime/e2eUeiRSW5QyEbEOq8k6/yaiba",
+      "supports": "Anime Pilgrimage spot list, cross-checked: lists the hot spring towns of Oita in the series locations",
+      "accessed": "2026-12-02"
+    },
+    {
+      "url": "https://ja.wikipedia.org/wiki/%E7%94%B1%E5%B8%83%E9%99%A2",
+      "supports": "Japanese Wikipedia entry with the town, its steam train and its galleries",
+      "accessed": "2026-12-02"
+    },
+    {
+      "url": "https://www.openstreetmap.org/node/11889150036",
+      "supports": "OpenStreetMap object used for the coordinates - © OpenStreetMap contributors",
+      "accessed": "2026-12-02"
+    }
+  ],
+  "interests": [
+    "onsen",
+    "traditional-culture",
+    "anime-pilgrimage"
+  ],
+  "anime_ids": [
+    "demon-slayer"
+  ],
+  "name_en": "Yufuin",
+  "name_jp": "由布院",
+  "place_type": "onsen",
+  "prefecture": "Oita",
+  "city": "Yufu",
+  "lat": 33.2624524,
+  "lng": 131.3550013,
+  "address": "大分県由布市湯布院町",
+  "scene_note": "The small hot spring town in the Yufu valley with art galleries, vintage shops and a wooden steam train, the kind of onsen town the series shows on its hot spring episodes.",
+  "match_confidence": "well-documented",
+  "how_to_get_there": "JR Yufu Station, then a bus to the town centre",
+  "best_time": "Weekday morning, when the shops are open",
+  "visit_minutes": 150,
+  "free_entry": true,
+  "photo_rules": "Town is free to walk; the steam train is ticketed. Ask before photographing inside the shops.",
+  "nearest_hotel_ids": [],
+  "images": [],
+  "notes": "moved from the non-anime list in 2-m3b because the onsen town is a Demon Slayer location as well"
+}

@@ -1,0 +1,44 @@
+{
+  "id": "otaru",
+  "type": "location",
+  "country": "JP",
+  "status": "verified",
+  "verified_by": "Samin",
+  "verified_on": "2026-12-03",
+  "updated": "2026-12-03",
+  "sources": [
+    {
+      "url": "https://ja.wikipedia.org/wiki/%E5%B0%8F%E6%A8%BD%E9%81%8B%E6%B2%B3",
+      "supports": "Japanese Wikipedia article on the place: name, location and background",
+      "accessed": "2026-12-03"
+    },
+    {
+      "url": "https://www.openstreetmap.org/way/205065355",
+      "supports": "OpenStreetMap object used for the coordinates and the address - © OpenStreetMap contributors",
+      "accessed": "2026-12-02"
+    }
+  ],
+  "interests": [
+    "traditional-culture",
+    "food"
+  ],
+  "anime_ids": [],
+  "name_en": "Otaru Canal and Warehouse District",
+  "name_jp": "小樽運河",
+  "place_type": "street",
+  "prefecture": "Hokkaido",
+  "city": "Otaru",
+  "lat": 43.2024603,
+  "lng": 141.0017954,
+  "address": "",
+  "scene_note": "Stone warehouses along a canal, with music-box shops and glassware in the old storehouses.",
+  "match_confidence": "well-documented",
+  "how_to_get_there": "JR Otaru Station, 10 min walk",
+  "best_time": "Evening, when the canal lamps are lit",
+  "visit_minutes": 120,
+  "free_entry": true,
+  "photo_rules": "The canal and the streets are open; the warehouses are ticketed and ask about photography inside.",
+  "nearest_hotel_ids": [],
+  "images": [],
+  "notes": "Traditional culture / otaku-area location (no anime link). OSM name: 小樽運河."
+}

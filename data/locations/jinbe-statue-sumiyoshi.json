@@ -1,0 +1,50 @@
+{
+  "id": "jinbe-statue-sumiyoshi",
+  "type": "location",
+  "country": "JP",
+  "status": "verified",
+  "verified_by": "Samin",
+  "verified_on": "2026-12-03",
+  "updated": "2026-12-03",
+  "sources": [
+    {
+      "url": "https://op-kumamoto.com",
+      "supports": "Official project site listing the Jinbe statue at Sumiyoshi Kaigan Park, installed 23 July 2022",
+      "accessed": "2026-12-02"
+    },
+    {
+      "url": "https://kumamoto-guide.jp/spots/detail/368",
+      "supports": "Kumamoto City official tourism page confirming Uto City",
+      "accessed": "2026-12-02"
+    },
+    {
+      "url": "https://www.openstreetmap.org/way/1506814176",
+      "supports": "OpenStreetMap object used for the coordinates - © OpenStreetMap contributors",
+      "accessed": "2026-12-02"
+    }
+  ],
+  "interests": [
+    "anime-pilgrimage"
+  ],
+  "anime_ids": [
+    "one-piece"
+  ],
+  "name_en": "Jinbe Statue, Sumiyoshi Kaigan Park",
+  "name_jp": "ジンベエ像（住吉海岸公園）",
+  "place_type": "landmark",
+  "prefecture": "Kumamoto",
+  "city": "Uto",
+  "lat": 32.7035446,
+  "lng": 130.5812314,
+  "address": "宇土市住吉町3162-1",
+  "scene_note": "The helmsman looks out to sea from a small coastal park, in a city whose new town hall was being rebuilt after the earthquake when the statue went up.",
+  "match_confidence": "official",
+  "how_to_get_there": "JR Kagoshima Main Line Shin-Sumiyoshi Station, about 10 min on foot",
+  "best_time": "Late afternoon with the sea behind the statue",
+  "visit_minutes": 20,
+  "free_entry": true,
+  "photo_rules": "Do not walk onto the beach dunes or damage the landscaping.",
+  "nearest_hotel_ids": [],
+  "images": [],
+  "notes": ""
+}

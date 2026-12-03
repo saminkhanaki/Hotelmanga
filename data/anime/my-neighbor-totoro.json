@@ -1,0 +1,45 @@
+{
+  "id": "my-neighbor-totoro",
+  "type": "anime",
+  "country": "JP",
+  "status": "verified",
+  "verified_by": "Samin",
+  "verified_on": "2026-12-03",
+  "updated": "2026-12-03",
+  "sources": [
+    {
+      "url": "https://www.ghibli.jp/works/totoro/",
+      "supports": "Official Studio Ghibli works page (title, year, studio)",
+      "accessed": "2026-12-02"
+    },
+    {
+      "url": "https://anilist.co/anime/523",
+      "supports": "AniList record used for the popularity number (287,196 members), the score and the studio",
+      "accessed": "2026-12-02"
+    },
+    {
+      "url": "https://www.totoro.or.jp/intro",
+      "supports": "Totoro no Sato Foundation — the fund that protects the Sayama Hills, the film's model landscape",
+      "accessed": "2026-12-02"
+    }
+  ],
+  "title_en": "My Neighbor Totoro",
+  "title_jp": "となりのトトロ",
+  "year": 1988,
+  "studio": "Studio Ghibli",
+  "kind": "film",
+  "popularity_tier": 2,
+  "pilgrimage_value": 2,
+  "regions": [
+    "Kanto"
+  ],
+  "traditional_culture_tie": true,
+  "location_ids": [
+    "ghibli-museum-mitaka",
+    "kodogaya-station",
+    "kurosukes-house",
+    "totoro-no-mori-no1"
+  ],
+  "article_ids": [],
+  "notes": "Popularity 287,196 members on MyAnimeList (AniList mirror, checked 2026-12-02). Scored in 03-Phase2-Build/anime-scoring.md."
+}

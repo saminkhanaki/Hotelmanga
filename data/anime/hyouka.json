@@ -1,0 +1,54 @@
+{
+  "id": "hyouka",
+  "type": "anime",
+  "country": "JP",
+  "status": "verified",
+  "verified_by": "Samin",
+  "verified_on": "2026-12-03",
+  "updated": "2026-12-03",
+  "sources": [
+    {
+      "url": "https://www.kyotoanimation.co.jp/works/hyouka/",
+      "supports": "Official studio works page (title, year, studio)",
+      "accessed": "2026-12-03"
+    },
+    {
+      "url": "https://anilist.co/anime/12189",
+      "supports": "AniList record used for the popularity number (359,652 members), the score and the studio",
+      "accessed": "2026-12-02"
+    },
+    {
+      "url": "https://animetourism88.com/en/places/hyouka/",
+      "supports": "Anime Tourism Association list entry no. 95 for Hyouka in Takayama",
+      "accessed": "2026-12-02"
+    }
+  ],
+  "title_en": "Hyouka",
+  "title_jp": "氷菓",
+  "year": 2012,
+  "studio": "Kyoto Animation",
+  "kind": "tv",
+  "popularity_tier": 2,
+  "pilgrimage_value": 3,
+  "regions": [
+    "Chubu"
+  ],
+  "traditional_culture_tie": true,
+  "location_ids": [
+    "hyouka-hie-shrine",
+    "hyouka-bagpipe",
+    "hyouka-garryu-sakura",
+    "hyouka-hida-high-school",
+    "hyouka-hida-ichinomiya-shrine",
+    "hyouka-kamoso-katei",
+    "hyouka-kissa-o-katsu",
+    "sakuragaoka-hachiman-shrine",
+    "takayama-city-library",
+    "takayama-matsuri-float-museum",
+    "takayama-miyagawa-morning-market",
+    "takayama-sanmachi",
+    "takayama-station"
+  ],
+  "article_ids": [],
+  "notes": "Popularity 359,652 members on MyAnimeList (AniList mirror, checked 2026-12-02). Scored in 03-Phase2-Build/anime-scoring.md."
+}

@@ -1,0 +1,55 @@
+{
+  "id": "takayama-station",
+  "type": "location",
+  "country": "JP",
+  "status": "verified",
+  "verified_by": "Samin",
+  "verified_on": "2026-12-03",
+  "updated": "2026-12-03",
+  "sources": [
+    {
+      "url": "https://www.hidatakayama.or.jp/spot/detail_5347.html",
+      "supports": "Official Takayama City Tourism Association guide to the station",
+      "accessed": "2026-12-02"
+    },
+    {
+      "url": "https://animetourism88.com/en/places/hyouka/",
+      "supports": "Anime Spot 88 entry no. 95 (Anime Tourism Association with Takayama City)",
+      "accessed": "2026-12-02"
+    },
+    {
+      "url": "https://ja.wikipedia.org/wiki/%E9%AB%98%E5%B1%B1%E9%A7%85",
+      "supports": "Japanese Wikipedia entry with the station and its line",
+      "accessed": "2026-12-02"
+    },
+    {
+      "url": "https://www.openstreetmap.org/node/265830186",
+      "supports": "OpenStreetMap object used for the coordinates - © OpenStreetMap contributors",
+      "accessed": "2026-12-02"
+    }
+  ],
+  "interests": [
+    "anime-pilgrimage"
+  ],
+  "anime_ids": [
+    "hyouka"
+  ],
+  "name_en": "JR Takayama Station",
+  "name_jp": "JR高山駅",
+  "place_type": "station",
+  "prefecture": "Gifu",
+  "city": "Takayama",
+  "lat": 36.141126,
+  "lng": 137.2512848,
+  "address": "岐阜県高山市花屋町",
+  "scene_note": "The station of the mountain town where the characters of the series arrive, and the start of the walk into the old streets.",
+  "match_confidence": "official",
+  "how_to_get_there": "JR Takayama Line from Nagoya or Toyama",
+  "best_time": "Weekday morning",
+  "visit_minutes": 15,
+  "free_entry": true,
+  "photo_rules": "Do not block the gates; the old wooden building is worth a look before the platform.",
+  "nearest_hotel_ids": [],
+  "images": [],
+  "notes": "scene reference: the arrival in town (Anime Spot 88 no. 95)"
+}

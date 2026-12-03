@@ -1,0 +1,45 @@
+{
+  "id": "demon-slayer-kusatsu-onsen",
+  "type": "location",
+  "country": "JP",
+  "status": "verified",
+  "verified_by": "Samin",
+  "verified_on": "2026-12-03",
+  "updated": "2026-12-03",
+  "sources": [
+    {
+      "url": "https://www.jtbcorp.jp/jp/newsroom/2023/10/02_01_jtb-KimetsunoYaiba.html",
+      "supports": "JTB's official press release for the licensed onsen travel campaign with the series",
+      "accessed": "2026-12-02"
+    },
+    {
+      "url": "https://www.openstreetmap.org/relation/12852884",
+      "supports": "OpenStreetMap object used for the coordinates - © OpenStreetMap contributors",
+      "accessed": "2026-12-03"
+    }
+  ],
+  "interests": [
+    "anime-pilgrimage"
+  ],
+  "anime_ids": [
+    "demon-slayer"
+  ],
+  "name_en": "Kusatsu Onsen",
+  "name_jp": "草津温泉",
+  "place_type": "onsen",
+  "prefecture": "Gunma",
+  "city": "Kusatsu",
+  "lat": 36.6229392,
+  "lng": 138.5967297,
+  "address": "群馬県吾妻郡草津町",
+  "scene_note": "One of the onsen in the licensed travel campaign with the series, and the reason is visible in the film: the dense wooden bathing hall and the thick vapour of the great Yubatake source are the setting of the training sequences.",
+  "match_confidence": "official",
+  "how_to_get_there": "From Kusatsu Station, walk about ten minutes to the Yubatake field and the public bathhouses; the town shuttle bus runs from the station",
+  "best_time": "Early morning in winter, when the Yubatake steam is dense",
+  "visit_minutes": 120,
+  "free_entry": false,
+  "photo_rules": "The Yubatake field and the streets are free to photograph. No photography inside the bathing areas, and most inns keep their own baths strictly private.",
+  "nearest_hotel_ids": [],
+  "images": [],
+  "notes": "Point fixed in 2-m4 round 2: point was the bus terminal; now Yubatake, the centre of Kusatsu."
+}

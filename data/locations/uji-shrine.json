@@ -1,0 +1,55 @@
+{
+  "id": "uji-shrine",
+  "type": "location",
+  "country": "JP",
+  "status": "verified",
+  "verified_by": "Samin",
+  "verified_on": "2026-12-03",
+  "updated": "2026-12-03",
+  "sources": [
+    {
+      "url": "http://uji-jinja.com/",
+      "supports": "Official site of the shrine of the town",
+      "accessed": "2026-12-02"
+    },
+    {
+      "url": "https://www.anitabi.jp/works/17",
+      "supports": "AniTabi anime pilgrimage map: lists the shrine that appears in the new year scene and the mirror rabbit legend",
+      "accessed": "2026-12-02"
+    },
+    {
+      "url": "https://ja.wikipedia.org/wiki/%E5%AE%87%E6%B2%BB%E7%A5%9E%E7%A4%BE",
+      "supports": "Japanese Wikipedia entry with the shrine and its history",
+      "accessed": "2026-12-02"
+    },
+    {
+      "url": "https://www.openstreetmap.org/way/332821521",
+      "supports": "OpenStreetMap object used for the coordinates - © OpenStreetMap contributors",
+      "accessed": "2026-12-02"
+    }
+  ],
+  "interests": [
+    "anime-pilgrimage"
+  ],
+  "anime_ids": [
+    "sound-euphonium"
+  ],
+  "name_en": "Uji Shrine",
+  "name_jp": "宇治神社",
+  "place_type": "shrine",
+  "prefecture": "Kyoto",
+  "city": "Uji",
+  "lat": 34.8908505,
+  "lng": 135.8104162,
+  "address": "京都府宇治市宇治山田1",
+  "scene_note": "The shrine of Uji that the girls visit at new year in the series, with the rabbit legend that the town tells about the mirror.",
+  "match_confidence": "well-documented",
+  "how_to_get_there": "JR Uji Station, 10 min on foot",
+  "best_time": "Early morning; the new year days are crowded",
+  "visit_minutes": 30,
+  "free_entry": true,
+  "photo_rules": "A working shrine - keep quiet in the worship area and do not block the approach.",
+  "nearest_hotel_ids": [],
+  "images": [],
+  "notes": "scene reference: the new year scene (AniTabi anime pilgrimage map)"
+}

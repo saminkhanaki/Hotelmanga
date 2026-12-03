@@ -1,0 +1,50 @@
+{
+  "id": "ochiai-bus-stop",
+  "type": "location",
+  "country": "JP",
+  "status": "verified",
+  "verified_by": "Samin",
+  "verified_on": "2026-12-03",
+  "updated": "2026-12-03",
+  "sources": [
+    {
+      "url": "https://hida-kankou.jp/courses/73",
+      "supports": "Official Hida tourism course describing the stop as the model for the scene where the search hits a wall",
+      "accessed": "2026-12-02"
+    },
+    {
+      "url": "https://libert.co.jp/pilgrimage-guild/kiminona",
+      "supports": "Independent guide giving the location and the walk from JR Kado-dawa Station",
+      "accessed": "2026-12-02"
+    },
+    {
+      "url": "https://www.openstreetmap.org/node/8995347742",
+      "supports": "OpenStreetMap object used for the coordinates - © OpenStreetMap contributors",
+      "accessed": "2026-12-02"
+    }
+  ],
+  "interests": [
+    "anime-pilgrimage"
+  ],
+  "anime_ids": [
+    "your-name"
+  ],
+  "name_en": "Ochiai Bus Stop",
+  "name_jp": "宮川町落合のバス停",
+  "place_type": "street",
+  "prefecture": "Gifu",
+  "city": "Hida",
+  "lat": 36.30928,
+  "lng": 137.11945,
+  "address": "岐阜県飛騨市宮川町落合",
+  "scene_note": "A lone rural bus shelter on a mountain road, now with a replica signboard. It stands for the moment the group realises it has no lead and waits here.",
+  "match_confidence": "official",
+  "how_to_get_there": "From Hida-Furukawa Station take the Takayama Line to JR Kado-dawa Station and walk about 10 min",
+  "best_time": "Late afternoon for low light",
+  "visit_minutes": 20,
+  "free_entry": true,
+  "photo_rules": "The stop sits on the edge of the road: stay on the shoulder and do not stand in the traffic lane.",
+  "nearest_hotel_ids": [],
+  "images": [],
+  "notes": ""
+}

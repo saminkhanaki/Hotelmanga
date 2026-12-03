@@ -1,0 +1,50 @@
+{
+  "id": "ghibli-park-mononoke",
+  "type": "location",
+  "country": "JP",
+  "status": "verified",
+  "verified_by": "Samin",
+  "verified_on": "2026-12-03",
+  "updated": "2026-12-03",
+  "sources": [
+    {
+      "url": "https://ghibli-park.jp/about/mononoke.html",
+      "supports": "Studio Ghibli's own park page describing the area built around the film's two settlements",
+      "accessed": "2026-12-02"
+    },
+    {
+      "url": "https://aichinow.pref.aichi.jp/spots/detail/3657",
+      "supports": "Aichi Prefecture official tourism guide describing the area as modelled on the film's village and ironworks",
+      "accessed": "2026-12-02"
+    },
+    {
+      "url": "https://www.openstreetmap.org/way/1094025331",
+      "supports": "OpenStreetMap object used for the coordinates - © OpenStreetMap contributors",
+      "accessed": "2026-12-03"
+    }
+  ],
+  "interests": [
+    "anime-pilgrimage"
+  ],
+  "anime_ids": [
+    "princess-mononoke"
+  ],
+  "name_en": "Ghibli Park, Mononoke Village Area",
+  "name_jp": "ジブリパーク もののけの里",
+  "place_type": "other",
+  "prefecture": "Aichi",
+  "city": "Nagakute",
+  "lat": 35.1767373,
+  "lng": 137.0938915,
+  "address": "愛知県長久手市岩含1533-1",
+  "scene_note": "The quarter built by Studio Ghibli itself around the film's two settlements, with the ironworks building, the god statue, the slide and the village watchtower.",
+  "match_confidence": "official",
+  "how_to_get_there": "Linimo from Nagoya to Aichi Kogen Park Station, at the park entrance",
+  "best_time": "Morning on a weekday; the park needs a timed reservation ticket",
+  "visit_minutes": 120,
+  "free_entry": false,
+  "photo_rules": "Personal photos are fine in the open-air areas; some indoor areas restrict photography.",
+  "nearest_hotel_ids": [],
+  "images": [],
+  "notes": "Point fixed in 2-m4 round 2: point was a rough guess about 9 km away; now the Mononoke Village area in Ghibli Park."
+}

@@ -1,0 +1,49 @@
+{
+  "id": "detective-conan",
+  "type": "anime",
+  "country": "JP",
+  "status": "verified",
+  "verified_by": "Samin",
+  "verified_on": "2026-12-03",
+  "updated": "2026-12-03",
+  "sources": [
+    {
+      "url": "https://www.conan-movie.jp/",
+      "supports": "Official franchise site (title, year, studio)",
+      "accessed": "2026-12-02"
+    },
+    {
+      "url": "https://anilist.co/anime/235",
+      "supports": "AniList record used for the popularity number (82,021 members), the score and the studio",
+      "accessed": "2026-12-02"
+    },
+    {
+      "url": "https://animetourism88.com/en/places/gosho-aoyama-manga-factory/",
+      "supports": "Anime Tourism Association list entry no. 169 for the Gosho Aoyama Manga Factory in Hokuei",
+      "accessed": "2026-12-02"
+    }
+  ],
+  "title_en": "Detective Conan (Case Closed)",
+  "title_jp": "名探偵コナン",
+  "year": 1996,
+  "studio": "TMS Entertainment",
+  "kind": "tv",
+  "popularity_tier": 1,
+  "pilgrimage_value": 3,
+  "regions": [
+    "Chugoku"
+  ],
+  "traditional_culture_tie": false,
+  "location_ids": [
+    "beika-shopping-street",
+    "conan-bridge",
+    "detective-conan-conan-dori-yura",
+    "conan-station",
+    "tottori-sand-dunes-airport",
+    "gosho-aoyama-manga-factory",
+    "detective-conan-sand-museum",
+    "detective-conan-tottori-sand-dunes"
+  ],
+  "article_ids": [],
+  "notes": "Popularity 82,021 members on MyAnimeList (AniList mirror, checked 2026-12-02). Scored in 03-Phase2-Build/anime-scoring.md."
+}

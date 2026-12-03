@@ -1,0 +1,50 @@
+{
+  "id": "kodogaya-station",
+  "type": "location",
+  "country": "JP",
+  "status": "verified",
+  "verified_by": "Samin",
+  "verified_on": "2026-12-03",
+  "updated": "2026-12-03",
+  "sources": [
+    {
+      "url": "https://www.totoro.or.jp/intro",
+      "supports": "Official foundation site publishing walking maps that start at this station",
+      "accessed": "2026-12-02"
+    },
+    {
+      "url": "https://www.totoro.or.jp/kurosuke/",
+      "supports": "Official page for the house giving the bus route from the station",
+      "accessed": "2026-12-02"
+    },
+    {
+      "url": "https://www.openstreetmap.org/node/3625203341",
+      "supports": "OpenStreetMap object used for the coordinates - © OpenStreetMap contributors",
+      "accessed": "2026-12-02"
+    }
+  ],
+  "interests": [
+    "anime-pilgrimage"
+  ],
+  "anime_ids": [
+    "my-neighbor-totoro"
+  ],
+  "name_en": "Kodogaya Station",
+  "name_jp": "小手指駅",
+  "place_type": "station",
+  "prefecture": "Saitama",
+  "city": "Tokorozawa",
+  "lat": 35.8006184,
+  "lng": 139.4377917,
+  "address": "埼玉県所沢市小手指町",
+  "scene_note": "The practical base for the walk: the foundation publishes maps from this station to the protected woods and to Kurosuke's House, so a half-day pilgrimage starts here.",
+  "match_confidence": "official",
+  "how_to_get_there": "Seibu Ikebukuro Line Kodogaya Station",
+  "best_time": "Weekday morning; buses to the forest are less frequent at weekends",
+  "visit_minutes": 15,
+  "free_entry": true,
+  "photo_rules": "A ticket is needed for the platforms. Leave nothing behind - the foundation has asked for that repeatedly.",
+  "nearest_hotel_ids": [],
+  "images": [],
+  "notes": ""
+}

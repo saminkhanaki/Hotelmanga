@@ -8,11 +8,16 @@
       "url": "https://hotelmanga.com/stay/rekishi-no-yado-kanaguya.html",
       "supports": "Our own stay page: name, address, price, categories, amenities, nearby places.",
       "accessed": "2026-12-02"
+    },
+    {
+      "url": "https://www.openstreetmap.org/node/6622278085",
+      "supports": "Coordinates: OpenStreetMap object \"Rekishi no Yado Kanaguya\" (© OpenStreetMap contributors, ODbL).",
+      "accessed": "2026-12-02"
     }
   ],
   "verified_by": null,
   "verified_on": null,
-  "updated": "2026-12-02",
+  "updated": "2026-12-03",
   "name_en": "Rekishi-no-Yado Kanaguya",
   "name_jp": "",
   "categories": [
@@ -25,8 +30,8 @@
   "prefecture": "Nagano",
   "city": "Yamanouchi",
   "neighbourhood": "Shibu Onsen",
-  "lat": null,
-  "lng": null,
+  "lat": 36.73473,
+  "lng": 138.432931,
   "address": "2202 Hirao, Yamanouchi, Shimotakai District, Nagano 381-0401",
   "price_band": "premium",
   "price_note": "¥20,000–¥35,000 per person per night (dinner + breakfast included) / From approx. ¥20,000–¥35,000 per person per night (dinner + breakfast included)",
@@ -52,5 +57,5 @@
       "source_and_licence": "Existing image of our own site; licence to be confirmed in Part 5."
     }
   ],
-  "notes": "Nearby (from page): Jigokudani Snow Monkey Park (40–60 min walk) · Shiga Kogen highlands · Zenkoji Temple (Nagano City) Listing tagline from stay.html: Spirited Away · The Labyrinthine Corridors Page tags: Spirited Away lat/lng not on the page - 2-m4 fills them. anime_ids and location_ids are filled in 2-m3 and 2-m6."
+  "notes": "Nearby (from page): Jigokudani Snow Monkey Park (40–60 min walk) · Shiga Kogen highlands · Zenkoji Temple (Nagano City) Listing tagline from stay.html: Spirited Away · The Labyrinthine Corridors Page tags: Spirited Away anime_ids and location_ids are filled in 2-m3 and 2-m6. [coords] Coordinates from OpenStreetMap; Google Maps agrees within 22 m (2-m4 check)."
 }

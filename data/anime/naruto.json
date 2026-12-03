@@ -1,0 +1,51 @@
+{
+  "id": "naruto",
+  "type": "anime",
+  "country": "JP",
+  "status": "verified",
+  "verified_by": "Samin",
+  "verified_on": "2026-12-03",
+  "updated": "2026-12-03",
+  "sources": [
+    {
+      "url": "https://naruto-official.com/",
+      "supports": "Official anime site (title, year, studio)",
+      "accessed": "2026-12-02"
+    },
+    {
+      "url": "https://anilist.co/anime/20",
+      "supports": "AniList record used for the popularity number (746,065 members), the score and the studio",
+      "accessed": "2026-12-02"
+    },
+    {
+      "url": "https://www.city.naruto.lg.jp/",
+      "supports": "Naruto City official tourism (whirlpools and the Uzumaki heritage)",
+      "accessed": "2026-12-02"
+    }
+  ],
+  "title_en": "Naruto",
+  "title_jp": "NARUTO -ナルト-",
+  "year": 2002,
+  "studio": "Studio Pierrot",
+  "kind": "tv",
+  "popularity_tier": 3,
+  "pilgrimage_value": 2,
+  "regions": [
+    "Shikoku",
+    "Kansai"
+  ],
+  "traditional_culture_tie": false,
+  "location_ids": [
+    "naruto-fuji-q-konoha-village",
+    "nara-park",
+    "naruto-nagi-moca",
+    "nijigen-no-mori-naruto",
+    "naruto-park-senzen-dai",
+    "naruto-station",
+    "naruto-whirlpool-walk"
+  ],
+  "article_ids": [
+    "naruto-real-locations"
+  ],
+  "notes": "Popularity 746,065 members on MyAnimeList (AniList mirror, checked 2026-12-02). Scored in 03-Phase2-Build/anime-scoring.md."
+}

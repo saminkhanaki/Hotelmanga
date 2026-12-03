@@ -1,0 +1,62 @@
+{
+  "id": "demon-slayer",
+  "type": "anime",
+  "country": "JP",
+  "status": "verified",
+  "verified_by": "Samin",
+  "verified_on": "2026-12-03",
+  "updated": "2026-12-03",
+  "sources": [
+    {
+      "url": "https://kimetsu.com/anime/",
+      "supports": "Official anime site (title, year, studio)",
+      "accessed": "2026-12-02"
+    },
+    {
+      "url": "https://anilist.co/anime/101922",
+      "supports": "AniList record used for the popularity number (1,020,432 members), the score and the studio",
+      "accessed": "2026-12-02"
+    },
+    {
+      "url": "https://www.dazaifu-tenmangu.com/",
+      "supports": "Dazaifu Tenmangu official site — the shrine used in the film's opening",
+      "accessed": "2026-12-02"
+    }
+  ],
+  "title_en": "Demon Slayer: Kimetsu no Yaiba",
+  "title_jp": "鬼滅の刃",
+  "year": 2019,
+  "studio": "ufotable",
+  "kind": "tv",
+  "popularity_tier": 3,
+  "pilgrimage_value": 3,
+  "regions": [
+    "Kyushu",
+    "Kanto",
+    "Chubu",
+    "Hokkaido"
+  ],
+  "traditional_culture_tie": true,
+  "location_ids": [
+    "arashiyama-bamboo-grove",
+    "demon-slayer-ashikaga-flower-park",
+    "kamado-shrine-dazaifu",
+    "demon-slayer-kinugawa-onsen",
+    "demon-slayer-kusatsu-onsen",
+    "demon-slayer-kyoto-railway-museum",
+    "demon-slayer-mizoguchi-kamado-shrine",
+    "demon-slayer-mount-kumotori",
+    "demon-slayer-yahata-kamado-shrine",
+    "fushimi-inari-taisha",
+    "kaminarimon",
+    "sensoji-temple",
+    "sumida-park",
+    "takao-mountain",
+    "uroko-tachi-bashi",
+    "yufuin"
+  ],
+  "article_ids": [
+    "demon-slayer-real-locations"
+  ],
+  "notes": "Popularity 1,020,432 members on MyAnimeList (AniList mirror, checked 2026-12-02). Scored in 03-Phase2-Build/anime-scoring.md."
+}

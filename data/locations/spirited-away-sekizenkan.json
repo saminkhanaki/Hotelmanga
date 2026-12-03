@@ -1,0 +1,60 @@
+{
+  "id": "spirited-away-sekizenkan",
+  "type": "location",
+  "country": "JP",
+  "status": "verified",
+  "verified_by": "Samin",
+  "verified_on": "2026-12-03",
+  "updated": "2026-12-03",
+  "sources": [
+    {
+      "url": "https://www.sekizenkan.co.jp/",
+      "supports": "The inn's own official site and its history as a prefectural cultural property",
+      "accessed": "2026-12-02"
+    },
+    {
+      "url": "https://www.japan.travel/en/experiences-in-japan/470",
+      "supports": "JNTO page on the film's hot-spring locations",
+      "accessed": "2026-12-02"
+    },
+    {
+      "url": "https://nakanojo-kanko.jp/shima/spots/%E7%A9%8D%E5%96%84%E9%A4%A8/",
+      "supports": "Official Shima Onsen tourism association page for Sekizenkan",
+      "accessed": "2026-12-02"
+    },
+    {
+      "url": "https://www.anitabi.jp/works/15",
+      "supports": "AniTabi anime pilgrimage map: lists the ryokan with the oldest wooden onsen building and the red bridge as one of the models for the bathhouse",
+      "accessed": "2026-12-02"
+    },
+    {
+      "url": "https://www.openstreetmap.org/way/764563075",
+      "supports": "OpenStreetMap object used for the coordinates - © OpenStreetMap contributors",
+      "accessed": "2026-12-02"
+    }
+  ],
+  "interests": [
+    "anime-pilgrimage"
+  ],
+  "anime_ids": [
+    "spirited-away"
+  ],
+  "name_en": "Sekizenkan Ryokan",
+  "name_jp": "積善館",
+  "place_type": "onsen",
+  "prefecture": "Gunma",
+  "city": "Nakanojo",
+  "lat": 36.686354,
+  "lng": 138.7735081,
+  "address": "群馬県吾妻郡中之条町大字四万甲4236",
+  "scene_note": "A wooden onsen inn of the Shumobu style, one of the oldest surviving bathhouse lodgings and a prefectural cultural property, repeatedly cited as the architectural basis for the bathhouse district in the film.",
+  "match_confidence": "official",
+  "how_to_get_there": "JR Joetsu Line to Shibukawa, then the Agatsuma Line train to Nakanojo; the inn is a short walk from the station",
+  "best_time": "Late afternoon to evening, when the lantern-lit wooden exterior and the steam from the outdoor bath make the strongest match",
+  "visit_minutes": 90,
+  "free_entry": false,
+  "photo_rules": "Outdoor and lobby photography are fine; no photography inside the bathing areas or guest rooms. Do not climb on the bridge or veranda.",
+  "nearest_hotel_ids": [],
+  "images": [],
+  "notes": "Merged with duplicate record \"sekizenkan-ryokan\" (same place) in 2-m4."
+}

@@ -1,0 +1,60 @@
+{
+  "id": "nijigen-no-mori-naruto",
+  "type": "location",
+  "country": "JP",
+  "status": "verified",
+  "verified_by": "Samin",
+  "verified_on": "2026-12-03",
+  "updated": "2026-12-03",
+  "sources": [
+    {
+      "url": "https://www.anitabi.jp/works/28",
+      "supports": "AniTabi anime pilgrimage map: lists the NARUTO area of Awaji Island Park with the Hidden Leaf Village recreated",
+      "accessed": "2026-12-02"
+    },
+    {
+      "url": "https://ja.wikipedia.org/wiki/%E3%83%8B%E3%82%B8%E3%82%B2%E3%83%B3%E3%83%8E%E3%83%A2%E3%83%AA",
+      "supports": "Japanese Wikipedia entry with the park and the Naruto area",
+      "accessed": "2026-12-02"
+    },
+    {
+      "url": "https://awajishimajima.com/",
+      "supports": "Official Awaji Island tourism site - the park is the main attraction of the island",
+      "accessed": "2026-12-02"
+    },
+    {
+      "url": "https://nijigennomori.com/2026/11/13/narutoboruto-1274",
+      "supports": "Official collaboration announcement for the series area with its ninja village",
+      "accessed": "2026-12-02"
+    },
+    {
+      "url": "https://www.openstreetmap.org/way/643066069",
+      "supports": "OpenStreetMap object used for the coordinates - © OpenStreetMap contributors",
+      "accessed": "2026-12-02"
+    }
+  ],
+  "interests": [
+    "anime-pilgrimage"
+  ],
+  "anime_ids": [
+    "naruto"
+  ],
+  "name_en": "Nijigen no Mori NARUTO and BORUTO Shinobi Village (Awaji Island Park)",
+  "name_jp": "ニジゲンノモリ NARUTO&BORUTO 忍里",
+  "place_type": "other",
+  "prefecture": "Hyogo",
+  "city": "Awaji",
+  "lat": 34.5748384,
+  "lng": 135.0021263,
+  "address": "兵庫県淡路市楠本2425-2",
+  "scene_note": "The permanent Naruto area of the theme park, where the Hidden Leaf Village is rebuilt with a maze, a ramen shop and photo spots of the series village.",
+  "match_confidence": "official",
+  "how_to_get_there": "From Sannomiya or Kobe, take the Awaji Island bridge and follow the signs for Awaji Island Park",
+  "best_time": "Weekday; the park is busy on holidays and in the summer",
+  "visit_minutes": 150,
+  "free_entry": false,
+  "photo_rules": "Paid park - follow the park rules and do not use flash in the indoor areas.",
+  "nearest_hotel_ids": [],
+  "images": [],
+  "notes": "scene reference: theme-park area of the series (AniTabi anime pilgrimage map)"
+}

@@ -1,0 +1,50 @@
+{
+  "id": "hyouka-hida-ichinomiya-shrine",
+  "type": "location",
+  "country": "JP",
+  "status": "verified",
+  "verified_by": "Samin",
+  "verified_on": "2026-12-03",
+  "updated": "2026-12-03",
+  "sources": [
+    {
+      "url": "https://www.hidatakayama.or.jp/modelCourse/detail_35.html",
+      "supports": "The city's official pilgrimage course listing the shrine",
+      "accessed": "2026-12-02"
+    },
+    {
+      "url": "https://www.hidatakayama.or.jp/spot/detail_1358.html",
+      "supports": "Official Takayama spot page for the shrine and the neighbouring cherry tree",
+      "accessed": "2026-12-02"
+    },
+    {
+      "url": "https://www.openstreetmap.org/node/2463900010",
+      "supports": "OpenStreetMap object used for the coordinates - © OpenStreetMap contributors",
+      "accessed": "2026-12-02"
+    }
+  ],
+  "interests": [
+    "anime-pilgrimage"
+  ],
+  "anime_ids": [
+    "hyouka"
+  ],
+  "name_en": "Hida Ichinomiya Mizuhara Shrine",
+  "name_jp": "飛驒一宮水無神社",
+  "place_type": "shrine",
+  "prefecture": "Gifu",
+  "city": "Takayama",
+  "lat": 36.0853732,
+  "lng": 137.2518072,
+  "address": "岐阜県高山市一之宮町",
+  "scene_note": "The great shrine of the Hida region, with its ancient cypress and the famous torii, is the sacred setting the anime draws on for the festival and the mystery of the Hidas' spiritual power.",
+  "match_confidence": "official",
+  "how_to_get_there": "Hida Line local train to Hida-Ichinomiya Station, then one minute on foot",
+  "best_time": "Early April for the cherry blossom; late autumn is quieter",
+  "visit_minutes": 60,
+  "free_entry": true,
+  "photo_rules": "Free entry to the grounds. The main sanctuary is off limits for photography; the approach, the torii and the ancient trees are fair game.",
+  "nearest_hotel_ids": [],
+  "images": [],
+  "notes": ""
+}

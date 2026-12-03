@@ -1,0 +1,49 @@
+{
+  "id": "ninen-zaka-sannen-zaka",
+  "type": "location",
+  "country": "JP",
+  "status": "verified",
+  "verified_by": "Samin",
+  "verified_on": "2026-12-03",
+  "updated": "2026-12-03",
+  "sources": [
+    {
+      "url": "https://anitabi.jp/spots/3110",
+      "supports": "Source given by Samin in the 2-m4 review: names the place as a pilgrimage spot for the anime",
+      "accessed": "2026-12-03"
+    },
+    {
+      "url": "https://btsoken.hatenablog.com/entry/20140221/1392956114",
+      "supports": "Source given by Samin in the 2-m4 review: names the place as a pilgrimage spot for the anime",
+      "accessed": "2026-12-03"
+    },
+    {
+      "url": "https://www.openstreetmap.org/way/30913263",
+      "supports": "OpenStreetMap object used for the coordinates and the address - © OpenStreetMap contributors",
+      "accessed": "2026-12-02"
+    }
+  ],
+  "interests": [
+    "traditional-culture",
+    "food"
+  ],
+  "anime_ids": [],
+  "name_en": "Ninenzaka and Sannenzaka Slopes",
+  "name_jp": "二寧坂",
+  "place_type": "street",
+  "prefecture": "Kyoto",
+  "city": "Kyoto",
+  "lat": 34.9984475,
+  "lng": 135.780834,
+  "address": "",
+  "scene_note": "Two stone-paved slopes between Kiyomizu-dera and the Yasaka Shrine, lined with old machiya houses and small shops.",
+  "match_confidence": "well-documented",
+  "how_to_get_there": "From Kiyomizu-dera, 10 min downhill walk; Keihan Kiyomizu-Gojo Station nearby",
+  "best_time": "Early morning, before the shops open",
+  "visit_minutes": 45,
+  "free_entry": true,
+  "photo_rules": "A residential street: photograph the buildings, not the residents, and keep the narrow road clear.",
+  "nearest_hotel_ids": [],
+  "images": [],
+  "notes": "Traditional culture / otaku-area location (no anime link). OSM name: 二寧坂."
+}

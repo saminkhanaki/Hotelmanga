@@ -1,0 +1,50 @@
+{
+  "id": "chopper-statue-kumamoto-zoo",
+  "type": "location",
+  "country": "JP",
+  "status": "verified",
+  "verified_by": "Samin",
+  "verified_on": "2026-12-03",
+  "updated": "2026-12-03",
+  "sources": [
+    {
+      "url": "https://op-kumamoto.com",
+      "supports": "Official project site listing the Chopper statue at the city zoo, installed 7 November 2020",
+      "accessed": "2026-12-02"
+    },
+    {
+      "url": "https://kumamoto-guide.jp/spots/detail/368",
+      "supports": "Kumamoto City official tourism page confirming the statue in the zoo",
+      "accessed": "2026-12-02"
+    },
+    {
+      "url": "https://www.openstreetmap.org/way/660871771",
+      "supports": "OpenStreetMap object used for the coordinates - © OpenStreetMap contributors",
+      "accessed": "2026-12-02"
+    }
+  ],
+  "interests": [
+    "anime-pilgrimage"
+  ],
+  "anime_ids": [
+    "one-piece"
+  ],
+  "name_en": "Chopper Statue, Kumamoto City Zoo",
+  "name_jp": "チョッパー像（熊本市動植物園）",
+  "place_type": "other",
+  "prefecture": "Kumamoto",
+  "city": "Kumamoto",
+  "lat": 32.7752461,
+  "lng": 130.7474861,
+  "address": "熊本県熊本市東区健軍5丁目14-2",
+  "scene_note": "The small reindeer doctor stands in the zoo that had to be rebuilt after the 2016 earthquake, which is the point the project makes with each statue.",
+  "match_confidence": "official",
+  "how_to_get_there": "Tram to Kencho-shita or Dobutsuen-mae, about 10 min on foot",
+  "best_time": "Daytime on a weekday; it pairs well with the zoo itself",
+  "visit_minutes": 60,
+  "free_entry": false,
+  "photo_rules": "Zoo admission applies; keep to the paths and do not touch the bronze.",
+  "nearest_hotel_ids": [],
+  "images": [],
+  "notes": ""
+}

@@ -1,0 +1,43 @@
+{
+  "id": "todaiji",
+  "type": "location",
+  "country": "JP",
+  "status": "verified",
+  "verified_by": "Samin",
+  "verified_on": "2026-12-03",
+  "updated": "2026-12-03",
+  "sources": [
+    {
+      "url": "https://ja.wikipedia.org/wiki/%E6%9D%B1%E5%A4%A7%E5%AF%BA",
+      "supports": "Japanese Wikipedia article on the place: name, location and background",
+      "accessed": "2026-12-03"
+    },
+    {
+      "url": "https://www.openstreetmap.org/way/1134669589",
+      "supports": "OpenStreetMap object used for the coordinates and the address - © OpenStreetMap contributors",
+      "accessed": "2026-12-02"
+    }
+  ],
+  "interests": [
+    "traditional-culture"
+  ],
+  "anime_ids": [],
+  "name_en": "Todai-ji Temple",
+  "name_jp": "東大寺",
+  "place_type": "temple",
+  "prefecture": "Nara",
+  "city": "Nara",
+  "lat": 34.6882437,
+  "lng": 135.8397568,
+  "address": "",
+  "scene_note": "The temple that holds the largest wooden building in the world, with a 15-metre bronze Buddha.",
+  "match_confidence": "well-documented",
+  "how_to_get_there": "JR Nara Station, 15 min walk or bus 1",
+  "best_time": "Morning; the main hall opens at 7:30 in summer",
+  "visit_minutes": 120,
+  "free_entry": false,
+  "photo_rules": "Paid entry to the Great Buddha Hall. Keep quiet inside the wooden halls.",
+  "nearest_hotel_ids": [],
+  "images": [],
+  "notes": "Traditional culture / otaku-area location (no anime link). OSM name: Tōdai-ji."
+}

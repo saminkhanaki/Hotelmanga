@@ -1,0 +1,50 @@
+{
+  "id": "shinjuku-sumitomo-building",
+  "type": "location",
+  "country": "JP",
+  "status": "verified",
+  "verified_by": "Samin",
+  "verified_on": "2026-12-03",
+  "updated": "2026-12-03",
+  "sources": [
+    {
+      "url": "https://jujutsuten.com",
+      "supports": "Official exhibition site listing the final venue and the dates 25 Dec 2026 - 25 Jan 2027",
+      "accessed": "2026-12-02"
+    },
+    {
+      "url": "https://anitabi.jp/news/203",
+      "supports": "AniTabi news confirming the final exhibition venue in Shinjuku",
+      "accessed": "2026-12-02"
+    },
+    {
+      "url": "https://www.openstreetmap.org/relation/2266005",
+      "supports": "OpenStreetMap object used for the coordinates - © OpenStreetMap contributors",
+      "accessed": "2026-12-03"
+    }
+  ],
+  "interests": [
+    "anime-pilgrimage"
+  ],
+  "anime_ids": [
+    "jujutsu-kaisen"
+  ],
+  "name_en": "Shinjuku Sumitomo Building",
+  "name_jp": "新宿住友ビル",
+  "place_type": "other",
+  "prefecture": "Tokyo",
+  "city": "Shinjuku",
+  "lat": 35.691258,
+  "lng": 139.6924339,
+  "address": "東京都新宿区西新宿2-6-1",
+  "scene_note": "The closing chapter of the big Jujutsu Kaisen exhibition is held in the triangular plaza of this building, chosen because Shinjuku is where the final confrontation of the story happens.",
+  "match_confidence": "official",
+  "how_to_get_there": "Shinjuku-nishiguchi Station, a few minutes on foot",
+  "best_time": "Weekday morning near opening time; tickets are timed",
+  "visit_minutes": 90,
+  "free_entry": false,
+  "photo_rules": "Many original-art sections ask for no photography or no flash - follow the signage.",
+  "nearest_hotel_ids": [],
+  "images": [],
+  "notes": "Point fixed in 2-m4 round 2: point was a bus stop; now the building."
+}

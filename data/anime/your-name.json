@@ -1,0 +1,49 @@
+{
+  "id": "your-name",
+  "type": "anime",
+  "country": "JP",
+  "status": "verified",
+  "verified_by": "Samin",
+  "verified_on": "2026-12-03",
+  "updated": "2026-12-03",
+  "sources": [
+    {
+      "url": "https://www.kiminona.com/",
+      "supports": "Official film site (title, year, studio, and the notice asking visitors to be quiet at the locations)",
+      "accessed": "2026-12-02"
+    },
+    {
+      "url": "https://anilist.co/anime/21519",
+      "supports": "AniList record used for the popularity number (733,181 members), the score and the studio",
+      "accessed": "2026-12-02"
+    },
+    {
+      "url": "https://hida-kankou.jp/courses/73",
+      "supports": "Hida City official tourism course that lists the model locations of the film in Gifu",
+      "accessed": "2026-12-02"
+    }
+  ],
+  "title_en": "Your Name.",
+  "title_jp": "君の名は。",
+  "year": 2016,
+  "studio": "CoMix Wave",
+  "kind": "film",
+  "popularity_tier": 3,
+  "pilgrimage_value": 3,
+  "regions": [
+    "Chubu",
+    "Kanto"
+  ],
+  "traditional_culture_tie": true,
+  "location_ids": [
+    "hida-city-library",
+    "hida-furukawa-station",
+    "keta-wakamiya-shrine",
+    "national-art-center-tokyo",
+    "ochiai-bus-stop",
+    "shinanocho-footbridge",
+    "suga-shrine-otokozaka"
+  ],
+  "article_ids": [],
+  "notes": "Popularity 733,181 members on MyAnimeList (AniList mirror, checked 2026-12-02). Scored in 03-Phase2-Build/anime-scoring.md."
+}

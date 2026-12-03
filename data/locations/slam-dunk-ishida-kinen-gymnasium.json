@@ -1,0 +1,60 @@
+{
+  "id": "slam-dunk-ishida-kinen-gymnasium",
+  "type": "location",
+  "country": "JP",
+  "status": "verified",
+  "verified_by": "Samin",
+  "verified_on": "2026-12-03",
+  "updated": "2026-12-03",
+  "sources": [
+    {
+      "url": "https://hiroshima-slamdunk.com/slamdunk/ishidakinen/",
+      "supports": "The Hiroshima pilgrimage preservation group's own page on this gymnasium, which the manga names as it does",
+      "accessed": "2026-12-02"
+    },
+    {
+      "url": "https://hiroshima-slamdunk.com/",
+      "supports": "The group's site listing the three headline Hiroshima locations",
+      "accessed": "2026-12-02"
+    },
+    {
+      "url": "https://anitabi.jp/spots/2745",
+      "supports": "Source given by Samin in the 2-m4 review: names the place as a pilgrimage spot for the anime",
+      "accessed": "2026-12-03"
+    },
+    {
+      "url": "https://hiroshima-slamdunk.com/guide/seichi_ishida/",
+      "supports": "Source given by Samin in the 2-m4 review: names the place as a pilgrimage spot for the anime",
+      "accessed": "2026-12-03"
+    },
+    {
+      "url": "https://www.openstreetmap.org/way/361421512",
+      "supports": "OpenStreetMap object used for the coordinates - © OpenStreetMap contributors",
+      "accessed": "2026-12-02"
+    }
+  ],
+  "interests": [
+    "anime-pilgrimage"
+  ],
+  "anime_ids": [
+    "slam-dunk"
+  ],
+  "name_en": "Ishida Kinen Gymnasium (Hiroshima University of Economics)",
+  "name_jp": "広島経済大学 石田記念体育館",
+  "place_type": "landmark",
+  "prefecture": "Hiroshima",
+  "city": "Hiroshima",
+  "lat": 34.4490589,
+  "lng": 132.4556261,
+  "address": "広島県広島市安佐南区銀山門前通り9-53",
+  "scene_note": "The arena the manga calls the Ishida Kinen Gymnasium, where the inter-high match is played. The manga and the building share the name, and the group that campaigns for the manga's Hiroshima locations runs its own site dedicated to this gym.",
+  "match_confidence": "well-documented",
+  "how_to_get_there": "Astram Line to Keizaigaku-mae, then about five minutes on foot",
+  "best_time": "Weekday mornings, when the arena is between sessions",
+  "visit_minutes": 60,
+  "free_entry": true,
+  "photo_rules": "The grounds are public; ask the university before photographing inside the hall and check the group's site for organised viewing days.",
+  "nearest_hotel_ids": [],
+  "images": [],
+  "notes": ""
+}

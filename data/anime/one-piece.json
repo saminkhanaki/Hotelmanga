@@ -1,0 +1,51 @@
+{
+  "id": "one-piece",
+  "type": "anime",
+  "country": "JP",
+  "status": "verified",
+  "verified_by": "Samin",
+  "verified_on": "2026-12-03",
+  "updated": "2026-12-03",
+  "sources": [
+    {
+      "url": "https://one-piece.com/",
+      "supports": "Official anime site (title, year, studio)",
+      "accessed": "2026-12-02"
+    },
+    {
+      "url": "https://anilist.co/anime/21",
+      "supports": "AniList record used for the popularity number (774,839 members), the score and the studio",
+      "accessed": "2026-12-02"
+    },
+    {
+      "url": "https://op-kumamoto.com/",
+      "supports": "Official ONE PIECE Kumamoto Revival Project site (crew statues and the Sunny train)",
+      "accessed": "2026-12-02"
+    }
+  ],
+  "title_en": "One Piece",
+  "title_jp": "ONE PIECE",
+  "year": 1999,
+  "studio": "Toei Animation",
+  "kind": "tv",
+  "popularity_tier": 3,
+  "pilgrimage_value": 2,
+  "regions": [
+    "Kyushu"
+  ],
+  "traditional_culture_tie": false,
+  "location_ids": [
+    "brook-statue-mifune",
+    "chopper-statue-kumamoto-zoo",
+    "franky-statue-takamori",
+    "jinbe-statue-sumiyoshi",
+    "luffy-statue-kumamoto",
+    "sanji-statue-mashiki",
+    "sunny-train-minamiaso",
+    "usopp-statue-aso-station"
+  ],
+  "article_ids": [
+    "one-piece-la"
+  ],
+  "notes": "Popularity 774,839 members on MyAnimeList (AniList mirror, checked 2026-12-02). Scored in 03-Phase2-Build/anime-scoring.md."
+}

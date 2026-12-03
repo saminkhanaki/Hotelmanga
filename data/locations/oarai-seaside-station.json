@@ -1,0 +1,65 @@
+{
+  "id": "oarai-seaside-station",
+  "type": "location",
+  "country": "JP",
+  "status": "verified",
+  "verified_by": "Samin",
+  "verified_on": "2026-12-03",
+  "updated": "2026-12-03",
+  "sources": [
+    {
+      "url": "https://animetourism88.com/en/places/girls-und-panzer-das-finale/",
+      "supports": "Anime Spot 88 entry no. 11: the official entry names Oarai Seaside Station as one of the places to see in the area",
+      "accessed": "2026-12-02"
+    },
+    {
+      "url": "https://www.anitabi.jp/works/26",
+      "supports": "AniTabi anime pilgrimage map: lists the shopping area of the series around the seaside station",
+      "accessed": "2026-12-02"
+    },
+    {
+      "url": "https://www.rintetsu.co.jp/",
+      "supports": "Official site of the Kashima Rinkai Railway that operates the station",
+      "accessed": "2026-12-02"
+    },
+    {
+      "url": "https://www.oarai-info.jp/essay/postid_4868/",
+      "supports": "Oarai tourism association's official account listing the gallery as a stamp spot",
+      "accessed": "2026-12-02"
+    },
+    {
+      "url": "https://www.oarai-info.jp/spot/postid_3126",
+      "supports": "The association's own spot page",
+      "accessed": "2026-12-02"
+    },
+    {
+      "url": "https://www.openstreetmap.org/way/104121025",
+      "supports": "OpenStreetMap object used for the coordinates - © OpenStreetMap contributors",
+      "accessed": "2026-12-02"
+    }
+  ],
+  "interests": [
+    "anime-pilgrimage"
+  ],
+  "anime_ids": [
+    "girls-und-panzer"
+  ],
+  "name_en": "Oarai Seaside Station",
+  "name_jp": "大洗海浜駅",
+  "place_type": "station",
+  "prefecture": "Ibaraki",
+  "city": "Oarai",
+  "lat": 36.309249,
+  "lng": 140.5690037,
+  "address": "茨城県東茨城郡大洗町港中央11-2",
+  "scene_note": "The station of the small shopping street where the series does its shopping, with the character panels and the goods of the series around the plaza.",
+  "match_confidence": "official",
+  "how_to_get_there": "Kashima Rinkai Railway from Oarai Station, 3 min",
+  "best_time": "Weekday, when the shops are open",
+  "visit_minutes": 30,
+  "free_entry": true,
+  "photo_rules": "Ask the shops before photographing inside and keep the plaza clear for other visitors.",
+  "nearest_hotel_ids": [],
+  "images": [],
+  "notes": "scene reference: EP4 - the shopping street of the series (Anime Spot 88 no. 11, AniTabi anime pilgrimage map) Merged with duplicate record \"girls-und-panzer-oarai-seaside-station\" (same place) in 2-m4."
+}

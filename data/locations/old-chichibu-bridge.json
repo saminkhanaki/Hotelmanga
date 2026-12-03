@@ -1,0 +1,50 @@
+{
+  "id": "old-chichibu-bridge",
+  "type": "location",
+  "country": "JP",
+  "status": "verified",
+  "verified_by": "Samin",
+  "verified_on": "2026-12-03",
+  "updated": "2026-12-03",
+  "sources": [
+    {
+      "url": "https://animetourism88.com/en/places/anohanathe-flower-we-saw-that-day/",
+      "supports": "Anime Tourism Association list entry no. 22 naming the old bridge as a location in the work",
+      "accessed": "2026-12-02"
+    },
+    {
+      "url": "https://www.pref.saitama.lg.jp/b0112/kanko-tiiki-info/bus2.html",
+      "supports": "Saitama Prefecture official pilgrimage course covering the bridge area",
+      "accessed": "2026-12-02"
+    },
+    {
+      "url": "https://www.openstreetmap.org/way/138341605",
+      "supports": "OpenStreetMap object used for the coordinates - © OpenStreetMap contributors",
+      "accessed": "2026-12-02"
+    }
+  ],
+  "interests": [
+    "anime-pilgrimage"
+  ],
+  "anime_ids": [
+    "anohana"
+  ],
+  "name_en": "Old Chichibu Bridge",
+  "name_jp": "旧秩父橋",
+  "place_type": "landmark",
+  "prefecture": "Saitama",
+  "city": "Chichibu",
+  "lat": 36.0186765,
+  "lng": 139.0864355,
+  "address": "埼玉県秩父市大野原",
+  "scene_note": "The narrow bridge over the river that the characters cross repeatedly and that frames the approach to the festival, standing in open countryside about ten minutes on foot from the nearest station.",
+  "match_confidence": "official",
+  "how_to_get_there": "Chichibu Railway Oonohara Station, about 10 min walk down the river valley",
+  "best_time": "Late afternoon light; add the night festival in December",
+  "visit_minutes": 45,
+  "free_entry": true,
+  "photo_rules": "Keep to the roadside, do not block traffic and mind cyclists.",
+  "nearest_hotel_ids": [],
+  "images": [],
+  "notes": ""
+}

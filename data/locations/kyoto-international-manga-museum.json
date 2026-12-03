@@ -1,0 +1,49 @@
+{
+  "id": "kyoto-international-manga-museum",
+  "type": "location",
+  "country": "JP",
+  "status": "verified",
+  "verified_by": "Samin",
+  "verified_on": "2026-12-03",
+  "updated": "2026-12-03",
+  "sources": [
+    {
+      "url": "https://www.kyotomm.jp/",
+      "supports": "Official site of the museum: name, address, opening hours",
+      "accessed": "2026-12-03"
+    },
+    {
+      "url": "https://ja.wikipedia.org/wiki/%E4%BA%AC%E9%83%BD%E5%9B%BD%E9%9A%9B%E3%83%9E%E3%83%B3%E3%82%AC%E3%83%9F%E3%83%A5%E3%83%BC%E3%82%B8%E3%82%A2%E3%83%A0",
+      "supports": "Japanese Wikipedia article on the museum: background",
+      "accessed": "2026-12-03"
+    },
+    {
+      "url": "https://www.openstreetmap.org/way/314446153",
+      "supports": "OpenStreetMap object used for the coordinates - © OpenStreetMap contributors",
+      "accessed": "2026-12-03"
+    }
+  ],
+  "interests": [
+    "manga-culture",
+    "museum"
+  ],
+  "anime_ids": [],
+  "name_en": "Kyoto International Manga Museum",
+  "name_jp": "京都国際マンガミュージアム",
+  "place_type": "museum",
+  "prefecture": "Kyoto",
+  "city": "Kyoto",
+  "lat": 35.0116959,
+  "lng": 135.7591764,
+  "address": "京都府京都市中京区烏丸通御池上ル",
+  "scene_note": "A large manga museum in a former primary school building, with a wall of manga you can take down and read, and changing exhibitions about manga and anime.",
+  "match_confidence": "well-documented",
+  "how_to_get_there": "Karasuma-Oike Station (Karasuma and Tozai subway lines), 2 min walk",
+  "best_time": "Weekday; check the official site for closing days",
+  "visit_minutes": 120,
+  "free_entry": false,
+  "photo_rules": "Paid entry. Check the rules at the museum; photos are limited in some areas.",
+  "nearest_hotel_ids": [],
+  "images": [],
+  "notes": "Manga/otaku culture location (no single anime). Replaces the record \"kyoto-animation-museum\" in 2-m4 round 2: Samin could not find that museum, and suggested this one instead."
+}

@@ -1,0 +1,44 @@
+{
+  "id": "kumamoto-castle",
+  "type": "location",
+  "country": "JP",
+  "status": "verified",
+  "verified_by": "Samin",
+  "verified_on": "2026-12-03",
+  "updated": "2026-12-03",
+  "sources": [
+    {
+      "url": "https://ja.wikipedia.org/wiki/%E7%86%8A%E6%9C%AC%E5%9F%8E",
+      "supports": "Japanese Wikipedia article on the place: name, location and background",
+      "accessed": "2026-12-03"
+    },
+    {
+      "url": "https://www.openstreetmap.org/way/375062710",
+      "supports": "OpenStreetMap object used for the coordinates and the address - © OpenStreetMap contributors",
+      "accessed": "2026-12-02"
+    }
+  ],
+  "interests": [
+    "other",
+    "nature"
+  ],
+  "anime_ids": [],
+  "name_en": "Kumamoto Castle",
+  "name_jp": "熊本城",
+  "place_type": "other",
+  "prefecture": "Kumamoto",
+  "city": "Kumamoto",
+  "lat": 32.8052691,
+  "lng": 130.7054642,
+  "address": "",
+  "scene_note": "One of Japan's largest castles, with tall stone walls and a black castle keep surrounded by a moat and cherry trees.",
+  "match_confidence": "well-documented",
+  "how_to_get_there": "Tram to Kumamoto Castle/City Hall, 10 min walk; or 25 min walk from JR Kumamoto Station",
+  "best_time": "Late March to early April for the cherry blossom at night",
+  "visit_minutes": 120,
+  "free_entry": false,
+  "photo_rules": "Paid entry to the grounds and keep; the night illumination has separate timings.",
+  "nearest_hotel_ids": [],
+  "images": [],
+  "notes": "Traditional culture / otaku-area location (no anime link). OSM name: Kumamoto Castle."
+}

@@ -1,0 +1,50 @@
+{
+  "id": "jujutsu-kaisen",
+  "type": "anime",
+  "country": "JP",
+  "status": "verified",
+  "verified_by": "Samin",
+  "verified_on": "2026-12-03",
+  "updated": "2026-12-03",
+  "sources": [
+    {
+      "url": "https://jujutsukaisen.jp/",
+      "supports": "Official anime site (title, year, studio)",
+      "accessed": "2026-12-02"
+    },
+    {
+      "url": "https://anilist.co/anime/113415",
+      "supports": "AniList record used for the popularity number (1,003,091 members), the score and the studio",
+      "accessed": "2026-12-02"
+    },
+    {
+      "url": "https://www.tokyu.co.jp/company/news/detail/_pop-up_store.html",
+      "supports": "Tokyu Group official release for the Shibuya Incident city collaboration",
+      "accessed": "2026-12-02"
+    }
+  ],
+  "title_en": "Jujutsu Kaisen",
+  "title_jp": "呪術廻戦",
+  "year": 2018,
+  "studio": "MAPPA",
+  "kind": "tv",
+  "popularity_tier": 3,
+  "pilgrimage_value": 3,
+  "regions": [
+    "Kanto",
+    "Tohoku",
+    "Okinawa"
+  ],
+  "traditional_culture_tie": false,
+  "location_ids": [
+    "shibuya-excel-hotel-tokyu",
+    "shibuya-hikarie",
+    "shibuya-scramble-crossing",
+    "shibuya109-shibuya",
+    "shinjuku-sumitomo-building"
+  ],
+  "article_ids": [
+    "jujutsu-tokyo"
+  ],
+  "notes": "Popularity 1,003,091 members on MyAnimeList (AniList mirror, checked 2026-12-02). Scored in 03-Phase2-Build/anime-scoring.md."
+}

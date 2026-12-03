@@ -1,0 +1,44 @@
+{
+  "id": "gotokuji",
+  "type": "location",
+  "country": "JP",
+  "status": "verified",
+  "verified_by": "Samin",
+  "verified_on": "2026-12-03",
+  "updated": "2026-12-03",
+  "sources": [
+    {
+      "url": "https://www.openstreetmap.org/node/281366971",
+      "supports": "OpenStreetMap object used for the coordinates and the address - © OpenStreetMap contributors",
+      "accessed": "2026-12-02"
+    },
+    {
+      "url": "https://www.odakyu.jp/station/gotokuji/",
+      "supports": "Official page of the place itself",
+      "accessed": "2026-12-02"
+    }
+  ],
+  "interests": [
+    "traditional-culture",
+    "other"
+  ],
+  "anime_ids": [],
+  "name_en": "Gotokuji Temple",
+  "name_jp": "豪徳寺",
+  "place_type": "temple",
+  "prefecture": "Tokyo",
+  "city": "Setagaya",
+  "lat": 35.6535429,
+  "lng": 139.6468507,
+  "address": "",
+  "scene_note": "A small Jodo-shu temple with a long row of lucky cat statues, a scene that Japanese visitors usually recognise from films and commercials.",
+  "match_confidence": "well-documented",
+  "how_to_get_there": "Gotokuji Station (Tokyu Oimachi Line), 2 min walk",
+  "best_time": "Late morning; the cat statues are lit in the afternoon",
+  "visit_minutes": 45,
+  "free_entry": true,
+  "photo_rules": "Free entry. Do not disturb worshippers; the small cat figures are often donated, so handle them gently.",
+  "nearest_hotel_ids": [],
+  "images": [],
+  "notes": "Traditional culture / otaku-area location (no anime link). OSM name: 豪徳寺."
+}

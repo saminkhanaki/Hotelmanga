@@ -1,0 +1,50 @@
+{
+  "id": "franky-statue-takamori",
+  "type": "location",
+  "country": "JP",
+  "status": "verified",
+  "verified_by": "Samin",
+  "verified_on": "2026-12-03",
+  "updated": "2026-12-03",
+  "sources": [
+    {
+      "url": "https://op-kumamoto.com",
+      "supports": "Official project site listing the Franky statue at Takamori Station, installed 21 November 2020",
+      "accessed": "2026-12-02"
+    },
+    {
+      "url": "https://kumamoto-guide.jp/spots/detail/368",
+      "supports": "Kumamoto City official tourism page confirming Takamori Town",
+      "accessed": "2026-12-02"
+    },
+    {
+      "url": "https://www.openstreetmap.org/node/360077969",
+      "supports": "OpenStreetMap object used for the coordinates - © OpenStreetMap contributors",
+      "accessed": "2026-12-02"
+    }
+  ],
+  "interests": [
+    "anime-pilgrimage"
+  ],
+  "anime_ids": [
+    "one-piece"
+  ],
+  "name_en": "Franky Statue at Takamori Station",
+  "name_jp": "フランキー像（高森駅前）",
+  "place_type": "landmark",
+  "prefecture": "Kumamoto",
+  "city": "Takamori",
+  "lat": 32.8193294,
+  "lng": 131.1225347,
+  "address": "高森町高森1526-5",
+  "scene_note": "The shipbuilder is placed at the end of the line the quake cut in half, which fits a character who builds vessels to cross water.",
+  "match_confidence": "official",
+  "how_to_get_there": "Minamiaso Railway Takamori Station, the statue is directly outside",
+  "best_time": "Morning before the first bus arrivals",
+  "visit_minutes": 15,
+  "free_entry": true,
+  "photo_rules": "Do not block the station entrance or the bus stop area.",
+  "nearest_hotel_ids": [],
+  "images": [],
+  "notes": ""
+}

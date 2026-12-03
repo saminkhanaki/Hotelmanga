@@ -1,0 +1,47 @@
+{
+  "id": "k-on",
+  "type": "anime",
+  "country": "JP",
+  "status": "verified",
+  "verified_by": "Samin",
+  "verified_on": "2026-12-03",
+  "updated": "2026-12-03",
+  "sources": [
+    {
+      "url": "https://www.kyotoanimation.co.jp/works/k-on/",
+      "supports": "Official studio works page (title, year, studio)",
+      "accessed": "2026-12-03"
+    },
+    {
+      "url": "https://anilist.co/anime/5680",
+      "supports": "AniList record used for the popularity number (286,538 members), the score and the studio",
+      "accessed": "2026-12-02"
+    },
+    {
+      "url": "https://ja.biwako-visitors.jp/spot/detail/228",
+      "supports": "Shiga tourism bureau page on the old Toyosato school buildings, the model's school",
+      "accessed": "2026-12-02"
+    }
+  ],
+  "title_en": "K-On!",
+  "title_jp": "けいおん！",
+  "year": 2009,
+  "studio": "Kyoto Animation",
+  "kind": "tv",
+  "popularity_tier": 2,
+  "pilgrimage_value": 3,
+  "regions": [
+    "Kansai",
+    "Chubu"
+  ],
+  "traditional_culture_tie": false,
+  "location_ids": [
+    "jeugia-sanjo",
+    "kyoto-animation-hq",
+    "nanzenji-aqueduct",
+    "shugakuin-station",
+    "toyosato-old-school"
+  ],
+  "article_ids": [],
+  "notes": "Popularity 286,538 members on MyAnimeList (AniList mirror, checked 2026-12-02). Scored in 03-Phase2-Build/anime-scoring.md."
+}

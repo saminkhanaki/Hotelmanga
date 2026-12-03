@@ -1,0 +1,50 @@
+{
+  "id": "shimo-bu-school",
+  "type": "location",
+  "country": "JP",
+  "status": "verified",
+  "verified_by": "Samin",
+  "verified_on": "2026-12-03",
+  "updated": "2026-12-03",
+  "sources": [
+    {
+      "url": "https://www.minobu-newtourism.com/2026overview",
+      "supports": "Official Minobu tourism council guide stating the old school is the model for the school in the series and that tours are staged",
+      "accessed": "2026-12-02"
+    },
+    {
+      "url": "https://www.yamanashi-kankou.jp/special/sp_yurucamp_map/",
+      "supports": "Yamanashi Prefecture official model-location map for the series",
+      "accessed": "2026-12-02"
+    },
+    {
+      "url": "https://www.openstreetmap.org/way/288110683",
+      "supports": "OpenStreetMap object used for the coordinates - © OpenStreetMap contributors",
+      "accessed": "2026-12-03"
+    }
+  ],
+  "interests": [
+    "anime-pilgrimage"
+  ],
+  "anime_ids": [
+    "laid-back-camp"
+  ],
+  "name_en": "Former Shimo-bu Elementary and Middle School",
+  "name_jp": "旧下部小中学校",
+  "place_type": "school",
+  "prefecture": "Yamanashi",
+  "city": "Minobu",
+  "lat": 35.448455,
+  "lng": 138.4814176,
+  "address": "山梨県南巨摩郡身延町常盤450",
+  "scene_note": "The real primary school used as the school the girls attend; the town now runs building tours and a schoolyard camp during its annual festival.",
+  "match_confidence": "official",
+  "how_to_get_there": "Minobu Town, Yamanashi - about 15 min by car from Minobu Station; shuttle buses run for the festival",
+  "best_time": "Late November, during the annual town festival with the tours and camp",
+  "visit_minutes": 120,
+  "free_entry": true,
+  "photo_rules": "Follow the organisers' visitor route during the tours.",
+  "nearest_hotel_ids": [],
+  "images": [],
+  "notes": "Coordinates from the GSI address search (\"山梨県身延町常葉\"), area level. Point fixed in 2-m4 round 3: Samin confirmed the address 常盤450 (seichi-map); the point is the school building mapped in OSM, 14 m from Samin's point."
+}

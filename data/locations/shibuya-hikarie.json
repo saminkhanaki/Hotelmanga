@@ -1,0 +1,60 @@
+{
+  "id": "shibuya-hikarie",
+  "type": "location",
+  "country": "JP",
+  "status": "verified",
+  "verified_by": "Samin",
+  "verified_on": "2026-12-03",
+  "updated": "2026-12-03",
+  "sources": [
+    {
+      "url": "https://jujutsukaisen.com",
+      "supports": "Official exhibition site recording the Shibuya leg of the exhibition at Hikarie Hall",
+      "accessed": "2026-12-02"
+    },
+    {
+      "url": "https://jujutsukaisen.jp/news/20230904_01.php",
+      "supports": "Official anime site confirming the Shibuya campaign around the district",
+      "accessed": "2026-12-02"
+    },
+    {
+      "url": "https://anitabi.jp/spots/1707",
+      "supports": "Source given by Samin in the 2-m4 review: names the place as a pilgrimage spot for the anime",
+      "accessed": "2026-12-03"
+    },
+    {
+      "url": "https://jujutsukaisen.jp/shibuyaincidentnow/timetable.php",
+      "supports": "Source given by Samin in the 2-m4 review: names the place as a pilgrimage spot for the anime",
+      "accessed": "2026-12-03"
+    },
+    {
+      "url": "https://www.openstreetmap.org/way/204091879",
+      "supports": "OpenStreetMap object used for the coordinates - © OpenStreetMap contributors",
+      "accessed": "2026-12-03"
+    }
+  ],
+  "interests": [
+    "anime-pilgrimage"
+  ],
+  "anime_ids": [
+    "jujutsu-kaisen"
+  ],
+  "name_en": "Shibuya Hikarie",
+  "name_jp": "渋谷ヒカリエ",
+  "place_type": "shop",
+  "prefecture": "Tokyo",
+  "city": "Shibuya",
+  "lat": 35.6591803,
+  "lng": 139.7036853,
+  "address": "東京都渋谷区渋谷2-21-1 渋谷ヒカリエ 9F",
+  "scene_note": "The glass cube on top of the station complex that hosted the first Tokyo run of the exhibition and the campaign about the district's incident.",
+  "match_confidence": "well-documented",
+  "how_to_get_there": "JR Shibuya and Metro Ginza lines, directly connected on the 2nd floor",
+  "best_time": "Late afternoon; the upper floors are a good golden-hour walk",
+  "visit_minutes": 40,
+  "free_entry": true,
+  "photo_rules": "Check each pop-up's rules and avoid photographing shoppers close up.",
+  "nearest_hotel_ids": [],
+  "images": [],
+  "notes": "Point fixed in 2-m4 round 2: point was an emergency assembly point; now the building."
+}

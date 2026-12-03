@@ -1,0 +1,55 @@
+{
+  "id": "edo-tokyo-open-air-museum",
+  "type": "location",
+  "country": "JP",
+  "status": "verified",
+  "verified_by": "Samin",
+  "verified_on": "2026-12-03",
+  "updated": "2026-12-03",
+  "sources": [
+    {
+      "url": "https://www.edtokyo-museum.jp/en/",
+      "supports": "Official museum site with opening hours and ticket details",
+      "accessed": "2026-12-02"
+    },
+    {
+      "url": "https://ja.wikipedia.org/wiki/%E6%B1%9F%E6%88%B8%E6%9D%B1%E4%BA%AC%E3%81%9F%E3%81%A6%E3%82%82%E3%81%AE%E5%9C%92",
+      "supports": "Source given by Samin in the 2-m4 review: names the place as a pilgrimage spot for the anime",
+      "accessed": "2026-12-03"
+    },
+    {
+      "url": "https://anitabi.jp/spots/1932",
+      "supports": "Source given by Samin in the 2-m4 review: names the place as a pilgrimage spot for the anime",
+      "accessed": "2026-12-03"
+    },
+    {
+      "url": "https://www.openstreetmap.org/way/35548710",
+      "supports": "OpenStreetMap object used for the coordinates - © OpenStreetMap contributors",
+      "accessed": "2026-12-02"
+    }
+  ],
+  "interests": [
+    "anime-pilgrimage"
+  ],
+  "anime_ids": [
+    "spirited-away"
+  ],
+  "name_en": "Edo-Tokyo Open Air Architectural Museum",
+  "name_jp": "江戸東京たてもの園",
+  "place_type": "museum",
+  "prefecture": "Tokyo",
+  "city": "Koganei",
+  "lat": 35.7163738,
+  "lng": 139.5127413,
+  "address": "東京都小金井市桜町3丁目1-1",
+  "scene_note": "Old buildings moved here from all over Tokyo, including the wooden bathhouse that stands in for the boiler room scene in the film.",
+  "match_confidence": "well-documented",
+  "how_to_get_there": "JR Chuo Line Musashi-Koganei Station, about 15 min walk",
+  "best_time": "Weekday morning; the summer night openings are the busiest and most atmospheric",
+  "visit_minutes": 120,
+  "free_entry": false,
+  "photo_rules": "Paid entry. Photography is allowed in the open-air grounds; some interiors ask for no photos.",
+  "nearest_hotel_ids": [],
+  "images": [],
+  "notes": ""
+}

@@ -1,0 +1,47 @@
+{
+  "id": "anohana",
+  "type": "anime",
+  "country": "JP",
+  "status": "verified",
+  "verified_by": "Samin",
+  "verified_on": "2026-12-03",
+  "updated": "2026-12-03",
+  "sources": [
+    {
+      "url": "https://aniplexusa.com/anohana/",
+      "supports": "Official franchise site (title, year, studio)",
+      "accessed": "2026-12-02"
+    },
+    {
+      "url": "https://anilist.co/anime/9989",
+      "supports": "AniList record used for the popularity number (401,573 members), the score and the studio",
+      "accessed": "2026-12-02"
+    },
+    {
+      "url": "https://animetourism88.com/en/places/anohanathe-flower-we-saw-that-day/",
+      "supports": "Anime Tourism Association list entry no. 22 for Anohana in Chichibu",
+      "accessed": "2026-12-02"
+    }
+  ],
+  "title_en": "Anohana: The Flower We Saw That Day",
+  "title_jp": "あの日見た花の名前を僕達はまだ知らない。",
+  "year": 2011,
+  "studio": "A-1 Pictures",
+  "kind": "tv",
+  "popularity_tier": 3,
+  "pilgrimage_value": 3,
+  "regions": [
+    "Kanto"
+  ],
+  "traditional_culture_tie": true,
+  "location_ids": [
+    "banba-dori",
+    "chichibu-shrine",
+    "hitsuyama-park",
+    "hotsuppotto-chichibukan",
+    "old-chichibu-bridge",
+    "teirinji"
+  ],
+  "article_ids": [],
+  "notes": "Popularity 401,573 members on MyAnimeList (AniList mirror, checked 2026-12-02). Scored in 03-Phase2-Build/anime-scoring.md."
+}

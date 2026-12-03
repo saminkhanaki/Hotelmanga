@@ -1,0 +1,43 @@
+{
+  "id": "tsukiji-outer-market",
+  "type": "location",
+  "country": "JP",
+  "status": "verified",
+  "verified_by": "Samin",
+  "verified_on": "2026-12-03",
+  "updated": "2026-12-03",
+  "sources": [
+    {
+      "url": "https://ja.wikipedia.org/wiki/%E7%AF%89%E5%9C%B0%E5%B8%82%E5%A0%B4",
+      "supports": "Japanese Wikipedia article on the place: name, location and background",
+      "accessed": "2026-12-03"
+    },
+    {
+      "url": "https://www.openstreetmap.org/way/606978548",
+      "supports": "OpenStreetMap object used for the coordinates - © OpenStreetMap contributors",
+      "accessed": "2026-12-03"
+    }
+  ],
+  "interests": [
+    "food"
+  ],
+  "anime_ids": [],
+  "name_en": "Tsukiji Outer Market",
+  "name_jp": "築地場外市場",
+  "place_type": "street",
+  "prefecture": "Tokyo",
+  "city": "Chuo",
+  "lat": 35.6653884,
+  "lng": 139.7704732,
+  "address": "",
+  "scene_note": "A warren of food stalls and small shops: seafood, tamagoyaki, knives and knife-sharpening in the same street.",
+  "match_confidence": "well-documented",
+  "how_to_get_there": "Tsukijishijo Station (Hibiya / Toei Asakusa Lines)",
+  "best_time": "Morning, roughly 8:00 to 13:00, when the stalls are open",
+  "visit_minutes": 90,
+  "free_entry": true,
+  "photo_rules": "Ask the traders before photographing their goods and do not block the narrow lanes.",
+  "nearest_hotel_ids": [],
+  "images": [],
+  "notes": "Traditional culture / otaku-area location (no anime link). OSM name: 築地場外市場. Point fixed in 2-m4 round 2: point was a bike rental; now the market."
+}

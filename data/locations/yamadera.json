@@ -1,0 +1,44 @@
+{
+  "id": "yamadera",
+  "type": "location",
+  "country": "JP",
+  "status": "verified",
+  "verified_by": "Samin",
+  "verified_on": "2026-12-03",
+  "updated": "2026-12-03",
+  "sources": [
+    {
+      "url": "https://ja.wikipedia.org/wiki/%E7%AB%8B%E7%9F%B3%E5%AF%BA",
+      "supports": "Japanese Wikipedia article on the place: name, location and background",
+      "accessed": "2026-12-03"
+    },
+    {
+      "url": "https://www.openstreetmap.org/node/3585108742",
+      "supports": "OpenStreetMap object used for the coordinates and the address - © OpenStreetMap contributors",
+      "accessed": "2026-12-02"
+    }
+  ],
+  "interests": [
+    "traditional-culture",
+    "nature"
+  ],
+  "anime_ids": [],
+  "name_en": "Yamadera (Risshakuji)",
+  "name_jp": "山寺",
+  "place_type": "temple",
+  "prefecture": "Yamagata",
+  "city": "Yamagata",
+  "lat": 38.3095946,
+  "lng": 140.434729,
+  "address": "",
+  "scene_note": "A thousand-year-old mountain temple of stone steps and cliff-carved niches, with a view over the Yamagata plain.",
+  "match_confidence": "well-documented",
+  "how_to_get_there": "JR Yamagata Station, then a bus, 40 min",
+  "best_time": "Late spring for the cherry blossom and the mountain view",
+  "visit_minutes": 120,
+  "free_entry": false,
+  "photo_rules": "Paid entry; the temple grounds are hilly and the steps are slippery when wet.",
+  "nearest_hotel_ids": [],
+  "images": [],
+  "notes": "Traditional culture / otaku-area location (no anime link). OSM name: 山寺."
+}

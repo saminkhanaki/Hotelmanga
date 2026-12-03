@@ -1,0 +1,45 @@
+{
+  "id": "suzume-orikasa-river-gate",
+  "type": "location",
+  "country": "JP",
+  "status": "verified",
+  "verified_by": "Samin",
+  "verified_on": "2026-12-03",
+  "updated": "2026-12-03",
+  "sources": [
+    {
+      "url": "https://www.yamada-kankou.jp/suzume-tojimari",
+      "supports": "Yamada Town tourism association: model location 2, the flood gate in the second half of the film",
+      "accessed": "2026-12-02"
+    },
+    {
+      "url": "https://www.openstreetmap.org/way/60505965",
+      "supports": "OpenStreetMap object used for the coordinates - © OpenStreetMap contributors",
+      "accessed": "2026-12-03"
+    }
+  ],
+  "interests": [
+    "anime-pilgrimage"
+  ],
+  "anime_ids": [
+    "suzume"
+  ],
+  "name_en": "Orikasa River Sluice Gate",
+  "name_jp": "織笠川水門",
+  "place_type": "landmark",
+  "prefecture": "Iwate",
+  "city": "Yamada",
+  "lat": 39.4488937,
+  "lng": 141.9618869,
+  "address": "岩手県下閉伊郡山田町織笠字下平",
+  "scene_note": "A large post-tsunami flood gate at the mouth of the Orikasa river, named by the town as the second model location. The association notes it may not appear in the streaming version, so it is a model location you may not see on screen.",
+  "match_confidence": "official",
+  "how_to_get_there": "About three minutes by car from the Orikasa station area along Route 45 towards the river mouth",
+  "best_time": "From the north bank at low tide, when the gate and the sand flats beyond are visible",
+  "visit_minutes": 30,
+  "free_entry": true,
+  "photo_rules": "Shoot from a distance. The bridge carries national-route traffic with no footway - never stop on the bridge or stand in the carriageway.",
+  "nearest_hotel_ids": [],
+  "images": [],
+  "notes": "Coordinates from the GSI address search (\"岩手県山田町織笠\"), area level. Point fixed in 2-m4 round 2: Samin gave the real spot. The gate itself is not in OSM; the point is the Orikasa River node at the gate (36 m from Samin's point)."
+}

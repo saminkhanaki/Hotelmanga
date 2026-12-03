@@ -1,0 +1,50 @@
+{
+  "id": "demon-slayer-ashikaga-flower-park",
+  "type": "location",
+  "country": "JP",
+  "status": "verified",
+  "verified_by": "Samin",
+  "verified_on": "2026-12-03",
+  "updated": "2026-12-03",
+  "sources": [
+    {
+      "url": "https://kimetsu.com/news",
+      "supports": "Official series site promoting the park together with the Final Selection sequence",
+      "accessed": "2026-12-02"
+    },
+    {
+      "url": "https://ja.wikipedia.org/wiki/%E3%81%82%E3%81%97%E3%81%8B%E3%81%8C%E3%83%95%E3%83%A9%E3%83%AF%E3%83%BC%E3%83%91%E3%83%BC%E3%82%AF",
+      "supports": "Reference entry on the park and the wisteria scene",
+      "accessed": "2026-12-03"
+    },
+    {
+      "url": "https://www.openstreetmap.org/node/14295919299",
+      "supports": "OpenStreetMap object used for the coordinates - © OpenStreetMap contributors",
+      "accessed": "2026-12-02"
+    }
+  ],
+  "interests": [
+    "anime-pilgrimage"
+  ],
+  "anime_ids": [
+    "demon-slayer"
+  ],
+  "name_en": "Ashikaga Flower Park",
+  "name_jp": "あしかがフラワーパーク",
+  "place_type": "nature",
+  "prefecture": "Tochigi",
+  "city": "Ashikaga",
+  "lat": 36.3151086,
+  "lng": 139.5183494,
+  "address": "栃木県足利市迫間町",
+  "scene_note": "The huge wisteria tunnel and the cascading banks of flowers here are what the Final Selection sequence was drawn from, and the wisteria pergola is the image that arc is remembered for.",
+  "match_confidence": "official",
+  "how_to_get_there": "JR Ashikaga Station, then the local train to Ashikaga Flower Park Station, which is at the entrance",
+  "best_time": "Late April to early May for the wisteria at full bloom; the park is also spectacular when the hydrangeas open in late June",
+  "visit_minutes": 180,
+  "free_entry": false,
+  "photo_rules": "Paid admission. Photography is permitted throughout; during the wisteria season a one-way route is enforced and drone use is prohibited.",
+  "nearest_hotel_ids": [],
+  "images": [],
+  "notes": ""
+}

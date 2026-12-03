@@ -1,0 +1,44 @@
+{
+  "id": "osaka-castle",
+  "type": "location",
+  "country": "JP",
+  "status": "verified",
+  "verified_by": "Samin",
+  "verified_on": "2026-12-03",
+  "updated": "2026-12-03",
+  "sources": [
+    {
+      "url": "https://www.openstreetmap.org/way/34619038",
+      "supports": "OpenStreetMap object used for the coordinates and the address - © OpenStreetMap contributors",
+      "accessed": "2026-12-02"
+    },
+    {
+      "url": "https://www.osakacastle.net/",
+      "supports": "Official page of the place itself",
+      "accessed": "2026-12-03"
+    }
+  ],
+  "interests": [
+    "other",
+    "traditional-culture"
+  ],
+  "anime_ids": [],
+  "name_en": "Osaka Castle",
+  "name_jp": "大阪城",
+  "place_type": "other",
+  "prefecture": "Osaka",
+  "city": "Osaka",
+  "lat": 34.6873727,
+  "lng": 135.5258547,
+  "address": "大阪市 中央区 1",
+  "scene_note": "A reconstructed feudal castle with white walls and green roofs, and one of the best cherry-blossom spots in western Japan.",
+  "match_confidence": "well-documented",
+  "how_to_get_there": "Osaka-jo Koen Station (Nagahori Tsurumi-ryokuchi Line), 5 min walk",
+  "best_time": "Late March to early April for the cherry blossom",
+  "visit_minutes": 120,
+  "free_entry": true,
+  "photo_rules": "The park is free, the museum is ticketed.",
+  "nearest_hotel_ids": [],
+  "images": [],
+  "notes": "Traditional culture / otaku-area location (no anime link). OSM name: 大阪城."
+}

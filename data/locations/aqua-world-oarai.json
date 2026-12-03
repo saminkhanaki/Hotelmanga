@@ -1,0 +1,60 @@
+{
+  "id": "aqua-world-oarai",
+  "type": "location",
+  "country": "JP",
+  "status": "verified",
+  "verified_by": "Samin",
+  "verified_on": "2026-12-03",
+  "updated": "2026-12-03",
+  "sources": [
+    {
+      "url": "https://www.oarai-info.jp/essay/postid_4868/",
+      "supports": "Official Oarai Tourism Association page: the aquarium is one of the eight stamp spots of the official series rally",
+      "accessed": "2026-12-02"
+    },
+    {
+      "url": "https://animetourism88.com/en/places/girls-und-panzer-das-finale/",
+      "supports": "Anime Spot 88 entry no. 11: the prefectural aquarium of Oarai is named as a place to see in the area",
+      "accessed": "2026-12-02"
+    },
+    {
+      "url": "https://www.anitabi.jp/works/26",
+      "supports": "AniTabi anime pilgrimage map: lists the aquarium and the regular collaboration events with the series",
+      "accessed": "2026-12-02"
+    },
+    {
+      "url": "https://www.aquaworld-oarai.com/",
+      "supports": "The aquarium's own official site",
+      "accessed": "2026-12-02"
+    },
+    {
+      "url": "https://www.openstreetmap.org/way/416524885",
+      "supports": "OpenStreetMap object used for the coordinates - © OpenStreetMap contributors",
+      "accessed": "2026-12-02"
+    }
+  ],
+  "interests": [
+    "anime-pilgrimage"
+  ],
+  "anime_ids": [
+    "girls-und-panzer"
+  ],
+  "name_en": "Aqua World Ibaraki Oarai Aquarium",
+  "name_jp": "アクアワールド茨城県大洗水族館",
+  "place_type": "museum",
+  "prefecture": "Ibaraki",
+  "city": "Oarai",
+  "lat": 36.3333185,
+  "lng": 140.593871,
+  "address": "茨城県東茨城郡大洗町磯浜町8252-3",
+  "scene_note": "The aquarium of the town, which appears in the series and hosts collaboration events with it. The big shark tank is the part most visitors come for.",
+  "match_confidence": "official",
+  "how_to_get_there": "From Oarai Station, 10 min on foot",
+  "best_time": "Weekday; in summer go early in the morning",
+  "visit_minutes": 120,
+  "free_entry": false,
+  "photo_rules": "Ticketed aquarium - no flash, do not tap the glass and follow the staff instructions.",
+  "nearest_hotel_ids": [],
+  "images": [],
+  "notes": "scene reference: EP10 - the aquarium (AniTabi anime pilgrimage map)"
+}

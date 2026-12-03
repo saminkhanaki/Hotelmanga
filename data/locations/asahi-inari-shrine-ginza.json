@@ -1,0 +1,50 @@
+{
+  "id": "asahi-inari-shrine-ginza",
+  "type": "location",
+  "country": "JP",
+  "status": "verified",
+  "verified_by": "Samin",
+  "verified_on": "2026-12-03",
+  "updated": "2026-12-03",
+  "sources": [
+    {
+      "url": "https://anitabi.jp/works/7",
+      "supports": "AniTabi describing the rooftop shrine as one of the sources for the rooftop torii in the film",
+      "accessed": "2026-12-02"
+    },
+    {
+      "url": "https://anitabi.jp/news/121",
+      "supports": "AniTabi guide listing the shrine among the recommended stops",
+      "accessed": "2026-12-02"
+    },
+    {
+      "url": "https://www.openstreetmap.org/node/3409862206",
+      "supports": "OpenStreetMap object used for the coordinates - © OpenStreetMap contributors",
+      "accessed": "2026-12-02"
+    }
+  ],
+  "interests": [
+    "anime-pilgrimage"
+  ],
+  "anime_ids": [
+    "weathering-with-you"
+  ],
+  "name_en": "Asahi Inari Shrine",
+  "name_jp": "朝日稲荷神社",
+  "place_type": "shrine",
+  "prefecture": "Tokyo",
+  "city": "Chuo",
+  "lat": 35.6713099,
+  "lng": 139.7671096,
+  "address": "東京都中央区銀座3-8-12",
+  "scene_note": "A small vermilion torii shrine squeezed onto a rooftop between office towers in Ginza - exactly the kind of hidden urban shrine the film returns to when the heroine clears the sky.",
+  "match_confidence": "fan-reported",
+  "how_to_get_there": "Ginza or Higashi-Ginza Station, about 3-5 min on foot",
+  "best_time": "Lunchtime or early evening when the office district empties out",
+  "visit_minutes": 15,
+  "free_entry": true,
+  "photo_rules": "Take off your shoes if indicated and do not use flash near office windows.",
+  "nearest_hotel_ids": [],
+  "images": [],
+  "notes": ""
+}

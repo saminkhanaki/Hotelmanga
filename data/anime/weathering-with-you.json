@@ -1,0 +1,49 @@
+{
+  "id": "weathering-with-you",
+  "type": "anime",
+  "country": "JP",
+  "status": "verified",
+  "verified_by": "Samin",
+  "verified_on": "2026-12-03",
+  "updated": "2026-12-03",
+  "sources": [
+    {
+      "url": "https://www.tenkinoko.com/",
+      "supports": "Official film site (title, year, studio and the visitor notice about the locations)",
+      "accessed": "2026-12-02"
+    },
+    {
+      "url": "https://anilist.co/anime/106286",
+      "supports": "AniList record used for the popularity number (365,338 members), the score and the studio",
+      "accessed": "2026-12-02"
+    },
+    {
+      "url": "https://koenji-hikawa.com/kisho_jinja/",
+      "supports": "Official shrine page for the Weather Shrine in Koenji, the shrine fans associate with the film",
+      "accessed": "2026-12-02"
+    }
+  ],
+  "title_en": "Weathering With You",
+  "title_jp": "天気の子",
+  "year": 2019,
+  "studio": "CoMix Wave",
+  "kind": "film",
+  "popularity_tier": 2,
+  "pilgrimage_value": 3,
+  "regions": [
+    "Kanto"
+  ],
+  "traditional_culture_tie": true,
+  "location_ids": [
+    "asahi-inari-shrine-ginza",
+    "kisho-jinja-koenji",
+    "kozushima-haruka-lookout",
+    "nozoki-zaka",
+    "shiba-park",
+    "shinjuku-station-south",
+    "sunshine-60-observation-deck",
+    "tabata-station-north"
+  ],
+  "article_ids": [],
+  "notes": "Popularity 365,338 members on MyAnimeList (AniList mirror, checked 2026-12-02). Scored in 03-Phase2-Build/anime-scoring.md."
+}

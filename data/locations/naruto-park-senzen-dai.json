@@ -1,0 +1,65 @@
+{
+  "id": "naruto-park-senzen-dai",
+  "type": "location",
+  "country": "JP",
+  "status": "verified",
+  "verified_by": "Samin",
+  "verified_on": "2026-12-03",
+  "updated": "2026-12-03",
+  "sources": [
+    {
+      "url": "https://naruto-tourism.jp/jp/spot/15652",
+      "supports": "Official Naruto City tourism site - the park and its lookout over the strait",
+      "accessed": "2026-12-02"
+    },
+    {
+      "url": "https://www.anitabi.jp/works/28",
+      "supports": "AniTabi anime pilgrimage map: lists the Senzendai lookout and notes that Naruto City runs collaboration events with the series",
+      "accessed": "2026-12-02"
+    },
+    {
+      "url": "https://ja.wikipedia.org/wiki/%E9%B3%B4%E9%96%80%E5%85%AC%E5%9C%92",
+      "supports": "Japanese Wikipedia entry with the park, the walkway and the address",
+      "accessed": "2026-12-02"
+    },
+    {
+      "url": "https://naruto-tourism.jp/jp/spot/15442",
+      "supports": "Naruto tourism organisation page on the park and the bridge",
+      "accessed": "2026-12-02"
+    },
+    {
+      "url": "https://www.city.naruto.lg.jp/news/2026031100340",
+      "supports": "Naruto City's own announcement about the series collaboration",
+      "accessed": "2026-12-02"
+    },
+    {
+      "url": "https://www.openstreetmap.org/way/314410174",
+      "supports": "OpenStreetMap object used for the coordinates - © OpenStreetMap contributors",
+      "accessed": "2026-12-02"
+    }
+  ],
+  "interests": [
+    "anime-pilgrimage"
+  ],
+  "anime_ids": [
+    "naruto"
+  ],
+  "name_en": "Naruto Park, Senzendai Lookout",
+  "name_jp": "鳴門公園 千畳敷展望台",
+  "place_type": "nature",
+  "prefecture": "Tokushima",
+  "city": "Naruto",
+  "lat": 34.2365132,
+  "lng": 134.6410668,
+  "address": "徳島県鳴門市鳴門町土佐泊浦字福池65-7",
+  "scene_note": "The cliff-top park with the long stone terrace that looks over the Naruto Strait and the bridge. It is one of the places the town presents in its official series collaborations.",
+  "match_confidence": "official",
+  "how_to_get_there": "JR Naruto Station, then a bus to Naruto Park",
+  "best_time": "Late afternoon, when the sea and the bridge turn gold",
+  "visit_minutes": 60,
+  "free_entry": true,
+  "photo_rules": "Public park with cliffs - keep away from the edge in windy weather.",
+  "nearest_hotel_ids": [],
+  "images": [],
+  "notes": "scene reference: OP2 - the strait and the bridge (AniTabi anime pilgrimage map)"
+}

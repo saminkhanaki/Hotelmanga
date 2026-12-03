@@ -1,0 +1,44 @@
+{
+  "id": "asakusa-nakamise",
+  "type": "location",
+  "country": "JP",
+  "status": "verified",
+  "verified_by": "Samin",
+  "verified_on": "2026-12-03",
+  "updated": "2026-12-03",
+  "sources": [
+    {
+      "url": "https://cit-skytree.jp",
+      "supports": "Official page of the place itself",
+      "accessed": "2026-12-02"
+    },
+    {
+      "url": "https://www.openstreetmap.org/way/573269291",
+      "supports": "OpenStreetMap object \"Nakamise Street\" used for the coordinates - © OpenStreetMap contributors",
+      "accessed": "2026-12-03"
+    }
+  ],
+  "interests": [
+    "traditional-culture",
+    "food"
+  ],
+  "anime_ids": [],
+  "name_en": "Nakamise Shopping Street",
+  "name_jp": "浅草仲見世通り",
+  "place_type": "street",
+  "prefecture": "Tokyo",
+  "city": "Taito",
+  "lat": 35.7125206,
+  "lng": 139.7965171,
+  "address": "",
+  "scene_note": "The 200-metre approach street to Sensoji lined with small shops selling ningyo-yaki, senbei and souvenirs.",
+  "match_confidence": "well-documented",
+  "how_to_get_there": "From Kaminarimon gate, walk straight through the street",
+  "best_time": "Weekday morning; it is packed on weekends and holidays",
+  "visit_minutes": 30,
+  "free_entry": true,
+  "photo_rules": "Keep to the middle of the street so shoppers can pass; ask shopkeepers before photographing their counters.",
+  "nearest_hotel_ids": [],
+  "images": [],
+  "notes": "Traditional culture / otaku-area location (no anime link)."
+}

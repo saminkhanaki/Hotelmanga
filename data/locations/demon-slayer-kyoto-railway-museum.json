@@ -1,0 +1,50 @@
+{
+  "id": "demon-slayer-kyoto-railway-museum",
+  "type": "location",
+  "country": "JP",
+  "status": "verified",
+  "verified_by": "Samin",
+  "verified_on": "2026-12-03",
+  "updated": "2026-12-03",
+  "sources": [
+    {
+      "url": "https://www.kyotorailwaymuseum.jp/news/sysimg/00653/link_I2li8.pdf",
+      "supports": "The museum's own news document on its licensed collaboration with the series",
+      "accessed": "2026-12-02"
+    },
+    {
+      "url": "https://kimetsu.com/news",
+      "supports": "Official series site announcement of the collaboration",
+      "accessed": "2026-12-02"
+    },
+    {
+      "url": "https://www.openstreetmap.org/relation/15752395",
+      "supports": "OpenStreetMap object used for the coordinates - © OpenStreetMap contributors",
+      "accessed": "2026-12-02"
+    }
+  ],
+  "interests": [
+    "anime-pilgrimage"
+  ],
+  "anime_ids": [
+    "demon-slayer"
+  ],
+  "name_en": "Kyoto Railway Museum",
+  "name_jp": "京都鉄道博物館",
+  "place_type": "museum",
+  "prefecture": "Kyoto",
+  "city": "Kyoto",
+  "lat": 34.9866167,
+  "lng": 135.7422064,
+  "address": "京都府京都市下京区観喜寺町",
+  "scene_note": "The museum documents a licensed collaboration with the series, and the C62 50 steam locomotive here is the engine used for the Infinity Train sequence. The huge three-storey depot hall is the closest thing in Japan to the film's impossible rail space.",
+  "match_confidence": "official",
+  "how_to_get_there": "JR San-in Line to Saga-Arashiyama Station, then about seven minutes uphill",
+  "best_time": "Weekday mornings, when the hall is quiet; the steam locomotive is best in winter light",
+  "visit_minutes": 150,
+  "free_entry": false,
+  "photo_rules": "Paid admission. Photography is allowed in the exhibition hall, but tripods, drones and flash may be restricted.",
+  "nearest_hotel_ids": [],
+  "images": [],
+  "notes": ""
+}

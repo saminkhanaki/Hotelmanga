@@ -1,0 +1,50 @@
+{
+  "id": "kozushima-haruka-lookout",
+  "type": "location",
+  "country": "JP",
+  "status": "verified",
+  "verified_by": "Samin",
+  "verified_on": "2026-12-03",
+  "updated": "2026-12-03",
+  "sources": [
+    {
+      "url": "https://kozushima.com/kanko/umi/keikan-umi/238/",
+      "supports": "Official Kozushima tourism guide documenting the Haruka lookout above Maehama beach",
+      "accessed": "2026-12-02"
+    },
+    {
+      "url": "https://anitabi.jp/works/7",
+      "supports": "AniTabi listing the island and its school as the model for the characters' home island",
+      "accessed": "2026-12-02"
+    },
+    {
+      "url": "https://www.openstreetmap.org/way/428015810",
+      "supports": "OpenStreetMap object used for the coordinates - © OpenStreetMap contributors",
+      "accessed": "2026-12-02"
+    }
+  ],
+  "interests": [
+    "anime-pilgrimage"
+  ],
+  "anime_ids": [
+    "weathering-with-you"
+  ],
+  "name_en": "Haruka Lookout, Kozushima",
+  "name_jp": "はるか展望台",
+  "place_type": "nature",
+  "prefecture": "Tokyo",
+  "city": "Oshima",
+  "lat": 34.2026616,
+  "lng": 139.134306,
+  "address": "東京都神津島村神津本道",
+  "scene_note": "The island at the end of the story is a real place: Kozushima in the Izu archipelago. The island's only high school stands in for the school in the film, and the small pavilion above the harbour beach is the lookout the boy is called to after the ceremony.",
+  "match_confidence": "well-documented",
+  "how_to_get_there": "Ferry from Takeshiba Port (about 45 min), then 10 min on foot to the lookout",
+  "best_time": "Late afternoon into sunset; check the ferry and the weather before travelling",
+  "visit_minutes": 180,
+  "free_entry": true,
+  "photo_rules": "The school is not open to visitors - view it from the road. Leave nothing at the pavilion.",
+  "nearest_hotel_ids": [],
+  "images": [],
+  "notes": "Samin checked the point against the map in 2-m4 round 3: correct."
+}

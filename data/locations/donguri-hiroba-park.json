@@ -1,0 +1,50 @@
+{
+  "id": "donguri-hiroba-park",
+  "type": "location",
+  "country": "JP",
+  "status": "verified",
+  "verified_by": "Samin",
+  "verified_on": "2026-12-03",
+  "updated": "2026-12-03",
+  "sources": [
+    {
+      "url": "https://prtimes.jp/main/html/rd/p/000000048.000056349.html",
+      "supports": "Official curry-festival press release listing the park as the first model location",
+      "accessed": "2026-12-02"
+    },
+    {
+      "url": "https://libert.co.jp/pilgrimage-guild/bocchitherock-pilgrimage",
+      "supports": "Independent pilgrimage guide identifying the same park",
+      "accessed": "2026-12-02"
+    },
+    {
+      "url": "https://www.openstreetmap.org/way/174440158",
+      "supports": "OpenStreetMap object used for the coordinates - © OpenStreetMap contributors",
+      "accessed": "2026-12-02"
+    }
+  ],
+  "interests": [
+    "anime-pilgrimage"
+  ],
+  "anime_ids": [
+    "bocchi-the-rock"
+  ],
+  "name_en": "Donguri Hiroba Park",
+  "name_jp": "どんぐりひろば公園",
+  "place_type": "nature",
+  "prefecture": "Tokyo",
+  "city": "Setagaya",
+  "lat": 35.6643383,
+  "lng": 139.6687236,
+  "address": "東京都世田谷区北沢",
+  "scene_note": "The small park next to the station used for the artist photograph scene, with the animal-shaped spring riders that appear in it.",
+  "match_confidence": "official",
+  "how_to_get_there": "Shimokitazawa Station, about 5 min walk north",
+  "best_time": "Late afternoon in spring or autumn; quiet on weekday mornings",
+  "visit_minutes": 20,
+  "free_entry": true,
+  "photo_rules": "Keep to the paths and avoid photographing children at the play equipment.",
+  "nearest_hotel_ids": [],
+  "images": [],
+  "notes": ""
+}

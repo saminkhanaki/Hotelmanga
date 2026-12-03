@@ -1,0 +1,50 @@
+{
+  "id": "nanzenji-aqueduct",
+  "type": "location",
+  "country": "JP",
+  "status": "verified",
+  "verified_by": "Samin",
+  "verified_on": "2026-12-03",
+  "updated": "2026-12-03",
+  "sources": [
+    {
+      "url": "https://kyotreat.jp/post-814",
+      "supports": "Kyoto guide listing the brick aqueduct as the aqueduct in the anime",
+      "accessed": "2026-12-02"
+    },
+    {
+      "url": "https://libert.co.jp/pilgrimage-guild/keion-anime-pilgrimage",
+      "supports": "Second independent pilgrimage guide with a photo-matched scene list",
+      "accessed": "2026-12-02"
+    },
+    {
+      "url": "https://www.openstreetmap.org/way/190871337",
+      "supports": "OpenStreetMap object used for the coordinates - © OpenStreetMap contributors",
+      "accessed": "2026-12-02"
+    }
+  ],
+  "interests": [
+    "anime-pilgrimage"
+  ],
+  "anime_ids": [
+    "k-on"
+  ],
+  "name_en": "Nanzenji Aqueduct",
+  "name_jp": "南禅寺水路閣",
+  "place_type": "landmark",
+  "prefecture": "Kyoto",
+  "city": "Kyoto",
+  "lat": 35.0105936,
+  "lng": 135.7940772,
+  "address": "京都市左京区南禅寺福地町",
+  "scene_note": "The brick canal viaduct crossing the temple grounds, drawn in the opening of the first season where the girls look out between the arches.",
+  "match_confidence": "well-documented",
+  "how_to_get_there": "Subway Tozai line Keage Station, about 10 min walk",
+  "best_time": "Early morning or late afternoon; deep green in May, autumn colour in November",
+  "visit_minutes": 45,
+  "free_entry": true,
+  "photo_rules": "Shooting from the public road is unrestricted; inside the temple keep quiet and avoid photographing worshippers.",
+  "nearest_hotel_ids": [],
+  "images": [],
+  "notes": ""
+}

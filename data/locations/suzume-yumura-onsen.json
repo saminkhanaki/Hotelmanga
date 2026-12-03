@@ -1,0 +1,50 @@
+{
+  "id": "suzume-yumura-onsen",
+  "type": "location",
+  "country": "JP",
+  "status": "verified",
+  "verified_by": "Samin",
+  "verified_on": "2026-12-03",
+  "updated": "2026-12-03",
+  "sources": [
+    {
+      "url": "https://locally.matcha-jp.com/en/26893",
+      "supports": "Source given by Samin in the 2-m4 review: names the place as a pilgrimage spot for the anime",
+      "accessed": "2026-12-03"
+    },
+    {
+      "url": "https://animenture.com/anime/20/1610",
+      "supports": "Source given by Samin in the 2-m4 review: names the place as a pilgrimage spot for the anime",
+      "accessed": "2026-12-03"
+    },
+    {
+      "url": "https://www.openstreetmap.org/way/115822894",
+      "supports": "OpenStreetMap object used for the coordinates - © OpenStreetMap contributors",
+      "accessed": "2026-12-02"
+    }
+  ],
+  "interests": [
+    "anime-pilgrimage"
+  ],
+  "anime_ids": [
+    "suzume"
+  ],
+  "name_en": "Yumura Onsen",
+  "name_jp": "湯平温泉",
+  "place_type": "onsen",
+  "prefecture": "Oita",
+  "city": "Yufu",
+  "lat": 33.1952964,
+  "lng": 131.3276478,
+  "address": "大分県由布市湯平温泉",
+  "scene_note": "This narrow hot-spring valley is the district where the two characters spend the night at a ryokan before the next door. The route through the valley, with the river running between the wooden inns, is the geography the film reproduces.",
+  "match_confidence": "official",
+  "how_to_get_there": "From Yufuin Station take a Yufu Town bus toward Yufu or Yumura and get off at the Yume no Yakata stop",
+  "best_time": "Late afternoon into the evening, when the ryokan lanterns come on along the valley; staying overnight is worth it",
+  "visit_minutes": 90,
+  "free_entry": false,
+  "photo_rules": "The street is freely photographable. Ryokan interiors are private - ask before shooting in any lobby or guest room.",
+  "nearest_hotel_ids": [],
+  "images": [],
+  "notes": ""
+}

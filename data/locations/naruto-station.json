@@ -1,0 +1,55 @@
+{
+  "id": "naruto-station",
+  "type": "location",
+  "country": "JP",
+  "status": "verified",
+  "verified_by": "Samin",
+  "verified_on": "2026-12-03",
+  "updated": "2026-12-03",
+  "sources": [
+    {
+      "url": "https://www.city.naruto.lg.jp/",
+      "supports": "Official Naruto City site - the station is the gateway to the town and the terminus of the JR Naruto line",
+      "accessed": "2026-12-02"
+    },
+    {
+      "url": "https://www.anitabi.jp/works/28",
+      "supports": "AniTabi anime pilgrimage map: lists JR Naruto Station as a starting point for the pilgrimage because of the name",
+      "accessed": "2026-12-02"
+    },
+    {
+      "url": "https://ja.wikipedia.org/wiki/%E9%B3%B4%E9%96%80%E9%A7%85",
+      "supports": "Japanese Wikipedia entry with the station and its station numbering",
+      "accessed": "2026-12-02"
+    },
+    {
+      "url": "https://www.openstreetmap.org/N/2990205858",
+      "supports": "OpenStreetMap object used for the coordinates - © OpenStreetMap contributors",
+      "accessed": "2026-12-02"
+    }
+  ],
+  "interests": [
+    "anime-pilgrimage"
+  ],
+  "anime_ids": [
+    "naruto"
+  ],
+  "name_en": "JR Naruto Station",
+  "name_jp": "JR鳴門駅",
+  "place_type": "station",
+  "prefecture": "Tokushima",
+  "city": "Naruto",
+  "lat": 34.1793599,
+  "lng": 134.608969,
+  "address": "徳島県鳴門市撫養町小桑島前浜",
+  "scene_note": "The last station of the JR Naruto line. Its name reads exactly like the name of the village the series is set in, which is why fans start their pilgrimage here.",
+  "match_confidence": "well-documented",
+  "how_to_get_there": "JR Naruto Station is on the Naruto Line between Tokushima and Takamatsu",
+  "best_time": "Weekday morning",
+  "visit_minutes": 20,
+  "free_entry": true,
+  "photo_rules": "Small station - do not block the ticket gate and ask staff before photographing the platform.",
+  "nearest_hotel_ids": [],
+  "images": [],
+  "notes": "scene reference: pilgrimage starting point (AniTabi anime pilgrimage map)"
+}

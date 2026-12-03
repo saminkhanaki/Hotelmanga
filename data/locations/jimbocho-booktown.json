@@ -1,0 +1,44 @@
+{
+  "id": "jimbocho-booktown",
+  "type": "location",
+  "country": "JP",
+  "status": "verified",
+  "verified_by": "Samin",
+  "verified_on": "2026-12-03",
+  "updated": "2026-12-03",
+  "sources": [
+    {
+      "url": "https://www.openstreetmap.org/node/6186649798",
+      "supports": "OpenStreetMap object used for the coordinates and the address - © OpenStreetMap contributors",
+      "accessed": "2026-12-02"
+    },
+    {
+      "url": "https://www.tokyometro.jp/lang_en/station/jimbocho/",
+      "supports": "Official page of the place itself",
+      "accessed": "2026-12-02"
+    }
+  ],
+  "interests": [
+    "manga-culture",
+    "traditional-culture"
+  ],
+  "anime_ids": [],
+  "name_en": "Jimbocho Book Town",
+  "name_jp": "神保町",
+  "place_type": "street",
+  "prefecture": "Tokyo",
+  "city": "Chiyoda",
+  "lat": 35.6959273,
+  "lng": 139.7572047,
+  "address": "",
+  "scene_note": "A district of around 200 bookshops, many of them old and specialised in manga, art books and second-hand literature.",
+  "match_confidence": "well-documented",
+  "how_to_get_there": "Jimbocho Station (Toei Shinjuku / Tokyo Metro Hanzomon / Toei Mita), 5 min walk",
+  "best_time": "Weekday afternoon; several shops rest on Sundays",
+  "visit_minutes": 90,
+  "free_entry": true,
+  "photo_rules": "Keep to the aisles and do not photograph customers; ask before shooting shop interiors.",
+  "nearest_hotel_ids": [],
+  "images": [],
+  "notes": "Traditional culture / otaku-area location (no anime link). OSM name: 神保町."
+}

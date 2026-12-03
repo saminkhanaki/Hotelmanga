@@ -1,0 +1,43 @@
+{
+  "id": "beppu-onsen",
+  "type": "location",
+  "country": "JP",
+  "status": "verified",
+  "verified_by": "Samin",
+  "verified_on": "2026-12-03",
+  "updated": "2026-12-03",
+  "sources": [
+    {
+      "url": "https://ja.wikipedia.org/wiki/%E5%88%A5%E5%BA%9C%E6%B8%A9%E6%B3%89",
+      "supports": "Japanese Wikipedia article on the place: name, location and background",
+      "accessed": "2026-12-03"
+    },
+    {
+      "url": "https://www.openstreetmap.org/way/338231731",
+      "supports": "OpenStreetMap object used for the coordinates - © OpenStreetMap contributors",
+      "accessed": "2026-12-03"
+    }
+  ],
+  "interests": [
+    "onsen"
+  ],
+  "anime_ids": [],
+  "name_en": "Beppu Hot Springs",
+  "name_jp": "別府温泉",
+  "place_type": "onsen",
+  "prefecture": "Oita",
+  "city": "Beppu",
+  "lat": 33.277449,
+  "lng": 131.5059764,
+  "address": "",
+  "scene_note": "A hot-spring town of more than a thousand different springs, with the 'seven wonders of Beppu' tours that go into the steaming mud fields.",
+  "match_confidence": "well-documented",
+  "how_to_get_there": "JR Beppu Station, 10 min walk",
+  "best_time": "Late afternoon; the steam from the fields is best in the cool evening air",
+  "visit_minutes": 150,
+  "free_entry": true,
+  "photo_rules": "The town is free to walk. Keep to the marked paths in the hot fields - the ground is unstable and very hot.",
+  "nearest_hotel_ids": [],
+  "images": [],
+  "notes": "Traditional culture / otaku-area location (no anime link). OSM name: 洗心会別府温泉病院. Point fixed in 2-m4 round 2: point was a hospital; now Takegawara Onsen, the old public bath in central Beppu."
+}

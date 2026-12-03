@@ -1,0 +1,43 @@
+{
+  "id": "kawasaki-daishi",
+  "type": "location",
+  "country": "JP",
+  "status": "verified",
+  "verified_by": "Samin",
+  "verified_on": "2026-12-03",
+  "updated": "2026-12-03",
+  "sources": [
+    {
+      "url": "https://ja.wikipedia.org/wiki/%E5%B9%B3%E9%96%93%E5%AF%BA",
+      "supports": "Japanese Wikipedia article on the place: name, location and background",
+      "accessed": "2026-12-03"
+    },
+    {
+      "url": "https://www.openstreetmap.org/node/7878805493",
+      "supports": "OpenStreetMap object used for the coordinates and the address - © OpenStreetMap contributors",
+      "accessed": "2026-12-02"
+    }
+  ],
+  "interests": [
+    "traditional-culture"
+  ],
+  "anime_ids": [],
+  "name_en": "Kawasaki Daishi Temple",
+  "name_jp": "川崎大師",
+  "place_type": "temple",
+  "prefecture": "Kanagawa",
+  "city": "Kawasaki",
+  "lat": 35.5357943,
+  "lng": 139.7260897,
+  "address": "",
+  "scene_note": "A busy temple in Kawasaki known for its year-end lucky bamboo-grass market and its seven lucky deities.",
+  "match_confidence": "well-documented",
+  "how_to_get_there": "JR Kawasaki Station, 10 min walk, or the Daishi-mae bus stop",
+  "best_time": "Early January for the bamboo market; quiet on weekday mornings otherwise",
+  "visit_minutes": 45,
+  "free_entry": true,
+  "photo_rules": "Free entry. Be respectful in the worship halls and ask before photographing the main hall.",
+  "nearest_hotel_ids": [],
+  "images": [],
+  "notes": "Traditional culture / otaku-area location (no anime link). OSM name: 川崎大師."
+}

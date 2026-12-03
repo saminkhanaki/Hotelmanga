@@ -1,0 +1,50 @@
+{
+  "id": "jeugia-sanjo",
+  "type": "location",
+  "country": "JP",
+  "status": "verified",
+  "verified_by": "Samin",
+  "verified_on": "2026-12-03",
+  "updated": "2026-12-03",
+  "sources": [
+    {
+      "url": "https://kyotreat.jp/post-4665",
+      "supports": "Kyoto guide naming the shop as the instrument store in the anime",
+      "accessed": "2026-12-02"
+    },
+    {
+      "url": "https://libert.co.jp/pilgrimage-guild/keion-anime-pilgrimage",
+      "supports": "Independent pilgrimage guide describing the instrument floor in the basement",
+      "accessed": "2026-12-02"
+    },
+    {
+      "url": "https://www.openstreetmap.org/way/205863197",
+      "supports": "OpenStreetMap object used for the coordinates - © OpenStreetMap contributors",
+      "accessed": "2026-12-03"
+    }
+  ],
+  "interests": [
+    "anime-pilgrimage"
+  ],
+  "anime_ids": [
+    "k-on"
+  ],
+  "name_en": "JEUGIA Sanjo Store",
+  "name_jp": "JEUGIA三条本店",
+  "place_type": "shop",
+  "prefecture": "Kyoto",
+  "city": "Kyoto",
+  "lat": 35.0083066,
+  "lng": 135.7677087,
+  "address": "",
+  "scene_note": "The real Kyoto instrument shop that appears in the anime, where the heroines meet the guitars they carry through the series. The music floor is on the first basement level.",
+  "match_confidence": "well-documented",
+  "how_to_get_there": "Subway Tozai line Shijō-shiromachi Station, about 5 min walk",
+  "best_time": "Late afternoon; closed on Thursdays",
+  "visit_minutes": 30,
+  "free_entry": true,
+  "photo_rules": "Ask staff before photographing inside and do not point the camera at other customers.",
+  "nearest_hotel_ids": [],
+  "images": [],
+  "notes": "Point fixed in 2-m4 round 3: Samin: the shop is right but the point was 700 m off (the old OSM shop entry is gone). The shop is in the MOVIX Kyoto building on Shinkyogoku (22 m from Samin's point); the old address was dropped because it may be out of date."
+}
