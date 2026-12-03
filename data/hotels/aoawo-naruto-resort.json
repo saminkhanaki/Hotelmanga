@@ -2,7 +2,7 @@
   "id": "aoawo-naruto-resort",
   "type": "hotel",
   "country": "JP",
-  "status": "draft",
+  "status": "verified",
   "sources": [
     {
       "url": "https://hotelmanga.com/stay/aoawo-naruto-resort.html",
@@ -10,18 +10,13 @@
       "accessed": "2026-12-02"
     },
     {
-      "url": "https://msearch.gsi.go.jp/address-search/AddressSearch?q=%E5%BE%B3%E5%B3%B6%E7%9C%8C%E9%B3%B4%E9%96%80%E5%B8%82%E9%B3%B4%E9%96%80%E7%94%BA%E5%9C%9F%E4%BD%90%E6%B3%8A%E6%B5%A6%E5%AD%97%E5%A4%A7%E6%AF%9B16-45",
-      "supports": "Coordinates: GSI address search (出典：国土地理院), matched \"徳島県鳴門市鳴門町土佐泊浦大毛１６番地\" (lot (banchi)).",
-      "accessed": "2026-12-03"
-    },
-    {
-      "url": "https://www.openstreetmap.org/?mlat=34.217056&mlon=134.629395#map=18/34.217056/134.629395",
-      "supports": "OpenStreetMap map at the stored coordinates (hotel not mapped by name in OSM).",
+      "url": "https://www.openstreetmap.org/way/310459893",
+      "supports": "Coordinates: OpenStreetMap object of the hotel - © OpenStreetMap contributors",
       "accessed": "2026-12-03"
     }
   ],
-  "verified_by": null,
-  "verified_on": null,
+  "verified_by": "Samin",
+  "verified_on": "2026-12-03",
   "updated": "2026-12-03",
   "name_en": "AoAwo Naruto Resort",
   "name_jp": "アオアヲ ナルト リゾート",
@@ -32,8 +27,8 @@
   "prefecture": "Tokushima",
   "city": "Naruto",
   "neighbourhood": "",
-  "lat": 34.217056,
-  "lng": 134.629395,
+  "lat": 34.2201658,
+  "lng": 134.6329325,
   "address": "Oge-16-45 Narutocho Tosadomariura, Naruto, Tokushima 772-0053",
   "price_band": "mid",
   "price_note": "¥15,000–¥35,000 / person per night (meal plans vary; seasonal pricing)",
@@ -61,5 +56,5 @@
       "source_and_licence": "Existing image of our own site; licence to be confirmed in Part 5."
     }
   ],
-  "notes": "Old Booking.com affiliate link (cancelled aid): https://tidd.ly/4sGeqps Nearby (from page): Naruto Whirlpools (~5 min by car); Otsuka Art Museum (adjacent); Ryozenji Temple / Shikoku 88 Pilgrimage Temple 1 (~10 min) Access (from page): JR Naruto Station (hotel shuttle ~15 min); Tokushima Airport (hotel shuttle ~25 min); Kosoku Naruto bus stop (shuttle ~10 min) Page tags: Naruto, Tokushima Official site on page: aoawo-naruto.com anime_ids and location_ids are filled in 2-m3 and 2-m6. [coords] Coordinates from the GSI address search (lot (banchi)); 491 m from the Google Maps position - rural/area-level match, accepted by Samin 2026-12-03."
+  "notes": "Old Booking.com affiliate link (cancelled aid): https://tidd.ly/4sGeqps Nearby (from page): Naruto Whirlpools (~5 min by car); Otsuka Art Museum (adjacent); Ryozenji Temple / Shikoku 88 Pilgrimage Temple 1 (~10 min) Access (from page): JR Naruto Station (hotel shuttle ~15 min); Tokushima Airport (hotel shuttle ~25 min); Kosoku Naruto bus stop (shuttle ~10 min) Page tags: Naruto, Tokushima Official site on page: aoawo-naruto.com anime_ids and location_ids are filled in 2-m3 and 2-m6. [coords] Coordinates from OpenStreetMap: the hotel building in OSM (アオアヲナルトリゾート) (2-m4, 250 m rule)."
 }

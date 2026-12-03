@@ -2,7 +2,7 @@
   "id": "sekizenkan-ryokan",
   "type": "hotel",
   "country": "JP",
-  "status": "draft",
+  "status": "verified",
   "sources": [
     {
       "url": "https://hotelmanga.com/stay/sekizenkan-ryokan.html",
@@ -10,18 +10,13 @@
       "accessed": "2026-12-02"
     },
     {
-      "url": "https://msearch.gsi.go.jp/address-search/AddressSearch?q=%E7%BE%A4%E9%A6%AC%E7%9C%8C%E5%90%BE%E5%A6%BB%E9%83%A1%E4%B8%AD%E4%B9%8B%E6%9D%A1%E7%94%BA%E5%9B%9B%E4%B8%874236",
-      "supports": "Coordinates: GSI address search (出典：国土地理院), matched \"群馬県中之条町四万\" (town/village area only).",
-      "accessed": "2026-12-03"
-    },
-    {
-      "url": "https://www.openstreetmap.org/?mlat=36.689247&mlon=138.764984#map=18/36.689247/138.764984",
-      "supports": "OpenStreetMap map at the stored coordinates (hotel not mapped by name in OSM).",
+      "url": "https://www.openstreetmap.org/way/764563075",
+      "supports": "Coordinates: OpenStreetMap object of the hotel - © OpenStreetMap contributors",
       "accessed": "2026-12-03"
     }
   ],
-  "verified_by": null,
-  "verified_on": null,
+  "verified_by": "Samin",
+  "verified_on": "2026-12-03",
   "updated": "2026-12-03",
   "name_en": "Sekizenkan Ryokan",
   "name_jp": "",
@@ -35,8 +30,8 @@
   "prefecture": "Gunma",
   "city": "Nakanojo",
   "neighbourhood": "Shima Onsen",
-  "lat": 36.689247,
-  "lng": 138.764984,
+  "lat": 36.6863058,
+  "lng": 138.773405,
   "address": "4236 Shima, Nakanojo, Agatsuma District, Gunma Prefecture",
   "price_band": "premium",
   "price_note": "¥20,000–¥45,000 per person per night (dinner + breakfast)",
@@ -60,5 +55,5 @@
       "source_and_licence": "Existing image of our own site; licence to be confirmed in Part 5."
     }
   ],
-  "notes": "Access (from page): Nakanojo Station (Agatsuma Line) — ~40 min by bus · Transfer at Takasaki (Shinkansen) Listing tagline from stay.html: Spirited Away · Real-Life Bathhouse Inspiration Page tags: Spirited Away anime_ids and location_ids are filled in 2-m3 and 2-m6. [coords] Coordinates from the GSI address search (town/village area only); 848 m from the Google Maps position - rural/area-level match, accepted by Samin 2026-12-03. City corrected from \"Shima\" (Shima is the onsen district of Nakanojo)."
+  "notes": "Access (from page): Nakanojo Station (Agatsuma Line) — ~40 min by bus · Transfer at Takasaki (Shinkansen) Listing tagline from stay.html: Spirited Away · Real-Life Bathhouse Inspiration Page tags: Spirited Away anime_ids and location_ids are filled in 2-m3 and 2-m6. [coords] Coordinates from OpenStreetMap: the inn in OSM (積善館) (2-m4, 250 m rule)."
 }
