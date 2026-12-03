@@ -1,0 +1,43 @@
+{
+  "id": "shimoguri-shimotsuki-matsuri",
+  "type": "event",
+  "country": "JP",
+  "status": "verified",
+  "verified_by": "Samin",
+  "verified_on": "2026-12-04",
+  "updated": "2026-12-04",
+  "sources": [
+    {
+      "url": "https://shimotsukimatsuri.com/",
+      "supports": "The festival's own site with the 2026 calendar: the Shimoguri shrine's festival on 13 December",
+      "accessed": "2026-12-03"
+    },
+    {
+      "url": "https://www.city.iida.lg.jp/site/bunkazai/20261101.html",
+      "supports": "Iida City's official page listing the 2026 dates of the eight shrines of the festival, Shimoguri on 13 December",
+      "accessed": "2026-12-03"
+    },
+    {
+      "url": "https://www.openstreetmap.org/way/870648841",
+      "supports": "OpenStreetMap object used for the coordinates - © OpenStreetMap contributors",
+      "accessed": "2026-12-03"
+    }
+  ],
+  "name": "Shimoguri Shimotsuki Festival",
+  "kind": "festival",
+  "anime_ids": [
+    "spirited-away"
+  ],
+  "city": "Iida",
+  "prefecture": "Nagano",
+  "venue": "拾五社大明神",
+  "lat": 35.3748315,
+  "lng": 137.9861556,
+  "recurrence": "annual",
+  "start": "2026-12-13",
+  "end": "2026-12-14",
+  "typical_month": 12,
+  "official_url": "https://shimotsukimatsuri.com/",
+  "confirmed_for_year": 2026,
+  "notes": "One of the eight Toyama valley shrines of the Shimotsuki festival; the night of the gods bathing is the model for the bathhouse world of Spirited Away. Venue as printed by the organiser: 下栗拾五社大明神 (Shimoguri Jūgosha Daimyōjin)."
+}

@@ -1,0 +1,38 @@
+{
+  "id": "2026-detective-conan-30th-exhibition-nagoya",
+  "type": "event",
+  "country": "JP",
+  "status": "verified",
+  "verified_by": "Samin",
+  "verified_on": "2026-12-04",
+  "updated": "2026-12-04",
+  "sources": [
+    {
+      "url": "https://tvconanten-30th.jp/",
+      "supports": "The exhibition's own site: the tour list with the Nagoya session from 12 December 2026 to 11 January 2027 at the Kanayama South Building, organiser 放送30周年記念TVアニメ「名探偵コナン」展製作委員会",
+      "accessed": "2026-12-03"
+    },
+    {
+      "url": "https://www.openstreetmap.org/way/178288366",
+      "supports": "OpenStreetMap object used for the coordinates - © OpenStreetMap contributors",
+      "accessed": "2026-12-03"
+    }
+  ],
+  "name": "Detective Conan 30th Anniversary Exhibition (Nagoya)",
+  "kind": "exhibition",
+  "anime_ids": [
+    "detective-conan"
+  ],
+  "city": "Nagoya",
+  "prefecture": "Aichi",
+  "venue": "金山南ビル",
+  "lat": 35.1426673,
+  "lng": 136.9000241,
+  "recurrence": "one-off",
+  "start": "2026-12-12",
+  "end": "2027-01-11",
+  "typical_month": 12,
+  "official_url": "https://tvconanten-30th.jp/",
+  "confirmed_for_year": 2026,
+  "notes": "Touring exhibition with twelve Japanese venues and overseas legs. The hall is closed on 31 December and 1 January. Venue as printed by the organiser: 金山南ビル美術館棟（旧 名古屋ボストン美術館）. The hall is inside the Kanayama South Building, the former Nagoya Boston Museum."
+}

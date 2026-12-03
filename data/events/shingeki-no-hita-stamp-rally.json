@@ -1,0 +1,38 @@
+{
+  "id": "shingeki-no-hita-stamp-rally",
+  "type": "event",
+  "country": "JP",
+  "status": "verified",
+  "verified_by": "Samin",
+  "verified_on": "2026-12-04",
+  "updated": "2026-12-04",
+  "sources": [
+    {
+      "url": "https://oidehita.com/archives/63005",
+      "supports": "Hita City Tourism Association: the stamp rally (Ver.2 booklet), the 20 stamp spots in the town and the start point at the tourist information centre",
+      "accessed": "2026-12-03"
+    },
+    {
+      "url": "https://www.openstreetmap.org/node/4969531433",
+      "supports": "OpenStreetMap object used for the coordinates - © OpenStreetMap contributors",
+      "accessed": "2026-12-03"
+    }
+  ],
+  "name": "Attack on Hita Stamp Rally",
+  "kind": "pilgrimage-stamp-rally",
+  "anime_ids": [
+    "attack-on-titan"
+  ],
+  "city": "Hita",
+  "prefecture": "Oita",
+  "venue": "日田市観光協会",
+  "lat": 33.3173991,
+  "lng": 130.9383441,
+  "recurrence": "annual",
+  "start": null,
+  "end": null,
+  "typical_month": 4,
+  "official_url": "https://oidehita.com/archives/63005",
+  "confirmed_for_year": null,
+  "notes": "Runs through the year with a stamp booklet bought at the Hita tourist information centre; the town also runs a shuttle taxi tour between the statues and the museum. Venue as printed by the organiser: 日田市内の20店舗 (start at 日田市観光案内所). The stamp rally starts at the Hita tourist information centre in the tourism association building."
+}

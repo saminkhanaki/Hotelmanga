@@ -1,0 +1,41 @@
+{
+  "id": "chichibu-night-festival",
+  "type": "event",
+  "country": "JP",
+  "status": "verified",
+  "verified_by": "Samin",
+  "verified_on": "2026-12-04",
+  "updated": "2026-12-04",
+  "sources": [
+    {
+      "url": "https://navi.city.chichibu.lg.jp/info/2026/10/31171/",
+      "supports": "Chichibu City's official tourist guide: the eve festival on 2 December and the main festival on 3 December 2026, with the fireworks at 19:00 on the 2nd and about 4,000 shells on the 3rd from 19:30, inside Hitsuyama Park",
+      "accessed": "2026-12-03"
+    },
+    {
+      "url": "https://www.chichibuji.gr.jp/yomaturi2026/",
+      "supports": "The Chichibu tourism and shrine body: the six floats and the big drums, and the pulling of the floats up Dangozaka",
+      "accessed": "2026-12-03"
+    },
+    {
+      "url": "https://www.openstreetmap.org/way/293866479",
+      "supports": "OpenStreetMap object used for the coordinates - © OpenStreetMap contributors",
+      "accessed": "2026-12-03"
+    }
+  ],
+  "name": "Chichibu Night Festival",
+  "kind": "festival",
+  "anime_ids": [],
+  "city": "Chichibu",
+  "prefecture": "Saitama",
+  "venue": "秩父神社",
+  "lat": 35.9975821,
+  "lng": 139.0842446,
+  "recurrence": "annual",
+  "start": "2026-12-02",
+  "end": "2026-12-03",
+  "typical_month": 12,
+  "official_url": "https://navi.city.chichibu.lg.jp/info/2026/10/31171/",
+  "confirmed_for_year": 2026,
+  "notes": "A 350 year old festival; road restrictions and temporary parking apply across central Chichibu on both days."
+}

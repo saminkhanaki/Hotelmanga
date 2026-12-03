@@ -1,0 +1,36 @@
+{
+  "id": "gujo-odori",
+  "type": "event",
+  "country": "JP",
+  "status": "verified",
+  "verified_by": "Samin",
+  "verified_on": "2026-12-04",
+  "updated": "2026-12-04",
+  "sources": [
+    {
+      "url": "https://www.gujohachiman.com/kanko/odori_schedule.html",
+      "supports": "The Gujo Hachiman Tourism Association's page: the 2026 season runs 30 nights from the opening on 11 July to the closing on 5 September, with the all-night Obon dances on 13 to 16 August",
+      "accessed": "2026-12-03"
+    },
+    {
+      "url": "https://www.openstreetmap.org/node/4829451724",
+      "supports": "OpenStreetMap object used for the coordinates - © OpenStreetMap contributors",
+      "accessed": "2026-12-03"
+    }
+  ],
+  "name": "Gujo Odori (Gujo Hachiman Bon Odori)",
+  "kind": "festival",
+  "anime_ids": [],
+  "city": "Gujo",
+  "prefecture": "Gifu",
+  "venue": "郡上市八幡町",
+  "lat": 35.749491,
+  "lng": 136.9587515,
+  "recurrence": "annual",
+  "start": "2026-07-11",
+  "end": "2026-09-05",
+  "typical_month": 8,
+  "official_url": "https://www.gujohachiman.com/kanko/odori_schedule.html",
+  "confirmed_for_year": 2026,
+  "notes": "The all-night dances around the Obon holiday are the main draw; the season is usually counted as August. OpenStreetMap note: The point is the same one the site's verified Gujo Hachiman place uses (OpenStreetMap name 郡上八幡), in the middle of the dance area."
+}

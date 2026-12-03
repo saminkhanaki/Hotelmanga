@@ -1,0 +1,36 @@
+{
+  "id": "enoshima-tenno-matsuri",
+  "type": "event",
+  "country": "JP",
+  "status": "verified",
+  "verified_by": "Samin",
+  "verified_on": "2026-12-04",
+  "updated": "2026-12-04",
+  "sources": [
+    {
+      "url": "http://enoshimajinja.or.jp/omatsuri/",
+      "supports": "The shrine's own festival page: the divine procession of the Yasaka shrine festival on 12 July 2026, the main festival on the second Sunday, with the procession crossing the water from Benten bridge to Kojima shrine",
+      "accessed": "2026-12-03"
+    },
+    {
+      "url": "https://www.openstreetmap.org/relation/7397603",
+      "supports": "OpenStreetMap object used for the coordinates - © OpenStreetMap contributors",
+      "accessed": "2026-12-03"
+    }
+  ],
+  "name": "Enoshima Tenno Festival (Yasaka Shrine Festival)",
+  "kind": "festival",
+  "anime_ids": [],
+  "city": "Fujisawa",
+  "prefecture": "Kanagawa",
+  "venue": "江島神社",
+  "lat": 35.3003396,
+  "lng": 139.4798445,
+  "recurrence": "annual",
+  "start": "2026-07-12",
+  "end": "2026-07-14",
+  "typical_month": 7,
+  "official_url": "http://enoshimajinja.or.jp/omatsuri/",
+  "confirmed_for_year": 2026,
+  "notes": "The shrine's own name for the festival is 八坂神社例祭 / 神幸祭; the site only answers over plain http."
+}

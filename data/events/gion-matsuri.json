@@ -1,0 +1,46 @@
+{
+  "id": "gion-matsuri",
+  "type": "event",
+  "country": "JP",
+  "status": "verified",
+  "verified_by": "Samin",
+  "verified_on": "2026-12-04",
+  "updated": "2026-12-04",
+  "sources": [
+    {
+      "url": "https://ja.kyoto.travel/event/major/gion/",
+      "supports": "Kyoto City's official tourism site: the festival runs from 1 to 31 July, with the float processions on 17 and 24 July 2026",
+      "accessed": "2026-12-03"
+    },
+    {
+      "url": "https://ja.kyoto.travel/event/major/gion/seat.php",
+      "supports": "Kyoto City's official page with the 2026 procession routes and times",
+      "accessed": "2026-12-03"
+    },
+    {
+      "url": "https://www.yasaka-jinja.or.jp/",
+      "supports": "Yasaka shrine's own site: the head shrine of the Gion faith",
+      "accessed": "2026-12-03"
+    },
+    {
+      "url": "https://www.openstreetmap.org/way/328903218",
+      "supports": "OpenStreetMap object used for the coordinates - © OpenStreetMap contributors",
+      "accessed": "2026-12-03"
+    }
+  ],
+  "name": "Gion Matsuri (Gion Festival)",
+  "kind": "festival",
+  "anime_ids": [],
+  "city": "Kyoto",
+  "prefecture": "Kyoto",
+  "venue": "八坂神社",
+  "lat": 35.0036027,
+  "lng": 135.7782611,
+  "recurrence": "annual",
+  "start": "2026-07-01",
+  "end": "2026-07-31",
+  "typical_month": 7,
+  "official_url": "https://ja.kyoto.travel/event/major/gion/",
+  "confirmed_for_year": 2026,
+  "notes": "The organiser's own site could not be opened (certificate error), so the city's tourism site is the source of record. The floats parade through the city centre; the point sits on the head shrine."
+}

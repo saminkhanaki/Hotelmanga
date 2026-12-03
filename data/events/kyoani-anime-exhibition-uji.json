@@ -1,0 +1,39 @@
+{
+  "id": "kyoani-anime-exhibition-uji",
+  "type": "event",
+  "country": "JP",
+  "status": "verified",
+  "verified_by": "Samin",
+  "verified_on": "2026-12-04",
+  "updated": "2026-12-04",
+  "sources": [
+    {
+      "url": "https://www.kyotoanimation.co.jp/event/kyoani-anime-exhibition",
+      "supports": "The studio's own page: the Uji store exhibition from 28 November 2026 with three periods (to 31 December, 31 January and 28 February 2027) showing production art of Kyoto Animation works, free entry",
+      "accessed": "2026-12-03"
+    },
+    {
+      "url": "https://www.openstreetmap.org/way/176742296",
+      "supports": "OpenStreetMap object used for the coordinates - © OpenStreetMap contributors",
+      "accessed": "2026-12-03"
+    }
+  ],
+  "name": "Kyoto Animation Anime Art Exhibition (Uji)",
+  "kind": "exhibition",
+  "anime_ids": [
+    "k-on",
+    "sound-euphonium"
+  ],
+  "city": "Uji",
+  "prefecture": "Kyoto",
+  "venue": "アル・プラザ宇治東",
+  "lat": 34.90228,
+  "lng": 135.8022213,
+  "recurrence": "annual",
+  "start": "2026-11-28",
+  "end": "2027-02-28",
+  "typical_month": 11,
+  "official_url": "https://www.kyotoanimation.co.jp/event/kyoani-anime-exhibition",
+  "confirmed_for_year": 2026,
+  "notes": "The same show runs in other stores with slightly different dates; the studio does not say which series appear in each store. Venue as printed by the organiser: 平和書店 アル・プラザ宇治東店（3F）."
+}

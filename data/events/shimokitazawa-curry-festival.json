@@ -1,0 +1,43 @@
+{
+  "id": "shimokitazawa-curry-festival",
+  "type": "event",
+  "country": "JP",
+  "status": "verified",
+  "verified_by": "Samin",
+  "verified_on": "2026-12-04",
+  "updated": "2026-12-04",
+  "sources": [
+    {
+      "url": "https://shimokitazawa-curryfes.com/",
+      "supports": "The festival's own site: the 2026 edition ran 18 days from 8 to 25 October 2026 with 135 shops taking part, organiser 下北沢カレーフェスティバル実行委員会",
+      "accessed": "2026-12-03"
+    },
+    {
+      "url": "https://prtimes.jp/main/html/rd/p/000000048.000056349.html",
+      "supports": "The organiser's press release about the festival's collaboration with the series and the map of the model spots",
+      "accessed": "2026-12-03"
+    },
+    {
+      "url": "https://www.openstreetmap.org/way/161041763",
+      "supports": "OpenStreetMap object used for the coordinates - © OpenStreetMap contributors",
+      "accessed": "2026-12-03"
+    }
+  ],
+  "name": "Shimokitazawa Curry Festival",
+  "kind": "festival",
+  "anime_ids": [
+    "bocchi-the-rock"
+  ],
+  "city": "Setagaya",
+  "prefecture": "Tokyo",
+  "venue": "下北沢駅",
+  "lat": 35.6612659,
+  "lng": 139.6669207,
+  "recurrence": "annual",
+  "start": "2026-10-08",
+  "end": "2026-10-25",
+  "typical_month": 10,
+  "official_url": "https://shimokitazawa-curryfes.com/",
+  "confirmed_for_year": 2026,
+  "notes": "Held every October since 2012 with a paper stamp rally through the shops. The Bocchi the Rock! collaboration and its model-location curry map were part of an earlier edition. Venue as printed by the organiser: 下北沢駅周辺の飲食店・下北沢リンクパークほか."
+}

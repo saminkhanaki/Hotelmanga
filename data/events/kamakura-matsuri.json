@@ -1,0 +1,43 @@
+{
+  "id": "kamakura-matsuri",
+  "type": "event",
+  "country": "JP",
+  "status": "verified",
+  "verified_by": "Samin",
+  "verified_on": "2026-12-04",
+  "updated": "2026-12-04",
+  "sources": [
+    {
+      "url": "https://www.trip-kamakura.com/subsite/detail.php?id=8",
+      "supports": "The Kamakura City Tourism Association's page for the 68th festival: it runs from the second to the third Sunday of April around Tsurugaoka Hachimangu, with the procession on 12 April 2026 and the horse-riding on 19 April",
+      "accessed": "2026-12-03"
+    },
+    {
+      "url": "https://www.trip-kamakura.com/subsite/topics.php?id=64",
+      "supports": "The tourism association's page on the procession, which starts at Wakamiya Oji",
+      "accessed": "2026-12-03"
+    },
+    {
+      "url": "https://www.openstreetmap.org/way/34550401",
+      "supports": "OpenStreetMap object used for the coordinates - © OpenStreetMap contributors",
+      "accessed": "2026-12-03"
+    }
+  ],
+  "name": "Kamakura Matsuri (Kamakura Festival)",
+  "kind": "festival",
+  "anime_ids": [
+    "slam-dunk"
+  ],
+  "city": "Kamakura",
+  "prefecture": "Kanagawa",
+  "venue": "鶴岡八幡宮",
+  "lat": 35.3251836,
+  "lng": 139.5561787,
+  "recurrence": "annual",
+  "start": "2026-04-12",
+  "end": "2026-04-19",
+  "typical_month": 4,
+  "official_url": "https://www.trip-kamakura.com/subsite/detail.php?id=8",
+  "confirmed_for_year": 2026,
+  "notes": "Kamakura is the town of the Slam Dunk crossing; the city keeps the crowds away from the crossing itself and does not run anime events. The tie is by place: this is a town festival in the town the anime is set in, not an anime event."
+}

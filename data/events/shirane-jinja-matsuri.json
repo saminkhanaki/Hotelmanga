@@ -1,0 +1,38 @@
+{
+  "id": "shirane-jinja-matsuri",
+  "type": "event",
+  "country": "JP",
+  "status": "verified",
+  "verified_by": "Samin",
+  "verified_on": "2026-12-04",
+  "updated": "2026-12-04",
+  "sources": [
+    {
+      "url": "https://shiranejinja.jp/event/",
+      "supports": "The shrine's own page of yearly events: the Shirane shrine festival on 17 and 18 July with the rites in the grounds and the procession through the town of Kusatsu",
+      "accessed": "2026-12-03"
+    },
+    {
+      "url": "https://www.openstreetmap.org/node/4401906105",
+      "supports": "OpenStreetMap object used for the coordinates - © OpenStreetMap contributors",
+      "accessed": "2026-12-03"
+    }
+  ],
+  "name": "Shirane Shrine Festival (Kusatsu)",
+  "kind": "festival",
+  "anime_ids": [
+    "demon-slayer"
+  ],
+  "city": "Kusatsu",
+  "prefecture": "Gunma",
+  "venue": "白根神社",
+  "lat": 35.482608,
+  "lng": 139.5484968,
+  "recurrence": "annual",
+  "start": "2026-07-17",
+  "end": "2026-07-18",
+  "typical_month": 7,
+  "official_url": "https://shiranejinja.jp/event/",
+  "confirmed_for_year": 2026,
+  "notes": "Kusatsu is one of the onsen towns in the database; the larger August festival of the town could not be confirmed on an official page. The tie is by place: this is a town festival in the town the anime is set in, not an anime event."
+}

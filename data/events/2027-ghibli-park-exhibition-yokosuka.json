@@ -1,0 +1,45 @@
+{
+  "id": "2027-ghibli-park-exhibition-yokosuka",
+  "type": "event",
+  "country": "JP",
+  "status": "verified",
+  "verified_by": "Samin",
+  "verified_on": "2026-12-04",
+  "updated": "2026-12-04",
+  "sources": [
+    {
+      "url": "https://ghiblipark-exhibition.jp/yokosuka/index.html",
+      "supports": "The exhibition's own site: the Yokosuka session from 11 February to 14 May 2027 at the Yokosuka Museum of Art, organiser ジブリパーク展横須賀実行委員会",
+      "accessed": "2026-12-03"
+    },
+    {
+      "url": "https://ghiblipark-exhibition.jp/",
+      "supports": "The series site: the Yokosuka edition and the finished Osaka edition of 18 July to 26 September 2026",
+      "accessed": "2026-12-03"
+    },
+    {
+      "url": "https://www.openstreetmap.org/relation/19193052",
+      "supports": "OpenStreetMap object used for the coordinates - © OpenStreetMap contributors",
+      "accessed": "2026-12-03"
+    }
+  ],
+  "name": "Ghibli Park Exhibition (Yokosuka)",
+  "kind": "exhibition",
+  "anime_ids": [
+    "spirited-away",
+    "my-neighbor-totoro",
+    "princess-mononoke"
+  ],
+  "city": "Yokosuka",
+  "prefecture": "Kanagawa",
+  "venue": "横須賀美術館",
+  "lat": 35.2596667,
+  "lng": 139.7380107,
+  "recurrence": "one-off",
+  "start": "2027-02-11",
+  "end": "2027-05-14",
+  "typical_month": 2,
+  "official_url": "https://ghiblipark-exhibition.jp/yokosuka/index.html",
+  "confirmed_for_year": 2027,
+  "notes": "Second leg of a new touring show that replaces the older Ghibli Park exhibition series."
+}

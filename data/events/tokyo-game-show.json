@@ -1,0 +1,41 @@
+{
+  "id": "tokyo-game-show",
+  "type": "event",
+  "country": "JP",
+  "status": "verified",
+  "verified_by": "Samin",
+  "verified_on": "2026-12-04",
+  "updated": "2026-12-04",
+  "sources": [
+    {
+      "url": "https://tgs.cesa.or.jp/jp",
+      "supports": "The organiser's site: TOKYO GAME SHOW 2027 is scheduled for 16 to 20 September 2027, organiser CESA",
+      "accessed": "2026-12-03"
+    },
+    {
+      "url": "https://tgs.cesa.or.jp/2026/news/detail/00069",
+      "supports": "The organiser's closing release for 2026 announcing the 2027 dates and the Makuhari Messe venue",
+      "accessed": "2026-12-03"
+    },
+    {
+      "url": "https://www.openstreetmap.org/relation/16117426",
+      "supports": "OpenStreetMap object used for the coordinates - © OpenStreetMap contributors",
+      "accessed": "2026-12-03"
+    }
+  ],
+  "name": "Tokyo Game Show",
+  "kind": "exhibition",
+  "anime_ids": [],
+  "city": "Chiba",
+  "prefecture": "Chiba",
+  "venue": "幕張メッセ",
+  "lat": 35.6473019,
+  "lng": 140.0346524,
+  "recurrence": "annual",
+  "start": "2027-09-16",
+  "end": "2027-09-20",
+  "typical_month": 9,
+  "official_url": "https://tgs.cesa.or.jp/",
+  "confirmed_for_year": 2027,
+  "notes": "A trade show with business days and public days. The hall plan for 2027 is not published yet. Venue as printed by the organiser: 幕張メッセ（展示ホール1〜11、国際会議場）."
+}

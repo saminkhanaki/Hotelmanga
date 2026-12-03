@@ -1,0 +1,38 @@
+{
+  "id": "numazu-summer-matsuri-hanabi",
+  "type": "event",
+  "country": "JP",
+  "status": "verified",
+  "verified_by": "Samin",
+  "verified_on": "2026-12-04",
+  "updated": "2026-12-04",
+  "sources": [
+    {
+      "url": "https://www.city.numazu.shizuoka.jp/newcalender/ivent_syousai.php?look_ym=2026-07-26",
+      "supports": "Numazu City's official calendar: the 79th Numazu summer festival and Kano River fireworks on 26 July 2026 on the river bed and in the city centre, until 9 pm",
+      "accessed": "2026-12-03"
+    },
+    {
+      "url": "https://www.openstreetmap.org/relation/2352952",
+      "supports": "OpenStreetMap object used for the coordinates - © OpenStreetMap contributors",
+      "accessed": "2026-12-03"
+    }
+  ],
+  "name": "Numazu Summer Festival and Kano River Fireworks",
+  "kind": "festival",
+  "anime_ids": [
+    "love-live-sunshine"
+  ],
+  "city": "Numazu",
+  "prefecture": "Shizuoka",
+  "venue": "狩野川",
+  "lat": 35.0201254,
+  "lng": 138.9370445,
+  "recurrence": "annual",
+  "start": "2026-07-25",
+  "end": "2026-07-26",
+  "typical_month": 7,
+  "official_url": "https://www.city.numazu.shizuoka.jp/newcalender/ivent_syousai.php?look_ym=2026-07-26",
+  "confirmed_for_year": 2026,
+  "notes": "The first day (25 July) comes from the organiser's listing, which could not be opened in this session. The town is the model town of Love Live! Sunshine!!. The tie is by place: this is a town festival in the town the anime is set in, not an anime event."
+}

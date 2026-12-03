@@ -1,0 +1,38 @@
+{
+  "id": "lucky-star-sunomiya-stamp-rally",
+  "type": "event",
+  "country": "JP",
+  "status": "verified",
+  "verified_by": "Samin",
+  "verified_on": "2026-12-04",
+  "updated": "2026-12-04",
+  "sources": [
+    {
+      "url": "https://www.city.kuki.lg.jp/miryoku/anime_character/1006013.html",
+      "supports": "Kuki City's page: the rally runs from 31 December 2025 to 30 December 2026, a digital stamp rally of the participating shops in Sunomiya, and Sunomiya Shrine as the Lucky Star pilgrimage spot",
+      "accessed": "2026-12-03"
+    },
+    {
+      "url": "https://www.openstreetmap.org/node/970264074",
+      "supports": "OpenStreetMap object used for the coordinates - © OpenStreetMap contributors",
+      "accessed": "2026-12-03"
+    }
+  ],
+  "name": "Lucky Star Sunomiya Stamp Rally",
+  "kind": "pilgrimage-stamp-rally",
+  "anime_ids": [
+    "lucky-star"
+  ],
+  "city": "Kuki",
+  "prefecture": "Saitama",
+  "venue": "鷲宮神社",
+  "lat": 36.0999753,
+  "lng": 139.6548687,
+  "recurrence": "annual",
+  "start": "2025-12-31",
+  "end": "2026-12-30",
+  "typical_month": 12,
+  "official_url": "https://www.city.kuki.lg.jp/miryoku/anime_character/1006013.html",
+  "confirmed_for_year": 2026,
+  "notes": "The current edition ends on 30 December 2026, so a new one is likely; details are on the chamber of commerce's official LINE account. Venue as printed by the organiser: 鷲宮（久喜市商工会鷲宮支所 管内の参加店）."
+}

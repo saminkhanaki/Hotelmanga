@@ -1,0 +1,43 @@
+{
+  "id": "shikaribetsu-kotan",
+  "type": "event",
+  "country": "JP",
+  "status": "verified",
+  "verified_by": "Samin",
+  "verified_on": "2026-12-04",
+  "updated": "2026-12-04",
+  "sources": [
+    {
+      "url": "https://kotan.jp/",
+      "supports": "The event's own site: the 2027 season dates (28 January - 14 March 2027) and the venue on Lake Shikaribetsu",
+      "accessed": "2026-12-03"
+    },
+    {
+      "url": "https://kotan.jp/introduction/",
+      "supports": "The organiser's page describing the ice village built on the frozen lake each winter",
+      "accessed": "2026-12-03"
+    },
+    {
+      "url": "https://www.openstreetmap.org/relation/1341596",
+      "supports": "OpenStreetMap object used for the coordinates - © OpenStreetMap contributors",
+      "accessed": "2026-12-03"
+    }
+  ],
+  "name": "Shikaribetsu Kotan",
+  "kind": "festival",
+  "anime_ids": [
+    "spirited-away"
+  ],
+  "city": "Minamiaso",
+  "prefecture": "Hokkaido",
+  "venue": "然別湖",
+  "lat": 43.2815389,
+  "lng": 143.1167518,
+  "recurrence": "annual",
+  "start": "2027-01-28",
+  "end": "2027-03-14",
+  "typical_month": 1,
+  "official_url": "https://kotan.jp/",
+  "confirmed_for_year": 2027,
+  "notes": "Village of igloos, ice bar and open-air baths on the frozen lake. 2026 season ran 24 January - 15 March 2026. Venue as printed by the organiser: 然別湖 (Lake Shikaribetsu), Shikaoi."
+}

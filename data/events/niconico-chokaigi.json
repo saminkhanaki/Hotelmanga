@@ -1,0 +1,41 @@
+{
+  "id": "niconico-chokaigi",
+  "type": "event",
+  "country": "JP",
+  "status": "verified",
+  "verified_by": "Samin",
+  "verified_on": "2026-12-04",
+  "updated": "2026-12-04",
+  "sources": [
+    {
+      "url": "https://chokaigi.jp/2026/about",
+      "supports": "The organiser's page: the 2026 edition ran on 25 and 26 April 2026 in halls 1 to 11 and the event hall of Makuhari Messe",
+      "accessed": "2026-12-03"
+    },
+    {
+      "url": "https://dwango.co.jp/news/6302785557495808/",
+      "supports": "The organiser (Dwango) release confirming the 2026 dates and venue",
+      "accessed": "2026-12-03"
+    },
+    {
+      "url": "https://www.openstreetmap.org/relation/16117426",
+      "supports": "OpenStreetMap object used for the coordinates - © OpenStreetMap contributors",
+      "accessed": "2026-12-03"
+    }
+  ],
+  "name": "Niconico Super Conference (Chokaigi)",
+  "kind": "festival",
+  "anime_ids": [],
+  "city": "Chiba",
+  "prefecture": "Chiba",
+  "venue": "幕張メッセ",
+  "lat": 35.6473019,
+  "lng": 140.0346524,
+  "recurrence": "annual",
+  "start": null,
+  "end": null,
+  "typical_month": 4,
+  "official_url": "https://chokaigi.jp/",
+  "confirmed_for_year": 2026,
+  "notes": "The 2027 edition is announced but its dates and venue are not published yet; the show is normally the last weekend of April. Venue as printed by the organiser: 幕張メッセ 国際展示場 1〜11ホール・イベントホール."
+}

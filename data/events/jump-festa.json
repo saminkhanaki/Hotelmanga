@@ -1,0 +1,41 @@
+{
+  "id": "jump-festa",
+  "type": "event",
+  "country": "JP",
+  "status": "verified",
+  "verified_by": "Samin",
+  "verified_on": "2026-12-04",
+  "updated": "2026-12-04",
+  "sources": [
+    {
+      "url": "http://www.jumpfesta.com/",
+      "supports": "The official site: Jump Festa 2027 on 19 and 20 December 2026, 9:00 to 17:00, in halls 1 to 9 and 11 of Makuhari Messe, organiser 集英社",
+      "accessed": "2026-12-03"
+    },
+    {
+      "url": "http://prtimes.jp/main/html/rd/p/000000015.000069987.html",
+      "supports": "The organiser's press release with the dates, the venue and the entry system",
+      "accessed": "2026-12-03"
+    },
+    {
+      "url": "https://www.openstreetmap.org/relation/16117426",
+      "supports": "OpenStreetMap object used for the coordinates - © OpenStreetMap contributors",
+      "accessed": "2026-12-03"
+    }
+  ],
+  "name": "Jump Festa",
+  "kind": "convention",
+  "anime_ids": [],
+  "city": "Chiba",
+  "prefecture": "Chiba",
+  "venue": "幕張メッセ",
+  "lat": 35.6473019,
+  "lng": 140.0346524,
+  "recurrence": "annual",
+  "start": "2026-12-19",
+  "end": "2026-12-20",
+  "typical_month": 12,
+  "official_url": "https://www.jumpfesta.com/",
+  "confirmed_for_year": 2026,
+  "notes": "The edition is named for the following year, so Jump Festa 2027 happens in December 2026. Entry is free but needs an invitation, and every visitor from primary-school age needs an e-ticket in the Jump NAVI app. Venue as printed by the organiser: 幕張メッセ 国際展示場 展示ホール1〜9・11."
+}

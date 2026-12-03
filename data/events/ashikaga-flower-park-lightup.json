@@ -1,0 +1,43 @@
+{
+  "id": "ashikaga-flower-park-lightup",
+  "type": "event",
+  "country": "JP",
+  "status": "verified",
+  "verified_by": "Samin",
+  "verified_on": "2026-12-04",
+  "updated": "2026-12-04",
+  "sources": [
+    {
+      "url": "https://www.ashikaga.co.jp/news/details.php?id=870&type=news",
+      "supports": "The park's own news: the winter illumination runs from 17 October 2026 to 14 February 2027 with day and night sessions",
+      "accessed": "2026-12-03"
+    },
+    {
+      "url": "https://www.ashikaga.co.jp/sp/",
+      "supports": "The park's own site with the address in Ashikaga and the day and night opening hours",
+      "accessed": "2026-12-03"
+    },
+    {
+      "url": "https://www.openstreetmap.org/node/14295919299",
+      "supports": "OpenStreetMap object used for the coordinates - © OpenStreetMap contributors",
+      "accessed": "2026-12-03"
+    }
+  ],
+  "name": "Ashikaga Flower Park Winter Light-Up",
+  "kind": "festival",
+  "anime_ids": [
+    "demon-slayer"
+  ],
+  "city": "Ashikaga",
+  "prefecture": "Tochigi",
+  "venue": "あしかがフラワーパーク",
+  "lat": 36.3151086,
+  "lng": 139.5183494,
+  "recurrence": "annual",
+  "start": "2026-10-17",
+  "end": "2027-02-14",
+  "typical_month": 12,
+  "official_url": "https://www.ashikaga.co.jp/news/details.php?id=870&type=news",
+  "confirmed_for_year": 2026,
+  "notes": "The park is one of the Demon Slayer places in the database, so the winter light-up belongs to the same visit. The tie is by place: this is a town festival in the town the anime is set in, not an anime event."
+}

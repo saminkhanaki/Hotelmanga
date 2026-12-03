@@ -1,0 +1,38 @@
+{
+  "id": "euphonium-keihan-collaboration-cafe-kyoto",
+  "type": "event",
+  "country": "JP",
+  "status": "verified",
+  "verified_by": "Samin",
+  "verified_on": "2026-12-04",
+  "updated": "2026-12-04",
+  "sources": [
+    {
+      "url": "https://www.keihan.co.jp/euphonium",
+      "supports": "The railway's own page: the collaboration cafe at the Hotel Keihan Kyoto Hatchobori and the Hotel Keihan Kyobashi Grande, from 1 September to 20 December 2026",
+      "accessed": "2026-12-03"
+    },
+    {
+      "url": "https://www.openstreetmap.org/node/9502781369",
+      "supports": "OpenStreetMap object used for the coordinates - © OpenStreetMap contributors",
+      "accessed": "2026-12-03"
+    }
+  ],
+  "name": "Keihan Railway x Sound! Euphonium Collaboration Cafe",
+  "kind": "collab-cafe",
+  "anime_ids": [
+    "sound-euphonium"
+  ],
+  "city": "Kyoto",
+  "prefecture": "Kyoto",
+  "venue": "ホテル京阪京都八条口",
+  "lat": 34.9808582,
+  "lng": 135.7613236,
+  "recurrence": "annual",
+  "start": "2026-09-01",
+  "end": "2026-12-20",
+  "typical_month": 9,
+  "official_url": "https://www.keihan.co.jp/euphonium",
+  "confirmed_for_year": 2026,
+  "notes": "Two branches; the Hatchobori one runs only on selected days and a reservation is needed. Venue as printed by the organiser: ホテル京阪 京都八条口 レストラン／ホテル京阪 京橋 グランデ レストラン「ロレーヌ」. A second branch runs at the Hotel Keihan Kyobashi Grande."
+}

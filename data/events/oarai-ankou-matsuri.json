@@ -1,0 +1,43 @@
+{
+  "id": "oarai-ankou-matsuri",
+  "type": "event",
+  "country": "JP",
+  "status": "verified",
+  "verified_by": "Samin",
+  "verified_on": "2026-12-04",
+  "updated": "2026-12-04",
+  "sources": [
+    {
+      "url": "https://girls-und-panzer-finale.jp/202609-article-ank/",
+      "supports": "The series' own site: the cast talk show at the Oarai Ankou Festival on 15 November 2026",
+      "accessed": "2026-12-03"
+    },
+    {
+      "url": "https://girls-und-panzer-finale.jp/202610-article-mini/",
+      "supports": "The series' own site: the Galpan mini mini hobby show at Oarai Seaside Station on 14 and 15 November 2026",
+      "accessed": "2026-12-03"
+    },
+    {
+      "url": "https://www.openstreetmap.org/way/390555911",
+      "supports": "OpenStreetMap object used for the coordinates - © OpenStreetMap contributors",
+      "accessed": "2026-12-03"
+    }
+  ],
+  "name": "Oarai Ankou Festival (Girls und Panzer cast talk show)",
+  "kind": "festival",
+  "anime_ids": [
+    "girls-und-panzer"
+  ],
+  "city": "Oarai",
+  "prefecture": "Ibaraki",
+  "venue": "大洗マリンタワー",
+  "lat": 36.3103845,
+  "lng": 140.5707396,
+  "recurrence": "annual",
+  "start": "2026-11-15",
+  "end": "2026-11-15",
+  "typical_month": 11,
+  "official_url": "https://girls-und-panzer-finale.jp/202609-article-ank/",
+  "confirmed_for_year": 2026,
+  "notes": "Town festival with a Girls und Panzer cast talk show on the lawn in front of Oarai Marine Tower. Venue as printed by the organiser: 大洗マリンタワー前芝生広場."
+}

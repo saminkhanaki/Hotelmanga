@@ -1,0 +1,43 @@
+{
+  "id": "2026-all-of-evangelion-osaka",
+  "type": "event",
+  "country": "JP",
+  "status": "verified",
+  "verified_by": "Samin",
+  "verified_on": "2026-12-04",
+  "updated": "2026-12-04",
+  "sources": [
+    {
+      "url": "https://ao-eva.exhibit.jp/outline/osaka",
+      "supports": "The exhibition's own page: the Osaka session from 18 October 2026 to 11 January 2027 in the event hall of Hirakata Park, entry without a park ticket",
+      "accessed": "2026-12-03"
+    },
+    {
+      "url": "https://www.hirakatapark.co.jp/topics/ao-eva",
+      "supports": "The park's page with the same dates, the prices, the closed days and the collaboration cafe",
+      "accessed": "2026-12-03"
+    },
+    {
+      "url": "https://www.openstreetmap.org/way/200858353",
+      "supports": "OpenStreetMap object used for the coordinates - © OpenStreetMap contributors",
+      "accessed": "2026-12-03"
+    }
+  ],
+  "name": "ALL OF EVANGELION 30th Anniversary Exhibition (Osaka)",
+  "kind": "exhibition",
+  "anime_ids": [
+    "neon-genesis-evangelion"
+  ],
+  "city": "Hirakata",
+  "prefecture": "Osaka",
+  "venue": "ひらかたパーク",
+  "lat": 34.8061822,
+  "lng": 135.6388993,
+  "recurrence": "one-off",
+  "start": "2026-10-18",
+  "end": "2027-01-11",
+  "typical_month": 10,
+  "official_url": "https://ao-eva.exhibit.jp/outline/osaka",
+  "confirmed_for_year": 2026,
+  "notes": "The first day is timed-entry only. The exhibition tours Japan, with the Nagoya leg in autumn 2026. Venue as printed by the organiser: ひらかたパーク イベントホール."
+}

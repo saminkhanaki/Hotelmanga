@@ -1,0 +1,38 @@
+{
+  "id": "ube-machijuu-evangelion",
+  "type": "event",
+  "country": "JP",
+  "status": "verified",
+  "verified_by": "Samin",
+  "verified_on": "2026-12-04",
+  "updated": "2026-12-04",
+  "sources": [
+    {
+      "url": "https://www.city.ube.yamaguchi.jp/kyouyou/event/1029387.html",
+      "supports": "Ube City's official page: the run dates (29 October 2026 - 14 March 2027), the stamp spots and the Unit-01 statue at the airport",
+      "accessed": "2026-12-03"
+    },
+    {
+      "url": "https://www.openstreetmap.org/way/251627957",
+      "supports": "OpenStreetMap object used for the coordinates - © OpenStreetMap contributors",
+      "accessed": "2026-12-03"
+    }
+  ],
+  "name": "Ube Machijuu Evangelion",
+  "kind": "pilgrimage-stamp-rally",
+  "anime_ids": [
+    "neon-genesis-evangelion"
+  ],
+  "city": "Ube",
+  "prefecture": "Yamaguchi",
+  "venue": "宇部新川駅",
+  "lat": 33.9583441,
+  "lng": 131.2424792,
+  "recurrence": "annual",
+  "start": "2026-10-29",
+  "end": "2027-03-14",
+  "typical_month": 10,
+  "official_url": "https://www.city.ube.yamaguchi.jp/kyouyou/event/1029387.html",
+  "confirmed_for_year": 2026,
+  "notes": "Town-wide Evangelion project: gallery at JR Ube-Shinkawa Station, stamp rally over the town, food fair in 45 shops, Unit-01 statue at Yamaguchi Ube Airport. Venue as printed by the organiser: 宇部市内 (JR宇部新川駅, ときわ公園, 山口宇部空港 他)."
+}

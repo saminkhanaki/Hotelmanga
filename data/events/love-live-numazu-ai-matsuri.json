@@ -1,0 +1,38 @@
+{
+  "id": "love-live-numazu-ai-matsuri",
+  "type": "event",
+  "country": "JP",
+  "status": "verified",
+  "verified_by": "Samin",
+  "verified_on": "2026-12-04",
+  "updated": "2026-12-04",
+  "sources": [
+    {
+      "url": "https://www.lovelive-anime.jp/uranohoshi/live.php",
+      "supports": "The series' official live list: the fifth Numazu Aichimatsuri on 20, 21 and 22 March 2027 at Kiramesse Numazu",
+      "accessed": "2026-12-03"
+    },
+    {
+      "url": "https://www.openstreetmap.org/node/5076933622",
+      "supports": "OpenStreetMap object used for the coordinates - © OpenStreetMap contributors",
+      "accessed": "2026-12-03"
+    }
+  ],
+  "name": "Love Live! Sunshine!! Numazu Aichimatsuri",
+  "kind": "festival",
+  "anime_ids": [
+    "love-live-sunshine"
+  ],
+  "city": "Numazu",
+  "prefecture": "Shizuoka",
+  "venue": "沼津港",
+  "lat": 35.0841659,
+  "lng": 138.8570931,
+  "recurrence": "annual",
+  "start": "2027-03-20",
+  "end": "2027-03-22",
+  "typical_month": 3,
+  "official_url": "https://www.lovelive-anime.jp/uranohoshi/live.php",
+  "confirmed_for_year": 2027,
+  "notes": "Held in the anime's model city. The 2025 edition was in November, so the month may shift again. Venue as printed by the organiser: キラメッセぬまづ. The rally covers 16 spots across the prefecture and starts at the Numazu tourist information centre."
+}

@@ -1,0 +1,36 @@
+{
+  "id": "kurokawa-onsen-kanshasai",
+  "type": "event",
+  "country": "JP",
+  "status": "verified",
+  "verified_by": "Samin",
+  "verified_on": "2026-12-04",
+  "updated": "2026-12-04",
+  "sources": [
+    {
+      "url": "https://kurokawaonsen.or.jp/",
+      "supports": "The official onsen site: the Kurokawa Onsen Thanksgiving Festival on 3 October 2026 with stage events, a lottery and a hand-stamp bingo",
+      "accessed": "2026-12-03"
+    },
+    {
+      "url": "https://www.openstreetmap.org/node/2753566590",
+      "supports": "OpenStreetMap object used for the coordinates - © OpenStreetMap contributors",
+      "accessed": "2026-12-03"
+    }
+  ],
+  "name": "Kurokawa Onsen Thanksgiving Festival",
+  "kind": "festival",
+  "anime_ids": [],
+  "city": "Minamiaso",
+  "prefecture": "Kumamoto",
+  "venue": "黒川温泉",
+  "lat": 33.0777131,
+  "lng": 131.1419381,
+  "recurrence": "annual",
+  "start": "2026-10-03",
+  "end": "2026-10-03",
+  "typical_month": 10,
+  "official_url": "https://kurokawaonsen.or.jp/",
+  "confirmed_for_year": 2026,
+  "notes": "The official site's own event list has no November festival; the largest one it lists is the thanksgiving festival in October."
+}
