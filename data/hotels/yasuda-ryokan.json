@@ -2,17 +2,22 @@
   "id": "yasuda-ryokan",
   "type": "hotel",
   "country": "JP",
-  "status": "draft",
+  "status": "verified",
   "sources": [
     {
       "url": "https://hotelmanga.com/stay/yasuda-ryokan.html",
       "supports": "Our own stay page: name, address, price, categories, amenities, nearby places.",
       "accessed": "2026-12-02"
+    },
+    {
+      "url": "https://www.openstreetmap.org/node/14235029178",
+      "supports": "Coordinates: OpenStreetMap object \"安田屋旅館\" (© OpenStreetMap contributors, ODbL).",
+      "accessed": "2026-12-02"
     }
   ],
-  "verified_by": null,
-  "verified_on": null,
-  "updated": "2026-12-02",
+  "verified_by": "Samin",
+  "verified_on": "2026-12-03",
+  "updated": "2026-12-03",
   "name_en": "Yasuda Ryokan",
   "name_jp": "安田屋旅館",
   "categories": [
@@ -25,8 +30,8 @@
   "prefecture": "Shizuoka",
   "city": "Numazu",
   "neighbourhood": "",
-  "lat": null,
-  "lng": null,
+  "lat": 35.020342,
+  "lng": 138.897412,
   "address": "Uchiura Mito, Numazu, Shizuoka Prefecture",
   "price_band": "mid",
   "price_note": "From ¥15,000 per person per night (dinner + breakfast)",
@@ -51,5 +56,5 @@
       "source_and_licence": "Existing image of our own site; licence to be confirmed in Part 5."
     }
   ],
-  "notes": "Listing tagline from stay.html: Love Live! Sunshine!! · Chika's Real Home Page tags: Love Live! Sunshine!! lat/lng not on the page - 2-m4 fills them. anime_ids and location_ids are filled in 2-m3 and 2-m6."
+  "notes": "Listing tagline from stay.html: Love Live! Sunshine!! · Chika's Real Home Page tags: Love Live! Sunshine!! anime_ids and location_ids are filled in 2-m3 and 2-m6. [coords] Coordinates from OpenStreetMap; Google Maps agrees within 17 m (2-m4 check)."
 }

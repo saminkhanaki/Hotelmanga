@@ -2,17 +2,22 @@
   "id": "shibuya-hotel-en",
   "type": "hotel",
   "country": "JP",
-  "status": "draft",
+  "status": "verified",
   "sources": [
     {
       "url": "https://hotelmanga.com/stay/shibuya-hotel-en.html",
       "supports": "Our own stay page: name, address, price, categories, amenities, nearby places.",
       "accessed": "2026-12-02"
+    },
+    {
+      "url": "https://www.openstreetmap.org/node/14283166301",
+      "supports": "Coordinates: OpenStreetMap object \"En Hotel Shibuya\" (© OpenStreetMap contributors, ODbL).",
+      "accessed": "2026-12-02"
     }
   ],
-  "verified_by": null,
-  "verified_on": null,
-  "updated": "2026-12-02",
+  "verified_by": "Samin",
+  "verified_on": "2026-12-03",
+  "updated": "2026-12-03",
   "name_en": "Shibuya Hotel En",
   "name_jp": "",
   "categories": [
@@ -24,8 +29,8 @@
   "prefecture": "Tokyo",
   "city": "Tokyo",
   "neighbourhood": "Shibuya",
-  "lat": null,
-  "lng": null,
+  "lat": 35.659833,
+  "lng": 139.695436,
   "address": "1-1 Maruyamacho, Shibuya, Tokyo 150-0044",
   "price_band": "mid",
   "price_note": "¥8,000–¥35,000 per room per night (varies by room type and season)",
@@ -50,5 +55,5 @@
       "source_and_licence": "Existing image of our own site; licence to be confirmed in Part 5."
     }
   ],
-  "notes": "Access (from page): Shibuya Station (Hachiko Exit) — 4–7 min walk · JR, Tokyo Metro, Tokyu Lines Listing tagline from stay.html: Manga Floor · 9 Japanese Cultural Themes Page tags: Shibuya lat/lng not on the page - 2-m4 fills them. anime_ids and location_ids are filled in 2-m3 and 2-m6."
+  "notes": "Access (from page): Shibuya Station (Hachiko Exit) — 4–7 min walk · JR, Tokyo Metro, Tokyu Lines Listing tagline from stay.html: Manga Floor · 9 Japanese Cultural Themes Page tags: Shibuya anime_ids and location_ids are filled in 2-m3 and 2-m6. [coords] Coordinates from OpenStreetMap; Google Maps agrees within 4 m (2-m4 check)."
 }

@@ -2,17 +2,22 @@
   "id": "magokoro-guesthouse-iida",
   "type": "hotel",
   "country": "JP",
-  "status": "draft",
+  "status": "verified",
   "sources": [
     {
       "url": "https://hotelmanga.com/stay/magokoro-guesthouse-iida.html",
       "supports": "Our own stay page: name, address, price, categories, amenities, nearby places.",
       "accessed": "2026-12-02"
+    },
+    {
+      "url": "https://www.openstreetmap.org/way/1007565898",
+      "supports": "Coordinates: OpenStreetMap object of the hotel - © OpenStreetMap contributors",
+      "accessed": "2026-12-03"
     }
   ],
-  "verified_by": null,
-  "verified_on": null,
-  "updated": "2026-12-02",
+  "verified_by": "Samin",
+  "verified_on": "2026-12-03",
+  "updated": "2026-12-03",
   "name_en": "Magokoro Guesthouse",
   "name_jp": "食と体験の宿まごころ / 新島食堂",
   "categories": [
@@ -22,8 +27,8 @@
   "prefecture": "Nagano",
   "city": "Iida",
   "neighbourhood": "Kamimura",
-  "lat": null,
-  "lng": null,
+  "lat": 35.4091161,
+  "lng": 137.9760035,
   "address": "375 Kamimura, Iida City, Nagano Prefecture 399-1403",
   "price_band": "premium",
   "price_note": "From ¥39,000/person (dinner + breakfast included)",
@@ -47,5 +52,5 @@
       "source_and_licence": "Existing image of our own site; licence to be confirmed in Part 5."
     }
   ],
-  "notes": "Price band set to premium by hand (page price would give luxury) - check in 2-m4. Listing tagline from stay.html: Spirited Away · One Group · 190-Year-Old Farmhouse Page tags: Spirited Away, Kominka Official site on page: www.magokoro2022kami.com lat/lng not on the page - 2-m4 fills them. anime_ids and location_ids are filled in 2-m3 and 2-m6."
+  "notes": "Price band set to premium by hand (page price would give luxury) - check in 2-m4. Listing tagline from stay.html: Spirited Away · One Group · 190-Year-Old Farmhouse Page tags: Spirited Away, Kominka Official site on page: www.magokoro2022kami.com anime_ids and location_ids are filled in 2-m3 and 2-m6. [coords] Coordinates from OpenStreetMap: the guesthouse in OSM (まごころ); the old point was 4.4 km away (2-m4, 250 m rule)."
 }

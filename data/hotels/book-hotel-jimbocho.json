@@ -2,17 +2,27 @@
   "id": "book-hotel-jimbocho",
   "type": "hotel",
   "country": "JP",
-  "status": "draft",
+  "status": "verified",
   "sources": [
     {
       "url": "https://hotelmanga.com/stay/book-hotel-jimbocho.html",
       "supports": "Our own stay page: name, address, price, categories, amenities, nearby places.",
       "accessed": "2026-12-02"
+    },
+    {
+      "url": "https://msearch.gsi.go.jp/address-search/AddressSearch?q=%E6%9D%B1%E4%BA%AC%E9%83%BD%E5%8D%83%E4%BB%A3%E7%94%B0%E5%8C%BA%E7%A5%9E%E7%94%B0%E7%A5%9E%E4%BF%9D%E7%94%BA2-5-13",
+      "supports": "Coordinates: GSI address search (出典：国土地理院), matched \"東京都千代田区神田神保町二丁目５番\" (block (ban)).",
+      "accessed": "2026-12-03"
+    },
+    {
+      "url": "https://www.openstreetmap.org/?mlat=35.695709&mlon=139.756622#map=18/35.695709/139.756622",
+      "supports": "OpenStreetMap map at the stored coordinates (hotel not mapped by name in OSM).",
+      "accessed": "2026-12-03"
     }
   ],
-  "verified_by": null,
-  "verified_on": null,
-  "updated": "2026-12-02",
+  "verified_by": "Samin",
+  "verified_on": "2026-12-03",
+  "updated": "2026-12-03",
   "name_en": "Book Hotel Jimbocho",
   "name_jp": "",
   "categories": [
@@ -23,8 +33,8 @@
   "prefecture": "Tokyo",
   "city": "Tokyo",
   "neighbourhood": "Jimbocho",
-  "lat": null,
-  "lng": null,
+  "lat": 35.695709,
+  "lng": 139.756622,
   "address": "2-5-13 Kanda Jimbocho, Chiyoda-ku, Tokyo — 12F",
   "price_band": "mid",
   "price_note": "¥15,000–¥18,000 per person (weekdays) — higher on weekends",
@@ -50,5 +60,5 @@
       "source_and_licence": "Existing image of our own site; licence to be confirmed in Part 5."
     }
   ],
-  "notes": "Nearby (from page): Shueisha · Shogakukan · 100+ secondhand bookstores · Jimbocho curry district Access (from page): Jimbocho Station A1 exit — 1 min walk Listing tagline from stay.html: Private Sauna · Reality Forbidden Page tags: Jimbocho · Private Sauna lat/lng not on the page - 2-m4 fills them. anime_ids and location_ids are filled in 2-m3 and 2-m6."
+  "notes": "Nearby (from page): Shueisha · Shogakukan · 100+ secondhand bookstores · Jimbocho curry district Access (from page): Jimbocho Station A1 exit — 1 min walk Listing tagline from stay.html: Private Sauna · Reality Forbidden Page tags: Jimbocho · Private Sauna anime_ids and location_ids are filled in 2-m3 and 2-m6. [coords] Coordinates from the GSI address search (block (ban)); 15 m from the Google Maps position."
 }

@@ -2,17 +2,22 @@
   "id": "shiroyamakan-shirakawa-go",
   "type": "hotel",
   "country": "JP",
-  "status": "draft",
+  "status": "verified",
   "sources": [
     {
       "url": "https://hotelmanga.com/stay/shiroyamakan-shirakawa-go.html",
       "supports": "Our own stay page: name, address, price, categories, amenities, nearby places.",
       "accessed": "2026-12-02"
+    },
+    {
+      "url": "https://www.openstreetmap.org/way/1054192970",
+      "supports": "Coordinates: OpenStreetMap object of the hotel - © OpenStreetMap contributors",
+      "accessed": "2026-12-03"
     }
   ],
-  "verified_by": null,
-  "verified_on": null,
-  "updated": "2026-12-02",
+  "verified_by": "Samin",
+  "verified_on": "2026-12-03",
+  "updated": "2026-12-03",
   "name_en": "Shiroyamakan",
   "name_jp": "白山館",
   "categories": [
@@ -25,8 +30,8 @@
   "prefecture": "Gifu",
   "city": "Shirakawa",
   "neighbourhood": "Shirakawa-go",
-  "lat": null,
-  "lng": null,
+  "lat": 36.2621673,
+  "lng": 136.9061357,
   "address": "Ogimachi 1168-1, Shirakawa-mura, Ono-gun, Gifu 501-5627",
   "price_band": "premium",
   "price_note": "Price not stated on the page; band estimated from the hotel type.",
@@ -50,5 +55,5 @@
       "source_and_licence": "Existing image of our own site; licence to be confirmed in Part 5."
     }
   ],
-  "notes": "No price line on the page: price band estimated from the hotel type on the page - check in 2-m4. Access (from page): 1 min from Shirakawa-go Bus Terminal · Bus from Kanazawa ~60 min · Takayama ~50 min Listing tagline from stay.html: Higurashi When They Cry · Real Hinamizawa Page tags: Higurashi · UNESCO lat/lng not on the page - 2-m4 fills them. anime_ids and location_ids are filled in 2-m3 and 2-m6."
+  "notes": "No price line on the page: price band estimated from the hotel type on the page - check in 2-m4. Access (from page): 1 min from Shirakawa-go Bus Terminal · Bus from Kanazawa ~60 min · Takayama ~50 min Listing tagline from stay.html: Higurashi When They Cry · Real Hinamizawa Page tags: Higurashi · UNESCO anime_ids and location_ids are filled in 2-m3 and 2-m6. [coords] Coordinates from OpenStreetMap: the inn's building in OSM (unnamed), 8 m from where the hotel's name search puts it; the old point was 2 km away (2-m4, 250 m rule)."
 }

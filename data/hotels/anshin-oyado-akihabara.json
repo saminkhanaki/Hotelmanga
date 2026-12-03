@@ -2,17 +2,27 @@
   "id": "anshin-oyado-akihabara",
   "type": "hotel",
   "country": "JP",
-  "status": "draft",
+  "status": "verified",
   "sources": [
     {
       "url": "https://hotelmanga.com/stay/anshin-oyado-akihabara.html",
       "supports": "Our own stay page: name, address, price, categories, amenities, nearby places.",
       "accessed": "2026-12-02"
+    },
+    {
+      "url": "https://msearch.gsi.go.jp/address-search/AddressSearch?q=%E6%9D%B1%E4%BA%AC%E9%83%BD%E5%8D%83%E4%BB%A3%E7%94%B0%E5%8C%BA%E5%A4%96%E7%A5%9E%E7%94%B01-2-12",
+      "supports": "Coordinates: GSI address search (出典：国土地理院), matched \"東京都千代田区外神田一丁目２番１２号\" (building (go)).",
+      "accessed": "2026-12-03"
+    },
+    {
+      "url": "https://www.openstreetmap.org/?mlat=35.697922&mlon=139.770813#map=18/35.697922/139.770813",
+      "supports": "OpenStreetMap map at the stored coordinates (hotel not mapped by name in OSM).",
+      "accessed": "2026-12-03"
     }
   ],
-  "verified_by": null,
-  "verified_on": null,
-  "updated": "2026-12-02",
+  "verified_by": "Samin",
+  "verified_on": "2026-12-03",
+  "updated": "2026-12-03",
   "name_en": "Anshin Oyado Akihabara",
   "name_jp": "安心お宿 秋葉原店",
   "categories": [
@@ -25,8 +35,8 @@
   "prefecture": "Tokyo",
   "city": "Tokyo",
   "neighbourhood": "Akihabara",
-  "lat": null,
-  "lng": null,
+  "lat": 35.697922,
+  "lng": 139.770813,
   "address": "Akihabara Building, 1-2-12 Sotokanda, Chiyoda-ku, Tokyo 101-0021",
   "price_band": "budget",
   "price_note": "Approximately ¥3,000–¥5,000 per night — check official website for current rates",
@@ -50,5 +60,5 @@
       "source_and_licence": "Existing image of our own site; licence to be confirmed in Part 5."
     }
   ],
-  "notes": "Access (from page): JR Akihabara Electric Town Exit — 2 min walk Listing tagline from stay.html: Otaku Paradise · Tech-Loaded Capsule Gender policy (from page): Men only Page tags: Akihabara · Men Only lat/lng not on the page - 2-m4 fills them. anime_ids and location_ids are filled in 2-m3 and 2-m6."
+  "notes": "Access (from page): JR Akihabara Electric Town Exit — 2 min walk Listing tagline from stay.html: Otaku Paradise · Tech-Loaded Capsule Gender policy (from page): Men only Page tags: Akihabara · Men Only anime_ids and location_ids are filled in 2-m3 and 2-m6. [coords] Coordinates from the GSI address search (building (go)); 9 m from the Google Maps position."
 }

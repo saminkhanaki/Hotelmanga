@@ -2,17 +2,22 @@
   "id": "ookawa-so",
   "type": "hotel",
   "country": "JP",
-  "status": "draft",
+  "status": "verified",
   "sources": [
     {
       "url": "https://hotelmanga.com/stay/ookawa-so.html",
       "supports": "Our own stay page: name, address, price, categories, amenities, nearby places.",
       "accessed": "2026-12-02"
+    },
+    {
+      "url": "https://www.openstreetmap.org/way/229567027",
+      "supports": "Coordinates: OpenStreetMap object of the hotel - © OpenStreetMap contributors",
+      "accessed": "2026-12-03"
     }
   ],
-  "verified_by": null,
-  "verified_on": null,
-  "updated": "2026-12-02",
+  "verified_by": "Samin",
+  "verified_on": "2026-12-03",
+  "updated": "2026-12-03",
   "name_en": "Ookawa-so",
   "name_jp": "",
   "categories": [
@@ -25,8 +30,8 @@
   "prefecture": "Fukushima",
   "city": "Aizuwakamatsu",
   "neighbourhood": "",
-  "lat": null,
-  "lng": null,
+  "lat": 37.3669586,
+  "lng": 139.9137587,
   "address": "984 Shimodaira, Ashinomaki, Oto-machi, Aizu Wakamatsu City, Fukushima 969-5147",
   "price_band": "premium",
   "price_note": "From ¥15,400 per person per night (dinner + breakfast included)",
@@ -51,5 +56,5 @@
       "source_and_licence": "Existing image of our own site; licence to be confirmed in Part 5."
     }
   ],
-  "notes": "Access (from page): Ashinomaki Onsen Station — 5 min by free shuttle (advance reservation) Listing tagline from stay.html: Demon Slayer · Infinity Castle Inspiration Page tags: Demon Slayer lat/lng not on the page - 2-m4 fills them. anime_ids and location_ids are filled in 2-m3 and 2-m6."
+  "notes": "Access (from page): Ashinomaki Onsen Station — 5 min by free shuttle (advance reservation) Listing tagline from stay.html: Demon Slayer · Infinity Castle Inspiration Page tags: Demon Slayer anime_ids and location_ids are filled in 2-m3 and 2-m6. [coords] Coordinates from OpenStreetMap: the hotel in OSM (会津芦ノ牧温泉 大川荘) (2-m4, 250 m rule)."
 }

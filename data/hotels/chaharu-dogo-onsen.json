@@ -2,17 +2,22 @@
   "id": "chaharu-dogo-onsen",
   "type": "hotel",
   "country": "JP",
-  "status": "draft",
+  "status": "verified",
   "sources": [
     {
       "url": "https://hotelmanga.com/stay/chaharu-dogo-onsen.html",
       "supports": "Our own stay page: name, address, price, categories, amenities, nearby places.",
       "accessed": "2026-12-02"
+    },
+    {
+      "url": "https://www.openstreetmap.org/node/5634021317",
+      "supports": "Coordinates: OpenStreetMap object \"Chaharu\" (© OpenStreetMap contributors, ODbL).",
+      "accessed": "2026-12-02"
     }
   ],
-  "verified_by": null,
-  "verified_on": null,
-  "updated": "2026-12-02",
+  "verified_by": "Samin",
+  "verified_on": "2026-12-03",
+  "updated": "2026-12-03",
   "name_en": "Chaharu Ryokan",
   "name_jp": "茶玻琉",
   "categories": [
@@ -25,8 +30,8 @@
   "prefecture": "Ehime",
   "city": "Matsuyama",
   "neighbourhood": "Dogo Onsen",
-  "lat": null,
-  "lng": null,
+  "lat": 33.851842,
+  "lng": 132.787252,
   "address": "4-4 Dogo Yuzuki-cho, Matsuyama, Ehime 790-0842",
   "price_band": "budget",
   "price_note": "Price not stated on the page; band estimated from the hotel type.",
@@ -50,5 +55,5 @@
       "source_and_licence": "Existing image of our own site; licence to be confirmed in Part 5."
     }
   ],
-  "notes": "No price line on the page: price band estimated from the hotel type on the page - check in 2-m4. Listing tagline from stay.html: Spirited Away · Dogo Onsen Honkan · 2 Minutes Away Page tags: Dogo Onsen · Matsuyama lat/lng not on the page - 2-m4 fills them. anime_ids and location_ids are filled in 2-m3 and 2-m6."
+  "notes": "No price line on the page: price band estimated from the hotel type on the page - check in 2-m4. Listing tagline from stay.html: Spirited Away · Dogo Onsen Honkan · 2 Minutes Away Page tags: Dogo Onsen · Matsuyama anime_ids and location_ids are filled in 2-m3 and 2-m6. [coords] Coordinates from OpenStreetMap; Google Maps agrees within 7 m (2-m4 check)."
 }

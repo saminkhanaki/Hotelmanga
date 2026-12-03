@@ -2,17 +2,22 @@
   "id": "sekizenkan-ryokan",
   "type": "hotel",
   "country": "JP",
-  "status": "draft",
+  "status": "verified",
   "sources": [
     {
       "url": "https://hotelmanga.com/stay/sekizenkan-ryokan.html",
       "supports": "Our own stay page: name, address, price, categories, amenities, nearby places.",
       "accessed": "2026-12-02"
+    },
+    {
+      "url": "https://www.openstreetmap.org/way/764563075",
+      "supports": "Coordinates: OpenStreetMap object of the hotel - © OpenStreetMap contributors",
+      "accessed": "2026-12-03"
     }
   ],
-  "verified_by": null,
-  "verified_on": null,
-  "updated": "2026-12-02",
+  "verified_by": "Samin",
+  "verified_on": "2026-12-03",
+  "updated": "2026-12-03",
   "name_en": "Sekizenkan Ryokan",
   "name_jp": "",
   "categories": [
@@ -23,10 +28,10 @@
     "traditional-culture"
   ],
   "prefecture": "Gunma",
-  "city": "Shima",
+  "city": "Nakanojo",
   "neighbourhood": "Shima Onsen",
-  "lat": null,
-  "lng": null,
+  "lat": 36.6863058,
+  "lng": 138.773405,
   "address": "4236 Shima, Nakanojo, Agatsuma District, Gunma Prefecture",
   "price_band": "premium",
   "price_note": "¥20,000–¥45,000 per person per night (dinner + breakfast)",
@@ -50,5 +55,5 @@
       "source_and_licence": "Existing image of our own site; licence to be confirmed in Part 5."
     }
   ],
-  "notes": "Access (from page): Nakanojo Station (Agatsuma Line) — ~40 min by bus · Transfer at Takasaki (Shinkansen) Listing tagline from stay.html: Spirited Away · Real-Life Bathhouse Inspiration Page tags: Spirited Away lat/lng not on the page - 2-m4 fills them. anime_ids and location_ids are filled in 2-m3 and 2-m6."
+  "notes": "Access (from page): Nakanojo Station (Agatsuma Line) — ~40 min by bus · Transfer at Takasaki (Shinkansen) Listing tagline from stay.html: Spirited Away · Real-Life Bathhouse Inspiration Page tags: Spirited Away anime_ids and location_ids are filled in 2-m3 and 2-m6. [coords] Coordinates from OpenStreetMap: the inn in OSM (積善館) (2-m4, 250 m rule)."
 }

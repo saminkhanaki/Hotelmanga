@@ -2,17 +2,22 @@
   "id": "manga-art-hotel-tokyo",
   "type": "hotel",
   "country": "JP",
-  "status": "draft",
+  "status": "verified",
   "sources": [
     {
       "url": "https://hotelmanga.com/stay/manga-art-hotel-tokyo.html",
       "supports": "Our own stay page: name, address, price, categories, amenities, nearby places.",
       "accessed": "2026-12-02"
+    },
+    {
+      "url": "https://www.openstreetmap.org/node/14308850401",
+      "supports": "Coordinates: OpenStreetMap object \"Manga Art Hotel\" (© OpenStreetMap contributors, ODbL).",
+      "accessed": "2026-12-02"
     }
   ],
-  "verified_by": null,
-  "verified_on": null,
-  "updated": "2026-12-02",
+  "verified_by": "Samin",
+  "verified_on": "2026-12-03",
+  "updated": "2026-12-03",
   "name_en": "Manga Art Hotel Tokyo",
   "name_jp": "",
   "categories": [
@@ -24,8 +29,8 @@
   "prefecture": "Tokyo",
   "city": "Tokyo",
   "neighbourhood": "Kanda",
-  "lat": null,
-  "lng": null,
+  "lat": 35.693826,
+  "lng": 139.764562,
   "address": "4F & 5F, Landpool Kanda Terrace, 1-14-13 Kanda Nishikicho, Chiyoda-ku, Tokyo",
   "price_band": "budget",
   "price_note": "Approximately ¥3,500–¥5,500 per night",
@@ -47,5 +52,5 @@
       "source_and_licence": "Existing image of our own site; licence to be confirmed in Part 5."
     }
   ],
-  "notes": "Access (from page): Ogawamachi Station Exit B7 — 1 min walk Listing tagline from stay.html: 5,000+ Curated Manga Volumes Page tags: 5,000+ Volumes lat/lng not on the page - 2-m4 fills them. anime_ids and location_ids are filled in 2-m3 and 2-m6."
+  "notes": "Access (from page): Ogawamachi Station Exit B7 — 1 min walk Listing tagline from stay.html: 5,000+ Curated Manga Volumes Page tags: 5,000+ Volumes anime_ids and location_ids are filled in 2-m3 and 2-m6. [coords] Coordinates from OpenStreetMap; Google Maps agrees within 3 m (2-m4 check)."
 }

@@ -2,17 +2,22 @@
   "id": "naniwa-ryokan-okuizumo",
   "type": "hotel",
   "country": "JP",
-  "status": "draft",
+  "status": "verified",
   "sources": [
     {
       "url": "https://hotelmanga.com/stay/naniwa-ryokan-okuizumo.html",
       "supports": "Our own stay page: name, address, price, categories, amenities, nearby places.",
       "accessed": "2026-12-02"
+    },
+    {
+      "url": "https://www.openstreetmap.org/node/5027820034",
+      "supports": "Coordinates: OpenStreetMap object \"浪花旅館\" (© OpenStreetMap contributors, ODbL).",
+      "accessed": "2026-12-02"
     }
   ],
-  "verified_by": null,
-  "verified_on": null,
-  "updated": "2026-12-02",
+  "verified_by": "Samin",
+  "verified_on": "2026-12-03",
+  "updated": "2026-12-03",
   "name_en": "Naniwa Ryokan",
   "name_jp": "浪花旅館",
   "categories": [
@@ -25,8 +30,8 @@
   "prefecture": "Shimane",
   "city": "Okuizumo",
   "neighbourhood": "",
-  "lat": null,
-  "lng": null,
+  "lat": 35.178056,
+  "lng": 133.092093,
   "address": "1024-3 Yokota, Nita District, Okuizumo-cho, Shimane Prefecture 699-1832",
   "price_band": "budget",
   "price_note": "From ¥5,500 per person/night (breakfast ¥1,100 additional) / From ¥5,500 per person/night; breakfast ¥1,100 additional",
@@ -53,5 +58,5 @@
       "source_and_licence": "Existing image of our own site; licence to be confirmed in Part 5."
     }
   ],
-  "notes": "Access (from page): JR Izumo-Yokota Station (JR Kisuki Line) — 1-min walk Listing tagline from stay.html: Demon Slayer · Birthplace of the Nichirin Blade Page tags: Demon Slayer lat/lng not on the page - 2-m4 fills them. anime_ids and location_ids are filled in 2-m3 and 2-m6."
+  "notes": "Access (from page): JR Izumo-Yokota Station (JR Kisuki Line) — 1-min walk Listing tagline from stay.html: Demon Slayer · Birthplace of the Nichirin Blade Page tags: Demon Slayer anime_ids and location_ids are filled in 2-m3 and 2-m6. [coords] Coordinates from OpenStreetMap; Google Maps agrees within 20 m (2-m4 check)."
 }

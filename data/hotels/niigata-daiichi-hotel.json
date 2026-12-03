@@ -2,17 +2,22 @@
   "id": "niigata-daiichi-hotel",
   "type": "hotel",
   "country": "JP",
-  "status": "draft",
+  "status": "verified",
   "sources": [
     {
       "url": "https://hotelmanga.com/stay/niigata-daiichi-hotel.html",
       "supports": "Our own stay page: name, address, price, categories, amenities, nearby places.",
       "accessed": "2026-12-02"
+    },
+    {
+      "url": "https://www.openstreetmap.org/way/702450354",
+      "supports": "Coordinates: OpenStreetMap object \"Niigata Daiichi Hotel\" (© OpenStreetMap contributors, ODbL).",
+      "accessed": "2026-12-02"
     }
   ],
-  "verified_by": null,
-  "verified_on": null,
-  "updated": "2026-12-02",
+  "verified_by": "Samin",
+  "verified_on": "2026-12-03",
+  "updated": "2026-12-03",
   "name_en": "Niigata Daiichi Hotel",
   "name_jp": "新潟第一ホテル",
   "categories": [
@@ -23,8 +28,8 @@
   "prefecture": "Niigata",
   "city": "Niigata",
   "neighbourhood": "",
-  "lat": null,
-  "lng": null,
+  "lat": 37.913877,
+  "lng": 139.062995,
   "address": "1-3-12 Hanazono, Chuo Ward, Niigata City, Niigata 950-0088",
   "price_band": "mid",
   "price_note": "Price not stated on the page; band estimated from the hotel type.",
@@ -49,5 +54,5 @@
       "source_and_licence": "Existing image of our own site; licence to be confirmed in Part 5."
     }
   ],
-  "notes": "No price line on the page: price band estimated from the hotel type on the page - check in 2-m4. Access (from page): Niigata Station (JR Joetsu Shinkansen) — 3 min walk (Bandai Exit) Listing tagline from stay.html: 15,000 Comics · Japan's Manga Capital Page tags: Niigata · Comics lat/lng not on the page - 2-m4 fills them. anime_ids and location_ids are filled in 2-m3 and 2-m6."
+  "notes": "No price line on the page: price band estimated from the hotel type on the page - check in 2-m4. Access (from page): Niigata Station (JR Joetsu Shinkansen) — 3 min walk (Bandai Exit) Listing tagline from stay.html: 15,000 Comics · Japan's Manga Capital Page tags: Niigata · Comics anime_ids and location_ids are filled in 2-m3 and 2-m6. [coords] Coordinates from OpenStreetMap; Google Maps agrees within 19 m (2-m4 check)."
 }

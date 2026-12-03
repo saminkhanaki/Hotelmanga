@@ -2,17 +2,27 @@
   "id": "capsule-net-gran-ueno",
   "type": "hotel",
   "country": "JP",
-  "status": "draft",
+  "status": "verified",
   "sources": [
     {
       "url": "https://hotelmanga.com/stay/capsule-net-gran-ueno.html",
       "supports": "Our own stay page: name, address, price, categories, amenities, nearby places.",
       "accessed": "2026-12-02"
+    },
+    {
+      "url": "https://msearch.gsi.go.jp/address-search/AddressSearch?q=%E6%9D%B1%E4%BA%AC%E9%83%BD%E5%8F%B0%E6%9D%B1%E5%8C%BA%E4%B8%8A%E9%87%8E6-8-20",
+      "supports": "Coordinates: GSI address search (出典：国土地理院), matched \"東京都台東区上野六丁目８番２０号\" (building (go)).",
+      "accessed": "2026-12-03"
+    },
+    {
+      "url": "https://www.openstreetmap.org/?mlat=35.709404&mlon=139.775803#map=18/35.709404/139.775803",
+      "supports": "OpenStreetMap map at the stored coordinates (hotel not mapped by name in OSM).",
+      "accessed": "2026-12-03"
     }
   ],
-  "verified_by": null,
-  "verified_on": null,
-  "updated": "2026-12-02",
+  "verified_by": "Samin",
+  "verified_on": "2026-12-03",
+  "updated": "2026-12-03",
   "name_en": "Capsule Net Gran Ueno",
   "name_jp": "カプセルネットグランカスタマ上野店",
   "categories": [
@@ -24,8 +34,8 @@
   "prefecture": "Tokyo",
   "city": "Taito",
   "neighbourhood": "Ueno",
-  "lat": null,
-  "lng": null,
+  "lat": 35.709404,
+  "lng": 139.775803,
   "address": "6-8-20 Ueno, Taito-ku, Tokyo 110-0005",
   "price_band": "budget",
   "price_note": "¥2,500–¥4,500 / night (seasonal variation)",
@@ -50,5 +60,5 @@
       "source_and_licence": "Existing image of our own site; licence to be confirmed in Part 5."
     }
   ],
-  "notes": "Old Booking.com affiliate link (cancelled aid): https://tidd.ly/4sop1oA Access (from page): JR Ueno Station (Hirokoji Exit) 3 min walk; Keisei-Ueno Station 3 min walk Listing tagline from stay.html: 30,000 Manga Volumes · Public Bath · Death Note Base Page tags: Capsule / Cyberpunk, Ueno, Tokyo lat/lng not on the page - 2-m4 fills them. anime_ids and location_ids are filled in 2-m3 and 2-m6."
+  "notes": "Old Booking.com affiliate link (cancelled aid): https://tidd.ly/4sop1oA Access (from page): JR Ueno Station (Hirokoji Exit) 3 min walk; Keisei-Ueno Station 3 min walk Listing tagline from stay.html: 30,000 Manga Volumes · Public Bath · Death Note Base Page tags: Capsule / Cyberpunk, Ueno, Tokyo anime_ids and location_ids are filled in 2-m3 and 2-m6. [coords] Coordinates from the GSI address search (building (go)); 8 m from the Google Maps position."
 }

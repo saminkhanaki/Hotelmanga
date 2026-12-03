@@ -2,17 +2,22 @@
   "id": "yado-popeye-futami",
   "type": "hotel",
   "country": "JP",
-  "status": "draft",
+  "status": "verified",
   "sources": [
     {
       "url": "https://hotelmanga.com/stay/yado-popeye-futami.html",
       "supports": "Our own stay page: name, address, price, categories, amenities, nearby places.",
       "accessed": "2026-12-02"
+    },
+    {
+      "url": "https://www.openstreetmap.org/way/624184122",
+      "supports": "Coordinates: OpenStreetMap object of the hotel - © OpenStreetMap contributors",
+      "accessed": "2026-12-03"
     }
   ],
-  "verified_by": null,
-  "verified_on": null,
-  "updated": "2026-12-02",
+  "verified_by": "Samin",
+  "verified_on": "2026-12-03",
+  "updated": "2026-12-03",
   "name_en": "Yado Popeye",
   "name_jp": "海に恋する泊まれる喫茶店 ポパイ",
   "categories": [
@@ -22,8 +27,8 @@
   "prefecture": "Ehime",
   "city": "Iyo",
   "neighbourhood": "Futami-cho",
-  "lat": null,
-  "lng": null,
+  "lat": 33.6838714,
+  "lng": 132.6329282,
   "address": "956-5 Takagishi-ko, Futami-cho, Iyo City, Ehime Prefecture 〒799-3207",
   "price_band": "budget",
   "price_note": "Price not stated on the page; band estimated from the hotel type.",
@@ -47,5 +52,5 @@
       "source_and_licence": "Existing image of our own site; licence to be confirmed in Part 5."
     }
   ],
-  "notes": "No price line on the page: price band estimated from the hotel type on the page - check in 2-m4. Access (from page): JR Iyo-Kaminada Station (Yosan Iyonada Line) — directly in front of the building Listing tagline from stay.html: Spirited Away · The Kissaten You Sleep In Page tags: Spirited Away, Showa Retro lat/lng not on the page - 2-m4 fills them. anime_ids and location_ids are filled in 2-m3 and 2-m6."
+  "notes": "No price line on the page: price band estimated from the hotel type on the page - check in 2-m4. Access (from page): JR Iyo-Kaminada Station (Yosan Iyonada Line) — directly in front of the building Listing tagline from stay.html: Spirited Away · The Kissaten You Sleep In Page tags: Spirited Away, Showa Retro anime_ids and location_ids are filled in 2-m3 and 2-m6. [coords] Coordinates from OpenStreetMap: the building in OSM (unnamed) where the hotel's name search puts it; the old point was 1.5 km away (2-m4, 250 m rule)."
 }

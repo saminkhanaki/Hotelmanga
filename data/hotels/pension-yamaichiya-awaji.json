@@ -2,17 +2,22 @@
   "id": "pension-yamaichiya-awaji",
   "type": "hotel",
   "country": "JP",
-  "status": "draft",
+  "status": "verified",
   "sources": [
     {
       "url": "https://hotelmanga.com/stay/pension-yamaichiya-awaji.html",
       "supports": "Our own stay page: name, address, price, categories, amenities, nearby places.",
       "accessed": "2026-12-02"
+    },
+    {
+      "url": "https://www.openstreetmap.org/way/388242629",
+      "supports": "Coordinates: OpenStreetMap object of the hotel - © OpenStreetMap contributors",
+      "accessed": "2026-12-03"
     }
   ],
-  "verified_by": null,
-  "verified_on": null,
-  "updated": "2026-12-02",
+  "verified_by": "Samin",
+  "verified_on": "2026-12-03",
+  "updated": "2026-12-03",
   "name_en": "Pension Yamaichiya",
   "name_jp": "ペンション 山一屋",
   "categories": [
@@ -22,8 +27,8 @@
   "prefecture": "Hyogo",
   "city": "Awaji",
   "neighbourhood": "Iwaya",
-  "lat": null,
-  "lng": null,
+  "lat": 34.5829532,
+  "lng": 135.0196238,
   "address": "2593-2 Iwaya, Awaji-shi, Hyogo 656-2401",
   "price_band": "mid",
   "price_note": "From ¥12,800 / person per night (dinner & breakfast plan; seasonal variation)",
@@ -48,5 +53,5 @@
       "source_and_licence": "Existing image of our own site; licence to be confirmed in Part 5."
     }
   ],
-  "notes": "Nearby (from page): Iwaya Prefectural Sunbeach (~3 min walk); Akashi Kaikyo Bridge Maiko Marine Promenade (~ferry + short walk); Nijigen no Mori anime park (~2 min by car) Nearest anime park (from page): Nijigen no Mori (NARUTO & BORUTO Shinobi Village, Godzilla, Shin-chan, Dragon Quest) — ~2 min by car from Awaji IC Access (from page): Awaji IC (Kobe-Awaji-Naruto Expressway) ~2 min by car; Iwaya Port ferry from Akashi ~15 min walk; highway bus stop Awaji IC ~15 min walk Page tags: Iwaya, Awaji Island Official site on page: p-yamaichiya.com lat/lng not on the page - 2-m4 fills them. anime_ids and location_ids are filled in 2-m3 and 2-m6."
+  "notes": "Nearby (from page): Iwaya Prefectural Sunbeach (~3 min walk); Akashi Kaikyo Bridge Maiko Marine Promenade (~ferry + short walk); Nijigen no Mori anime park (~2 min by car) Nearest anime park (from page): Nijigen no Mori (NARUTO & BORUTO Shinobi Village, Godzilla, Shin-chan, Dragon Quest) — ~2 min by car from Awaji IC Access (from page): Awaji IC (Kobe-Awaji-Naruto Expressway) ~2 min by car; Iwaya Port ferry from Akashi ~15 min walk; highway bus stop Awaji IC ~15 min walk Page tags: Iwaya, Awaji Island Official site on page: p-yamaichiya.com anime_ids and location_ids are filled in 2-m3 and 2-m6. [coords] Coordinates from OpenStreetMap: the nearest building in OSM (unnamed) to where the hotel's name search puts it (140 m); the old point was 1.5 km away. Samin should confirm (2-m4, 250 m rule). Samin checked the point by eye on aerial imagery (2-m4): the pension has glass domes and no regular building, so maps place it slightly off; the stored point is about 100 m from the domes, inside the 250 m rule."
 }

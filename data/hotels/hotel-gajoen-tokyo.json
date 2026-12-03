@@ -2,17 +2,22 @@
   "id": "hotel-gajoen-tokyo",
   "type": "hotel",
   "country": "JP",
-  "status": "draft",
+  "status": "verified",
   "sources": [
     {
       "url": "https://hotelmanga.com/stay/hotel-gajoen-tokyo.html",
       "supports": "Our own stay page: name, address, price, categories, amenities, nearby places.",
       "accessed": "2026-12-02"
+    },
+    {
+      "url": "https://www.openstreetmap.org/way/329610782",
+      "supports": "Coordinates: OpenStreetMap object \"Gajoen Tokyo\" (© OpenStreetMap contributors, ODbL).",
+      "accessed": "2026-12-02"
     }
   ],
-  "verified_by": null,
-  "verified_on": null,
-  "updated": "2026-12-02",
+  "verified_by": "Samin",
+  "verified_on": "2026-12-03",
+  "updated": "2026-12-03",
   "name_en": "Hotel Gajoen Tokyo",
   "name_jp": "",
   "categories": [
@@ -22,8 +27,8 @@
   "prefecture": "Tokyo",
   "city": "Tokyo",
   "neighbourhood": "Meguro",
-  "lat": null,
-  "lng": null,
+  "lat": 35.63207,
+  "lng": 139.713644,
   "address": "Meguro, Tokyo (1-8-1 Shimo-Meguro, Meguro-ku)",
   "price_band": "luxury",
   "price_note": "From approx. $770/night (suites); breakfast available separately or on package / From approx. $770/night for standard suites; larger suites significantly higher",
@@ -49,5 +54,5 @@
       "source_and_licence": "Existing image of our own site; licence to be confirmed in Part 5."
     }
   ],
-  "notes": "Access (from page): Meguro Station — 5–6 min on foot Listing tagline from stay.html: Spirited Away · Palace of the Dragon God Page tags: Spirited Away lat/lng not on the page - 2-m4 fills them. anime_ids and location_ids are filled in 2-m3 and 2-m6."
+  "notes": "Access (from page): Meguro Station — 5–6 min on foot Listing tagline from stay.html: Spirited Away · Palace of the Dragon God Page tags: Spirited Away anime_ids and location_ids are filled in 2-m3 and 2-m6. [coords] Coordinates from OpenStreetMap; Google Maps agrees within 6 m (2-m4 check)."
 }
