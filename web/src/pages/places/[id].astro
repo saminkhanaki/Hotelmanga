@@ -1,0 +1,32 @@
+---
+import Layout from '../../layouts/Layout.astro';
+import Map from '../../components/Map.astro';
+import { index } from '../../lib/data';
+import { animeById, hotelById, clusterById, areaName, areaSlug, hasAreaPage, label, INTEREST_LABEL } from '../../lib/format';
+export function getStaticPaths() { return index.locations.map((p) => ({ params: { id: p.id }, props: { p } })); }
+const { p } = Astro.props;
+const hotels = [...(p.hotels ?? [])].sort((a: any, b: any) => (a.minutes_walk ?? 99) - (b.minutes_walk ?? 99));
+const areas = (p.cluster_ids ?? []).map((id: string) => clusterById.get(id)).filter((c: any) => c && hasAreaPage(c));
+const events = index.events.filter((e: any) => (p.events ?? []).includes(e.id));
+const ld = { '@context': 'https://schema.org', '@type': 'TouristAttraction', name: p.name_en, geo: { '@type': 'GeoCoordinates', latitude: p.lat, longitude: p.lng }, address: { '@type': 'PostalAddress', addressLocality: p.city, addressRegion: p.prefecture, addressCountry: 'JP' } };
+---
+<Layout title={p.name_en} description={`${p.name_en} in ${p.city}, ${p.prefecture}: how to get there and where to stay nearby.`}>
+  <script type="application/ld+json" set:html={JSON.stringify(ld)} slot="head" />
+  <article class="wrap section">
+    <p class="crumb">{p.prefecture} › {p.city}</p>
+    <h1>{p.name_en}</h1>
+    {p.name_jp && <p class="meta">{p.name_jp}</p>}
+    <p>{(p.interests ?? []).map((i: string) => <span class="tag">{label(INTEREST_LABEL, i)}</span>)} {p.free_entry === true && <span class="mut">Free entry</span>} {p.visit_minutes && <span class="mut">· about {p.visit_minutes} min</span>}</p>
+    {p.anime_ids?.length > 0 && <p>Anime: {p.anime_ids.map((a: string) => <a class="chip" href={`/anime/${a}/`}>{animeById.get(a)?.title_en ?? a}</a>)}</p>}
+    {p.how_to_get_there && <><h2>How to get there</h2><p>{p.how_to_get_there}</p></>}
+
+    <h2>Stays nearby</h2>
+    {hotels.length ? <ul class="list">{hotels.map((h: any) => <li><a href={`/stay/${h.id}/`}>{h.name_en}</a> <span class="mut">{h.minutes_walk} min walk</span></li>)}</ul> : <p>No verified stay within walking distance yet.{areas.length ? ' See the areas below.' : ''}</p>}
+    {areas.length > 0 && <ul class="list">{areas.map((c: any) => <li><a href={`/areas/${areaSlug(c)}/`}>Stays around {areaName(c).target || areaName(c).title}, {areaName(c).title}</a></li>)}</ul>}
+
+    {events.length > 0 && <><h2>Events</h2><ul class="list">{events.map((e: any) => <li><a href="/events/">{e.name}</a></li>)}</ul></>}
+    <h2>Map</h2><Map lat={p.lat} lng={p.lng} title={`Map of ${p.name_en}`} />
+  </article>
+</Layout>
+<style>.crumb,.meta,.mut{font-size:14px;color:var(--ink-soft)} .list li{margin-bottom:6px} h2{margin-top:32px}
+.chip{display:inline-block;margin:0 8px 8px 0;padding:6px 14px;border:1px solid var(--line);border-radius:var(--radius-pill);background:var(--bg-raised);text-decoration:none;color:var(--ink)}</style>

@@ -1,0 +1,12 @@
+---
+import { mapUrl, mapLink } from '../lib/format';
+const { lat, lng, title = 'Map' } = Astro.props;
+---
+<div class="map">
+  <iframe src={mapUrl(lat, lng)} title={title} loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+  <a href={mapLink(lat, lng)} rel="noopener">Open in Google Maps</a>
+</div>
+<style>
+  .map iframe { width: 100%; height: 280px; border: 1px solid var(--line); border-radius: var(--radius); background: var(--bg-raised); }
+  .map a { display: inline-block; margin-top: 6px; font-size: 14px; }
+</style>

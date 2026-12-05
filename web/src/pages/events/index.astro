@@ -1,0 +1,29 @@
+---
+import Layout from '../../layouts/Layout.astro';
+import { index } from '../../lib/data';
+import { monthName, animeById } from '../../lib/format';
+const today = new Date().toISOString().slice(0, 10);
+const list = index.events.filter((e: any) => e.recurrence === 'annual' || (e.end ?? e.start) >= today);
+const monthOf = (e: any) => (e.start ? Number(String(e.start).slice(5, 7)) : e.typical_month);
+const groups = new Map<number, any[]>();
+for (const e of list) { const m = monthOf(e) ?? 0; (groups.get(m) ?? groups.set(m, []).get(m)!).push(e); }
+const months = [...groups.keys()].sort((a, b) => a - b);
+const when = (e: any) => e.recurrence === 'annual' && !(e.start && e.confirmed_for_year) ? `usually in ${monthName(e.typical_month)}` : `${e.start}${e.end && e.end !== e.start ? ` to ${e.end}` : ''}`;
+---
+<Layout title="Anime events in Japan" description="Anime festivals, exhibitions, conventions and pilgrimage stamp rallies in Japan, by month." current="/events/">
+  <div class="wrap section">
+    <h1>Anime events in Japan</h1>
+    <p>Dates are from official sources. Yearly events show the usual month until the new date is announced.</p>
+    {months.map((m) => <section><h2>{m ? monthName(m) : 'Date to be announced'}</h2>
+      <div class="grid">{groups.get(m)!.map((e: any) => (
+        <div class="card"><span class="tag">{e.kind.replace(/-/g, ' ')}</span><h3>{e.name}</h3>
+          <p>{e.city}, {e.prefecture}{e.venue ? ` · ${e.venue}` : ''}</p><p class="when">{when(e)}</p>
+          {e.anime_ids?.length > 0 && <p class="mut">{e.anime_ids.map((a: string) => animeById.get(a)?.title_en ?? a).join(', ')}</p>}
+          <a href={e.official_url} rel="noopener" target="_blank">Official page</a></div>))}
+      </div></section>)}
+  </div>
+</Layout>
+<style>
+  section { margin-top: 28px; } .grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 18px; } @media (max-width: 700px) { .grid { grid-template-columns: 1fr; } }
+  .when { color: var(--accent-2); font-weight: 600; margin: 0 0 6px; } .mut { font-size: 14px; } h3 { margin-top: 10px; }
+</style>
