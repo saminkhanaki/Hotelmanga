@@ -4,8 +4,7 @@
 import { readFileSync, existsSync } from 'node:fs';
 import { fileURLToPath } from 'node:url';
 const web = fileURLToPath(new URL('../', import.meta.url));
-const PENDING = new Set(['/guides/', '/about/', '/contact/', '/privacy/']); // 1-m6
-const pendingPath = (t) => PENDING.has(t) || t.startsWith('/guides/');
+const pendingPath = (t) => t.startsWith('/guides/') && t !== '/guides/'; // single guides come with 1-m6
 const rules = readFileSync(web + 'public/_redirects', 'utf8').split('\n').filter((l) => l && !l.startsWith('#')).map((l) => l.split(' '));
 let fail = 0, pending = 0, ok = 0;
 for (const [from, to] of rules) {
@@ -18,5 +17,5 @@ for (const [from, to] of rules) {
     if (r.status !== 301 || t.status !== 200) { fail++; console.log('FAIL', from, r.status, loc, t.status); } else ok++;
   } else if (!existsSync(web + 'dist' + path + 'index.html') && !existsSync(web + 'dist' + path.replace(/\/$/, ''))) { fail++; console.log('FAIL', from, '->', to, '(target not built)'); } else ok++;
 }
-console.log(`${ok} ok, ${pending} pending (guides/static pages, 1-m6), ${fail} failing`);
+console.log(`${ok} ok, ${pending} pending (single guide pages, 1-m6), ${fail} failing`);
 process.exit(fail ? 1 : 0);

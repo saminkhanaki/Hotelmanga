@@ -1,0 +1,32 @@
+---
+// One "Book" button. Opens a small list of partner links (works without JavaScript).
+// Each row has room for a live price once the partner APIs are connected (BookingLink.price).
+import type { BookingLink } from '../lib/affiliate';
+const { links, name } = Astro.props as { links: BookingLink[]; name: string };
+---
+{links.length === 0
+  ? <p class="nobook">No partner booking link for this stay yet. Please book directly with the hotel or on your usual booking site.</p>
+  : <details class="book">
+      <summary class="btn">Book this stay</summary>
+      <div class="panel" role="group" aria-label={`Booking options for ${name}`}>
+        <p class="hd">Choose where to book</p>
+        {links.map((l) => (
+          <a class="opt" href={l.url} target="_blank" rel="sponsored noopener">
+            <span class="pn">{l.label}</span>
+            <span class="pp">{l.price ? `from ${l.price.currency === 'JPY' ? '¥' : ''}${l.price.amount.toLocaleString('en-US')} / night` : 'Check price'}</span>
+          </a>))}
+        <p class="fine">Affiliate links: we may earn a commission at no extra cost to you. Prices and availability are shown by the booking site.</p>
+      </div>
+    </details>}
+<style>
+  .book { position: relative; }
+  .book summary { list-style: none; cursor: pointer; width: 100%; }
+  .book summary::-webkit-details-marker { display: none; }
+  .panel { margin-top: 10px; background: var(--bg-raised); border: 1px solid var(--line); border-radius: var(--radius); padding: 14px; box-shadow: var(--glow); }
+  .hd { margin: 0 0 8px; color: var(--ink); font-weight: 700; }
+  .opt { display: flex; justify-content: space-between; align-items: center; gap: 12px; min-height: 52px; padding: 0 16px; margin-bottom: 8px; border: 1px solid var(--line); border-radius: 12px; background: var(--bg-raised-2); color: var(--ink); text-decoration: none; font-weight: 700; }
+  .opt:hover { border-color: var(--accent); }
+  .pp { font-weight: 500; font-size: 14px; color: var(--accent-2); }
+  .fine { margin: 6px 0 0; font-size: 13px; }
+  .nobook { font-size: 14px; }
+</style>

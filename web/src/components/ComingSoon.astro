@@ -1,0 +1,9 @@
+---
+const { title, text = 'This page is being moved to the new site and will be back soon.' } = Astro.props;
+---
+<div class="wrap section soon">
+  <h1>{title}</h1>
+  <p>{text}</p>
+  <p class="go"><a class="btn" href="/anime/">Pick an anime</a> <a class="btn btn-ghost" href="/stay/">Browse stays</a></p>
+</div>
+<style>.soon { min-height: 50vh; } .go { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 16px; }</style>
