@@ -1,0 +1,28 @@
+---
+import Layout from '../layouts/Layout.astro';
+import { index } from '../lib/data';
+const config = { dataUrl: '/data/index.json', version: index.counts, status: 'shell' };
+---
+<Layout title="Plan your trip" description="Tell us the anime you love and we build your day-by-day Japan trip with the stays closest to the real places." current="/planner/">
+  <section class="wrap planner">
+    <h1>Plan your trip</h1>
+    <div id="planner-root" data-state="shell">
+      <div class="card">
+        <h2>The planner is on its way</h2>
+        <p>Soon you will tell us the anime you love, how long you stay and what you like, and get a day-by-day plan with stays picked near the real places.</p>
+        <p>Until then, start here:</p>
+        <p class="go"><a class="btn" href="/anime/">Pick an anime</a> <a class="btn btn-ghost" href="/stay/">Browse stays</a></p>
+      </div>
+    </div>
+  </section>
+  <script type="application/json" id="hm-planner-config" set:html={JSON.stringify(config)} />
+  <script is:inline>
+    // Contract for the planner widget (Part 4): mount on #planner-root, read #hm-planner-config.
+    window.HM_PLANNER_CONFIG = JSON.parse(document.getElementById('hm-planner-config').textContent);
+    // Anything with [data-open-planner] will open the chat directly once the widget exists.
+  </script>
+</Layout>
+<style>
+  .planner { min-height: calc(100svh - var(--nav-h)); padding-block: 40px; }
+  .go { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 8px; }
+</style>

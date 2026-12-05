@@ -1,0 +1,83 @@
+{
+ "_note": "Curated rotating home-page photos (own photos from the old hotel pages). Chosen by ISO week number at build time; set pin to an id to force one. Add entries, then run scripts/build-hero-photos.py.",
+ "pin": null,
+ "photos": [
+  {
+   "id": "notoya-ryokan-ginzan",
+   "caption": "Notoya Ryokan",
+   "place": "Ginzan Onsen, Yamagata",
+   "position": "center 55%",
+   "licence": "own photo, existing hotel page"
+  },
+  {
+   "id": "sekizenkan-ryokan",
+   "caption": "Sekizenkan Ryokan",
+   "place": "Shima Onsen, Gunma",
+   "position": "center 60%",
+   "licence": "own photo, existing hotel page"
+  },
+  {
+   "id": "rekishi-no-yado-kanaguya",
+   "caption": "Rekishi-no-Yado Kanaguya",
+   "place": "Shibu Onsen, Nagano",
+   "position": "center",
+   "licence": "own photo, existing hotel page"
+  },
+  {
+   "id": "shiroyamakan-shirakawa-go",
+   "caption": "Shiroyamakan",
+   "place": "Shirakawa-go, Gifu",
+   "position": "center",
+   "licence": "own photo, existing hotel page"
+  },
+  {
+   "id": "imperial-hotel-tokyo",
+   "caption": "Imperial Hotel Tokyo",
+   "place": "Hibiya, Tokyo",
+   "position": "center",
+   "licence": "own photo, existing hotel page"
+  },
+  {
+   "id": "kosekiya-annex-ginzan",
+   "caption": "Kosekiya Annex",
+   "place": "Ginzan Onsen, Yamagata",
+   "position": "center",
+   "licence": "own photo, existing hotel page"
+  },
+  {
+   "id": "hotel-amanogawa-shirabiso",
+   "caption": "Hotel Amanogawa",
+   "place": "Shirabiso Highlands, Nagano",
+   "position": "center 40%",
+   "licence": "own photo, existing hotel page"
+  },
+  {
+   "id": "yokohama-minatomirai-manyo-club",
+   "caption": "Yokohama Minatomirai Manyo-Club",
+   "place": "Minatomirai, Kanagawa",
+   "position": "center",
+   "licence": "own photo, existing hotel page"
+  },
+  {
+   "id": "tokyo-station-hotel",
+   "caption": "The Tokyo Station Hotel",
+   "place": "Marunouchi, Tokyo",
+   "position": "center 60%",
+   "licence": "own photo, existing hotel page"
+  },
+  {
+   "id": "nara-hotel",
+   "caption": "Nara Hotel",
+   "place": "Nara, Nara",
+   "position": "center",
+   "licence": "own photo, existing hotel page"
+  },
+  {
+   "id": "dogo-onsen-funaya",
+   "caption": "Dogo Onsen Funaya",
+   "place": "Dogo Onsen, Ehime",
+   "position": "center",
+   "licence": "own photo, existing hotel page"
+  }
+ ]
+}

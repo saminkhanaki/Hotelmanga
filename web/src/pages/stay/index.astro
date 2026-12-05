@@ -53,5 +53,7 @@ const prices = ['budget', 'mid', 'premium', 'luxury'];
     set.has(v) ? set.delete(v) : set.add(v);
     b.setAttribute('aria-pressed', String(set.has(v))); apply();
   }));
+  const pre = new URLSearchParams(location.search).get('style');
+  if (pre) document.querySelector<HTMLButtonElement>(`#filters [data-cat="${pre}"]`)?.click();
   apply();
 </script>

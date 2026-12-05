@@ -1,21 +1,85 @@
 ---
 import Layout from '../layouts/Layout.astro';
 import { index } from '../lib/data';
+import { heroPhotos, heroFor, isoWeek } from '../lib/hero';
+import { areaName, areaSlug, hasAreaPage, monthName } from '../lib/format';
+const hero = heroFor(isoWeek(new Date()));
+const areas = index.clusters.filter(hasAreaPage).sort((a: any, b: any) => b.home_hotels.length - a.home_hotels.length).slice(0, 6);
+const today = new Date().toISOString().slice(0, 10);
+const events = index.events.filter((e: any) => e.start && (e.end ?? e.start) >= today).sort((a: any, b: any) => a.start.localeCompare(b.start)).slice(0, 4);
+const src = (id: string, w: number) => `/img/hero/${id}-${w}.webp`;
+const payload = { pin: (await import('../data/hero-photos.json')).default.pin, photos: heroPhotos.map((p) => ({ id: p.id, caption: p.caption, place: p.place, position: p.position })) };
 ---
 <Layout title="" current="/">
-  <section class="hero">
+  <link slot="head" rel="preload" as="image" href={src(hero.id, 1600)} imagesrcset={`${src(hero.id, 800)} 800w, ${src(hero.id, 1600)} 1600w`} imagesizes="100vw" fetchpriority="high" />
+  <header class="hero">
+    <img id="hero-img" class="bg" src={src(hero.id, 1600)} srcset={`${src(hero.id, 800)} 800w, ${src(hero.id, 1600)} 1600w`} sizes="100vw" alt="" style={`object-position:${hero.position}`} fetchpriority="high" />
     <div class="shade"></div>
     <div class="mid wrap">
       <h1>Sleep where the story happens.</h1>
       <a class="btn" href="/planner/" data-open-planner>Plan your trip →</a>
-      <p class="note">Test build. The final home page comes in Part 1-m3. Data loaded: {index.counts.hotels} hotels, {index.counts.locations} places, {index.counts.anime} anime.</p>
+    </div>
+    <a class="cap" id="hero-cap" href={`/stay/${hero.id}/`}><b>{hero.caption}</b><span>{hero.place}</span></a>
+    <a class="cue" href="#start" aria-label="Scroll down"><span>scroll</span>⌄</a>
+  </header>
+
+  <section id="start" class="wrap section">
+    <h2>Start from what you love</h2>
+    <div class="grid-3">
+      <a class="card way" href="/anime/"><div class="ic">🎬</div><h3>An anime</h3><p>{index.counts.anime} series with real places to visit.</p></a>
+      <a class="card way" href="/stay/"><div class="ic">🛏️</div><h3>A kind of stay</h3><p>Capsule, manga sleepover, themed room, ryokan.</p></a>
+      <a class="card way" href="/stay/?style=ryokan"><div class="ic">⛩️</div><h3>An interest</h3><p>Traditional Japan, onsen, quiet towns. No anime needed.</p></a>
     </div>
   </section>
+
+  <section class="wrap section">
+    <h2>Popular areas to stay</h2>
+    <div class="grid-3">{areas.map((c: any) => (
+      <a class="card" href={`/areas/${areaSlug(c)}/`}><span class="tag">{areaName(c).title}</span><h3>Near {areaName(c).target || areaName(c).title}</h3><p>{c.home_hotels.length} stays close by</p></a>))}
+    </div>
+  </section>
+
+  {events.length > 0 && <section class="wrap section">
+    <h2>Coming up</h2>
+    <div class="chips">{events.map((e: any) => <a class="chip" href="/events/">{monthName(Number(e.start.slice(5, 7))).slice(0, 3)} {Number(e.start.slice(8, 10))} · {e.name}</a>)}</div>
+  </section>}
+
+  <script type="application/json" id="hero-data" set:html={JSON.stringify(payload)} />
+  <script is:inline>
+    // The site is static, so the hero is chosen at build time. This picks the same photo by
+    // ISO week in the browser too, so it rotates even when the site was not rebuilt this week.
+    (function () {
+      try {
+        var d = JSON.parse(document.getElementById('hero-data').textContent);
+        if (d.pin || !d.photos.length) return;
+        var t = new Date(Date.UTC(new Date().getUTCFullYear(), new Date().getUTCMonth(), new Date().getUTCDate()));
+        var day = t.getUTCDay() || 7; t.setUTCDate(t.getUTCDate() + 4 - day);
+        var ys = new Date(Date.UTC(t.getUTCFullYear(), 0, 1));
+        var week = Math.ceil(((t - ys) / 86400000 + 1) / 7);
+        var p = d.photos[week % d.photos.length];
+        var img = document.getElementById('hero-img');
+        if (img.src.indexOf('/' + p.id + '-') > -1) return;
+        img.srcset = '/img/hero/' + p.id + '-800.webp 800w, /img/hero/' + p.id + '-1600.webp 1600w';
+        img.src = '/img/hero/' + p.id + '-1600.webp'; img.style.objectPosition = p.position;
+        var cap = document.getElementById('hero-cap'); cap.href = '/stay/' + p.id + '/';
+        cap.innerHTML = '<b></b><span></span>'; cap.firstChild.textContent = p.caption; cap.lastChild.textContent = p.place;
+      } catch (e) {}
+    })();
+  </script>
 </Layout>
 <style>
-  .hero { position: relative; min-height: calc(100svh - var(--nav-h)); display: flex; align-items: flex-end; background: url('/hero-sample.webp') center/cover; }
-  .shade { position: absolute; inset: 0; background: linear-gradient(180deg, #0006 0%, #0000 40%, #000b 100%); }
-  .mid { position: relative; padding-bottom: 12vh; }
-  h1 { text-shadow: 0 2px 18px #0009; max-width: 11em; }
-  .note { margin-top: 24px; font-size: 13px; color: #fffc; }
+  .hero { position: relative; height: calc(100svh - var(--nav-h)); min-height: 480px; overflow: hidden; display: flex; align-items: flex-end; color: #fff; }
+  .bg { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; }
+  .shade { position: absolute; inset: 0; background: linear-gradient(180deg, #0007 0%, #0000 35%, #0000 55%, #000c 100%); }
+  .mid { position: relative; padding-bottom: 14vh; width: 100%; }
+  h1 { text-shadow: 0 2px 18px #0009; max-width: 11em; color: #fff; }
+  .cap { position: absolute; left: 5%; bottom: 18px; color: #fff; text-decoration: none; display: grid; line-height: 1.3; font-size: 13px; text-shadow: 0 1px 8px #000a; }
+  .cap b { font-size: 15px; }
+  .cue { position: absolute; left: 50%; bottom: 10px; transform: translateX(-50%); color: #fff; text-decoration: none; text-align: center; font-size: 20px; display: grid; opacity: .85; }
+  .cue span { font-size: 11px; letter-spacing: .14em; text-transform: uppercase; }
+  .way { text-decoration: none; color: var(--ink); display: block; } .way:hover, a.card:hover { border-color: var(--accent); }
+  .ic { font-size: 28px; } a.card { text-decoration: none; color: var(--ink); display: block; }
+  .chips { display: flex; flex-wrap: wrap; gap: 8px; }
+  .chip { border: 1px solid var(--line); padding: 10px 16px; border-radius: var(--radius-pill); background: var(--bg-raised); color: var(--ink); text-decoration: none; font-size: 15px; }
+  @media (max-width: 760px) { .hero { height: calc(100svh - var(--nav-h) - var(--bottom-bar-h)); } .cue { display: none; } }
 </style>
