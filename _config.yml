@@ -1,0 +1,6 @@
+# GitHub Pages (the current production site) builds this repo root with Jekyll.
+# The new site lives in web/ (Astro, built by Cloudflare Pages), so keep Jekyll away from it:
+# Astro files start with "---" and Jekyll tried to read them as YAML front matter, which broke the build.
+exclude:
+  - web
+  - docs
