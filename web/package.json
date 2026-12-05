@@ -3,13 +3,18 @@
   "private": true,
   "type": "module",
   "scripts": {
-    "predev": "node scripts/copy-data.mjs",
+    "predev": "node scripts/prepare-public.mjs",
     "dev": "astro dev",
-    "prebuild": "node scripts/copy-data.mjs",
+    "prebuild": "node scripts/prepare-public.mjs",
     "build": "astro build",
-    "preview": "astro preview"
+    "preview": "astro preview",
+    "redirects": "node scripts/build-redirects.mjs",
+    "test:redirects": "node scripts/test-redirects.mjs"
   },
   "dependencies": {
     "astro": "^5.0.0"
+  },
+  "devDependencies": {
+    "@astrojs/sitemap": "^3.7.7"
   }
 }

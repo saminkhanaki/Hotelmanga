@@ -20,3 +20,5 @@ jobs:
         working-directory: web
       - run: python3 scripts/check-links.py
         working-directory: web
+      - run: npm run test:redirects
+        working-directory: web
