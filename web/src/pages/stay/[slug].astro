@@ -1,0 +1,64 @@
+---
+import Layout from '../../layouts/Layout.astro';
+import Map from '../../components/Map.astro';
+import { index } from '../../lib/data';
+import { affiliateLinks } from '../../lib/affiliate';
+import { text, label, CATEGORY_LABEL, PRICE_LABEL, PRICE_HINT, INTEREST_LABEL, areaName, areaSlug, clusterById, hasAreaPage, animeById, modeText } from '../../lib/format';
+export function getStaticPaths() { return index.hotels.map((h) => ({ params: { slug: h.id }, props: { hotel: h } })); }
+const { hotel } = Astro.props;
+const t = text(hotel.id);
+const links = affiliateLinks(hotel);
+const places = (hotel.locations ?? []).filter((p: any) => (p.minutes_walk ?? 99) <= 30).sort((a: any, b: any) => a.minutes_walk - b.minutes_walk);
+const areas = (hotel.clusters ?? []).map((l: any) => ({ ...l, c: clusterById.get(l.cluster_id) })).filter((l: any) => l.c && hasAreaPage(l.c)).sort((a: any, b: any) => (a.role === b.role ? a.distance_km - b.distance_km : a.role === 'home' ? -1 : 1)).slice(0, 6);
+const where = [hotel.neighbourhood, hotel.city, hotel.prefecture].filter((x, i, a) => x && a.indexOf(x) === i).join(', ');
+const animeIds = [...new Set([...(hotel.anime_ids ?? []), ...(hotel.nearby_anime_ids ?? [])])];
+const ld = { '@context': 'https://schema.org', '@type': 'Hotel', name: hotel.name_en, address: { '@type': 'PostalAddress', addressLocality: hotel.city, addressRegion: hotel.prefecture, addressCountry: 'JP' }, geo: { '@type': 'GeoCoordinates', latitude: hotel.lat, longitude: hotel.lng } };
+const desc = t.description ?? `${hotel.name_en} in ${where}: ${hotel.categories.map((c: string) => label(CATEGORY_LABEL, c)).join(', ')}. Walking distance to anime places and booking links.`;
+const gr = hotel.guest_rating;
+---
+<Layout title={hotel.name_en} description={desc.slice(0, 300)} current="/stay/">
+  <script type="application/ld+json" set:html={JSON.stringify(ld)} slot="head" />
+  <article class="wrap section">
+    <p class="crumb"><a href="/stay/">Stay</a> › {hotel.prefecture}</p>
+    {t.image && <img class="hero" src={t.image} alt={hotel.name_en} />}
+    <h1>{hotel.name_en}</h1>
+    {hotel.name_jp && <p class="jp">{hotel.name_jp}</p>}
+    <p class="meta">{where}</p>
+    <p>{hotel.categories.filter((c: string) => c !== 'general').map((c: string) => <span class="tag">{label(CATEGORY_LABEL, c)}</span>)} <span class="price">{label(PRICE_LABEL, hotel.price_band)} · {PRICE_HINT[hotel.price_band]}</span></p>
+    {t.headline && <h2 class="hl">{t.headline}</h2>}
+    {t.description && <p>{t.description}</p>}
+    {gr && <p class="score">Guest score: <b>{gr.score}</b>/10 on {gr.platform}{gr.reviews ? ` (${gr.reviews} reviews)` : ''}</p>}
+
+    <section>
+      <h2>Book</h2>
+      {links.length ? <p class="books">{links.map((l) => <a class="btn" href={l.url} rel="sponsored noopener" target="_blank">{l.label}</a>)}</p> : <p>No booking link yet. Please book directly with the hotel or on your usual booking site.</p>}
+      <p class="small">Some links are affiliate links: we may earn a commission at no extra cost to you. Prices change; check the booking page.</p>
+    </section>
+
+    {places.length > 0 && <section>
+      <h2>Within walking distance</h2>
+      <ul class="list">{places.map((p: any) => <li><a href={`/places/${p.id}/`}>{p.name_en}</a> <span class="mut">{p.minutes_walk} min walk{p.anime_ids?.length ? ` · ${p.anime_ids.map((a: string) => animeById.get(a)?.title_en ?? a).join(', ')}` : ''}</span></li>)}</ul>
+    </section>}
+
+    {areas.length > 0 && <section>
+      <h2>Good bases for</h2>
+      <ul class="list">{areas.map((a: any) => <li><a href={`/areas/${areaSlug(a.c)}/`}>{areaName(a.c).target || areaName(a.c).title}, {areaName(a.c).title}</a> <span class="mut">{a.role === 'home' ? '' : 'a bit further · '}about {a.distance_km} km, {modeText(a.mode, a.role)}</span></li>)}</ul>
+    </section>}
+
+    {animeIds.length > 0 && <section>
+      <h2>Anime nearby</h2>
+      <p>{animeIds.map((id) => <a class="chip" href={`/anime/${id}/`}>{animeById.get(id)?.title_en ?? id}</a>)}</p>
+    </section>}
+
+    <section><h2>Map</h2><Map lat={hotel.lat} lng={hotel.lng} title={`Map of ${hotel.name_en}`} /></section>
+  </article>
+</Layout>
+<style>
+  .crumb { font-size: 14px; } .hero { width: 100%; max-height: 420px; object-fit: cover; border-radius: var(--radius); margin-bottom: 16px; border: 1px solid var(--line); }
+  .jp, .meta { margin: 0 0 8px; } .price { color: var(--ink-soft); margin-inline-start: 6px; }
+  .hl { margin-top: 20px; font-size: 1.3rem; } .score { color: var(--ink); }
+  .books { display: flex; flex-wrap: wrap; gap: 10px; } .small, .mut { font-size: 14px; color: var(--ink-soft); }
+  .list { padding-left: 1.1em; } .list li { margin-bottom: 8px; }
+  .chip { display: inline-block; margin: 0 8px 8px 0; padding: 8px 14px; border: 1px solid var(--line); border-radius: var(--radius-pill); background: var(--bg-raised); text-decoration: none; color: var(--ink); }
+  section { margin-top: 32px; }
+</style>

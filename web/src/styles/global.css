@@ -11,7 +11,7 @@ a { color: var(--accent-2); text-underline-offset: 3px; }
 a:focus-visible, button:focus-visible { outline: 3px solid var(--accent-2); outline-offset: 3px; }
 img { max-width: 100%; height: auto; display: block; }
 .wrap { max-width: var(--maxw); margin: 0 auto; padding: 0 5%; }
-.section { padding: 48px 0; }
+.section { padding-block: 48px; }
 .card { background: var(--bg-raised); border: 1px solid var(--line); border-radius: var(--radius); box-shadow: var(--glow); padding: 20px; }
 .grid-3 { display: grid; grid-template-columns: repeat(3, 1fr); gap: 18px; }
 .tag { display: inline-block; font-size: 12px; font-weight: 800; letter-spacing: .06em; text-transform: uppercase; background: var(--accent-2); color: var(--accent-2-ink); padding: 3px 10px; border-radius: var(--radius-pill); }

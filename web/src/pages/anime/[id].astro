@@ -1,0 +1,30 @@
+---
+import Layout from '../../layouts/Layout.astro';
+import { index } from '../../lib/data';
+import { placeById, clusterById, areaName, areaSlug, hasAreaPage } from '../../lib/format';
+export function getStaticPaths() { return index.anime.map((a) => ({ params: { id: a.id }, props: { a } })); }
+const { a } = Astro.props;
+const places = (a.location_ids ?? []).map((id: string) => placeById.get(id)).filter(Boolean);
+const clusterIds = [...new Set(places.flatMap((p: any) => p.cluster_ids ?? []))] as string[];
+const areas = clusterIds.map((id) => clusterById.get(id)).filter((c) => c && hasAreaPage(c)).sort((x: any, y: any) => (y.home_hotels.length) - (x.home_hotels.length));
+const events = index.events.filter((e: any) => (e.anime_ids ?? []).includes(a.id));
+const today = new Date().toISOString().slice(0, 10);
+const upcoming = events.filter((e: any) => e.recurrence === 'annual' || (e.end ?? e.start) >= today);
+---
+<Layout title={`${a.title_en} locations in Japan`} description={`Real places from ${a.title_en} in Japan (${places.length} places) and where to stay near them.`} current="/anime/">
+  <div class="wrap section">
+    <p class="crumb"><a href="/anime/">Anime</a></p>
+    <h1>{a.title_en}</h1>
+    <p class="meta">{a.title_jp} · {a.year} · {a.studio}{a.regions?.length ? ` · ${a.regions.join(', ')}` : ''}</p>
+
+    <h2>Places to visit ({places.length})</h2>
+    <ul class="list">{places.map((p: any) => <li><a href={`/places/${p.id}/`}>{p.name_en}</a> <span class="mut">{p.city}, {p.prefecture}</span></li>)}</ul>
+
+    {areas.length > 0 && <><h2>Where to stay</h2>
+      <ul class="list">{areas.map((c: any) => <li><a href={`/areas/${areaSlug(c)}/`}>{areaName(c).target || areaName(c).title}, {areaName(c).title}</a> <span class="mut">{c.home_hotels.length} stays close by</span></li>)}</ul></>}
+
+    {upcoming.length > 0 && <><h2>Events</h2>
+      <ul class="list">{upcoming.map((e: any) => <li><a href="/events/">{e.name}</a> <span class="mut">{e.city}</span></li>)}</ul></>}
+  </div>
+</Layout>
+<style>.crumb,.meta,.mut{font-size:14px;color:var(--ink-soft)} .list li{margin-bottom:6px} h2{margin-top:32px}</style>

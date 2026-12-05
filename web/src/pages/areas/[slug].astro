@@ -1,0 +1,50 @@
+---
+import Layout from '../../layouts/Layout.astro';
+import HotelCard from '../../components/HotelCard.astro';
+import Map from '../../components/Map.astro';
+import { index } from '../../lib/data';
+import { areaName, areaSlug, hasAreaPage, hotelById, placeById, animeById, modeText } from '../../lib/format';
+export function getStaticPaths() { return index.clusters.filter(hasAreaPage).map((c) => ({ params: { slug: areaSlug(c) }, props: { c } })); }
+const { c } = Astro.props;
+const n = areaName(c);
+const places = c.place_ids.map((id: string) => placeById.get(id)).filter(Boolean);
+const home = c.home_hotels.map((h: any) => ({ ...h, hotel: hotelById.get(h.hotel_id) })).filter((h: any) => h.hotel).sort((a: any, b: any) => a.distance_km - b.distance_km);
+const reach = c.reachable_hotels.map((h: any) => ({ ...h, hotel: hotelById.get(h.hotel_id) })).filter((h: any) => h.hotel).sort((a: any, b: any) => a.distance_km - b.distance_km);
+const animeIds = [...new Set(places.flatMap((p: any) => p.anime_ids ?? []))] as string[];
+const SHOW = 12;
+const nonUrban = c.mode === 'car_taxi';
+const title = `Where to stay near ${n.target || n.title}`;
+---
+<Layout title={title} description={`Stays near ${n.target || n.title}, ${n.title}: ${home.length} close by and ${reach.length} a little further, with the anime places they are near.`} current="/stay/">
+  <div class="wrap section">
+    <p class="crumb"><a href="/stay/">Stay</a> › {n.region}</p>
+    <h1>{title}</h1>
+    <p class="meta">{n.title}{nonUrban ? ' · spread-out area, a car or taxi helps' : ' · easy on foot or by train'}</p>
+    {animeIds.length > 0 && <p>{animeIds.map((id) => <a class="chip" href={`/anime/${id}/`}>{animeById.get(id)?.title_en ?? id}</a>)}</p>}
+
+    <h2>Places in this area</h2>
+    <ul class="list">{places.map((p: any) => <li><a href={`/places/${p.id}/`}>{p.name_en}</a>{p.anime_ids?.length ? <span class="mut"> · {p.anime_ids.map((a: string) => animeById.get(a)?.title_en ?? a).join(', ')}</span> : ''}</li>)}</ul>
+
+    <h2>Stays close by ({home.length})</h2>
+    {home.length ? <><div class="grid">{home.slice(0, SHOW).map((h: any) => <HotelCard hotel={h.hotel} note={`about ${h.distance_km} km from the centre, ${modeText(c.mode, 'home')}`} />)}</div>
+      {home.length > SHOW && <details><summary>Show {home.length - SHOW} more stays</summary><div class="grid">{home.slice(SHOW).map((h: any) => <HotelCard hotel={h.hotel} note={`about ${h.distance_km} km from the centre, ${modeText(c.mode, 'home')}`} />)}</div></details>}</> : <p>No verified stay inside this area yet. See the stays a little further away below.</p>}
+
+    {reach.length > 0 && <>
+      <h2>A little further ({reach.length})</h2>
+      <p class="mut">Within about {c.reach_limit_road_km} km by road, {modeText(c.mode, 'reachable')}.</p>
+      <div class="grid">{reach.slice(0, SHOW).map((h: any) => <HotelCard hotel={h.hotel} note={`about ${h.distance_km} km, ${modeText(c.mode, 'reachable')}`} />)}</div>
+      {reach.length > SHOW && <details><summary>Show {reach.length - SHOW} more stays</summary><div class="grid">{reach.slice(SHOW).map((h: any) => <HotelCard hotel={h.hotel} note={`about ${h.distance_km} km, ${modeText(c.mode, 'reachable')}`} />)}</div></details>}
+    </>}
+
+    <h2>Map</h2>
+    <Map lat={c.centre.lat} lng={c.centre.lng} title={`Map of ${n.title}`} />
+  </div>
+</Layout>
+<style>
+  details { margin-top: 16px; } summary { cursor: pointer; min-height: 44px; display: flex; align-items: center; color: var(--accent-2); font-weight: 700; } details .grid { margin-top: 12px; }
+  .crumb { font-size: 14px; } .meta, .mut { color: var(--ink-soft); font-size: 14px; }
+  .list li { margin-bottom: 6px; } h2 { margin-top: 32px; }
+  .grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 18px; }
+  @media (max-width: 900px) { .grid { grid-template-columns: repeat(2, 1fr); } } @media (max-width: 560px) { .grid { grid-template-columns: 1fr; } }
+  .chip { display: inline-block; margin: 0 8px 8px 0; padding: 8px 14px; border: 1px solid var(--line); border-radius: var(--radius-pill); background: var(--bg-raised); text-decoration: none; color: var(--ink); }
+</style>

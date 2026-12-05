@@ -1,0 +1,23 @@
+---
+import Layout from '../../layouts/Layout.astro';
+import { index } from '../../lib/data';
+const list = [...index.anime].sort((a, b) => a.title_en.localeCompare(b.title_en));
+---
+<Layout title="Anime locations in Japan" description="25 anime with real places to visit in Japan, and where to stay near them." current="/anime/">
+  <div class="wrap section">
+    <h1>Anime locations in Japan</h1>
+    <p>Pick an anime to see its real places and the stays closest to them.</p>
+    <div class="grid">{list.map((a) => (
+      <a class="card" href={`/anime/${a.id}/`}>
+        <h3>{a.title_en}</h3><p class="jp">{a.title_jp}</p>
+        <p class="n">{a.location_count} places · {a.hotel_count} stays{a.event_count ? ` · ${a.event_count} event${a.event_count > 1 ? 's' : ''}` : ''}</p>
+      </a>))}
+    </div>
+  </div>
+</Layout>
+<style>
+  .grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 18px; margin-top: 20px; }
+  @media (max-width: 900px) { .grid { grid-template-columns: repeat(2, 1fr); } } @media (max-width: 560px) { .grid { grid-template-columns: 1fr; } }
+  a.card { text-decoration: none; color: var(--ink); display: block; } a.card:hover { border-color: var(--accent); }
+  .jp { margin: 0 0 6px; font-size: 14px; } .n { margin: 0; color: var(--accent-2); font-size: 14px; }
+</style>

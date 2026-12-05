@@ -1,0 +1,27 @@
+---
+import { text, label, CATEGORY_LABEL, PRICE_LABEL } from '../lib/format';
+const { hotel, note = '' } = Astro.props;
+const t = text(hotel.id);
+const cats = (hotel.categories ?? []).filter((c: string) => c !== 'general');
+---
+<a class="hc" href={`/stay/${hotel.id}/`}
+   data-cats={(hotel.categories ?? []).join(' ')} data-price={hotel.price_band} data-score={hotel.base_score?.total ?? 0}>
+  <div class="ph" style={t.image ? `background-image:url(${t.image})` : ''}>{!t.image && <span>🏨</span>}</div>
+  <div class="tx">
+    <div class="tags">{cats.slice(0, 2).map((c: string) => <span class="tag">{label(CATEGORY_LABEL, c)}</span>)}<span class="pr">{label(PRICE_LABEL, hotel.price_band)}</span></div>
+    <h3>{hotel.name_en}</h3>
+    <p>{[hotel.neighbourhood, hotel.city, hotel.prefecture].filter((x, i, a) => x && a.indexOf(x) === i).join(', ')}</p>
+    {note && <p class="note">{note}</p>}
+  </div>
+</a>
+<style>
+  .hc { display: block; background: var(--bg-raised); border: 1px solid var(--line); border-radius: var(--radius); overflow: hidden; text-decoration: none; color: var(--ink); box-shadow: var(--glow); height: 100%; }
+  .hc:hover { border-color: var(--accent); }
+  .ph { height: 150px; background: var(--bg-raised-2) center/cover; display: flex; align-items: center; justify-content: center; font-size: 40px; }
+  .tx { padding: 14px 16px 16px; }
+  .tags { display: flex; flex-wrap: wrap; gap: 6px; align-items: center; margin-bottom: 6px; }
+  .pr { font-size: 13px; color: var(--ink-soft); }
+  h3 { margin: 0 0 4px; font-size: 1.1rem; }
+  p { margin: 0; font-size: 14px; }
+  .note { margin-top: 6px; color: var(--accent-2); }
+</style>

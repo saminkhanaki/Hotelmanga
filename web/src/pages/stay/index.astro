@@ -1,0 +1,59 @@
+---
+import Layout from '../../layouts/Layout.astro';
+import HotelCard from '../../components/HotelCard.astro';
+import { index } from '../../lib/data';
+import { CATEGORY_LABEL, PRICE_LABEL, PRICE_HINT, label } from '../../lib/format';
+const hotels = [...index.hotels].sort((a, b) => (b.base_score?.total ?? 0) - (a.base_score?.total ?? 0));
+const cats = (index as any).filters.hotel_categories as { id: string; count: number }[];
+const prices = ['budget', 'mid', 'premium', 'luxury'];
+---
+<Layout title="Where to stay" description="Anime-fan stays in Japan: capsule, manga sleepover, themed rooms, ryokan and more, close to real anime locations." current="/stay/">
+  <div class="wrap section">
+    <h1>Where to stay</h1>
+    <p>{hotels.length} stays picked for their distance to anime places and otaku districts. Tap a style or price to narrow the list.</p>
+    <div class="filters" id="filters">
+      <div class="row" role="group" aria-label="Style">
+        {cats.map((c) => <button type="button" class="chip" data-cat={c.id} aria-pressed="false">{label(CATEGORY_LABEL, c.id)} <small>{c.count}</small></button>)}
+      </div>
+      <div class="row" role="group" aria-label="Price">
+        {prices.map((p) => <button type="button" class="chip" data-price={p} aria-pressed="false" title={PRICE_HINT[p]}>{PRICE_LABEL[p]}</button>)}
+      </div>
+      <p class="count" id="count" aria-live="polite"></p>
+    </div>
+    <div class="grid" id="grid">{hotels.map((h) => <div class="cell"><HotelCard hotel={h} /></div>)}</div>
+  </div>
+</Layout>
+<style>
+  .filters { margin: 18px 0 24px; display: grid; gap: 10px; }
+  .row { display: flex; flex-wrap: wrap; gap: 8px; }
+  .chip { min-height: 44px; padding: 0 16px; border-radius: var(--radius-pill); border: 1px solid var(--line); background: var(--bg-raised); color: var(--ink); font: inherit; font-size: 15px; cursor: pointer; }
+  .chip[aria-pressed='true'] { background: var(--accent); border-color: var(--accent); color: var(--accent-ink); font-weight: 700; }
+  .chip small { color: inherit; opacity: .7; }
+  .count { font-size: 14px; margin: 0; }
+  .grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 18px; }
+  @media (max-width: 900px) { .grid { grid-template-columns: repeat(2, 1fr); } }
+  @media (max-width: 560px) { .grid { grid-template-columns: 1fr; } }
+</style>
+<script>
+  // Progressive enhancement: without JS every stay stays visible.
+  const cats = new Set<string>(); const prices = new Set<string>();
+  const cards = [...document.querySelectorAll<HTMLElement>('#grid .hc')];
+  const count = document.getElementById('count')!;
+  function apply() {
+    let n = 0;
+    for (const c of cards) {
+      const okC = !cats.size || [...cats].some((x) => (c.dataset.cats ?? '').split(' ').includes(x));
+      const okP = !prices.size || prices.has(c.dataset.price ?? '');
+      (c.closest('.cell') as HTMLElement).style.display = okC && okP ? '' : 'none'; if (okC && okP) n++;
+    }
+    count.textContent = `${n} stay${n === 1 ? '' : 's'} shown`;
+  }
+  document.querySelectorAll<HTMLButtonElement>('#filters .chip').forEach((b) => b.addEventListener('click', () => {
+    const set = b.dataset.cat ? cats : prices; const v = (b.dataset.cat ?? b.dataset.price)!;
+    set.has(v) ? set.delete(v) : set.add(v);
+    b.setAttribute('aria-pressed', String(set.has(v))); apply();
+  }));
+  const pre = new URLSearchParams(location.search).get('style');
+  if (pre) document.querySelector<HTMLButtonElement>(`#filters [data-cat="${pre}"]`)?.click();
+  apply();
+</script>
