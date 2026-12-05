@@ -8,7 +8,7 @@ const items = [
 ];
 ---
 <header class="top">
-  <a class="logo" href="/" aria-label="HotelManga home">HOTEL<b>MANGA</b></a>
+  <a class="logo" href="/" aria-label="HotelManga home"><img src="/brand/logo-dark.svg" alt="HotelManga" height="34" width="140" /></a>
   <nav class="desk" aria-label="Main">
     {items.map(i => <a href={i.href} aria-current={current === i.href ? 'page' : undefined}>{i.label}</a>)}
     <a class="btn small" href="/planner/" data-open-planner>Plan your trip</a>
@@ -21,8 +21,8 @@ const items = [
 </nav>
 <style>
   .top { position: sticky; top: 0; z-index: 50; display: flex; justify-content: space-between; align-items: center; height: var(--nav-h); padding: 0 5%; background: color-mix(in srgb, var(--bg) 88%, transparent); backdrop-filter: blur(8px); border-bottom: 1px solid var(--line); }
-  .logo { font-size: 22px; font-weight: 800; letter-spacing: .5px; color: var(--ink); text-decoration: none; margin: 0; }
-  .logo b { color: var(--accent); }
+  .logo { display: inline-flex; align-items: center; min-height: 44px; margin: 0; }
+  .logo img { height: 38px; width: auto; display: block; }
   .desk { display: flex; gap: 24px; align-items: center; }
   .desk a:not(.btn) { color: var(--ink); text-decoration: none; font-weight: 600; min-height: 44px; display: inline-flex; align-items: center; }
   .desk a[aria-current] { color: var(--accent-2); }
