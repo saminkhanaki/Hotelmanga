@@ -5,7 +5,7 @@
   "status": "verified",
   "verified_by": "Samin",
   "verified_on": "2026-12-03",
-  "updated": "2026-12-03",
+  "updated": "2026-12-05",
   "sources": [
     {
       "url": "https://www.city.uji.kyoto.jp/site/murasaki/70217.html",
@@ -50,7 +50,11 @@
   "visit_minutes": 15,
   "free_entry": false,
   "photo_rules": "The studio asks the public not to treat the grounds as a photo spot - do not block the entrance or photograph staff.",
-  "nearest_hotel_ids": [],
+  "nearest_hotel_ids": [
+    "hotel-tavinos-kyoto",
+    "nara-hotel",
+    "quintessa-osaka-shinsaibashi"
+  ],
   "images": [],
   "notes": ""
 }

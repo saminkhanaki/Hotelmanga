@@ -1,0 +1,99 @@
+{
+  "id": "apa-hotel-kanda-jimbocho-eki-higashi",
+  "type": "hotel",
+  "country": "JP",
+  "status": "verified",
+  "sources": [
+    {
+      "url": "https://www.apahotel.com/hotel/syutoken/tokyo/kanda-jimbocho-ekihigashi/pricelist/",
+      "supports": "First price on the official site: the price list gives the single room from 18,000 yen a night, the double from 29,000 yen and the deluxe twin from 44,000 yen, with the service charge and the tax included.",
+      "accessed": "2026-12-04"
+    },
+    {
+      "url": "https://www.agoda.com/en-gb/apa-hotel-kanda-jimbocho-eki-higashi/hotel/tokyo-jp.html",
+      "supports": "Agoda: the guest score 8.2 out of 10 from 5926 reviews.",
+      "accessed": "2026-12-04"
+    },
+    {
+      "url": "https://www.apahotel.com/hotel/syutoken/tokyo/kanda-jimbocho-ekihigashi/",
+      "supports": "Official site of the hotel.",
+      "accessed": "2026-12-04"
+    },
+    {
+      "url": "https://www.openstreetmap.org/node/3768549331",
+      "supports": "Coordinates: the OpenStreetMap object of the hotel (© OpenStreetMap contributors, ODbL).",
+      "accessed": "2026-12-04"
+    }
+  ],
+  "verified_by": "Samin",
+  "verified_on": "2026-12-05",
+  "updated": "2026-12-05",
+  "name_en": "APA Hotel Kanda Jimbocho Eki-Higashi",
+  "name_jp": "アパホテル〈神田神保町駅東〉",
+  "categories": [
+    "general"
+  ],
+  "interests": [],
+  "prefecture": "Tokyo",
+  "city": "Bunkyo",
+  "lat": 35.6945386,
+  "lng": 139.7621372,
+  "address": "東京都千代田区神田小川町3-1-22",
+  "price_band": "premium",
+  "price_note": "First price on the official site: the price list gives the single room from 18,000 yen a night, the double from 29,000 yen and the deluxe twin from 44,000 yen, with the service charge and the tax included.",
+  "amenities": [],
+  "anime_ids": [
+    "suzume",
+    "death-note"
+  ],
+  "location_ids": [
+    {
+      "id": "jimbocho-booktown",
+      "minutes_walk": 8
+    },
+    {
+      "id": "ochanomizu-station",
+      "minutes_walk": 10
+    },
+    {
+      "id": "akihabara-electric-town",
+      "minutes_walk": 18
+    },
+    {
+      "id": "gallery-aamo-tokyo-dome-city",
+      "minutes_walk": 21
+    },
+    {
+      "id": "chidorigafuchi-police-box",
+      "minutes_walk": 29
+    },
+    {
+      "id": "university-of-tokyo-hongo",
+      "minutes_walk": 27
+    }
+  ],
+  "page": null,
+  "listed_on_stay": false,
+  "booking": {
+    "booking_url": "https://www.apahotel.com/hotel/syutoken/tokyo/kanda-jimbocho-ekihigashi/",
+    "agoda_url": "https://www.agoda.com/en-gb/apa-hotel-kanda-jimbocho-eki-higashi/hotel/tokyo-jp.html",
+    "trip_url": null,
+    "hotels_url": null
+  },
+  "guest_rating": {
+    "platform": "Agoda",
+    "score": 8.2,
+    "reviews": 5926,
+    "source_url": "https://www.agoda.com/en-gb/apa-hotel-kanda-jimbocho-eki-higashi/hotel/tokyo-jp.html"
+  },
+  "notes": "A business hotel of two hundred and fifty rooms, four minutes on foot from the Jimbocho station and eight from JR Ochanomizu, with a concierge desk and a restaurant that serves the breakfast buffet of the chain. It stands on the side of the book town where the used bookshops and the cafes are, so it works well for a traveller who wants to spend the morning in Kanda. The rooms are plain, the bath is in the basement, and the score of 8.2 on Agoda rests on nearly six thousand reviews.",
+  "base_score": {
+    "D": 39.8,
+    "C": 25.4,
+    "A": 16.9,
+    "F": 0,
+    "R": 8,
+    "total": 90.1,
+    "computed_on": "2026-12-05"
+  }
+}

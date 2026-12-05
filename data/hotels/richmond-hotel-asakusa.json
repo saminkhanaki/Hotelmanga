@@ -1,0 +1,103 @@
+{
+  "id": "richmond-hotel-asakusa",
+  "type": "hotel",
+  "country": "JP",
+  "status": "verified",
+  "sources": [
+    {
+      "url": "https://www.booking.com/hotel/jp/richmond-asakusa.html",
+      "supports": "The official site of the hotel sends the bookings to its own system without a readable rate, so the price is the first room price the Booking.com page shows for the night of 11 January 2027: 20,284 yen for one room with two adults.",
+      "accessed": "2026-12-04"
+    },
+    {
+      "url": "https://www.agoda.com/en-gb/richmond-hotel-asakusa/hotel/tokyo-jp.html",
+      "supports": "Agoda: the guest score 8.9 out of 10 from 8338 reviews.",
+      "accessed": "2026-12-04"
+    },
+    {
+      "url": "https://richmondhotel.jp/asakusa/",
+      "supports": "Official site of the hotel.",
+      "accessed": "2026-12-04"
+    },
+    {
+      "url": "https://www.openstreetmap.org/node/11888240315",
+      "supports": "Coordinates: the OpenStreetMap object of the hotel (© OpenStreetMap contributors, ODbL).",
+      "accessed": "2026-12-04"
+    }
+  ],
+  "verified_by": "Samin",
+  "verified_on": "2026-12-05",
+  "updated": "2026-12-05",
+  "name_en": "Richmond Hotel Asakusa",
+  "name_jp": "リッチモンドホテル浅草",
+  "categories": [
+    "anime-pilgrimage",
+    "general"
+  ],
+  "interests": [],
+  "prefecture": "Tokyo",
+  "city": "Taito",
+  "lat": 35.714287,
+  "lng": 139.7942957,
+  "address": "東京都台東区浅草2-7-10",
+  "price_band": "premium",
+  "price_note": "The official site of the hotel sends the bookings to its own system without a readable rate, so the price is the first room price the Booking.com page shows for the night of 11 January 2027: 20,284 yen for one room with two adults.",
+  "amenities": [],
+  "anime_ids": [
+    "demon-slayer"
+  ],
+  "location_ids": [
+    {
+      "id": "sensoji-temple",
+      "minutes_walk": 3
+    },
+    {
+      "id": "asakusa-nakamise",
+      "minutes_walk": 5
+    },
+    {
+      "id": "kaminarimon",
+      "minutes_walk": 7
+    },
+    {
+      "id": "kappabashi-dogu",
+      "minutes_walk": 9
+    },
+    {
+      "id": "sumida-park",
+      "minutes_walk": 12
+    },
+    {
+      "id": "uroko-tachi-bashi",
+      "minutes_walk": 13
+    },
+    {
+      "id": "ryogoku-edotokyo-museum",
+      "minutes_walk": 31
+    }
+  ],
+  "page": null,
+  "listed_on_stay": false,
+  "booking": {
+    "booking_url": "https://www.booking.com/hotel/jp/richmond-asakusa.html",
+    "agoda_url": "https://www.agoda.com/en-gb/richmond-hotel-asakusa/hotel/tokyo-jp.html",
+    "trip_url": null,
+    "hotels_url": null
+  },
+  "guest_rating": {
+    "platform": "Agoda",
+    "score": 8.9,
+    "reviews": 8338,
+    "source_url": "https://www.agoda.com/en-gb/richmond-hotel-asakusa/hotel/tokyo-jp.html"
+  },
+  "notes": "A business hotel of the Richmond chain three minutes from the Tsukuba Express Asakusa station, with large quiet rooms for the money, a Japanese and western buffet breakfast and a free drink bar in the lounge. It is the comfortable base for a traveller who wants a proper bed near the temple without paying for a ryokan.",
+  "base_score": {
+    "D": 42.7,
+    "C": 16.7,
+    "A": 13.5,
+    "F": 0,
+    "R": 10.5,
+    "total": 83.4,
+    "computed_on": "2026-12-05"
+  }
+}

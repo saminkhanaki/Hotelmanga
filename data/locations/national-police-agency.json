@@ -5,7 +5,7 @@
   "status": "verified",
   "verified_by": "Samin",
   "verified_on": "2026-12-03",
-  "updated": "2026-12-03",
+  "updated": "2026-12-05",
   "sources": [
     {
       "url": "https://ajin-movie.com/deathnote-seitijyunrei",
@@ -44,7 +44,13 @@
   "visit_minutes": 40,
   "free_entry": true,
   "photo_rules": "Government building with security controls - follow the visitor rules and keep quiet.",
-  "nearest_hotel_ids": [],
+  "nearest_hotel_ids": [
+    "imperial-hotel-tokyo",
+    "henn-na-hotel",
+    "tokyo-station-hotel",
+    "sakura-hotel-jimbocho",
+    "remm-roppongi"
+  ],
   "images": [],
   "notes": ""
 }

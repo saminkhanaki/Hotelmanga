@@ -5,7 +5,7 @@
   "status": "verified",
   "verified_by": "Samin",
   "verified_on": "2026-12-03",
-  "updated": "2026-12-03",
+  "updated": "2026-12-05",
   "sources": [
     {
       "url": "https://www.fujikyu.co.jp/",
@@ -54,7 +54,9 @@
   "visit_minutes": 180,
   "free_entry": false,
   "photo_rules": "The themed area can be walked for free, but the rides are ticketed and the park needs an admission ticket. Do not climb the themed structures.",
-  "nearest_hotel_ids": [],
+  "nearest_hotel_ids": [
+    "highland-resort-hotel"
+  ],
   "images": [],
   "notes": "Merged with duplicate record \"fujiq-konoha-hideout\" (same place) in 2-m4."
 }

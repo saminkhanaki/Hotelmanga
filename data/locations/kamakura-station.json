@@ -5,7 +5,7 @@
   "status": "verified",
   "verified_by": "Samin",
   "verified_on": "2026-12-03",
-  "updated": "2026-12-03",
+  "updated": "2026-12-05",
   "sources": [
     {
       "url": "https://www.anitabi.jp/works/6",
@@ -49,7 +49,13 @@
   "visit_minutes": 20,
   "free_entry": true,
   "photo_rules": "Do not block the gates; the west exit is the side the series shows.",
-  "nearest_hotel_ids": [],
+  "nearest_hotel_ids": [
+    "plat-hostel-keikyu-kamakura-wave",
+    "plage-yuigahama",
+    "bb-yuigahama",
+    "guest-house-kamejikan",
+    "guesthouse-shibafu"
+  ],
   "images": [],
   "notes": "scene reference: the match trips (AniTabi anime pilgrimage map)"
 }

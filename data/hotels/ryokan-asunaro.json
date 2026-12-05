@@ -1,0 +1,115 @@
+{
+  "id": "ryokan-asunaro",
+  "type": "hotel",
+  "country": "JP",
+  "status": "verified",
+  "sources": [
+    {
+      "url": "https://www.hidatakayama.or.jp/stay/detail_4005.html",
+      "supports": "First price on the official Takayama tourism guide: one night with dinner and breakfast, tax and service included, from 15,000 yen.",
+      "accessed": "2026-12-04"
+    },
+    {
+      "url": "https://www.agoda.com/en-gb/ryokan-asunaro/hotel/takayama-jp.html",
+      "supports": "Agoda: the guest score 9.4 out of 10 from 1714 reviews.",
+      "accessed": "2026-12-04"
+    },
+    {
+      "url": "https://www.asunaro.co.jp/",
+      "supports": "Official site of the hotel.",
+      "accessed": "2026-12-04"
+    },
+    {
+      "url": "https://www.openstreetmap.org/node/2626684203",
+      "supports": "Coordinates: the OpenStreetMap object of the hotel (© OpenStreetMap contributors, ODbL).",
+      "accessed": "2026-12-04"
+    }
+  ],
+  "verified_by": "Samin",
+  "verified_on": "2026-12-05",
+  "updated": "2026-12-05",
+  "name_en": "Ryokan Asunaro",
+  "name_jp": "飛騨高山温泉 旅館あすなろ",
+  "categories": [
+    "anime-pilgrimage",
+    "ryokan"
+  ],
+  "interests": [],
+  "prefecture": "Gifu",
+  "city": "Takayama",
+  "lat": 36.144838,
+  "lng": 137.2531457,
+  "address": "岐阜県高山市初田町2番96番2号",
+  "price_band": "mid",
+  "price_note": "First price on the official Takayama tourism guide: one night with dinner and breakfast, tax and service included, from 15,000 yen.",
+  "amenities": [],
+  "anime_ids": [
+    "hyouka"
+  ],
+  "location_ids": [
+    {
+      "id": "takayama-miyagawa-morning-market",
+      "minutes_walk": 7
+    },
+    {
+      "id": "takayama-station",
+      "minutes_walk": 7
+    },
+    {
+      "id": "hyouka-bagpipe",
+      "minutes_walk": 11
+    },
+    {
+      "id": "hyouka-kissa-o-katsu",
+      "minutes_walk": 11
+    },
+    {
+      "id": "takayama-sanmachi",
+      "minutes_walk": 12
+    },
+    {
+      "id": "takayama-matsuri-float-museum",
+      "minutes_walk": 12
+    },
+    {
+      "id": "sakuragaoka-hachiman-shrine",
+      "minutes_walk": 13
+    },
+    {
+      "id": "takayama-city-library",
+      "minutes_walk": 14
+    },
+    {
+      "id": "hyouka-hida-high-school",
+      "minutes_walk": 23
+    },
+    {
+      "id": "hyouka-hie-shrine",
+      "minutes_walk": 24
+    }
+  ],
+  "page": null,
+  "listed_on_stay": false,
+  "booking": {
+    "booking_url": "https://www.asunaro.co.jp/",
+    "agoda_url": "https://www.agoda.com/en-gb/ryokan-asunaro/hotel/takayama-jp.html",
+    "trip_url": null,
+    "hotels_url": null
+  },
+  "guest_rating": {
+    "platform": "Agoda",
+    "score": 9.4,
+    "reviews": 1714,
+    "source_url": "https://www.agoda.com/en-gb/ryokan-asunaro/hotel/takayama-jp.html"
+  },
+  "notes": "A renovated ryokan with an all-wooden lobby that was moved from an old building, tatami rooms and a Hida beef kaiseki dinner. The tourism guide puts the Miyagawa morning market five minutes away and the old town within walking distance, and the inn says English-speaking staff are on hand, so it works well as a ryokan night inside the Hyouka route.",
+  "base_score": {
+    "D": 32.7,
+    "C": 14.7,
+    "A": 12,
+    "F": 0,
+    "R": 14.6,
+    "total": 73.9,
+    "computed_on": "2026-12-05"
+  }
+}

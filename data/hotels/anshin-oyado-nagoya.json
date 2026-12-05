@@ -17,7 +17,7 @@
   ],
   "verified_by": "Samin",
   "verified_on": "2026-12-03",
-  "updated": "2026-12-03",
+  "updated": "2026-12-05",
   "name_en": "Anshin Oyado Nagoya Sakae",
   "name_jp": "安心お宿 名古屋栄店",
   "categories": [
@@ -40,7 +40,16 @@
     "breakfast"
   ],
   "anime_ids": [],
-  "location_ids": [],
+  "location_ids": [
+    {
+      "id": "osu-kannon",
+      "minutes_walk": 18
+    },
+    {
+      "id": "osu-shopping-street",
+      "minutes_walk": 18
+    }
+  ],
   "page": "stay/anshin-oyado-nagoya.html",
   "listed_on_stay": true,
   "booking": {

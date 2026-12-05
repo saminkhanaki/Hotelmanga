@@ -1,0 +1,110 @@
+{
+  "id": "rikka-baba",
+  "type": "hotel",
+  "country": "JP",
+  "status": "verified",
+  "sources": [
+    {
+      "url": "https://jp.trip.com/hotels/takayama-hotel-detail-117695914/rikka-baba-ichi/",
+      "supports": "Neither Rakuten Travel nor Jalan has a page for the house and its own site only leads to a booking widget, so the figure is the one we already hold from the Trip.com page of the same house at 2-70 Baba-cho: about 26,677 yen for the night as the average of its property table.",
+      "accessed": "2026-12-04"
+    },
+    {
+      "url": "https://rikkatakayama.com",
+      "supports": "Official site of the hotel.",
+      "accessed": "2026-12-04"
+    },
+    {
+      "url": "https://www.openstreetmap.org/node/13702812601",
+      "supports": "Coordinates: the OpenStreetMap object of the hotel (© OpenStreetMap contributors, ODbL).",
+      "accessed": "2026-12-04"
+    }
+  ],
+  "verified_by": "Samin",
+  "verified_on": "2026-12-05",
+  "updated": "2026-12-05",
+  "name_en": "RIKKA BABA",
+  "name_jp": "RIKKA BABA",
+  "categories": [
+    "anime-pilgrimage",
+    "general"
+  ],
+  "interests": [],
+  "prefecture": "Gifu",
+  "city": "Takayama",
+  "lat": 36.143576,
+  "lng": 137.261017,
+  "address": "岐阜県高山市八幡町2丁目70",
+  "price_band": "premium",
+  "price_note": "Neither Rakuten Travel nor Jalan has a page for the house and its own site only leads to a booking widget, so the figure is the one we already hold from the Trip.com page of the same house at 2-70 Baba-cho: about 26,677 yen for the night as the average of its property table.",
+  "amenities": [],
+  "anime_ids": [
+    "hyouka"
+  ],
+  "location_ids": [
+    {
+      "id": "takayama-city-library",
+      "minutes_walk": 2
+    },
+    {
+      "id": "hyouka-kissa-o-katsu",
+      "minutes_walk": 4
+    },
+    {
+      "id": "takayama-miyagawa-morning-market",
+      "minutes_walk": 5
+    },
+    {
+      "id": "takayama-sanmachi",
+      "minutes_walk": 5
+    },
+    {
+      "id": "hyouka-bagpipe",
+      "minutes_walk": 5
+    },
+    {
+      "id": "takayama-matsuri-float-museum",
+      "minutes_walk": 9
+    },
+    {
+      "id": "sakuragaoka-hachiman-shrine",
+      "minutes_walk": 9
+    },
+    {
+      "id": "takayama-station",
+      "minutes_walk": 15
+    },
+    {
+      "id": "hyouka-hie-shrine",
+      "minutes_walk": 19
+    },
+    {
+      "id": "hyouka-hida-high-school",
+      "minutes_walk": 24
+    }
+  ],
+  "page": null,
+  "listed_on_stay": false,
+  "booking": {
+    "booking_url": "https://rikkatakayama.com/baba01/",
+    "agoda_url": null,
+    "trip_url": null,
+    "hotels_url": null
+  },
+  "guest_rating": {
+    "platform": "Google",
+    "score": 10,
+    "reviews": 11,
+    "source_url": "https://rikkatakayama.com"
+  },
+  "notes": "A pair of private houses in the old town of Takayama, Rikka Baba Ichi and Rikka Baba Ni, each with tatami rooms, a kitchen and a hinoki bath, that are booked as whole homes and not as beds. The own site of the group is alive, in English, and leads to a booking widget, but neither Rakuten Travel nor Jalan has a page for the house, so the two sites Samin approved say nothing about it. The phone number on OpenStreetMap is 090-6647-8290. The guest rating rests on 11 Google Maps reviews, fewer than the 30 the project wants: Samin asked for this house to be kept, so it stays in the database with that written on it. Neither Rakuten Travel nor Jalan has a page for it; it can be booked on Trip.com.",
+  "base_score": {
+    "D": 34.2,
+    "C": 15.1,
+    "A": 16,
+    "F": 0,
+    "R": 7.7,
+    "total": 72.9,
+    "computed_on": "2026-12-05"
+  }
+}

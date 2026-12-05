@@ -1,0 +1,104 @@
+{
+  "id": "ryokan-asakusa-shigetsu",
+  "type": "hotel",
+  "country": "JP",
+  "status": "verified",
+  "sources": [
+    {
+      "url": "https://www.booking.com/hotel/jp/ryokan-asakusa-shigetsu.html",
+      "supports": "The official site shows the rooms but no rate, so the price is the first room price the Booking.com page shows for the night of 11 January 2027: 26,315 yen before the member discount, 23,684 yen with it, for one room with two adults.",
+      "accessed": "2026-12-04"
+    },
+    {
+      "url": "https://www.agoda.com/en-gb/ryokan-asakusa-shigetsu_3/hotel/tokyo-jp.html",
+      "supports": "Agoda: the guest score 9.4 out of 10 from 3395 reviews.",
+      "accessed": "2026-12-04"
+    },
+    {
+      "url": "https://www.shigetsu.com/",
+      "supports": "Official site of the hotel.",
+      "accessed": "2026-12-04"
+    },
+    {
+      "url": "https://www.openstreetmap.org/way/175632178",
+      "supports": "Coordinates: the OpenStreetMap object of the hotel (© OpenStreetMap contributors, ODbL).",
+      "accessed": "2026-12-04"
+    }
+  ],
+  "verified_by": "Samin",
+  "verified_on": "2026-12-05",
+  "updated": "2026-12-05",
+  "name_en": "Ryokan Asakusa Shigetsu",
+  "name_jp": "旅館浅草指月",
+  "categories": [
+    "anime-pilgrimage",
+    "ryokan",
+    "general"
+  ],
+  "interests": [],
+  "prefecture": "Tokyo",
+  "city": "Taito",
+  "lat": 35.7123917,
+  "lng": 139.7960236,
+  "address": "東京都台東区浅草1-31-11",
+  "price_band": "premium",
+  "price_note": "The official site shows the rooms but no rate, so the price is the first room price the Booking.com page shows for the night of 11 January 2027: 26,315 yen before the member discount, 23,684 yen with it, for one room with two adults.",
+  "amenities": [],
+  "anime_ids": [
+    "demon-slayer"
+  ],
+  "location_ids": [
+    {
+      "id": "asakusa-nakamise",
+      "minutes_walk": 1
+    },
+    {
+      "id": "sensoji-temple",
+      "minutes_walk": 2
+    },
+    {
+      "id": "kaminarimon",
+      "minutes_walk": 2
+    },
+    {
+      "id": "uroko-tachi-bashi",
+      "minutes_walk": 11
+    },
+    {
+      "id": "sumida-park",
+      "minutes_walk": 12
+    },
+    {
+      "id": "kappabashi-dogu",
+      "minutes_walk": 14
+    },
+    {
+      "id": "ryogoku-edotokyo-museum",
+      "minutes_walk": 29
+    }
+  ],
+  "page": null,
+  "listed_on_stay": false,
+  "booking": {
+    "booking_url": "https://www.booking.com/hotel/jp/ryokan-asakusa-shigetsu.html",
+    "agoda_url": "https://www.agoda.com/en-gb/ryokan-asakusa-shigetsu_3/hotel/tokyo-jp.html",
+    "trip_url": null,
+    "hotels_url": null
+  },
+  "guest_rating": {
+    "platform": "Agoda",
+    "score": 9.4,
+    "reviews": 3395,
+    "source_url": "https://www.agoda.com/en-gb/ryokan-asakusa-shigetsu_3/hotel/tokyo-jp.html"
+  },
+  "notes": "An old ryokan in the middle of Asakusa, three minutes on foot from the Nakamise street, with a cypress bath on the sixth floor that looks over Sensoji and a tatami room served by the staff in the evening. It suits a traveller who wants a proper Japanese inn night a short walk from the temple rather than a modern business hotel.",
+  "base_score": {
+    "D": 44.2,
+    "C": 16.5,
+    "A": 10.2,
+    "F": 0,
+    "R": 12.3,
+    "total": 83.2,
+    "computed_on": "2026-12-05"
+  }
+}

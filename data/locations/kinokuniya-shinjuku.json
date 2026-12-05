@@ -5,7 +5,7 @@
   "status": "verified",
   "verified_by": "Samin",
   "verified_on": "2026-12-03",
-  "updated": "2026-12-03",
+  "updated": "2026-12-05",
   "sources": [
     {
       "url": "https://prtimes.jp/main/html/rd/p/000000260.000048489.html",
@@ -44,7 +44,13 @@
   "visit_minutes": 30,
   "free_entry": true,
   "photo_rules": "Photograph the display, not other customers.",
-  "nearest_hotel_ids": [],
+  "nearest_hotel_ids": [
+    "shinjuku-kuyakusho-mae-capsule-hotel",
+    "hotel-gracery-shinjuku",
+    "petit-bali-forest-shinjuku-sanchome",
+    "book-and-bed-tokyo",
+    "imano-tokyo-hostel"
+  ],
   "images": [],
   "notes": ""
 }

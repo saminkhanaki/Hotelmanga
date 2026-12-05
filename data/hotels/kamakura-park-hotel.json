@@ -1,0 +1,95 @@
+{
+  "id": "kamakura-park-hotel",
+  "type": "hotel",
+  "country": "JP",
+  "status": "verified",
+  "sources": [
+    {
+      "url": "https://www.trip-kamakura.com/img_data/feature_19_section_171_pdf_6acd7cccdc7f1549979337.pdf",
+      "supports": "First price in the lodging table of the Kamakura City Tourism Association: one night with breakfast from 20,350 yen. The page of the same guide for this hotel puts the twin room at 14,500 yen per person for two people.",
+      "accessed": "2026-12-04"
+    },
+    {
+      "url": "https://www.agoda.com/en-gb/kamakura-park-hotel-h15438933/hotel/kamakura-jp.html",
+      "supports": "Agoda: the guest score 8.9 out of 10 from 136 reviews.",
+      "accessed": "2026-12-04"
+    },
+    {
+      "url": "https://www.kamakuraparkhotel.co.jp/",
+      "supports": "Official site of the hotel.",
+      "accessed": "2026-12-04"
+    },
+    {
+      "url": "https://www.openstreetmap.org/node/2077498650",
+      "supports": "Coordinates: the OpenStreetMap object of the hotel (© OpenStreetMap contributors, ODbL).",
+      "accessed": "2026-12-04"
+    }
+  ],
+  "verified_by": "Samin",
+  "verified_on": "2026-12-05",
+  "updated": "2026-12-05",
+  "name_en": "Kamakura Park Hotel",
+  "name_jp": "鎌倉パークホテル",
+  "categories": [
+    "anime-pilgrimage",
+    "general"
+  ],
+  "interests": [],
+  "prefecture": "Kanagawa",
+  "city": "Kamakura",
+  "lat": 35.3053036,
+  "lng": 139.5319086,
+  "address": "神奈川県鎌倉市坂ノ下33-6",
+  "price_band": "premium",
+  "price_note": "First price in the lodging table of the Kamakura City Tourism Association: one night with breakfast from 20,350 yen. The page of the same guide for this hotel puts the twin room at 14,500 yen per person for two people.",
+  "amenities": [],
+  "anime_ids": [
+    "slam-dunk"
+  ],
+  "location_ids": [
+    {
+      "id": "slam-dunk-kamakura-seaside-park",
+      "minutes_walk": 4
+    },
+    {
+      "id": "inamuragasaki",
+      "minutes_walk": 13
+    },
+    {
+      "id": "hase-dera",
+      "minutes_walk": 19
+    },
+    {
+      "id": "kamakura-great-buddha",
+      "minutes_walk": 22
+    },
+    {
+      "id": "shichirigahama-beach",
+      "minutes_walk": 22
+    }
+  ],
+  "page": null,
+  "listed_on_stay": false,
+  "booking": {
+    "booking_url": "https://www.kamakuraparkhotel.co.jp/plan/",
+    "agoda_url": "https://www.agoda.com/en-gb/kamakura-park-hotel-h15438933/hotel/kamakura-jp.html",
+    "trip_url": null,
+    "hotels_url": null
+  },
+  "guest_rating": {
+    "platform": "Agoda",
+    "score": 8.9,
+    "reviews": 136,
+    "source_url": "https://www.agoda.com/en-gb/kamakura-park-hotel-h15438933/hotel/kamakura-jp.html"
+  },
+  "notes": "A small hotel on the slope above Sakanoshita, about twelve minutes on foot from Hase station, where every room looks out over the valley to the sea. The rooms are a mix of Japanese and western with Italian furniture, and the house has its own French and Japanese restaurants, so a traveller who wants a proper room and a dinner near the temples chooses this over a guesthouse bed. It is a plain family hotel and the rooms fill up in summer.",
+  "base_score": {
+    "D": 32.6,
+    "C": 11.4,
+    "A": 13.3,
+    "F": 0,
+    "R": 11.2,
+    "total": 68.5,
+    "computed_on": "2026-12-05"
+  }
+}

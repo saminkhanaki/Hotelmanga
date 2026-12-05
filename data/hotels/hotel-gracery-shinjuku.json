@@ -17,7 +17,7 @@
   ],
   "verified_by": "Samin",
   "verified_on": "2026-12-03",
-  "updated": "2026-12-03",
+  "updated": "2026-12-05",
   "name_en": "Hotel Gracery Shinjuku",
   "name_jp": "ホテルグレイスリー新宿",
   "categories": [
@@ -34,7 +34,20 @@
   "price_note": "¥12,000–¥35,000 / night (Godzilla View rooms at premium)",
   "amenities": [],
   "anime_ids": [],
-  "location_ids": [],
+  "location_ids": [
+    {
+      "id": "kinokuniya-shinjuku",
+      "minutes_walk": 7
+    },
+    {
+      "id": "shinjuku-station-south",
+      "minutes_walk": 12
+    },
+    {
+      "id": "shinjuku-sumitomo-building",
+      "minutes_walk": 17
+    }
+  ],
   "page": "stay/hotel-gracery-shinjuku.html",
   "listed_on_stay": true,
   "booking": {

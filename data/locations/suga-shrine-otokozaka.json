@@ -5,7 +5,7 @@
   "status": "verified",
   "verified_by": "Samin",
   "verified_on": "2026-12-03",
-  "updated": "2026-12-03",
+  "updated": "2026-12-05",
   "sources": [
     {
       "url": "https://bunkakanko-annai.city.shinjuku.lg.jp/shosai3?id=B084",
@@ -44,7 +44,13 @@
   "visit_minutes": 20,
   "free_entry": true,
   "photo_rules": "This is a residential street: do not linger on the steps and avoid photographing neighbours' houses or faces.",
-  "nearest_hotel_ids": [],
+  "nearest_hotel_ids": [
+    "9h-nine-hours-woman-shinjuku",
+    "petit-bali-forest-shinjuku-sanchome",
+    "imano-tokyo-hostel",
+    "shinjuku-kuyakusho-mae-capsule-hotel",
+    "henn-na-hotel"
+  ],
   "images": [],
   "notes": ""
 }

@@ -5,7 +5,7 @@
   "status": "verified",
   "verified_by": "Samin",
   "verified_on": "2026-12-03",
-  "updated": "2026-12-03",
+  "updated": "2026-12-05",
   "sources": [
     {
       "url": "https://kyotreat.jp/post-814",
@@ -44,7 +44,9 @@
   "visit_minutes": 45,
   "free_entry": true,
   "photo_rules": "Shooting from the public road is unrestricted; inside the temple keep quiet and avoid photographing worshippers.",
-  "nearest_hotel_ids": [],
+  "nearest_hotel_ids": [
+    "hotel-tavinos-kyoto"
+  ],
   "images": [],
   "notes": ""
 }

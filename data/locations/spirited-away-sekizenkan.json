@@ -5,7 +5,7 @@
   "status": "verified",
   "verified_by": "Samin",
   "verified_on": "2026-12-03",
-  "updated": "2026-12-03",
+  "updated": "2026-12-05",
   "sources": [
     {
       "url": "https://www.sekizenkan.co.jp/",
@@ -54,7 +54,9 @@
   "visit_minutes": 90,
   "free_entry": false,
   "photo_rules": "Outdoor and lobby photography are fine; no photography inside the bathing areas or guest rooms. Do not climb on the bridge or veranda.",
-  "nearest_hotel_ids": [],
+  "nearest_hotel_ids": [
+    "sekizenkan-ryokan"
+  ],
   "images": [],
   "notes": "Merged with duplicate record \"sekizenkan-ryokan\" (same place) in 2-m4."
 }

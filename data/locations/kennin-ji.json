@@ -5,7 +5,7 @@
   "status": "verified",
   "verified_by": "Samin",
   "verified_on": "2026-12-03",
-  "updated": "2026-12-03",
+  "updated": "2026-12-05",
   "sources": [
     {
       "url": "https://www.openstreetmap.org/way/760889100",
@@ -37,7 +37,9 @@
   "visit_minutes": 30,
   "free_entry": false,
   "photo_rules": "Paid entry to the garden. Quiet is expected in the halls; do not photograph the monks.",
-  "nearest_hotel_ids": [],
+  "nearest_hotel_ids": [
+    "hotel-tavinos-kyoto"
+  ],
   "images": [],
   "notes": "Traditional culture / otaku-area location (no anime link). OSM name: 建仁寺."
 }

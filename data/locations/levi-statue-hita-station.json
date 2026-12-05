@@ -5,7 +5,7 @@
   "status": "verified",
   "verified_by": "Samin",
   "verified_on": "2026-12-03",
-  "updated": "2026-12-03",
+  "updated": "2026-12-05",
   "sources": [
     {
       "url": "https://shingeki-hita.com/spot/016.html",
@@ -44,7 +44,11 @@
   "visit_minutes": 15,
   "free_entry": true,
   "photo_rules": "Do not block the station entrance, the bus ranks or the ticket gates.",
-  "nearest_hotel_ids": [],
+  "nearest_hotel_ids": [
+    "daimaru-besso",
+    "hotel-cultia-dazaifu",
+    "quintessa-fukuoka-tenjin"
+  ],
   "images": [],
   "notes": ""
 }

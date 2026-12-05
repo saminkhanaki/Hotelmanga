@@ -5,7 +5,7 @@
   "status": "verified",
   "verified_by": "Samin",
   "verified_on": "2026-12-03",
-  "updated": "2026-12-03",
+  "updated": "2026-12-05",
   "sources": [
     {
       "url": "https://ja.wikipedia.org/wiki/%E5%85%AB%E5%B9%A1%E7%94%BA_(%E5%B2%90%E9%98%9C%E7%9C%8C)",
@@ -38,7 +38,11 @@
   "visit_minutes": 150,
   "free_entry": true,
   "photo_rules": "Free to walk the old town; ask before photographing inside the food shops.",
-  "nearest_hotel_ids": [],
+  "nearest_hotel_ids": [
+    "tomarotto-hostel",
+    "super-hotel-hida-takayama",
+    "spa-hotel-alpina-hida"
+  ],
   "images": [],
   "notes": "Traditional culture / otaku-area location (no anime link). OSM name: 郡上八幡樂藝館 Gujo Hachiman Rakugeikan Museum."
 }

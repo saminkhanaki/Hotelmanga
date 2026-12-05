@@ -17,7 +17,7 @@
   ],
   "verified_by": "Samin",
   "verified_on": "2026-12-03",
-  "updated": "2026-12-03",
+  "updated": "2026-12-05",
   "name_en": "Shiroyamakan",
   "name_jp": "白山館",
   "categories": [
@@ -39,7 +39,12 @@
     "breakfast"
   ],
   "anime_ids": [],
-  "location_ids": [],
+  "location_ids": [
+    {
+      "id": "shirakawa-go",
+      "minutes_walk": 9
+    }
+  ],
   "page": "stay/shiroyamakan-shirakawa-go.html",
   "listed_on_stay": true,
   "booking": {

@@ -5,7 +5,7 @@
   "status": "verified",
   "verified_by": "Samin",
   "verified_on": "2026-12-03",
-  "updated": "2026-12-03",
+  "updated": "2026-12-05",
   "sources": [
     {
       "url": "https://www.openstreetmap.org/node/6186649798",
@@ -38,7 +38,13 @@
   "visit_minutes": 90,
   "free_entry": true,
   "photo_rules": "Keep to the aisles and do not photograph customers; ask before shooting shop interiors.",
-  "nearest_hotel_ids": [],
+  "nearest_hotel_ids": [
+    "book-hotel-jimbocho",
+    "sakura-hotel-jimbocho",
+    "sotetsu-fresa-inn-ochanomizu-jimbocho",
+    "apa-hotel-kanda-jimbocho-eki-higashi",
+    "keio-presso-inn-tokyo-kudanshita"
+  ],
   "images": [],
   "notes": "Traditional culture / otaku-area location (no anime link). OSM name: 神保町."
 }

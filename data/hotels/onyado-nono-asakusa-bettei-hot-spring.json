@@ -1,0 +1,100 @@
+{
+  "id": "onyado-nono-asakusa-bettei-hot-spring",
+  "type": "hotel",
+  "country": "JP",
+  "status": "verified",
+  "sources": [
+    {
+      "url": "https://www.booking.com/hotel/jp/tian-ran-wen-quan-ling-tian-notang-yu-su-ye-nai-qian-cao-bie-di.html",
+      "supports": "The official site of the hotel shows the plans but no rate for a fixed night, so the price is the first room price the Booking.com page shows for the night of 11 January 2027: 32,235 yen for one room with two adults, taxes and fees included.",
+      "accessed": "2026-12-04"
+    },
+    {
+      "url": "https://www.agoda.com/en-gb/onyado-nono-asakusabettei-hot-spring/hotel/tokyo-jp.html",
+      "supports": "Agoda: the guest score 9.3 out of 10 from 4781 reviews.",
+      "accessed": "2026-12-04"
+    },
+    {
+      "url": "https://dormy-hotels.com/dormyinn/hotels/nono_asakusabettei/",
+      "supports": "Official site of the hotel.",
+      "accessed": "2026-12-04"
+    },
+    {
+      "url": "https://www.openstreetmap.org/way/1275234387",
+      "supports": "Coordinates: the OpenStreetMap object of the hotel (© OpenStreetMap contributors, ODbL).",
+      "accessed": "2026-12-04"
+    }
+  ],
+  "verified_by": "Samin",
+  "verified_on": "2026-12-05",
+  "updated": "2026-12-05",
+  "name_en": "Onyado Nono Asakusa Bettei Hot Spring",
+  "name_jp": "天然温泉 凌天の湯 御宿 野乃浅草別邸",
+  "categories": [
+    "anime-pilgrimage",
+    "ryokan",
+    "general"
+  ],
+  "interests": [],
+  "prefecture": "Tokyo",
+  "city": "Taito",
+  "lat": 35.714869,
+  "lng": 139.7948483,
+  "address": "東京都台東区浅草2-7-26",
+  "price_band": "luxury",
+  "price_note": "The official site of the hotel shows the plans but no rate for a fixed night, so the price is the first room price the Booking.com page shows for the night of 11 January 2027: 32,235 yen for one room with two adults, taxes and fees included.",
+  "amenities": [],
+  "anime_ids": [
+    "demon-slayer"
+  ],
+  "location_ids": [
+    {
+      "id": "sensoji-temple",
+      "minutes_walk": 3
+    },
+    {
+      "id": "asakusa-nakamise",
+      "minutes_walk": 5
+    },
+    {
+      "id": "kaminarimon",
+      "minutes_walk": 7
+    },
+    {
+      "id": "kappabashi-dogu",
+      "minutes_walk": 9
+    },
+    {
+      "id": "sumida-park",
+      "minutes_walk": 12
+    },
+    {
+      "id": "uroko-tachi-bashi",
+      "minutes_walk": 12
+    }
+  ],
+  "page": null,
+  "listed_on_stay": false,
+  "booking": {
+    "booking_url": "https://www.booking.com/hotel/jp/tian-ran-wen-quan-ling-tian-notang-yu-su-ye-nai-qian-cao-bie-di.html",
+    "agoda_url": "https://www.agoda.com/en-gb/onyado-nono-asakusabettei-hot-spring/hotel/tokyo-jp.html",
+    "trip_url": null,
+    "hotels_url": null
+  },
+  "guest_rating": {
+    "platform": "Agoda",
+    "score": 9.3,
+    "reviews": 4781,
+    "source_url": "https://www.agoda.com/en-gb/onyado-nono-asakusabettei-hot-spring/hotel/tokyo-jp.html"
+  },
+  "notes": "A new ryokan of the Dormy Inn group opened in 2024 a few steps from Sensoji, where the guests walk barefoot on tatami, take the black water of the Asakusa Kannon onsen in a large open-air bath and eat free soba and ramen late at night. It suits a traveller who wants an onsen night and does not mind paying for the newest building in the district.",
+  "base_score": {
+    "D": 42.6,
+    "C": 16.5,
+    "A": 13,
+    "F": 0,
+    "R": 12,
+    "total": 84,
+    "computed_on": "2026-12-05"
+  }
+}

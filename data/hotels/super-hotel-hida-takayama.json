@@ -1,0 +1,110 @@
+{
+  "id": "super-hotel-hida-takayama",
+  "type": "hotel",
+  "country": "JP",
+  "status": "verified",
+  "sources": [
+    {
+      "url": "https://www.agoda.com/en-gb/super-hotel-hida-takayama/hotel/takayama-jp.html",
+      "supports": "First price shown for a room on the Agoda booking page for the night of 11 January 2027: about 11,974 yen per night; the official site lists the room types but shows the price only inside its booking widget. Agoda: the guest score 8.6 out of 10 from 754 reviews.",
+      "accessed": "2026-12-04"
+    },
+    {
+      "url": "https://www.superhotel.co.jp/s_hotels/takayama/",
+      "supports": "Official site of the hotel.",
+      "accessed": "2026-12-04"
+    },
+    {
+      "url": "https://www.openstreetmap.org/way/340212620",
+      "supports": "Coordinates: the OpenStreetMap object of the hotel (© OpenStreetMap contributors, ODbL).",
+      "accessed": "2026-12-04"
+    }
+  ],
+  "verified_by": "Samin",
+  "verified_on": "2026-12-05",
+  "updated": "2026-12-05",
+  "name_en": "Super Hotel Hida Takayama",
+  "name_jp": "スーパーホテル飛騨・高山",
+  "categories": [
+    "anime-pilgrimage",
+    "general"
+  ],
+  "interests": [],
+  "prefecture": "Gifu",
+  "city": "Takayama",
+  "lat": 36.1403988,
+  "lng": 137.2536161,
+  "address": "岐阜県高山市天満町4丁目76",
+  "price_band": "mid",
+  "price_note": "First price shown for a room on the Agoda booking page for the night of 11 January 2027: about 11,974 yen per night; the official site lists the room types but shows the price only inside its booking widget.",
+  "amenities": [],
+  "anime_ids": [
+    "hyouka"
+  ],
+  "location_ids": [
+    {
+      "id": "takayama-station",
+      "minutes_walk": 4
+    },
+    {
+      "id": "hyouka-bagpipe",
+      "minutes_walk": 8
+    },
+    {
+      "id": "takayama-sanmachi",
+      "minutes_walk": 9
+    },
+    {
+      "id": "hyouka-kissa-o-katsu",
+      "minutes_walk": 9
+    },
+    {
+      "id": "takayama-miyagawa-morning-market",
+      "minutes_walk": 10
+    },
+    {
+      "id": "takayama-city-library",
+      "minutes_walk": 14
+    },
+    {
+      "id": "takayama-matsuri-float-museum",
+      "minutes_walk": 17
+    },
+    {
+      "id": "hyouka-hie-shrine",
+      "minutes_walk": 17
+    },
+    {
+      "id": "sakuragaoka-hachiman-shrine",
+      "minutes_walk": 18
+    },
+    {
+      "id": "hyouka-hida-high-school",
+      "minutes_walk": 30
+    }
+  ],
+  "page": null,
+  "listed_on_stay": false,
+  "booking": {
+    "booking_url": "https://www.superhotel.co.jp/s_hotels/takayama/",
+    "agoda_url": "https://www.agoda.com/en-gb/super-hotel-hida-takayama/hotel/takayama-jp.html",
+    "trip_url": null,
+    "hotels_url": null
+  },
+  "guest_rating": {
+    "platform": "Agoda",
+    "score": 8.6,
+    "reviews": 754,
+    "source_url": "https://www.agoda.com/en-gb/super-hotel-hida-takayama/hotel/takayama-jp.html"
+  },
+  "notes": "A budget chain hotel two minutes from JR Takayama Station with a small hot-spring bath, a free breakfast buffet and a free welcome bar in the lounge. The rooms are simple and the bed size is the selling point, which suits a traveller who only needs one night near the station before the morning market.",
+  "base_score": {
+    "D": 32.3,
+    "C": 14.8,
+    "A": 16,
+    "F": 0,
+    "R": 11.1,
+    "total": 74.2,
+    "computed_on": "2026-12-05"
+  }
+}

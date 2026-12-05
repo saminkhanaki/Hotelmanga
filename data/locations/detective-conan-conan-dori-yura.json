@@ -5,7 +5,7 @@
   "status": "verified",
   "verified_by": "Samin",
   "verified_on": "2026-12-03",
-  "updated": "2026-12-03",
+  "updated": "2026-12-05",
   "sources": [
     {
       "url": "https://www.pref.tottori.lg.jp/321863.htm",
@@ -59,7 +59,9 @@
   "visit_minutes": 45,
   "free_entry": true,
   "photo_rules": "Free to walk and photograph. Keep out of the slipways and do not obstruct the road while photographing the panels.",
-  "nearest_hotel_ids": [],
+  "nearest_hotel_ids": [
+    "naniwa-ryokan-okuizumo"
+  ],
   "images": [],
   "notes": "Merged with duplicate record \"conan-dori\" (same place) in 2-m4."
 }

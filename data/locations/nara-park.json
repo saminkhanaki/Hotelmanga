@@ -5,7 +5,7 @@
   "status": "verified",
   "verified_by": "Samin",
   "verified_on": "2026-12-03",
-  "updated": "2026-12-03",
+  "updated": "2026-12-05",
   "sources": [
     {
       "url": "https://www.anitabi.jp/works/28",
@@ -46,7 +46,9 @@
   "visit_minutes": 120,
   "free_entry": true,
   "photo_rules": "Public park - do not feed the deer and keep to the marked paths.",
-  "nearest_hotel_ids": [],
+  "nearest_hotel_ids": [
+    "nara-hotel"
+  ],
   "images": [],
   "notes": "moved from the non-anime list in 2-m3b because Nara Park is the model of the Hidden Leaf Village"
 }

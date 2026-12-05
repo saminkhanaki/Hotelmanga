@@ -5,7 +5,7 @@
   "status": "verified",
   "verified_by": "Samin",
   "verified_on": "2026-12-03",
-  "updated": "2026-12-03",
+  "updated": "2026-12-05",
   "sources": [
     {
       "url": "https://www.city.chiyoda.lg.jp/",
@@ -44,7 +44,13 @@
   "visit_minutes": 20,
   "free_entry": true,
   "photo_rules": "This is a working police box - keep the entrance clear, do not photograph officers, and keep noise down in the park.",
-  "nearest_hotel_ids": [],
+  "nearest_hotel_ids": [
+    "keio-presso-inn-tokyo-kudanshita",
+    "sakura-hotel-jimbocho",
+    "book-hotel-jimbocho",
+    "henn-na-hotel",
+    "sotetsu-fresa-inn-ochanomizu-jimbocho"
+  ],
   "images": [],
   "notes": "scene reference: film - Suzume (Anime Pilgrimage spot list)"
 }

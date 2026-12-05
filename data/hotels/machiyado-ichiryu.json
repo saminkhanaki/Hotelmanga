@@ -1,0 +1,115 @@
+{
+  "id": "machiyado-ichiryu",
+  "type": "hotel",
+  "country": "JP",
+  "status": "verified",
+  "sources": [
+    {
+      "url": "https://reserve.489ban.net/client/machiyado-ichiryu/0/detail/994946",
+      "supports": "First price on the official booking engine of the inn: the standard room with the half-open-air bath for one person, 22,000 yen per night (tax included). The suites go up to 42,900 yen.",
+      "accessed": "2026-12-04"
+    },
+    {
+      "url": "https://www.agoda.com/en-gb/ryokan-seiryu-hotel/hotel/takayama-jp.html",
+      "supports": "Agoda: the guest score 8.9 out of 10 from 494 reviews.",
+      "accessed": "2026-12-04"
+    },
+    {
+      "url": "https://www.machiyado-ichiryu.com/",
+      "supports": "Official site of the hotel.",
+      "accessed": "2026-12-04"
+    },
+    {
+      "url": "https://www.openstreetmap.org/node/3964063473",
+      "supports": "Coordinates: the OpenStreetMap object of the hotel (© OpenStreetMap contributors, ODbL).",
+      "accessed": "2026-12-04"
+    }
+  ],
+  "verified_by": "Samin",
+  "verified_on": "2026-12-05",
+  "updated": "2026-12-05",
+  "name_en": "Machiyado Ichiryu",
+  "name_jp": "まち宿壱龍",
+  "categories": [
+    "anime-pilgrimage",
+    "ryokan"
+  ],
+  "interests": [],
+  "prefecture": "Gifu",
+  "city": "Takayama",
+  "lat": 36.1422626,
+  "lng": 137.2563997,
+  "address": "岐阜県高山市花川町2番3号",
+  "price_band": "premium",
+  "price_note": "First price on the official booking engine of the inn: the standard room with the half-open-air bath for one person, 22,000 yen per night (tax included). The suites go up to 42,900 yen.",
+  "amenities": [],
+  "anime_ids": [
+    "hyouka"
+  ],
+  "location_ids": [
+    {
+      "id": "hyouka-bagpipe",
+      "minutes_walk": 5
+    },
+    {
+      "id": "hyouka-kissa-o-katsu",
+      "minutes_walk": 5
+    },
+    {
+      "id": "takayama-miyagawa-morning-market",
+      "minutes_walk": 8
+    },
+    {
+      "id": "takayama-sanmachi",
+      "minutes_walk": 6
+    },
+    {
+      "id": "takayama-station",
+      "minutes_walk": 7
+    },
+    {
+      "id": "takayama-city-library",
+      "minutes_walk": 11
+    },
+    {
+      "id": "takayama-matsuri-float-museum",
+      "minutes_walk": 16
+    },
+    {
+      "id": "sakuragaoka-hachiman-shrine",
+      "minutes_walk": 15
+    },
+    {
+      "id": "hyouka-hie-shrine",
+      "minutes_walk": 18
+    },
+    {
+      "id": "hyouka-hida-high-school",
+      "minutes_walk": 24
+    }
+  ],
+  "page": null,
+  "listed_on_stay": false,
+  "booking": {
+    "booking_url": "https://www.machiyado-ichiryu.com/",
+    "agoda_url": "https://www.agoda.com/en-gb/ryokan-seiryu-hotel/hotel/takayama-jp.html",
+    "trip_url": null,
+    "hotels_url": null
+  },
+  "guest_rating": {
+    "platform": "Agoda",
+    "score": 8.9,
+    "reviews": 494,
+    "source_url": "https://www.agoda.com/en-gb/ryokan-seiryu-hotel/hotel/takayama-jp.html"
+  },
+  "notes": "The old ryokan Seiryu was rebuilt in November 2024 and renamed Machiyado Ichiryu; eleven rooms, six of them suites of 40 square metres or more, each with its own half-open-air bath. It has a private Hida-Takayama onsen bath and a separate dining building, and it stands between the Miyagawa morning market and the Jinya, so the Hyouka walk starts at the door. The first price is a high one, so this is the splurge bed of the cluster rather than a cheap one.",
+  "base_score": {
+    "D": 33.7,
+    "C": 15.1,
+    "A": 12,
+    "F": 0,
+    "R": 12.4,
+    "total": 73.2,
+    "computed_on": "2026-12-05"
+  }
+}

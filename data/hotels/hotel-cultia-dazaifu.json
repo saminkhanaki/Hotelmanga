@@ -17,7 +17,7 @@
   ],
   "verified_by": "Samin",
   "verified_on": "2026-12-03",
-  "updated": "2026-12-03",
+  "updated": "2026-12-05",
   "name_en": "Hotel Cultia Dazaifu",
   "name_jp": "ホテルカルティア太宰府",
   "categories": [
@@ -37,7 +37,12 @@
     "breakfast"
   ],
   "anime_ids": [],
-  "location_ids": [],
+  "location_ids": [
+    {
+      "id": "kamado-shrine-dazaifu",
+      "minutes_walk": 38
+    }
+  ],
   "page": "stay/hotel-cultia-dazaifu.html",
   "listed_on_stay": true,
   "booking": {

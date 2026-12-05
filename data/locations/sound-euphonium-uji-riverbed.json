@@ -5,7 +5,7 @@
   "status": "verified",
   "verified_by": "Samin",
   "verified_on": "2026-12-03",
-  "updated": "2026-12-03",
+  "updated": "2026-12-05",
   "sources": [
     {
       "url": "https://www.city.uji.kyoto.jp/site/murasaki/73332.html",
@@ -44,7 +44,11 @@
   "visit_minutes": 45,
   "free_entry": true,
   "photo_rules": "Free public riverside park. The gravel is awkward underfoot and the pipe bridge is a historic structure - do not climb on it.",
-  "nearest_hotel_ids": [],
+  "nearest_hotel_ids": [
+    "hotel-tavinos-kyoto",
+    "nara-hotel",
+    "quintessa-osaka-shinsaibashi"
+  ],
   "images": [],
   "notes": "Coordinates from the GSI address search (\"京都府宇治市宇治\"), area level. Point fixed in 2-m4 round 2: Samin: point 2 km off. Now the Uji River water-pipe bridge (宇治川水管橋) itself."
 }

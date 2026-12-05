@@ -17,7 +17,7 @@
   ],
   "verified_by": "Samin",
   "verified_on": "2026-12-03",
-  "updated": "2026-12-03",
+  "updated": "2026-12-05",
   "name_en": "Business Hotel Pocket",
   "name_jp": "ビジネスホテル ポケット",
   "categories": [
@@ -39,7 +39,12 @@
     "laundry"
   ],
   "anime_ids": [],
-  "location_ids": [],
+  "location_ids": [
+    {
+      "id": "naruto-station",
+      "minutes_walk": 78
+    }
+  ],
   "page": "stay/business-hotel-pocket.html",
   "listed_on_stay": false,
   "booking": {

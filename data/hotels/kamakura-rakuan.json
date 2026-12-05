@@ -1,0 +1,98 @@
+{
+  "id": "kamakura-rakuan",
+  "type": "hotel",
+  "country": "JP",
+  "status": "verified",
+  "sources": [
+    {
+      "url": "https://www.trip-kamakura.com/img_data/feature_9_section_143_pdf_69684ce959588020595640.pdf",
+      "supports": "First price in the lodging table of the Kamakura City Tourism Association: room only from 9,000 yen per person for the private room plan, and the whole house can also be taken on its own.",
+      "accessed": "2026-12-04"
+    },
+    {
+      "url": "https://www.agoda.com/en-gb/japanese-traditional-inn-kamakura-rakuan-h2389183/hotel/kamakura-jp.html",
+      "supports": "Agoda: the guest score 9.2 out of 10 from 357 reviews.",
+      "accessed": "2026-12-04"
+    },
+    {
+      "url": "https://kamakura-rakuan.com/",
+      "supports": "Official site of the hotel.",
+      "accessed": "2026-12-04"
+    },
+    {
+      "url": "https://www.openstreetmap.org/node/13760511691",
+      "supports": "Coordinates: the OpenStreetMap object of the hotel (© OpenStreetMap contributors, ODbL).",
+      "accessed": "2026-12-04"
+    }
+  ],
+  "verified_by": "Samin",
+  "verified_on": "2026-12-05",
+  "updated": "2026-12-05",
+  "name_en": "Kamakura Rakuan",
+  "name_jp": "古民家の宿 鎌倉楽庵",
+  "categories": [
+    "general"
+  ],
+  "interests": [],
+  "prefecture": "Kanagawa",
+  "city": "Kamakura",
+  "lat": 35.3102663,
+  "lng": 139.5340643,
+  "address": "神奈川県鎌倉市坂ノ下16-11",
+  "price_band": "mid",
+  "price_note": "First price in the lodging table of the Kamakura City Tourism Association: room only from 9,000 yen per person for the private room plan, and the whole house can also be taken on its own.",
+  "amenities": [],
+  "anime_ids": [
+    "slam-dunk"
+  ],
+  "location_ids": [
+    {
+      "id": "hase-dera",
+      "minutes_walk": 8
+    },
+    {
+      "id": "slam-dunk-kamakura-seaside-park",
+      "minutes_walk": 7
+    },
+    {
+      "id": "kamakura-great-buddha",
+      "minutes_walk": 14
+    },
+    {
+      "id": "inamuragasaki",
+      "minutes_walk": 20
+    },
+    {
+      "id": "kamakura-station",
+      "minutes_walk": 29
+    },
+    {
+      "id": "shichirigahama-beach",
+      "minutes_walk": 31
+    }
+  ],
+  "page": null,
+  "listed_on_stay": false,
+  "booking": {
+    "booking_url": "https://kamakura-rakuan.com/?page_id=1023",
+    "agoda_url": "https://www.agoda.com/en-gb/japanese-traditional-inn-kamakura-rakuan-h2389183/hotel/kamakura-jp.html",
+    "trip_url": null,
+    "hotels_url": null
+  },
+  "guest_rating": {
+    "platform": "Agoda",
+    "score": 9.2,
+    "reviews": 357,
+    "source_url": "https://www.agoda.com/en-gb/japanese-traditional-inn-kamakura-rakuan-h2389183/hotel/kamakura-jp.html"
+  },
+  "notes": "An old house from the 1970s in Sakanoshita, run as a small guesthouse with two private tatami rooms and a plan that takes the whole house. The rooms look on the garden, and the shared kitchen and living room make it a place where guests talk to each other; the sister house next door, Rakuan Hanare, has a cafe and bar. It is three minutes on foot from Hase station and the same from the Yuigahama beach, with Hase-dera and the Great Buddha a short walk up the slope, so a traveller who wants a quiet old house near the sea picks this over a dormitory bed.",
+  "base_score": {
+    "D": 34.2,
+    "C": 11.4,
+    "A": 16.7,
+    "F": 0,
+    "R": 13.7,
+    "total": 76,
+    "computed_on": "2026-12-05"
+  }
+}

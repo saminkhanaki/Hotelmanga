@@ -5,7 +5,7 @@
   "status": "verified",
   "verified_by": "Samin",
   "verified_on": "2026-12-03",
-  "updated": "2026-12-03",
+  "updated": "2026-12-05",
   "sources": [
     {
       "url": "https://numazukanko.jp/course/50030",
@@ -54,7 +54,13 @@
   "visit_minutes": 30,
   "free_entry": false,
   "photo_rules": "Ask the staff before photographing inside the building.",
-  "nearest_hotel_ids": [],
+  "nearest_hotel_ids": [
+    "yasuda-ryokan",
+    "tosawaya-hotel",
+    "hotel-sun-valley-annex",
+    "izu-nagaoka-hotel-tenbou",
+    "new-hakkei-en"
+  ],
   "images": [],
   "notes": "scene reference: the inn of the series (AniTabi anime pilgrimage map)"
 }

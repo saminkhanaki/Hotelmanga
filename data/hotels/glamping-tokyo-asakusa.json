@@ -1,0 +1,99 @@
+{
+  "id": "glamping-tokyo-asakusa",
+  "type": "hotel",
+  "country": "JP",
+  "status": "verified",
+  "sources": [
+    {
+      "url": "https://www.booking.com/hotel/jp/time-sharing-stay-asakusa.html",
+      "supports": "The official site of the house shows the rooms without a rate, so the price is the first room price the Booking.com page shows for the night of 11 January 2027: 14,040 yen before the discount, 11,934 yen with it, for one room with two adults.",
+      "accessed": "2026-12-04"
+    },
+    {
+      "url": "https://www.agoda.com/en-gb/time-sharing-stay-asakusa/hotel/tokyo-jp.html",
+      "supports": "Agoda: the guest score 8.7 out of 10 from 1784 reviews.",
+      "accessed": "2026-12-04"
+    },
+    {
+      "url": "https://glampingtokyoasakusa.jp/",
+      "supports": "Official site of the hotel.",
+      "accessed": "2026-12-04"
+    },
+    {
+      "url": "https://www.openstreetmap.org/node/12281903101",
+      "supports": "Coordinates: the OpenStreetMap object of the hotel (© OpenStreetMap contributors, ODbL).",
+      "accessed": "2026-12-04"
+    }
+  ],
+  "verified_by": "Samin",
+  "verified_on": "2026-12-05",
+  "updated": "2026-12-05",
+  "name_en": "Glamping Tokyo Asakusa",
+  "name_jp": "グランピング東京浅草",
+  "categories": [
+    "anime-pilgrimage",
+    "general"
+  ],
+  "interests": [],
+  "prefecture": "Tokyo",
+  "city": "Taito",
+  "lat": 35.7161502,
+  "lng": 139.7946952,
+  "address": "東京都台東区浅草2-24-8",
+  "price_band": "mid",
+  "price_note": "The official site of the house shows the rooms without a rate, so the price is the first room price the Booking.com page shows for the night of 11 January 2027: 14,040 yen before the discount, 11,934 yen with it, for one room with two adults.",
+  "amenities": [],
+  "anime_ids": [
+    "demon-slayer"
+  ],
+  "location_ids": [
+    {
+      "id": "sensoji-temple",
+      "minutes_walk": 6
+    },
+    {
+      "id": "asakusa-nakamise",
+      "minutes_walk": 8
+    },
+    {
+      "id": "kappabashi-dogu",
+      "minutes_walk": 8
+    },
+    {
+      "id": "kaminarimon",
+      "minutes_walk": 12
+    },
+    {
+      "id": "sumida-park",
+      "minutes_walk": 17
+    },
+    {
+      "id": "uroko-tachi-bashi",
+      "minutes_walk": 17
+    }
+  ],
+  "page": null,
+  "listed_on_stay": false,
+  "booking": {
+    "booking_url": "https://www.booking.com/hotel/jp/time-sharing-stay-asakusa.html",
+    "agoda_url": "https://www.agoda.com/en-gb/time-sharing-stay-asakusa/hotel/tokyo-jp.html",
+    "trip_url": null,
+    "hotels_url": null
+  },
+  "guest_rating": {
+    "platform": "Agoda",
+    "score": 8.7,
+    "reviews": 1784,
+    "source_url": "https://www.agoda.com/en-gb/time-sharing-stay-asakusa/hotel/tokyo-jp.html"
+  },
+  "notes": "A small hostel that also rents rooms by the night as a glamping place, with tent themed dorms, a terrace with a hot tub and a cafe on the ground floor in a quiet lane a few steps from the temple. It suits a traveller who wants a terrace of its own near Sensoji.",
+  "base_score": {
+    "D": 41.9,
+    "C": 16.3,
+    "A": 10.7,
+    "F": 0,
+    "R": 9.8,
+    "total": 78.7,
+    "computed_on": "2026-12-05"
+  }
+}

@@ -5,7 +5,7 @@
   "status": "verified",
   "verified_by": "Samin",
   "verified_on": "2026-12-03",
-  "updated": "2026-12-03",
+  "updated": "2026-12-05",
   "sources": [
     {
       "url": "https://www.openstreetmap.org/node/2217212323",
@@ -38,7 +38,13 @@
   "visit_minutes": 120,
   "free_entry": true,
   "photo_rules": "Street photos are fine; the live houses ask visitors not to gather in groups during performances.",
-  "nearest_hotel_ids": [],
+  "nearest_hotel_ids": [
+    "hotel-andree",
+    "mustard-hotel-shimokitazawa",
+    "kario-sasazuka",
+    "sakura-hotel-hatagaya",
+    "shibuya-hotel-en"
+  ],
   "images": [],
   "notes": "Traditional culture / otaku-area location (no anime link). OSM name: 下北沢."
 }

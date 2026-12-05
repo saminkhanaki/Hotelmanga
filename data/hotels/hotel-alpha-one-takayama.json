@@ -1,0 +1,110 @@
+{
+  "id": "hotel-alpha-one-takayama",
+  "type": "hotel",
+  "country": "JP",
+  "status": "verified",
+  "sources": [
+    {
+      "url": "https://www.agoda.com/en-gb/hotel-alpha-one-takayama/hotel/all/takayama-jp.html",
+      "supports": "First price shown for a room on the Agoda booking page for the night of 11 January 2027: about 13,636 yen per night; the chain site itself could not be read by machine. Agoda: the guest score 7.8 out of 10 from 144 reviews.",
+      "accessed": "2026-12-04"
+    },
+    {
+      "url": "https://www.alpha-1.co.jp/takayama",
+      "supports": "Official site of the hotel.",
+      "accessed": "2026-12-04"
+    },
+    {
+      "url": "https://www.openstreetmap.org/node/3270224069",
+      "supports": "Coordinates: the OpenStreetMap object of the hotel (© OpenStreetMap contributors, ODbL).",
+      "accessed": "2026-12-04"
+    }
+  ],
+  "verified_by": "Samin",
+  "verified_on": "2026-12-05",
+  "updated": "2026-12-05",
+  "name_en": "Hotel Alpha-One Takayama",
+  "name_jp": "ホテルアルファーワン高山",
+  "categories": [
+    "anime-pilgrimage",
+    "general"
+  ],
+  "interests": [],
+  "prefecture": "Gifu",
+  "city": "Takayama",
+  "lat": 36.1431069,
+  "lng": 137.2573813,
+  "address": "岐阜県高山市本町3丁目61番地",
+  "price_band": "mid",
+  "price_note": "First price shown for a room on the Agoda booking page for the night of 11 January 2027: about 13,636 yen per night; the chain site itself could not be read by machine.",
+  "amenities": [],
+  "anime_ids": [
+    "hyouka"
+  ],
+  "location_ids": [
+    {
+      "id": "takayama-miyagawa-morning-market",
+      "minutes_walk": 4
+    },
+    {
+      "id": "hyouka-kissa-o-katsu",
+      "minutes_walk": 4
+    },
+    {
+      "id": "hyouka-bagpipe",
+      "minutes_walk": 4
+    },
+    {
+      "id": "takayama-sanmachi",
+      "minutes_walk": 5
+    },
+    {
+      "id": "takayama-city-library",
+      "minutes_walk": 10
+    },
+    {
+      "id": "takayama-station",
+      "minutes_walk": 12
+    },
+    {
+      "id": "takayama-matsuri-float-museum",
+      "minutes_walk": 12
+    },
+    {
+      "id": "sakuragaoka-hachiman-shrine",
+      "minutes_walk": 11
+    },
+    {
+      "id": "hyouka-hie-shrine",
+      "minutes_walk": 18
+    },
+    {
+      "id": "hyouka-hida-high-school",
+      "minutes_walk": 20
+    }
+  ],
+  "page": null,
+  "listed_on_stay": false,
+  "booking": {
+    "booking_url": "https://www.alpha-1.co.jp/takayama",
+    "agoda_url": "https://www.agoda.com/en-gb/hotel-alpha-one-takayama/hotel/all/takayama-jp.html",
+    "trip_url": null,
+    "hotels_url": null
+  },
+  "guest_rating": {
+    "platform": "Agoda",
+    "score": 7.8,
+    "reviews": 144,
+    "source_url": "https://www.agoda.com/en-gb/hotel-alpha-one-takayama/hotel/all/takayama-jp.html"
+  },
+  "notes": "A budget chain hotel two minutes from JR Takayama Station, with single and double rooms, a large bath and a free breakfast. It is the closest bed of the chain to the Hyouka spots: the old town, the Miyagawa morning market and Bagpipe are all inside a ten-minute walk. A traveller who wants a plain, predictable room with a big bed and a fast check-in picks this over the guesthouses.",
+  "base_score": {
+    "D": 34.3,
+    "C": 15.1,
+    "A": 16,
+    "F": 0,
+    "R": 7,
+    "total": 72.4,
+    "computed_on": "2026-12-05"
+  }
+}

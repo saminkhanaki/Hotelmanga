@@ -5,7 +5,7 @@
   "status": "verified",
   "verified_by": "Samin",
   "verified_on": "2026-12-03",
-  "updated": "2026-12-03",
+  "updated": "2026-12-05",
   "sources": [
     {
       "url": "https://ja.wikipedia.org/wiki/%E6%9D%B1%E4%BA%AC%E9%83%BD%E6%B1%9F%E6%88%B8%E6%9D%B1%E4%BA%AC%E5%8D%9A%E7%89%A9%E9%A4%A8",
@@ -38,7 +38,13 @@
   "visit_minutes": 120,
   "free_entry": false,
   "photo_rules": "Paid entry. Photography is allowed except in some special exhibitions.",
-  "nearest_hotel_ids": [],
+  "nearest_hotel_ids": [
+    "ryokan-asakusa-shigetsu",
+    "apa-hotel-akihabara-ekikita",
+    "richmond-hotel-asakusa",
+    "hotel-resol-akihabara",
+    "remm-akihabara"
+  ],
   "images": [],
   "notes": "Traditional culture / otaku-area location (no anime link). OSM name: 江戸東京博前. Point fixed in 2-m4 round 2: point was a traffic light; now the museum."
 }

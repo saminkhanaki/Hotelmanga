@@ -1,0 +1,85 @@
+{
+  "id": "plat-hostel-keikyu-kamakura-wave",
+  "type": "hotel",
+  "country": "JP",
+  "status": "verified",
+  "sources": [
+    {
+      "url": "https://plat-hostel-keikyu.com/hostel/kamakura-wave",
+      "supports": "First price on the official site: a bed in the shared dormitory is 3,000 yen to 4,500 yen per night.",
+      "accessed": "2026-12-04"
+    },
+    {
+      "url": "https://www.agoda.com/en-gb/plat-hostel-keikyu-kamakura-wave/hotel/kamakura-jp.html",
+      "supports": "Agoda: the guest score 8.7 out of 10 from 4524 reviews.",
+      "accessed": "2026-12-04"
+    },
+    {
+      "url": "https://msearch.gsi.go.jp/address-search/AddressSearch?q=%E7%A5%9E%E5%A5%88%E5%B7%9D%E7%9C%8C%E9%8E%8C%E5%80%89%E5%B8%82%E7%94%B1%E6%AF%94%E3%82%AC%E6%B5%9C2-2-39",
+      "supports": "Coordinates: GSI address search (出典：国土地理院) for 神奈川県鎌倉市由比ガ浜2-2-39.",
+      "accessed": "2026-12-04"
+    }
+  ],
+  "verified_by": "Samin",
+  "verified_on": "2026-12-05",
+  "updated": "2026-12-05",
+  "name_en": "plat hostel keikyu kamakura wave",
+  "name_jp": "plat hostel keikyu kamakura wave",
+  "categories": [
+    "general"
+  ],
+  "interests": [],
+  "prefecture": "Kanagawa",
+  "city": "Kamakura",
+  "lat": 35.31575,
+  "lng": 139.549667,
+  "address": "神奈川県鎌倉市由比ガ浜2-2-39",
+  "price_band": "budget",
+  "price_note": "First price on the official site: a bed in the shared dormitory is 3,000 yen to 4,500 yen per night.",
+  "amenities": [],
+  "anime_ids": [
+    "slam-dunk"
+  ],
+  "location_ids": [
+    {
+      "id": "kamakura-station",
+      "minutes_walk": 6
+    },
+    {
+      "id": "kamakura-great-buddha",
+      "minutes_walk": 24
+    },
+    {
+      "id": "hase-dera",
+      "minutes_walk": 21
+    },
+    {
+      "id": "slam-dunk-kamakura-seaside-park",
+      "minutes_walk": 26
+    }
+  ],
+  "page": null,
+  "listed_on_stay": false,
+  "booking": {
+    "booking_url": "https://www.agoda.com/en-gb/plat-hostel-keikyu-kamakura-wave/hotel/kamakura-jp.html",
+    "agoda_url": "https://www.agoda.com/en-gb/plat-hostel-keikyu-kamakura-wave/hotel/kamakura-jp.html",
+    "trip_url": null,
+    "hotels_url": null
+  },
+  "guest_rating": {
+    "platform": "Agoda",
+    "score": 8.7,
+    "reviews": 4524,
+    "source_url": "https://www.agoda.com/en-gb/plat-hostel-keikyu-kamakura-wave/hotel/kamakura-jp.html"
+  },
+  "notes": "The hostel of the Keikyu group in Kamakura, five minutes on foot from Kamakura station and close to the beaches of Yuigahama. The ground floor has a bistro and a bar and the roof is used for barbecues, so it suits travellers who want a bed in the middle of the town and something to do in the evening. It was the cheapest place of this kind in the area. The point comes from the GSI address search, so it is the centre of the parcel and can be a little off the door.",
+  "base_score": {
+    "D": 27.5,
+    "C": 9.3,
+    "A": 20,
+    "F": 0,
+    "R": 11.6,
+    "total": 68.4,
+    "computed_on": "2026-12-05"
+  }
+}

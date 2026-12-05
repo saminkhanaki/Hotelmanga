@@ -5,7 +5,7 @@
   "status": "verified",
   "verified_by": "Samin",
   "verified_on": "2026-12-03",
-  "updated": "2026-12-03",
+  "updated": "2026-12-05",
   "sources": [
     {
       "url": "https://animetourism88.com/en/places/bocchi-the-rock_draft/",
@@ -44,7 +44,13 @@
   "visit_minutes": 30,
   "free_entry": true,
   "photo_rules": "Keep out of the gate queues; the anime's official side asks visitors to avoid weekend and holiday shooting in the neighbourhood.",
-  "nearest_hotel_ids": [],
+  "nearest_hotel_ids": [
+    "hotel-andree",
+    "mustard-hotel-shimokitazawa",
+    "kario-sasazuka",
+    "sakura-hotel-hatagaya",
+    "shibuya-hotel-en"
+  ],
   "images": [],
   "notes": ""
 }

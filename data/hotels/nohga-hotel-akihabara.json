@@ -17,7 +17,7 @@
   ],
   "verified_by": "Samin",
   "verified_on": "2026-12-03",
-  "updated": "2026-12-03",
+  "updated": "2026-12-05",
   "name_en": "Nohga Hotel Akihabara",
   "name_jp": "",
   "categories": [
@@ -37,7 +37,28 @@
     "breakfast"
   ],
   "anime_ids": [],
-  "location_ids": [],
+  "location_ids": [
+    {
+      "id": "akihabara-electric-town",
+      "minutes_walk": 3
+    },
+    {
+      "id": "ochanomizu-station",
+      "minutes_walk": 13
+    },
+    {
+      "id": "university-of-tokyo-hongo",
+      "minutes_walk": 23
+    },
+    {
+      "id": "jimbocho-booktown",
+      "minutes_walk": 23
+    },
+    {
+      "id": "gallery-aamo-tokyo-dome-city",
+      "minutes_walk": 26
+    }
+  ],
   "page": "stay/nohga-hotel-akihabara.html",
   "listed_on_stay": true,
   "booking": {

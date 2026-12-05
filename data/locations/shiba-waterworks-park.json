@@ -5,7 +5,7 @@
   "status": "verified",
   "verified_by": "Samin",
   "verified_on": "2026-12-03",
-  "updated": "2026-12-03",
+  "updated": "2026-12-05",
   "sources": [
     {
       "url": "https://www.city.minato.tokyo.jp/citypromotion/manhole.html",
@@ -44,7 +44,13 @@
   "visit_minutes": 15,
   "free_entry": true,
   "photo_rules": "Keep the area clear and do not climb on the structure.",
-  "nearest_hotel_ids": [],
+  "nearest_hotel_ids": [
+    "remm-roppongi",
+    "henn-na-hotel",
+    "tavinos-hamamatsucho",
+    "imperial-hotel-tokyo",
+    "tokyo-station-hotel"
+  ],
   "images": [],
   "notes": ""
 }

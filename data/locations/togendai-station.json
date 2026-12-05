@@ -5,7 +5,7 @@
   "status": "verified",
   "verified_by": "Samin",
   "verified_on": "2026-12-03",
-  "updated": "2026-12-03",
+  "updated": "2026-12-05",
   "sources": [
     {
       "url": "https://anitabi.jp/works/14",
@@ -44,7 +44,11 @@
   "visit_minutes": 40,
   "free_entry": true,
   "photo_rules": "Do not obstruct passengers boarding; the ropeway platform gets very busy in peak season.",
-  "nearest_hotel_ids": [],
+  "nearest_hotel_ids": [
+    "sanyoso",
+    "kobo-no-yu-headquarter",
+    "ikona-so"
+  ],
   "images": [],
   "notes": ""
 }

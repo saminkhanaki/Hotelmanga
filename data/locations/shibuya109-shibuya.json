@@ -5,7 +5,7 @@
   "status": "verified",
   "verified_by": "Samin",
   "verified_on": "2026-12-03",
-  "updated": "2026-12-03",
+  "updated": "2026-12-05",
   "sources": [
     {
       "url": "https://jujutsukaisen.jp/news/20230904_01.php",
@@ -44,7 +44,13 @@
   "visit_minutes": 45,
   "free_entry": true,
   "photo_rules": "Photograph the decoration rather than other shoppers; ask staff before posing with props.",
-  "nearest_hotel_ids": [],
+  "nearest_hotel_ids": [
+    "shibuya-hotel-en",
+    "the-millennials-shibuya",
+    "dormy-inn-express-meguro-aobadai",
+    "mustard-hotel-shimokitazawa",
+    "sakura-hotel-hatagaya"
+  ],
   "images": [],
   "notes": ""
 }

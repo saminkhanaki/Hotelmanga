@@ -4,11 +4,13 @@ Plain JSON records, one file per record, checked automatically on every push.
 
 ```
 data/
-  schema/     JSON Schemas: anime, location, hotel, event
-  anime/      <slug>.json
-  locations/  <slug>.json
-  hotels/     <slug>.json   (slug = the stay/ page slug)
-  events/     <yyyy>-<slug>.json
+  schema/       JSON Schemas: anime, location, hotel, event
+  anime/        <slug>.json
+  locations/    <slug>.json
+  hotels/       <slug>.json   (slug = the stay/ page slug)
+  events/       <yyyy>-<slug>.json
+  index.json    the flattened file the trip planner reads (built, never edited by hand)
+  walk-times.json  the walking time of every hotel <-> place pair (built)
 ```
 
 Run the check locally: `node scripts/validate-data.mjs` (Node 18+, no installs).
@@ -31,3 +33,18 @@ Only `verified` records may reach the site and the trip planner. The repo is pub
 - Write descriptions in our own words; never copy from other sites.
 - `country` is `JP` for now; other countries need no schema change.
 - The files in `example-*` and `2026-example-event.json` are drafts for illustration; delete them before the first real import.
+
+## Adding a new batch (the slow line after launch)
+
+The database keeps growing after launch, one small batch at a time. The order is always the same:
+
+1. **Draft** - the new records are written in the project folder (`HotelManga/03-Phase2-Build/drafts/`), never straight into this repo. Every record carries the URL of the page it came from.
+2. **Check** - a check pass re-opens every source page, fixes what is wrong and puts the point on the map. The record goes from `draft` to `checked`.
+3. **Verify** - Samin looks at a small random sample plus everything marked "needs a human". What he approves becomes `verified` (`verified_by`, `verified_on`).
+4. **Copy** - the verified records are copied into `data/hotels/`, `data/locations/`, `data/anime/` or `data/events/`. The file name must be the same as the `id` inside.
+5. **Link** - `node <project>/03-Phase2-Build/scripts/m6-link.mjs --write` works out the real walking times between the hotels and the places and writes `location_ids` (hotel, with `minutes_walk`) and `nearest_hotel_ids` (place), plus `data/walk-times.json`. The numbers of the linking live in one file: `03-Phase2-Build/scripts/link-rules.json`. The script is safe to run again: every walking time is cached.
+5b. **Cluster links** - `node <project>/03-Phase2-Build/scripts/m6-cluster-links.mjs --write` writes `data/cluster-links.json`: every hotel gets its *home* clusters (inside the normal limit of the cluster) and its *reachable* clusters (farther, but inside the reach limit: urban 24 km by road-equivalent, non-urban 100 km), each with the distance to the cluster centre and a `mode` (`walk_transit` in a city, `car_taxi` outside). Walking minutes are kept only for links of 30 minutes or less; longer hotel-place links are replaced by these cluster links. All numbers are in `03-Phase2-Build/scripts/hotel-rules.json` (`cluster_links`).
+6. **Index** - `node scripts/build-index.mjs --write` rebuilds `data/index.json` for the planner (hotels carry `clusters`, places carry `cluster_ids`, the index has a `clusters` list). Run it after every change, it reads the record files and writes the flattened file.
+7. **Check** - `node scripts/validate-data.mjs` must pass before the batch is committed.
+
+Only `verified` records are committed. Drafts, notes and the walking-time cache stay in the project folder, because this repo is public.

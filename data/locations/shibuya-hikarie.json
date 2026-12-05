@@ -5,7 +5,7 @@
   "status": "verified",
   "verified_by": "Samin",
   "verified_on": "2026-12-03",
-  "updated": "2026-12-03",
+  "updated": "2026-12-05",
   "sources": [
     {
       "url": "https://jujutsukaisen.com",
@@ -54,7 +54,13 @@
   "visit_minutes": 40,
   "free_entry": true,
   "photo_rules": "Check each pop-up's rules and avoid photographing shoppers close up.",
-  "nearest_hotel_ids": [],
+  "nearest_hotel_ids": [
+    "the-millennials-shibuya",
+    "shibuya-hotel-en",
+    "dormy-inn-express-meguro-aobadai",
+    "remm-roppongi",
+    "mustard-hotel-shimokitazawa"
+  ],
   "images": [],
   "notes": "Point fixed in 2-m4 round 2: point was an emergency assembly point; now the building."
 }

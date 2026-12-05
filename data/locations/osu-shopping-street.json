@@ -5,7 +5,7 @@
   "status": "verified",
   "verified_by": "Samin",
   "verified_on": "2026-12-03",
-  "updated": "2026-12-03",
+  "updated": "2026-12-05",
   "sources": [
     {
       "url": "https://ja.wikipedia.org/wiki/%E5%A4%A7%E9%A0%88_(%E5%90%8D%E5%8F%A4%E5%B1%8B%E5%B8%82)",
@@ -38,7 +38,9 @@
   "visit_minutes": 90,
   "free_entry": true,
   "photo_rules": "Street photography is fine; ask before photographing inside shops and arcades.",
-  "nearest_hotel_ids": [],
+  "nearest_hotel_ids": [
+    "anshin-oyado-nagoya"
+  ],
   "images": [],
   "notes": "Traditional culture / otaku-area location (no anime link). OSM name: 大須."
 }

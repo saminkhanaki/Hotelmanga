@@ -5,7 +5,7 @@
   "status": "verified",
   "verified_by": "Samin",
   "verified_on": "2026-12-03",
-  "updated": "2026-12-03",
+  "updated": "2026-12-05",
   "sources": [
     {
       "url": "https://libert.co.jp/pilgrimage-guild/kiminona",
@@ -44,7 +44,13 @@
   "visit_minutes": 45,
   "free_entry": false,
   "photo_rules": "Photography is usually allowed in the halls; the cafe asks guests not to shoot during busy hours.",
-  "nearest_hotel_ids": [],
+  "nearest_hotel_ids": [
+    "remm-roppongi",
+    "henn-na-hotel",
+    "the-millennials-shibuya",
+    "shibuya-hotel-en",
+    "imperial-hotel-tokyo"
+  ],
   "images": [],
   "notes": ""
 }

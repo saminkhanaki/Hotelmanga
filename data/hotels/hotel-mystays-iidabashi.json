@@ -1,0 +1,87 @@
+{
+  "id": "hotel-mystays-iidabashi",
+  "type": "hotel",
+  "country": "JP",
+  "status": "verified",
+  "sources": [
+    {
+      "url": "https://www.booking.com/hotel/jp/flexstay-inn-lidabashi.html?checkin=2027-01-11&checkout=2027-01-12&group_adults=2&no_rooms=1&group_children=0",
+      "supports": "The official site of the group lists the hotel but prints no rate, so the price is the first room the Booking.com page shows for the night of 11 January 2027: the standard double on the ground floor for two people at 20,600 yen, with the tax included and the city tax extra.",
+      "accessed": "2026-12-04"
+    },
+    {
+      "url": "https://www.agoda.com/en-gb/flexstay-inn-iidabashi/hotel/tokyo-jp.html",
+      "supports": "Agoda: the guest score 8.2 out of 10 from 3098 reviews.",
+      "accessed": "2026-12-04"
+    },
+    {
+      "url": "https://iconia.co.jp/en-us/hotel-mystays-iidabashi-tokyo",
+      "supports": "Official site of the hotel.",
+      "accessed": "2026-12-04"
+    },
+    {
+      "url": "https://www.openstreetmap.org/node/5960534073",
+      "supports": "Coordinates: the OpenStreetMap object of the hotel (© OpenStreetMap contributors, ODbL).",
+      "accessed": "2026-12-04"
+    }
+  ],
+  "verified_by": "Samin",
+  "verified_on": "2026-12-05",
+  "updated": "2026-12-05",
+  "name_en": "HOTEL MYSTAYS Iidabashi",
+  "name_jp": "Flexstay Inn Iidabashi",
+  "categories": [
+    "general"
+  ],
+  "interests": [],
+  "prefecture": "Tokyo",
+  "city": "Bunkyo",
+  "lat": 35.705343,
+  "lng": 139.7424465,
+  "address": "東京都新宿区信濃町3-26",
+  "price_band": "premium",
+  "price_note": "The official site of the group lists the hotel but prints no rate, so the price is the first room the Booking.com page shows for the night of 11 January 2027: the standard double on the ground floor for two people at 20,600 yen, with the tax included and the city tax extra.",
+  "amenities": [],
+  "anime_ids": [
+    "suzume",
+    "death-note"
+  ],
+  "location_ids": [
+    {
+      "id": "kagurazaka",
+      "minutes_walk": 8
+    },
+    {
+      "id": "gallery-aamo-tokyo-dome-city",
+      "minutes_walk": 16
+    },
+    {
+      "id": "jimbocho-booktown",
+      "minutes_walk": 27
+    }
+  ],
+  "page": null,
+  "listed_on_stay": false,
+  "booking": {
+    "booking_url": "https://iconia.co.jp/en-us/hotel-mystays-iidabashi-tokyo",
+    "agoda_url": "https://www.agoda.com/en-gb/flexstay-inn-iidabashi/hotel/tokyo-jp.html",
+    "trip_url": null,
+    "hotels_url": null
+  },
+  "guest_rating": {
+    "platform": "Agoda",
+    "score": 8.2,
+    "reviews": 3098,
+    "source_url": "https://www.agoda.com/en-gb/flexstay-inn-iidabashi/hotel/tokyo-jp.html"
+  },
+  "notes": "An apartment hotel of the MYSTAYS group, nine minutes on foot from the Iidabashi station, with a kitchenette and a washing machine in every room and a car park under the house. The hotel used to be called Flexstay Inn Iidabashi and took the name of the group in 2024, but the rooms have stayed the same: small apartments that suit a family or a stay of a few weeks. The score of 8.2 on Agoda rests on more than three thousand reviews.",
+  "base_score": {
+    "D": 36.6,
+    "C": 24.4,
+    "A": 13.3,
+    "F": 0,
+    "R": 8,
+    "total": 82.3,
+    "computed_on": "2026-12-05"
+  }
+}

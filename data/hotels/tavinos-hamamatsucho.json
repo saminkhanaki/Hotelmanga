@@ -17,7 +17,7 @@
   ],
   "verified_by": "Samin",
   "verified_on": "2026-12-03",
-  "updated": "2026-12-03",
+  "updated": "2026-12-05",
   "name_en": "Hotel Tavinos Hamamatsucho",
   "name_jp": "",
   "categories": [
@@ -38,7 +38,32 @@
     "breakfast"
   ],
   "anime_ids": [],
-  "location_ids": [],
+  "location_ids": [
+    {
+      "id": "shiba-park",
+      "minutes_walk": 21
+    },
+    {
+      "id": "tsukiji-outer-market",
+      "minutes_walk": 23
+    },
+    {
+      "id": "keio-nakadori",
+      "minutes_walk": 27
+    },
+    {
+      "id": "shiba-waterworks-park",
+      "minutes_walk": 27
+    },
+    {
+      "id": "minato-tourist-info-center",
+      "minutes_walk": 31
+    },
+    {
+      "id": "asahi-inari-shrine-ginza",
+      "minutes_walk": 31
+    }
+  ],
   "page": "stay/tavinos-hamamatsucho.html",
   "listed_on_stay": true,
   "booking": {

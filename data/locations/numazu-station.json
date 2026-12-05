@@ -5,7 +5,7 @@
   "status": "verified",
   "verified_by": "Samin",
   "verified_on": "2026-12-03",
-  "updated": "2026-12-03",
+  "updated": "2026-12-05",
   "sources": [
     {
       "url": "https://numazukanko.jp/course/50030",
@@ -59,7 +59,11 @@
   "visit_minutes": 20,
   "free_entry": true,
   "photo_rules": "Do not block the gates; the character posters and the local shops around the station are the fan-friendly part.",
-  "nearest_hotel_ids": [],
+  "nearest_hotel_ids": [
+    "tosawaya-hotel",
+    "yasuda-ryokan",
+    "sanyoso"
+  ],
   "images": [],
   "notes": "scene reference: the route through Numazu (AniTabi anime pilgrimage map, Anime Spot 88 no. 101) Merged with duplicate record \"love-live-numazu-station\" (same place) in 2-m4."
 }

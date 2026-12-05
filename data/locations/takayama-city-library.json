@@ -5,7 +5,7 @@
   "status": "verified",
   "verified_by": "Samin",
   "verified_on": "2026-12-03",
-  "updated": "2026-12-03",
+  "updated": "2026-12-05",
   "sources": [
     {
       "url": "https://ja.wikipedia.org/wiki/%E9%AB%98%E5%B1%B1%E5%B8%82%E5%9B%B3%E6%9B%B8%E9%A4%A8",
@@ -59,7 +59,13 @@
   "visit_minutes": 30,
   "free_entry": true,
   "photo_rules": "Reading room - keep quiet and do not photograph other readers.",
-  "nearest_hotel_ids": [],
+  "nearest_hotel_ids": [
+    "rikka-baba",
+    "futarishizuka-hakuun",
+    "hotel-alpha-one-takayama",
+    "machiyado-ichiryu",
+    "rickshaw-inn"
+  ],
   "images": [],
   "notes": "scene reference: EP18 - the library (Anime Pilgrimage spot list)"
 }

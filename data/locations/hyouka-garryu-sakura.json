@@ -5,7 +5,7 @@
   "status": "verified",
   "verified_by": "Samin",
   "verified_on": "2026-12-03",
-  "updated": "2026-12-03",
+  "updated": "2026-12-05",
   "sources": [
     {
       "url": "https://www.hidatakayama.or.jp/spot/detail_1358.html",
@@ -44,7 +44,11 @@
   "visit_minutes": 45,
   "free_entry": true,
   "photo_rules": "Free to view from the park paths. Do not climb the tree; in blossom season avoid a tripod in the middle of the crowd.",
-  "nearest_hotel_ids": [],
+  "nearest_hotel_ids": [
+    "tomarotto-hostel",
+    "super-hotel-hida-takayama",
+    "spa-hotel-alpina-hida"
+  ],
   "images": [],
   "notes": ""
 }

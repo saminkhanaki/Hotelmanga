@@ -5,7 +5,7 @@
   "status": "verified",
   "verified_by": "Samin",
   "verified_on": "2026-12-03",
-  "updated": "2026-12-03",
+  "updated": "2026-12-05",
   "sources": [
     {
       "url": "https://www.anitabi.jp/works/15",
@@ -44,7 +44,9 @@
   "visit_minutes": 30,
   "free_entry": true,
   "photo_rules": "A normal town square - do not block the station gates and keep the noise down.",
-  "nearest_hotel_ids": [],
+  "nearest_hotel_ids": [
+    "musashi-koganei-ryokan"
+  ],
   "images": [],
   "notes": "scene reference: the moving scene (AniTabi anime pilgrimage map)"
 }

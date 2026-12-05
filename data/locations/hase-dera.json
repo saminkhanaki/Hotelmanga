@@ -5,7 +5,7 @@
   "status": "verified",
   "verified_by": "Samin",
   "verified_on": "2026-12-03",
-  "updated": "2026-12-03",
+  "updated": "2026-12-05",
   "sources": [
     {
       "url": "https://www.openstreetmap.org/way/695597656",
@@ -38,7 +38,13 @@
   "visit_minutes": 60,
   "free_entry": false,
   "photo_rules": "The grounds are free, the museum is ticketed. Keep quiet in the main hall.",
-  "nearest_hotel_ids": [],
+  "nearest_hotel_ids": [
+    "casa-kamakura-espressobed",
+    "kamakura-rakuan",
+    "guesthouse-shibafu",
+    "iza-kamakura-guest-house-and-bar",
+    "bb-house"
+  ],
   "images": [],
   "notes": "Traditional culture / otaku-area location (no anime link). OSM name: 長谷寺."
 }

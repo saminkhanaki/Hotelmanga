@@ -5,7 +5,7 @@
   "status": "verified",
   "verified_by": "Samin",
   "verified_on": "2026-12-03",
-  "updated": "2026-12-03",
+  "updated": "2026-12-05",
   "sources": [
     {
       "url": "https://www.hokuei-kankou.jp/",
@@ -49,7 +49,9 @@
   "visit_minutes": 30,
   "free_entry": true,
   "photo_rules": "Real shops - ask the owner before photographing inside and do not block the narrow street.",
-  "nearest_hotel_ids": [],
+  "nearest_hotel_ids": [
+    "naniwa-ryokan-okuizumo"
+  ],
   "images": [],
   "notes": "scene reference: the Beika street of the series (AniTabi anime pilgrimage map)"
 }

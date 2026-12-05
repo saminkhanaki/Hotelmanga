@@ -5,7 +5,7 @@
   "status": "verified",
   "verified_by": "Samin",
   "verified_on": "2026-12-03",
-  "updated": "2026-12-03",
+  "updated": "2026-12-05",
   "sources": [
     {
       "url": "https://www.hidatakayama.or.jp/spot/detail_1180.html",
@@ -59,7 +59,13 @@
   "visit_minutes": 60,
   "free_entry": true,
   "photo_rules": "Free to walk. The sanctuary itself is generally not photographed - follow the no-photo signs and shoot the approach and the torii.",
-  "nearest_hotel_ids": [],
+  "nearest_hotel_ids": [
+    "futarishizuka-hakuun",
+    "tomarotto-hostel",
+    "komorebi-hostel-your-cozy-place",
+    "spa-hotel-alpina-hida",
+    "super-hotel-hida-takayama"
+  ],
   "images": [],
   "notes": "Scene reference: hyouka EP20 (Anime Pilgrimage spot list). Merged with duplicate record \"hie-shrine-takayama\" (same place) in 2-m4."
 }

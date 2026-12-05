@@ -5,7 +5,7 @@
   "status": "verified",
   "verified_by": "Samin",
   "verified_on": "2026-12-03",
-  "updated": "2026-12-03",
+  "updated": "2026-12-05",
   "sources": [
     {
       "url": "https://anitabi.jp/works/7",
@@ -54,7 +54,13 @@
   "visit_minutes": 20,
   "free_entry": true,
   "photo_rules": "Do not stop in the concourse to photograph, and never enter the platforms without a ticket.",
-  "nearest_hotel_ids": [],
+  "nearest_hotel_ids": [
+    "petit-bali-forest-shinjuku-sanchome",
+    "shinjuku-kuyakusho-mae-capsule-hotel",
+    "book-and-bed-tokyo",
+    "9h-nine-hours-woman-shinjuku",
+    "hotel-gracery-shinjuku"
+  ],
   "images": [],
   "notes": ""
 }

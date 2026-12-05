@@ -17,7 +17,7 @@
   ],
   "verified_by": "Samin",
   "verified_on": "2026-12-03",
-  "updated": "2026-12-03",
+  "updated": "2026-12-05",
   "name_en": "Manga Art Hotel Tokyo",
   "name_jp": "",
   "categories": [
@@ -36,7 +36,32 @@
   "price_note": "Approximately ¥3,500–¥5,500 per night",
   "amenities": [],
   "anime_ids": [],
-  "location_ids": [],
+  "location_ids": [
+    {
+      "id": "ochanomizu-station",
+      "minutes_walk": 12
+    },
+    {
+      "id": "jimbocho-booktown",
+      "minutes_walk": 11
+    },
+    {
+      "id": "akihabara-electric-town",
+      "minutes_walk": 15
+    },
+    {
+      "id": "gallery-aamo-tokyo-dome-city",
+      "minutes_walk": 24
+    },
+    {
+      "id": "university-of-tokyo-hongo",
+      "minutes_walk": 29
+    },
+    {
+      "id": "chidorigafuchi-police-box",
+      "minutes_walk": 31
+    }
+  ],
   "page": "stay/manga-art-hotel-tokyo.html",
   "listed_on_stay": true,
   "booking": {

@@ -1,0 +1,112 @@
+{
+  "id": "remm-roppongi",
+  "type": "hotel",
+  "country": "JP",
+  "status": "verified",
+  "sources": [
+    {
+      "url": "https://www.visit-minato-city.tokyo/ja-jp/places/2513",
+      "supports": "First price in the list of the Minato city tourism association: a single room from 22,000 yen, the twin room from 37,000 yen. The guide page has moved since and answers with an error page now, so the price was read there on 5 December 2026; the site of the hotel and its booking pages show the same room types.",
+      "accessed": "2026-12-04"
+    },
+    {
+      "url": "https://www.hankyu-hotel.com/hotel/remm/roppongi/",
+      "supports": "The official site of the hotel.",
+      "accessed": "2026-12-04"
+    },
+    {
+      "url": "https://go-hhd.reservation.jp/ja/hotels/remm-roppongi/plans",
+      "supports": "The booking engine of the hotel; the prices of the plans need a date.",
+      "accessed": "2026-12-04"
+    },
+    {
+      "url": "https://www.agoda.com/en-gb/remm-roppongi/hotel/tokyo-jp.html",
+      "supports": "Agoda: the guest score 8.7 out of 10 from 23441 reviews.",
+      "accessed": "2026-12-04"
+    },
+    {
+      "url": "https://www.hankyu-hotel.com/hotel/remm/roppongi",
+      "supports": "Official site of the hotel.",
+      "accessed": "2026-12-04"
+    },
+    {
+      "url": "https://www.openstreetmap.org/node/1509875950",
+      "supports": "Coordinates: the OpenStreetMap object of the hotel (© OpenStreetMap contributors, ODbL).",
+      "accessed": "2026-12-04"
+    }
+  ],
+  "verified_by": "Samin",
+  "verified_on": "2026-12-05",
+  "updated": "2026-12-05",
+  "name_en": "remm Roppongi",
+  "name_jp": "レム六本木",
+  "categories": [
+    "anime-pilgrimage",
+    "general"
+  ],
+  "interests": [],
+  "prefecture": "Tokyo",
+  "city": "Shibuya",
+  "lat": 35.6638117,
+  "lng": 139.7314079,
+  "address": "東京都港区六本木7-14-4",
+  "price_band": "premium",
+  "price_note": "First price in the list of the Minato city tourism association: a single room from 22,000 yen, the twin room from 37,000 yen. The guide page has moved since and answers with an error page now, so the price was read there on 5 December 2026; the site of the hotel and its booking pages show the same room types.",
+  "amenities": [],
+  "anime_ids": [
+    "death-note",
+    "your-name",
+    "jujutsu-kaisen",
+    "weathering-with-you"
+  ],
+  "location_ids": [
+    {
+      "id": "toyo-eiwa-jogakuin",
+      "minutes_walk": 7
+    },
+    {
+      "id": "national-art-center-tokyo",
+      "minutes_walk": 13
+    },
+    {
+      "id": "azabu-juban-manhole",
+      "minutes_walk": 14
+    },
+    {
+      "id": "shiba-waterworks-park",
+      "minutes_walk": 19
+    },
+    {
+      "id": "blue-note-tokyo",
+      "minutes_walk": 22
+    },
+    {
+      "id": "shiba-park",
+      "minutes_walk": 25
+    }
+  ],
+  "page": null,
+  "listed_on_stay": false,
+  "booking": {
+    "booking_url": "https://www.hankyu-hotel.com/hotel/remm/roppongi",
+    "agoda_url": "https://www.agoda.com/en-gb/remm-roppongi/hotel/tokyo-jp.html",
+    "trip_url": null,
+    "hotels_url": null
+  },
+  "guest_rating": {
+    "platform": "Agoda",
+    "score": 8.7,
+    "reviews": 23441,
+    "source_url": "https://www.agoda.com/en-gb/remm-roppongi/hotel/tokyo-jp.html"
+  },
+  "notes": "A hotel above the Roppongi crossing, one minute from the Hibiya line station, with the shopping street of Roppongi around the corner and the tower and the museums of Midtown a short walk away. The rooms are small but the beds are large, and the house is known for the deep bath and the rain shower in every room, and for the drawings of the manga artist Tatsuya Egawa on the walls of the corridors. It suits a traveller who wants to be in the Roppongi and Azabudai district in the evening. The guest score of 8.7 out of 10 on Agoda comes from more than twenty three thousand reviews.",
+  "base_score": {
+    "D": 35.4,
+    "C": 25.4,
+    "A": 16.9,
+    "F": 0,
+    "R": 9.8,
+    "total": 87.5,
+    "computed_on": "2026-12-05"
+  }
+}

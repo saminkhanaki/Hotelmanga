@@ -1,0 +1,99 @@
+{
+  "id": "sakura-hotel-jimbocho",
+  "type": "hotel",
+  "country": "JP",
+  "status": "verified",
+  "sources": [
+    {
+      "url": "https://www.sakura-hotel.co.jp/jimbocho/",
+      "supports": "First price on the official site: the shared dormitory bed with the common toilet and shower is shown from 2,800 yen a night, while the private rooms start at 5,000 yen for a single and 7,600 yen for a double.",
+      "accessed": "2026-12-04"
+    },
+    {
+      "url": "https://www.agoda.com/en-gb/sakura-hotel-jimbocho/hotel/tokyo-jp.html",
+      "supports": "Agoda: the guest score 8.2 out of 10 from 2599 reviews.",
+      "accessed": "2026-12-04"
+    },
+    {
+      "url": "https://www.openstreetmap.org/way/231778953",
+      "supports": "Coordinates: the OpenStreetMap object of the hotel (© OpenStreetMap contributors, ODbL).",
+      "accessed": "2026-12-04"
+    }
+  ],
+  "verified_by": "Samin",
+  "verified_on": "2026-12-05",
+  "updated": "2026-12-05",
+  "name_en": "Sakura Hotel Jimbocho",
+  "name_jp": "サクラホテル神保町",
+  "categories": [
+    "anime-pilgrimage",
+    "general"
+  ],
+  "interests": [],
+  "prefecture": "Tokyo",
+  "city": "Bunkyo",
+  "lat": 35.6949879,
+  "lng": 139.7564448,
+  "address": "東京都千代田区神田神保町2-21-4",
+  "price_band": "budget",
+  "price_note": "First price on the official site: the shared dormitory bed with the common toilet and shower is shown from 2,800 yen a night, while the private rooms start at 5,000 yen for a single and 7,600 yen for a double.",
+  "amenities": [],
+  "anime_ids": [
+    "suzume",
+    "death-note"
+  ],
+  "location_ids": [
+    {
+      "id": "jimbocho-booktown",
+      "minutes_walk": 2
+    },
+    {
+      "id": "ochanomizu-station",
+      "minutes_walk": 15
+    },
+    {
+      "id": "gallery-aamo-tokyo-dome-city",
+      "minutes_walk": 19
+    },
+    {
+      "id": "chidorigafuchi-police-box",
+      "minutes_walk": 24
+    },
+    {
+      "id": "akihabara-electric-town",
+      "minutes_walk": 25
+    },
+    {
+      "id": "kagurazaka",
+      "minutes_walk": 25
+    },
+    {
+      "id": "university-of-tokyo-hongo",
+      "minutes_walk": 32
+    }
+  ],
+  "page": null,
+  "listed_on_stay": false,
+  "booking": {
+    "booking_url": "https://www.sakura-hotel.co.jp/jimbocho/",
+    "agoda_url": "https://www.agoda.com/en-gb/sakura-hotel-jimbocho/hotel/tokyo-jp.html",
+    "trip_url": null,
+    "hotels_url": null
+  },
+  "guest_rating": {
+    "platform": "Agoda",
+    "score": 8.2,
+    "reviews": 2599,
+    "source_url": "https://www.agoda.com/en-gb/sakura-hotel-jimbocho/hotel/tokyo-jp.html"
+  },
+  "notes": "A small budget house with dormitories and a handful of private rooms, two minutes on foot from the Jimbocho subway station and right in the middle of the second-hand book streets of Kanda. The reception is open around the clock and the ground floor holds the Sakura cafe, so a guest can sit with a coffee between the shops or leave a bag between trains. It is the cheapest bed near the book town and a good base for anyone who wants to walk the whole district on foot.",
+  "base_score": {
+    "D": 40.3,
+    "C": 25.4,
+    "A": 14.5,
+    "F": 0,
+    "R": 8,
+    "total": 88.2,
+    "computed_on": "2026-12-05"
+  }
+}

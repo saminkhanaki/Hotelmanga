@@ -5,7 +5,7 @@
   "status": "verified",
   "verified_by": "Samin",
   "verified_on": "2026-12-03",
-  "updated": "2026-12-03",
+  "updated": "2026-12-05",
   "sources": [
     {
       "url": "https://www.hidatakayama.or.jp/spot/",
@@ -44,7 +44,13 @@
   "visit_minutes": 40,
   "free_entry": true,
   "photo_rules": "A working shrine - keep the approach clear and be quiet during the ceremonies.",
-  "nearest_hotel_ids": [],
+  "nearest_hotel_ids": [
+    "rikka-baba",
+    "hotel-alpha-one-takayama",
+    "rickshaw-inn",
+    "ryokan-asunaro",
+    "minshuku-kuwataniya"
+  ],
   "images": [],
   "notes": "scene reference: EP4 (Anime Pilgrimage spot list)"
 }

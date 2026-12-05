@@ -1,0 +1,115 @@
+{
+  "id": "hida-hotel-plaza",
+  "type": "hotel",
+  "country": "JP",
+  "status": "verified",
+  "sources": [
+    {
+      "url": "https://www.hidatakayama.or.jp/stay/detail_4024.html",
+      "supports": "First price on the official Takayama tourism guide: one night with dinner and breakfast, tax and service included, from 18,480 yen, plus 150 yen bath tax.",
+      "accessed": "2026-12-04"
+    },
+    {
+      "url": "https://www.agoda.com/en-gb/hida-hotel-plaza/hotel/takayama-jp.html",
+      "supports": "Agoda: the guest score 8.6 out of 10 from 1159 reviews.",
+      "accessed": "2026-12-04"
+    },
+    {
+      "url": "https://www.hida-hotelplaza.co.jp/",
+      "supports": "Official site of the hotel.",
+      "accessed": "2026-12-04"
+    },
+    {
+      "url": "https://www.openstreetmap.org/node/4430489453",
+      "supports": "Coordinates: the OpenStreetMap object of the hotel (© OpenStreetMap contributors, ODbL).",
+      "accessed": "2026-12-04"
+    }
+  ],
+  "verified_by": "Samin",
+  "verified_on": "2026-12-05",
+  "updated": "2026-12-05",
+  "name_en": "Hida Hotel Plaza",
+  "name_jp": "ひだホテルプラザ",
+  "categories": [
+    "anime-pilgrimage",
+    "general"
+  ],
+  "interests": [],
+  "prefecture": "Gifu",
+  "city": "Takayama",
+  "lat": 36.1450406,
+  "lng": 137.2523345,
+  "address": "岐阜県高山市花岡町2番60号",
+  "price_band": "premium",
+  "price_note": "First price on the official Takayama tourism guide: one night with dinner and breakfast, tax and service included, from 18,480 yen, plus 150 yen bath tax.",
+  "amenities": [],
+  "anime_ids": [
+    "hyouka"
+  ],
+  "location_ids": [
+    {
+      "id": "takayama-station",
+      "minutes_walk": 7
+    },
+    {
+      "id": "takayama-miyagawa-morning-market",
+      "minutes_walk": 8
+    },
+    {
+      "id": "hyouka-bagpipe",
+      "minutes_walk": 13
+    },
+    {
+      "id": "hyouka-kissa-o-katsu",
+      "minutes_walk": 13
+    },
+    {
+      "id": "takayama-matsuri-float-museum",
+      "minutes_walk": 13
+    },
+    {
+      "id": "takayama-sanmachi",
+      "minutes_walk": 14
+    },
+    {
+      "id": "sakuragaoka-hachiman-shrine",
+      "minutes_walk": 12
+    },
+    {
+      "id": "takayama-city-library",
+      "minutes_walk": 18
+    },
+    {
+      "id": "hyouka-hida-high-school",
+      "minutes_walk": 21
+    },
+    {
+      "id": "hyouka-hie-shrine",
+      "minutes_walk": 28
+    }
+  ],
+  "page": null,
+  "listed_on_stay": false,
+  "booking": {
+    "booking_url": "https://www.hida-hotelplaza.co.jp/",
+    "agoda_url": "https://www.agoda.com/en-gb/hida-hotel-plaza/hotel/takayama-jp.html",
+    "trip_url": null,
+    "hotels_url": null
+  },
+  "guest_rating": {
+    "platform": "Agoda",
+    "score": 8.6,
+    "reviews": 1159,
+    "source_url": "https://www.agoda.com/en-gb/hida-hotel-plaza/hotel/takayama-jp.html"
+  },
+  "notes": "A city-centre hotel with a big public bath, a car park for 110 cars and staff who speak English and Chinese, five minutes from the station and the old town. It is a comfortable stop for a family that wants a proper hotel in the middle of the Hyouka route.",
+  "base_score": {
+    "D": 32.4,
+    "C": 14.6,
+    "A": 16,
+    "F": 0,
+    "R": 11.1,
+    "total": 74.1,
+    "computed_on": "2026-12-05"
+  }
+}

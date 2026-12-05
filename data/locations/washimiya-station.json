@@ -5,7 +5,7 @@
   "status": "verified",
   "verified_by": "Samin",
   "verified_on": "2026-12-03",
-  "updated": "2026-12-03",
+  "updated": "2026-12-05",
   "sources": [
     {
       "url": "https://luckystar.wasimiya.com/ja/history/3/",
@@ -44,7 +44,11 @@
   "visit_minutes": 20,
   "free_entry": true,
   "photo_rules": "Public passage: keep clear of the ticket gates and the escalators.",
-  "nearest_hotel_ids": [],
+  "nearest_hotel_ids": [
+    "hotel-amanek-asakusa-sakurabashi",
+    "glamping-tokyo-asakusa",
+    "sakura-hostel-asakusa"
+  ],
   "images": [],
   "notes": ""
 }

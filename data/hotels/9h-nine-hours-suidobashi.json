@@ -1,0 +1,104 @@
+{
+  "id": "9h-nine-hours-suidobashi",
+  "type": "hotel",
+  "country": "JP",
+  "status": "verified",
+  "sources": [
+    {
+      "url": "https://www.booking.com/hotel/jp/nine-hours-suidobashi.html?checkin=2027-01-11&checkout=2027-01-12&group_adults=2&no_rooms=1&group_children=0",
+      "supports": "The official site of the house shows no nightly rate, so the price is the first offer the Booking.com page shows for the night of 11 January 2027: two capsule beds in one room for two people, 9,428 yen, or 8,486 yen with the member rate the page asks for a login for, the tax and the city tax extra.",
+      "accessed": "2026-12-04"
+    },
+    {
+      "url": "https://www.agoda.com/en-gb/nine-hours-suidobashi/hotel/tokyo-jp.html",
+      "supports": "Agoda: the guest score 8.3 out of 10 from 9960 reviews.",
+      "accessed": "2026-12-04"
+    },
+    {
+      "url": "https://ninehours.co.jp/en/suidobashi",
+      "supports": "Official site of the hotel.",
+      "accessed": "2026-12-04"
+    },
+    {
+      "url": "https://www.openstreetmap.org/way/210907281",
+      "supports": "Coordinates: the OpenStreetMap object of the hotel (© OpenStreetMap contributors, ODbL).",
+      "accessed": "2026-12-04"
+    }
+  ],
+  "verified_by": "Samin",
+  "verified_on": "2026-12-05",
+  "updated": "2026-12-05",
+  "name_en": "9h nine hours Suidobashi",
+  "name_jp": "ナインアワーズ",
+  "categories": [
+    "capsule-cyberpunk",
+    "general"
+  ],
+  "interests": [],
+  "prefecture": "Tokyo",
+  "city": "Bunkyo",
+  "lat": 35.7017217,
+  "lng": 139.7509846,
+  "address": "東京都千代田区神田三崎町3-10-1",
+  "price_band": "mid",
+  "price_note": "The official site of the house shows no nightly rate, so the price is the first offer the Booking.com page shows for the night of 11 January 2027: two capsule beds in one room for two people, 9,428 yen, or 8,486 yen with the member rate the page asks for a login for, the tax and the city tax extra.",
+  "amenities": [],
+  "anime_ids": [
+    "suzume",
+    "death-note"
+  ],
+  "location_ids": [
+    {
+      "id": "gallery-aamo-tokyo-dome-city",
+      "minutes_walk": 7
+    },
+    {
+      "id": "jimbocho-booktown",
+      "minutes_walk": 13
+    },
+    {
+      "id": "kagurazaka",
+      "minutes_walk": 15
+    },
+    {
+      "id": "ochanomizu-station",
+      "minutes_walk": 19
+    },
+    {
+      "id": "university-of-tokyo-hongo",
+      "minutes_walk": 29
+    },
+    {
+      "id": "akihabara-electric-town",
+      "minutes_walk": 30
+    },
+    {
+      "id": "chidorigafuchi-police-box",
+      "minutes_walk": 29
+    }
+  ],
+  "page": null,
+  "listed_on_stay": false,
+  "booking": {
+    "booking_url": "https://ninehours.co.jp/en/plan/select/suidobashi",
+    "agoda_url": "https://www.agoda.com/en-gb/nine-hours-suidobashi/hotel/tokyo-jp.html",
+    "trip_url": null,
+    "hotels_url": null
+  },
+  "guest_rating": {
+    "platform": "Agoda",
+    "score": 8.3,
+    "reviews": 9960,
+    "source_url": "https://www.agoda.com/en-gb/nine-hours-suidobashi/hotel/tokyo-jp.html"
+  },
+  "notes": "A capsule hotel of the nine hours chain, four minutes on foot from the Ochanomizu station on the Chuo line, with clean beds in a row, a shared lounge with a television and a booth where a guest can work in silence. It is a bed and a shower rather than a room, so it suits a traveller who only wants to sleep between the dome and the last train. The score of 8.3 on Agoda rests on almost ten thousand reviews, which makes it one of the best known capsule houses in the city.",
+  "base_score": {
+    "D": 41.1,
+    "C": 25.4,
+    "A": 15.2,
+    "F": 0,
+    "R": 8.3,
+    "total": 90.1,
+    "computed_on": "2026-12-05"
+  }
+}

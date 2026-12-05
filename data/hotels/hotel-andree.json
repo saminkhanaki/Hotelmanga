@@ -1,0 +1,98 @@
+{
+  "id": "hotel-andree",
+  "type": "hotel",
+  "country": "JP",
+  "status": "verified",
+  "sources": [
+    {
+      "url": "http://web.archive.org/web/20261010025921/http://hotelandree.com/system",
+      "supports": "The official rate page no longer prints the rates, they sit in a picture, and the archived copy of the same page from October 2026 gives them: 4,500 yen for a three-hour rest and 9,000 yen and up for the night from 22:00 to 10:00, and the price taken is the overnight one.",
+      "accessed": "2026-12-04"
+    },
+    {
+      "url": "http://hotelandree.com/",
+      "supports": "Official site of the hotel.",
+      "accessed": "2026-12-04"
+    },
+    {
+      "url": "https://www.openstreetmap.org/way/666783269",
+      "supports": "Coordinates: the OpenStreetMap object of the hotel (© OpenStreetMap contributors, ODbL).",
+      "accessed": "2026-12-04"
+    }
+  ],
+  "verified_by": "Samin",
+  "verified_on": "2026-12-05",
+  "updated": "2026-12-05",
+  "name_en": "HOTEL ANDREE",
+  "name_jp": "ホテル・アンドレ",
+  "categories": [
+    "anime-pilgrimage",
+    "general"
+  ],
+  "interests": [],
+  "prefecture": "Tokyo",
+  "city": "Setagaya",
+  "lat": 35.6598735,
+  "lng": 139.6674653,
+  "address": "東京都世田谷区北沢2-14-4",
+  "price_band": "mid",
+  "price_note": "The official rate page no longer prints the rates, they sit in a picture, and the archived copy of the same page from October 2026 gives them: 4,500 yen for a three-hour rest and 9,000 yen and up for the night from 22:00 to 10:00, and the price taken is the overnight one.",
+  "amenities": [],
+  "anime_ids": [
+    "bocchi-the-rock"
+  ],
+  "location_ids": [
+    {
+      "id": "shimokitazawa",
+      "minutes_walk": 3
+    },
+    {
+      "id": "shimokitazawa-station",
+      "minutes_walk": 3
+    },
+    {
+      "id": "shimokitazawa-curry-festival",
+      "minutes_walk": 3
+    },
+    {
+      "id": "village-vanguard-shimokitazawa",
+      "minutes_walk": 5
+    },
+    {
+      "id": "shimokitazawa-shelter",
+      "minutes_walk": 5
+    },
+    {
+      "id": "donguri-hiroba-park",
+      "minutes_walk": 7
+    },
+    {
+      "id": "gotokuji",
+      "minutes_walk": 28
+    }
+  ],
+  "page": null,
+  "listed_on_stay": false,
+  "booking": {
+    "booking_url": "http://hotelandree.com/",
+    "agoda_url": null,
+    "trip_url": null,
+    "hotels_url": null
+  },
+  "guest_rating": {
+    "platform": "Google",
+    "score": 7.6,
+    "reviews": 45,
+    "source_url": "http://hotelandree.com/"
+  },
+  "notes": "A love hotel on the north side of the Shimokitazawa shopping street, twenty rooms over six floors, open around the clock, with a bar and a kitchen that serves meals. The house says a woman can stay on her own, and the rooms are the kind a traveller can take for a night without a partner, in a town that is loud with art and music around the corner. The official site says at the moment that it is not taking reservations, and the guest score comes from Google Maps, 3.8 out of 5 from 45 reviews, that is 7.6 out of 10. This hotel has no page on the booking sites, so it has no affiliate link; the traveller has to book it on its own site or by phone.",
+  "base_score": {
+    "D": 43.6,
+    "C": 18.9,
+    "A": 14.5,
+    "F": 0,
+    "R": 4.2,
+    "total": 81.3,
+    "computed_on": "2026-12-05"
+  }
+}

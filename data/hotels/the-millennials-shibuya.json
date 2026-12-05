@@ -17,7 +17,7 @@
   ],
   "verified_by": "Samin",
   "verified_on": "2026-12-03",
-  "updated": "2026-12-03",
+  "updated": "2026-12-05",
   "name_en": "The Millennials Shibuya",
   "name_jp": "",
   "categories": [
@@ -35,7 +35,36 @@
   "price_note": "Approximately ¥5,000–¥10,000 per night — varies by season",
   "amenities": [],
   "anime_ids": [],
-  "location_ids": [],
+  "location_ids": [
+    {
+      "id": "shibuya109-shibuya",
+      "minutes_walk": 5
+    },
+    {
+      "id": "shibuya-scramble-crossing",
+      "minutes_walk": 5
+    },
+    {
+      "id": "shibuya-excel-hotel-tokyu",
+      "minutes_walk": 6
+    },
+    {
+      "id": "shibuya-hikarie",
+      "minutes_walk": 8
+    },
+    {
+      "id": "takeshita-dori",
+      "minutes_walk": 18
+    },
+    {
+      "id": "meiji-jingu",
+      "minutes_walk": 23
+    },
+    {
+      "id": "blue-note-tokyo",
+      "minutes_walk": 24
+    }
+  ],
   "page": "stay/the-millennials-shibuya.html",
   "listed_on_stay": true,
   "booking": {

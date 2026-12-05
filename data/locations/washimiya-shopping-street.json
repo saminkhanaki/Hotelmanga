@@ -5,7 +5,7 @@
   "status": "verified",
   "verified_by": "Samin",
   "verified_on": "2026-12-03",
-  "updated": "2026-12-03",
+  "updated": "2026-12-05",
   "sources": [
     {
       "url": "https://www.city.kuki.lg.jp/miryoku/anime_character/1006013.html",
@@ -49,7 +49,11 @@
   "visit_minutes": 40,
   "free_entry": true,
   "photo_rules": "A working street: photograph the banners without blocking shopfronts or traffic.",
-  "nearest_hotel_ids": [],
+  "nearest_hotel_ids": [
+    "hotel-amanek-asakusa-sakurabashi",
+    "glamping-tokyo-asakusa",
+    "sakura-hostel-asakusa"
+  ],
   "images": [],
   "notes": "Coordinates from the GSI address search (\"埼玉県久喜市鷲宮一丁目\"), area level."
 }

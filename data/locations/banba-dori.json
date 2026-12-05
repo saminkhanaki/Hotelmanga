@@ -5,7 +5,7 @@
   "status": "verified",
   "verified_by": "Samin",
   "verified_on": "2026-12-03",
-  "updated": "2026-12-03",
+  "updated": "2026-12-05",
   "sources": [
     {
       "url": "https://chocotabi-saitama.jp/spot/71994",
@@ -54,7 +54,11 @@
   "visit_minutes": 45,
   "free_entry": true,
   "photo_rules": "Living street with open shops and private homes - photograph the facades, not the residents.",
-  "nearest_hotel_ids": [],
+  "nearest_hotel_ids": [
+    "musashi-koganei-ryokan",
+    "business-hotel-kyodo",
+    "highland-resort-hotel"
+  ],
   "images": [],
   "notes": ""
 }

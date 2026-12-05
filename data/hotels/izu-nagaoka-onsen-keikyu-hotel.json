@@ -1,0 +1,74 @@
+{
+  "id": "izu-nagaoka-onsen-keikyu-hotel",
+  "type": "hotel",
+  "country": "JP",
+  "status": "verified",
+  "sources": [
+    {
+      "url": "https://www.agoda.com/en-gb/izunagaokaonsen-keikyuhotel/hotel/shizuoka-jp.html",
+      "supports": "The official site is behind a bot wall, so the price is the first one on the Agoda booking page for the night of 11 January 2027: about 23,108 yen per night. Agoda: the guest score 8.4 out of 10 from 74 reviews.",
+      "accessed": "2026-12-04"
+    },
+    {
+      "url": "https://www.izu-keikyuhotel.com/",
+      "supports": "Official site of the hotel.",
+      "accessed": "2026-12-04"
+    },
+    {
+      "url": "https://www.openstreetmap.org/node/7330717248",
+      "supports": "Coordinates: the OpenStreetMap object of the hotel (© OpenStreetMap contributors, ODbL).",
+      "accessed": "2026-12-04"
+    }
+  ],
+  "verified_by": "Samin",
+  "verified_on": "2026-12-05",
+  "updated": "2026-12-05",
+  "name_en": "Izu Nagaoka-Onsen Keikyu Hotel",
+  "name_jp": "伊豆長岡温泉京急ホテル",
+  "categories": [
+    "ryokan",
+    "general"
+  ],
+  "interests": [],
+  "prefecture": "Shizuoka",
+  "city": "Numazu",
+  "lat": 35.0332186,
+  "lng": 138.9411012,
+  "address": "静岡県伊豆の国市古奈168",
+  "price_band": "premium",
+  "price_note": "The official site is behind a bot wall, so the price is the first one on the Agoda booking page for the night of 11 January 2027: about 23,108 yen per night.",
+  "amenities": [],
+  "anime_ids": [
+    "love-live-sunshine"
+  ],
+  "location_ids": [
+    {
+      "id": "numazu-station",
+      "minutes_walk": 172
+    }
+  ],
+  "page": null,
+  "listed_on_stay": false,
+  "booking": {
+    "booking_url": "https://www.izu-keikyuhotel.com/",
+    "agoda_url": "https://www.agoda.com/en-gb/izunagaokaonsen-keikyuhotel/hotel/shizuoka-jp.html",
+    "trip_url": null,
+    "hotels_url": null
+  },
+  "guest_rating": {
+    "platform": "Agoda",
+    "score": 8.4,
+    "reviews": 74,
+    "source_url": "https://www.agoda.com/en-gb/izunagaokaonsen-keikyuhotel/hotel/shizuoka-jp.html"
+  },
+  "notes": "A ryokan with a big green garden on the Kōna side of the hot spring town, with tennis courts and a summer pool for families. All the baths run on the source water without dilution and there is a free shuttle from the train station. Travellers who want a garden to walk in and sports for the children pick it over the smaller inns.",
+  "base_score": {
+    "D": 14.4,
+    "C": 3.2,
+    "A": 11.3,
+    "F": 0,
+    "R": 8.3,
+    "total": 37.2,
+    "computed_on": "2026-12-05"
+  }
+}

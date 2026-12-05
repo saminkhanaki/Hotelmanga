@@ -5,7 +5,7 @@
   "status": "verified",
   "verified_by": "Samin",
   "verified_on": "2026-12-03",
-  "updated": "2026-12-03",
+  "updated": "2026-12-05",
   "sources": [
     {
       "url": "https://ja.wikipedia.org/wiki/%E7%AF%89%E5%9C%B0%E5%B8%82%E5%A0%B4",
@@ -37,7 +37,13 @@
   "visit_minutes": 90,
   "free_entry": true,
   "photo_rules": "Ask the traders before photographing their goods and do not block the narrow lanes.",
-  "nearest_hotel_ids": [],
+  "nearest_hotel_ids": [
+    "imperial-hotel-tokyo",
+    "tavinos-hamamatsucho",
+    "tokyo-station-hotel",
+    "henn-na-hotel",
+    "manga-art-hotel-tokyo"
+  ],
   "images": [],
   "notes": "Traditional culture / otaku-area location (no anime link). OSM name: 築地場外市場. Point fixed in 2-m4 round 2: point was a bike rental; now the market."
 }

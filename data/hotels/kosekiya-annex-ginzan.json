@@ -17,7 +17,7 @@
   ],
   "verified_by": "Samin",
   "verified_on": "2026-12-03",
-  "updated": "2026-12-03",
+  "updated": "2026-12-05",
   "name_en": "Kosekiya Annex",
   "name_jp": "古勢起屋別館",
   "categories": [
@@ -40,7 +40,12 @@
     "shuttle"
   ],
   "anime_ids": [],
-  "location_ids": [],
+  "location_ids": [
+    {
+      "id": "notoya-ryokan-ginzan",
+      "minutes_walk": 2
+    }
+  ],
   "page": "stay/kosekiya-annex-ginzan.html",
   "listed_on_stay": true,
   "booking": {

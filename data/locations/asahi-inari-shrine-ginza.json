@@ -5,7 +5,7 @@
   "status": "verified",
   "verified_by": "Samin",
   "verified_on": "2026-12-03",
-  "updated": "2026-12-03",
+  "updated": "2026-12-05",
   "sources": [
     {
       "url": "https://anitabi.jp/works/7",
@@ -44,7 +44,13 @@
   "visit_minutes": 15,
   "free_entry": true,
   "photo_rules": "Take off your shoes if indicated and do not use flash near office windows.",
-  "nearest_hotel_ids": [],
+  "nearest_hotel_ids": [
+    "imperial-hotel-tokyo",
+    "tokyo-station-hotel",
+    "tavinos-hamamatsucho",
+    "manga-art-hotel-tokyo",
+    "henn-na-hotel"
+  ],
   "images": [],
   "notes": ""
 }

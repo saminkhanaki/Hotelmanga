@@ -17,7 +17,7 @@
   ],
   "verified_by": "Samin",
   "verified_on": "2026-12-03",
-  "updated": "2026-12-03",
+  "updated": "2026-12-05",
   "name_en": "9h Nine Hours Woman Shinjuku",
   "name_jp": "",
   "categories": [
@@ -35,7 +35,32 @@
   "price_note": "From approximately ¥3,000–¥5,000 per night",
   "amenities": [],
   "anime_ids": [],
-  "location_ids": [],
+  "location_ids": [
+    {
+      "id": "kinokuniya-shinjuku",
+      "minutes_walk": 8
+    },
+    {
+      "id": "shinjuku-station-south",
+      "minutes_walk": 12
+    },
+    {
+      "id": "suga-shrine-otokozaka",
+      "minutes_walk": 25
+    },
+    {
+      "id": "shinjuku-sumitomo-building",
+      "minutes_walk": 24
+    },
+    {
+      "id": "shinanocho-footbridge",
+      "minutes_walk": 28
+    },
+    {
+      "id": "meiji-jingu",
+      "minutes_walk": 33
+    }
+  ],
   "page": "stay/9h-nine-hours-woman-shinjuku.html",
   "listed_on_stay": true,
   "booking": {

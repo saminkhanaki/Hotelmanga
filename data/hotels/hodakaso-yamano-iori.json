@@ -1,0 +1,115 @@
+{
+  "id": "hodakaso-yamano-iori",
+  "type": "hotel",
+  "country": "JP",
+  "status": "verified",
+  "sources": [
+    {
+      "url": "https://www3.yadosys.com/reserve/ja/plan/list/147/hchjekdgelgjgpelgmgcgldn/all",
+      "supports": "First price on the official booking page of the inn: the Japanese-style room with the shared bathroom and toilet for one person, from 6,050 yen per night (tax included).",
+      "accessed": "2026-12-04"
+    },
+    {
+      "url": "https://www.agoda.com/en-gb/hodakaso-yamano-iori/hotel/takayama-jp.html",
+      "supports": "Agoda: the guest score 8.9 out of 10 from 3107 reviews.",
+      "accessed": "2026-12-04"
+    },
+    {
+      "url": "https://hidatakayama-yamanoiori.jp/",
+      "supports": "Official site of the hotel.",
+      "accessed": "2026-12-04"
+    },
+    {
+      "url": "https://www.openstreetmap.org/node/4988358176",
+      "supports": "Coordinates: the OpenStreetMap object of the hotel (© OpenStreetMap contributors, ODbL).",
+      "accessed": "2026-12-04"
+    }
+  ],
+  "verified_by": "Samin",
+  "verified_on": "2026-12-05",
+  "updated": "2026-12-05",
+  "name_en": "Hodakaso Yamano-Iori",
+  "name_jp": "穂高荘 山の庵",
+  "categories": [
+    "anime-pilgrimage",
+    "ryokan"
+  ],
+  "interests": [],
+  "prefecture": "Gifu",
+  "city": "Takayama",
+  "lat": 36.1433951,
+  "lng": 137.2531737,
+  "address": "岐阜県高山市初田町1丁目58番地",
+  "price_band": "budget",
+  "price_note": "First price on the official booking page of the inn: the Japanese-style room with the shared bathroom and toilet for one person, from 6,050 yen per night (tax included).",
+  "amenities": [],
+  "anime_ids": [
+    "hyouka"
+  ],
+  "location_ids": [
+    {
+      "id": "takayama-station",
+      "minutes_walk": 7
+    },
+    {
+      "id": "takayama-miyagawa-morning-market",
+      "minutes_walk": 11
+    },
+    {
+      "id": "hyouka-bagpipe",
+      "minutes_walk": 11
+    },
+    {
+      "id": "hyouka-kissa-o-katsu",
+      "minutes_walk": 12
+    },
+    {
+      "id": "takayama-sanmachi",
+      "minutes_walk": 13
+    },
+    {
+      "id": "takayama-city-library",
+      "minutes_walk": 17
+    },
+    {
+      "id": "takayama-matsuri-float-museum",
+      "minutes_walk": 16
+    },
+    {
+      "id": "sakuragaoka-hachiman-shrine",
+      "minutes_walk": 15
+    },
+    {
+      "id": "hyouka-hie-shrine",
+      "minutes_walk": 24
+    },
+    {
+      "id": "hyouka-hida-high-school",
+      "minutes_walk": 23
+    }
+  ],
+  "page": null,
+  "listed_on_stay": false,
+  "booking": {
+    "booking_url": "https://hidatakayama-yamanoiori.jp/",
+    "agoda_url": "https://www.agoda.com/en-gb/hodakaso-yamano-iori/hotel/takayama-jp.html",
+    "trip_url": null,
+    "hotels_url": null
+  },
+  "guest_rating": {
+    "platform": "Agoda",
+    "score": 8.9,
+    "reviews": 3107,
+    "source_url": "https://www.agoda.com/en-gb/hodakaso-yamano-iori/hotel/takayama-jp.html"
+  },
+  "notes": "One of the Hodakaso inns in the town centre, five minutes from the station and a couple of minutes from the Sanmachi old town where the Hyouka walk runs. It has a large public bath, a Japanese and Western breakfast buffet and free bicycles for guests, and the inn itself recommends the bed-and-breakfast plan so that the traveller can eat in the town at night.",
+  "base_score": {
+    "D": 32.7,
+    "C": 14.8,
+    "A": 12,
+    "F": 0,
+    "R": 12.4,
+    "total": 71.9,
+    "computed_on": "2026-12-05"
+  }
+}

@@ -22,7 +22,7 @@
   ],
   "verified_by": "Samin",
   "verified_on": "2026-12-03",
-  "updated": "2026-12-03",
+  "updated": "2026-12-05",
   "name_en": "Dogo Onsen Funaya",
   "name_jp": "",
   "categories": [
@@ -45,7 +45,16 @@
     "breakfast"
   ],
   "anime_ids": [],
-  "location_ids": [],
+  "location_ids": [
+    {
+      "id": "dogo-onsen-honkan",
+      "minutes_walk": 4
+    },
+    {
+      "id": "dogo-onsen",
+      "minutes_walk": 3
+    }
+  ],
   "page": "stay/dogo-onsen-funaya.html",
   "listed_on_stay": true,
   "booking": {

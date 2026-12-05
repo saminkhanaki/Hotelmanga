@@ -1,0 +1,72 @@
+{
+  "id": "business-hotel-kyodo",
+  "type": "hotel",
+  "country": "JP",
+  "status": "verified",
+  "sources": [
+    {
+      "url": "https://hotelkyodo.com/",
+      "supports": "First price on the official site: a single room in the main building is 10,890 yen a night, tax and service included, room only, and the twin in the annexe is 17,600 yen.",
+      "accessed": "2026-12-04"
+    },
+    {
+      "url": "https://www.openstreetmap.org/node/6315289297",
+      "supports": "Coordinates: the OpenStreetMap object of the hotel (© OpenStreetMap contributors, ODbL).",
+      "accessed": "2026-12-04"
+    }
+  ],
+  "verified_by": "Samin",
+  "verified_on": "2026-12-05",
+  "updated": "2026-12-05",
+  "name_en": "Business Hotel Kyodo",
+  "name_jp": "ビジネスホテル経堂",
+  "categories": [
+    "general"
+  ],
+  "interests": [],
+  "prefecture": "Tokyo",
+  "city": "Setagaya",
+  "lat": 35.6484805,
+  "lng": 139.6360531,
+  "address": "東京都世田谷区経堂1-26-12",
+  "price_band": "mid",
+  "price_note": "First price on the official site: a single room in the main building is 10,890 yen a night, tax and service included, room only, and the twin in the annexe is 17,600 yen.",
+  "amenities": [],
+  "anime_ids": [
+    "bocchi-the-rock"
+  ],
+  "location_ids": [
+    {
+      "id": "gotokuji",
+      "minutes_walk": 18
+    },
+    {
+      "id": "shimokitazawa-station",
+      "minutes_walk": 51
+    }
+  ],
+  "page": null,
+  "listed_on_stay": false,
+  "booking": {
+    "booking_url": "https://travel.rakuten.co.jp/HOTEL/20608/20608.html",
+    "agoda_url": null,
+    "trip_url": null,
+    "hotels_url": null
+  },
+  "guest_rating": {
+    "platform": "Google",
+    "score": 7.2,
+    "reviews": 76,
+    "source_url": "https://hotelkyodo.com/"
+  },
+  "notes": "A business hotel of thirty-four rooms in the middle of the Kyodo shopping street, three minutes on foot from the station, with fifteen singles in the main building and fifteen singles plus three twins in the annexe next door. It is a plain room-only stay with Simmons beds and a unit bath and no food in the house, which suits someone coming for an exam or for work, and the guest score comes from Google Maps, 3.6 out of 5 from 76 reviews, that is 7.2 out of 10.",
+  "base_score": {
+    "D": 28.5,
+    "C": 8.3,
+    "A": 11.8,
+    "F": 0,
+    "R": 3.5,
+    "total": 52.1,
+    "computed_on": "2026-12-05"
+  }
+}

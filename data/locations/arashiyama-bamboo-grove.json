@@ -5,7 +5,7 @@
   "status": "verified",
   "verified_by": "Samin",
   "verified_on": "2026-12-03",
-  "updated": "2026-12-03",
+  "updated": "2026-12-05",
   "sources": [
     {
       "url": "https://ja.wikipedia.org/wiki/%E5%B5%90%E5%B1%B1",
@@ -50,7 +50,11 @@
   "visit_minutes": 45,
   "free_entry": true,
   "photo_rules": "Free to walk. Keep to the path and do not block the narrow walkway for other visitors.",
-  "nearest_hotel_ids": [],
+  "nearest_hotel_ids": [
+    "hotel-tavinos-kyoto",
+    "nara-hotel",
+    "quintessa-osaka-shinsaibashi"
+  ],
   "images": [],
   "notes": "Traditional culture / otaku-area location (no anime link). OSM name: 嵐山竹林. Merged with duplicate record \"asagiri-bamboo-grove\" (same place) in 2-m4."
 }

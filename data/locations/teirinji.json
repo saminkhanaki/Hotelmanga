@@ -5,7 +5,7 @@
   "status": "verified",
   "verified_by": "Samin",
   "verified_on": "2026-12-03",
-  "updated": "2026-12-03",
+  "updated": "2026-12-05",
   "sources": [
     {
       "url": "https://www.pref.saitama.lg.jp/b0112/kanko-tiiki-info/bus1.html",
@@ -44,7 +44,11 @@
   "visit_minutes": 45,
   "free_entry": true,
   "photo_rules": "The grounds are free to walk; keep quiet in the worship area and do not photograph the main hall interior without permission.",
-  "nearest_hotel_ids": [],
+  "nearest_hotel_ids": [
+    "musashi-koganei-ryokan",
+    "business-hotel-kyodo",
+    "highland-resort-hotel"
+  ],
   "images": [],
   "notes": ""
 }

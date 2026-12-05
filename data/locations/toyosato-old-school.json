@@ -5,7 +5,7 @@
   "status": "verified",
   "verified_by": "Samin",
   "verified_on": "2026-12-03",
-  "updated": "2026-12-03",
+  "updated": "2026-12-05",
   "sources": [
     {
       "url": "https://ja.biwako-visitors.jp/spot/detail/228",
@@ -44,7 +44,11 @@
   "visit_minutes": 90,
   "free_entry": true,
   "photo_rules": "Cosplay is tolerated; stay in the visitor areas and do not disturb the library or childcare centre.",
-  "nearest_hotel_ids": [],
+  "nearest_hotel_ids": [
+    "hotel-tavinos-kyoto",
+    "anshin-oyado-nagoya",
+    "nara-hotel"
+  ],
   "images": [],
   "notes": ""
 }

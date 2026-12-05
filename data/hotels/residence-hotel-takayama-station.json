@@ -1,0 +1,110 @@
+{
+  "id": "residence-hotel-takayama-station",
+  "type": "hotel",
+  "country": "JP",
+  "status": "verified",
+  "sources": [
+    {
+      "url": "https://www.agoda.com/en-gb/residence-hotel-takayama-station/hotel/all/takayama-jp.html",
+      "supports": "First price shown for a room on the Agoda booking page for the night of 11 January 2027: about 19,046 yen per night; the official site lists the room types but sends the booking to another site. Agoda: the guest score 9.3 out of 10 from 5117 reviews.",
+      "accessed": "2026-12-04"
+    },
+    {
+      "url": "https://rh-takayama.com/",
+      "supports": "Official site of the hotel.",
+      "accessed": "2026-12-04"
+    },
+    {
+      "url": "https://www.openstreetmap.org/way/370381757",
+      "supports": "Coordinates: the OpenStreetMap object of the hotel (© OpenStreetMap contributors, ODbL).",
+      "accessed": "2026-12-04"
+    }
+  ],
+  "verified_by": "Samin",
+  "verified_on": "2026-12-05",
+  "updated": "2026-12-05",
+  "name_en": "Residence Hotel Takayama Station",
+  "name_jp": "レジデンスホテル 高山駅前",
+  "categories": [
+    "anime-pilgrimage",
+    "general"
+  ],
+  "interests": [],
+  "prefecture": "Gifu",
+  "city": "Takayama",
+  "lat": 36.1423117,
+  "lng": 137.2515629,
+  "address": "岐阜県高山市花里町6丁目105番地",
+  "price_band": "premium",
+  "price_note": "First price shown for a room on the Agoda booking page for the night of 11 January 2027: about 19,046 yen per night; the official site lists the room types but sends the booking to another site.",
+  "amenities": [],
+  "anime_ids": [
+    "hyouka"
+  ],
+  "location_ids": [
+    {
+      "id": "takayama-station",
+      "minutes_walk": 2
+    },
+    {
+      "id": "takayama-miyagawa-morning-market",
+      "minutes_walk": 11
+    },
+    {
+      "id": "hyouka-bagpipe",
+      "minutes_walk": 11
+    },
+    {
+      "id": "hyouka-kissa-o-katsu",
+      "minutes_walk": 11
+    },
+    {
+      "id": "takayama-sanmachi",
+      "minutes_walk": 12
+    },
+    {
+      "id": "takayama-city-library",
+      "minutes_walk": 17
+    },
+    {
+      "id": "takayama-matsuri-float-museum",
+      "minutes_walk": 18
+    },
+    {
+      "id": "sakuragaoka-hachiman-shrine",
+      "minutes_walk": 18
+    },
+    {
+      "id": "hyouka-hie-shrine",
+      "minutes_walk": 22
+    },
+    {
+      "id": "hyouka-hida-high-school",
+      "minutes_walk": 26
+    }
+  ],
+  "page": null,
+  "listed_on_stay": false,
+  "booking": {
+    "booking_url": "https://rh-takayama.com/",
+    "agoda_url": "https://www.agoda.com/en-gb/residence-hotel-takayama-station/hotel/all/takayama-jp.html",
+    "trip_url": null,
+    "hotels_url": null
+  },
+  "guest_rating": {
+    "platform": "Agoda",
+    "score": 9.3,
+    "reviews": 5117,
+    "source_url": "https://www.agoda.com/en-gb/residence-hotel-takayama-station/hotel/all/takayama-jp.html"
+  },
+  "notes": "A condominium-style business hotel two minutes from the east exit of JR Takayama Station, with a kitchen and a washing machine in every room and a car park for 17 cars. Guests get the hot spring and the gym of the group hotels in town, and the old town, the market and the Jinya are all a fifteen-minute walk.",
+  "base_score": {
+    "D": 32,
+    "C": 14.6,
+    "A": 16,
+    "F": 0,
+    "R": 14.1,
+    "total": 76.7,
+    "computed_on": "2026-12-05"
+  }
+}

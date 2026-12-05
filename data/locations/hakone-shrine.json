@@ -5,7 +5,7 @@
   "status": "verified",
   "verified_by": "Samin",
   "verified_on": "2026-12-03",
-  "updated": "2026-12-03",
+  "updated": "2026-12-05",
   "sources": [
     {
       "url": "https://www.openstreetmap.org/way/553740875",
@@ -38,7 +38,11 @@
   "visit_minutes": 45,
   "free_entry": true,
   "photo_rules": "Free to enter. The torii in the water is photographed from the pier - do not enter the water or block the pier.",
-  "nearest_hotel_ids": [],
+  "nearest_hotel_ids": [
+    "sanyoso",
+    "kobo-no-yu-headquarter",
+    "ikona-so"
+  ],
   "images": [],
   "notes": "Traditional culture / otaku-area location (no anime link). OSM name: 箱根神社."
 }

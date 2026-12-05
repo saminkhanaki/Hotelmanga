@@ -17,7 +17,7 @@
   ],
   "verified_by": "Samin",
   "verified_on": "2026-12-03",
-  "updated": "2026-12-03",
+  "updated": "2026-12-05",
   "name_en": "Imperial Hotel Tokyo",
   "name_jp": "",
   "categories": [
@@ -37,7 +37,32 @@
     "pool"
   ],
   "anime_ids": [],
-  "location_ids": [],
+  "location_ids": [
+    {
+      "id": "asahi-inari-shrine-ginza",
+      "minutes_walk": 11
+    },
+    {
+      "id": "national-police-agency",
+      "minutes_walk": 17
+    },
+    {
+      "id": "tsukiji-outer-market",
+      "minutes_walk": 19
+    },
+    {
+      "id": "shiba-park",
+      "minutes_walk": 26
+    },
+    {
+      "id": "shiba-waterworks-park",
+      "minutes_walk": 34
+    },
+    {
+      "id": "chidorigafuchi-police-box",
+      "minutes_walk": 35
+    }
+  ],
   "page": "stay/imperial-hotel-tokyo.html",
   "listed_on_stay": true,
   "booking": {

@@ -5,7 +5,7 @@
   "status": "verified",
   "verified_by": "Samin",
   "verified_on": "2026-12-03",
-  "updated": "2026-12-03",
+  "updated": "2026-12-05",
   "sources": [
     {
       "url": "https://vvstore.jp/feature/detail/22050",
@@ -44,7 +44,13 @@
   "visit_minutes": 30,
   "free_entry": true,
   "photo_rules": "Ask staff before shooting the shop floor and do not block the aisles.",
-  "nearest_hotel_ids": [],
+  "nearest_hotel_ids": [
+    "hotel-andree",
+    "mustard-hotel-shimokitazawa",
+    "kario-sasazuka",
+    "sakura-hotel-hatagaya",
+    "shibuya-hotel-en"
+  ],
   "images": [],
   "notes": "Point fixed in 2-m4 round 3: OSM name check: the point was a street; now the shop itself."
 }

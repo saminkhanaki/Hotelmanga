@@ -5,7 +5,7 @@
   "status": "verified",
   "verified_by": "Samin",
   "verified_on": "2026-12-03",
-  "updated": "2026-12-03",
+  "updated": "2026-12-05",
   "sources": [
     {
       "url": "https://ghibli-park.jp/about/mononoke.html",
@@ -44,7 +44,9 @@
   "visit_minutes": 120,
   "free_entry": false,
   "photo_rules": "Personal photos are fine in the open-air areas; some indoor areas restrict photography.",
-  "nearest_hotel_ids": [],
+  "nearest_hotel_ids": [
+    "anshin-oyado-nagoya"
+  ],
   "images": [],
   "notes": "Point fixed in 2-m4 round 2: point was a rough guess about 9 km away; now the Mononoke Village area in Ghibli Park."
 }

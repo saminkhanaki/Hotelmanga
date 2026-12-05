@@ -5,7 +5,7 @@
   "status": "verified",
   "verified_by": "Samin",
   "verified_on": "2026-12-03",
-  "updated": "2026-12-03",
+  "updated": "2026-12-05",
   "sources": [
     {
       "url": "https://chikugo.net/mizokuchikamadojinja-2",
@@ -44,7 +44,11 @@
   "visit_minutes": 45,
   "free_entry": true,
   "photo_rules": "Free to enter the precincts. Photograph the gate and the approach from outside the worship area; the main hall is generally closed to photography.",
-  "nearest_hotel_ids": [],
+  "nearest_hotel_ids": [
+    "daimaru-besso",
+    "hotel-cultia-dazaifu",
+    "quintessa-fukuoka-tenjin"
+  ],
   "images": [],
   "notes": "Point fixed in 2-m4 round 2: Samin: point 500 m off. The shrine is mapped in OSM (unnamed Shinto shrine node, 19 m from Samin's point)."
 }

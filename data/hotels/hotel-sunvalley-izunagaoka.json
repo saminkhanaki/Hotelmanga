@@ -1,0 +1,73 @@
+{
+  "id": "hotel-sunvalley-izunagaoka",
+  "type": "hotel",
+  "country": "JP",
+  "status": "verified",
+  "sources": [
+    {
+      "url": "https://www.agoda.com/en-gb/hotel-sunvalley-izu-nagaoka-honkan/hotel/izu-jp.html",
+      "supports": "The official site of the group is under maintenance, so the price is the first one the Agoda booking page shows for the night of 11 January 2027: about 30,600 yen per night. Agoda: the guest score 8.3 out of 10 from 351 reviews.",
+      "accessed": "2026-12-04"
+    },
+    {
+      "url": "https://www.izu3800.jp/",
+      "supports": "Official site of the hotel.",
+      "accessed": "2026-12-04"
+    },
+    {
+      "url": "https://www.openstreetmap.org/node/6249013685",
+      "supports": "Coordinates: the OpenStreetMap object of the hotel (© OpenStreetMap contributors, ODbL).",
+      "accessed": "2026-12-04"
+    }
+  ],
+  "verified_by": "Samin",
+  "verified_on": "2026-12-05",
+  "updated": "2026-12-05",
+  "name_en": "Hotel Sunvalley Izunagaoka",
+  "name_jp": "ホテルサンバレー伊豆長岡",
+  "categories": [
+    "general"
+  ],
+  "interests": [],
+  "prefecture": "Shizuoka",
+  "city": "Numazu",
+  "lat": 35.0352579,
+  "lng": 138.9292927,
+  "address": "静岡県伊豆の国市長岡659",
+  "price_band": "luxury",
+  "price_note": "The official site of the group is under maintenance, so the price is the first one the Agoda booking page shows for the night of 11 January 2027: about 30,600 yen per night.",
+  "amenities": [],
+  "anime_ids": [
+    "love-live-sunshine"
+  ],
+  "location_ids": [
+    {
+      "id": "numazu-station",
+      "minutes_walk": 158
+    }
+  ],
+  "page": null,
+  "listed_on_stay": false,
+  "booking": {
+    "booking_url": "https://www.izu3800.jp/",
+    "agoda_url": "https://www.agoda.com/en-gb/hotel-sunvalley-izu-nagaoka-honkan/hotel/izu-jp.html",
+    "trip_url": null,
+    "hotels_url": null
+  },
+  "guest_rating": {
+    "platform": "Agoda",
+    "score": 8.3,
+    "reviews": 351,
+    "source_url": "https://www.agoda.com/en-gb/hotel-sunvalley-izu-nagaoka-honkan/hotel/izu-jp.html"
+  },
+  "notes": "The main building of the Sun Valley group on the Nagaoka hot spring town, a hotel rather than a traditional inn with a big public bath and a wide choice of rooms. It sits a little higher than the town so the evenings are quiet and the view is open. Travellers who want the springs and a comfortable modern room at the top of the budget pick it.",
+  "base_score": {
+    "D": 18.6,
+    "C": 4.3,
+    "A": 20,
+    "F": 0,
+    "R": 9.9,
+    "total": 52.7,
+    "computed_on": "2026-12-05"
+  }
+}

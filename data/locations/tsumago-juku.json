@@ -5,7 +5,7 @@
   "status": "verified",
   "verified_by": "Samin",
   "verified_on": "2026-12-03",
-  "updated": "2026-12-03",
+  "updated": "2026-12-05",
   "sources": [
     {
       "url": "https://www.openstreetmap.org/node/2481029864",
@@ -37,7 +37,11 @@
   "visit_minutes": 90,
   "free_entry": true,
   "photo_rules": "A living village of shops and houses; keep the street clear for delivery vans.",
-  "nearest_hotel_ids": [],
+  "nearest_hotel_ids": [
+    "magokoro-guesthouse-iida",
+    "hotel-amanogawa-shirabiso",
+    "futarishizuka-hakuun"
+  ],
   "images": [],
   "notes": "Traditional culture / otaku-area location (no anime link). OSM name: 妻籠宿."
 }

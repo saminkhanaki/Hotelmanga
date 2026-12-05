@@ -1,0 +1,82 @@
+{
+  "id": "tabino-hotel-hida-takayama",
+  "type": "hotel",
+  "country": "JP",
+  "status": "verified",
+  "sources": [
+    {
+      "url": "https://www.agoda.com/en-gb/tabino-hotel-hida-takayama/hotel/takayama-jp.html",
+      "supports": "First price shown for a room on the Agoda booking page for the night of 11 January 2027: about 5,650 yen per night. The official site and the official Takayama tourism guide show no price of their own. Agoda: the guest score 8.6 out of 10 from 2588 reviews.",
+      "accessed": "2026-12-04"
+    },
+    {
+      "url": "https://www.hidatakayama.or.jp/stay/detail_5388.html",
+      "supports": "Official Takayama tourism guide: the address 岐阜県高山市松之木町13-1 and the phone number 0577-36-1220.",
+      "accessed": "2026-12-04"
+    },
+    {
+      "url": "https://hida-takayama.tabino-hotel.jp/",
+      "supports": "Official site of the hotel.",
+      "accessed": "2026-12-04"
+    },
+    {
+      "url": "https://www.openstreetmap.org/way/1353184585",
+      "supports": "Coordinates: the OpenStreetMap object of the hotel (© OpenStreetMap contributors, ODbL).",
+      "accessed": "2026-12-04"
+    }
+  ],
+  "verified_by": "Samin",
+  "verified_on": "2026-12-05",
+  "updated": "2026-12-05",
+  "name_en": "Tabino Hotel Hida Takayama",
+  "name_jp": "たびのホテル飛騨高山",
+  "categories": [
+    "general"
+  ],
+  "interests": [],
+  "prefecture": "Gifu",
+  "city": "Takayama",
+  "lat": 36.1509788,
+  "lng": 137.2826711,
+  "address": "岐阜県高山市松之木町13番1号",
+  "price_band": "budget",
+  "price_note": "First price shown for a room on the Agoda booking page for the night of 11 January 2027: about 5,650 yen per night. The official site and the official Takayama tourism guide show no price of their own.",
+  "amenities": [],
+  "anime_ids": [
+    "hyouka"
+  ],
+  "location_ids": [
+    {
+      "id": "takayama-city-library",
+      "minutes_walk": 32
+    },
+    {
+      "id": "takayama-station",
+      "minutes_walk": 49
+    }
+  ],
+  "page": null,
+  "listed_on_stay": false,
+  "booking": {
+    "booking_url": "https://hida-takayama.tabino-hotel.jp/",
+    "agoda_url": "https://www.agoda.com/en-gb/tabino-hotel-hida-takayama/hotel/takayama-jp.html",
+    "trip_url": null,
+    "hotels_url": null
+  },
+  "guest_rating": {
+    "platform": "Agoda",
+    "score": 8.6,
+    "reviews": 2588,
+    "source_url": "https://www.agoda.com/en-gb/tabino-hotel-hida-takayama/hotel/takayama-jp.html"
+  },
+  "notes": "A hot-spring hotel by the river east of the station, with a free shuttle from JR Takayama Station, a car park for 65 cars and a lounge that doubles as a sightseeing base for guests. It stands 2.27 km from the centre of the cluster, so it is a resort night rather than a bed inside the Hyouka walk.",
+  "base_score": {
+    "D": 25.1,
+    "C": 11.2,
+    "A": 12.7,
+    "F": 0,
+    "R": 11.1,
+    "total": 60,
+    "computed_on": "2026-12-05"
+  }
+}

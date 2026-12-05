@@ -5,7 +5,7 @@
   "status": "verified",
   "verified_by": "Samin",
   "verified_on": "2026-12-03",
-  "updated": "2026-12-03",
+  "updated": "2026-12-05",
   "sources": [
     {
       "url": "https://www.edtokyo-museum.jp/en/",
@@ -49,7 +49,9 @@
   "visit_minutes": 120,
   "free_entry": false,
   "photo_rules": "Paid entry. Photography is allowed in the open-air grounds; some interiors ask for no photos.",
-  "nearest_hotel_ids": [],
+  "nearest_hotel_ids": [
+    "musashi-koganei-ryokan"
+  ],
   "images": [],
   "notes": ""
 }

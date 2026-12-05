@@ -17,7 +17,7 @@
   ],
   "verified_by": "Samin",
   "verified_on": "2026-12-03",
-  "updated": "2026-12-03",
+  "updated": "2026-12-05",
   "name_en": "Chaharu Ryokan",
   "name_jp": "茶玻琉",
   "categories": [
@@ -39,7 +39,16 @@
     "restaurant"
   ],
   "anime_ids": [],
-  "location_ids": [],
+  "location_ids": [
+    {
+      "id": "dogo-onsen-honkan",
+      "minutes_walk": 2
+    },
+    {
+      "id": "dogo-onsen",
+      "minutes_walk": 4
+    }
+  ],
   "page": "stay/chaharu-dogo-onsen.html",
   "listed_on_stay": true,
   "booking": {

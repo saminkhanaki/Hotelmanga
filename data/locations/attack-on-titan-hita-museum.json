@@ -5,7 +5,7 @@
   "status": "verified",
   "verified_by": "Samin",
   "verified_on": "2026-12-03",
-  "updated": "2026-12-03",
+  "updated": "2026-12-05",
   "sources": [
     {
       "url": "https://shingeki-hita.com/spot/017.html",
@@ -49,7 +49,11 @@
   "visit_minutes": 60,
   "free_entry": false,
   "photo_rules": "Check the rules on each panel; original art is usually fine without flash. The annex is a separate ticket.",
-  "nearest_hotel_ids": [],
+  "nearest_hotel_ids": [
+    "daimaru-besso",
+    "hotel-cultia-dazaifu",
+    "quintessa-fukuoka-tenjin"
+  ],
   "images": [],
   "notes": ""
 }

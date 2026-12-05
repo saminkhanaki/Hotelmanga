@@ -5,7 +5,7 @@
   "status": "verified",
   "verified_by": "Samin",
   "verified_on": "2026-12-03",
-  "updated": "2026-12-03",
+  "updated": "2026-12-05",
   "sources": [
     {
       "url": "https://ja.wikipedia.org/wiki/%E6%9F%B3%E5%B7%9D%E5%B8%82",
@@ -38,7 +38,11 @@
   "visit_minutes": 120,
   "free_entry": true,
   "photo_rules": "The canal and streets are free; the boat tour and the gardens are ticketed.",
-  "nearest_hotel_ids": [],
+  "nearest_hotel_ids": [
+    "daimaru-besso",
+    "hotel-cultia-dazaifu",
+    "quintessa-fukuoka-tenjin"
+  ],
   "images": [],
   "notes": "Traditional culture / otaku-area location (no anime link). OSM name: 柳川."
 }

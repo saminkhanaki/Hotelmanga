@@ -5,7 +5,7 @@
   "status": "verified",
   "verified_by": "Samin",
   "verified_on": "2026-12-03",
-  "updated": "2026-12-03",
+  "updated": "2026-12-05",
   "sources": [
     {
       "url": "https://www.anitabi.jp/works/2",
@@ -45,7 +45,9 @@
   "visit_minutes": 90,
   "free_entry": true,
   "photo_rules": "Public shrine - do not climb the torii and keep the small shrines tidy.",
-  "nearest_hotel_ids": [],
+  "nearest_hotel_ids": [
+    "hotel-tavinos-kyoto"
+  ],
   "images": [],
   "notes": "moved from the non-anime list in 2-m3b because the shrine appears in the Demon Slayer series"
 }

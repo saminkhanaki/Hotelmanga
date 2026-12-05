@@ -5,7 +5,7 @@
   "status": "verified",
   "verified_by": "Samin",
   "verified_on": "2026-12-03",
-  "updated": "2026-12-03",
+  "updated": "2026-12-05",
   "sources": [
     {
       "url": "https://www.city.kurashiki.okayama.jp/culture/tourism/1001881/index.html",
@@ -49,7 +49,9 @@
   "visit_minutes": 20,
   "free_entry": true,
   "photo_rules": "Public station area - do not block the ticket gates and ask staff before photographing inside the station building.",
-  "nearest_hotel_ids": [],
+  "nearest_hotel_ids": [
+    "webase-takamatsu"
+  ],
   "images": [],
   "notes": "scene reference: film - Suzume (Anime Pilgrimage spot list)"
 }

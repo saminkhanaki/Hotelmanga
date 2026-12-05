@@ -5,7 +5,7 @@
   "status": "verified",
   "verified_by": "Samin",
   "verified_on": "2026-12-03",
-  "updated": "2026-12-03",
+  "updated": "2026-12-05",
   "sources": [
     {
       "url": "https://ajin-movie.com/deathnote-seitijyunrei",
@@ -44,7 +44,13 @@
   "visit_minutes": 25,
   "free_entry": true,
   "photo_rules": "Keep to the edges of the street and be careful with selfie sticks in a packed walkway.",
-  "nearest_hotel_ids": [],
+  "nearest_hotel_ids": [
+    "the-millennials-shibuya",
+    "shibuya-hotel-en",
+    "9h-nine-hours-woman-shinjuku",
+    "petit-bali-forest-shinjuku-sanchome",
+    "imano-tokyo-hostel"
+  ],
   "images": [],
   "notes": "Point fixed in 2-m4 round 2: point was the station exit; now the street."
 }

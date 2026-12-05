@@ -5,7 +5,7 @@
   "status": "verified",
   "verified_by": "Samin",
   "verified_on": "2026-12-03",
-  "updated": "2026-12-03",
+  "updated": "2026-12-05",
   "sources": [
     {
       "url": "https://www.hidatakayama.or.jp/spot/detail_1127.html",
@@ -54,7 +54,13 @@
   "visit_minutes": 45,
   "free_entry": true,
   "photo_rules": "Private houses and small museums - do not photograph inside without paying or asking.",
-  "nearest_hotel_ids": [],
+  "nearest_hotel_ids": [
+    "hotel-alpha-one-takayama",
+    "rickshaw-inn",
+    "machiyado-ichiryu",
+    "rikka-baba",
+    "minshuku-kuwataniya"
+  ],
   "images": [],
   "notes": "scene reference: OP - the market street (Anime Pilgrimage spot list, Anime Spot 88 no. 95)"
 }

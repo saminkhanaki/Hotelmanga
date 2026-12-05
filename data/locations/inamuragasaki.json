@@ -5,7 +5,7 @@
   "status": "verified",
   "verified_by": "Samin",
   "verified_on": "2026-12-03",
-  "updated": "2026-12-03",
+  "updated": "2026-12-05",
   "sources": [
     {
       "url": "https://www.anitabi.jp/works/6",
@@ -49,7 +49,13 @@
   "visit_minutes": 40,
   "free_entry": true,
   "photo_rules": "Cliff path - keep away from the edge in wind and do not climb the fence.",
-  "nearest_hotel_ids": [],
+  "nearest_hotel_ids": [
+    "kamakura-park-hotel",
+    "ajisai-so",
+    "kamakura-rakuan",
+    "iza-kamakura-guest-house-and-bar",
+    "bb-house"
+  ],
   "images": [],
   "notes": "scene reference: the sunset conversation scenes (AniTabi anime pilgrimage map) Point fixed in 2-m4 round 2: point had no OSM object; now the cape (稲村ガ崎)."
 }

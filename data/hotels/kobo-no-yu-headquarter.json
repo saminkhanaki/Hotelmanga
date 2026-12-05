@@ -1,0 +1,74 @@
+{
+  "id": "kobo-no-yu-headquarter",
+  "type": "hotel",
+  "country": "JP",
+  "status": "verified",
+  "sources": [
+    {
+      "url": "https://www.agoda.com/en-gb/izunagaoka-onsen-kona-honten/hotel/izu-jp.html",
+      "supports": "The official site only lists the day bath fees, so the price is the first one on the Agoda booking page for the night of 11 January 2027: about 13,959 yen per night. Agoda: the guest score 8.2 out of 10 from 228 reviews.",
+      "accessed": "2026-12-04"
+    },
+    {
+      "url": "https://koubounoyu.jp/honten/index.html",
+      "supports": "Official site of the hotel.",
+      "accessed": "2026-12-04"
+    },
+    {
+      "url": "https://www.openstreetmap.org/node/9315689263",
+      "supports": "Coordinates: the OpenStreetMap object of the hotel (© OpenStreetMap contributors, ODbL).",
+      "accessed": "2026-12-04"
+    }
+  ],
+  "verified_by": "Samin",
+  "verified_on": "2026-12-05",
+  "updated": "2026-12-05",
+  "name_en": "Kobo-no-Yu Headquarter",
+  "name_jp": "弘法の湯 本店",
+  "categories": [
+    "ryokan",
+    "general"
+  ],
+  "interests": [],
+  "prefecture": "Shizuoka",
+  "city": "Numazu",
+  "lat": 35.0380205,
+  "lng": 138.9358031,
+  "address": "静岡県伊豆の国市古奈1179",
+  "price_band": "mid",
+  "price_note": "The official site only lists the day bath fees, so the price is the first one on the Agoda booking page for the night of 11 January 2027: about 13,959 yen per night.",
+  "amenities": [],
+  "anime_ids": [
+    "love-live-sunshine"
+  ],
+  "location_ids": [
+    {
+      "id": "numazu-station",
+      "minutes_walk": 161
+    }
+  ],
+  "page": null,
+  "listed_on_stay": false,
+  "booking": {
+    "booking_url": "https://koubounoyu.jp/honten/index.html",
+    "agoda_url": "https://www.agoda.com/en-gb/izunagaoka-onsen-kona-honten/hotel/izu-jp.html",
+    "trip_url": null,
+    "hotels_url": null
+  },
+  "guest_rating": {
+    "platform": "Agoda",
+    "score": 8.2,
+    "reviews": 228,
+    "source_url": "https://www.agoda.com/en-gb/izunagaoka-onsen-kona-honten/hotel/izu-jp.html"
+  },
+  "notes": "A hot spring lodge with a rock bath and a running water bath on the Kōna side of the Izu Nagaoka hot spring town. The building is plain and the prices are kind, which is why families and long stays come here. Travellers who just want to soak after a day at the port sleep here without paying for a full ryokan.",
+  "base_score": {
+    "D": 15.7,
+    "C": 3.6,
+    "A": 11.3,
+    "F": 0,
+    "R": 9.2,
+    "total": 39.8,
+    "computed_on": "2026-12-05"
+  }
+}

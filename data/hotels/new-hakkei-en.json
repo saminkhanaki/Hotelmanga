@@ -1,0 +1,79 @@
+{
+  "id": "new-hakkei-en",
+  "type": "hotel",
+  "country": "JP",
+  "status": "verified",
+  "sources": [
+    {
+      "url": "https://go-manyo.reservation.jp/ja/hotels/hakkeien/plans/10130514",
+      "supports": "First price on the official booking page of the hotel: 22,000 yen for one room for one night with breakfast and dinner included (tax included).",
+      "accessed": "2026-12-04"
+    },
+    {
+      "url": "https://www.agoda.com/en-gb/new-hakkeien-hotel/hotel/izu-jp.html",
+      "supports": "Agoda: the guest score 7.9 out of 10 from 609 reviews.",
+      "accessed": "2026-12-04"
+    },
+    {
+      "url": "https://www.hakkeien.jp/",
+      "supports": "Official site of the hotel.",
+      "accessed": "2026-12-04"
+    },
+    {
+      "url": "https://www.openstreetmap.org/node/5344336970",
+      "supports": "Coordinates: the OpenStreetMap object of the hotel (© OpenStreetMap contributors, ODbL).",
+      "accessed": "2026-12-04"
+    }
+  ],
+  "verified_by": "Samin",
+  "verified_on": "2026-12-05",
+  "updated": "2026-12-05",
+  "name_en": "New Hakkei En",
+  "name_jp": "ニュー八景園",
+  "categories": [
+    "ryokan",
+    "general"
+  ],
+  "interests": [],
+  "prefecture": "Shizuoka",
+  "city": "Numazu",
+  "lat": 35.0270152,
+  "lng": 138.9317054,
+  "address": "静岡県伊豆の国市長岡211",
+  "price_band": "premium",
+  "price_note": "First price on the official booking page of the hotel: 22,000 yen for one room for one night with breakfast and dinner included (tax included).",
+  "amenities": [],
+  "anime_ids": [
+    "love-live-sunshine"
+  ],
+  "location_ids": [
+    {
+      "id": "numazu-station",
+      "minutes_walk": 172
+    }
+  ],
+  "page": null,
+  "listed_on_stay": false,
+  "booking": {
+    "booking_url": "https://www.hakkeien.jp/",
+    "agoda_url": "https://www.agoda.com/en-gb/new-hakkeien-hotel/hotel/izu-jp.html",
+    "trip_url": null,
+    "hotels_url": null
+  },
+  "guest_rating": {
+    "platform": "Agoda",
+    "score": 7.9,
+    "reviews": 609,
+    "source_url": "https://www.agoda.com/en-gb/new-hakkeien-hotel/hotel/izu-jp.html"
+  },
+  "notes": "The oldest big name of the Izu Nagaoka hot spring town, standing on the high ground above the town with a long open air bath in the sky and Fuji in front of it. The rooms look down over the valley and the dinner is a full course in the banquet style of the town. Travellers who want the classic view from the bath and a long evening meal pick it over the cheaper inns of the harbour.",
+  "base_score": {
+    "D": 18.6,
+    "C": 4.2,
+    "A": 8,
+    "F": 0,
+    "R": 8.1,
+    "total": 38.9,
+    "computed_on": "2026-12-05"
+  }
+}

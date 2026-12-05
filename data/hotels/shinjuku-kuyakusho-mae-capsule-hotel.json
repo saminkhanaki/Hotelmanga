@@ -1,0 +1,95 @@
+{
+  "id": "shinjuku-kuyakusho-mae-capsule-hotel",
+  "type": "hotel",
+  "country": "JP",
+  "status": "verified",
+  "sources": [
+    {
+      "url": "https://d-reserve.jp/calendar?hotelCode=0000002790",
+      "supports": "First price on the official booking system of the hotel: the men's capsule on the discount rate is 4,964 yen for a night and the same capsule on the normal rate is 5,505 yen, both for the night of 6 December 2026; the calendar of the site could not be moved to 11 January 2027, so the rate of that night was not read.",
+      "accessed": "2026-12-04"
+    },
+    {
+      "url": "https://www.agoda.com/en-gb/shinjuku-kuyakusho-mae-capsule-hotel/hotel/tokyo-jp.html",
+      "supports": "Agoda: the guest score 7.5 out of 10 from 20499 reviews.",
+      "accessed": "2026-12-04"
+    },
+    {
+      "url": "http://capsuleinn.com/shinjuku",
+      "supports": "Official site of the hotel.",
+      "accessed": "2026-12-04"
+    },
+    {
+      "url": "https://www.openstreetmap.org/node/4897470921",
+      "supports": "Coordinates: the OpenStreetMap object of the hotel (© OpenStreetMap contributors, ODbL).",
+      "accessed": "2026-12-04"
+    }
+  ],
+  "verified_by": "Samin",
+  "verified_on": "2026-12-05",
+  "updated": "2026-12-05",
+  "name_en": "Shinjuku Kuyakusho-mae Capsule Hotel",
+  "name_jp": "新宿区役所前カプセルホテル",
+  "categories": [
+    "anime-pilgrimage",
+    "capsule-cyberpunk",
+    "general"
+  ],
+  "interests": [],
+  "prefecture": "Tokyo",
+  "city": "Shibuya",
+  "lat": 35.6937171,
+  "lng": 139.7039662,
+  "address": "東京都新宿区歌舞伎町1-2-5 東洋ビル3階",
+  "price_band": "budget",
+  "price_note": "First price on the official booking system of the hotel: the men's capsule on the discount rate is 4,964 yen for a night and the same capsule on the normal rate is 5,505 yen, both for the night of 6 December 2026; the calendar of the site could not be moved to 11 January 2027, so the rate of that night was not read.",
+  "amenities": [],
+  "anime_ids": [
+    "death-note",
+    "your-name",
+    "jujutsu-kaisen",
+    "weathering-with-you"
+  ],
+  "location_ids": [
+    {
+      "id": "kinokuniya-shinjuku",
+      "minutes_walk": 3
+    },
+    {
+      "id": "shinjuku-station-south",
+      "minutes_walk": 10
+    },
+    {
+      "id": "shinjuku-sumitomo-building",
+      "minutes_walk": 17
+    },
+    {
+      "id": "suga-shrine-otokozaka",
+      "minutes_walk": 31
+    }
+  ],
+  "page": null,
+  "listed_on_stay": false,
+  "booking": {
+    "booking_url": "http://capsuleinn.com/shinjuku",
+    "agoda_url": "https://www.agoda.com/en-gb/shinjuku-kuyakusho-mae-capsule-hotel/hotel/tokyo-jp.html",
+    "trip_url": null,
+    "hotels_url": null
+  },
+  "guest_rating": {
+    "platform": "Agoda",
+    "score": 7.5,
+    "reviews": 20499,
+    "source_url": "https://www.agoda.com/en-gb/shinjuku-kuyakusho-mae-capsule-hotel/hotel/tokyo-jp.html"
+  },
+  "notes": "A capsule hotel on the third floor of a building in Kabukicho, a few minutes on foot from the Shinjuku city hall and the little park in front of it, the same park that the police box of the manga film belongs to. Each guest gets a cubicle of about two square metres with a bed, a curtain, a reading light and a socket, and the floor holds a large bath for men and a quiet lounge, so the house works for a traveller who only wants a bed for a few hours and a shower. The guest score of 7.5 out of 10 on Agoda comes from more than twenty thousand reviews, which is a solid mark for a capsule house in the middle of Shinjuku.",
+  "base_score": {
+    "D": 31.9,
+    "C": 24.7,
+    "A": 15.8,
+    "F": 0,
+    "R": 5.4,
+    "total": 77.9,
+    "computed_on": "2026-12-05"
+  }
+}

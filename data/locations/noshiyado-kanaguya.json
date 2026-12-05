@@ -5,7 +5,7 @@
   "status": "verified",
   "verified_by": "Samin",
   "verified_on": "2026-12-03",
-  "updated": "2026-12-03",
+  "updated": "2026-12-05",
   "sources": [
     {
       "url": "https://ja.wikipedia.org/wiki/%E6%B8%8B%E6%B8%A9%E6%B3%89",
@@ -49,7 +49,9 @@
   "visit_minutes": 90,
   "free_entry": false,
   "photo_rules": "A working inn - ask the staff before photographing the corridors and the rooms.",
-  "nearest_hotel_ids": [],
+  "nearest_hotel_ids": [
+    "rekishi-no-yado-kanaguya"
+  ],
   "images": [],
   "notes": "our own article puts this inn in Shibu Onsen, our hotel record in Yamanouchi, Nagano - 2-m4 must settle which town it is"
 }

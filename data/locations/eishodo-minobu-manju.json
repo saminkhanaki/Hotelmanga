@@ -5,7 +5,7 @@
   "status": "verified",
   "verified_by": "Samin",
   "verified_on": "2026-12-03",
-  "updated": "2026-12-03",
+  "updated": "2026-12-05",
   "sources": [
     {
       "url": "https://www.yamanashi-kankou.jp/special/sp_yurucamp_map/",
@@ -49,7 +49,11 @@
   "visit_minutes": 20,
   "free_entry": true,
   "photo_rules": "Small shop: take turns at the counter and do not photograph other customers closely.",
-  "nearest_hotel_ids": [],
+  "nearest_hotel_ids": [
+    "highland-resort-hotel",
+    "hotel-amanogawa-shirabiso",
+    "magokoro-guesthouse-iida"
+  ],
   "images": [],
   "notes": "Coordinates from the GSI address search (\"山梨県南巨摩郡身延町\"), area level. Point fixed in 2-m4 round 2: Samin: point was the Minobu town centre (12 km off). Address corrected to 角打3024 near Minobu Station; GSI finds it at house-number level (270 m from Samin's point)."
 }
