@@ -5,7 +5,7 @@
   "status": "verified",
   "verified_by": "Samin",
   "verified_on": "2026-12-03",
-  "updated": "2026-12-03",
+  "updated": "2026-12-05",
   "sources": [
     {
       "url": "https://ja.wikipedia.org/wiki/%E7%A5%9E%E6%A5%BD%E5%9D%82",
@@ -37,7 +37,13 @@
   "visit_minutes": 60,
   "free_entry": true,
   "photo_rules": "Private houses and geisha houses are off limits; do not photograph residents or doorways of houses.",
-  "nearest_hotel_ids": [],
+  "nearest_hotel_ids": [
+    "hotel-mystays-iidabashi",
+    "9h-nine-hours-suidobashi",
+    "sequence-suidobashi",
+    "keio-presso-inn-tokyo-kudanshita",
+    "book-hotel-jimbocho"
+  ],
   "images": [],
   "notes": "Traditional culture / otaku-area location (no anime link). OSM name: 神楽坂."
 }

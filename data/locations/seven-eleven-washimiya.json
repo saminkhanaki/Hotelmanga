@@ -5,7 +5,7 @@
   "status": "verified",
   "verified_by": "Samin",
   "verified_on": "2026-12-03",
-  "updated": "2026-12-03",
+  "updated": "2026-12-05",
   "sources": [
     {
       "url": "https://libert.co.jp/pilgrimage-guild/rakisuta-anime-pilgrimage",
@@ -49,7 +49,11 @@
   "visit_minutes": 10,
   "free_entry": true,
   "photo_rules": "Ordinary shop: stay on the sales floor and do not block other customers.",
-  "nearest_hotel_ids": [],
+  "nearest_hotel_ids": [
+    "hotel-amanek-asakusa-sakurabashi",
+    "glamping-tokyo-asakusa",
+    "sakura-hostel-asakusa"
+  ],
   "images": [],
   "notes": "Coordinates from the GSI address search (\"埼玉県久喜市鷲宮五丁目\"), area level."
 }

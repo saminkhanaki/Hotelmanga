@@ -1,0 +1,98 @@
+{
+  "id": "iza-kamakura-guest-house-and-bar",
+  "type": "hotel",
+  "country": "JP",
+  "status": "verified",
+  "sources": [
+    {
+      "url": "http://web.archive.org/web/20260312194000/http://izaiza.jp/kamakura/index.html",
+      "supports": "First price on the official site of the guesthouse: a bed in the dormitory from 3,500 yen per night, the price in the title of the page. The live site does not open from this machine, so the price was read on the archived copy of the same page from March 2026.",
+      "accessed": "2026-12-04"
+    },
+    {
+      "url": "http://izaiza.jp/kamakura/index.html",
+      "supports": "The official site of the hotel. It does not open from this machine, so the fact was read on the archived copy of the same page.",
+      "accessed": "2026-12-04"
+    },
+    {
+      "url": "https://www.agoda.com/en-gb/iza-kamakura-guest-house-and-bar/hotel/kamakura-jp.html",
+      "supports": "Agoda: the guest score 8.1 out of 10 from 686 reviews.",
+      "accessed": "2026-12-04"
+    },
+    {
+      "url": "https://www.openstreetmap.org/node/4113988708",
+      "supports": "Coordinates: the OpenStreetMap object of the hotel (© OpenStreetMap contributors, ODbL).",
+      "accessed": "2026-12-04"
+    }
+  ],
+  "verified_by": "Samin",
+  "verified_on": "2026-12-05",
+  "updated": "2026-12-05",
+  "name_en": "Iza Kamakura Guest House and Bar",
+  "name_jp": "IZA鎌倉ゲストハウス＆バー",
+  "categories": [
+    "general"
+  ],
+  "interests": [],
+  "prefecture": "Kanagawa",
+  "city": "Kamakura",
+  "lat": 35.3101042,
+  "lng": 139.534748,
+  "address": "神奈川県鎌倉市坂ノ下11-7",
+  "price_band": "budget",
+  "price_note": "First price on the official site of the guesthouse: a bed in the dormitory from 3,500 yen per night, the price in the title of the page. The live site does not open from this machine, so the price was read on the archived copy of the same page from March 2026.",
+  "amenities": [],
+  "anime_ids": [
+    "slam-dunk"
+  ],
+  "location_ids": [
+    {
+      "id": "hase-dera",
+      "minutes_walk": 10
+    },
+    {
+      "id": "slam-dunk-kamakura-seaside-park",
+      "minutes_walk": 6
+    },
+    {
+      "id": "kamakura-great-buddha",
+      "minutes_walk": 13
+    },
+    {
+      "id": "inamuragasaki",
+      "minutes_walk": 18
+    },
+    {
+      "id": "kamakura-station",
+      "minutes_walk": 27
+    },
+    {
+      "id": "shichirigahama-beach",
+      "minutes_walk": 30
+    }
+  ],
+  "page": null,
+  "listed_on_stay": false,
+  "booking": {
+    "booking_url": "https://www.agoda.com/en-gb/iza-kamakura-guest-house-and-bar/hotel/kamakura-jp.html",
+    "agoda_url": "https://www.agoda.com/en-gb/iza-kamakura-guest-house-and-bar/hotel/kamakura-jp.html",
+    "trip_url": null,
+    "hotels_url": null
+  },
+  "guest_rating": {
+    "platform": "Agoda",
+    "score": 8.1,
+    "reviews": 686,
+    "source_url": "https://www.agoda.com/en-gb/iza-kamakura-guest-house-and-bar/hotel/kamakura-jp.html"
+  },
+  "notes": "A guesthouse and bar in a house with imported brick walls and European fittings, two minutes on foot from Hase station and sixty metres from the Yuigahama beach, so surfers and swimmers end up here. The lounge has a big fireplace and the bar serves drinks and light food in the evening, and the staff hold a takoyaki party in it every Saturday. There is a dormitory as well as private twin, double and four-bed rooms, and it is the cheapest bed of this kind in the Hase district.",
+  "base_score": {
+    "D": 33.9,
+    "C": 11.3,
+    "A": 16.7,
+    "F": 0,
+    "R": 9,
+    "total": 70.9,
+    "computed_on": "2026-12-05"
+  }
+}

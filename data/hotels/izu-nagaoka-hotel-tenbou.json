@@ -1,0 +1,79 @@
+{
+  "id": "izu-nagaoka-hotel-tenbou",
+  "type": "hotel",
+  "country": "JP",
+  "status": "verified",
+  "sources": [
+    {
+      "url": "https://reserve.489ban.net/client/izu-tenbo/0/plan/room/32467",
+      "supports": "The booking engine of the hotel shows 18,150 yen per person for the standard one-night-two-meal plan when two people share a room, so about 36,300 yen for the room (bath tax extra).",
+      "accessed": "2026-12-04"
+    },
+    {
+      "url": "https://www.agoda.com/en-gb/izu-nagaoka-hotel-tenbo_5/hotel/all/izu-jp.html",
+      "supports": "Agoda: the guest score 8.7 out of 10 from 168 reviews.",
+      "accessed": "2026-12-04"
+    },
+    {
+      "url": "https://www.izu-tenbo.com/",
+      "supports": "Official site of the hotel.",
+      "accessed": "2026-12-04"
+    },
+    {
+      "url": "https://www.openstreetmap.org/node/5345014216",
+      "supports": "Coordinates: the OpenStreetMap object of the hotel (© OpenStreetMap contributors, ODbL).",
+      "accessed": "2026-12-04"
+    }
+  ],
+  "verified_by": "Samin",
+  "verified_on": "2026-12-05",
+  "updated": "2026-12-05",
+  "name_en": "Izu-nagaoka Hotel Tenbou",
+  "name_jp": "伊豆長岡ホテル天坊",
+  "categories": [
+    "ryokan",
+    "general"
+  ],
+  "interests": [],
+  "prefecture": "Shizuoka",
+  "city": "Numazu",
+  "lat": 35.0324248,
+  "lng": 138.9275993,
+  "address": "静岡県伊豆の国市長岡431-1",
+  "price_band": "luxury",
+  "price_note": "The booking engine of the hotel shows 18,150 yen per person for the standard one-night-two-meal plan when two people share a room, so about 36,300 yen for the room (bath tax extra).",
+  "amenities": [],
+  "anime_ids": [
+    "love-live-sunshine"
+  ],
+  "location_ids": [
+    {
+      "id": "numazu-station",
+      "minutes_walk": 160
+    }
+  ],
+  "page": null,
+  "listed_on_stay": false,
+  "booking": {
+    "booking_url": "https://www.izu-tenbo.com/",
+    "agoda_url": "https://www.agoda.com/en-gb/izu-nagaoka-hotel-tenbo_5/hotel/all/izu-jp.html",
+    "trip_url": null,
+    "hotels_url": null
+  },
+  "guest_rating": {
+    "platform": "Agoda",
+    "score": 8.7,
+    "reviews": 168,
+    "source_url": "https://www.agoda.com/en-gb/izu-nagaoka-hotel-tenbo_5/hotel/all/izu-jp.html"
+  },
+  "notes": "A well known ryokan of the Izu Nagaoka hot spring town, a few minutes from the harbour road to Awashima Marine Park, with rooms that look at Fuji and seven small springs of their own in the neighbourhood. Guests get an open kitchen restaurant and a big bath that stays open until the morning. It is the natural base for a traveller who wants the Love Live Sunshine stops around Numazu port without giving up a proper dinner.",
+  "base_score": {
+    "D": 19.7,
+    "C": 4.5,
+    "A": 8,
+    "F": 0,
+    "R": 10.8,
+    "total": 43,
+    "computed_on": "2026-12-05"
+  }
+}

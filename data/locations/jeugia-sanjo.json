@@ -5,7 +5,7 @@
   "status": "verified",
   "verified_by": "Samin",
   "verified_on": "2026-12-03",
-  "updated": "2026-12-03",
+  "updated": "2026-12-05",
   "sources": [
     {
       "url": "https://kyotreat.jp/post-4665",
@@ -44,7 +44,9 @@
   "visit_minutes": 30,
   "free_entry": true,
   "photo_rules": "Ask staff before photographing inside and do not point the camera at other customers.",
-  "nearest_hotel_ids": [],
+  "nearest_hotel_ids": [
+    "hotel-tavinos-kyoto"
+  ],
   "images": [],
   "notes": "Point fixed in 2-m4 round 3: Samin: the shop is right but the point was 700 m off (the old OSM shop entry is gone). The shop is in the MOVIX Kyoto building on Shinkyogoku (22 m from Samin's point); the old address was dropped because it may be out of date."
 }

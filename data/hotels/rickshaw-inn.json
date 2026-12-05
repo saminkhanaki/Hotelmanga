@@ -1,0 +1,115 @@
+{
+  "id": "rickshaw-inn",
+  "type": "hotel",
+  "country": "JP",
+  "status": "verified",
+  "sources": [
+    {
+      "url": "https://www.trip.com/hotels/takayama-hotel-detail-706490/rickshaw-inn/",
+      "supports": "The official site lists the five tatami rooms and the accommodation tax table but keeps the rate inside its booking route, so no first room price could be read there; the Trip.com page for the inn publishes an average price of about 25,086 yen per night, and that figure is what the band is taken from.",
+      "accessed": "2026-12-04"
+    },
+    {
+      "url": "https://www.agoda.com/en-gb/rickshaw-inn_5/hotel/takayama-jp.html",
+      "supports": "Agoda: the guest score 9.1 out of 10 from 41 reviews.",
+      "accessed": "2026-12-04"
+    },
+    {
+      "url": "https://www.rickshawinn.com",
+      "supports": "Official site of the hotel.",
+      "accessed": "2026-12-04"
+    },
+    {
+      "url": "https://www.openstreetmap.org/node/4130088791",
+      "supports": "Coordinates: the OpenStreetMap object of the hotel (© OpenStreetMap contributors, ODbL).",
+      "accessed": "2026-12-04"
+    }
+  ],
+  "verified_by": "Samin",
+  "verified_on": "2026-12-05",
+  "updated": "2026-12-05",
+  "name_en": "Rickshaw Inn",
+  "name_jp": "力車イン",
+  "categories": [
+    "anime-pilgrimage",
+    "general"
+  ],
+  "interests": [],
+  "prefecture": "Gifu",
+  "city": "Takayama",
+  "lat": 36.1433146,
+  "lng": 137.2555066,
+  "address": "岐阜県高山市末広町54",
+  "price_band": "premium",
+  "price_note": "The official site lists the five tatami rooms and the accommodation tax table but keeps the rate inside its booking route, so no first room price could be read there; the Trip.com page for the inn publishes an average price of about 25,086 yen per night, and that figure is what the band is taken from.",
+  "amenities": [],
+  "anime_ids": [
+    "hyouka"
+  ],
+  "location_ids": [
+    {
+      "id": "takayama-miyagawa-morning-market",
+      "minutes_walk": 5
+    },
+    {
+      "id": "hyouka-bagpipe",
+      "minutes_walk": 7
+    },
+    {
+      "id": "hyouka-kissa-o-katsu",
+      "minutes_walk": 7
+    },
+    {
+      "id": "takayama-station",
+      "minutes_walk": 8
+    },
+    {
+      "id": "takayama-sanmachi",
+      "minutes_walk": 8
+    },
+    {
+      "id": "takayama-city-library",
+      "minutes_walk": 10
+    },
+    {
+      "id": "takayama-matsuri-float-museum",
+      "minutes_walk": 11
+    },
+    {
+      "id": "sakuragaoka-hachiman-shrine",
+      "minutes_walk": 12
+    },
+    {
+      "id": "hyouka-hie-shrine",
+      "minutes_walk": 20
+    },
+    {
+      "id": "hyouka-hida-high-school",
+      "minutes_walk": 25
+    }
+  ],
+  "page": null,
+  "listed_on_stay": false,
+  "booking": {
+    "booking_url": "https://www.agoda.com/en-gb/rickshaw-inn_5/hotel/takayama-jp.html",
+    "agoda_url": "https://www.agoda.com/en-gb/rickshaw-inn_5/hotel/takayama-jp.html",
+    "trip_url": null,
+    "hotels_url": null
+  },
+  "guest_rating": {
+    "platform": "Agoda",
+    "score": 9.1,
+    "reviews": 41,
+    "source_url": "https://www.agoda.com/en-gb/rickshaw-inn_5/hotel/takayama-jp.html"
+  },
+  "notes": "A small guesthouse in a restored townhouse six minutes on foot from the station, with rooms named Bamboo, Sakura, Sarubobo, Asaichi and Jinya. The inn keeps the feel of a machiya with shoji screens and tatami and a kitchen guests share, and it is one of the closest beds to the old town and the morning market. Agoda scores it 9.1 from 41 reviews, Booking.com shows 8.9 from 764 reviews and Google Maps 4.4 out of 5 from 190 reviews, so every platform rates it well.",
+  "base_score": {
+    "D": 33.6,
+    "C": 15,
+    "A": 20,
+    "F": 0,
+    "R": 9.5,
+    "total": 78.1,
+    "computed_on": "2026-12-05"
+  }
+}

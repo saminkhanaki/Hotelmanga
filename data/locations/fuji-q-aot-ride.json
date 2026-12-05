@@ -5,7 +5,7 @@
   "status": "verified",
   "verified_by": "Samin",
   "verified_on": "2026-12-03",
-  "updated": "2026-12-03",
+  "updated": "2026-12-05",
   "sources": [
     {
       "url": "https://shingeki.tv/news/archives/8516",
@@ -44,7 +44,9 @@
   "visit_minutes": 60,
   "free_entry": false,
   "photo_rules": "No photography during the ride; use the free lockers before boarding. Height limit 110 cm.",
-  "nearest_hotel_ids": [],
+  "nearest_hotel_ids": [
+    "highland-resort-hotel"
+  ],
   "images": [],
   "notes": ""
 }

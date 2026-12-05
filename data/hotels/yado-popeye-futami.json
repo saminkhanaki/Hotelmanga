@@ -17,7 +17,7 @@
   ],
   "verified_by": "Samin",
   "verified_on": "2026-12-03",
-  "updated": "2026-12-03",
+  "updated": "2026-12-05",
   "name_en": "Yado Popeye",
   "name_jp": "海に恋する泊まれる喫茶店 ポパイ",
   "categories": [
@@ -36,7 +36,12 @@
     "parking"
   ],
   "anime_ids": [],
-  "location_ids": [],
+  "location_ids": [
+    {
+      "id": "shimonada-station",
+      "minutes_walk": 83
+    }
+  ],
   "page": "stay/yado-popeye-futami.html",
   "listed_on_stay": true,
   "booking": {

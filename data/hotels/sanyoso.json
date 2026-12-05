@@ -1,0 +1,74 @@
+{
+  "id": "sanyoso",
+  "type": "hotel",
+  "country": "JP",
+  "status": "verified",
+  "sources": [
+    {
+      "url": "https://www.agoda.com/en-gb/sanyoso/hotel/izu-jp.html",
+      "supports": "The rooms and restaurant pages of the official site are behind a bot wall, so the price is the first one on the Agoda booking page for the night of 11 January 2027: about 79,090 yen per night. Agoda: the guest score 9 out of 10 from 131 reviews.",
+      "accessed": "2026-12-04"
+    },
+    {
+      "url": "https://www.princehotels.co.jp/sanyo-so/",
+      "supports": "Official site of the hotel.",
+      "accessed": "2026-12-04"
+    },
+    {
+      "url": "https://www.openstreetmap.org/node/6265442670",
+      "supports": "Coordinates: the OpenStreetMap object of the hotel (© OpenStreetMap contributors, ODbL).",
+      "accessed": "2026-12-04"
+    }
+  ],
+  "verified_by": "Samin",
+  "verified_on": "2026-12-05",
+  "updated": "2026-12-05",
+  "name_en": "Sanyoso",
+  "name_jp": "三養荘",
+  "categories": [
+    "ryokan",
+    "general"
+  ],
+  "interests": [],
+  "prefecture": "Shizuoka",
+  "city": "Numazu",
+  "lat": 35.0389935,
+  "lng": 138.9342423,
+  "address": "静岡県伊豆の国市ままの上270",
+  "price_band": "luxury",
+  "price_note": "The rooms and restaurant pages of the official site are behind a bot wall, so the price is the first one on the Agoda booking page for the night of 11 January 2027: about 79,090 yen per night.",
+  "amenities": [],
+  "anime_ids": [
+    "love-live-sunshine"
+  ],
+  "location_ids": [
+    {
+      "id": "numazu-station",
+      "minutes_walk": 158
+    }
+  ],
+  "page": null,
+  "listed_on_stay": false,
+  "booking": {
+    "booking_url": "https://www.princehotels.co.jp/sanyo-so/",
+    "agoda_url": "https://www.agoda.com/en-gb/sanyoso/hotel/izu-jp.html",
+    "trip_url": null,
+    "hotels_url": null
+  },
+  "guest_rating": {
+    "platform": "Agoda",
+    "score": 9,
+    "reviews": 131,
+    "source_url": "https://www.agoda.com/en-gb/sanyoso/hotel/izu-jp.html"
+  },
+  "notes": "A Seibu Prince hotel rebuilt in 2019 on a hill above the Nagaoka hot spring town, with a long garden of water and stone around it. It is the quiet, expensive choice of the area, with big public baths and a set dinner of local fish. Travellers who want the best address money can buy near Numazu port book it for the calm and the service.",
+  "base_score": {
+    "D": 16,
+    "C": 3.7,
+    "A": 11.3,
+    "F": 0,
+    "R": 11.5,
+    "total": 42.6,
+    "computed_on": "2026-12-05"
+  }
+}

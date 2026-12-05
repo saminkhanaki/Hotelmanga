@@ -5,7 +5,7 @@
   "status": "verified",
   "verified_by": "Samin",
   "verified_on": "2026-12-03",
-  "updated": "2026-12-03",
+  "updated": "2026-12-05",
   "sources": [
     {
       "url": "https://numazukanko.jp/course/50030",
@@ -49,7 +49,13 @@
   "visit_minutes": 20,
   "free_entry": true,
   "photo_rules": "This is a school - do not photograph students and keep the gate area clear.",
-  "nearest_hotel_ids": [],
+  "nearest_hotel_ids": [
+    "yasuda-ryokan",
+    "tosawaya-hotel",
+    "izu-nagaoka-hotel-tenbou",
+    "hotel-sun-valley-annex",
+    "hotel-sunvalley-izunagaoka"
+  ],
   "images": [],
   "notes": "scene reference: the school of the series (AniTabi anime pilgrimage map)"
 }

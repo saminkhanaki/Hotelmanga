@@ -1,0 +1,96 @@
+{
+  "id": "apa-hotel-ochanomizu-ekikita",
+  "type": "hotel",
+  "country": "JP",
+  "status": "verified",
+  "sources": [
+    {
+      "url": "https://www.apahotel.com/hotel/syutoken/tokyo/ochanomizu-kita/pricelist/",
+      "supports": "First price on the official site: the price list gives the single room from 18,000 yen a night, the double from 29,000 yen and the deluxe twin from 44,000 yen, with the service charge and the tax included.",
+      "accessed": "2026-12-04"
+    },
+    {
+      "url": "https://www.agoda.com/en-gb/apa-hotel-ochanomizu-eki-kita/hotel/tokyo-jp.html",
+      "supports": "Agoda: the guest score 8.1 out of 10 from 6237 reviews.",
+      "accessed": "2026-12-04"
+    },
+    {
+      "url": "https://www.apahotel.com/hotel/syutoken/tokyo/ochanomizu-kita/",
+      "supports": "Official site of the hotel.",
+      "accessed": "2026-12-04"
+    },
+    {
+      "url": "https://www.openstreetmap.org/way/190730269",
+      "supports": "Coordinates: the OpenStreetMap object of the hotel (© OpenStreetMap contributors, ODbL).",
+      "accessed": "2026-12-04"
+    }
+  ],
+  "verified_by": "Samin",
+  "verified_on": "2026-12-05",
+  "updated": "2026-12-05",
+  "name_en": "APA Hotel Ochanomizu-Ekikita",
+  "name_jp": "アパホテル〈御茶ノ水駅北〉",
+  "categories": [
+    "anime-pilgrimage",
+    "general"
+  ],
+  "interests": [],
+  "prefecture": "Tokyo",
+  "city": "Bunkyo",
+  "lat": 35.7031227,
+  "lng": 139.7672108,
+  "address": "東京都文京区湯島3-1-6",
+  "price_band": "premium",
+  "price_note": "First price on the official site: the price list gives the single room from 18,000 yen a night, the double from 29,000 yen and the deluxe twin from 44,000 yen, with the service charge and the tax included.",
+  "amenities": [],
+  "anime_ids": [
+    "suzume",
+    "death-note"
+  ],
+  "location_ids": [
+    {
+      "id": "ochanomizu-station",
+      "minutes_walk": 10
+    },
+    {
+      "id": "akihabara-electric-town",
+      "minutes_walk": 9
+    },
+    {
+      "id": "university-of-tokyo-hongo",
+      "minutes_walk": 16
+    },
+    {
+      "id": "jimbocho-booktown",
+      "minutes_walk": 19
+    },
+    {
+      "id": "gallery-aamo-tokyo-dome-city",
+      "minutes_walk": 20
+    }
+  ],
+  "page": null,
+  "listed_on_stay": false,
+  "booking": {
+    "booking_url": "https://www.apahotel.com/hotel/syutoken/tokyo/ochanomizu-kita/",
+    "agoda_url": "https://www.agoda.com/en-gb/apa-hotel-ochanomizu-eki-kita/hotel/tokyo-jp.html",
+    "trip_url": null,
+    "hotels_url": null
+  },
+  "guest_rating": {
+    "platform": "Agoda",
+    "score": 8.1,
+    "reviews": 6237,
+    "source_url": "https://www.agoda.com/en-gb/apa-hotel-ochanomizu-eki-kita/hotel/tokyo-jp.html"
+  },
+  "notes": "A business hotel of a hundred and eighty-seven rooms, five minutes on foot from the Hijiribashi exit of JR Ochanomizu, on the side of the station that faces the university town of Hongo and the dome. There is a public bath and a restaurant on the ground floor, and the rooms are plain and well insulated, which is what a traveller who wants to be on the Chuo line looks for. The score of 8.1 on Agoda rests on more than six thousand reviews.",
+  "base_score": {
+    "D": 40.6,
+    "C": 23.5,
+    "A": 16.9,
+    "F": 0,
+    "R": 7.6,
+    "total": 88.6,
+    "computed_on": "2026-12-05"
+  }
+}

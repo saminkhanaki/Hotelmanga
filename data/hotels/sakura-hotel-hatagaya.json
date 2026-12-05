@@ -1,0 +1,93 @@
+{
+  "id": "sakura-hotel-hatagaya",
+  "type": "hotel",
+  "country": "JP",
+  "status": "verified",
+  "sources": [
+    {
+      "url": "https://ja.sakura-hotel.co.jp/hatagaya/",
+      "supports": "First price on the official site: the single room, with its own bath and a card-key lock, is 7,000 yen a night, and the double room is 8,000 yen.",
+      "accessed": "2026-12-04"
+    },
+    {
+      "url": "https://www.agoda.com/en-gb/sakura-hotel-hatagaya/hotel/tokyo-jp.html",
+      "supports": "Agoda: the guest score 8 out of 10 from 4924 reviews.",
+      "accessed": "2026-12-04"
+    },
+    {
+      "url": "https://www.openstreetmap.org/node/1083605331",
+      "supports": "Coordinates: the OpenStreetMap object of the hotel (© OpenStreetMap contributors, ODbL).",
+      "accessed": "2026-12-04"
+    }
+  ],
+  "verified_by": "Samin",
+  "verified_on": "2026-12-05",
+  "updated": "2026-12-05",
+  "name_en": "Sakura Hotel Hatagaya",
+  "name_jp": "サクラホテル幡ヶ谷",
+  "categories": [
+    "general"
+  ],
+  "interests": [],
+  "prefecture": "Tokyo",
+  "city": "Setagaya",
+  "lat": 35.6761505,
+  "lng": 139.6766765,
+  "address": "東京都渋谷区幡ヶ谷1-32-3",
+  "price_band": "budget",
+  "price_note": "First price on the official site: the single room, with its own bath and a card-key lock, is 7,000 yen a night, and the double room is 8,000 yen.",
+  "amenities": [],
+  "anime_ids": [
+    "bocchi-the-rock"
+  ],
+  "location_ids": [
+    {
+      "id": "donguri-hiroba-park",
+      "minutes_walk": 24
+    },
+    {
+      "id": "shimokitazawa-shelter",
+      "minutes_walk": 28
+    },
+    {
+      "id": "village-vanguard-shimokitazawa",
+      "minutes_walk": 29
+    },
+    {
+      "id": "shimokitazawa-curry-festival",
+      "minutes_walk": 30
+    },
+    {
+      "id": "shimokitazawa-station",
+      "minutes_walk": 30
+    },
+    {
+      "id": "shimokitazawa",
+      "minutes_walk": 31
+    }
+  ],
+  "page": null,
+  "listed_on_stay": false,
+  "booking": {
+    "booking_url": "https://ja.sakura-hotel.co.jp/hatagaya/",
+    "agoda_url": "https://www.agoda.com/en-gb/sakura-hotel-hatagaya/hotel/tokyo-jp.html",
+    "trip_url": null,
+    "hotels_url": null
+  },
+  "guest_rating": {
+    "platform": "Agoda",
+    "score": 8,
+    "reviews": 4924,
+    "source_url": "https://www.agoda.com/en-gb/sakura-hotel-hatagaya/hotel/tokyo-jp.html"
+  },
+  "notes": "A budget hotel of forty rooms two minutes on foot from the Hatagaya station on the Keio New Line, two stops from Shinjuku, with singles, doubles, twins and a Japanese tatami annexe for families, and a coin laundry on the ground floor. The ground floor also holds the Sakura Cafe and the reception, both open around the clock, so a guest can sit in the cafe late or leave a bag between trains. It is a handy base for Shinjuku, Harajuku and Yoyogi Park, which are a short train ride away.",
+  "base_score": {
+    "D": 33.6,
+    "C": 21.3,
+    "A": 14.6,
+    "F": 0,
+    "R": 7.3,
+    "total": 76.8,
+    "computed_on": "2026-12-05"
+  }
+}

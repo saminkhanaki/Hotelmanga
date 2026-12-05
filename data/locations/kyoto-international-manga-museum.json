@@ -5,7 +5,7 @@
   "status": "verified",
   "verified_by": "Samin",
   "verified_on": "2026-12-03",
-  "updated": "2026-12-03",
+  "updated": "2026-12-05",
   "sources": [
     {
       "url": "https://www.kyotomm.jp/",
@@ -43,7 +43,9 @@
   "visit_minutes": 120,
   "free_entry": false,
   "photo_rules": "Paid entry. Check the rules at the museum; photos are limited in some areas.",
-  "nearest_hotel_ids": [],
+  "nearest_hotel_ids": [
+    "hotel-tavinos-kyoto"
+  ],
   "images": [],
   "notes": "Manga/otaku culture location (no single anime). Replaces the record \"kyoto-animation-museum\" in 2-m4 round 2: Samin could not find that museum, and suggested this one instead."
 }

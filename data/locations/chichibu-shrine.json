@@ -5,7 +5,7 @@
   "status": "verified",
   "verified_by": "Samin",
   "verified_on": "2026-12-03",
-  "updated": "2026-12-03",
+  "updated": "2026-12-05",
   "sources": [
     {
       "url": "https://navi.city.chichibu.lg.jp/anime/2023/04/2586",
@@ -44,7 +44,11 @@
   "visit_minutes": 60,
   "free_entry": true,
   "photo_rules": "Free to enter the grounds; behave as a visitor at a place of worship and do not block the approach during the festival.",
-  "nearest_hotel_ids": [],
+  "nearest_hotel_ids": [
+    "musashi-koganei-ryokan",
+    "business-hotel-kyodo",
+    "highland-resort-hotel"
+  ],
   "images": [],
   "notes": ""
 }

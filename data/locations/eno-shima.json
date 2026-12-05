@@ -5,7 +5,7 @@
   "status": "verified",
   "verified_by": "Samin",
   "verified_on": "2026-12-03",
-  "updated": "2026-12-03",
+  "updated": "2026-12-05",
   "sources": [
     {
       "url": "https://www.anitabi.jp/works/6",
@@ -51,7 +51,10 @@
   "visit_minutes": 180,
   "free_entry": true,
   "photo_rules": "Free to walk onto the island. The sea cave is ticketed; do not climb the rocks.",
-  "nearest_hotel_ids": [],
+  "nearest_hotel_ids": [
+    "kamakura-park-hotel",
+    "ajisai-so"
+  ],
   "images": [],
   "notes": "moved from the non-anime list in 2-m3b because Enoshima is a Slam Dunk location as well"
 }

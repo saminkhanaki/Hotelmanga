@@ -1,0 +1,79 @@
+{
+  "id": "ikona-so",
+  "type": "hotel",
+  "country": "JP",
+  "status": "verified",
+  "sources": [
+    {
+      "url": "https://d-reserve.jp/GSEA001F01300/GSEA001A01?hotelCode=0000001323&lnum001=2&lodgingDateFrom=20270111&lodgingDateTo=20270112",
+      "supports": "First price on the official booking engine of the inn for the night of 11 January 2027: the standard plan with dinner and breakfast, 50,200 yen for the room for two people (49,800 yen for members); the breakfast-only plan starts at 35,200 yen.",
+      "accessed": "2026-12-04"
+    },
+    {
+      "url": "https://www.agoda.com/en-gb/ikonaso/hotel/shizuoka-jp.html",
+      "supports": "Google: the guest score 8 out of 10 from 246 reviews.",
+      "accessed": "2026-12-04"
+    },
+    {
+      "url": "https://ikonaso.com/",
+      "supports": "Official site of the hotel.",
+      "accessed": "2026-12-04"
+    },
+    {
+      "url": "https://www.openstreetmap.org/node/6673911934",
+      "supports": "Coordinates: the OpenStreetMap object of the hotel (© OpenStreetMap contributors, ODbL).",
+      "accessed": "2026-12-04"
+    }
+  ],
+  "verified_by": "Samin",
+  "verified_on": "2026-12-05",
+  "updated": "2026-12-05",
+  "name_en": "Ikona So",
+  "name_jp": "伊古奈荘",
+  "categories": [
+    "ryokan",
+    "general"
+  ],
+  "interests": [],
+  "prefecture": "Shizuoka",
+  "city": "Numazu",
+  "lat": 35.0357262,
+  "lng": 138.9389874,
+  "address": "静岡県伊豆の国市古奈243-3",
+  "price_band": "luxury",
+  "price_note": "First price on the official booking engine of the inn for the night of 11 January 2027: the standard plan with dinner and breakfast, 50,200 yen for the room for two people (49,800 yen for members); the breakfast-only plan starts at 35,200 yen.",
+  "amenities": [],
+  "anime_ids": [
+    "love-live-sunshine"
+  ],
+  "location_ids": [
+    {
+      "id": "numazu-station",
+      "minutes_walk": 167
+    }
+  ],
+  "page": null,
+  "listed_on_stay": false,
+  "booking": {
+    "booking_url": "https://d-reserve.jp/GSEA001F01300/GSEA001A01?hotelCode=0000001323",
+    "agoda_url": "https://www.agoda.com/en-gb/ikonaso/hotel/shizuoka-jp.html",
+    "trip_url": null,
+    "hotels_url": null
+  },
+  "guest_rating": {
+    "platform": "Google",
+    "score": 8,
+    "reviews": 246,
+    "source_url": "https://www.agoda.com/en-gb/ikonaso/hotel/shizuoka-jp.html"
+  },
+  "notes": "One of the three inns of the Koubo-no-Yu group, on the old street of the Kona side of the Izu Nagaoka hot spring town, with thirteen rooms of which seven have their own open-air bath and two private outdoor baths that the guests use as often as they like, free and without a booking. The spring water runs through a floor of Badgastein ore and the inn treats it as a radium spring, and the kitchen sends out a seasonal half-kaiseki that changes every month. It is a walk from the Izu-Nagaoka station and a short drive from Awashima Marine Park, so a traveller who follows the Love Live Sunshine stops of the Izu coast sleeps here in the middle of the hot spring town.",
+  "base_score": {
+    "D": 14.9,
+    "C": 3.3,
+    "A": 11.3,
+    "F": 0,
+    "R": 8.5,
+    "total": 38,
+    "computed_on": "2026-12-05"
+  }
+}

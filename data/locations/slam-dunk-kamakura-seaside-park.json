@@ -5,7 +5,7 @@
   "status": "verified",
   "verified_by": "Samin",
   "verified_on": "2026-12-03",
-  "updated": "2026-12-03",
+  "updated": "2026-12-05",
   "sources": [
     {
       "url": "https://ja.wikipedia.org/wiki/%E9%8E%8C%E5%80%89%E9%AB%98%E6%A0%A1%E5%89%8D%E9%A7%85",
@@ -44,7 +44,13 @@
   "visit_minutes": 60,
   "free_entry": true,
   "photo_rules": "Free public park and beach. Keep off the erosion-control fences and the cliff edges, and be careful around swimmers.",
-  "nearest_hotel_ids": [],
+  "nearest_hotel_ids": [
+    "ajisai-so",
+    "iza-kamakura-guest-house-and-bar",
+    "kamakura-rakuan",
+    "kamakura-park-hotel",
+    "bb-house"
+  ],
   "images": [],
   "notes": "Point fixed in 2-m4 round 2: point was an information board; now the park."
 }

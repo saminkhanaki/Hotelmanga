@@ -5,7 +5,7 @@
   "status": "verified",
   "verified_by": "Samin",
   "verified_on": "2026-12-03",
-  "updated": "2026-12-03",
+  "updated": "2026-12-05",
   "sources": [
     {
       "url": "https://www.hidatakayama.or.jp/spot/detail_1101.html",
@@ -50,7 +50,13 @@
   "visit_minutes": 90,
   "free_entry": true,
   "photo_rules": "Private houses and small museums - do not photograph inside without paying or permission.",
-  "nearest_hotel_ids": [],
+  "nearest_hotel_ids": [
+    "futarishizuka-hakuun",
+    "hotel-alpha-one-takayama",
+    "rikka-baba",
+    "machiyado-ichiryu",
+    "komorebi-hostel-your-cozy-place"
+  ],
   "images": [],
   "notes": "moved from the non-anime list in 2-m3b because the old town is the main setting of Hyouka Point fixed in 2-m4 round 2: point was the middle of the Takayama city boundary; now the old streets themselves."
 }

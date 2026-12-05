@@ -5,7 +5,7 @@
   "status": "verified",
   "verified_by": "Samin",
   "verified_on": "2026-12-03",
-  "updated": "2026-12-03",
+  "updated": "2026-12-05",
   "sources": [
     {
       "url": "https://naruto-tourism.jp/jp/spot/15652",
@@ -59,7 +59,11 @@
   "visit_minutes": 60,
   "free_entry": true,
   "photo_rules": "Public park with cliffs - keep away from the edge in windy weather.",
-  "nearest_hotel_ids": [],
+  "nearest_hotel_ids": [
+    "aoawo-naruto-resort",
+    "oshioso-ryokan",
+    "wakashio-ryokan"
+  ],
   "images": [],
   "notes": "scene reference: OP2 - the strait and the bridge (AniTabi anime pilgrimage map)"
 }

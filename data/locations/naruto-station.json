@@ -5,7 +5,7 @@
   "status": "verified",
   "verified_by": "Samin",
   "verified_on": "2026-12-03",
-  "updated": "2026-12-03",
+  "updated": "2026-12-05",
   "sources": [
     {
       "url": "https://www.city.naruto.lg.jp/",
@@ -49,7 +49,9 @@
   "visit_minutes": 20,
   "free_entry": true,
   "photo_rules": "Small station - do not block the ticket gate and ask staff before photographing the platform.",
-  "nearest_hotel_ids": [],
+  "nearest_hotel_ids": [
+    "business-hotel-pocket"
+  ],
   "images": [],
   "notes": "scene reference: pilgrimage starting point (AniTabi anime pilgrimage map)"
 }

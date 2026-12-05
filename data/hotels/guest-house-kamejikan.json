@@ -1,0 +1,85 @@
+{
+  "id": "guest-house-kamejikan",
+  "type": "hotel",
+  "country": "JP",
+  "status": "verified",
+  "sources": [
+    {
+      "url": "https://www.kamejikan.com/",
+      "supports": "First price on the official site: the small bed in the mixed dormitory is 4,100 yen per night, tax included. A four and a half mat room for one or two people is 11,100 yen.",
+      "accessed": "2026-12-04"
+    },
+    {
+      "url": "https://www.agoda.com/en-gb/guest-house-kamejikan/hotel/kanagawa-jp.html",
+      "supports": "Agoda: the guest score 9.1 out of 10 from 608 reviews.",
+      "accessed": "2026-12-04"
+    },
+    {
+      "url": "https://www.openstreetmap.org/node/11818636198",
+      "supports": "Coordinates: the OpenStreetMap object of the hotel (© OpenStreetMap contributors, ODbL).",
+      "accessed": "2026-12-04"
+    }
+  ],
+  "verified_by": "Samin",
+  "verified_on": "2026-12-05",
+  "updated": "2026-12-05",
+  "name_en": "Guest House Kamejikan",
+  "name_jp": "亀時間",
+  "categories": [
+    "general"
+  ],
+  "interests": [],
+  "prefecture": "Kanagawa",
+  "city": "Kamakura",
+  "lat": 35.3073508,
+  "lng": 139.552229,
+  "address": "神奈川県鎌倉市材木座3-17-21",
+  "price_band": "budget",
+  "price_note": "First price on the official site: the small bed in the mixed dormitory is 4,100 yen per night, tax included. A four and a half mat room for one or two people is 11,100 yen.",
+  "amenities": [],
+  "anime_ids": [
+    "slam-dunk"
+  ],
+  "location_ids": [
+    {
+      "id": "kamakura-station",
+      "minutes_walk": 20
+    },
+    {
+      "id": "slam-dunk-kamakura-seaside-park",
+      "minutes_walk": 27
+    },
+    {
+      "id": "kamakura-great-buddha",
+      "minutes_walk": 31
+    },
+    {
+      "id": "hase-dera",
+      "minutes_walk": 28
+    }
+  ],
+  "page": null,
+  "listed_on_stay": false,
+  "booking": {
+    "booking_url": "https://www.kamejikan.com/",
+    "agoda_url": "https://www.agoda.com/en-gb/guest-house-kamejikan/hotel/kanagawa-jp.html",
+    "trip_url": null,
+    "hotels_url": null
+  },
+  "guest_rating": {
+    "platform": "Agoda",
+    "score": 9.1,
+    "reviews": 608,
+    "source_url": "https://www.agoda.com/en-gb/guest-house-kamejikan/hotel/kanagawa-jp.html"
+  },
+  "notes": "Kamejikan, the turtle time guesthouse, is a house of more than a hundred years in the small shopping street of Zaimokuza, three minutes on foot from the sea. There are two private rooms and one dormitory of six beds, and the Agoda score of 9.1 is the best of the guesthouses in this cluster. The street of small shops is a good place to walk in the evening.",
+  "base_score": {
+    "D": 26.9,
+    "C": 8.9,
+    "A": 16.7,
+    "F": 0,
+    "R": 13.3,
+    "total": 65.7,
+    "computed_on": "2026-12-05"
+  }
+}

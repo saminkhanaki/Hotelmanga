@@ -1,0 +1,115 @@
+{
+  "id": "spa-hotel-alpina-hida",
+  "type": "hotel",
+  "country": "JP",
+  "status": "verified",
+  "sources": [
+    {
+      "url": "https://www.hidatakayama.or.jp/stay/detail_4000.html",
+      "supports": "First price on the official Takayama tourism guide: one night with breakfast, tax and service included, from 8,800 yen.",
+      "accessed": "2026-12-04"
+    },
+    {
+      "url": "https://www.agoda.com/en-gb/spa-hotel-alpina-hidatakayama_5/hotel/takayama-jp.html",
+      "supports": "Agoda: the guest score 8.3 out of 10 from 508 reviews.",
+      "accessed": "2026-12-04"
+    },
+    {
+      "url": "https://www.spa-hotel-alpina.com/",
+      "supports": "Official site of the hotel.",
+      "accessed": "2026-12-04"
+    },
+    {
+      "url": "https://www.openstreetmap.org/node/4988365212",
+      "supports": "Coordinates: the OpenStreetMap object of the hotel (© OpenStreetMap contributors, ODbL).",
+      "accessed": "2026-12-04"
+    }
+  ],
+  "verified_by": "Samin",
+  "verified_on": "2026-12-05",
+  "updated": "2026-12-05",
+  "name_en": "Spa Hotel Alpina Hida",
+  "name_jp": "スパホテルアルピナ飛騨高山",
+  "categories": [
+    "anime-pilgrimage",
+    "general"
+  ],
+  "interests": [],
+  "prefecture": "Gifu",
+  "city": "Takayama",
+  "lat": 36.1403822,
+  "lng": 137.2544523,
+  "address": "岐阜県高山市名田町5番41号",
+  "price_band": "mid",
+  "price_note": "First price on the official Takayama tourism guide: one night with breakfast, tax and service included, from 8,800 yen.",
+  "amenities": [],
+  "anime_ids": [
+    "hyouka"
+  ],
+  "location_ids": [
+    {
+      "id": "takayama-station",
+      "minutes_walk": 5
+    },
+    {
+      "id": "hyouka-bagpipe",
+      "minutes_walk": 7
+    },
+    {
+      "id": "takayama-sanmachi",
+      "minutes_walk": 8
+    },
+    {
+      "id": "hyouka-kissa-o-katsu",
+      "minutes_walk": 8
+    },
+    {
+      "id": "takayama-miyagawa-morning-market",
+      "minutes_walk": 9
+    },
+    {
+      "id": "takayama-city-library",
+      "minutes_walk": 13
+    },
+    {
+      "id": "hyouka-hie-shrine",
+      "minutes_walk": 17
+    },
+    {
+      "id": "takayama-matsuri-float-museum",
+      "minutes_walk": 17
+    },
+    {
+      "id": "sakuragaoka-hachiman-shrine",
+      "minutes_walk": 17
+    },
+    {
+      "id": "hyouka-hida-high-school",
+      "minutes_walk": 30
+    }
+  ],
+  "page": null,
+  "listed_on_stay": false,
+  "booking": {
+    "booking_url": "https://www.spa-hotel-alpina.com/",
+    "agoda_url": "https://www.agoda.com/en-gb/spa-hotel-alpina-hidatakayama_5/hotel/takayama-jp.html",
+    "trip_url": null,
+    "hotels_url": null
+  },
+  "guest_rating": {
+    "platform": "Agoda",
+    "score": 8.3,
+    "reviews": 508,
+    "source_url": "https://www.agoda.com/en-gb/spa-hotel-alpina-hidatakayama_5/hotel/takayama-jp.html"
+  },
+  "notes": "A city-centre hotel with a real hot-spring bath that comes out of the ground a kilometre below the town, three minutes from JR Takayama Station. It has a car park for 84 cars and works for both sightseeing and business, and it is one of the few bigger hotels in Takayama that still prices itself in the budget band.",
+  "base_score": {
+    "D": 32.5,
+    "C": 14.9,
+    "A": 11.7,
+    "F": 0,
+    "R": 9.9,
+    "total": 68.9,
+    "computed_on": "2026-12-05"
+  }
+}

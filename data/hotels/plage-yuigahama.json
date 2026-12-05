@@ -1,0 +1,90 @@
+{
+  "id": "plage-yuigahama",
+  "type": "hotel",
+  "country": "JP",
+  "status": "verified",
+  "sources": [
+    {
+      "url": "https://www.agoda.com/en-gb/search?city=107284&locale=en-gb&checkIn=2027-01-11&checkOut=2027-01-12&rooms=1&adults=2&textToSearch=&currency=JPY&productType=-1",
+      "supports": "First price shown for a room on the Agoda list of hotels in Kamakura for the night of 11 January 2027, one room and two adults: about 3,813 yen per night. The official site has no price table.",
+      "accessed": "2026-12-04"
+    },
+    {
+      "url": "https://www.agoda.com/en-gb/plage-yuigahama/hotel/kamakura-jp.html",
+      "supports": "Agoda: the guest score 7.7 out of 10 from 1366 reviews.",
+      "accessed": "2026-12-04"
+    },
+    {
+      "url": "http://plageyuigahama.com/",
+      "supports": "Official site of the hotel.",
+      "accessed": "2026-12-04"
+    },
+    {
+      "url": "https://msearch.gsi.go.jp/address-search/AddressSearch?q=%E7%A5%9E%E5%A5%88%E5%B7%9D%E7%9C%8C%E9%8E%8C%E5%80%89%E5%B8%82%E7%94%B1%E6%AF%94%E3%82%AC%E6%B5%9C4-4-6",
+      "supports": "Coordinates: GSI address search (出典：国土地理院) for 神奈川県鎌倉市由比ガ浜4-4-6.",
+      "accessed": "2026-12-04"
+    }
+  ],
+  "verified_by": "Samin",
+  "verified_on": "2026-12-05",
+  "updated": "2026-12-05",
+  "name_en": "Plage Yuigahama",
+  "name_jp": "プラージュ由比ガ浜",
+  "categories": [
+    "general"
+  ],
+  "interests": [],
+  "prefecture": "Kanagawa",
+  "city": "Kamakura",
+  "lat": 35.311016,
+  "lng": 139.5457,
+  "address": "神奈川県鎌倉市由比ガ浜4-4-6",
+  "price_band": "budget",
+  "price_note": "First price shown for a room on the Agoda list of hotels in Kamakura for the night of 11 January 2027, one room and two adults: about 3,813 yen per night. The official site has no price table.",
+  "amenities": [],
+  "anime_ids": [
+    "slam-dunk"
+  ],
+  "location_ids": [
+    {
+      "id": "kamakura-station",
+      "minutes_walk": 16
+    },
+    {
+      "id": "kamakura-great-buddha",
+      "minutes_walk": 19
+    },
+    {
+      "id": "hase-dera",
+      "minutes_walk": 17
+    },
+    {
+      "id": "slam-dunk-kamakura-seaside-park",
+      "minutes_walk": 18
+    }
+  ],
+  "page": null,
+  "listed_on_stay": false,
+  "booking": {
+    "booking_url": "https://www.agoda.com/en-gb/plage-yuigahama/hotel/kamakura-jp.html",
+    "agoda_url": "https://www.agoda.com/en-gb/plage-yuigahama/hotel/kamakura-jp.html",
+    "trip_url": null,
+    "hotels_url": null
+  },
+  "guest_rating": {
+    "platform": "Agoda",
+    "score": 7.7,
+    "reviews": 1366,
+    "source_url": "https://www.agoda.com/en-gb/plage-yuigahama/hotel/kamakura-jp.html"
+  },
+  "notes": "A small guesthouse of eight rooms in Yuigahama, three minutes on foot from the beach, with a shared kitchen, a living room and a hot tub. Every room is private, small pets are welcome and the house won the Agoda review award of 2024. The point comes from the GSI address search, but it sits right at the house, where the official site puts its own map pin.",
+  "base_score": {
+    "D": 29.6,
+    "C": 9.9,
+    "A": 16.7,
+    "F": 0,
+    "R": 7.3,
+    "total": 63.5,
+    "computed_on": "2026-12-05"
+  }
+}

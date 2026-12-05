@@ -5,7 +5,7 @@
   "status": "verified",
   "verified_by": "Samin",
   "verified_on": "2026-12-03",
-  "updated": "2026-12-03",
+  "updated": "2026-12-05",
   "sources": [
     {
       "url": "https://ja.wikipedia.org/wiki/%E6%9D%B1%E5%A4%A7%E5%AF%BA",
@@ -37,7 +37,9 @@
   "visit_minutes": 120,
   "free_entry": false,
   "photo_rules": "Paid entry to the Great Buddha Hall. Keep quiet inside the wooden halls.",
-  "nearest_hotel_ids": [],
+  "nearest_hotel_ids": [
+    "nara-hotel"
+  ],
   "images": [],
   "notes": "Traditional culture / otaku-area location (no anime link). OSM name: Tōdai-ji."
 }

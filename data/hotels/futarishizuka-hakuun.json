@@ -1,0 +1,115 @@
+{
+  "id": "futarishizuka-hakuun",
+  "type": "hotel",
+  "country": "JP",
+  "status": "verified",
+  "sources": [
+    {
+      "url": "https://www.hidatakayama.or.jp/stay/detail_4007.html",
+      "supports": "First price on the official Takayama tourism guide: one night with dinner and breakfast, tax and service included, from 15,500 yen.",
+      "accessed": "2026-12-04"
+    },
+    {
+      "url": "https://www.agoda.com/en-gb/futarishizuka-hakuun-hotel/hotel/takayama-jp.html",
+      "supports": "Agoda: the guest score 8.4 out of 10 from 1296 reviews.",
+      "accessed": "2026-12-04"
+    },
+    {
+      "url": "https://ryokan-hakuun.co.jp/",
+      "supports": "Official site of the hotel.",
+      "accessed": "2026-12-04"
+    },
+    {
+      "url": "https://www.openstreetmap.org/node/3773041770",
+      "supports": "Coordinates: the OpenStreetMap object of the hotel (© OpenStreetMap contributors, ODbL).",
+      "accessed": "2026-12-04"
+    }
+  ],
+  "verified_by": "Samin",
+  "verified_on": "2026-12-05",
+  "updated": "2026-12-05",
+  "name_en": "Futarishizuka Hakuun",
+  "name_jp": "飛騨高山 二人静 白雲",
+  "categories": [
+    "anime-pilgrimage",
+    "ryokan"
+  ],
+  "interests": [],
+  "prefecture": "Gifu",
+  "city": "Takayama",
+  "lat": 36.1399758,
+  "lng": 137.2625803,
+  "address": "岐阜県高山市堀端町67",
+  "price_band": "premium",
+  "price_note": "First price on the official Takayama tourism guide: one night with dinner and breakfast, tax and service included, from 15,500 yen.",
+  "amenities": [],
+  "anime_ids": [
+    "hyouka"
+  ],
+  "location_ids": [
+    {
+      "id": "takayama-sanmachi",
+      "minutes_walk": 8
+    },
+    {
+      "id": "hyouka-kissa-o-katsu",
+      "minutes_walk": 7
+    },
+    {
+      "id": "hyouka-bagpipe",
+      "minutes_walk": 8
+    },
+    {
+      "id": "takayama-city-library",
+      "minutes_walk": 6
+    },
+    {
+      "id": "takayama-miyagawa-morning-market",
+      "minutes_walk": 12
+    },
+    {
+      "id": "hyouka-hie-shrine",
+      "minutes_walk": 20
+    },
+    {
+      "id": "takayama-matsuri-float-museum",
+      "minutes_walk": 22
+    },
+    {
+      "id": "sakuragaoka-hachiman-shrine",
+      "minutes_walk": 15
+    },
+    {
+      "id": "takayama-station",
+      "minutes_walk": 18
+    },
+    {
+      "id": "hyouka-hida-high-school",
+      "minutes_walk": 29
+    }
+  ],
+  "page": null,
+  "listed_on_stay": false,
+  "booking": {
+    "booking_url": "https://ryokan-hakuun.co.jp/",
+    "agoda_url": "https://www.agoda.com/en-gb/futarishizuka-hakuun-hotel/hotel/takayama-jp.html",
+    "trip_url": null,
+    "hotels_url": null
+  },
+  "guest_rating": {
+    "platform": "Agoda",
+    "score": 8.4,
+    "reviews": 1296,
+    "source_url": "https://www.agoda.com/en-gb/futarishizuka-hakuun-hotel/hotel/takayama-jp.html"
+  },
+  "notes": "A pure-ryokan inn on a hill above the town, with a view over the old streets and a large hinoki bath fed by the Hida-Takayama onsen. The inn itself says the old town is a five-minute walk, which makes it the closest ryokan to the Hyouka spots, and dinner is a Hida beef kaiseki. The official site also runs a free pickup from JR Takayama Station.",
+  "base_score": {
+    "D": 32.6,
+    "C": 14.9,
+    "A": 16,
+    "F": 0,
+    "R": 10.3,
+    "total": 73.8,
+    "computed_on": "2026-12-05"
+  }
+}

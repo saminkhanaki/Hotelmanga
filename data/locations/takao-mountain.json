@@ -5,7 +5,7 @@
   "status": "verified",
   "verified_by": "Samin",
   "verified_on": "2026-12-03",
-  "updated": "2026-12-03",
+  "updated": "2026-12-05",
   "sources": [
     {
       "url": "https://www.anitabi.jp/works/2",
@@ -49,7 +49,11 @@
   "visit_minutes": 180,
   "free_entry": true,
   "photo_rules": "Keep to the marked trails, take your rubbish with you and do not use loudspeakers.",
-  "nearest_hotel_ids": [],
+  "nearest_hotel_ids": [
+    "musashi-koganei-ryokan",
+    "business-hotel-kyodo",
+    "hotel-andree"
+  ],
   "images": [],
   "notes": "scene reference: EP1-EP5 - the mountain training (AniTabi anime pilgrimage map)"
 }

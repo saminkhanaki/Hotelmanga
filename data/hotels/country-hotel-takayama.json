@@ -1,0 +1,115 @@
+{
+  "id": "country-hotel-takayama",
+  "type": "hotel",
+  "country": "JP",
+  "status": "verified",
+  "sources": [
+    {
+      "url": "https://www.hidatakayama.or.jp/stay/detail_5819.html",
+      "supports": "First price on the official Takayama tourism guide: the single room for one person, 8,000 yen; the twin room for two people is 18,000 yen and up.",
+      "accessed": "2026-12-04"
+    },
+    {
+      "url": "https://www.agoda.com/en-gb/country-hotel-takayama/hotel/takayama-jp.html",
+      "supports": "Agoda: the guest score 8.3 out of 10 from 12066 reviews.",
+      "accessed": "2026-12-04"
+    },
+    {
+      "url": "https://www.country-hotel.jp/",
+      "supports": "Official site of the hotel.",
+      "accessed": "2026-12-04"
+    },
+    {
+      "url": "https://www.openstreetmap.org/node/4780444724",
+      "supports": "Coordinates: the OpenStreetMap object of the hotel (© OpenStreetMap contributors, ODbL).",
+      "accessed": "2026-12-04"
+    }
+  ],
+  "verified_by": "Samin",
+  "verified_on": "2026-12-05",
+  "updated": "2026-12-05",
+  "name_en": "Country Hotel Takayama",
+  "name_jp": "カントリーホテル高山",
+  "categories": [
+    "anime-pilgrimage",
+    "general"
+  ],
+  "interests": [],
+  "prefecture": "Gifu",
+  "city": "Takayama",
+  "lat": 36.141822,
+  "lng": 137.2521647,
+  "address": "岐阜県高山市花里町6番38号",
+  "price_band": "mid",
+  "price_note": "First price on the official Takayama tourism guide: the single room for one person, 8,000 yen; the twin room for two people is 18,000 yen and up.",
+  "amenities": [],
+  "anime_ids": [
+    "hyouka"
+  ],
+  "location_ids": [
+    {
+      "id": "takayama-station",
+      "minutes_walk": 2
+    },
+    {
+      "id": "takayama-miyagawa-morning-market",
+      "minutes_walk": 12
+    },
+    {
+      "id": "hyouka-bagpipe",
+      "minutes_walk": 10
+    },
+    {
+      "id": "hyouka-kissa-o-katsu",
+      "minutes_walk": 10
+    },
+    {
+      "id": "takayama-sanmachi",
+      "minutes_walk": 11
+    },
+    {
+      "id": "takayama-city-library",
+      "minutes_walk": 19
+    },
+    {
+      "id": "takayama-matsuri-float-museum",
+      "minutes_walk": 20
+    },
+    {
+      "id": "sakuragaoka-hachiman-shrine",
+      "minutes_walk": 19
+    },
+    {
+      "id": "hyouka-hie-shrine",
+      "minutes_walk": 23
+    },
+    {
+      "id": "hyouka-hida-high-school",
+      "minutes_walk": 27
+    }
+  ],
+  "page": null,
+  "listed_on_stay": false,
+  "booking": {
+    "booking_url": "https://www.country-hotel.jp/",
+    "agoda_url": "https://www.agoda.com/en-gb/country-hotel-takayama/hotel/takayama-jp.html",
+    "trip_url": null,
+    "hotels_url": null
+  },
+  "guest_rating": {
+    "platform": "Agoda",
+    "score": 8.3,
+    "reviews": 12066,
+    "source_url": "https://www.agoda.com/en-gb/country-hotel-takayama/hotel/takayama-jp.html"
+  },
+  "notes": "A small business hotel one minute from JR Takayama Station with a desk staffed through the night, so a traveller can check in late after the last train. The single room is the cheapest of the cluster hotels, and the station, the bus terminal and the old town are all a short walk away, which makes it a good base for the morning market.",
+  "base_score": {
+    "D": 32.1,
+    "C": 14.7,
+    "A": 16,
+    "F": 0,
+    "R": 9.9,
+    "total": 72.7,
+    "computed_on": "2026-12-05"
+  }
+}

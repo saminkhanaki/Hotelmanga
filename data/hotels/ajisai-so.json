@@ -1,0 +1,94 @@
+{
+  "id": "ajisai-so",
+  "type": "hotel",
+  "country": "JP",
+  "status": "verified",
+  "sources": [
+    {
+      "url": "https://www.pmac.shigaku.go.jp/annai/fukushi/yado/kamakura/detail/room.html",
+      "supports": "First price on the operator's room and rate page: one night with dinner and breakfast from 15,200 yen for the general public, while members of the school mutual aid pay 11,500 yen.",
+      "accessed": "2026-12-04"
+    },
+    {
+      "url": "https://www.pmac.shigaku.go.jp/annai/fukushi/yado/kamakura/",
+      "supports": "Official site of the hotel.",
+      "accessed": "2026-12-04"
+    },
+    {
+      "url": "https://www.openstreetmap.org/node/1926620448",
+      "supports": "Coordinates: the OpenStreetMap object of the hotel (© OpenStreetMap contributors, ODbL).",
+      "accessed": "2026-12-04"
+    }
+  ],
+  "verified_by": "Samin",
+  "verified_on": "2026-12-05",
+  "updated": "2026-12-05",
+  "name_en": "Ajisai-so",
+  "name_jp": "あじさい荘",
+  "categories": [
+    "anime-pilgrimage",
+    "ryokan"
+  ],
+  "interests": [],
+  "prefecture": "Kanagawa",
+  "city": "Kamakura",
+  "lat": 35.3084376,
+  "lng": 139.5335197,
+  "address": "神奈川県鎌倉市坂ノ下25-4",
+  "price_band": "premium",
+  "price_note": "First price on the operator's room and rate page: one night with dinner and breakfast from 15,200 yen for the general public, while members of the school mutual aid pay 11,500 yen.",
+  "amenities": [],
+  "anime_ids": [
+    "slam-dunk"
+  ],
+  "location_ids": [
+    {
+      "id": "slam-dunk-kamakura-seaside-park",
+      "minutes_walk": 3
+    },
+    {
+      "id": "hase-dera",
+      "minutes_walk": 15
+    },
+    {
+      "id": "kamakura-great-buddha",
+      "minutes_walk": 17
+    },
+    {
+      "id": "inamuragasaki",
+      "minutes_walk": 15
+    },
+    {
+      "id": "shichirigahama-beach",
+      "minutes_walk": 27
+    },
+    {
+      "id": "kamakura-station",
+      "minutes_walk": 28
+    }
+  ],
+  "page": null,
+  "listed_on_stay": false,
+  "booking": {
+    "booking_url": "https://reserve.489ban.net/client/ajisai/0/plan/availability/daily/",
+    "agoda_url": null,
+    "trip_url": null,
+    "hotels_url": null
+  },
+  "guest_rating": {
+    "platform": "Google",
+    "score": 7.4,
+    "reviews": 54,
+    "source_url": "https://www.google.com/maps/search/?api=1&query=あじさい荘+鎌倉市坂ノ下25-4"
+  },
+  "notes": "A ryokan of ten Japanese rooms run by the mutual aid society for private schools, eight minutes on foot from Hase station above the Yuigahama beach, with a men's and a women's tiled bath in the basement and a panorama of the bay from every room. Dinner and breakfast come with the stay and the evening meal is a Japanese course, so this is a proper overnight stop rather than a cheap bed. Members of the society and pensioners get a lower rate, and the place is open to anyone who books. This hotel has no page on the booking sites, so it has no affiliate link; the traveller has to book it on its own site or by phone.",
+  "base_score": {
+    "D": 34,
+    "C": 11.4,
+    "A": 11.3,
+    "F": 0,
+    "R": 4.6,
+    "total": 61.2,
+    "computed_on": "2026-12-05"
+  }
+}

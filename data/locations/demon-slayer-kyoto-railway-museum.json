@@ -5,7 +5,7 @@
   "status": "verified",
   "verified_by": "Samin",
   "verified_on": "2026-12-03",
-  "updated": "2026-12-03",
+  "updated": "2026-12-05",
   "sources": [
     {
       "url": "https://www.kyotorailwaymuseum.jp/news/sysimg/00653/link_I2li8.pdf",
@@ -44,7 +44,9 @@
   "visit_minutes": 150,
   "free_entry": false,
   "photo_rules": "Paid admission. Photography is allowed in the exhibition hall, but tripods, drones and flash may be restricted.",
-  "nearest_hotel_ids": [],
+  "nearest_hotel_ids": [
+    "hotel-tavinos-kyoto"
+  ],
   "images": [],
   "notes": ""
 }

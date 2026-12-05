@@ -5,7 +5,7 @@
   "status": "verified",
   "verified_by": "Samin",
   "verified_on": "2026-12-03",
-  "updated": "2026-12-03",
+  "updated": "2026-12-05",
   "sources": [
     {
       "url": "https://anitabi.jp/works/14",
@@ -49,7 +49,11 @@
   "visit_minutes": 120,
   "free_entry": true,
   "photo_rules": "Respect the shore habitat, do not climb the ruins; no drones in the national park.",
-  "nearest_hotel_ids": [],
+  "nearest_hotel_ids": [
+    "sanyoso",
+    "kobo-no-yu-headquarter",
+    "ikona-so"
+  ],
   "images": [],
   "notes": ""
 }

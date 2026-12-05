@@ -5,7 +5,7 @@
   "status": "verified",
   "verified_by": "Samin",
   "verified_on": "2026-12-03",
-  "updated": "2026-12-03",
+  "updated": "2026-12-05",
   "sources": [
     {
       "url": "https://www.yamanashi-kankou.jp/special/sp_yurucamp_map/",
@@ -49,7 +49,11 @@
   "visit_minutes": 45,
   "free_entry": true,
   "photo_rules": "Shoes off at the foot baths; keep towels and belongings tidy and do not photograph other bathers closely.",
-  "nearest_hotel_ids": [],
+  "nearest_hotel_ids": [
+    "highland-resort-hotel",
+    "hotel-amanogawa-shirabiso",
+    "magokoro-guesthouse-iida"
+  ],
   "images": [],
   "notes": "Point fixed in 2-m4 round 3: OSM name check: the old OSM object is gone; GSI finds the address 川中島1607 at house-number level, in the Isawa Onsen hot-spring town, 1.1 km east of the old point."
 }

@@ -1,0 +1,99 @@
+{
+  "id": "bb-yuigahama",
+  "type": "hotel",
+  "country": "JP",
+  "status": "verified",
+  "sources": [
+    {
+      "url": "https://www.trip-kamakura.com/stay-gurume/detail.php?id=96",
+      "supports": "First price in the lodging list of the Kamakura city tourism association: this house together with the other B&B houses of the same owner, at a reference rate from 4,000 yen per night.",
+      "accessed": "2026-12-04"
+    },
+    {
+      "url": "https://www.booking.com/hotel/jp/b-amp-b-yuigahama.ja.html",
+      "supports": "The guest score 8.1 out of 10 from 245 reviews, read on this page.",
+      "accessed": "2026-12-04"
+    },
+    {
+      "url": "https://www.planetofhotels.com/japan/kamakura/bb-yuigahama",
+      "supports": "The guest score 8.1 out of 10 from 245 reviews: the ratings of the guests of Booking.com, shown on this page (the Booking.com page itself does not open from a machine).",
+      "accessed": "2026-12-04"
+    },
+    {
+      "url": "https://bb.319.jp/yuigahama.php",
+      "supports": "Official site of the hotel.",
+      "accessed": "2026-12-04"
+    },
+    {
+      "url": "https://www.openstreetmap.org/node/12404864083",
+      "supports": "Coordinates: the OpenStreetMap object of the hotel (© OpenStreetMap contributors, ODbL).",
+      "accessed": "2026-12-04"
+    }
+  ],
+  "verified_by": "Samin",
+  "verified_on": "2026-12-05",
+  "updated": "2026-12-05",
+  "name_en": "B&B Yuigahama",
+  "name_jp": "B&B Yuigahama",
+  "categories": [
+    "general"
+  ],
+  "interests": [],
+  "prefecture": "Kanagawa",
+  "city": "Kamakura",
+  "lat": 35.3135045,
+  "lng": 139.5399921,
+  "address": "神奈川県鎌倉市由比ガ浜3-12-29 2F",
+  "price_band": "budget",
+  "price_note": "First price in the lodging list of the Kamakura city tourism association: this house together with the other B&B houses of the same owner, at a reference rate from 4,000 yen per night.",
+  "amenities": [],
+  "anime_ids": [
+    "slam-dunk"
+  ],
+  "location_ids": [
+    {
+      "id": "kamakura-great-buddha",
+      "minutes_walk": 11
+    },
+    {
+      "id": "hase-dera",
+      "minutes_walk": 9
+    },
+    {
+      "id": "slam-dunk-kamakura-seaside-park",
+      "minutes_walk": 15
+    },
+    {
+      "id": "kamakura-station",
+      "minutes_walk": 16
+    },
+    {
+      "id": "inamuragasaki",
+      "minutes_walk": 28
+    }
+  ],
+  "page": null,
+  "listed_on_stay": false,
+  "booking": {
+    "booking_url": "https://www.trip.com/hotels/kamakura-hotel-detail-69235300/bb-yuigahama/",
+    "agoda_url": null,
+    "trip_url": null,
+    "hotels_url": null
+  },
+  "guest_rating": {
+    "platform": "Booking.com",
+    "score": 8.1,
+    "reviews": 245,
+    "source_url": "https://www.booking.com/hotel/jp/b-amp-b-yuigahama.ja.html"
+  },
+  "notes": "A bed and breakfast on the second floor of a house on the Yuigahama street, four minutes on foot from the Yuigahama station, with five rooms in all, one for one guest and four for two, and a shared kitchen. The owner runs two more houses of the same kind nearby, B&B Surf Rider and B&B KAMAKURA, and the last one is already closed. Breakfast is suspended at the moment and the house does not show under its own name on Agoda or on Google Maps, so the guest score could only be read on Trip.com.",
+  "base_score": {
+    "D": 31.5,
+    "C": 10.7,
+    "A": 16.7,
+    "F": 0,
+    "R": 8.9,
+    "total": 67.7,
+    "computed_on": "2026-12-05"
+  }
+}

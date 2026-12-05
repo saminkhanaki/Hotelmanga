@@ -5,7 +5,7 @@
   "status": "verified",
   "verified_by": "Samin",
   "verified_on": "2026-12-03",
-  "updated": "2026-12-03",
+  "updated": "2026-12-05",
   "sources": [
     {
       "url": "https://ja.wikipedia.org/wiki/%E5%B9%B3%E5%A1%9A%E7%B7%8F%E5%90%88%E4%BD%93%E8%82%B2%E9%A4%A8",
@@ -44,7 +44,11 @@
   "visit_minutes": 45,
   "free_entry": true,
   "photo_rules": "Usually open to the public outside club hours. Photography from the stands is fine; ask the staff before shooting during club sessions.",
-  "nearest_hotel_ids": [],
+  "nearest_hotel_ids": [
+    "kamakura-park-hotel",
+    "ajisai-so",
+    "kamakura-rakuan"
+  ],
   "images": [],
   "notes": ""
 }

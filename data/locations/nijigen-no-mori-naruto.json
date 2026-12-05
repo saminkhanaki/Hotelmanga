@@ -5,7 +5,7 @@
   "status": "verified",
   "verified_by": "Samin",
   "verified_on": "2026-12-03",
-  "updated": "2026-12-03",
+  "updated": "2026-12-05",
   "sources": [
     {
       "url": "https://www.anitabi.jp/works/28",
@@ -54,7 +54,10 @@
   "visit_minutes": 150,
   "free_entry": false,
   "photo_rules": "Paid park - follow the park rules and do not use flash in the indoor areas.",
-  "nearest_hotel_ids": [],
+  "nearest_hotel_ids": [
+    "grand-chariot-135",
+    "pension-yamaichiya-awaji"
+  ],
   "images": [],
   "notes": "scene reference: theme-park area of the series (AniTabi anime pilgrimage map)"
 }

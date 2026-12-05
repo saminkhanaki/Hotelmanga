@@ -5,7 +5,7 @@
   "status": "verified",
   "verified_by": "Samin",
   "verified_on": "2026-12-03",
-  "updated": "2026-12-03",
+  "updated": "2026-12-05",
   "sources": [
     {
       "url": "https://ja.wikipedia.org/wiki/%E9%81%93%E5%BE%8C%E6%B8%A9%E6%B3%89",
@@ -38,7 +38,10 @@
   "visit_minutes": 120,
   "free_entry": true,
   "photo_rules": "The bath building is ticketed. Inside, no photography; never photograph other bathers.",
-  "nearest_hotel_ids": [],
+  "nearest_hotel_ids": [
+    "dogo-onsen-funaya",
+    "chaharu-dogo-onsen"
+  ],
   "images": [],
   "notes": "Traditional culture / otaku-area location (no anime link). OSM name: 道後温泉."
 }

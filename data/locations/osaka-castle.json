@@ -5,7 +5,7 @@
   "status": "verified",
   "verified_by": "Samin",
   "verified_on": "2026-12-03",
-  "updated": "2026-12-03",
+  "updated": "2026-12-05",
   "sources": [
     {
       "url": "https://www.openstreetmap.org/way/34619038",
@@ -38,7 +38,9 @@
   "visit_minutes": 120,
   "free_entry": true,
   "photo_rules": "The park is free, the museum is ticketed.",
-  "nearest_hotel_ids": [],
+  "nearest_hotel_ids": [
+    "quintessa-osaka-shinsaibashi"
+  ],
   "images": [],
   "notes": "Traditional culture / otaku-area location (no anime link). OSM name: 大阪城."
 }

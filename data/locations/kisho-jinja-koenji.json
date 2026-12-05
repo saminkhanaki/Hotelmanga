@@ -5,7 +5,7 @@
   "status": "verified",
   "verified_by": "Samin",
   "verified_on": "2026-12-03",
-  "updated": "2026-12-03",
+  "updated": "2026-12-05",
   "sources": [
     {
       "url": "https://koenji-hikawa.com/kisho_jinja/",
@@ -44,7 +44,13 @@
   "visit_minutes": 30,
   "free_entry": true,
   "photo_rules": "Keep the entrance clear, do not obstruct worshippers, and never handle or stack the votive plaques.",
-  "nearest_hotel_ids": [],
+  "nearest_hotel_ids": [
+    "kario-sasazuka",
+    "sakura-hotel-hatagaya",
+    "book-and-bed-tokyo",
+    "hotel-gracery-shinjuku",
+    "mustard-hotel-shimokitazawa"
+  ],
   "images": [],
   "notes": ""
 }

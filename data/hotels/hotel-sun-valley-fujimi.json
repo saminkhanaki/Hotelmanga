@@ -1,0 +1,73 @@
+{
+  "id": "hotel-sun-valley-fujimi",
+  "type": "hotel",
+  "country": "JP",
+  "status": "verified",
+  "sources": [
+    {
+      "url": "https://www.agoda.com/en-gb/hotel-sunvalley-izu-nagaoka-fujimi/hotel/izu-jp.html",
+      "supports": "The official site of the group is under maintenance, so the price is the first one the Agoda booking page shows for the night of 11 January 2027: about 18,800 yen per night. Agoda: the guest score 8.4 out of 10 from 341 reviews.",
+      "accessed": "2026-12-04"
+    },
+    {
+      "url": "https://www.izu3800.jp/",
+      "supports": "Official site of the hotel.",
+      "accessed": "2026-12-04"
+    },
+    {
+      "url": "https://www.openstreetmap.org/node/7330717242",
+      "supports": "Coordinates: the OpenStreetMap object of the hotel (© OpenStreetMap contributors, ODbL).",
+      "accessed": "2026-12-04"
+    }
+  ],
+  "verified_by": "Samin",
+  "verified_on": "2026-12-05",
+  "updated": "2026-12-05",
+  "name_en": "Hotel Sun Valley Fujimi",
+  "name_jp": "ホテルサンバレー 富士見",
+  "categories": [
+    "general"
+  ],
+  "interests": [],
+  "prefecture": "Shizuoka",
+  "city": "Numazu",
+  "lat": 35.03447,
+  "lng": 138.9416617,
+  "address": "静岡県伊豆の国市古奈185-1",
+  "price_band": "premium",
+  "price_note": "The official site of the group is under maintenance, so the price is the first one the Agoda booking page shows for the night of 11 January 2027: about 18,800 yen per night.",
+  "amenities": [],
+  "anime_ids": [
+    "love-live-sunshine"
+  ],
+  "location_ids": [
+    {
+      "id": "numazu-station",
+      "minutes_walk": 171
+    }
+  ],
+  "page": null,
+  "listed_on_stay": false,
+  "booking": {
+    "booking_url": "https://www.izu3800.jp/",
+    "agoda_url": "https://www.agoda.com/en-gb/hotel-sunvalley-izu-nagaoka-fujimi/hotel/izu-jp.html",
+    "trip_url": null,
+    "hotels_url": null
+  },
+  "guest_rating": {
+    "platform": "Agoda",
+    "score": 8.4,
+    "reviews": 341,
+    "source_url": "https://www.agoda.com/en-gb/hotel-sunvalley-izu-nagaoka-fujimi/hotel/izu-jp.html"
+  },
+  "notes": "The annex on the Kōna side of the Sun Valley group, a plain modern hotel with hot spring baths and Fuji views from the upper floors. It sits a little away from the main building, so the evenings are quiet. Travellers who want the springs and a modern room in the middle of the price range pick it.",
+  "base_score": {
+    "D": 14,
+    "C": 3.1,
+    "A": 16.7,
+    "F": 0,
+    "R": 10.3,
+    "total": 44.1,
+    "computed_on": "2026-12-05"
+  }
+}

@@ -1,0 +1,79 @@
+{
+  "id": "saneatu-no-yado-izumiso",
+  "type": "hotel",
+  "country": "JP",
+  "status": "verified",
+  "sources": [
+    {
+      "url": "https://www.jhpds.net/saneatu/uw/uwp3100/uww3101.do?yadNo=319218&stayYear=2027&stayMonth=1&stayDay=11&stayCount=1&roomCount=1&adultNum=2&dateUndecided=0",
+      "supports": "First price on the official booking page of the inn for the night of 11 January 2027: the cheapest plan, the room without a bath, 27,400 yen for the room for two people (13,700 yen per adult), tax included.",
+      "accessed": "2026-12-04"
+    },
+    {
+      "url": "https://www.agoda.com/en-gb/saneatu-no-yado-izumiso/hotel/izu-jp.html",
+      "supports": "Google: the guest score 8 out of 10 from 345 reviews.",
+      "accessed": "2026-12-04"
+    },
+    {
+      "url": "https://www.saneatunoyado.com/",
+      "supports": "Official site of the hotel.",
+      "accessed": "2026-12-04"
+    },
+    {
+      "url": "https://www.openstreetmap.org/node/9315646859",
+      "supports": "Coordinates: the OpenStreetMap object of the hotel (© OpenStreetMap contributors, ODbL).",
+      "accessed": "2026-12-04"
+    }
+  ],
+  "verified_by": "Samin",
+  "verified_on": "2026-12-05",
+  "updated": "2026-12-05",
+  "name_en": "Saneatu No Yado Izumiso",
+  "name_jp": "いづみ荘",
+  "categories": [
+    "ryokan",
+    "general"
+  ],
+  "interests": [],
+  "prefecture": "Shizuoka",
+  "city": "Numazu",
+  "lat": 35.0320028,
+  "lng": 138.9321924,
+  "address": "静岡県伊豆の国市長岡1045-1",
+  "price_band": "premium",
+  "price_note": "First price on the official booking page of the inn for the night of 11 January 2027: the cheapest plan, the room without a bath, 27,400 yen for the room for two people (13,700 yen per adult), tax included.",
+  "amenities": [],
+  "anime_ids": [
+    "love-live-sunshine"
+  ],
+  "location_ids": [
+    {
+      "id": "numazu-station",
+      "minutes_walk": 165
+    }
+  ],
+  "page": null,
+  "listed_on_stay": false,
+  "booking": {
+    "booking_url": "https://www.jhpds.net/saneatu/uw/uwp3100/uww3101.do?yadNo=319218",
+    "agoda_url": "https://www.agoda.com/en-gb/saneatu-no-yado-izumiso/hotel/izu-jp.html",
+    "trip_url": null,
+    "hotels_url": null
+  },
+  "guest_rating": {
+    "platform": "Google",
+    "score": 8,
+    "reviews": 345,
+    "source_url": "https://www.agoda.com/en-gb/saneatu-no-yado-izumiso/hotel/izu-jp.html"
+  },
+  "notes": "An old hot spring inn in the Izu Nagaoka onsen town, standing on the spring that was dug there in 1907 and carrying the name of the writer Saneatsu Mushanokoji, who lived in the next village; the inn keeps a small literary museum of its own and counts seven different baths in the hot spring town, three of them private and free for the guests. The rooms go from a plain six-mat tatami room with no bath to rooms with a round cedar open-air bath, and the dinner plans are built on fish and crab from Numazu port. Travellers who work through the Love Live Sunshine route along the Izu coast, with Awashima Marine Park and the harbour of Numazu a short drive away, pick it for a proper onsen night with a good name behind it.",
+  "base_score": {
+    "D": 18,
+    "C": 4.1,
+    "A": 8,
+    "F": 0,
+    "R": 8.6,
+    "total": 38.6,
+    "computed_on": "2026-12-05"
+  }
+}

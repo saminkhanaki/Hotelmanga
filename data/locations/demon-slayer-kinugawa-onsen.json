@@ -5,7 +5,7 @@
   "status": "verified",
   "verified_by": "Samin",
   "verified_on": "2026-12-03",
-  "updated": "2026-12-03",
+  "updated": "2026-12-05",
   "sources": [
     {
       "url": "https://www.jtbcorp.jp/jp/newsroom/2024/03/07_jtb-KimetsunoYaiba.html",
@@ -39,7 +39,9 @@
   "visit_minutes": 120,
   "free_entry": false,
   "photo_rules": "The riverside promenade is free. Ryokan baths are private and photography is normally forbidden.",
-  "nearest_hotel_ids": [],
+  "nearest_hotel_ids": [
+    "ookawa-so"
+  ],
   "images": [],
   "notes": ""
 }

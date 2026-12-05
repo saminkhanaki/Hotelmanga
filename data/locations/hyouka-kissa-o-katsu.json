@@ -5,7 +5,7 @@
   "status": "verified",
   "verified_by": "Samin",
   "verified_on": "2026-12-03",
-  "updated": "2026-12-03",
+  "updated": "2026-12-05",
   "sources": [
     {
       "url": "https://www.hidatakayama.or.jp/spot/detail_3114.html",
@@ -44,7 +44,13 @@
   "visit_minutes": 30,
   "free_entry": false,
   "photo_rules": "Entry is free unless you buy something. Ask before using flash or a tripod and do not shoot other customers.",
-  "nearest_hotel_ids": [],
+  "nearest_hotel_ids": [
+    "rikka-baba",
+    "hotel-alpha-one-takayama",
+    "machiyado-ichiryu",
+    "futarishizuka-hakuun",
+    "rickshaw-inn"
+  ],
   "images": [],
   "notes": ""
 }

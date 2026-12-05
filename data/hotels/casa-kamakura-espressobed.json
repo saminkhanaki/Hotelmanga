@@ -1,0 +1,99 @@
+{
+  "id": "casa-kamakura-espressobed",
+  "type": "hotel",
+  "country": "JP",
+  "status": "verified",
+  "sources": [
+    {
+      "url": "https://www.agoda.com/en-gb/casa-kamakura-espresso-pub-bed/hotel/kamakura-jp.html?checkIn=2027-01-12&checkOut=2027-01-13",
+      "supports": "First price shown for a room on the Agoda booking page: from 13,182 yen for the night of 12 January 2027. The house is sold out for the night of 11 January 2027, so that night shows no price.",
+      "accessed": "2026-12-04"
+    },
+    {
+      "url": "http://web.archive.org/web/20211025154140/https://casakamakuraespresso.mystrikingly.com/",
+      "supports": "The official site of the guesthouse, archived: the page of CASA. Kamakura Espresso with the guesthouse and the pub, which was closed at that time. The live site does not open from a machine.",
+      "accessed": "2026-12-04"
+    },
+    {
+      "url": "https://www.agoda.com/en-gb/casa-kamakura-espresso-pub-bed/hotel/kamakura-jp.html",
+      "supports": "Agoda: the guest score 9.2 out of 10 from 658 reviews.",
+      "accessed": "2026-12-04"
+    },
+    {
+      "url": "https://casakamakuraespresso.mystrikingly.com/",
+      "supports": "Official site of the hotel.",
+      "accessed": "2026-12-04"
+    },
+    {
+      "url": "https://www.openstreetmap.org/node/6701072662",
+      "supports": "Coordinates: the OpenStreetMap object of the hotel (© OpenStreetMap contributors, ODbL).",
+      "accessed": "2026-12-04"
+    }
+  ],
+  "verified_by": "Samin",
+  "verified_on": "2026-12-05",
+  "updated": "2026-12-05",
+  "name_en": "CASA Kamakura Espresso&BED",
+  "name_jp": "CASA. KAMAKURA ESPRESSO PUB&BED",
+  "categories": [
+    "general"
+  ],
+  "interests": [],
+  "prefecture": "Kanagawa",
+  "city": "Kamakura",
+  "lat": 35.312954,
+  "lng": 139.5356342,
+  "address": "神奈川県鎌倉市長谷1-15-5",
+  "price_band": "mid",
+  "price_note": "First price shown for a room on the Agoda booking page: from 13,182 yen for the night of 12 January 2027. The house is sold out for the night of 11 January 2027, so that night shows no price.",
+  "amenities": [],
+  "anime_ids": [
+    "slam-dunk"
+  ],
+  "location_ids": [
+    {
+      "id": "hase-dera",
+      "minutes_walk": 4
+    },
+    {
+      "id": "kamakura-great-buddha",
+      "minutes_walk": 7
+    },
+    {
+      "id": "slam-dunk-kamakura-seaside-park",
+      "minutes_walk": 10
+    },
+    {
+      "id": "kamakura-station",
+      "minutes_walk": 22
+    },
+    {
+      "id": "inamuragasaki",
+      "minutes_walk": 26
+    }
+  ],
+  "page": null,
+  "listed_on_stay": false,
+  "booking": {
+    "booking_url": "https://www.agoda.com/en-gb/casa-kamakura-espresso-pub-bed/hotel/kamakura-jp.html",
+    "agoda_url": "https://www.agoda.com/en-gb/casa-kamakura-espresso-pub-bed/hotel/kamakura-jp.html",
+    "trip_url": null,
+    "hotels_url": null
+  },
+  "guest_rating": {
+    "platform": "Agoda",
+    "score": 9.2,
+    "reviews": 658,
+    "source_url": "https://www.agoda.com/en-gb/casa-kamakura-espresso-pub-bed/hotel/kamakura-jp.html"
+  },
+  "notes": "A very small guesthouse of two rooms, one on the ground floor and one above, that an architectural office of its own renovated in a fifty year old house in the middle of Hase; the espresso bar of the same name sat on the ground floor but is closed at the moment, and the house works with breakfast. Each room has its own shower and washbasin, and free drinks are served in the morning. It is two minutes on foot from Hase station and close to Hase-dera and the Great Buddha, so it suits a traveller who wants a private room near the temples rather than a bed in a dormitory, and the guest score on Agoda is among the best of this part of Kamakura. The own site of the house no longer opens and the way to book is through Booking.com or Agoda.",
+  "base_score": {
+    "D": 33.1,
+    "C": 11.2,
+    "A": 16.7,
+    "F": 0,
+    "R": 13.7,
+    "total": 74.6,
+    "computed_on": "2026-12-05"
+  }
+}

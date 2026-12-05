@@ -1,0 +1,99 @@
+{
+  "id": "kario-sasazuka",
+  "type": "hotel",
+  "country": "JP",
+  "status": "verified",
+  "sources": [
+    {
+      "url": "https://booking.staytuned.asia/kario-sasazuka/rooms?lang=ja",
+      "supports": "First price on the booking system of the hotel itself: the double room for one to three people, 35,200 yen a night with tax included, and 28,160 yen for members. The page kept its own default dates instead of 11 January 2027, so this is the usual rate of that room.",
+      "accessed": "2026-12-04"
+    },
+    {
+      "url": "https://www.agoda.com/en-gb/kario-sasazuka/hotel/tokyo-jp.html",
+      "supports": "Agoda: the guest score 8.6 out of 10 from 954 reviews.",
+      "accessed": "2026-12-04"
+    },
+    {
+      "url": "https://staytuned.asia/ja/brands/kario/hotels/kario-sasazuka",
+      "supports": "Official site of the hotel.",
+      "accessed": "2026-12-04"
+    },
+    {
+      "url": "https://www.openstreetmap.org/node/14337953601",
+      "supports": "Coordinates: the OpenStreetMap object of the hotel (© OpenStreetMap contributors, ODbL).",
+      "accessed": "2026-12-04"
+    }
+  ],
+  "verified_by": "Samin",
+  "verified_on": "2026-12-05",
+  "updated": "2026-12-05",
+  "name_en": "KARIO Sasazuka",
+  "name_jp": "KARIO 笹塚",
+  "categories": [
+    "anime-pilgrimage",
+    "general"
+  ],
+  "interests": [],
+  "prefecture": "Tokyo",
+  "city": "Setagaya",
+  "lat": 35.6742673,
+  "lng": 139.6677132,
+  "address": "東京都渋谷区笹塚1-56-7",
+  "price_band": "luxury",
+  "price_note": "First price on the booking system of the hotel itself: the double room for one to three people, 35,200 yen a night with tax included, and 28,160 yen for members. The page kept its own default dates instead of 11 January 2027, so this is the usual rate of that room.",
+  "amenities": [],
+  "anime_ids": [
+    "bocchi-the-rock"
+  ],
+  "location_ids": [
+    {
+      "id": "donguri-hiroba-park",
+      "minutes_walk": 20
+    },
+    {
+      "id": "village-vanguard-shimokitazawa",
+      "minutes_walk": 22
+    },
+    {
+      "id": "shimokitazawa-shelter",
+      "minutes_walk": 24
+    },
+    {
+      "id": "shimokitazawa-curry-festival",
+      "minutes_walk": 22
+    },
+    {
+      "id": "shimokitazawa-station",
+      "minutes_walk": 22
+    },
+    {
+      "id": "shimokitazawa",
+      "minutes_walk": 22
+    }
+  ],
+  "page": null,
+  "listed_on_stay": false,
+  "booking": {
+    "booking_url": "https://booking.staytuned.asia/kario-sasazuka/rooms?lang=ja",
+    "agoda_url": "https://www.agoda.com/en-gb/kario-sasazuka/hotel/tokyo-jp.html",
+    "trip_url": null,
+    "hotels_url": null
+  },
+  "guest_rating": {
+    "platform": "Agoda",
+    "score": 8.6,
+    "reviews": 954,
+    "source_url": "https://www.agoda.com/en-gb/kario-sasazuka/hotel/tokyo-jp.html"
+  },
+  "notes": "An apartment hotel of eighteen rooms with a kitchen, a washing machine and a separate bathroom in every room, one minute on foot from Sasazuka station and about twenty minutes on foot down to Shimokitazawa. Some rooms take five people on a sofa bed, so it works for a family or for a stay of a few weeks, and the staff hand over the keys without a curfew. The guest score of 8.6 on Agoda is one of the higher ones in this part of town.",
+  "base_score": {
+    "D": 36.4,
+    "C": 18.8,
+    "A": 11.4,
+    "F": 0,
+    "R": 9.4,
+    "total": 76,
+    "computed_on": "2026-12-05"
+  }
+}

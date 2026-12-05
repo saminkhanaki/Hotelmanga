@@ -5,7 +5,7 @@
   "status": "verified",
   "verified_by": "Samin",
   "verified_on": "2026-12-03",
-  "updated": "2026-12-03",
+  "updated": "2026-12-05",
   "sources": [
     {
       "url": "https://group.kadokawa.co.jp/information/promotional_topics/article-16025.html",
@@ -44,7 +44,13 @@
   "visit_minutes": 30,
   "free_entry": true,
   "photo_rules": "An operating school: do not enter the grounds during school hours and do not photograph children or staff.",
-  "nearest_hotel_ids": [],
+  "nearest_hotel_ids": [
+    "yasuda-ryokan",
+    "tosawaya-hotel",
+    "izu-nagaoka-hotel-tenbou",
+    "hotel-sun-valley-annex",
+    "new-hakkei-en"
+  ],
   "images": [],
   "notes": ""
 }

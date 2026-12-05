@@ -1,0 +1,103 @@
+{
+  "id": "sotetsu-fresa-inn-ochanomizu-jimbocho",
+  "type": "hotel",
+  "country": "JP",
+  "status": "verified",
+  "sources": [
+    {
+      "url": "https://sotetsu-hotels.com/fresa-inn/jimbocho/rooms/",
+      "supports": "First price on the official site: the booking widget at the top of the page shows the direct rate of the cheapest room for one adult as 28,900 yen a night, on the dates the page itself keeps, 5 to 6 December 2026.",
+      "accessed": "2026-12-04"
+    },
+    {
+      "url": "https://www.agoda.com/en-gb/sotetsu-fresa-inn-ochanomizu-jimbocho/hotel/tokyo-jp.html",
+      "supports": "Agoda: the guest score 8.5 out of 10 from 5712 reviews.",
+      "accessed": "2026-12-04"
+    },
+    {
+      "url": "https://sotetsu-hotels.com/fresa-inn/jimbocho/",
+      "supports": "Official site of the hotel.",
+      "accessed": "2026-12-04"
+    },
+    {
+      "url": "https://www.openstreetmap.org/way/231779093",
+      "supports": "Coordinates: the OpenStreetMap object of the hotel (© OpenStreetMap contributors, ODbL).",
+      "accessed": "2026-12-04"
+    }
+  ],
+  "verified_by": "Samin",
+  "verified_on": "2026-12-05",
+  "updated": "2026-12-05",
+  "name_en": "Sotetsu Fresa Inn Ochanomizu-Jimbocho",
+  "name_jp": "相鉄フレッサイン お茶の水神保町",
+  "categories": [
+    "general"
+  ],
+  "interests": [],
+  "prefecture": "Tokyo",
+  "city": "Bunkyo",
+  "lat": 35.6952392,
+  "lng": 139.760469,
+  "address": "東京都千代田区神田神保町1-19-7",
+  "price_band": "premium",
+  "price_note": "First price on the official site: the booking widget at the top of the page shows the direct rate of the cheapest room for one adult as 28,900 yen a night, on the dates the page itself keeps, 5 to 6 December 2026.",
+  "amenities": [],
+  "anime_ids": [
+    "suzume",
+    "death-note"
+  ],
+  "location_ids": [
+    {
+      "id": "jimbocho-booktown",
+      "minutes_walk": 5
+    },
+    {
+      "id": "ochanomizu-station",
+      "minutes_walk": 10
+    },
+    {
+      "id": "akihabara-electric-town",
+      "minutes_walk": 19
+    },
+    {
+      "id": "gallery-aamo-tokyo-dome-city",
+      "minutes_walk": 21
+    },
+    {
+      "id": "chidorigafuchi-police-box",
+      "minutes_walk": 29
+    },
+    {
+      "id": "kagurazaka",
+      "minutes_walk": 30
+    },
+    {
+      "id": "university-of-tokyo-hongo",
+      "minutes_walk": 30
+    }
+  ],
+  "page": null,
+  "listed_on_stay": false,
+  "booking": {
+    "booking_url": "https://sotetsu-hotels.com/fresa-inn/jimbocho/",
+    "agoda_url": "https://www.agoda.com/en-gb/sotetsu-fresa-inn-ochanomizu-jimbocho/hotel/tokyo-jp.html",
+    "trip_url": null,
+    "hotels_url": null
+  },
+  "guest_rating": {
+    "platform": "Agoda",
+    "score": 8.5,
+    "reviews": 5712,
+    "source_url": "https://www.agoda.com/en-gb/sotetsu-fresa-inn-ochanomizu-jimbocho/hotel/tokyo-jp.html"
+  },
+  "notes": "A business hotel of the Sotetsu Fresa Inn chain, four minutes on foot from the Jimbocho subway station and eight from JR Ochanomizu, standing in the book street of Kanda. The rooms are small and clean, there is a free breakfast bar on the ground floor and a laundry in the basement, which is what a traveller on a short working trip looks for. It is the closest chain hotel to the used bookshops and a good night before a morning in Akihabara.",
+  "base_score": {
+    "D": 40.4,
+    "C": 25.4,
+    "A": 14.5,
+    "F": 0,
+    "R": 9.1,
+    "total": 89.4,
+    "computed_on": "2026-12-05"
+  }
+}

@@ -1,0 +1,95 @@
+{
+  "id": "apa-hotel-akihabara-ekikita",
+  "type": "hotel",
+  "country": "JP",
+  "status": "verified",
+  "sources": [
+    {
+      "url": "https://www.apahotel.com/hotel/syutoken/tokyo/akihabara-ekikita/pricelist/",
+      "supports": "First price on the official site: the price list of the hotel gives the normal rate of the single room from 18,000 yen a night, the double from 29,000 yen and the deluxe twin from 44,000 yen, with the service charge and the tax included.",
+      "accessed": "2026-12-04"
+    },
+    {
+      "url": "https://www.agoda.com/en-gb/apa-hotel-akihabara-ekikita/hotel/tokyo-jp.html",
+      "supports": "Agoda: the guest score 8.5 out of 10 from 6948 reviews.",
+      "accessed": "2026-12-04"
+    },
+    {
+      "url": "https://www.apahotel.com/hotel/syutoken/tokyo/akihabara-ekikita/",
+      "supports": "Official site of the hotel.",
+      "accessed": "2026-12-04"
+    },
+    {
+      "url": "https://www.openstreetmap.org/way/511624809",
+      "supports": "Coordinates: the OpenStreetMap object of the hotel (© OpenStreetMap contributors, ODbL).",
+      "accessed": "2026-12-04"
+    }
+  ],
+  "verified_by": "Samin",
+  "verified_on": "2026-12-05",
+  "updated": "2026-12-05",
+  "name_en": "APA Hotel Akihabara Ekikita",
+  "name_jp": "アパホテル〈秋葉原駅北〉",
+  "categories": [
+    "general"
+  ],
+  "interests": [],
+  "prefecture": "Tokyo",
+  "city": "Bunkyo",
+  "lat": 35.7017397,
+  "lng": 139.7760536,
+  "address": "東京都台東区台東1-29-2",
+  "price_band": "premium",
+  "price_note": "First price on the official site: the price list of the hotel gives the normal rate of the single room from 18,000 yen a night, the double from 29,000 yen and the deluxe twin from 44,000 yen, with the service charge and the tax included.",
+  "amenities": [],
+  "anime_ids": [
+    "suzume",
+    "death-note"
+  ],
+  "location_ids": [
+    {
+      "id": "akihabara-electric-town",
+      "minutes_walk": 9
+    },
+    {
+      "id": "ochanomizu-station",
+      "minutes_walk": 21
+    },
+    {
+      "id": "university-of-tokyo-hongo",
+      "minutes_walk": 26
+    },
+    {
+      "id": "jimbocho-booktown",
+      "minutes_walk": 30
+    },
+    {
+      "id": "ryogoku-edotokyo-museum",
+      "minutes_walk": 31
+    }
+  ],
+  "page": null,
+  "listed_on_stay": false,
+  "booking": {
+    "booking_url": "https://www.apahotel.com/hotel/syutoken/tokyo/akihabara-ekikita/",
+    "agoda_url": "https://www.agoda.com/en-gb/apa-hotel-akihabara-ekikita/hotel/tokyo-jp.html",
+    "trip_url": null,
+    "hotels_url": null
+  },
+  "guest_rating": {
+    "platform": "Agoda",
+    "score": 8.5,
+    "reviews": 6948,
+    "source_url": "https://www.agoda.com/en-gb/apa-hotel-akihabara-ekikita/hotel/tokyo-jp.html"
+  },
+  "notes": "A business hotel of the APA chain with a hundred and eighty-one rooms, five minutes on foot from the Showa-dori exit of JR Akihabara station, with a public bath in the basement and a breakfast buffet that some of the plans include. The rooms are small but the beds are wide, and the house runs with the machine check-in that the chain is known for. It is the handiest address for a night in the electric town, and the rate is the same whatever night of the week it is.",
+  "base_score": {
+    "D": 36.1,
+    "C": 21.9,
+    "A": 14.5,
+    "F": 0,
+    "R": 9.1,
+    "total": 81.6,
+    "computed_on": "2026-12-05"
+  }
+}

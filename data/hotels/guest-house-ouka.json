@@ -1,0 +1,115 @@
+{
+  "id": "guest-house-ouka",
+  "type": "hotel",
+  "country": "JP",
+  "status": "verified",
+  "sources": [
+    {
+      "url": "https://guesthouse-ouka.com/price.html",
+      "supports": "First price on the official site: the dormitory bed for one person is 4,200 yen, tax included; the single room is 5,400 yen.",
+      "accessed": "2026-12-04"
+    },
+    {
+      "url": "https://www.agoda.com/en-gb/guest-house-ouka/hotel/takayama-jp.html",
+      "supports": "Agoda: the guest score 9.1 out of 10 from 2668 reviews.",
+      "accessed": "2026-12-04"
+    },
+    {
+      "url": "http://guesthouse-ouka.com",
+      "supports": "Official site of the hotel.",
+      "accessed": "2026-12-04"
+    },
+    {
+      "url": "https://www.openstreetmap.org/node/11878532169",
+      "supports": "Coordinates: the OpenStreetMap object of the hotel (© OpenStreetMap contributors, ODbL).",
+      "accessed": "2026-12-04"
+    }
+  ],
+  "verified_by": "Samin",
+  "verified_on": "2026-12-05",
+  "updated": "2026-12-05",
+  "name_en": "Guest House Ouka",
+  "name_jp": "飛騨高山ゲストハウス桜花",
+  "categories": [
+    "anime-pilgrimage",
+    "general"
+  ],
+  "interests": [],
+  "prefecture": "Gifu",
+  "city": "Takayama",
+  "lat": 36.1469119,
+  "lng": 137.2515831,
+  "address": "岐阜県高山市花岡町2丁目36番",
+  "price_band": "budget",
+  "price_note": "First price on the official site: the dormitory bed for one person is 4,200 yen, tax included; the single room is 5,400 yen.",
+  "amenities": [],
+  "anime_ids": [
+    "hyouka"
+  ],
+  "location_ids": [
+    {
+      "id": "takayama-miyagawa-morning-market",
+      "minutes_walk": 11
+    },
+    {
+      "id": "takayama-station",
+      "minutes_walk": 9
+    },
+    {
+      "id": "takayama-matsuri-float-museum",
+      "minutes_walk": 14
+    },
+    {
+      "id": "sakuragaoka-hachiman-shrine",
+      "minutes_walk": 15
+    },
+    {
+      "id": "hyouka-bagpipe",
+      "minutes_walk": 17
+    },
+    {
+      "id": "hyouka-kissa-o-katsu",
+      "minutes_walk": 16
+    },
+    {
+      "id": "takayama-sanmachi",
+      "minutes_walk": 17
+    },
+    {
+      "id": "takayama-city-library",
+      "minutes_walk": 17
+    },
+    {
+      "id": "hyouka-hida-high-school",
+      "minutes_walk": 21
+    },
+    {
+      "id": "hyouka-hie-shrine",
+      "minutes_walk": 31
+    }
+  ],
+  "page": null,
+  "listed_on_stay": false,
+  "booking": {
+    "booking_url": "http://guesthouse-ouka.com",
+    "agoda_url": "https://www.agoda.com/en-gb/guest-house-ouka/hotel/takayama-jp.html",
+    "trip_url": null,
+    "hotels_url": null
+  },
+  "guest_rating": {
+    "platform": "Agoda",
+    "score": 9.1,
+    "reviews": 2668,
+    "source_url": "https://www.agoda.com/en-gb/guest-house-ouka/hotel/takayama-jp.html"
+  },
+  "notes": "The best-known guesthouse in the Hyouka area and the one the anime fans book: a dormitory and a handful of small rooms in a house near the city hall, eight minutes on foot from JR Takayama Station. It is the cheapest sleep in the cluster and the easiest base for the old town, the Miyagawa morning market and the library.",
+  "base_score": {
+    "D": 31.8,
+    "C": 14.3,
+    "A": 16,
+    "F": 0,
+    "R": 13.3,
+    "total": 75.3,
+    "computed_on": "2026-12-05"
+  }
+}

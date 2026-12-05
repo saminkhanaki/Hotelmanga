@@ -1,0 +1,99 @@
+{
+  "id": "mustard-hotel-shimokitazawa",
+  "type": "hotel",
+  "country": "JP",
+  "status": "verified",
+  "sources": [
+    {
+      "url": "https://go-mustardhotel.reservation.jp/en/hotels/mustardhotel-shimokitazawa/plans/10169740?adults=2&checkin_date=20270111&checkout_date=20270112&children=0&room_id=10044394&rooms=1&show_facility=1",
+      "supports": "First price on the official booking engine for the night of 11 January 2027: the early-bird plan for a superior double bedroom, room only, tax and fee included, about 22,050 yen for one room for two people.",
+      "accessed": "2026-12-04"
+    },
+    {
+      "url": "https://www.agoda.com/en-gb/mustard-hotel-shimokitazawa/hotel/tokyo-jp.html",
+      "supports": "Agoda: the guest score 8.7 out of 10 from 4607 reviews.",
+      "accessed": "2026-12-04"
+    },
+    {
+      "url": "https://mustardhotel.com/shimokitazawa/",
+      "supports": "Official site of the hotel.",
+      "accessed": "2026-12-04"
+    },
+    {
+      "url": "https://www.openstreetmap.org/way/1106863943",
+      "supports": "Coordinates: the OpenStreetMap object of the hotel (© OpenStreetMap contributors, ODbL).",
+      "accessed": "2026-12-04"
+    }
+  ],
+  "verified_by": "Samin",
+  "verified_on": "2026-12-05",
+  "updated": "2026-12-05",
+  "name_en": "MUSTARD HOTEL SHIMOKITAZAWA",
+  "name_jp": "マスタードホテル下北沢",
+  "categories": [
+    "anime-pilgrimage",
+    "general"
+  ],
+  "interests": [],
+  "prefecture": "Tokyo",
+  "city": "Setagaya",
+  "lat": 35.6643822,
+  "lng": 139.6713409,
+  "address": "東京都世田谷区北沢3-9-19",
+  "price_band": "premium",
+  "price_note": "First price on the official booking engine for the night of 11 January 2027: the early-bird plan for a superior double bedroom, room only, tax and fee included, about 22,050 yen for one room for two people.",
+  "amenities": [],
+  "anime_ids": [
+    "bocchi-the-rock"
+  ],
+  "location_ids": [
+    {
+      "id": "donguri-hiroba-park",
+      "minutes_walk": 4
+    },
+    {
+      "id": "shimokitazawa-shelter",
+      "minutes_walk": 5
+    },
+    {
+      "id": "village-vanguard-shimokitazawa",
+      "minutes_walk": 5
+    },
+    {
+      "id": "shimokitazawa-curry-festival",
+      "minutes_walk": 8
+    },
+    {
+      "id": "shimokitazawa-station",
+      "minutes_walk": 8
+    },
+    {
+      "id": "shimokitazawa",
+      "minutes_walk": 8
+    }
+  ],
+  "page": null,
+  "listed_on_stay": false,
+  "booking": {
+    "booking_url": "https://go-mustardhotel.reservation.jp/en/hotels/mustardhotel-shimokitazawa/rooms",
+    "agoda_url": "https://www.agoda.com/en-gb/mustard-hotel-shimokitazawa/hotel/tokyo-jp.html",
+    "trip_url": null,
+    "hotels_url": null
+  },
+  "guest_rating": {
+    "platform": "Agoda",
+    "score": 8.7,
+    "reviews": 4607,
+    "source_url": "https://www.agoda.com/en-gb/mustard-hotel-shimokitazawa/hotel/tokyo-jp.html"
+  },
+  "notes": "A design hotel of sixty rooms on the old railway strip north of Shimokitazawa, one minute on foot from Higashikitazawa and five from Shimokitazawa, built for the town rather than for the traveller. The rooms go from a bunk-bed type under a high ceiling to a deluxe twin with a balcony, and the ground floor holds a coffee roastery and a bar that stays open in the evening. It suits someone who wants to sleep in the middle of the second-hand clothes and record shops of the district.",
+  "base_score": {
+    "D": 41,
+    "C": 20.5,
+    "A": 14.1,
+    "F": 0,
+    "R": 9.8,
+    "total": 85.3,
+    "computed_on": "2026-12-05"
+  }
+}

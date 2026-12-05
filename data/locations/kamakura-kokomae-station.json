@@ -5,7 +5,7 @@
   "status": "verified",
   "verified_by": "Samin",
   "verified_on": "2026-12-03",
-  "updated": "2026-12-03",
+  "updated": "2026-12-05",
   "sources": [
     {
       "url": "https://www.anitabi.jp/works/6",
@@ -49,7 +49,13 @@
   "visit_minutes": 15,
   "free_entry": true,
   "photo_rules": "Small platform - photograph from the end of the platform and do not block the boarding point.",
-  "nearest_hotel_ids": [],
+  "nearest_hotel_ids": [
+    "kamakura-park-hotel",
+    "ajisai-so",
+    "kamakura-rakuan",
+    "iza-kamakura-guest-house-and-bar",
+    "casa-kamakura-espressobed"
+  ],
   "images": [],
   "notes": "scene reference: EP1 and the confession walk (AniTabi anime pilgrimage map)"
 }

@@ -5,7 +5,7 @@
   "status": "verified",
   "verified_by": "Samin",
   "verified_on": "2026-12-03",
-  "updated": "2026-12-03",
+  "updated": "2026-12-05",
   "sources": [
     {
       "url": "https://ja.wikipedia.org/wiki/%E6%98%8E%E6%B2%BB%E7%A5%9E%E5%AE%AE",
@@ -38,7 +38,13 @@
   "visit_minutes": 60,
   "free_entry": true,
   "photo_rules": "Free entry. Keep quiet in the worship area; no photography inside the shrine buildings.",
-  "nearest_hotel_ids": [],
+  "nearest_hotel_ids": [
+    "the-millennials-shibuya",
+    "shibuya-hotel-en",
+    "petit-bali-forest-shinjuku-sanchome",
+    "9h-nine-hours-woman-shinjuku",
+    "sakura-hotel-hatagaya"
+  ],
   "images": [],
   "notes": "Traditional culture / otaku-area location (no anime link). OSM name: 明治神宮(原宿駅). Point fixed in 2-m4 round 2: point was a bus stop at Harajuku Station; now the shrine."
 }

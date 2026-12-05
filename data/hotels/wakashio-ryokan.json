@@ -22,7 +22,7 @@
   ],
   "verified_by": "Samin",
   "verified_on": "2026-12-03",
-  "updated": "2026-12-03",
+  "updated": "2026-12-05",
   "name_en": "Wakashio Ryokan (Katsugyo Ryori Ryokan Wakashio)",
   "name_jp": "活魚料理旅館 若潮 / 旅館 若潮",
   "categories": [
@@ -46,7 +46,12 @@
     "shuttle"
   ],
   "anime_ids": [],
-  "location_ids": [],
+  "location_ids": [
+    {
+      "id": "naruto-station",
+      "minutes_walk": 192
+    }
+  ],
   "page": "stay/wakashio-ryokan.html",
   "listed_on_stay": false,
   "booking": {

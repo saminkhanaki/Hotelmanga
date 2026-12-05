@@ -5,7 +5,7 @@
   "status": "verified",
   "verified_by": "Samin",
   "verified_on": "2026-12-03",
-  "updated": "2026-12-03",
+  "updated": "2026-12-05",
   "sources": [
     {
       "url": "https://ja.wikipedia.org/wiki/%E4%B8%89%E4%BF%9D%E3%81%AE%E6%9D%BE%E5%8E%9F",
@@ -37,7 +37,11 @@
   "visit_minutes": 90,
   "free_entry": true,
   "photo_rules": "Free to walk along the shore path. Do not climb or tie things to the old pine trees.",
-  "nearest_hotel_ids": [],
+  "nearest_hotel_ids": [
+    "yasuda-ryokan",
+    "tosawaya-hotel",
+    "izu-nagaoka-hotel-tenbou"
+  ],
   "images": [],
   "notes": "Traditional culture / otaku-area location (no anime link). OSM name: 三保の松原."
 }

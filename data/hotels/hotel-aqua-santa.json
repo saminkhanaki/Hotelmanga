@@ -1,0 +1,73 @@
+{
+  "id": "hotel-aqua-santa",
+  "type": "hotel",
+  "country": "JP",
+  "status": "verified",
+  "sources": [
+    {
+      "url": "https://www.bocca1.com/plan/",
+      "supports": "First price on the official site price table: 11,000 yen for one night in a semi double room with the set dinner (one person).",
+      "accessed": "2026-12-04"
+    },
+    {
+      "url": "https://www.bocca1.com/",
+      "supports": "Official site of the hotel.",
+      "accessed": "2026-12-04"
+    },
+    {
+      "url": "https://www.openstreetmap.org/node/6673911909",
+      "supports": "Coordinates: the OpenStreetMap object of the hotel (© OpenStreetMap contributors, ODbL).",
+      "accessed": "2026-12-04"
+    }
+  ],
+  "verified_by": "Samin",
+  "verified_on": "2026-12-05",
+  "updated": "2026-12-05",
+  "name_en": "Hotel Aqua Santa",
+  "name_jp": "ホテル・アクアサンタ",
+  "categories": [
+    "general"
+  ],
+  "interests": [],
+  "prefecture": "Shizuoka",
+  "city": "Numazu",
+  "lat": 35.0358912,
+  "lng": 138.937904,
+  "address": "静岡県伊豆の国市古奈351-1",
+  "price_band": "mid",
+  "price_note": "First price on the official site price table: 11,000 yen for one night in a semi double room with the set dinner (one person).",
+  "amenities": [],
+  "anime_ids": [
+    "love-live-sunshine"
+  ],
+  "location_ids": [
+    {
+      "id": "numazu-station",
+      "minutes_walk": 166
+    }
+  ],
+  "page": null,
+  "listed_on_stay": false,
+  "booking": {
+    "booking_url": "https://www.bocca1.com/",
+    "agoda_url": null,
+    "trip_url": "https://www.trip.com/hotels/izunokuni-hotel-detail-10521121/hotel-acqua-santa",
+    "hotels_url": null
+  },
+  "guest_rating": {
+    "platform": "Google",
+    "score": 7.6,
+    "reviews": 91,
+    "source_url": "https://www.google.com/maps/search/?api=1&query=%E3%83%9B%E3%83%86%E3%83%AB%E3%83%BB%E3%82%A2%E3%82%AF%E3%82%A2%E3%82%B5%E3%83%B3%E3%82%BF%20%E6%B2%BC%E6%B4%A5"
+  },
+  "notes": "A small grown up hotel in the hills above the hot spring town, built for people who want to grow vegetables and cook with the local produce. The price list is clear, the room only plan starts below the dinner plans and the kitchen is the centre of the stay. It suits travellers who want a quiet base with a garden rather than a traditional inn.",
+  "base_score": {
+    "D": 15.2,
+    "C": 3.5,
+    "A": 16.7,
+    "F": 0,
+    "R": 5.8,
+    "total": 41.1,
+    "computed_on": "2026-12-05"
+  }
+}

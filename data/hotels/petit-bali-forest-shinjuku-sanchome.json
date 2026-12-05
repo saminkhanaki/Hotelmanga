@@ -1,0 +1,102 @@
+{
+  "id": "petit-bali-forest-shinjuku-sanchome",
+  "type": "hotel",
+  "country": "JP",
+  "status": "verified",
+  "sources": [
+    {
+      "url": "https://www.balian.jp/shop/pb-forest-shinjuku-sanchome/",
+      "supports": "First price on the official site: the comfort type room for a night starts at 13,800 yen and the same room for a short rest is 7,300 yen, while the petit type is 11,800 yen for a night.",
+      "accessed": "2026-12-04"
+    },
+    {
+      "url": "https://www.agoda.com/en-gb/petit-bali-forest-shinjuku-sanchome/hotel/tokyo-jp.html",
+      "supports": "Agoda: the guest score 8.5 out of 10 from 386 reviews.",
+      "accessed": "2026-12-04"
+    },
+    {
+      "url": "https://www.balian.jp/shop/pb-forest-shinjuku-sanchome",
+      "supports": "Official site of the hotel.",
+      "accessed": "2026-12-04"
+    },
+    {
+      "url": "https://www.openstreetmap.org/node/13775343663",
+      "supports": "Coordinates: the OpenStreetMap object of the hotel (© OpenStreetMap contributors, ODbL).",
+      "accessed": "2026-12-04"
+    }
+  ],
+  "verified_by": "Samin",
+  "verified_on": "2026-12-05",
+  "updated": "2026-12-05",
+  "name_en": "Petit Bali Forest Shinjuku Sanchome",
+  "name_jp": "ホテルプティバリフォレスト新宿3丁目店",
+  "categories": [
+    "anime-pilgrimage",
+    "general"
+  ],
+  "interests": [],
+  "prefecture": "Tokyo",
+  "city": "Shibuya",
+  "lat": 35.690552,
+  "lng": 139.7066339,
+  "address": "東京都新宿区新宿3-8-10",
+  "price_band": "mid",
+  "price_note": "First price on the official site: the comfort type room for a night starts at 13,800 yen and the same room for a short rest is 7,300 yen, while the petit type is 11,800 yen for a night.",
+  "amenities": [],
+  "anime_ids": [
+    "death-note",
+    "your-name",
+    "jujutsu-kaisen",
+    "weathering-with-you"
+  ],
+  "location_ids": [
+    {
+      "id": "kinokuniya-shinjuku",
+      "minutes_walk": 6
+    },
+    {
+      "id": "shinjuku-station-south",
+      "minutes_walk": 8
+    },
+    {
+      "id": "shinjuku-sumitomo-building",
+      "minutes_walk": 20
+    },
+    {
+      "id": "suga-shrine-otokozaka",
+      "minutes_walk": 24
+    },
+    {
+      "id": "shinanocho-footbridge",
+      "minutes_walk": 28
+    },
+    {
+      "id": "meiji-jingu",
+      "minutes_walk": 28
+    }
+  ],
+  "page": null,
+  "listed_on_stay": false,
+  "booking": {
+    "booking_url": "https://www.balian.jp/shop/pb-forest-shinjuku-sanchome",
+    "agoda_url": "https://www.agoda.com/en-gb/petit-bali-forest-shinjuku-sanchome/hotel/tokyo-jp.html",
+    "trip_url": null,
+    "hotels_url": null
+  },
+  "guest_rating": {
+    "platform": "Agoda",
+    "score": 8.5,
+    "reviews": 386,
+    "source_url": "https://www.agoda.com/en-gb/petit-bali-forest-shinjuku-sanchome/hotel/tokyo-jp.html"
+  },
+  "notes": "A love hotel of the Balian group, the kind of house that lets rooms by the hour as well as by the night, one minute on foot from the Shinjuku Sanchome station and a short walk from the shopping street of the same name. The rooms are done in a Balinese resort style with heavy curtains, a wide bed and a big bath, and the house is often used for girls' nights out and for couples. It suits a traveller who wants a private room with its own bathroom in the middle of the town without paying for a full hotel. The guest score of 8.5 out of 10 on Agoda comes from nearly four hundred reviews.",
+  "base_score": {
+    "D": 33.9,
+    "C": 25.4,
+    "A": 13.4,
+    "F": 0,
+    "R": 9.1,
+    "total": 81.8,
+    "computed_on": "2026-12-05"
+  }
+}

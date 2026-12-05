@@ -5,7 +5,7 @@
   "status": "verified",
   "verified_by": "Samin",
   "verified_on": "2026-12-03",
-  "updated": "2026-12-03",
+  "updated": "2026-12-05",
   "sources": [
     {
       "url": "https://ja.wikipedia.org/wiki/%E9%8E%8C%E5%80%89%E9%AB%98%E6%A0%A1%E5%89%8D%E9%A7%85",
@@ -59,7 +59,13 @@
   "visit_minutes": 45,
   "free_entry": true,
   "photo_rules": "A working railway and a public road: never stand on the tracks, do not lean into the crossing, and keep the shot brief so the roadway stays clear.",
-  "nearest_hotel_ids": [],
+  "nearest_hotel_ids": [
+    "kamakura-park-hotel",
+    "ajisai-so",
+    "kamakura-rakuan",
+    "iza-kamakura-guest-house-and-bar",
+    "casa-kamakura-espressobed"
+  ],
   "images": [],
   "notes": ""
 }

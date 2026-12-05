@@ -1,0 +1,94 @@
+{
+  "id": "guesthouse-shibafu",
+  "type": "hotel",
+  "country": "JP",
+  "status": "verified",
+  "sources": [
+    {
+      "url": "https://www.agoda.com/en-gb/search?city=107284&locale=en-gb&checkIn=2027-01-11&checkOut=2027-01-12&rooms=1&adults=2&textToSearch=&currency=JPY&productType=-1",
+      "supports": "First price shown for a room on the Agoda list of hotels in Kamakura for the night of 11 January 2027, one room and two adults: about 12,455 yen per night. The official site shows the room types but no price without a date.",
+      "accessed": "2026-12-04"
+    },
+    {
+      "url": "https://www.agoda.com/en-gb/guesthouse-shibafu/hotel/all/kamakura-jp.html",
+      "supports": "Agoda: the guest score 9 out of 10 from 167 reviews.",
+      "accessed": "2026-12-04"
+    },
+    {
+      "url": "https://www.chillnn.com/ja/18cfc0e16fd1d5",
+      "supports": "Official site of the hotel.",
+      "accessed": "2026-12-04"
+    },
+    {
+      "url": "https://www.openstreetmap.org/node/13140657401",
+      "supports": "Coordinates: the OpenStreetMap object of the hotel (© OpenStreetMap contributors, ODbL).",
+      "accessed": "2026-12-04"
+    }
+  ],
+  "verified_by": "Samin",
+  "verified_on": "2026-12-05",
+  "updated": "2026-12-05",
+  "name_en": "guesthouse SHIBAFU",
+  "name_jp": "ゲストハウスSHIBAFU",
+  "categories": [
+    "general"
+  ],
+  "interests": [],
+  "prefecture": "Kanagawa",
+  "city": "Kamakura",
+  "lat": 35.3136418,
+  "lng": 139.5354552,
+  "address": "神奈川県鎌倉市長谷1-15-22",
+  "price_band": "mid",
+  "price_note": "First price shown for a room on the Agoda list of hotels in Kamakura for the night of 11 January 2027, one room and two adults: about 12,455 yen per night. The official site shows the room types but no price without a date.",
+  "amenities": [],
+  "anime_ids": [
+    "slam-dunk"
+  ],
+  "location_ids": [
+    {
+      "id": "hase-dera",
+      "minutes_walk": 5
+    },
+    {
+      "id": "kamakura-great-buddha",
+      "minutes_walk": 5
+    },
+    {
+      "id": "slam-dunk-kamakura-seaside-park",
+      "minutes_walk": 14
+    },
+    {
+      "id": "kamakura-station",
+      "minutes_walk": 23
+    },
+    {
+      "id": "inamuragasaki",
+      "minutes_walk": 27
+    }
+  ],
+  "page": null,
+  "listed_on_stay": false,
+  "booking": {
+    "booking_url": "https://www.chillnn.com/ja/18cfc0e16fd1d5/plan/18cfd85c3dc260",
+    "agoda_url": "https://www.agoda.com/en-gb/guesthouse-shibafu/hotel/all/kamakura-jp.html",
+    "trip_url": null,
+    "hotels_url": null
+  },
+  "guest_rating": {
+    "platform": "Agoda",
+    "score": 9,
+    "reviews": 167,
+    "source_url": "https://www.agoda.com/en-gb/guesthouse-shibafu/hotel/all/kamakura-jp.html"
+  },
+  "notes": "A guesthouse of the CHILLNN group, run as one of their small houses in the lanes behind Hase-dera, five minutes on foot from the beach and from the Hase station. The house has its own bar and beer place, GreenSward, and the Agoda score of 9.0 is one of the best in this part of Kamakura.",
+  "base_score": {
+    "D": 32.9,
+    "C": 11.2,
+    "A": 16.7,
+    "F": 0,
+    "R": 12,
+    "total": 72.7,
+    "computed_on": "2026-12-05"
+  }
+}

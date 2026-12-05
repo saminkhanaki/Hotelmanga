@@ -1,0 +1,98 @@
+{
+  "id": "imano-tokyo-hostel",
+  "type": "hotel",
+  "country": "JP",
+  "status": "verified",
+  "sources": [
+    {
+      "url": "https://d-reserve.jp/calendar?hotelCode=0000001149",
+      "supports": "First price on the official booking system of the hostel: one bed in the dormitory of ten beds for men is 10,890 yen for a night on 6 December 2026, and 10,296 yen in the smaller dormitory; the calendar of the site could not be moved to 11 January 2027, so the rate of that night was not read.",
+      "accessed": "2026-12-04"
+    },
+    {
+      "url": "https://www.agoda.com/en-gb/imano-tokyo-hostel/hotel/tokyo-jp.html",
+      "supports": "Agoda: the guest score 8.3 out of 10 from 3774 reviews.",
+      "accessed": "2026-12-04"
+    },
+    {
+      "url": "https://imano.jp/shinjuku/",
+      "supports": "Official site of the hotel.",
+      "accessed": "2026-12-04"
+    },
+    {
+      "url": "https://www.openstreetmap.org/node/5834414704",
+      "supports": "Coordinates: the OpenStreetMap object of the hotel (© OpenStreetMap contributors, ODbL).",
+      "accessed": "2026-12-04"
+    }
+  ],
+  "verified_by": "Samin",
+  "verified_on": "2026-12-05",
+  "updated": "2026-12-05",
+  "name_en": "Imano Tokyo Hostel",
+  "name_jp": "IMANO東京ホステル",
+  "categories": [
+    "anime-pilgrimage",
+    "general"
+  ],
+  "interests": [],
+  "prefecture": "Tokyo",
+  "city": "Shibuya",
+  "lat": 35.6935557,
+  "lng": 139.7077718,
+  "address": "東京都新宿区新宿5-12-2",
+  "price_band": "mid",
+  "price_note": "First price on the official booking system of the hostel: one bed in the dormitory of ten beds for men is 10,890 yen for a night on 6 December 2026, and 10,296 yen in the smaller dormitory; the calendar of the site could not be moved to 11 January 2027, so the rate of that night was not read.",
+  "amenities": [],
+  "anime_ids": [
+    "death-note",
+    "your-name",
+    "jujutsu-kaisen",
+    "weathering-with-you"
+  ],
+  "location_ids": [
+    {
+      "id": "kinokuniya-shinjuku",
+      "minutes_walk": 11
+    },
+    {
+      "id": "shinjuku-station-south",
+      "minutes_walk": 14
+    },
+    {
+      "id": "shinjuku-sumitomo-building",
+      "minutes_walk": 28
+    },
+    {
+      "id": "suga-shrine-otokozaka",
+      "minutes_walk": 29
+    },
+    {
+      "id": "shinanocho-footbridge",
+      "minutes_walk": 32
+    }
+  ],
+  "page": null,
+  "listed_on_stay": false,
+  "booking": {
+    "booking_url": "https://imano.jp/shinjuku/",
+    "agoda_url": "https://www.agoda.com/en-gb/imano-tokyo-hostel/hotel/tokyo-jp.html",
+    "trip_url": null,
+    "hotels_url": null
+  },
+  "guest_rating": {
+    "platform": "Agoda",
+    "score": 8.3,
+    "reviews": 3774,
+    "source_url": "https://www.agoda.com/en-gb/imano-tokyo-hostel/hotel/tokyo-jp.html"
+  },
+  "notes": "A hostel in a quiet back street of Shinjuku, about seven minutes on foot from the south exit of the station, in a small building with a café and a bar on the ground floor and a long working table upstairs. The dormitories come in several sizes, some of them for women only, and there are a few family rooms, while the open kitchen is shared by everybody, which is why many people who stay a week eat here. The guest score of 8.3 out of 10 on Agoda comes from about 3,800 reviews.",
+  "base_score": {
+    "D": 32,
+    "C": 25.3,
+    "A": 11.3,
+    "F": 0,
+    "R": 8.3,
+    "total": 77,
+    "computed_on": "2026-12-05"
+  }
+}

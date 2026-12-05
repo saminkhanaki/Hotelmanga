@@ -22,7 +22,7 @@
   ],
   "verified_by": "Samin",
   "verified_on": "2026-12-03",
-  "updated": "2026-12-03",
+  "updated": "2026-12-05",
   "name_en": "Anshin Oyado Akihabara",
   "name_jp": "安心お宿 秋葉原店",
   "categories": [
@@ -44,7 +44,28 @@
     "breakfast"
   ],
   "anime_ids": [],
-  "location_ids": [],
+  "location_ids": [
+    {
+      "id": "akihabara-electric-town",
+      "minutes_walk": 7
+    },
+    {
+      "id": "ochanomizu-station",
+      "minutes_walk": 8
+    },
+    {
+      "id": "jimbocho-booktown",
+      "minutes_walk": 24
+    },
+    {
+      "id": "university-of-tokyo-hongo",
+      "minutes_walk": 29
+    },
+    {
+      "id": "gallery-aamo-tokyo-dome-city",
+      "minutes_walk": 26
+    }
+  ],
   "page": "stay/anshin-oyado-akihabara.html",
   "listed_on_stay": true,
   "booking": {

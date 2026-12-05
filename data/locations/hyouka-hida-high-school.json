@@ -5,7 +5,7 @@
   "status": "verified",
   "verified_by": "Samin",
   "verified_on": "2026-12-03",
-  "updated": "2026-12-03",
+  "updated": "2026-12-05",
   "sources": [
     {
       "url": "https://www.hidatakayama.or.jp/modelCourse/detail_35.html",
@@ -44,7 +44,13 @@
   "visit_minutes": 40,
   "free_entry": true,
   "photo_rules": "A working school: view it from outside, do not enter the grounds or photograph students and teachers.",
-  "nearest_hotel_ids": [],
+  "nearest_hotel_ids": [
+    "guest-house-ouka",
+    "ryokan-asunaro",
+    "hida-hotel-plaza",
+    "rikka-baba",
+    "rickshaw-inn"
+  ],
   "images": [],
   "notes": "Scene reference: hyouka EP5 (Anime Pilgrimage spot list)."
 }

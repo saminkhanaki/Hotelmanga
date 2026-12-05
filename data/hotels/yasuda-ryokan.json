@@ -17,7 +17,7 @@
   ],
   "verified_by": "Samin",
   "verified_on": "2026-12-03",
-  "updated": "2026-12-03",
+  "updated": "2026-12-05",
   "name_en": "Yasuda Ryokan",
   "name_jp": "安田屋旅館",
   "categories": [
@@ -40,7 +40,32 @@
     "breakfast"
   ],
   "anime_ids": [],
-  "location_ids": [],
+  "location_ids": [
+    {
+      "id": "yasudaya-inn",
+      "minutes_walk": 1
+    },
+    {
+      "id": "mizu-sea-paradise",
+      "minutes_walk": 2
+    },
+    {
+      "id": "love-live-mitsu-no-ura-info-center",
+      "minutes_walk": 8
+    },
+    {
+      "id": "nagai-saki-junior-high",
+      "minutes_walk": 20
+    },
+    {
+      "id": "love-live-nagasaki-school",
+      "minutes_walk": 21
+    },
+    {
+      "id": "awashima-marine-park",
+      "minutes_walk": 26
+    }
+  ],
   "page": "stay/yasuda-ryokan.html",
   "listed_on_stay": true,
   "booking": {

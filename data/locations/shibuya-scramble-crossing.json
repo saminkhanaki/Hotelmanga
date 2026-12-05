@@ -5,7 +5,7 @@
   "status": "verified",
   "verified_by": "Samin",
   "verified_on": "2026-12-03",
-  "updated": "2026-12-03",
+  "updated": "2026-12-05",
   "sources": [
     {
       "url": "https://jujutsukaisen.jp/news/20230904_01.php",
@@ -56,7 +56,13 @@
   "visit_minutes": 30,
   "free_entry": true,
   "photo_rules": "Never stand in the crossing itself - use the corners and the pedestrian decks.",
-  "nearest_hotel_ids": [],
+  "nearest_hotel_ids": [
+    "the-millennials-shibuya",
+    "shibuya-hotel-en",
+    "dormy-inn-express-meguro-aobadai",
+    "mustard-hotel-shimokitazawa",
+    "remm-roppongi"
+  ],
   "images": [],
   "notes": "Merged with duplicate record \"shibuya-crossing\" (same place) in 2-m4."
 }

@@ -11,3 +11,4 @@ jobs:
         with:
           node-version: 20
       - run: node scripts/validate-data.mjs
+      - run: node scripts/build-index.mjs --check

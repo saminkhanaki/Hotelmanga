@@ -5,7 +5,7 @@
   "status": "verified",
   "verified_by": "Samin",
   "verified_on": "2026-12-03",
-  "updated": "2026-12-03",
+  "updated": "2026-12-05",
   "sources": [
     {
       "url": "https://www.city.uji.kyoto.jp/site/murasaki/73332.html",
@@ -54,7 +54,11 @@
   "visit_minutes": 90,
   "free_entry": true,
   "photo_rules": "Mountain path - watch your step in the dark and take your rubbish with you.",
-  "nearest_hotel_ids": [],
+  "nearest_hotel_ids": [
+    "hotel-tavinos-kyoto",
+    "nara-hotel",
+    "quintessa-osaka-shinsaibashi"
+  ],
   "images": [],
   "notes": "scene reference: the hillside scene (AniTabi anime pilgrimage map) Merged with duplicate record \"sound-euphonium-daikichi-yama\" (same place) in 2-m4. Point fixed in 2-m4 round 2: point was a signpost; now the lookout itself."
 }

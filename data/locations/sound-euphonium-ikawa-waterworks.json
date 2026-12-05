@@ -5,7 +5,7 @@
   "status": "verified",
   "verified_by": "Samin",
   "verified_on": "2026-12-03",
-  "updated": "2026-12-03",
+  "updated": "2026-12-05",
   "sources": [
     {
       "url": "https://www.city.uji.kyoto.jp/site/murasaki/70217.html",
@@ -44,7 +44,11 @@
   "visit_minutes": 45,
   "free_entry": true,
   "photo_rules": "Free to view from the public paths and the bridge. Do not climb down onto the channel bed or the machinery.",
-  "nearest_hotel_ids": [],
+  "nearest_hotel_ids": [
+    "hotel-tavinos-kyoto",
+    "nara-hotel",
+    "quintessa-osaka-shinsaibashi"
+  ],
   "images": [],
   "notes": ""
 }

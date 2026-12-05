@@ -5,7 +5,7 @@
   "status": "verified",
   "verified_by": "Samin",
   "verified_on": "2026-12-03",
-  "updated": "2026-12-03",
+  "updated": "2026-12-05",
   "sources": [
     {
       "url": "https://www.nankai.co.jp/traffic/station/koyasan.html",
@@ -37,7 +37,11 @@
   "visit_minutes": 180,
   "free_entry": true,
   "photo_rules": "The town is free to walk; temple interiors are usually visible from the doorway - do not enter during services.",
-  "nearest_hotel_ids": [],
+  "nearest_hotel_ids": [
+    "quintessa-osaka-shinsaibashi",
+    "nara-hotel",
+    "pension-yamaichiya-awaji"
+  ],
   "images": [],
   "notes": "Traditional culture / otaku-area location (no anime link). OSM name: 高野山. Point fixed in 2-m4 round 2: Samin: the point was Koyasan cable-car station, 2 km from the temples and nothing to see. Now Kongobu-ji (金剛峯寺), the head temple in the middle of the town."
 }

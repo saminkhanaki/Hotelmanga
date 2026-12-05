@@ -5,7 +5,7 @@
   "status": "verified",
   "verified_by": "Samin",
   "verified_on": "2026-12-03",
-  "updated": "2026-12-03",
+  "updated": "2026-12-05",
   "sources": [
     {
       "url": "https://hida-kankou.jp/courses/73",
@@ -44,7 +44,11 @@
   "visit_minutes": 20,
   "free_entry": true,
   "photo_rules": "Ask at the counter before taking interior photos, and do not photograph other readers.",
-  "nearest_hotel_ids": [],
+  "nearest_hotel_ids": [
+    "guest-house-ouka",
+    "hida-hotel-plaza",
+    "ryokan-asunaro"
+  ],
   "images": [],
   "notes": ""
 }

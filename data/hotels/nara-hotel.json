@@ -17,7 +17,7 @@
   ],
   "verified_by": "Samin",
   "verified_on": "2026-12-03",
-  "updated": "2026-12-03",
+  "updated": "2026-12-05",
   "name_en": "Nara Hotel",
   "name_jp": "奈良ホテル",
   "categories": [
@@ -36,7 +36,16 @@
     "restaurant"
   ],
   "anime_ids": [],
-  "location_ids": [],
+  "location_ids": [
+    {
+      "id": "todaiji",
+      "minutes_walk": 23
+    },
+    {
+      "id": "nara-park",
+      "minutes_walk": 38
+    }
+  ],
   "page": "stay/nara-hotel.html",
   "listed_on_stay": true,
   "booking": {

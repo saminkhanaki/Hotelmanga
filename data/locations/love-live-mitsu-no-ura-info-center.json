@@ -5,7 +5,7 @@
   "status": "verified",
   "verified_by": "Samin",
   "verified_on": "2026-12-03",
-  "updated": "2026-12-03",
+  "updated": "2026-12-05",
   "sources": [
     {
       "url": "https://group.kadokawa.co.jp/information/promotional_topics/article-16025.html",
@@ -44,7 +44,13 @@
   "visit_minutes": 45,
   "free_entry": true,
   "photo_rules": "Free entry to the centre and its viewing deck. Stay inside the railings on the exposed headland, the wind is strong.",
-  "nearest_hotel_ids": [],
+  "nearest_hotel_ids": [
+    "yasuda-ryokan",
+    "tosawaya-hotel",
+    "hotel-sun-valley-annex",
+    "izu-nagaoka-hotel-tenbou",
+    "new-hakkei-en"
+  ],
   "images": [],
   "notes": ""
 }

@@ -1,0 +1,94 @@
+{
+  "id": "bb-house",
+  "type": "hotel",
+  "country": "JP",
+  "status": "verified",
+  "sources": [
+    {
+      "url": "https://hotel.travel.rakuten.co.jp/hotelinfo/plan/138085",
+      "supports": "First price on Rakuten Travel: the lowest rate of the house is 8,182 yen before tax and 9,000 yen with tax, for a room without breakfast. The plan page prices that room for two people at 9,000 to 9,500 yen per person with tax, so a room for two comes to about 18,000 yen with tax. The own site of the house asks 6,500 yen and up per person with breakfast.",
+      "accessed": "2026-12-04"
+    },
+    {
+      "url": "https://travel.rakuten.co.jp/HOTEL/138085/138085.html",
+      "supports": "Rakuten: the guest score 9.28 out of 10 from 126 reviews.",
+      "accessed": "2026-12-04"
+    },
+    {
+      "url": "https://bb-house.jp/",
+      "supports": "Official site of the hotel.",
+      "accessed": "2026-12-04"
+    },
+    {
+      "url": "https://www.openstreetmap.org/node/1926622057",
+      "supports": "Coordinates: the OpenStreetMap object of the hotel (© OpenStreetMap contributors, ODbL).",
+      "accessed": "2026-12-04"
+    }
+  ],
+  "verified_by": "Samin",
+  "verified_on": "2026-12-05",
+  "updated": "2026-12-05",
+  "name_en": "B.B. House",
+  "name_jp": "BBハウス",
+  "categories": [
+    "general"
+  ],
+  "interests": [],
+  "prefecture": "Kanagawa",
+  "city": "Kamakura",
+  "lat": 35.3099785,
+  "lng": 139.5369422,
+  "address": "神奈川県鎌倉市長谷2-22-31",
+  "price_band": "mid",
+  "price_note": "First price on Rakuten Travel: the lowest rate of the house is 8,182 yen before tax and 9,000 yen with tax, for a room without breakfast. The plan page prices that room for two people at 9,000 to 9,500 yen per person with tax, so a room for two comes to about 18,000 yen with tax. The own site of the house asks 6,500 yen and up per person with breakfast.",
+  "amenities": [],
+  "anime_ids": [
+    "slam-dunk"
+  ],
+  "location_ids": [
+    {
+      "id": "slam-dunk-kamakura-seaside-park",
+      "minutes_walk": 5
+    },
+    {
+      "id": "hase-dera",
+      "minutes_walk": 9
+    },
+    {
+      "id": "kamakura-great-buddha",
+      "minutes_walk": 12
+    },
+    {
+      "id": "inamuragasaki",
+      "minutes_walk": 20
+    },
+    {
+      "id": "kamakura-station",
+      "minutes_walk": 26
+    }
+  ],
+  "page": null,
+  "listed_on_stay": false,
+  "booking": {
+    "booking_url": "https://travel.rakuten.co.jp/HOTEL/138085/138085.html",
+    "agoda_url": "https://travel.rakuten.co.jp/HOTEL/138085/138085.html",
+    "trip_url": null,
+    "hotels_url": null
+  },
+  "guest_rating": {
+    "platform": "Rakuten",
+    "score": 9.28,
+    "reviews": 126,
+    "source_url": "https://travel.rakuten.co.jp/HOTEL/138085/138085.html"
+  },
+  "notes": "A pension of two rooms in a narrow street of Hase, three minutes on foot from Hase station and a couple of minutes from Yuigahama beach, worked as a bed and breakfast with one room on the ground floor and one above. Rakuten Travel rates it 4.64 out of 5 from 126 guest comments, so after doubling it stands at 9.28 and the house can stay in the database; the plan page of the same house shows the same 126 comments with 4.60. The house is open, Rakuten sells plans up to the end of 2026, and the phone number on the Rakuten page is 0467-25-5859. Jalan has no page for it, the 85 inns on the Jalan list of Kamakura do not include this house, so the score we keep is the Rakuten one.",
+  "base_score": {
+    "D": 33.1,
+    "C": 11.1,
+    "A": 16.7,
+    "F": 0,
+    "R": 12.5,
+    "total": 73.3,
+    "computed_on": "2026-12-05"
+  }
+}

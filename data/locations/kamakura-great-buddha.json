@@ -5,7 +5,7 @@
   "status": "verified",
   "verified_by": "Samin",
   "verified_on": "2026-12-03",
-  "updated": "2026-12-03",
+  "updated": "2026-12-05",
   "sources": [
     {
       "url": "https://www.openstreetmap.org/way/606025831",
@@ -38,7 +38,13 @@
   "visit_minutes": 60,
   "free_entry": false,
   "photo_rules": "Paid entry to the hall. The path up to the Buddha was rebuilt in 2024 - follow the new route.",
-  "nearest_hotel_ids": [],
+  "nearest_hotel_ids": [
+    "guesthouse-shibafu",
+    "casa-kamakura-espressobed",
+    "bb-yuigahama",
+    "kamakura-rakuan",
+    "iza-kamakura-guest-house-and-bar"
+  ],
   "images": [],
   "notes": "Traditional culture / otaku-area location (no anime link). OSM name: 高徳院."
 }

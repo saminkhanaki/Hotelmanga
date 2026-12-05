@@ -5,7 +5,7 @@
   "status": "verified",
   "verified_by": "Samin",
   "verified_on": "2026-12-03",
-  "updated": "2026-12-03",
+  "updated": "2026-12-05",
   "sources": [
     {
       "url": "https://cit-skytree.jp",
@@ -38,7 +38,13 @@
   "visit_minutes": 30,
   "free_entry": true,
   "photo_rules": "Keep to the middle of the street so shoppers can pass; ask shopkeepers before photographing their counters.",
-  "nearest_hotel_ids": [],
+  "nearest_hotel_ids": [
+    "ryokan-asakusa-shigetsu",
+    "richmond-hotel-asakusa",
+    "onyado-nono-asakusa-bettei-hot-spring",
+    "sakura-hostel-asakusa",
+    "glamping-tokyo-asakusa"
+  ],
   "images": [],
   "notes": "Traditional culture / otaku-area location (no anime link)."
 }

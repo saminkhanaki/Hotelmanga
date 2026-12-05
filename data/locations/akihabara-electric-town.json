@@ -5,7 +5,7 @@
   "status": "verified",
   "verified_by": "Samin",
   "verified_on": "2026-12-03",
-  "updated": "2026-12-03",
+  "updated": "2026-12-05",
   "sources": [
     {
       "url": "https://ja.wikipedia.org/wiki/%E7%A7%8B%E8%91%89%E5%8E%9F",
@@ -38,7 +38,13 @@
   "visit_minutes": 120,
   "free_entry": true,
   "photo_rules": "Street photography is fine; ask before shooting inside a shop or photographing staff.",
-  "nearest_hotel_ids": [],
+  "nearest_hotel_ids": [
+    "nohga-hotel-akihabara",
+    "under-railway-hotel-akihabara",
+    "anshin-oyado-akihabara",
+    "remm-akihabara",
+    "apa-hotel-akihabara-ekikita"
+  ],
   "images": [],
   "notes": "Traditional culture / otaku-area location (no anime link). OSM name: 秋葉原. Point fixed in 2-m4 round 2: Samin: the point was a plain park. Now Chuo-dori in Sotokanda, the street of the electric-town and anime shops."
 }

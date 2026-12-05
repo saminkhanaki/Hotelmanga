@@ -5,7 +5,7 @@
   "status": "verified",
   "verified_by": "Samin",
   "verified_on": "2026-12-03",
-  "updated": "2026-12-03",
+  "updated": "2026-12-05",
   "sources": [
     {
       "url": "https://ja.wikipedia.org/wiki/%E9%81%A0%E5%B1%B1%E9%83%B7",
@@ -44,7 +44,9 @@
   "visit_minutes": 120,
   "free_entry": true,
   "photo_rules": "The festival nights are a local ceremony - ask the organisers before photographing, and never enter the shrine grounds uninvited.",
-  "nearest_hotel_ids": [],
+  "nearest_hotel_ids": [
+    "magokoro-guesthouse-iida"
+  ],
   "images": [],
   "notes": "scene reference: the ritual of the gods bathing (our own article)"
 }

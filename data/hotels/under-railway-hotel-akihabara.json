@@ -1,0 +1,95 @@
+{
+  "id": "under-railway-hotel-akihabara",
+  "type": "hotel",
+  "country": "JP",
+  "status": "verified",
+  "sources": [
+    {
+      "url": "https://www.urh-akihabara.com/en/",
+      "supports": "First price on the official site: the stay is shown from 5,633 yen per person per night, and the rooms are sold per person, so that is the figure the site gives for one night.",
+      "accessed": "2026-12-04"
+    },
+    {
+      "url": "https://www.agoda.com/en-gb/under-railway-hotel-akihabara/hotel/tokyo-jp.html",
+      "supports": "Agoda: the guest score 8.4 out of 10 from 3461 reviews.",
+      "accessed": "2026-12-04"
+    },
+    {
+      "url": "https://www.urh-akihabara.com/",
+      "supports": "Official site of the hotel.",
+      "accessed": "2026-12-04"
+    },
+    {
+      "url": "https://www.openstreetmap.org/node/12520826465",
+      "supports": "Coordinates: the OpenStreetMap object of the hotel (© OpenStreetMap contributors, ODbL).",
+      "accessed": "2026-12-04"
+    }
+  ],
+  "verified_by": "Samin",
+  "verified_on": "2026-12-05",
+  "updated": "2026-12-05",
+  "name_en": "UNDER RAILWAY HOTEL AKIHABARA",
+  "name_jp": "UNDER RAILWAY HOTEL AKIHABARA",
+  "categories": [
+    "general"
+  ],
+  "interests": [],
+  "prefecture": "Tokyo",
+  "city": "Bunkyo",
+  "lat": 35.7014227,
+  "lng": 139.7733503,
+  "address": "東京都千代田区神田練塀町1-15",
+  "price_band": "budget",
+  "price_note": "First price on the official site: the stay is shown from 5,633 yen per person per night, and the rooms are sold per person, so that is the figure the site gives for one night.",
+  "amenities": [],
+  "anime_ids": [
+    "suzume",
+    "death-note"
+  ],
+  "location_ids": [
+    {
+      "id": "akihabara-electric-town",
+      "minutes_walk": 3
+    },
+    {
+      "id": "ochanomizu-station",
+      "minutes_walk": 13
+    },
+    {
+      "id": "university-of-tokyo-hongo",
+      "minutes_walk": 23
+    },
+    {
+      "id": "jimbocho-booktown",
+      "minutes_walk": 26
+    },
+    {
+      "id": "gallery-aamo-tokyo-dome-city",
+      "minutes_walk": 31
+    }
+  ],
+  "page": null,
+  "listed_on_stay": false,
+  "booking": {
+    "booking_url": "https://www.urh-akihabara.com/",
+    "agoda_url": "https://www.agoda.com/en-gb/under-railway-hotel-akihabara/hotel/tokyo-jp.html",
+    "trip_url": null,
+    "hotels_url": null
+  },
+  "guest_rating": {
+    "platform": "Agoda",
+    "score": 8.4,
+    "reviews": 3461,
+    "source_url": "https://www.agoda.com/en-gb/under-railway-hotel-akihabara/hotel/tokyo-jp.html"
+  },
+  "notes": "A small design hotel five minutes on foot from JR Akihabara station, built on the old rail line under the tracks, with a warm wooden interior and a cafe that serves coffee and light meals. The rooms are compact and clean, and the hotel also hangs small art exhibitions in its public space, which is why it works well for a quiet night after a day in the electric town. Because the rooms are sold per person, it suits a traveller who comes on their own.",
+  "base_score": {
+    "D": 37.5,
+    "C": 22.5,
+    "A": 14.5,
+    "F": 0,
+    "R": 8.7,
+    "total": 83.2,
+    "computed_on": "2026-12-05"
+  }
+}

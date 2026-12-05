@@ -1,0 +1,99 @@
+{
+  "id": "sakura-hostel-asakusa",
+  "type": "hotel",
+  "country": "JP",
+  "status": "verified",
+  "sources": [
+    {
+      "url": "https://www.booking.com/hotel/jp/sakurahostel-asakusa.html",
+      "supports": "The official site of the hostel sends the bookings to its own fastbooking page without a readable rate, so the price is the first room price the Booking.com page shows for the night of 11 January 2027: 9,523 yen for one room with two adults.",
+      "accessed": "2026-12-04"
+    },
+    {
+      "url": "https://www.agoda.com/en-gb/sakura-hostel-asakusa/hotel/tokyo-jp.html",
+      "supports": "Agoda: the guest score 8.3 out of 10 from 3835 reviews.",
+      "accessed": "2026-12-04"
+    },
+    {
+      "url": "https://www.sakura-hotel.co.jp/asakusa",
+      "supports": "Official site of the hotel.",
+      "accessed": "2026-12-04"
+    },
+    {
+      "url": "https://www.openstreetmap.org/way/230174701",
+      "supports": "Coordinates: the OpenStreetMap object of the hotel (© OpenStreetMap contributors, ODbL).",
+      "accessed": "2026-12-04"
+    }
+  ],
+  "verified_by": "Samin",
+  "verified_on": "2026-12-05",
+  "updated": "2026-12-05",
+  "name_en": "Sakura Hostel Asakusa",
+  "name_jp": "サクラホステル浅草",
+  "categories": [
+    "anime-pilgrimage",
+    "general"
+  ],
+  "interests": [],
+  "prefecture": "Tokyo",
+  "city": "Taito",
+  "lat": 35.7160072,
+  "lng": 139.7948316,
+  "address": "東京都台東区浅草2-24-2",
+  "price_band": "mid",
+  "price_note": "The official site of the hostel sends the bookings to its own fastbooking page without a readable rate, so the price is the first room price the Booking.com page shows for the night of 11 January 2027: 9,523 yen for one room with two adults.",
+  "amenities": [],
+  "anime_ids": [
+    "demon-slayer"
+  ],
+  "location_ids": [
+    {
+      "id": "sensoji-temple",
+      "minutes_walk": 5
+    },
+    {
+      "id": "asakusa-nakamise",
+      "minutes_walk": 7
+    },
+    {
+      "id": "kappabashi-dogu",
+      "minutes_walk": 8
+    },
+    {
+      "id": "kaminarimon",
+      "minutes_walk": 9
+    },
+    {
+      "id": "sumida-park",
+      "minutes_walk": 12
+    },
+    {
+      "id": "uroko-tachi-bashi",
+      "minutes_walk": 13
+    }
+  ],
+  "page": null,
+  "listed_on_stay": false,
+  "booking": {
+    "booking_url": "https://www.booking.com/hotel/jp/sakurahostel-asakusa.html",
+    "agoda_url": "https://www.agoda.com/en-gb/sakura-hostel-asakusa/hotel/tokyo-jp.html",
+    "trip_url": null,
+    "hotels_url": null
+  },
+  "guest_rating": {
+    "platform": "Agoda",
+    "score": 8.3,
+    "reviews": 3835,
+    "source_url": "https://www.agoda.com/en-gb/sakura-hostel-asakusa/hotel/tokyo-jp.html"
+  },
+  "notes": "A hostel right behind Sensoji with dorm beds and private twins, a terrace with a piano, a cafe and a small bar, and a free simple breakfast. Travellers who want to sleep and eat near the temple without paying for a hotel pick it over the guesthouses further down the street.",
+  "base_score": {
+    "D": 42,
+    "C": 16.3,
+    "A": 10.7,
+    "F": 0,
+    "R": 8.3,
+    "total": 77.3,
+    "computed_on": "2026-12-05"
+  }
+}

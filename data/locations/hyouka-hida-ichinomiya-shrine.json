@@ -5,7 +5,7 @@
   "status": "verified",
   "verified_by": "Samin",
   "verified_on": "2026-12-03",
-  "updated": "2026-12-03",
+  "updated": "2026-12-05",
   "sources": [
     {
       "url": "https://www.hidatakayama.or.jp/modelCourse/detail_35.html",
@@ -44,7 +44,11 @@
   "visit_minutes": 60,
   "free_entry": true,
   "photo_rules": "Free entry to the grounds. The main sanctuary is off limits for photography; the approach, the torii and the ancient trees are fair game.",
-  "nearest_hotel_ids": [],
+  "nearest_hotel_ids": [
+    "tomarotto-hostel",
+    "super-hotel-hida-takayama",
+    "spa-hotel-alpina-hida"
+  ],
   "images": [],
   "notes": ""
 }

@@ -5,7 +5,7 @@
   "status": "verified",
   "verified_by": "Samin",
   "verified_on": "2026-12-03",
-  "updated": "2026-12-03",
+  "updated": "2026-12-05",
   "sources": [
     {
       "url": "https://www.yamanashi-kankou.jp/special/sp_yurucamp_map/",
@@ -44,7 +44,11 @@
   "visit_minutes": 60,
   "free_entry": true,
   "photo_rules": "Public viewing area; follow the local parking rules and do not walk on the embankment.",
-  "nearest_hotel_ids": [],
+  "nearest_hotel_ids": [
+    "highland-resort-hotel",
+    "hotel-amanogawa-shirabiso",
+    "magokoro-guesthouse-iida"
+  ],
   "images": [],
   "notes": ""
 }

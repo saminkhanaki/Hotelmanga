@@ -5,7 +5,7 @@
   "status": "verified",
   "verified_by": "Samin",
   "verified_on": "2026-12-03",
-  "updated": "2026-12-03",
+  "updated": "2026-12-05",
   "sources": [
     {
       "url": "https://t-navi.city.taito.lg.jp/spot/1003",
@@ -50,7 +50,13 @@
   "visit_minutes": 60,
   "free_entry": true,
   "photo_rules": "Free to enter. Photography is fine in the grounds; do not photograph inside the main hall without permission and do not block the prayer hall.",
-  "nearest_hotel_ids": [],
+  "nearest_hotel_ids": [
+    "ryokan-asakusa-shigetsu",
+    "richmond-hotel-asakusa",
+    "onyado-nono-asakusa-bettei-hot-spring",
+    "sakura-hostel-asakusa",
+    "glamping-tokyo-asakusa"
+  ],
   "images": [],
   "notes": "moved from the non-anime list in 2-m3b because the temple is the base of the official Demon Slayer collaboration in Asakusa"
 }

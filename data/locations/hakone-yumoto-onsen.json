@@ -5,7 +5,7 @@
   "status": "verified",
   "verified_by": "Samin",
   "verified_on": "2026-12-03",
-  "updated": "2026-12-03",
+  "updated": "2026-12-05",
   "sources": [
     {
       "url": "https://ja.wikipedia.org/wiki/%E7%AE%B1%E6%A0%B9%E6%B8%A9%E6%B3%89",
@@ -38,7 +38,11 @@
   "visit_minutes": 90,
   "free_entry": true,
   "photo_rules": "Street photography is fine. Inside a bath or ryokan, check the rules and never photograph other bathers.",
-  "nearest_hotel_ids": [],
+  "nearest_hotel_ids": [
+    "sanyoso",
+    "kobo-no-yu-headquarter",
+    "hotel-sun-valley-fujimi"
+  ],
   "images": [],
   "notes": "Traditional culture / otaku-area location (no anime link). OSM name: 箱根湯本."
 }

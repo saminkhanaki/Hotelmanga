@@ -1,0 +1,73 @@
+{
+  "id": "hotel-sun-valley-annex",
+  "type": "hotel",
+  "country": "JP",
+  "status": "verified",
+  "sources": [
+    {
+      "url": "https://www.agoda.com/en-gb/hotel-sunvalley-izu-nagaoka-annex/hotel/izu-jp.html",
+      "supports": "The official site of the group is under maintenance, so the price is the first nightly price the Agoda booking page shows for January 2027 (about 7,898 yen; the night of 11 January is already full). Agoda: the guest score 7.6 out of 10 from 116 reviews.",
+      "accessed": "2026-12-04"
+    },
+    {
+      "url": "https://izu3800.jp/annex/",
+      "supports": "Official site of the hotel.",
+      "accessed": "2026-12-04"
+    },
+    {
+      "url": "https://www.openstreetmap.org/node/7658645775",
+      "supports": "Coordinates: the OpenStreetMap object of the hotel (© OpenStreetMap contributors, ODbL).",
+      "accessed": "2026-12-04"
+    }
+  ],
+  "verified_by": "Samin",
+  "verified_on": "2026-12-05",
+  "updated": "2026-12-05",
+  "name_en": "Hotel Sun Valley Annex",
+  "name_jp": "ホテルサンバレー アネックス",
+  "categories": [
+    "general"
+  ],
+  "interests": [],
+  "prefecture": "Shizuoka",
+  "city": "Numazu",
+  "lat": 35.0288034,
+  "lng": 138.9289211,
+  "address": "静岡県伊豆の国市長岡351-1",
+  "price_band": "budget",
+  "price_note": "The official site of the group is under maintenance, so the price is the first nightly price the Agoda booking page shows for January 2027 (about 7,898 yen; the night of 11 January is already full).",
+  "amenities": [],
+  "anime_ids": [
+    "love-live-sunshine"
+  ],
+  "location_ids": [
+    {
+      "id": "numazu-station",
+      "minutes_walk": 167
+    }
+  ],
+  "page": null,
+  "listed_on_stay": false,
+  "booking": {
+    "booking_url": "https://izu3800.jp/annex/",
+    "agoda_url": "https://www.agoda.com/en-gb/hotel-sunvalley-izu-nagaoka-annex/hotel/izu-jp.html",
+    "trip_url": null,
+    "hotels_url": null
+  },
+  "guest_rating": {
+    "platform": "Agoda",
+    "score": 7.6,
+    "reviews": 116,
+    "source_url": "https://www.agoda.com/en-gb/hotel-sunvalley-izu-nagaoka-annex/hotel/izu-jp.html"
+  },
+  "notes": "The cheaper half of the Sun Valley group, a plain modern hotel a few minutes on foot from the main building in the hot spring town. Rooms are simple and functional rather than traditional, and the price sits at the bottom of the range for this area. Travellers who want to soak in the Nagaoka springs but keep the night cheap pick it.",
+  "base_score": {
+    "D": 19.6,
+    "C": 4.4,
+    "A": 20,
+    "F": 0,
+    "R": 6,
+    "total": 50,
+    "computed_on": "2026-12-05"
+  }
+}

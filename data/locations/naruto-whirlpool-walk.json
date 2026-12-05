@@ -5,7 +5,7 @@
   "status": "verified",
   "verified_by": "Samin",
   "verified_on": "2026-12-03",
-  "updated": "2026-12-03",
+  "updated": "2026-12-05",
   "sources": [
     {
       "url": "https://www.uzunomichi.jp/",
@@ -64,7 +64,11 @@
   "visit_minutes": 45,
   "free_entry": false,
   "photo_rules": "Paid walkway - do not lean over the rail and keep the path clear for other visitors.",
-  "nearest_hotel_ids": [],
+  "nearest_hotel_ids": [
+    "aoawo-naruto-resort",
+    "oshioso-ryokan",
+    "wakashio-ryokan"
+  ],
   "images": [],
   "notes": "scene reference: OP2 - the whirlpools behind the name (AniTabi anime pilgrimage map) Point fixed in 2-m4 round 2: point was the middle of the bridge over the sea; now the Uzu-no-Michi entrance. Merged with \"naruto-whirlpools\" in 2-m4 round 2: the whirlpools are seen from this walkway, so it is one place for visitors."
 }

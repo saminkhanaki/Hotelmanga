@@ -5,7 +5,7 @@
   "status": "verified",
   "verified_by": "Samin",
   "verified_on": "2026-12-03",
-  "updated": "2026-12-03",
+  "updated": "2026-12-05",
   "sources": [
     {
       "url": "https://www.jtbcorp.jp/jp/newsroom/2023/10/02_01_jtb-KimetsunoYaiba.html",
@@ -39,7 +39,10 @@
   "visit_minutes": 120,
   "free_entry": false,
   "photo_rules": "The Yubatake field and the streets are free to photograph. No photography inside the bathing areas, and most inns keep their own baths strictly private.",
-  "nearest_hotel_ids": [],
+  "nearest_hotel_ids": [
+    "sekizenkan-ryokan",
+    "rekishi-no-yado-kanaguya"
+  ],
   "images": [],
   "notes": "Point fixed in 2-m4 round 2: point was the bus terminal; now Yubatake, the centre of Kusatsu."
 }

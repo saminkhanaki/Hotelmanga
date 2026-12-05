@@ -5,7 +5,7 @@
   "status": "verified",
   "verified_by": "Samin",
   "verified_on": "2026-12-03",
-  "updated": "2026-12-03",
+  "updated": "2026-12-05",
   "sources": [
     {
       "url": "https://www.openstreetmap.org/node/5408459628",
@@ -37,7 +37,9 @@
   "visit_minutes": 30,
   "free_entry": true,
   "photo_rules": "Free entry; the main hall is usually open to view. Be quiet during services.",
-  "nearest_hotel_ids": [],
+  "nearest_hotel_ids": [
+    "anshin-oyado-nagoya"
+  ],
   "images": [],
   "notes": "Traditional culture / otaku-area location (no anime link). OSM name: 大須観音."
 }

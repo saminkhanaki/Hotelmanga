@@ -1,0 +1,91 @@
+{
+  "id": "hotel-resol-akihabara",
+  "type": "hotel",
+  "country": "JP",
+  "status": "verified",
+  "sources": [
+    {
+      "url": "https://go-resol-hotel.reservation.jp/ja/hotels/resol-akihabara/rooms?checkin_date=20270111&checkout_date=20270112&adults=1&rooms=1",
+      "supports": "First price on the official booking engine for the night of 11 January 2027: the modern double room for one adult in one room, tax and the charges included, comes to 14,380 yen for the night.",
+      "accessed": "2026-12-04"
+    },
+    {
+      "url": "https://www.agoda.com/en-gb/hotel-resol-akihabara/hotel/tokyo-jp.html",
+      "supports": "Agoda: the guest score 8.9 out of 10 from 6814 reviews.",
+      "accessed": "2026-12-04"
+    },
+    {
+      "url": "https://www.resol-hotel.jp/akihabara/",
+      "supports": "Official site of the hotel.",
+      "accessed": "2026-12-04"
+    },
+    {
+      "url": "https://www.openstreetmap.org/way/684737800",
+      "supports": "Coordinates: the OpenStreetMap object of the hotel (© OpenStreetMap contributors, ODbL).",
+      "accessed": "2026-12-04"
+    }
+  ],
+  "verified_by": "Samin",
+  "verified_on": "2026-12-05",
+  "updated": "2026-12-05",
+  "name_en": "HOTEL RESOL AKIHABARA",
+  "name_jp": "ホテルリソル秋葉原",
+  "categories": [
+    "general"
+  ],
+  "interests": [],
+  "prefecture": "Tokyo",
+  "city": "Bunkyo",
+  "lat": 35.6967393,
+  "lng": 139.7739277,
+  "address": "東京都千代田区神田須田町2-25-12",
+  "price_band": "mid",
+  "price_note": "First price on the official booking engine for the night of 11 January 2027: the modern double room for one adult in one room, tax and the charges included, comes to 14,380 yen for the night.",
+  "amenities": [],
+  "anime_ids": [
+    "suzume",
+    "death-note"
+  ],
+  "location_ids": [
+    {
+      "id": "akihabara-electric-town",
+      "minutes_walk": 9
+    },
+    {
+      "id": "ochanomizu-station",
+      "minutes_walk": 15
+    },
+    {
+      "id": "jimbocho-booktown",
+      "minutes_walk": 25
+    },
+    {
+      "id": "university-of-tokyo-hongo",
+      "minutes_walk": 37
+    }
+  ],
+  "page": null,
+  "listed_on_stay": false,
+  "booking": {
+    "booking_url": "https://www.resol-hotel.jp/akihabara/",
+    "agoda_url": "https://www.agoda.com/en-gb/hotel-resol-akihabara/hotel/tokyo-jp.html",
+    "trip_url": null,
+    "hotels_url": null
+  },
+  "guest_rating": {
+    "platform": "Agoda",
+    "score": 8.9,
+    "reviews": 6814,
+    "source_url": "https://www.agoda.com/en-gb/hotel-resol-akihabara/hotel/tokyo-jp.html"
+  },
+  "notes": "A city hotel of a hundred and forty-three rooms between the electric town and the Yanagimori shrine, with a bath in the basement, a cafe in the lobby and a restaurant that serves the breakfast of the house. The rooms are known for their deep green walls and the quiet of the place, and it is a comfortable address for a traveller who wants the shops of Akihabara on one side and the dome on the other. The score of 8.9 on Agoda is one of the higher ones here.",
+  "base_score": {
+    "D": 36.4,
+    "C": 22.9,
+    "A": 16.9,
+    "F": 0,
+    "R": 10.5,
+    "total": 86.8,
+    "computed_on": "2026-12-05"
+  }
+}

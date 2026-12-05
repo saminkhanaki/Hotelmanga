@@ -5,7 +5,7 @@
   "status": "verified",
   "verified_by": "Samin",
   "verified_on": "2026-12-03",
-  "updated": "2026-12-03",
+  "updated": "2026-12-05",
   "sources": [
     {
       "url": "http://uji-jinja.com/",
@@ -49,7 +49,11 @@
   "visit_minutes": 30,
   "free_entry": true,
   "photo_rules": "A working shrine - keep quiet in the worship area and do not block the approach.",
-  "nearest_hotel_ids": [],
+  "nearest_hotel_ids": [
+    "hotel-tavinos-kyoto",
+    "nara-hotel",
+    "quintessa-osaka-shinsaibashi"
+  ],
   "images": [],
   "notes": "scene reference: the new year scene (AniTabi anime pilgrimage map)"
 }

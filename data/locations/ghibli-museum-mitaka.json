@@ -5,7 +5,7 @@
   "status": "verified",
   "verified_by": "Samin",
   "verified_on": "2026-12-03",
-  "updated": "2026-12-03",
+  "updated": "2026-12-05",
   "sources": [
     {
       "url": "https://www.ghibli-museum.jp/howtogo",
@@ -44,7 +44,11 @@
   "visit_minutes": 150,
   "free_entry": false,
   "photo_rules": "Photography is generally allowed but no flash or video, and not in some areas.",
-  "nearest_hotel_ids": [],
+  "nearest_hotel_ids": [
+    "musashi-koganei-ryokan",
+    "business-hotel-kyodo",
+    "kario-sasazuka"
+  ],
   "images": [],
   "notes": ""
 }

@@ -1,0 +1,110 @@
+{
+  "id": "komorebi-hostel-your-cozy-place",
+  "type": "hotel",
+  "country": "JP",
+  "status": "verified",
+  "sources": [
+    {
+      "url": "https://jp.trip.com/hotels/takayama-hotel-detail-121189213/komorebi-hostel-your-cozy-place/",
+      "supports": "First price shown for a room on the Trip.com booking page for the night of 11 January 2027: about 4,892 yen per night, the lowest rate the page gives for a bed in the dorm.",
+      "accessed": "2026-12-04"
+    },
+    {
+      "url": "https://www.agoda.com/en-gb/komorebi-hostel-your-cozy-place/hotel/takayama-jp.html",
+      "supports": "Agoda: the guest score 8.5 out of 10 from 406 reviews.",
+      "accessed": "2026-12-04"
+    },
+    {
+      "url": "https://www.openstreetmap.org/node/12118386783",
+      "supports": "Coordinates: the OpenStreetMap object of the hotel (© OpenStreetMap contributors, ODbL).",
+      "accessed": "2026-12-04"
+    }
+  ],
+  "verified_by": "Samin",
+  "verified_on": "2026-12-05",
+  "updated": "2026-12-05",
+  "name_en": "KOMOREBI Hostel-Your Cozy Place-",
+  "name_jp": "KOMOREBI HOSTEL-your cozy place-",
+  "categories": [
+    "anime-pilgrimage",
+    "general"
+  ],
+  "interests": [],
+  "prefecture": "Gifu",
+  "city": "Takayama",
+  "lat": 36.140569,
+  "lng": 137.2549535,
+  "address": "岐阜県高山市名田町5丁目52",
+  "price_band": "budget",
+  "price_note": "First price shown for a room on the Trip.com booking page for the night of 11 January 2027: about 4,892 yen per night, the lowest rate the page gives for a bed in the dorm.",
+  "amenities": [],
+  "anime_ids": [
+    "hyouka"
+  ],
+  "location_ids": [
+    {
+      "id": "takayama-station",
+      "minutes_walk": 5
+    },
+    {
+      "id": "hyouka-bagpipe",
+      "minutes_walk": 5
+    },
+    {
+      "id": "takayama-sanmachi",
+      "minutes_walk": 6
+    },
+    {
+      "id": "hyouka-kissa-o-katsu",
+      "minutes_walk": 6
+    },
+    {
+      "id": "takayama-miyagawa-morning-market",
+      "minutes_walk": 10
+    },
+    {
+      "id": "takayama-city-library",
+      "minutes_walk": 11
+    },
+    {
+      "id": "takayama-matsuri-float-museum",
+      "minutes_walk": 18
+    },
+    {
+      "id": "hyouka-hie-shrine",
+      "minutes_walk": 17
+    },
+    {
+      "id": "sakuragaoka-hachiman-shrine",
+      "minutes_walk": 17
+    },
+    {
+      "id": "hyouka-hida-high-school",
+      "minutes_walk": 26
+    }
+  ],
+  "page": null,
+  "listed_on_stay": false,
+  "booking": {
+    "booking_url": "https://www.agoda.com/en-gb/komorebi-hostel-your-cozy-place/hotel/takayama-jp.html",
+    "agoda_url": "https://www.agoda.com/en-gb/komorebi-hostel-your-cozy-place/hotel/takayama-jp.html",
+    "trip_url": null,
+    "hotels_url": null
+  },
+  "guest_rating": {
+    "platform": "Agoda",
+    "score": 8.5,
+    "reviews": 406,
+    "source_url": "https://www.agoda.com/en-gb/komorebi-hostel-your-cozy-place/hotel/takayama-jp.html"
+  },
+  "notes": "A small adults-only hostel in Nadamachi with a shared kitchen, lockers and clean dorms, run by a private host rather than by a company, and it has no site of its own. It is a few minutes on foot from the Hida Kokubunji temple and the Nakabashi bridge, so the old town walk starts at the door, and it is the cheapest bed in this part of the cluster.",
+  "base_score": {
+    "D": 32.7,
+    "C": 15,
+    "A": 16,
+    "F": 0,
+    "R": 10.7,
+    "total": 74.4,
+    "computed_on": "2026-12-05"
+  }
+}

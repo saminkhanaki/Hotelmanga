@@ -1,0 +1,99 @@
+{
+  "id": "hotel-amanek-asakusa-sakurabashi",
+  "type": "hotel",
+  "country": "JP",
+  "status": "verified",
+  "sources": [
+    {
+      "url": "https://go-amanekhotels.reservation.jp/ja/hotels/asakusa-sakura",
+      "supports": "First price on the official booking engine of the hotel: the room without meals for two adults is 12,027 yen for members and 12,660 yen with tax and fees; the Booking.com page for the night of 11 January 2027 shows the same room at 13,664 yen, so that figure is the one the band is taken from.",
+      "accessed": "2026-12-04"
+    },
+    {
+      "url": "https://www.agoda.com/en-gb/hotel-amanek-asakusa-sakurabashi/hotel/tokyo-jp.html",
+      "supports": "Agoda: the guest score 8.7 out of 10 from 1377 reviews.",
+      "accessed": "2026-12-04"
+    },
+    {
+      "url": "https://amanekhotels.jp/asakusa-sakura/",
+      "supports": "Official site of the hotel.",
+      "accessed": "2026-12-04"
+    },
+    {
+      "url": "https://www.openstreetmap.org/node/2962678703",
+      "supports": "Coordinates: the OpenStreetMap object of the hotel (© OpenStreetMap contributors, ODbL).",
+      "accessed": "2026-12-04"
+    }
+  ],
+  "verified_by": "Samin",
+  "verified_on": "2026-12-05",
+  "updated": "2026-12-05",
+  "name_en": "HOTEL AMANEK Asakusa Sakurabashi",
+  "name_jp": "ホテル アマネク 浅草桜橋",
+  "categories": [
+    "anime-pilgrimage",
+    "general"
+  ],
+  "interests": [],
+  "prefecture": "Tokyo",
+  "city": "Taito",
+  "lat": 35.7181744,
+  "lng": 139.8016688,
+  "address": "東京都台東区浅草6-35-8",
+  "price_band": "mid",
+  "price_note": "First price on the official booking engine of the hotel: the room without meals for two adults is 12,027 yen for members and 12,660 yen with tax and fees; the Booking.com page for the night of 11 January 2027 shows the same room at 13,664 yen, so that figure is the one the band is taken from.",
+  "amenities": [],
+  "anime_ids": [
+    "demon-slayer"
+  ],
+  "location_ids": [
+    {
+      "id": "sumida-park",
+      "minutes_walk": 5
+    },
+    {
+      "id": "uroko-tachi-bashi",
+      "minutes_walk": 7
+    },
+    {
+      "id": "sensoji-temple",
+      "minutes_walk": 14
+    },
+    {
+      "id": "asakusa-nakamise",
+      "minutes_walk": 12
+    },
+    {
+      "id": "kaminarimon",
+      "minutes_walk": 14
+    },
+    {
+      "id": "kappabashi-dogu",
+      "minutes_walk": 17
+    }
+  ],
+  "page": null,
+  "listed_on_stay": false,
+  "booking": {
+    "booking_url": "https://go-amanekhotels.reservation.jp/ja/hotels/asakusa-sakura",
+    "agoda_url": "https://www.agoda.com/en-gb/hotel-amanek-asakusa-sakurabashi/hotel/tokyo-jp.html",
+    "trip_url": null,
+    "hotels_url": null
+  },
+  "guest_rating": {
+    "platform": "Agoda",
+    "score": 8.7,
+    "reviews": 1377,
+    "source_url": "https://www.agoda.com/en-gb/hotel-amanek-asakusa-sakurabashi/hotel/tokyo-jp.html"
+  },
+  "notes": "A modern hotel of the AMANEK chain on the Sumida river side of Asakusa, rebuilt in 2025 with small but tidy rooms, a buffet breakfast and a large bath on the top floor. It suits a traveller who wants a new building with a bath, a short walk from the Kappabashi street and the river.",
+  "base_score": {
+    "D": 40.3,
+    "C": 14.4,
+    "A": 11.5,
+    "F": 0,
+    "R": 9.8,
+    "total": 76.1,
+    "computed_on": "2026-12-05"
+  }
+}

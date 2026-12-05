@@ -5,7 +5,7 @@
   "status": "verified",
   "verified_by": "Samin",
   "verified_on": "2026-12-03",
-  "updated": "2026-12-03",
+  "updated": "2026-12-05",
   "sources": [
     {
       "url": "https://www.dogo-onsen.or.jp/",
@@ -44,7 +44,10 @@
   "visit_minutes": 60,
   "free_entry": false,
   "photo_rules": "The building is ticketed. No photography inside the bath, and never photograph other bathers.",
-  "nearest_hotel_ids": [],
+  "nearest_hotel_ids": [
+    "chaharu-dogo-onsen",
+    "dogo-onsen-funaya"
+  ],
   "images": [],
   "notes": ""
 }

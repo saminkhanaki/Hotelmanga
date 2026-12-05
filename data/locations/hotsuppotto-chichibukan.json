@@ -5,7 +5,7 @@
   "status": "verified",
   "verified_by": "Samin",
   "verified_on": "2026-12-03",
-  "updated": "2026-12-03",
+  "updated": "2026-12-05",
   "sources": [
     {
       "url": "https://animetourism88.com/en/places/anohanathe-flower-we-saw-that-day/",
@@ -49,7 +49,11 @@
   "visit_minutes": 30,
   "free_entry": true,
   "photo_rules": "Public facility; the stamp counter and map are free to use and photographing the interior is fine.",
-  "nearest_hotel_ids": [],
+  "nearest_hotel_ids": [
+    "musashi-koganei-ryokan",
+    "business-hotel-kyodo",
+    "highland-resort-hotel"
+  ],
   "images": [],
   "notes": "Coordinates from the GSI address search (\"埼玉県秩父市宮側町１８番２号\")."
 }

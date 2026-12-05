@@ -5,7 +5,7 @@
   "status": "verified",
   "verified_by": "Samin",
   "verified_on": "2026-12-03",
-  "updated": "2026-12-03",
+  "updated": "2026-12-05",
   "sources": [
     {
       "url": "https://anitabi.jp/works/7",
@@ -54,7 +54,13 @@
   "visit_minutes": 20,
   "free_entry": true,
   "photo_rules": "Stand on the pavement, keep out of the way of cars and do not block the road for residents.",
-  "nearest_hotel_ids": [],
+  "nearest_hotel_ids": [
+    "hotel-mystays-iidabashi",
+    "hotel-gracery-shinjuku",
+    "imano-tokyo-hostel",
+    "book-and-bed-tokyo",
+    "shinjuku-kuyakusho-mae-capsule-hotel"
+  ],
   "images": [],
   "notes": ""
 }

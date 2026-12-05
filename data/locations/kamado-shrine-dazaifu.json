@@ -5,7 +5,7 @@
   "status": "verified",
   "verified_by": "Samin",
   "verified_on": "2026-12-03",
-  "updated": "2026-12-03",
+  "updated": "2026-12-05",
   "sources": [
     {
       "url": "https://www.city.dazaifu.lg.jp/",
@@ -64,7 +64,9 @@
   "visit_minutes": 60,
   "free_entry": true,
   "photo_rules": "A working shrine - keep quiet in the worship area and do not block the stone approach.",
-  "nearest_hotel_ids": [],
+  "nearest_hotel_ids": [
+    "hotel-cultia-dazaifu"
+  ],
   "images": [],
   "notes": "scene reference: EP1 - the training on Mt Homan (AniTabi anime pilgrimage map) Merged with duplicate record \"demon-slayer-kamado-mangu-shrine\" (same place) in 2-m4."
 }

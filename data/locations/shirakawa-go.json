@@ -5,7 +5,7 @@
   "status": "verified",
   "verified_by": "Samin",
   "verified_on": "2026-12-03",
-  "updated": "2026-12-03",
+  "updated": "2026-12-05",
   "sources": [
     {
       "url": "https://www.vill.shirakawa.lg.jp/1469.htm",
@@ -38,7 +38,9 @@
   "visit_minutes": 180,
   "free_entry": true,
   "photo_rules": "The view point closes at 17:00 and is ticketed in season. These are real houses - be respectful.",
-  "nearest_hotel_ids": [],
+  "nearest_hotel_ids": [
+    "shiroyamakan-shirakawa-go"
+  ],
   "images": [],
   "notes": "Traditional culture / otaku-area location (no anime link). OSM name: 白川郷（荻町）. Point fixed in 2-m4 round 2: point was the bus terminal; now the village."
 }

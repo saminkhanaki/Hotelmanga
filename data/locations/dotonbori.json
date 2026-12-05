@@ -5,7 +5,7 @@
   "status": "verified",
   "verified_by": "Samin",
   "verified_on": "2026-12-03",
-  "updated": "2026-12-03",
+  "updated": "2026-12-05",
   "sources": [
     {
       "url": "https://ja.wikipedia.org/wiki/%E9%81%93%E9%A0%93%E5%A0%80",
@@ -38,7 +38,9 @@
   "visit_minutes": 90,
   "free_entry": true,
   "photo_rules": "Street photography is fine; the crowds are heavy, so watch your belongings.",
-  "nearest_hotel_ids": [],
+  "nearest_hotel_ids": [
+    "quintessa-osaka-shinsaibashi"
+  ],
   "images": [],
   "notes": "Traditional culture / otaku-area location (no anime link). OSM name: 道頓堀. Point fixed in 2-m4 round 2: point was a bus stop; now the Dotonbori street."
 }

@@ -1,0 +1,106 @@
+{
+  "id": "tomarotto-hostel",
+  "type": "hotel",
+  "country": "JP",
+  "status": "verified",
+  "sources": [
+    {
+      "url": "https://www.hidatakayama-guesthouse.com/tomarotto",
+      "supports": "First price on the official site: on weekdays 15,000 yen for one to five people in one of the four private rooms; on the night before a holiday 20,000 yen.",
+      "accessed": "2026-12-04"
+    },
+    {
+      "url": "https://www.agoda.com/en-gb/tomarotto-apartment-type-for-1-group/hotel/all/takayama-jp.html",
+      "supports": "Agoda: the guest score 9.2 out of 10 from 37 reviews.",
+      "accessed": "2026-12-04"
+    },
+    {
+      "url": "https://www.openstreetmap.org/node/6164768185",
+      "supports": "Coordinates: the OpenStreetMap object of the hotel (© OpenStreetMap contributors, ODbL).",
+      "accessed": "2026-12-04"
+    }
+  ],
+  "verified_by": "Samin",
+  "verified_on": "2026-12-05",
+  "updated": "2026-12-05",
+  "name_en": "Tomarotto Hostel",
+  "name_jp": "ゲストハウスとまる とまろっとホステル",
+  "categories": [
+    "anime-pilgrimage",
+    "general"
+  ],
+  "interests": [],
+  "prefecture": "Gifu",
+  "city": "Takayama",
+  "lat": 36.1385248,
+  "lng": 137.2531234,
+  "address": "岐阜県高山市花里町4丁目6番地 丸中ビル2階",
+  "price_band": "mid",
+  "price_note": "First price on the official site: on weekdays 15,000 yen for one to five people in one of the four private rooms; on the night before a holiday 20,000 yen.",
+  "amenities": [],
+  "anime_ids": [
+    "hyouka"
+  ],
+  "location_ids": [
+    {
+      "id": "takayama-station",
+      "minutes_walk": 5
+    },
+    {
+      "id": "hyouka-bagpipe",
+      "minutes_walk": 10
+    },
+    {
+      "id": "takayama-sanmachi",
+      "minutes_walk": 10
+    },
+    {
+      "id": "hyouka-kissa-o-katsu",
+      "minutes_walk": 11
+    },
+    {
+      "id": "takayama-miyagawa-morning-market",
+      "minutes_walk": 13
+    },
+    {
+      "id": "hyouka-hie-shrine",
+      "minutes_walk": 15
+    },
+    {
+      "id": "takayama-city-library",
+      "minutes_walk": 16
+    },
+    {
+      "id": "takayama-matsuri-float-museum",
+      "minutes_walk": 21
+    },
+    {
+      "id": "sakuragaoka-hachiman-shrine",
+      "minutes_walk": 21
+    }
+  ],
+  "page": null,
+  "listed_on_stay": false,
+  "booking": {
+    "booking_url": "https://www.hidatakayama-guesthouse.com/tomarotto",
+    "agoda_url": "https://www.agoda.com/en-gb/tomarotto-apartment-type-for-1-group/hotel/all/takayama-jp.html",
+    "trip_url": null,
+    "hotels_url": null
+  },
+  "guest_rating": {
+    "platform": "Agoda",
+    "score": 9.2,
+    "reviews": 37,
+    "source_url": "https://www.agoda.com/en-gb/tomarotto-apartment-type-for-1-group/hotel/all/takayama-jp.html"
+  },
+  "notes": "A tiny hostel with only four private rooms on the second floor of a building in Hanarisacho, five minutes from the station and seven minutes from the old town and the market, with a cafe on the ground floor. It is not a whole-house rental, and the price is for the room rather than the bed, so a group pays one price for the night.",
+  "base_score": {
+    "D": 31.5,
+    "C": 14.7,
+    "A": 16,
+    "F": 0,
+    "R": 9.6,
+    "total": 71.8,
+    "computed_on": "2026-12-05"
+  }
+}

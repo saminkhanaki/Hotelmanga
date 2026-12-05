@@ -22,7 +22,7 @@
   ],
   "verified_by": "Samin",
   "verified_on": "2026-12-03",
-  "updated": "2026-12-03",
+  "updated": "2026-12-05",
   "name_en": "Oshio-so",
   "name_jp": "大潮荘",
   "categories": [
@@ -44,7 +44,12 @@
     "breakfast"
   ],
   "anime_ids": [],
-  "location_ids": [],
+  "location_ids": [
+    {
+      "id": "naruto-station",
+      "minutes_walk": 173
+    }
+  ],
   "page": "stay/oshioso-ryokan.html",
   "listed_on_stay": false,
   "booking": {

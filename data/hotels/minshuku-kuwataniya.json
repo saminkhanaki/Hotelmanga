@@ -1,0 +1,115 @@
+{
+  "id": "minshuku-kuwataniya",
+  "type": "hotel",
+  "country": "JP",
+  "status": "verified",
+  "sources": [
+    {
+      "url": "https://www.hidatakayama.or.jp/stay/detail_4039.html",
+      "supports": "First price on the official Takayama tourism guide: one night with breakfast, tax included, from 5,430 yen.",
+      "accessed": "2026-12-04"
+    },
+    {
+      "url": "https://www.agoda.com/en-gb/minshuku-kuwataniya-ryokan/hotel/takayama-jp.html",
+      "supports": "Agoda: the guest score 8.8 out of 10 from 815 reviews.",
+      "accessed": "2026-12-04"
+    },
+    {
+      "url": "https://www.kuwataniya.com/",
+      "supports": "Official site of the hotel.",
+      "accessed": "2026-12-04"
+    },
+    {
+      "url": "https://www.openstreetmap.org/node/1682437089",
+      "supports": "Coordinates: the OpenStreetMap object of the hotel (© OpenStreetMap contributors, ODbL).",
+      "accessed": "2026-12-04"
+    }
+  ],
+  "verified_by": "Samin",
+  "verified_on": "2026-12-05",
+  "updated": "2026-12-05",
+  "name_en": "Minshuku Kuwataniya",
+  "name_jp": "民宿 桑谷屋",
+  "categories": [
+    "anime-pilgrimage",
+    "general"
+  ],
+  "interests": [],
+  "prefecture": "Gifu",
+  "city": "Takayama",
+  "lat": 36.1434472,
+  "lng": 137.2544472,
+  "address": "岐阜県高山市総和町1番50番30号",
+  "price_band": "budget",
+  "price_note": "First price on the official Takayama tourism guide: one night with breakfast, tax included, from 5,430 yen.",
+  "amenities": [],
+  "anime_ids": [
+    "hyouka"
+  ],
+  "location_ids": [
+    {
+      "id": "takayama-miyagawa-morning-market",
+      "minutes_walk": 6
+    },
+    {
+      "id": "takayama-station",
+      "minutes_walk": 7
+    },
+    {
+      "id": "hyouka-bagpipe",
+      "minutes_walk": 10
+    },
+    {
+      "id": "hyouka-kissa-o-katsu",
+      "minutes_walk": 10
+    },
+    {
+      "id": "takayama-sanmachi",
+      "minutes_walk": 11
+    },
+    {
+      "id": "takayama-city-library",
+      "minutes_walk": 16
+    },
+    {
+      "id": "takayama-matsuri-float-museum",
+      "minutes_walk": 14
+    },
+    {
+      "id": "sakuragaoka-hachiman-shrine",
+      "minutes_walk": 13
+    },
+    {
+      "id": "hyouka-hie-shrine",
+      "minutes_walk": 23
+    },
+    {
+      "id": "hyouka-hida-high-school",
+      "minutes_walk": 22
+    }
+  ],
+  "page": null,
+  "listed_on_stay": false,
+  "booking": {
+    "booking_url": "https://www.kuwataniya.com/",
+    "agoda_url": "https://www.agoda.com/en-gb/minshuku-kuwataniya-ryokan/hotel/takayama-jp.html",
+    "trip_url": null,
+    "hotels_url": null
+  },
+  "guest_rating": {
+    "platform": "Agoda",
+    "score": 8.8,
+    "reviews": 815,
+    "source_url": "https://www.agoda.com/en-gb/minshuku-kuwataniya-ryokan/hotel/takayama-jp.html"
+  },
+  "notes": "A family-run minshuku with its own hot spring, six minutes on foot from JR Takayama Station and inside the walk to the old town and the Miyagawa market. It keeps the old inn price, so it is one of the cheapest proper beds in the Hyouka area, and the tourist guide notes that the bicycles are free and the car park can be used before check-in and after check-out.",
+  "base_score": {
+    "D": 33.2,
+    "C": 14.9,
+    "A": 12,
+    "F": 0,
+    "R": 12,
+    "total": 72.1,
+    "computed_on": "2026-12-05"
+  }
+}

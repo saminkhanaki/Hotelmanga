@@ -1,0 +1,94 @@
+{
+  "id": "tosawaya-hotel",
+  "type": "hotel",
+  "country": "JP",
+  "status": "verified",
+  "sources": [
+    {
+      "url": "http://www.izunumazu-tosawaya.jp/stay",
+      "supports": "First price on the official site: the room for two to four people without meals, 4,700 yen per adult (tax included); the business plan without meals starts at 4,500 yen.",
+      "accessed": "2026-12-04"
+    },
+    {
+      "url": "http://www.izunumazu-tosawaya.jp/",
+      "supports": "Official site of the hotel.",
+      "accessed": "2026-12-04"
+    },
+    {
+      "url": "https://www.openstreetmap.org/node/5603023869",
+      "supports": "Coordinates: the OpenStreetMap object of the hotel (© OpenStreetMap contributors, ODbL).",
+      "accessed": "2026-12-04"
+    }
+  ],
+  "verified_by": "Samin",
+  "verified_on": "2026-12-05",
+  "updated": "2026-12-05",
+  "name_en": "Tosawaya Hotel",
+  "name_jp": "とさわや旅館",
+  "categories": [
+    "ryokan",
+    "anime-pilgrimage"
+  ],
+  "interests": [],
+  "prefecture": "Shizuoka",
+  "city": "Numazu",
+  "lat": 35.0229109,
+  "lng": 138.8984242,
+  "address": "静岡県沼津市内浦三津88-15",
+  "price_band": "budget",
+  "price_note": "First price on the official site: the room for two to four people without meals, 4,700 yen per adult (tax included); the business plan without meals starts at 4,500 yen.",
+  "amenities": [],
+  "anime_ids": [
+    "love-live-sunshine"
+  ],
+  "location_ids": [
+    {
+      "id": "yasudaya-inn",
+      "minutes_walk": 5
+    },
+    {
+      "id": "mizu-sea-paradise",
+      "minutes_walk": 7
+    },
+    {
+      "id": "love-live-mitsu-no-ura-info-center",
+      "minutes_walk": 12
+    },
+    {
+      "id": "nagai-saki-junior-high",
+      "minutes_walk": 20
+    },
+    {
+      "id": "love-live-nagasaki-school",
+      "minutes_walk": 22
+    },
+    {
+      "id": "awashima-marine-park",
+      "minutes_walk": 23
+    }
+  ],
+  "page": null,
+  "listed_on_stay": false,
+  "booking": {
+    "booking_url": "http://www.izunumazu-tosawaya.jp/",
+    "agoda_url": null,
+    "trip_url": "https://www.trip.com/hotels/numazu-hotel-detail-23193979/tosawaya-ryokan",
+    "hotels_url": null
+  },
+  "guest_rating": {
+    "platform": "Google",
+    "score": 8.6,
+    "reviews": 273,
+    "source_url": "https://www.google.com/maps/search/?api=1&query=%E3%81%A8%E3%81%95%E3%82%8F%E3%82%84%E6%97%85%E9%A4%A8%20%E6%B2%BC%E6%B4%A5"
+  },
+  "notes": "A small family inn right on the harbour at Mitsu, five minutes' walk from the fishing port and the road to the old Awashima Marine Park. The owner keeps fish in a tank and cuts the sashimi in front of the guests, and the inn also runs a Love Live Sunshine seafood curry and joins the inn visit rally of the Numazu area, so the anime tie is real rather than decorative. Travellers on a budget who want to sleep near the port and eat the morning catch pick it over the bigger ryokan inland.",
+  "base_score": {
+    "D": 32,
+    "C": 7.2,
+    "A": 8,
+    "F": 0,
+    "R": 11.1,
+    "total": 58.4,
+    "computed_on": "2026-12-05"
+  }
+}

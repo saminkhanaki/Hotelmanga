@@ -5,7 +5,7 @@
   "status": "verified",
   "verified_by": "Samin",
   "verified_on": "2026-12-03",
-  "updated": "2026-12-03",
+  "updated": "2026-12-05",
   "sources": [
     {
       "url": "https://www.gajoen-tokyo.co.jp/",
@@ -44,7 +44,13 @@
   "visit_minutes": 45,
   "free_entry": false,
   "photo_rules": "It is a working hotel: ask at the desk before photographing the lobby.",
-  "nearest_hotel_ids": [],
+  "nearest_hotel_ids": [
+    "hotel-gajoen-tokyo",
+    "dormy-inn-express-meguro-aobadai",
+    "shibuya-hotel-en",
+    "the-millennials-shibuya",
+    "remm-roppongi"
+  ],
   "images": [],
   "notes": ""
 }

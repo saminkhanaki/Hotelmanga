@@ -22,7 +22,7 @@
   ],
   "verified_by": "Samin",
   "verified_on": "2026-12-03",
-  "updated": "2026-12-03",
+  "updated": "2026-12-05",
   "name_en": "The Tokyo Station Hotel",
   "name_jp": "",
   "categories": [
@@ -44,7 +44,24 @@
     "spa"
   ],
   "anime_ids": [],
-  "location_ids": [],
+  "location_ids": [
+    {
+      "id": "asahi-inari-shrine-ginza",
+      "minutes_walk": 18
+    },
+    {
+      "id": "national-police-agency",
+      "minutes_walk": 25
+    },
+    {
+      "id": "tsukiji-outer-market",
+      "minutes_walk": 29
+    },
+    {
+      "id": "jimbocho-booktown",
+      "minutes_walk": 30
+    }
+  ],
   "page": "stay/tokyo-station-hotel.html",
   "listed_on_stay": true,
   "booking": {

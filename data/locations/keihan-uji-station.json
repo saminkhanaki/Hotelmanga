@@ -5,7 +5,7 @@
   "status": "verified",
   "verified_by": "Samin",
   "verified_on": "2026-12-03",
-  "updated": "2026-12-03",
+  "updated": "2026-12-05",
   "sources": [
     {
       "url": "https://www.city.uji.kyoto.jp/site/murasaki/62972.html",
@@ -49,7 +49,11 @@
   "visit_minutes": 15,
   "free_entry": true,
   "photo_rules": "Do not block the gates and keep off the tracks.",
-  "nearest_hotel_ids": [],
+  "nearest_hotel_ids": [
+    "hotel-tavinos-kyoto",
+    "nara-hotel",
+    "quintessa-osaka-shinsaibashi"
+  ],
   "images": [],
   "notes": "scene reference: the school trip (AniTabi anime pilgrimage map, Uji City collaboration page) Point fixed in 2-m4 round 2: point was a bike rental; now the station."
 }

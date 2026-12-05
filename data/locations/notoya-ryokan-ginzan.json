@@ -5,7 +5,7 @@
   "status": "verified",
   "verified_by": "Samin",
   "verified_on": "2026-12-03",
-  "updated": "2026-12-03",
+  "updated": "2026-12-05",
   "sources": [
     {
       "url": "https://www.ginzan-sento.jp/",
@@ -54,7 +54,10 @@
   "visit_minutes": 90,
   "free_entry": false,
   "photo_rules": "It is a working ryokan - ask before photographing the interior or the guests.",
-  "nearest_hotel_ids": [],
+  "nearest_hotel_ids": [
+    "kosekiya-annex-ginzan",
+    "notoya-ryokan-ginzan"
+  ],
   "images": [],
   "notes": ""
 }

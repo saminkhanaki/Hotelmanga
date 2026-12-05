@@ -17,7 +17,7 @@
   ],
   "verified_by": "Samin",
   "verified_on": "2026-12-03",
-  "updated": "2026-12-03",
+  "updated": "2026-12-05",
   "name_en": "Hotel Gajoen Tokyo",
   "name_jp": "",
   "categories": [
@@ -38,7 +38,16 @@
     "breakfast"
   ],
   "anime_ids": [],
-  "location_ids": [],
+  "location_ids": [
+    {
+      "id": "meguro-gajoen",
+      "minutes_walk": 1
+    },
+    {
+      "id": "takanawa-gateway-manhole",
+      "minutes_walk": 40
+    }
+  ],
   "page": "stay/hotel-gajoen-tokyo.html",
   "listed_on_stay": true,
   "booking": {

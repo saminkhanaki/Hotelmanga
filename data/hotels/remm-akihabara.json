@@ -1,0 +1,91 @@
+{
+  "id": "remm-akihabara",
+  "type": "hotel",
+  "country": "JP",
+  "status": "verified",
+  "sources": [
+    {
+      "url": "https://www.booking.com/hotel/jp/remm-akihabara.html?checkin=2027-01-11&checkout=2027-01-12&group_adults=2&no_rooms=1&group_children=0",
+      "supports": "The official site of the hotel shows the rooms but no rate, so the price is the first room the Booking.com page shows for the night of 11 January 2027: the economy double room for two people at 16,970 yen, with the tax and the city tax not included in that offer.",
+      "accessed": "2026-12-04"
+    },
+    {
+      "url": "https://www.agoda.com/en-gb/remm-akihabara_20/hotel/tokyo-jp.html",
+      "supports": "Agoda: the guest score 8.8 out of 10 from 13488 reviews.",
+      "accessed": "2026-12-04"
+    },
+    {
+      "url": "http://www.remm.jp/akihabara/",
+      "supports": "Official site of the hotel.",
+      "accessed": "2026-12-04"
+    },
+    {
+      "url": "https://www.openstreetmap.org/node/2021389287",
+      "supports": "Coordinates: the OpenStreetMap object of the hotel (© OpenStreetMap contributors, ODbL).",
+      "accessed": "2026-12-04"
+    }
+  ],
+  "verified_by": "Samin",
+  "verified_on": "2026-12-05",
+  "updated": "2026-12-05",
+  "name_en": "remm Akihabara",
+  "name_jp": "remm AKIHABARA",
+  "categories": [
+    "general"
+  ],
+  "interests": [],
+  "prefecture": "Tokyo",
+  "city": "Bunkyo",
+  "lat": 35.6978576,
+  "lng": 139.7736719,
+  "address": "東京都千代田区神田佐久間町1-6-5",
+  "price_band": "premium",
+  "price_note": "The official site of the hotel shows the rooms but no rate, so the price is the first room the Booking.com page shows for the night of 11 January 2027: the economy double room for two people at 16,970 yen, with the tax and the city tax not included in that offer.",
+  "amenities": [],
+  "anime_ids": [
+    "suzume",
+    "death-note"
+  ],
+  "location_ids": [
+    {
+      "id": "akihabara-electric-town",
+      "minutes_walk": 7
+    },
+    {
+      "id": "ochanomizu-station",
+      "minutes_walk": 15
+    },
+    {
+      "id": "jimbocho-booktown",
+      "minutes_walk": 23
+    },
+    {
+      "id": "university-of-tokyo-hongo",
+      "minutes_walk": 29
+    }
+  ],
+  "page": null,
+  "listed_on_stay": false,
+  "booking": {
+    "booking_url": "https://www.agoda.com/en-gb/remm-akihabara_20/hotel/tokyo-jp.html",
+    "agoda_url": "https://www.agoda.com/en-gb/remm-akihabara_20/hotel/tokyo-jp.html",
+    "trip_url": null,
+    "hotels_url": null
+  },
+  "guest_rating": {
+    "platform": "Agoda",
+    "score": 8.8,
+    "reviews": 13488,
+    "source_url": "https://www.agoda.com/en-gb/remm-akihabara_20/hotel/tokyo-jp.html"
+  },
+  "notes": "A design hotel of the Hankyu Hanshin group, a street back from the electric town and next to the electric town exit of the station, with a bath that looks out over the railway line and a bar and a cafe on the ground floor. The rooms are narrow but well planned, with a massage chair and a wide bed, and the hotel is the easiest address for someone who wants the shops of Akihabara on the doorstep and the dome ten minutes away. The score of 8.8 on Agoda rests on more than thirteen thousand reviews.",
+  "base_score": {
+    "D": 36.8,
+    "C": 22.9,
+    "A": 16.9,
+    "F": 0,
+    "R": 10.2,
+    "total": 86.8,
+    "computed_on": "2026-12-05"
+  }
+}

@@ -5,7 +5,7 @@
   "status": "verified",
   "verified_by": "Samin",
   "verified_on": "2026-12-03",
-  "updated": "2026-12-03",
+  "updated": "2026-12-05",
   "sources": [
     {
       "url": "https://www.openstreetmap.org/way/328903218",
@@ -37,7 +37,9 @@
   "visit_minutes": 30,
   "free_entry": true,
   "photo_rules": "Free entry. Take photographs of the gate from the street; keep out of the way of wedding parties.",
-  "nearest_hotel_ids": [],
+  "nearest_hotel_ids": [
+    "hotel-tavinos-kyoto"
+  ],
   "images": [],
   "notes": "Traditional culture / otaku-area location (no anime link). OSM name: 八坂神社."
 }

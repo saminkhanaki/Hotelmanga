@@ -5,7 +5,7 @@
   "status": "verified",
   "verified_by": "Samin",
   "verified_on": "2026-12-03",
-  "updated": "2026-12-03",
+  "updated": "2026-12-05",
   "sources": [
     {
       "url": "https://www.anitabi.jp/works/15",
@@ -44,7 +44,10 @@
   "visit_minutes": 60,
   "free_entry": true,
   "photo_rules": "The street is narrow - walk on the side and do not block the shops.",
-  "nearest_hotel_ids": [],
+  "nearest_hotel_ids": [
+    "sekizenkan-ryokan",
+    "rekishi-no-yado-kanaguya"
+  ],
   "images": [],
   "notes": "scene reference: the road to the bathhouse (AniTabi anime pilgrimage map)"
 }

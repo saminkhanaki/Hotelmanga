@@ -17,7 +17,7 @@
   ],
   "verified_by": "Samin",
   "verified_on": "2026-12-03",
-  "updated": "2026-12-03",
+  "updated": "2026-12-05",
   "name_en": "Book and Bed Tokyo Shinjuku",
   "name_jp": "",
   "categories": [
@@ -37,7 +37,20 @@
     "breakfast"
   ],
   "anime_ids": [],
-  "location_ids": [],
+  "location_ids": [
+    {
+      "id": "kinokuniya-shinjuku",
+      "minutes_walk": 7
+    },
+    {
+      "id": "shinjuku-station-south",
+      "minutes_walk": 11
+    },
+    {
+      "id": "shinjuku-sumitomo-building",
+      "minutes_walk": 15
+    }
+  ],
   "page": "stay/book-and-bed-tokyo.html",
   "listed_on_stay": true,
   "booking": {
