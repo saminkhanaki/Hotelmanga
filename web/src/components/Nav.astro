@@ -1,0 +1,39 @@
+---
+const { current = '' } = Astro.props;
+const items = [
+  { href: '/anime/', label: 'Anime', icon: '🎬' },
+  { href: '/stay/', label: 'Stay', icon: '🛏️' },
+  { href: '/events/', label: 'Events', icon: '🎌' },
+  { href: '/guides/', label: 'Guides', icon: '📖' },
+];
+---
+<header class="top">
+  <a class="logo" href="/" aria-label="HotelManga home">HOTEL<b>MANGA</b></a>
+  <nav class="desk" aria-label="Main">
+    {items.map(i => <a href={i.href} aria-current={current === i.href ? 'page' : undefined}>{i.label}</a>)}
+    <a class="btn small" href="/planner/" data-open-planner>Plan your trip</a>
+  </nav>
+</header>
+<nav class="bar" aria-label="Main (phone)">
+  {items.slice(0, 2).map(i => <a href={i.href} aria-current={current === i.href ? 'page' : undefined}><span aria-hidden="true">{i.icon}</span>{i.label}</a>)}
+  <a class="plan" href="/planner/" data-open-planner>Plan</a>
+  {items.slice(2).map(i => <a href={i.href} aria-current={current === i.href ? 'page' : undefined}><span aria-hidden="true">{i.icon}</span>{i.label}</a>)}
+</nav>
+<style>
+  .top { position: sticky; top: 0; z-index: 50; display: flex; justify-content: space-between; align-items: center; height: var(--nav-h); padding: 0 5%; background: color-mix(in srgb, var(--bg) 88%, transparent); backdrop-filter: blur(8px); border-bottom: 1px solid var(--line); }
+  .logo { font-size: 22px; font-weight: 800; letter-spacing: .5px; color: var(--ink); text-decoration: none; margin: 0; }
+  .logo b { color: var(--accent); }
+  .desk { display: flex; gap: 24px; align-items: center; }
+  .desk a:not(.btn) { color: var(--ink); text-decoration: none; font-weight: 600; min-height: 44px; display: inline-flex; align-items: center; }
+  .desk a[aria-current] { color: var(--accent-2); }
+  .small { min-height: 44px; padding: 0 20px; font-size: 1rem; }
+  .bar { display: none; }
+  @media (max-width: 760px) {
+    .desk { display: none; }
+    .bar { position: fixed; bottom: 0; left: 0; right: 0; z-index: 60; height: var(--bottom-bar-h); display: grid; grid-template-columns: repeat(5, 1fr); align-items: center; background: var(--bg-raised); border-top: 1px solid var(--line); }
+    .bar a { display: flex; flex-direction: column; align-items: center; justify-content: center; min-height: 48px; font-size: 12px; color: var(--ink-soft); text-decoration: none; }
+    .bar a[aria-current] { color: var(--accent-2); }
+    .bar a span { font-size: 20px; }
+    .bar .plan { background: var(--accent); color: var(--accent-ink); font-weight: 800; font-size: 14px; border-radius: var(--radius-pill); margin: 0 6px; min-height: 44px; }
+  }
+</style>

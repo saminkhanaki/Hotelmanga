@@ -1,0 +1,20 @@
+---
+import Layout from '../layouts/Layout.astro';
+import Infographic from '../components/Infographic.astro';
+---
+<Layout title="Style guide" description="Design tokens and components of look B (test page).">
+  <div class="wrap section">
+    <h1>Style guide (look B)</h1>
+    <p>Internal test page for Part 1. Dark neon look, 17 px text, 48 px buttons.</p>
+    <h2>Buttons and tags</h2>
+    <p><a class="btn" href="#">Plan your trip →</a> <a class="btn btn-ghost" href="#">Secondary</a> <span class="tag">Akihabara</span></p>
+    <h2>Cards</h2>
+    <div class="grid-3">
+      <div class="card"><h3>An anime</h3><p>25 series with real places to visit.</p></div>
+      <div class="card"><h3>A kind of stay</h3><p>Capsule, manga sleepover, themed room, ryokan.</p></div>
+      <div class="card"><h3>An interest</h3><p>Temples, otaku shopping, onsen.</p></div>
+    </div>
+    <h2>Infographic block</h2>
+    <Infographic src="/hero-sample.webp" alt="Sample photo standing in for an infographic" caption="Placeholder. Real infographics are our own manga-style artwork (docs/infographics.md)." licence="own photo, placeholder" />
+  </div>
+</Layout>
