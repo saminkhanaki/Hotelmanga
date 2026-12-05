@@ -1,0 +1,21 @@
+---
+import Layout from '../layouts/Layout.astro';
+import { index } from '../lib/data';
+---
+<Layout title="" current="/">
+  <section class="hero">
+    <div class="shade"></div>
+    <div class="mid wrap">
+      <h1>Sleep where the story happens.</h1>
+      <a class="btn" href="/planner/" data-open-planner>Plan your trip →</a>
+      <p class="note">Test build. The final home page comes in Part 1-m3. Data loaded: {index.counts.hotels} hotels, {index.counts.locations} places, {index.counts.anime} anime.</p>
+    </div>
+  </section>
+</Layout>
+<style>
+  .hero { position: relative; min-height: calc(100svh - var(--nav-h)); display: flex; align-items: flex-end; background: url('/hero-sample.webp') center/cover; }
+  .shade { position: absolute; inset: 0; background: linear-gradient(180deg, #0006 0%, #0000 40%, #000b 100%); }
+  .mid { position: relative; padding-bottom: 12vh; }
+  h1 { text-shadow: 0 2px 18px #0009; max-width: 11em; }
+  .note { margin-top: 24px; font-size: 13px; color: #fffc; }
+</style>

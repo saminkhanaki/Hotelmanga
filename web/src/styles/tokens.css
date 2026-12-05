@@ -1,0 +1,21 @@
+/* Look B: Neon Night City (Samin, 2026-12-05). Change the look here only. */
+:root {
+  --bg: #0d0b1e;
+  --bg-raised: #1a1636;
+  --bg-raised-2: #221d45;
+  --ink: #ecebff;
+  --ink-soft: #b9b6dd;      /* >= 4.5:1 on --bg and --bg-raised */
+  --accent: #ff3d9a;        /* pink */
+  --accent-ink: #ffffff;
+  --accent-2: #27e1ff;      /* cyan */
+  --accent-2-ink: #04121a;
+  --line: #3b3470;
+  --glow: 0 0 24px #ff3d9a33;
+  --radius: 14px;
+  --radius-pill: 999px;
+  --font-body: 'Segoe UI', system-ui, -apple-system, Verdana, sans-serif;
+  --font-head: 'Segoe UI', system-ui, -apple-system, Verdana, sans-serif;
+  --nav-h: 60px;
+  --bottom-bar-h: 64px;
+  --maxw: 1100px;
+}

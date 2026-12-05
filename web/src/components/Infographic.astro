@@ -1,0 +1,15 @@
+---
+// Manga-style infographic block. Own artwork only: no anime characters or frames.
+// See docs/infographics.md.
+const { src, alt, caption = '', licence } = Astro.props;
+if (!licence) throw new Error(`Infographic ${src}: licence (source_and_licence) is required`);
+---
+<figure class="info">
+  <img src={src} alt={alt} loading="lazy" decoding="async" />
+  {caption && <figcaption>{caption}</figcaption>}
+</figure>
+<style>
+  .info { margin: 28px 0; background: var(--bg-raised); border: 1px solid var(--line); border-radius: var(--radius); padding: 10px; box-shadow: var(--glow); }
+  .info img { width: 100%; border-radius: calc(var(--radius) - 4px); }
+  figcaption { color: var(--ink-soft); font-size: 14px; padding: 8px 4px 0; }
+</style>
