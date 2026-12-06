@@ -13,8 +13,17 @@ const fullTitle = title ? `${title} | HotelManga` : 'HotelManga: plan your anime
 <head>
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
-  <meta name="color-scheme" content="dark" />
+  <meta name="color-scheme" content="dark light" />
   <meta name="theme-color" content="#0d0b1e" />
+  <script is:inline>
+    // Theme before first paint: saved choice (night/day) or the browser's preference.
+    (function () { try {
+      var saved = localStorage.getItem('hm-theme');
+      var t = saved === 'night' || saved === 'day' ? saved : (matchMedia('(prefers-color-scheme: light)').matches ? 'day' : 'night');
+      document.documentElement.dataset.theme = t; document.documentElement.dataset.themePref = saved === 'night' || saved === 'day' ? saved : 'auto';
+      var m = document.querySelector('meta[name=theme-color]'); if (m) m.setAttribute('content', t === 'day' ? '#f8f5fc' : '#0d0b1e');
+    } catch (e) {} })();
+  </script>
   <title>{fullTitle}</title>
   <meta name="description" content={description} />
   <link rel="canonical" href={canonical} />

@@ -1,0 +1,33 @@
+---
+// Night / Day / Auto switch for the top corner. Works on first visit (follows the browser),
+// remembers a manual choice, no flash (the inline script in Layout sets the theme before paint).
+---
+<div class="theme" role="group" aria-label="Colour theme">
+  <button type="button" data-theme-set="auto" aria-pressed="false" title="Match my device"><svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><circle cx="12" cy="12" r="8" fill="none" stroke="currentColor" stroke-width="2"/><path d="M12 4a8 8 0 0 0 0 16z" fill="currentColor"/></svg><span class="sr-only">Auto</span></button>
+  <button type="button" data-theme-set="night" aria-pressed="false" title="Night"><svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path d="M20 14.5A8 8 0 1 1 9.5 4a6.5 6.5 0 0 0 10.5 10.5z" fill="currentColor"/></svg><span class="sr-only">Night</span></button>
+  <button type="button" data-theme-set="day" aria-pressed="false" title="Day"><svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><circle cx="12" cy="12" r="4.2" fill="currentColor"/><g stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M12 2.5v2.5M12 19v2.5M2.5 12H5M19 12h2.5M5.3 5.3l1.8 1.8M16.9 16.9l1.8 1.8M5.3 18.7l1.8-1.8M16.9 7.1l1.8-1.8"/></g></svg><span class="sr-only">Day</span></button>
+</div>
+<style>
+  .theme { display: inline-flex; border: 1px solid var(--line); border-radius: var(--radius-pill); background: var(--bg-raised); padding: 2px; }
+  .theme button { width: 40px; height: 40px; border: 0; border-radius: 50%; background: transparent; color: var(--ink-soft); font-size: 18px; line-height: 1; cursor: pointer; display: inline-flex; align-items: center; justify-content: center; }
+  .theme button[aria-pressed='true'] { background: var(--accent); color: var(--accent-ink); }
+  @media (max-width: 380px) { .theme button { width: 36px; height: 36px; } }
+</style>
+<script>
+  const root = document.documentElement;
+  const mq = matchMedia('(prefers-color-scheme: light)');
+  const buttons = [...document.querySelectorAll<HTMLButtonElement>('[data-theme-set]')];
+  function apply(pref: string) {
+    const t = pref === 'night' || pref === 'day' ? pref : mq.matches ? 'day' : 'night';
+    root.dataset.theme = t; root.dataset.themePref = pref;
+    document.querySelector('meta[name=theme-color]')?.setAttribute('content', t === 'day' ? '#f8f5fc' : '#0d0b1e');
+    buttons.forEach((b) => b.setAttribute('aria-pressed', String(b.dataset.themeSet === pref)));
+  }
+  buttons.forEach((b) => b.addEventListener('click', () => {
+    const pref = b.dataset.themeSet!;
+    try { pref === 'auto' ? localStorage.removeItem('hm-theme') : localStorage.setItem('hm-theme', pref); } catch {}
+    apply(pref);
+  }));
+  mq.addEventListener('change', () => { if (root.dataset.themePref === 'auto') apply('auto'); });
+  apply(root.dataset.themePref ?? 'auto');
+</script>
