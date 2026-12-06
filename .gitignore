@@ -1,0 +1,6 @@
+# Secrets: never commit API keys. Keys live in Cloudflare secrets (Worker) and a password manager.
+.env
+.env.*
+!.env.example
+*.pem
+.dev.vars
