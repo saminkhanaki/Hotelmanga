@@ -2,6 +2,10 @@
 import '../styles/global.css';
 import Nav from '../components/Nav.astro';
 import Footer from '../components/Footer.astro';
+// Travelpayouts Drive: the project's own script (pasted into src/data/travelpayouts-drive.html) is added only when
+// PUBLIC_TP_DRIVE=1 is set in the build environment (set it for Cloudflare's Preview environment only, not Production).
+import driveSnippet from '../data/travelpayouts-drive.html?raw';
+const driveOn = import.meta.env.PUBLIC_TP_DRIVE === '1' && driveSnippet.trim().length > 0;
 const { title, description = 'Plan your anime pilgrimage to Japan: real places, the stays closest to them, one trip plan.', current = '', ogImage = '/og-default.png', noNav = false } = Astro.props;
 const site = Astro.site ?? new URL('https://hotelmanga.com');
 const canonical = new URL(Astro.url.pathname, site).href;
@@ -13,6 +17,7 @@ const fullTitle = title ? `${title} | HotelManga` : 'HotelManga: plan your anime
 <head>
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
+  {driveOn && <Fragment set:html={driveSnippet} />}
   <meta name="color-scheme" content="dark light" />
   <meta name="theme-color" content="#0d0b1e" />
   <script is:inline>
