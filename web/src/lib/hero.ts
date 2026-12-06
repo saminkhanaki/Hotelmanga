@@ -1,7 +1,8 @@
 import cfg from '../data/hero-photos.json';
 
 export interface HeroPhoto { id: string; caption: string; place: string; position: string; licence: string }
-export const heroPhotos = cfg.photos as HeroPhoto[];
+export type HeroTheme = 'night' | 'day';
+export const heroSets = { night: cfg.night as HeroPhoto[], day: cfg.day as HeroPhoto[] };
 
 /** ISO 8601 week number (1-53) of a date. */
 export function isoWeek(d: Date): number {
@@ -12,8 +13,9 @@ export function isoWeek(d: Date): number {
   return Math.ceil(((t.getTime() - yearStart.getTime()) / 86400000 + 1) / 7);
 }
 
-/** Photo for a week: same for every visitor, changes every Monday. A `pin` forces one. */
-export function heroFor(week: number): HeroPhoto {
-  const pinned = heroPhotos.find((p) => p.id === (cfg as any).pin);
-  return pinned ?? heroPhotos[week % heroPhotos.length];
+/** Photo for a week and theme: same for every visitor, changes every Monday. A `pin` forces one. */
+export function heroFor(week: number, theme: HeroTheme = 'night'): HeroPhoto {
+  const set = heroSets[theme];
+  const pinned = set.find((p) => p.id === (cfg as any).pin);
+  return pinned ?? set[week % set.length];
 }

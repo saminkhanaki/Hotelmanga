@@ -1,17 +1,16 @@
 ---
 import Layout from '../layouts/Layout.astro';
 import { index } from '../lib/data';
-import { heroPhotos, heroFor, isoWeek } from '../lib/hero';
+import { heroSets, heroFor, isoWeek } from '../lib/hero';
 import { areaName, areaSlug, hasAreaPage, monthName } from '../lib/format';
-const hero = heroFor(isoWeek(new Date()));
+const hero = heroFor(isoWeek(new Date()), 'night');
 const areas = index.clusters.filter(hasAreaPage).sort((a: any, b: any) => b.home_hotels.length - a.home_hotels.length).slice(0, 6);
 const today = new Date().toISOString().slice(0, 10);
 const events = index.events.filter((e: any) => e.start && (e.end ?? e.start) >= today).sort((a: any, b: any) => a.start.localeCompare(b.start)).slice(0, 4);
 const src = (id: string, w: number) => `/img/hero/${id}-${w}.webp`;
-const payload = { pin: (await import('../data/hero-photos.json')).default.pin, photos: heroPhotos.map((p) => ({ id: p.id, caption: p.caption, place: p.place, position: p.position })) };
+const payload = { pin: (await import('../data/hero-photos.json')).default.pin, sets: Object.fromEntries(Object.entries(heroSets).map(([k, v]) => [k, v.map((p) => ({ id: p.id, caption: p.caption, place: p.place, position: p.position }))])) };
 ---
 <Layout title="" current="/">
-  <link slot="head" rel="preload" as="image" href={src(hero.id, 1600)} imagesrcset={`${src(hero.id, 800)} 800w, ${src(hero.id, 1600)} 1600w`} imagesizes="100vw" fetchpriority="high" />
   <header class="hero">
     <img id="hero-img" class="bg" src={src(hero.id, 1600)} srcset={`${src(hero.id, 800)} 800w, ${src(hero.id, 1600)} 1600w`} sizes="100vw" alt="" style={`object-position:${hero.position}`} fetchpriority="high" />
     <div class="shade"></div>
@@ -46,24 +45,29 @@ const payload = { pin: (await import('../data/hero-photos.json')).default.pin, p
 
   <script type="application/json" id="hero-data" set:html={JSON.stringify(payload)} />
   <script is:inline>
-    // The site is static, so the hero is chosen at build time. This picks the same photo by
-    // ISO week in the browser too, so it rotates even when the site was not rebuilt this week.
+    // Static site: the build picks a Night photo. This swaps in the right photo for the visitor's
+    // theme (Night or Day) and the current ISO week, and again whenever the theme switch changes.
     (function () {
-      try {
-        var d = JSON.parse(document.getElementById('hero-data').textContent);
-        if (d.pin || !d.photos.length) return;
-        var t = new Date(Date.UTC(new Date().getUTCFullYear(), new Date().getUTCMonth(), new Date().getUTCDate()));
-        var day = t.getUTCDay() || 7; t.setUTCDate(t.getUTCDate() + 4 - day);
-        var ys = new Date(Date.UTC(t.getUTCFullYear(), 0, 1));
-        var week = Math.ceil(((t - ys) / 86400000 + 1) / 7);
-        var p = d.photos[week % d.photos.length];
-        var img = document.getElementById('hero-img');
-        if (img.src.indexOf('/' + p.id + '-') > -1) return;
+      var d, img = document.getElementById('hero-img'), cap = document.getElementById('hero-cap');
+      try { d = JSON.parse(document.getElementById('hero-data').textContent); } catch (e) { return; }
+      function week() {
+        var n = new Date(), t = new Date(Date.UTC(n.getUTCFullYear(), n.getUTCMonth(), n.getUTCDate()));
+        t.setUTCDate(t.getUTCDate() + 4 - (t.getUTCDay() || 7));
+        return Math.ceil(((t - new Date(Date.UTC(t.getUTCFullYear(), 0, 1))) / 86400000 + 1) / 7);
+      }
+      function apply() {
+        var theme = document.documentElement.dataset.theme === 'day' ? 'day' : 'night';
+        var set = d.sets[theme]; if (!set || !set.length) return;
+        var p = (d.pin && set.filter(function (x) { return x.id === d.pin; })[0]) || set[week() % set.length];
+        if (img.getAttribute('data-id') === p.id) return;
+        img.setAttribute('data-id', p.id);
         img.srcset = '/img/hero/' + p.id + '-800.webp 800w, /img/hero/' + p.id + '-1600.webp 1600w';
         img.src = '/img/hero/' + p.id + '-1600.webp'; img.style.objectPosition = p.position;
-        var cap = document.getElementById('hero-cap'); cap.href = '/stay/' + p.id + '/';
+        cap.href = '/stay/' + p.id + '/';
         cap.innerHTML = '<b></b><span></span>'; cap.firstChild.textContent = p.caption; cap.lastChild.textContent = p.place;
-      } catch (e) {}
+      }
+      apply();
+      new MutationObserver(apply).observe(document.documentElement, { attributes: true, attributeFilter: ['data-theme'] });
     })();
   </script>
 </Layout>
@@ -71,6 +75,7 @@ const payload = { pin: (await import('../data/hero-photos.json')).default.pin, p
   .hero { position: relative; height: calc(100svh - var(--nav-h)); min-height: 480px; overflow: hidden; display: flex; align-items: flex-end; color: #fff; }
   .bg { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; }
   .shade { position: absolute; inset: 0; background: linear-gradient(180deg, #0007 0%, #0000 35%, #0000 55%, #000c 100%); }
+  :global(:root[data-theme='day']) .shade { background: linear-gradient(180deg, #0000 0%, #0000 45%, #0009 100%); }
   .mid { position: relative; padding-bottom: 14vh; width: 100%; }
   h1 { text-shadow: 0 2px 18px #0009; max-width: 11em; color: #fff; }
   .cap { position: absolute; left: 5%; bottom: 18px; color: #fff; text-decoration: none; display: grid; line-height: 1.3; font-size: 13px; text-shadow: 0 1px 8px #000a; }

@@ -1,7 +1,7 @@
 {
- "_note": "Curated rotating home-page photos (own photos from the old hotel pages). Chosen by ISO week number at build time; set pin to an id to force one. Add entries, then run scripts/build-hero-photos.py.",
+ "_note": "Curated rotating home-page photos (own photos from the old hotel pages): a Night set for the dark theme and a Day set for the light theme. Chosen by ISO week number; set pin to an id to force one. Add entries, then run scripts/build-hero-photos.py.",
  "pin": null,
- "photos": [
+ "night": [
   {
    "id": "notoya-ryokan-ginzan",
    "caption": "Notoya Ryokan",
@@ -24,23 +24,9 @@
    "licence": "own photo, existing hotel page"
   },
   {
-   "id": "shiroyamakan-shirakawa-go",
-   "caption": "Shiroyamakan",
-   "place": "Shirakawa-go, Gifu",
-   "position": "center",
-   "licence": "own photo, existing hotel page"
-  },
-  {
    "id": "imperial-hotel-tokyo",
    "caption": "Imperial Hotel Tokyo",
    "place": "Hibiya, Tokyo",
-   "position": "center",
-   "licence": "own photo, existing hotel page"
-  },
-  {
-   "id": "kosekiya-annex-ginzan",
-   "caption": "Kosekiya Annex",
-   "place": "Ginzan Onsen, Yamagata",
    "position": "center",
    "licence": "own photo, existing hotel page"
   },
@@ -59,13 +45,6 @@
    "licence": "own photo, existing hotel page"
   },
   {
-   "id": "tokyo-station-hotel",
-   "caption": "The Tokyo Station Hotel",
-   "place": "Marunouchi, Tokyo",
-   "position": "center 60%",
-   "licence": "own photo, existing hotel page"
-  },
-  {
    "id": "nara-hotel",
    "caption": "Nara Hotel",
    "place": "Nara, Nara",
@@ -76,6 +55,36 @@
    "id": "dogo-onsen-funaya",
    "caption": "Dogo Onsen Funaya",
    "place": "Dogo Onsen, Ehime",
+   "position": "center",
+   "licence": "own photo, existing hotel page"
+  }
+ ],
+ "day": [
+  {
+   "id": "shiroyamakan-shirakawa-go",
+   "caption": "Shiroyamakan",
+   "place": "Shirakawa-go, Gifu",
+   "position": "center",
+   "licence": "own photo, existing hotel page"
+  },
+  {
+   "id": "kosekiya-annex-ginzan",
+   "caption": "Kosekiya Annex",
+   "place": "Ginzan Onsen, Yamagata",
+   "position": "center",
+   "licence": "own photo, existing hotel page"
+  },
+  {
+   "id": "tokyo-station-hotel",
+   "caption": "The Tokyo Station Hotel",
+   "place": "Marunouchi, Tokyo",
+   "position": "center 60%",
+   "licence": "own photo, existing hotel page"
+  },
+  {
+   "id": "naniwa-ryokan-okuizumo",
+   "caption": "Naniwa Ryokan",
+   "place": "Okuizumo, Shimane",
    "position": "center",
    "licence": "own photo, existing hotel page"
   }
