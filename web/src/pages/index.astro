@@ -8,7 +8,7 @@ const areas = index.clusters.filter(hasAreaPage).sort((a: any, b: any) => b.home
 const today = new Date().toISOString().slice(0, 10);
 const events = index.events.filter((e: any) => e.start && (e.end ?? e.start) >= today).sort((a: any, b: any) => a.start.localeCompare(b.start)).slice(0, 4);
 const src = (id: string, w: number) => `/img/hero/${id}-${w}.webp`;
-const payload = { pin: (await import('../data/hero-photos.json')).default.pin, sets: Object.fromEntries(Object.entries(heroSets).map(([k, v]) => [k, v.map((p) => ({ id: p.id, caption: p.caption, place: p.place, position: p.position }))])) };
+const payload = { pin: (await import('../data/hero-photos.json')).default.pin, sets: Object.fromEntries(Object.entries(heroSets).map(([k, v]) => [k, v.map((p) => ({ id: p.id, caption: p.caption, place: p.place, position: p.position, link: p.link }))])) };
 ---
 <Layout title="" current="/">
   <header class="hero">
@@ -18,7 +18,7 @@ const payload = { pin: (await import('../data/hero-photos.json')).default.pin, s
       <h1>Sleep where the story happens.</h1>
       <a class="btn" href="/planner/" data-open-planner>Plan your trip →</a>
     </div>
-    <a class="cap" id="hero-cap" href={`/stay/${hero.id}/`}><b>{hero.caption}</b><span>{hero.place}</span></a>
+    <a class="cap" id="hero-cap" href={hero.link ?? `/stay/${hero.id}/`}><b>{hero.caption}</b><span>{hero.place}</span></a>
     <a class="cue" href="#start" aria-label="Scroll down"><span>scroll</span>⌄</a>
   </header>
 
@@ -63,7 +63,7 @@ const payload = { pin: (await import('../data/hero-photos.json')).default.pin, s
         img.setAttribute('data-id', p.id);
         img.srcset = '/img/hero/' + p.id + '-800.webp 800w, /img/hero/' + p.id + '-1600.webp 1600w';
         img.src = '/img/hero/' + p.id + '-1600.webp'; img.style.objectPosition = p.position;
-        cap.href = '/stay/' + p.id + '/';
+        cap.href = p.link || '/stay/' + p.id + '/';
         cap.innerHTML = '<b></b><span></span>'; cap.firstChild.textContent = p.caption; cap.lastChild.textContent = p.place;
       }
       apply();

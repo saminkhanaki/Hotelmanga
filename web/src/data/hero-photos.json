@@ -1,92 +1,114 @@
 {
- "_note": "Curated rotating home-page photos (own photos from the old hotel pages): a Night set for the dark theme and a Day set for the light theme. Chosen by ISO week number; set pin to an id to force one. Add entries, then run scripts/build-hero-photos.py.",
+ "_note": "Home-page hero per theme. Now: the two illustrations supplied by the site owner (night/day). The earlier rotating hotel photo sets are kept under spare_hotel_photos (files still in public/img/hero). A set with several entries rotates weekly; `link` overrides the default /stay/<id>/ caption link.",
  "pin": null,
  "night": [
   {
-   "id": "notoya-ryokan-ginzan",
-   "caption": "Notoya Ryokan",
-   "place": "Ginzan Onsen, Yamagata",
-   "position": "center 55%",
-   "licence": "own photo, existing hotel page"
-  },
-  {
-   "id": "sekizenkan-ryokan",
-   "caption": "Sekizenkan Ryokan",
-   "place": "Shima Onsen, Gunma",
-   "position": "center 60%",
-   "licence": "own photo, existing hotel page"
-  },
-  {
-   "id": "rekishi-no-yado-kanaguya",
-   "caption": "Rekishi-no-Yado Kanaguya",
-   "place": "Shibu Onsen, Nagano",
-   "position": "center",
-   "licence": "own photo, existing hotel page"
-  },
-  {
-   "id": "imperial-hotel-tokyo",
-   "caption": "Imperial Hotel Tokyo",
-   "place": "Hibiya, Tokyo",
-   "position": "center",
-   "licence": "own photo, existing hotel page"
-  },
-  {
-   "id": "hotel-amanogawa-shirabiso",
-   "caption": "Hotel Amanogawa",
-   "place": "Shirabiso Highlands, Nagano",
-   "position": "center 40%",
-   "licence": "own photo, existing hotel page"
-  },
-  {
-   "id": "yokohama-minatomirai-manyo-club",
-   "caption": "Yokohama Minatomirai Manyo-Club",
-   "place": "Minatomirai, Kanagawa",
-   "position": "center",
-   "licence": "own photo, existing hotel page"
-  },
-  {
-   "id": "nara-hotel",
-   "caption": "Nara Hotel",
-   "place": "Nara, Nara",
-   "position": "center",
-   "licence": "own photo, existing hotel page"
-  },
-  {
-   "id": "dogo-onsen-funaya",
-   "caption": "Dogo Onsen Funaya",
-   "place": "Dogo Onsen, Ehime",
-   "position": "center",
-   "licence": "own photo, existing hotel page"
+   "id": "street-night",
+   "caption": "Anime street, Tokyo",
+   "place": "Illustrated scene",
+   "position": "45% center",
+   "link": "/anime/",
+   "licence": "supplied by the site owner"
   }
  ],
  "day": [
   {
-   "id": "shiroyamakan-shirakawa-go",
-   "caption": "Shiroyamakan",
-   "place": "Shirakawa-go, Gifu",
-   "position": "center",
-   "licence": "own photo, existing hotel page"
-  },
-  {
-   "id": "kosekiya-annex-ginzan",
-   "caption": "Kosekiya Annex",
-   "place": "Ginzan Onsen, Yamagata",
-   "position": "center",
-   "licence": "own photo, existing hotel page"
-  },
-  {
-   "id": "tokyo-station-hotel",
-   "caption": "The Tokyo Station Hotel",
-   "place": "Marunouchi, Tokyo",
-   "position": "center 60%",
-   "licence": "own photo, existing hotel page"
-  },
-  {
-   "id": "naniwa-ryokan-okuizumo",
-   "caption": "Naniwa Ryokan",
-   "place": "Okuizumo, Shimane",
-   "position": "center",
-   "licence": "own photo, existing hotel page"
+   "id": "street-day",
+   "caption": "Anime street, Tokyo",
+   "place": "Illustrated scene",
+   "position": "45% center",
+   "link": "/anime/",
+   "licence": "supplied by the site owner"
   }
- ]
+ ],
+ "spare_hotel_photos": {
+  "night": [
+   {
+    "id": "notoya-ryokan-ginzan",
+    "caption": "Notoya Ryokan",
+    "place": "Ginzan Onsen, Yamagata",
+    "position": "center 55%",
+    "licence": "own photo, existing hotel page"
+   },
+   {
+    "id": "sekizenkan-ryokan",
+    "caption": "Sekizenkan Ryokan",
+    "place": "Shima Onsen, Gunma",
+    "position": "center 60%",
+    "licence": "own photo, existing hotel page"
+   },
+   {
+    "id": "rekishi-no-yado-kanaguya",
+    "caption": "Rekishi-no-Yado Kanaguya",
+    "place": "Shibu Onsen, Nagano",
+    "position": "center",
+    "licence": "own photo, existing hotel page"
+   },
+   {
+    "id": "imperial-hotel-tokyo",
+    "caption": "Imperial Hotel Tokyo",
+    "place": "Hibiya, Tokyo",
+    "position": "center",
+    "licence": "own photo, existing hotel page"
+   },
+   {
+    "id": "hotel-amanogawa-shirabiso",
+    "caption": "Hotel Amanogawa",
+    "place": "Shirabiso Highlands, Nagano",
+    "position": "center 40%",
+    "licence": "own photo, existing hotel page"
+   },
+   {
+    "id": "yokohama-minatomirai-manyo-club",
+    "caption": "Yokohama Minatomirai Manyo-Club",
+    "place": "Minatomirai, Kanagawa",
+    "position": "center",
+    "licence": "own photo, existing hotel page"
+   },
+   {
+    "id": "nara-hotel",
+    "caption": "Nara Hotel",
+    "place": "Nara, Nara",
+    "position": "center",
+    "licence": "own photo, existing hotel page"
+   },
+   {
+    "id": "dogo-onsen-funaya",
+    "caption": "Dogo Onsen Funaya",
+    "place": "Dogo Onsen, Ehime",
+    "position": "center",
+    "licence": "own photo, existing hotel page"
+   }
+  ],
+  "day": [
+   {
+    "id": "shiroyamakan-shirakawa-go",
+    "caption": "Shiroyamakan",
+    "place": "Shirakawa-go, Gifu",
+    "position": "center",
+    "licence": "own photo, existing hotel page"
+   },
+   {
+    "id": "kosekiya-annex-ginzan",
+    "caption": "Kosekiya Annex",
+    "place": "Ginzan Onsen, Yamagata",
+    "position": "center",
+    "licence": "own photo, existing hotel page"
+   },
+   {
+    "id": "tokyo-station-hotel",
+    "caption": "The Tokyo Station Hotel",
+    "place": "Marunouchi, Tokyo",
+    "position": "center 60%",
+    "licence": "own photo, existing hotel page"
+   },
+   {
+    "id": "naniwa-ryokan-okuizumo",
+    "caption": "Naniwa Ryokan",
+    "place": "Okuizumo, Shimane",
+    "position": "center",
+    "licence": "own photo, existing hotel page"
+   }
+  ]
+ }
 }

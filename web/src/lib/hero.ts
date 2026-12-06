@@ -1,6 +1,6 @@
 import cfg from '../data/hero-photos.json';
 
-export interface HeroPhoto { id: string; caption: string; place: string; position: string; licence: string }
+export interface HeroPhoto { id: string; caption: string; place: string; position: string; licence: string; link?: string }
 export type HeroTheme = 'night' | 'day';
 export const heroSets = { night: cfg.night as HeroPhoto[], day: cfg.day as HeroPhoto[] };
 
