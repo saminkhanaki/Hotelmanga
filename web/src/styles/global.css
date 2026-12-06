@@ -11,7 +11,7 @@ h1 { font-size: clamp(2rem, 6vw, 3.2rem); font-weight: 800; }
 h2 { font-size: clamp(1.5rem, 4vw, 2rem); font-weight: 800; }
 h3 { font-size: 1.2rem; font-weight: 700; }
 p { margin: 0 0 1em; color: var(--ink-soft); }
-a { color: var(--accent-2); text-underline-offset: 3px; }
+a { color: var(--link); text-underline-offset: 3px; }
 a:focus-visible, button:focus-visible { outline: 3px solid var(--accent-2); outline-offset: 3px; }
 img { max-width: 100%; height: auto; display: block; }
 .wrap { max-width: var(--maxw); margin: 0 auto; padding: 0 5%; }
@@ -19,7 +19,7 @@ img { max-width: 100%; height: auto; display: block; }
 .card { background: var(--bg-raised); border: 1px solid var(--line); border-radius: var(--radius); box-shadow: var(--glow); padding: 20px; }
 .grid-3 { display: grid; grid-template-columns: repeat(3, 1fr); gap: 18px; }
 .tag { display: inline-block; font-size: 12px; font-weight: 800; letter-spacing: .06em; text-transform: uppercase; background: var(--accent-2); color: var(--accent-2-ink); padding: 3px 10px; border-radius: var(--radius-pill); }
-.btn { display: inline-flex; align-items: center; justify-content: center; min-height: 48px; padding: 0 28px; border-radius: var(--radius-pill); background: var(--accent); color: var(--accent-ink); font-weight: 800; font-size: 1.1rem; text-decoration: none; box-shadow: 0 8px 30px #0006, var(--glow); border: 0; cursor: pointer; }
+.btn { display: inline-flex; align-items: center; justify-content: center; min-height: 48px; padding: 0 28px; border-radius: var(--radius-pill); background: var(--accent); color: var(--accent-ink); font-weight: 800; font-size: 1.1rem; text-decoration: none; box-shadow: var(--btn-shadow), var(--glow); border: 0; cursor: pointer; }
 .btn-ghost { background: transparent; border: 1px solid var(--line); color: var(--ink); box-shadow: none; }
 .sr-only { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
 @media (max-width: 760px) { .grid-3 { grid-template-columns: 1fr; } body { padding-bottom: var(--bottom-bar-h); } }

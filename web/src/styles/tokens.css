@@ -1,5 +1,9 @@
-/* Look B: Neon Night City (Samin, 2026-12-05). Change the look here only. */
+/* Look B: Neon Night City (Samin, 2026-12-05) with two themes (2026-12-06):
+   Night (dark, default) and Day (light). Change the look here only.
+   The theme is set on <html data-theme="night|day"> by the inline script in Layout.astro;
+   without JavaScript it follows the browser (prefers-color-scheme). */
 :root {
+  color-scheme: dark;
   --bg: #0d0b1e;
   --bg-raised: #1a1636;
   --bg-raised-2: #221d45;
@@ -11,6 +15,8 @@
   --accent-2-ink: #04121a;
   --line: #3b3470;
   --glow: 0 0 24px #ff3d9a33;
+  --btn-shadow: 0 8px 30px #0006;
+  --link: #27e1ff;
   --radius: 14px;
   --radius-pill: 999px;
   --font-body: 'Inter', system-ui, -apple-system, 'Segoe UI', sans-serif;
@@ -18,4 +24,39 @@
   --nav-h: 60px;
   --bottom-bar-h: 64px;
   --maxw: 1100px;
+}
+
+:root[data-theme='day'] {
+  --bg: #f8f5fc;
+  --bg-raised: #ffffff;
+  --bg-raised-2: #f0ebf8;
+  --ink: #1b1635;
+  --ink-soft: #544e73;      /* >= 4.5:1 on --bg and --bg-raised */
+  --accent: #d6155b;        /* deeper pink so white text passes 4.5:1 */
+  --accent-ink: #ffffff;
+  --accent-2: #0a6f8a;      /* teal: readable links and tags on light */
+  --accent-2-ink: #ffffff;
+  --line: #d9d1ea;
+  --glow: 0 2px 14px #3a2a6a14;
+  --btn-shadow: 0 6px 20px #d6155b40;
+  --link: #0a6f8a;
+  color-scheme: light;
+}
+@media (prefers-color-scheme: light) {
+  :root:not([data-theme]) {
+  --bg: #f8f5fc;
+  --bg-raised: #ffffff;
+  --bg-raised-2: #f0ebf8;
+  --ink: #1b1635;
+  --ink-soft: #544e73;      /* >= 4.5:1 on --bg and --bg-raised */
+  --accent: #d6155b;        /* deeper pink so white text passes 4.5:1 */
+  --accent-ink: #ffffff;
+  --accent-2: #0a6f8a;      /* teal: readable links and tags on light */
+  --accent-2-ink: #ffffff;
+  --line: #d9d1ea;
+  --glow: 0 2px 14px #3a2a6a14;
+  --btn-shadow: 0 6px 20px #d6155b40;
+  --link: #0a6f8a;
+  color-scheme: light;
+  }
 }
