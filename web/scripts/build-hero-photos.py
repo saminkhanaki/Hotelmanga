@@ -6,7 +6,7 @@ import json, re, pathlib
 from PIL import Image
 root = pathlib.Path(__file__).resolve().parents[2]
 lst = json.loads((root / 'web/src/data/hero-photos.json').read_text())
-for e in lst['night'] + lst['day']:
+for e in lst.get('spare_hotel_photos', {}).get('night', []) + lst.get('spare_hotel_photos', {}).get('day', []):
     s = (root / 'stay' / f"{e['id']}.html").read_text(encoding='utf-8', errors='ignore')
     imgs = re.findall(r'assets/stay/[^"\' )]+\.(?:webp|jpg|jpeg|png)', s)
     src = next(i for i in imgs if 'hero' in i)
