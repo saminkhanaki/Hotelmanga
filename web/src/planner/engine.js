@@ -190,7 +190,7 @@ export function buildPlan(index, brief0, variant = 'balanced', seed = 1, lookup)
     break;
   }
   let spare = nights - plannedNights.reduce((a, b) => a + b, 0);
-  for (let i = 0; spare > 0; i = (i + 1) % ordered.length) { if (plannedNights[i] < MAX_BASE_NIGHTS + 2) { plannedNights[i]++; spare--; } else if (plannedNights.every((n) => n >= MAX_BASE_NIGHTS + 2)) break; }
+  for (let i = 0; spare > 0; i = (i + 1) % ordered.length) { if (plannedNights[i] < MAX_BASE_NIGHTS + 6) { plannedNights[i]++; spare--; } else if (plannedNights.every((n) => n >= MAX_BASE_NIGHTS + 6)) break; }
 
   const usedPlaces = new Set(picked.flatMap((u) => u.places.map((p) => p.id)));
   const outDays = []; const outBases = []; let dayNo = 1;

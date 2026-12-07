@@ -9,6 +9,6 @@ for (const [anime, nights] of cases) for (const mix of ['anime_only', 'mostly_an
   const a = buildSketches(idx, { anime_ids: anime, nights, culture_mix: mix }, 1, L), b = buildSketches(idx, { anime_ids: anime, nights, culture_mix: mix }, 1, L);
   assert.ok(a.length > 0, `plans for ${anime} ${nights} ${mix}`);
   assert.deepEqual(a, b, 'deterministic for a seed');
-  for (const p of a) { assert.deepEqual(validatePlan(idx, p, L), [], `${anime} ${mix} ${p.label}`); assert.equal(p.days.length, p.nights + 1); }
+  for (const p of a) { assert.deepEqual(validatePlan(idx, p, L), [], `${anime} ${mix} ${p.label}`); assert.equal(p.days.length, p.nights + 1, `${anime} ${nights} ${mix} ${p.label} days`); }
 }
 console.log('engine tests passed');
