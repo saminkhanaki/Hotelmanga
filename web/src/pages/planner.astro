@@ -1,28 +1,60 @@
 ---
 import Layout from '../layouts/Layout.astro';
-import { index } from '../lib/data';
-const config = { dataUrl: '/data/index.json', version: index.counts, status: 'shell' };
 ---
 <Layout title="Plan your trip" description="Tell us the anime you love and we build your day-by-day Japan trip with the stays closest to the real places." current="/planner/">
   <section class="wrap planner">
     <h1>Plan your trip</h1>
-    <div id="planner-root" data-state="shell">
-      <div class="card">
-        <h2>The planner is on its way</h2>
-        <p>Soon you will tell us the anime you love, how long you stay and what you like, and get a day-by-day plan with stays picked near the real places.</p>
-        <p>Until then, start here:</p>
-        <p class="go"><a class="btn" href="/anime/">Pick an anime</a> <a class="btn btn-ghost" href="/stay/">Browse stays</a></p>
-      </div>
+    <p class="beta">Test version. Plans use only places and stays we have checked. Live prices come from our partners.</p>
+    <div id="planner-root" aria-live="polite">
+      <p>Loading the planner…</p>
+      <noscript><p>The planner needs JavaScript. You can still <a href="/anime/">pick an anime</a> or <a href="/stay/">browse stays</a>.</p></noscript>
     </div>
   </section>
-  <script type="application/json" id="hm-planner-config" set:html={JSON.stringify(config)} />
-  <script is:inline>
-    // Contract for the planner widget (Part 4): mount on #planner-root, read #hm-planner-config.
-    window.HM_PLANNER_CONFIG = JSON.parse(document.getElementById('hm-planner-config').textContent);
-    // Anything with [data-open-planner] will open the chat directly once the widget exists.
+  <script>
+    import '../planner/ui.js';
   </script>
 </Layout>
-<style>
-  .planner { min-height: calc(100svh - var(--nav-h)); padding-block: 40px; }
-  .go { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 8px; }
+<style is:global>
+  .planner { min-height: calc(100svh - var(--nav-h)); padding-block: 40px; max-width: 820px; }
+  .beta { font-size: 14px; }
+  .pl .prog { height: 6px; background: var(--bg-raised-2); border-radius: 99px; margin-bottom: 18px; overflow: hidden; }
+  .pl .prog span { display: block; height: 100%; background: var(--accent); }
+  .pl .hint { font-size: 14px; color: var(--ink-soft); margin: 2px 0 8px; }
+  .pl .q { margin: 14px 0 4px; color: var(--ink); font-weight: 700; }
+  .chips { display: flex; flex-wrap: wrap; gap: 8px; margin: 6px 0; }
+  .chip { border: 1px solid var(--line); background: var(--bg-raised-2); color: var(--ink); padding: 10px 14px; border-radius: 999px; cursor: pointer; font: inherit; font-size: 15px; min-height: 44px; }
+  .chip.on { background: var(--accent); border-color: var(--accent); color: var(--accent-ink); }
+  .chip:hover { border-color: var(--accent-2); }
+  .pl .num { display: block; margin: 10px 0; color: var(--ink-soft); font-size: 15px; }
+  .pl input[type=number], .pl input[type=date], .pl .num input { background: var(--bg-raised-2); border: 1px solid var(--line); color: var(--ink); border-radius: 10px; padding: 8px 10px; font: inherit; }
+  .pl .nav { display: flex; flex-wrap: wrap; gap: 10px; margin: 22px 0 12px; }
+  .pl .nav .btn { font-size: 1rem; padding: 0 22px; }
+  .pl .free { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 18px; }
+  .pl .free input { flex: 1 1 240px; background: var(--bg-raised-2); border: 1px solid var(--line); color: var(--ink); border-radius: 999px; padding: 10px 16px; font: inherit; }
+  .pl .free .btn { min-height: 44px; font-size: 1rem; padding: 0 20px; }
+  .pl .free .reply { flex-basis: 100%; margin: 2px 0 0; font-size: 14px; }
+  .pl .status, .pl .fine { font-size: 12.5px; color: var(--ink-soft); margin-top: 14px; }
+  .pl .sketch, .pl .base, .pl .flights { margin: 12px 0; }
+  .pl .warn { font-size: 14px; color: #ffb86b; border-left: 3px solid #ffb86b; padding-left: 10px; margin: 6px 0; }
+  :root[data-theme='day'] .pl .warn { color: #8a4b00; border-color: #c27000; }
+  .pl .hotels { display: grid; gap: 12px; }
+  .pl .hotel { display: flex; flex-direction: column; gap: 4px; padding: 12px; border: 1px solid var(--line); border-radius: 12px; background: var(--bg-raised-2); }
+  .pl .hotel .live { color: var(--accent-2); font-size: 14px; font-weight: 600; }
+  .pl .hotel .lnk { font-size: 14px; }
+  .pl .book summary { list-style: none; cursor: pointer; min-height: 44px; font-size: 1rem; }
+  .pl .book summary::-webkit-details-marker { display: none; }
+  .pl .panel { margin-top: 8px; }
+  .pl .opt { display: flex; justify-content: space-between; align-items: center; gap: 12px; min-height: 48px; padding: 0 14px; margin: 6px 0; border: 1px solid var(--line); border-radius: 12px; background: var(--bg-raised); color: var(--ink); text-decoration: none; font-weight: 700; }
+  .pl .opt:hover { border-color: var(--accent); }
+  .pl .pp { font-weight: 500; font-size: 14px; color: var(--accent-2); }
+  .pl .day { border-left: 3px solid var(--accent); padding: 4px 0 4px 12px; margin: 10px 0; }
+  .pl .day summary { cursor: pointer; font-size: 1rem; }
+  .pl .items { margin: 8px 0; padding-left: 18px; }
+  .pl .items li { margin: 6px 0; color: var(--ink); }
+  .pl .map { font-size: 13px; }
+  .pl .ta { color: var(--accent-2); font-size: 13px; }
+  .badge { display: inline-block; font-size: 11px; padding: 2px 8px; border-radius: 999px; border: 1px solid var(--line); color: var(--accent-2); margin-left: 4px; }
+  .badge.car { color: #ffb86b; border-color: #ffb86b66; }
+  .pl .small { min-height: 36px; font-size: 13px; padding: 0 14px; }
+  @media print { nav, footer, .nav, .free, .status, .small, .book { display: none !important; } .pl .day { break-inside: avoid; } .pl .day:not([open]) > *:not(summary) { display: block; } }
 </style>

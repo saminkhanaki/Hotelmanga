@@ -1,0 +1,28 @@
+// One entry for every /api/* call. Used by the Cloudflare Pages Function and by the local test server.
+import { status, providerFor } from './registry.js';
+import { ProviderError } from './util.js';
+
+const json = (data, status = 200) => new Response(JSON.stringify(data), { status, headers: { 'content-type': 'application/json', 'cache-control': 'no-store', 'x-robots-tag': 'noindex' } });
+const MAX_BODY = 20000;
+
+export async function handleApi(request, env) {
+  const url = new URL(request.url);
+  const route = url.pathname.replace(/^\/api\/?/, '').replace(/\/$/, '');
+  if (route === 'status') return json({ ok: true, providers: status(env) }); // only yes/no flags, never keys
+  const kinds = { 'hotel-prices': 'hotel_price', flights: 'flights', 'place-info': 'place_info', chat: 'llm_chat' };
+  const kind = kinds[route];
+  if (!kind) return json({ error: 'not_found' }, 404);
+  if (request.method !== 'POST') return json({ error: 'use_post' }, 405);
+  const raw = await request.text();
+  if (raw.length > MAX_BODY) return json({ error: 'too_large' }, 413);
+  let params; try { params = JSON.parse(raw || '{}'); } catch { return json({ error: 'bad_json' }, 400); }
+  const provider = providerFor(env, kind, url.searchParams.get('provider'));
+  if (!provider) return json({ error: 'not_configured', kind, hint: 'This connector has no key yet. The planner keeps working without it.' }, 503);
+  try {
+    params.ip = request.headers.get('cf-connecting-ip') || 'local';
+    return json(await provider.run(env, params));
+  } catch (e) {
+    if (e instanceof ProviderError) return json({ error: 'provider_error', provider: e.provider, message: e.message }, e.status);
+    return json({ error: 'server_error' }, 500);
+  }
+}
