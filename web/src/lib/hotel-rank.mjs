@@ -32,9 +32,24 @@ export function clustersForAnime(index, animeId) {
 }
 
 // Hard filters. Return false = hotel is never shown, whatever its score.
+// needs = { adults, child_ages: [..], pets: bool, group: 'mixed'|'women'|'men', maxPriceBand, minPriceBand }
+// Hotel tags (filled by hand, never guessed; null = unknown): pet_friendly, allows_children,
+// is_capsule, gender_policy ('mixed'|'women-only'|'men-only').
+// Rule: a child of age 3 or less can usually share the parents' twin room (no extra bed needed).
+export const FREE_CHILD_AGE = 3;
+export function bedsNeeded(needs) {
+  const kids = (needs.child_ages ?? []).filter((a) => a > FREE_CHILD_AGE).length;
+  return (needs.adults ?? 1) + kids;
+}
 export function passesFilters(hotel, needs = {}) {
   const cats = hotel.categories ?? [];
-  if (needs.kids && (cats.includes('capsule-cyberpunk') || cats.includes('manga-kissa'))) return false;
+  const capsule = hotel.is_capsule ?? (cats.includes('capsule-cyberpunk') || cats.includes('manga-kissa'));
+  const hasKids = (needs.child_ages ?? []).length > 0;
+  if (hasKids && (capsule || hotel.allows_children === false)) return false;
+  if (needs.pets && hotel.pet_friendly !== true) return false; // unknown counts as no
+  const gp = hotel.gender_policy ?? 'mixed';
+  if (gp === 'women-only' && needs.group !== 'women') return false;
+  if (gp === 'men-only' && needs.group !== 'men') return false;
   if (needs.maxPriceBand && bandRank(hotel.price_band) > bandRank(needs.maxPriceBand)) return false;
   if (needs.minPriceBand && bandRank(hotel.price_band) < bandRank(needs.minPriceBand)) return false;
   return true;
