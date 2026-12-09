@@ -1,0 +1,3530 @@
+{
+  "generated_on": "2026-12-09",
+  "generator": "module 4-m2: one public page per route for the price (both stations named) and public line timetables for the fastest direct train, read 2026-12-09 (see each pair's sources)",
+  "note": "Approximate rail connections between hub stations, used by the planner for the long legs between bases. Every number is an approximation taken from the cited public page on the access date, and none of it is a timetable promise: the planner says 'about N hours by train' and points to a route finder for the day. A leg that is not listed here has no verified connection and must be shown as unknown, never guessed.",
+  "units": {
+    "time": "minutes",
+    "cost": "JPY per adult one way, standard class seat"
+  },
+  "cost_basis": "low = unreserved seat, high = reserved seat, both the published one-way adult total in standard class from the cited route page (that page also names the train the price applies to); season pricing moves the figure a little and Green Car or first class costs more",
+  "hubs": [
+    {
+      "id": "tokyo",
+      "name_en": "Tokyo",
+      "name_jp": "東京",
+      "prefecture": "Tokyo",
+      "rail_station": "Tokyo/Shinagawa",
+      "main": true,
+      "country": "JP",
+      "lat": 35.68084,
+      "lng": 139.76448,
+      "coord_source": {
+        "url": "https://www.openstreetmap.org/way/1353875982",
+        "accessed": "2026-12-09"
+      }
+    },
+    {
+      "id": "yokohama",
+      "name_en": "Yokohama",
+      "name_jp": "新横浜",
+      "prefecture": "Kanagawa",
+      "rail_station": "Shin Yokohama",
+      "main": true,
+      "country": "JP",
+      "lat": 35.50889,
+      "lng": 139.61731,
+      "coord_source": {
+        "url": "https://www.openstreetmap.org/node/7750247045",
+        "accessed": "2026-12-09"
+      }
+    },
+    {
+      "id": "odawara",
+      "name_en": "Odawara",
+      "name_jp": "小田原",
+      "prefecture": "Kanagawa",
+      "rail_station": "Odawara",
+      "main": false,
+      "country": "JP",
+      "lat": 35.25612,
+      "lng": 139.15455,
+      "coord_source": {
+        "url": "https://www.openstreetmap.org/node/7896661669",
+        "accessed": "2026-12-09"
+      }
+    },
+    {
+      "id": "atami",
+      "name_en": "Atami",
+      "name_jp": "熱海",
+      "prefecture": "Shizuoka",
+      "rail_station": "Atami",
+      "main": false,
+      "country": "JP",
+      "lat": 35.10377,
+      "lng": 139.07876,
+      "coord_source": {
+        "url": "https://www.openstreetmap.org/node/9311827620",
+        "accessed": "2026-12-09"
+      }
+    },
+    {
+      "id": "shizuoka",
+      "name_en": "Shizuoka",
+      "name_jp": "静岡",
+      "prefecture": "Shizuoka",
+      "rail_station": "Shizuoka",
+      "main": false,
+      "country": "JP",
+      "lat": 34.97154,
+      "lng": 138.38833,
+      "coord_source": {
+        "url": "https://www.openstreetmap.org/node/3999393706",
+        "accessed": "2026-12-09"
+      }
+    },
+    {
+      "id": "hamamatsu",
+      "name_en": "Hamamatsu",
+      "name_jp": "浜松",
+      "prefecture": "Shizuoka",
+      "rail_station": "浜 松",
+      "main": false,
+      "country": "JP",
+      "lat": 34.70401,
+      "lng": 137.73481,
+      "coord_source": {
+        "url": "https://www.openstreetmap.org/node/3999193759",
+        "accessed": "2026-12-09"
+      }
+    },
+    {
+      "id": "toyohashi",
+      "name_en": "Toyohashi",
+      "name_jp": "豊橋",
+      "prefecture": "Aichi",
+      "rail_station": "Toyohashi",
+      "main": false,
+      "country": "JP",
+      "lat": 34.76306,
+      "lng": 137.38218,
+      "coord_source": {
+        "url": "https://www.openstreetmap.org/node/4919784418",
+        "accessed": "2026-12-09"
+      }
+    },
+    {
+      "id": "nagoya",
+      "name_en": "Nagoya",
+      "name_jp": "名古屋",
+      "prefecture": "Aichi",
+      "rail_station": "Nagoya",
+      "main": true,
+      "country": "JP",
+      "lat": 35.16879,
+      "lng": 136.88239,
+      "coord_source": {
+        "url": "https://www.openstreetmap.org/node/6689865382",
+        "accessed": "2026-12-09"
+      }
+    },
+    {
+      "id": "gifu",
+      "name_en": "Ogaki",
+      "name_jp": "岐阜羽島",
+      "prefecture": "Gifu",
+      "rail_station": "Gifu Hashima",
+      "main": false,
+      "country": "JP",
+      "lat": 35.31551,
+      "lng": 136.68604,
+      "coord_source": {
+        "url": "https://www.openstreetmap.org/node/6620847229",
+        "accessed": "2026-12-09"
+      }
+    },
+    {
+      "id": "maibara",
+      "name_en": "Maibara",
+      "name_jp": "米原",
+      "prefecture": "Shiga",
+      "rail_station": "Maibara",
+      "main": false,
+      "country": "JP",
+      "lat": 35.31502,
+      "lng": 136.28958,
+      "coord_source": {
+        "url": "https://www.openstreetmap.org/node/8064860618",
+        "accessed": "2026-12-09"
+      }
+    },
+    {
+      "id": "kyoto",
+      "name_en": "Kyoto",
+      "name_jp": "京都",
+      "prefecture": "Kyoto",
+      "rail_station": "Kyoto",
+      "main": true,
+      "country": "JP",
+      "lat": 34.98675,
+      "lng": 135.75915,
+      "coord_source": {
+        "url": "https://www.openstreetmap.org/node/2794182108",
+        "accessed": "2026-12-09"
+      }
+    },
+    {
+      "id": "osaka",
+      "name_en": "Osaka",
+      "name_jp": "新大阪",
+      "prefecture": "Osaka",
+      "rail_station": "Shin-Osaka",
+      "main": true,
+      "country": "JP",
+      "lat": 34.73354,
+      "lng": 135.50019,
+      "coord_source": {
+        "url": "https://www.openstreetmap.org/node/3626952971",
+        "accessed": "2026-12-09"
+      }
+    },
+    {
+      "id": "kobe",
+      "name_en": "Kobe",
+      "name_jp": "新神戸",
+      "prefecture": "Hyogo",
+      "rail_station": "Shin-Kobe",
+      "main": true,
+      "country": "JP",
+      "lat": 34.70565,
+      "lng": 135.19528,
+      "coord_source": {
+        "url": "https://www.openstreetmap.org/node/5163068181",
+        "accessed": "2026-12-09"
+      }
+    },
+    {
+      "id": "himeji",
+      "name_en": "Himeji",
+      "name_jp": "姫路",
+      "prefecture": "Hyogo",
+      "rail_station": "Himeji",
+      "main": false,
+      "country": "JP",
+      "lat": 34.8264,
+      "lng": 134.6908,
+      "coord_source": {
+        "url": "https://www.openstreetmap.org/node/265895565",
+        "accessed": "2026-12-09"
+      }
+    },
+    {
+      "id": "okayama",
+      "name_en": "Okayama",
+      "name_jp": "岡山",
+      "prefecture": "Okayama",
+      "rail_station": "Okayama",
+      "main": true,
+      "country": "JP",
+      "lat": 34.66541,
+      "lng": 133.91782,
+      "coord_source": {
+        "url": "https://www.openstreetmap.org/node/11435050207",
+        "accessed": "2026-12-09"
+      }
+    },
+    {
+      "id": "fukuyama",
+      "name_en": "Fukuyama",
+      "name_jp": "福山",
+      "prefecture": "Hiroshima",
+      "rail_station": "Fukuyama",
+      "main": false,
+      "country": "JP",
+      "lat": 34.48837,
+      "lng": 133.36265,
+      "coord_source": {
+        "url": "https://www.openstreetmap.org/node/4570319192",
+        "accessed": "2026-12-09"
+      }
+    },
+    {
+      "id": "hiroshima",
+      "name_en": "Hiroshima",
+      "name_jp": "広島",
+      "prefecture": "Hiroshima",
+      "rail_station": "Hiroshima",
+      "main": true,
+      "country": "JP",
+      "lat": 34.39783,
+      "lng": 132.47558,
+      "coord_source": {
+        "url": "https://www.openstreetmap.org/way/121045837",
+        "accessed": "2026-12-09"
+      }
+    },
+    {
+      "id": "shinyamaguchi",
+      "name_en": "Shunan",
+      "name_jp": "新山口",
+      "prefecture": "Yamaguchi",
+      "rail_station": "Shin-Yamaguchi",
+      "main": false,
+      "country": "JP",
+      "lat": 34.09313,
+      "lng": 131.39695,
+      "coord_source": {
+        "url": "https://www.openstreetmap.org/node/7812775884",
+        "accessed": "2026-12-09"
+      }
+    },
+    {
+      "id": "fukuoka",
+      "name_en": "Fukuoka",
+      "name_jp": "博多",
+      "prefecture": "Fukuoka",
+      "rail_station": "Hakata",
+      "main": false,
+      "country": "JP",
+      "lat": 33.62805,
+      "lng": 130.40669,
+      "coord_source": {
+        "url": "https://github.com/saminkhanaki/hotelmanga/tree/main/data",
+        "accessed": "2026-12-09"
+      }
+    },
+    {
+      "id": "kumamoto",
+      "name_en": "Kumamoto",
+      "name_jp": "熊本",
+      "prefecture": "Kumamoto",
+      "rail_station": "Kumamoto",
+      "main": false,
+      "country": "JP",
+      "lat": 32.78989,
+      "lng": 130.73141,
+      "coord_source": {
+        "url": "https://github.com/saminkhanaki/hotelmanga/tree/main/data",
+        "accessed": "2026-12-09"
+      }
+    },
+    {
+      "id": "hakodate",
+      "name_en": "Hakodate",
+      "name_jp": "新函館北斗",
+      "prefecture": "Hokkaido",
+      "rail_station": "Shin-Hakodate Hokuto",
+      "main": false,
+      "country": "JP",
+      "lat": 41.76504,
+      "lng": 140.70892,
+      "coord_source": {
+        "url": "https://github.com/saminkhanaki/hotelmanga/tree/main/data",
+        "accessed": "2026-12-09"
+      }
+    },
+    {
+      "id": "niigata",
+      "name_en": "Niigata",
+      "name_jp": "新潟",
+      "prefecture": "Niigata",
+      "rail_station": "Niigata",
+      "main": false,
+      "country": "JP",
+      "lat": 37.91388,
+      "lng": 139.063,
+      "coord_source": {
+        "url": "https://github.com/saminkhanaki/hotelmanga/tree/main/data",
+        "accessed": "2026-12-09"
+      }
+    },
+    {
+      "id": "nagano",
+      "name_en": "Nagano",
+      "name_jp": "長野",
+      "prefecture": "Nagano",
+      "rail_station": "Nagano",
+      "main": false,
+      "country": "JP",
+      "lat": 35.57699,
+      "lng": 137.59542,
+      "coord_source": {
+        "url": "https://github.com/saminkhanaki/hotelmanga/tree/main/data",
+        "accessed": "2026-12-09"
+      }
+    }
+  ],
+  "pairs": [
+    {
+      "from": "tokyo",
+      "to": "yokohama",
+      "mode": "shinkansen",
+      "approx_minutes": 18,
+      "cost_range_jpy": [
+        1380,
+        3010
+      ],
+      "approx": true,
+      "direct": true,
+      "fastest_train": "direct train",
+      "sources": [
+        {
+          "url": "https://jr-shinkansen.net/en/articles/tokyo-yokohama/",
+          "supports": "fare",
+          "accessed": "2026-12-09"
+        },
+        {
+          "url": "https://jr-shinkansen.net/en/articles/tokaido-timetable/",
+          "supports": "time",
+          "accessed": "2026-12-09"
+        }
+      ]
+    },
+    {
+      "from": "odawara",
+      "to": "tokyo",
+      "mode": "shinkansen",
+      "approx_minutes": 33,
+      "cost_range_jpy": [
+        3280,
+        3810
+      ],
+      "approx": true,
+      "direct": true,
+      "fastest_train": "direct train",
+      "sources": [
+        {
+          "url": "https://jr-shinkansen.net/en/articles/tokyo-odawara/",
+          "supports": "fare",
+          "accessed": "2026-12-09"
+        },
+        {
+          "url": "https://jr-shinkansen.net/en/articles/tokaido-timetable/",
+          "supports": "time",
+          "accessed": "2026-12-09"
+        }
+      ]
+    },
+    {
+      "from": "atami",
+      "to": "tokyo",
+      "mode": "shinkansen",
+      "approx_minutes": 37,
+      "cost_range_jpy": [
+        3740,
+        4270
+      ],
+      "approx": true,
+      "direct": true,
+      "fastest_train": "direct train",
+      "sources": [
+        {
+          "url": "https://jr-shinkansen.net/en/articles/tokyo-atami/",
+          "supports": "fare",
+          "accessed": "2026-12-09"
+        },
+        {
+          "url": "https://jr-shinkansen.net/en/articles/tokaido-timetable/",
+          "supports": "time",
+          "accessed": "2026-12-09"
+        }
+      ]
+    },
+    {
+      "from": "shizuoka",
+      "to": "tokyo",
+      "mode": "shinkansen",
+      "approx_minutes": 55,
+      "cost_range_jpy": [
+        5940,
+        6470
+      ],
+      "approx": true,
+      "direct": true,
+      "fastest_train": "direct train",
+      "sources": [
+        {
+          "url": "https://jr-shinkansen.net/en/articles/tokyo-shizuoka/",
+          "supports": "fare",
+          "accessed": "2026-12-09"
+        },
+        {
+          "url": "https://jr-shinkansen.net/en/articles/tokaido-timetable/",
+          "supports": "time",
+          "accessed": "2026-12-09"
+        }
+      ]
+    },
+    {
+      "from": "hamamatsu",
+      "to": "tokyo",
+      "mode": "shinkansen",
+      "approx_minutes": 74,
+      "cost_range_jpy": [
+        7910,
+        8440
+      ],
+      "approx": true,
+      "direct": true,
+      "fastest_train": "direct train",
+      "sources": [
+        {
+          "url": "https://jr-shinkansen.net/en/articles/tokyo-hamamatsu/",
+          "supports": "fare",
+          "accessed": "2026-12-09"
+        },
+        {
+          "url": "https://jr-shinkansen.net/en/articles/tokaido-timetable/",
+          "supports": "time",
+          "accessed": "2026-12-09"
+        }
+      ]
+    },
+    {
+      "from": "tokyo",
+      "to": "toyohashi",
+      "mode": "shinkansen",
+      "approx_minutes": 81,
+      "cost_range_jpy": [
+        8570,
+        9100
+      ],
+      "approx": true,
+      "direct": true,
+      "fastest_train": "direct train",
+      "sources": [
+        {
+          "url": "https://jr-shinkansen.net/en/articles/tokyo-toyohashi/",
+          "supports": "fare",
+          "accessed": "2026-12-09"
+        },
+        {
+          "url": "https://jr-shinkansen.net/en/articles/tokaido-timetable/",
+          "supports": "time",
+          "accessed": "2026-12-09"
+        }
+      ]
+    },
+    {
+      "from": "nagoya",
+      "to": "tokyo",
+      "mode": "shinkansen",
+      "approx_minutes": 95,
+      "cost_range_jpy": [
+        10560,
+        11300
+      ],
+      "approx": true,
+      "direct": true,
+      "fastest_train": "direct train",
+      "sources": [
+        {
+          "url": "https://jr-shinkansen.net/en/articles/tokyo-nagoya/",
+          "supports": "fare",
+          "accessed": "2026-12-09"
+        },
+        {
+          "url": "https://jr-shinkansen.net/en/articles/sanyo-timetable/",
+          "supports": "time",
+          "accessed": "2026-12-09"
+        }
+      ]
+    },
+    {
+      "from": "gifu",
+      "to": "tokyo",
+      "mode": "shinkansen",
+      "approx_minutes": 115,
+      "cost_range_jpy": [
+        10780,
+        11310
+      ],
+      "approx": true,
+      "direct": true,
+      "fastest_train": "direct train",
+      "sources": [
+        {
+          "url": "https://jr-shinkansen.net/en/articles/tokyo-gifu/",
+          "supports": "fare",
+          "accessed": "2026-12-09"
+        },
+        {
+          "url": "https://jr-shinkansen.net/en/articles/tokaido-timetable/",
+          "supports": "time",
+          "accessed": "2026-12-09"
+        }
+      ]
+    },
+    {
+      "from": "maibara",
+      "to": "tokyo",
+      "mode": "shinkansen",
+      "approx_minutes": 126,
+      "cost_range_jpy": [
+        12100,
+        12630
+      ],
+      "approx": true,
+      "direct": true,
+      "fastest_train": "direct train",
+      "sources": [
+        {
+          "url": "https://jr-shinkansen.net/en/articles/tokyo-maibara/",
+          "supports": "fare",
+          "accessed": "2026-12-09"
+        },
+        {
+          "url": "https://jr-shinkansen.net/en/articles/tokaido-timetable/",
+          "supports": "time",
+          "accessed": "2026-12-09"
+        }
+      ]
+    },
+    {
+      "from": "kyoto",
+      "to": "tokyo",
+      "mode": "shinkansen",
+      "approx_minutes": 144,
+      "cost_range_jpy": [
+        13320,
+        14170
+      ],
+      "approx": true,
+      "direct": true,
+      "fastest_train": "direct train",
+      "sources": [
+        {
+          "url": "https://jr-shinkansen.net/en/articles/tokyo-kyoto/",
+          "supports": "fare",
+          "accessed": "2026-12-09"
+        },
+        {
+          "url": "https://jr-shinkansen.net/en/articles/tokaido-timetable/",
+          "supports": "time",
+          "accessed": "2026-12-09"
+        }
+      ]
+    },
+    {
+      "from": "osaka",
+      "to": "tokyo",
+      "mode": "shinkansen",
+      "approx_minutes": 142,
+      "cost_range_jpy": [
+        13870,
+        14720
+      ],
+      "approx": true,
+      "direct": true,
+      "fastest_train": "direct train",
+      "sources": [
+        {
+          "url": "https://jr-shinkansen.net/en/articles/tokyo-osaka/",
+          "supports": "fare",
+          "accessed": "2026-12-09"
+        },
+        {
+          "url": "https://jr-shinkansen.net/en/articles/sanyo-timetable/",
+          "supports": "time",
+          "accessed": "2026-12-09"
+        }
+      ]
+    },
+    {
+      "from": "kobe",
+      "to": "tokyo",
+      "mode": "shinkansen",
+      "approx_minutes": 157,
+      "cost_range_jpy": [
+        14420,
+        15490
+      ],
+      "approx": true,
+      "direct": true,
+      "fastest_train": "direct train",
+      "sources": [
+        {
+          "url": "https://jr-shinkansen.net/en/articles/tokyo-kobe/",
+          "supports": "fare",
+          "accessed": "2026-12-09"
+        },
+        {
+          "url": "https://jr-shinkansen.net/en/articles/sanyo-timetable/",
+          "supports": "time",
+          "accessed": "2026-12-09"
+        }
+      ]
+    },
+    {
+      "from": "himeji",
+      "to": "tokyo",
+      "mode": "shinkansen",
+      "approx_minutes": 175,
+      "cost_range_jpy": [
+        15400,
+        16570
+      ],
+      "approx": true,
+      "direct": true,
+      "fastest_train": "direct train",
+      "sources": [
+        {
+          "url": "https://jr-shinkansen.net/en/articles/tokyo-himeji/",
+          "supports": "fare",
+          "accessed": "2026-12-09"
+        },
+        {
+          "url": "https://jr-shinkansen.net/en/articles/sanyo-timetable/",
+          "supports": "time",
+          "accessed": "2026-12-09"
+        }
+      ]
+    },
+    {
+      "from": "okayama",
+      "to": "tokyo",
+      "mode": "shinkansen",
+      "approx_minutes": 190,
+      "cost_range_jpy": [
+        16600,
+        17770
+      ],
+      "approx": true,
+      "direct": true,
+      "fastest_train": "direct train",
+      "sources": [
+        {
+          "url": "https://jr-shinkansen.net/en/articles/tokyo-okayama/",
+          "supports": "fare",
+          "accessed": "2026-12-09"
+        },
+        {
+          "url": "https://jr-shinkansen.net/en/articles/sanyo-timetable/",
+          "supports": "time",
+          "accessed": "2026-12-09"
+        }
+      ]
+    },
+    {
+      "from": "fukuyama",
+      "to": "tokyo",
+      "mode": "shinkansen",
+      "approx_minutes": 206,
+      "cost_range_jpy": [
+        16930,
+        18310
+      ],
+      "approx": true,
+      "direct": true,
+      "fastest_train": "direct train",
+      "sources": [
+        {
+          "url": "https://jr-shinkansen.net/en/articles/tokyo-fukuyama/",
+          "supports": "fare",
+          "accessed": "2026-12-09"
+        },
+        {
+          "url": "https://jr-shinkansen.net/en/articles/sanyo-timetable/",
+          "supports": "time",
+          "accessed": "2026-12-09"
+        }
+      ]
+    },
+    {
+      "from": "hiroshima",
+      "to": "tokyo",
+      "mode": "shinkansen",
+      "approx_minutes": 228,
+      "cost_range_jpy": [
+        18380,
+        19760
+      ],
+      "approx": true,
+      "direct": true,
+      "fastest_train": "direct train",
+      "sources": [
+        {
+          "url": "https://jr-shinkansen.net/en/articles/tokyo-hiroshima/",
+          "supports": "fare",
+          "accessed": "2026-12-09"
+        },
+        {
+          "url": "https://jr-shinkansen.net/en/articles/sanyo-timetable/",
+          "supports": "time",
+          "accessed": "2026-12-09"
+        }
+      ]
+    },
+    {
+      "from": "shinyamaguchi",
+      "to": "tokyo",
+      "mode": "shinkansen",
+      "approx_minutes": 259,
+      "cost_range_jpy": [
+        20470,
+        22060
+      ],
+      "approx": true,
+      "direct": true,
+      "fastest_train": "direct train",
+      "sources": [
+        {
+          "url": "https://jr-shinkansen.net/en/articles/tokyo-yamaguchi/",
+          "supports": "fare",
+          "accessed": "2026-12-09"
+        },
+        {
+          "url": "https://jr-shinkansen.net/en/articles/sanyo-timetable/",
+          "supports": "time",
+          "accessed": "2026-12-09"
+        }
+      ]
+    },
+    {
+      "from": "fukuoka",
+      "to": "tokyo",
+      "mode": "shinkansen",
+      "approx_minutes": 292,
+      "cost_range_jpy": [
+        22220,
+        23810
+      ],
+      "approx": true,
+      "direct": true,
+      "fastest_train": "direct train",
+      "sources": [
+        {
+          "url": "https://jr-shinkansen.net/en/articles/tokyo-hakata/",
+          "supports": "fare",
+          "accessed": "2026-12-09"
+        },
+        {
+          "url": "https://jr-shinkansen.net/en/articles/sanyo-timetable/",
+          "supports": "time",
+          "accessed": "2026-12-09"
+        }
+      ]
+    },
+    {
+      "from": "nagano",
+      "to": "tokyo",
+      "mode": "shinkansen",
+      "approx_minutes": 78,
+      "cost_range_jpy": [
+        7920,
+        8450
+      ],
+      "approx": true,
+      "direct": true,
+      "fastest_train": "direct train",
+      "sources": [
+        {
+          "url": "https://jr-shinkansen.net/en/articles/tokyo-nagano/",
+          "supports": "fare",
+          "accessed": "2026-12-09"
+        },
+        {
+          "url": "https://jr-shinkansen.net/en/articles/hokuriku-timetable/",
+          "supports": "time",
+          "accessed": "2026-12-09"
+        }
+      ]
+    },
+    {
+      "from": "odawara",
+      "to": "yokohama",
+      "mode": "shinkansen",
+      "approx_minutes": 14,
+      "cost_range_jpy": [
+        1980,
+        3280
+      ],
+      "approx": true,
+      "direct": true,
+      "fastest_train": "direct train",
+      "sources": [
+        {
+          "url": "https://jr-shinkansen.net/en/articles/yokohama-odawara/",
+          "supports": "fare",
+          "accessed": "2026-12-09"
+        },
+        {
+          "url": "https://jr-shinkansen.net/en/articles/tokaido-timetable/",
+          "supports": "time",
+          "accessed": "2026-12-09"
+        }
+      ]
+    },
+    {
+      "from": "atami",
+      "to": "yokohama",
+      "mode": "shinkansen",
+      "approx_minutes": 19,
+      "cost_range_jpy": [
+        3100,
+        3630
+      ],
+      "approx": true,
+      "direct": true,
+      "fastest_train": "direct train",
+      "sources": [
+        {
+          "url": "https://jr-shinkansen.net/en/articles/yokohama-atami/",
+          "supports": "fare",
+          "accessed": "2026-12-09"
+        },
+        {
+          "url": "https://jr-shinkansen.net/en/articles/tokaido-timetable/",
+          "supports": "time",
+          "accessed": "2026-12-09"
+        }
+      ]
+    },
+    {
+      "from": "shizuoka",
+      "to": "yokohama",
+      "mode": "shinkansen",
+      "approx_minutes": 36,
+      "cost_range_jpy": [
+        5170,
+        5700
+      ],
+      "approx": true,
+      "direct": true,
+      "fastest_train": "direct train",
+      "sources": [
+        {
+          "url": "https://jr-shinkansen.net/en/articles/yokohama-shizuoka/",
+          "supports": "fare",
+          "accessed": "2026-12-09"
+        },
+        {
+          "url": "https://jr-shinkansen.net/en/articles/tokaido-timetable/",
+          "supports": "time",
+          "accessed": "2026-12-09"
+        }
+      ]
+    },
+    {
+      "from": "hamamatsu",
+      "to": "yokohama",
+      "mode": "shinkansen",
+      "approx_minutes": 55,
+      "cost_range_jpy": [
+        7470,
+        8000
+      ],
+      "approx": true,
+      "direct": true,
+      "fastest_train": "direct train",
+      "sources": [
+        {
+          "url": "https://jr-shinkansen.net/en/articles/yokohama-hamamatsu/",
+          "supports": "fare",
+          "accessed": "2026-12-09"
+        },
+        {
+          "url": "https://jr-shinkansen.net/en/articles/tokaido-timetable/",
+          "supports": "time",
+          "accessed": "2026-12-09"
+        }
+      ]
+    },
+    {
+      "from": "toyohashi",
+      "to": "yokohama",
+      "mode": "shinkansen",
+      "approx_minutes": 63,
+      "cost_range_jpy": [
+        8240,
+        8770
+      ],
+      "approx": true,
+      "direct": true,
+      "fastest_train": "direct train",
+      "sources": [
+        {
+          "url": "https://jr-shinkansen.net/en/articles/yokohama-toyohashi/",
+          "supports": "fare",
+          "accessed": "2026-12-09"
+        },
+        {
+          "url": "https://jr-shinkansen.net/en/articles/tokaido-timetable/",
+          "supports": "time",
+          "accessed": "2026-12-09"
+        }
+      ]
+    },
+    {
+      "from": "nagoya",
+      "to": "yokohama",
+      "mode": "shinkansen",
+      "approx_minutes": 82,
+      "cost_range_jpy": [
+        9900,
+        10640
+      ],
+      "approx": true,
+      "direct": true,
+      "fastest_train": "direct train",
+      "sources": [
+        {
+          "url": "https://jr-shinkansen.net/en/articles/yokohama-nagoya/",
+          "supports": "fare",
+          "accessed": "2026-12-09"
+        },
+        {
+          "url": "https://jr-shinkansen.net/en/articles/tokaido-timetable/",
+          "supports": "time",
+          "accessed": "2026-12-09"
+        }
+      ]
+    },
+    {
+      "from": "gifu",
+      "to": "yokohama",
+      "mode": "shinkansen",
+      "approx_minutes": 96,
+      "cost_range_jpy": [
+        10560,
+        11090
+      ],
+      "approx": true,
+      "direct": true,
+      "fastest_train": "direct train",
+      "sources": [
+        {
+          "url": "https://jr-shinkansen.net/en/articles/yokohama-gifu/",
+          "supports": "fare",
+          "accessed": "2026-12-09"
+        },
+        {
+          "url": "https://jr-shinkansen.net/en/articles/tokaido-timetable/",
+          "supports": "time",
+          "accessed": "2026-12-09"
+        }
+      ]
+    },
+    {
+      "from": "maibara",
+      "to": "yokohama",
+      "mode": "shinkansen",
+      "approx_minutes": 107,
+      "cost_range_jpy": [
+        11550,
+        12080
+      ],
+      "approx": true,
+      "direct": true,
+      "fastest_train": "direct train",
+      "sources": [
+        {
+          "url": "https://jr-shinkansen.net/en/articles/yokohama-maibara/",
+          "supports": "fare",
+          "accessed": "2026-12-09"
+        },
+        {
+          "url": "https://jr-shinkansen.net/en/articles/tokaido-timetable/",
+          "supports": "time",
+          "accessed": "2026-12-09"
+        }
+      ]
+    },
+    {
+      "from": "kyoto",
+      "to": "yokohama",
+      "mode": "shinkansen",
+      "approx_minutes": 125,
+      "cost_range_jpy": [
+        12650,
+        13500
+      ],
+      "approx": true,
+      "direct": true,
+      "fastest_train": "direct train",
+      "sources": [
+        {
+          "url": "https://jr-shinkansen.net/en/articles/yokohama-kyoto/",
+          "supports": "fare",
+          "accessed": "2026-12-09"
+        },
+        {
+          "url": "https://jr-shinkansen.net/en/articles/tokaido-timetable/",
+          "supports": "time",
+          "accessed": "2026-12-09"
+        }
+      ]
+    },
+    {
+      "from": "osaka",
+      "to": "yokohama",
+      "mode": "shinkansen",
+      "approx_minutes": 140,
+      "cost_range_jpy": [
+        13540,
+        14390
+      ],
+      "approx": true,
+      "direct": true,
+      "fastest_train": "direct train",
+      "sources": [
+        {
+          "url": "https://jr-shinkansen.net/en/articles/yokohama-osaka/",
+          "supports": "fare",
+          "accessed": "2026-12-09"
+        },
+        {
+          "url": "https://jr-shinkansen.net/en/articles/tokaido-timetable/",
+          "supports": "time",
+          "accessed": "2026-12-09"
+        }
+      ]
+    },
+    {
+      "from": "kobe",
+      "to": "yokohama",
+      "mode": "shinkansen",
+      "approx_minutes": 154,
+      "cost_range_jpy": [
+        14090,
+        15160
+      ],
+      "approx": true,
+      "direct": true,
+      "fastest_train": "direct train",
+      "sources": [
+        {
+          "url": "https://jr-shinkansen.net/en/articles/yokohama-kobe/",
+          "supports": "fare",
+          "accessed": "2026-12-09"
+        },
+        {
+          "url": "https://jr-shinkansen.net/en/articles/tokaido-timetable/",
+          "supports": "time",
+          "accessed": "2026-12-09"
+        }
+      ]
+    },
+    {
+      "from": "okayama",
+      "to": "yokohama",
+      "mode": "shinkansen",
+      "approx_minutes": 212,
+      "cost_range_jpy": [
+        16270,
+        17440
+      ],
+      "approx": true,
+      "direct": true,
+      "fastest_train": "direct train",
+      "sources": [
+        {
+          "url": "https://jr-shinkansen.net/en/articles/yokohama-okayama/",
+          "supports": "fare",
+          "accessed": "2026-12-09"
+        },
+        {
+          "url": "https://jr-shinkansen.net/en/articles/tokaido-timetable/",
+          "supports": "time",
+          "accessed": "2026-12-09"
+        }
+      ]
+    },
+    {
+      "from": "hiroshima",
+      "to": "yokohama",
+      "mode": "shinkansen",
+      "approx_minutes": 304,
+      "cost_range_jpy": [
+        18050,
+        19430
+      ],
+      "approx": true,
+      "direct": true,
+      "fastest_train": "direct train",
+      "sources": [
+        {
+          "url": "https://jr-shinkansen.net/en/articles/yokohama-hiroshima/",
+          "supports": "fare",
+          "accessed": "2026-12-09"
+        },
+        {
+          "url": "https://jr-shinkansen.net/en/articles/tokaido-timetable/",
+          "supports": "time",
+          "accessed": "2026-12-09"
+        }
+      ]
+    },
+    {
+      "from": "nagoya",
+      "to": "odawara",
+      "mode": "shinkansen",
+      "approx_minutes": 68,
+      "cost_range_jpy": [
+        8570,
+        9100
+      ],
+      "approx": true,
+      "direct": true,
+      "fastest_train": "direct train",
+      "sources": [
+        {
+          "url": "https://jr-shinkansen.net/en/articles/nagoya-odawara/",
+          "supports": "fare",
+          "accessed": "2026-12-09"
+        },
+        {
+          "url": "https://jr-shinkansen.net/en/articles/tokaido-timetable/",
+          "supports": "time",
+          "accessed": "2026-12-09"
+        }
+      ]
+    },
+    {
+      "from": "kyoto",
+      "to": "odawara",
+      "mode": "shinkansen",
+      "approx_minutes": 117,
+      "cost_range_jpy": [
+        11770,
+        12300
+      ],
+      "approx": true,
+      "direct": true,
+      "fastest_train": "direct train",
+      "sources": [
+        {
+          "url": "https://jr-shinkansen.net/en/articles/odawara-kyoto/",
+          "supports": "fare",
+          "accessed": "2026-12-09"
+        },
+        {
+          "url": "https://jr-shinkansen.net/en/articles/tokaido-timetable/",
+          "supports": "time",
+          "accessed": "2026-12-09"
+        }
+      ]
+    },
+    {
+      "from": "odawara",
+      "to": "osaka",
+      "mode": "shinkansen",
+      "approx_minutes": 131,
+      "cost_range_jpy": [
+        12320,
+        12850
+      ],
+      "approx": true,
+      "direct": true,
+      "fastest_train": "direct train",
+      "sources": [
+        {
+          "url": "https://jr-shinkansen.net/en/articles/osaka-odawara/",
+          "supports": "fare",
+          "accessed": "2026-12-09"
+        },
+        {
+          "url": "https://jr-shinkansen.net/en/articles/tokaido-timetable/",
+          "supports": "time",
+          "accessed": "2026-12-09"
+        }
+      ]
+    },
+    {
+      "from": "atami",
+      "to": "nagoya",
+      "mode": "shinkansen",
+      "approx_minutes": 82,
+      "cost_range_jpy": [
+        8240,
+        8770
+      ],
+      "approx": true,
+      "direct": true,
+      "fastest_train": "direct train",
+      "sources": [
+        {
+          "url": "https://jr-shinkansen.net/en/articles/nagoya-atami/",
+          "supports": "fare",
+          "accessed": "2026-12-09"
+        },
+        {
+          "url": "https://jr-shinkansen.net/en/articles/tokaido-timetable/",
+          "supports": "time",
+          "accessed": "2026-12-09"
+        }
+      ]
+    },
+    {
+      "from": "atami",
+      "to": "kyoto",
+      "mode": "shinkansen",
+      "approx_minutes": 118,
+      "cost_range_jpy": [
+        11550,
+        12080
+      ],
+      "approx": true,
+      "direct": true,
+      "fastest_train": "direct train",
+      "sources": [
+        {
+          "url": "https://jr-shinkansen.net/en/articles/atami-kyoto/",
+          "supports": "fare",
+          "accessed": "2026-12-09"
+        },
+        {
+          "url": "https://jr-shinkansen.net/en/articles/tokaido-timetable/",
+          "supports": "time",
+          "accessed": "2026-12-09"
+        }
+      ]
+    },
+    {
+      "from": "atami",
+      "to": "osaka",
+      "mode": "shinkansen",
+      "approx_minutes": 137,
+      "cost_range_jpy": [
+        12100,
+        12630
+      ],
+      "approx": true,
+      "direct": true,
+      "fastest_train": "direct train",
+      "sources": [
+        {
+          "url": "https://jr-shinkansen.net/en/articles/osaka-atami/",
+          "supports": "fare",
+          "accessed": "2026-12-09"
+        },
+        {
+          "url": "https://jr-shinkansen.net/en/articles/tokaido-timetable/",
+          "supports": "time",
+          "accessed": "2026-12-09"
+        }
+      ]
+    },
+    {
+      "from": "nagoya",
+      "to": "shizuoka",
+      "mode": "shinkansen",
+      "approx_minutes": 47,
+      "cost_range_jpy": [
+        5940,
+        6470
+      ],
+      "approx": true,
+      "direct": true,
+      "fastest_train": "direct train",
+      "sources": [
+        {
+          "url": "https://jr-shinkansen.net/en/articles/nagoya-shizuoka/",
+          "supports": "fare",
+          "accessed": "2026-12-09"
+        },
+        {
+          "url": "https://jr-shinkansen.net/en/articles/tokaido-timetable/",
+          "supports": "time",
+          "accessed": "2026-12-09"
+        }
+      ]
+    },
+    {
+      "from": "kyoto",
+      "to": "shizuoka",
+      "mode": "shinkansen",
+      "approx_minutes": 88,
+      "cost_range_jpy": [
+        9900,
+        10430
+      ],
+      "approx": true,
+      "direct": true,
+      "fastest_train": "direct train",
+      "sources": [
+        {
+          "url": "https://jr-shinkansen.net/en/articles/shizuoka-kyoto/",
+          "supports": "fare",
+          "accessed": "2026-12-09"
+        },
+        {
+          "url": "https://jr-shinkansen.net/en/articles/tokaido-timetable/",
+          "supports": "time",
+          "accessed": "2026-12-09"
+        }
+      ]
+    },
+    {
+      "from": "osaka",
+      "to": "shizuoka",
+      "mode": "shinkansen",
+      "approx_minutes": 103,
+      "cost_range_jpy": [
+        10560,
+        11090
+      ],
+      "approx": true,
+      "direct": true,
+      "fastest_train": "direct train",
+      "sources": [
+        {
+          "url": "https://jr-shinkansen.net/en/articles/osaka-shizuoka/",
+          "supports": "fare",
+          "accessed": "2026-12-09"
+        },
+        {
+          "url": "https://jr-shinkansen.net/en/articles/tokaido-timetable/",
+          "supports": "time",
+          "accessed": "2026-12-09"
+        }
+      ]
+    },
+    {
+      "from": "hamamatsu",
+      "to": "nagoya",
+      "mode": "shinkansen",
+      "approx_minutes": 28,
+      "cost_range_jpy": [
+        4510,
+        5040
+      ],
+      "approx": true,
+      "direct": true,
+      "fastest_train": "direct train",
+      "sources": [
+        {
+          "url": "https://jr-shinkansen.net/en/articles/nagoya-hamamatsu/",
+          "supports": "fare",
+          "accessed": "2026-12-09"
+        },
+        {
+          "url": "https://jr-shinkansen.net/en/articles/tokaido-timetable/",
+          "supports": "time",
+          "accessed": "2026-12-09"
+        }
+      ]
+    },
+    {
+      "from": "hamamatsu",
+      "to": "kyoto",
+      "mode": "shinkansen",
+      "approx_minutes": 68,
+      "cost_range_jpy": [
+        7910,
+        8440
+      ],
+      "approx": true,
+      "direct": true,
+      "fastest_train": "direct train",
+      "sources": [
+        {
+          "url": "https://jr-shinkansen.net/en/articles/hamamatsu-kyoto/",
+          "supports": "fare",
+          "accessed": "2026-12-09"
+        },
+        {
+          "url": "https://jr-shinkansen.net/en/articles/tokaido-timetable/",
+          "supports": "time",
+          "accessed": "2026-12-09"
+        }
+      ]
+    },
+    {
+      "from": "hamamatsu",
+      "to": "osaka",
+      "mode": "shinkansen",
+      "approx_minutes": 82,
+      "cost_range_jpy": [
+        8570,
+        9100
+      ],
+      "approx": true,
+      "direct": true,
+      "fastest_train": "direct train",
+      "sources": [
+        {
+          "url": "https://jr-shinkansen.net/en/articles/osaka-hamamatsu/",
+          "supports": "fare",
+          "accessed": "2026-12-09"
+        },
+        {
+          "url": "https://jr-shinkansen.net/en/articles/tokaido-timetable/",
+          "supports": "time",
+          "accessed": "2026-12-09"
+        }
+      ]
+    },
+    {
+      "from": "nagoya",
+      "to": "toyohashi",
+      "mode": "shinkansen",
+      "approx_minutes": 20,
+      "cost_range_jpy": [
+        2330,
+        3630
+      ],
+      "approx": true,
+      "direct": true,
+      "fastest_train": "direct train",
+      "sources": [
+        {
+          "url": "https://jr-shinkansen.net/en/articles/nagoya-toyohashi/",
+          "supports": "fare",
+          "accessed": "2026-12-09"
+        },
+        {
+          "url": "https://jr-shinkansen.net/en/articles/tokaido-timetable/",
+          "supports": "time",
+          "accessed": "2026-12-09"
+        }
+      ]
+    },
+    {
+      "from": "kyoto",
+      "to": "toyohashi",
+      "mode": "shinkansen",
+      "approx_minutes": 59,
+      "cost_range_jpy": [
+        7140,
+        7670
+      ],
+      "approx": true,
+      "direct": true,
+      "fastest_train": "direct train",
+      "sources": [
+        {
+          "url": "https://jr-shinkansen.net/en/articles/toyohashi-kyoto/",
+          "supports": "fare",
+          "accessed": "2026-12-09"
+        },
+        {
+          "url": "https://jr-shinkansen.net/en/articles/tokaido-timetable/",
+          "supports": "time",
+          "accessed": "2026-12-09"
+        }
+      ]
+    },
+    {
+      "from": "osaka",
+      "to": "toyohashi",
+      "mode": "shinkansen",
+      "approx_minutes": 74,
+      "cost_range_jpy": [
+        8240,
+        8770
+      ],
+      "approx": true,
+      "direct": true,
+      "fastest_train": "direct train",
+      "sources": [
+        {
+          "url": "https://jr-shinkansen.net/en/articles/osaka-toyohashi/",
+          "supports": "fare",
+          "accessed": "2026-12-09"
+        },
+        {
+          "url": "https://jr-shinkansen.net/en/articles/tokaido-timetable/",
+          "supports": "time",
+          "accessed": "2026-12-09"
+        }
+      ]
+    },
+    {
+      "from": "gifu",
+      "to": "nagoya",
+      "mode": "shinkansen",
+      "approx_minutes": 9,
+      "cost_range_jpy": [
+        1470,
+        2890
+      ],
+      "approx": true,
+      "direct": true,
+      "fastest_train": "direct train",
+      "sources": [
+        {
+          "url": "https://jr-shinkansen.net/en/articles/nagoya-gifu/",
+          "supports": "fare",
+          "accessed": "2026-12-09"
+        },
+        {
+          "url": "https://jr-shinkansen.net/en/articles/tokaido-timetable/",
+          "supports": "time",
+          "accessed": "2026-12-09"
+        }
+      ]
+    },
+    {
+      "from": "maibara",
+      "to": "nagoya",
+      "mode": "shinkansen",
+      "approx_minutes": 18,
+      "cost_range_jpy": [
+        3100,
+        3630
+      ],
+      "approx": true,
+      "direct": true,
+      "fastest_train": "direct train",
+      "sources": [
+        {
+          "url": "https://jr-shinkansen.net/en/articles/nagoya-maibara/",
+          "supports": "fare",
+          "accessed": "2026-12-09"
+        },
+        {
+          "url": "https://jr-shinkansen.net/en/articles/tokaido-timetable/",
+          "supports": "time",
+          "accessed": "2026-12-09"
+        }
+      ]
+    },
+    {
+      "from": "kyoto",
+      "to": "nagoya",
+      "mode": "shinkansen",
+      "approx_minutes": 34,
+      "cost_range_jpy": [
+        5170,
+        5910
+      ],
+      "approx": true,
+      "direct": true,
+      "fastest_train": "direct train",
+      "sources": [
+        {
+          "url": "https://jr-shinkansen.net/en/articles/nagoya-kyoto/",
+          "supports": "fare",
+          "accessed": "2026-12-09"
+        },
+        {
+          "url": "https://jr-shinkansen.net/en/articles/tokaido-timetable/",
+          "supports": "time",
+          "accessed": "2026-12-09"
+        }
+      ]
+    },
+    {
+      "from": "nagoya",
+      "to": "osaka",
+      "mode": "shinkansen",
+      "approx_minutes": 47,
+      "cost_range_jpy": [
+        5940,
+        6670
+      ],
+      "approx": true,
+      "direct": true,
+      "fastest_train": "direct train",
+      "sources": [
+        {
+          "url": "https://jr-shinkansen.net/en/articles/osaka-nagoya/",
+          "supports": "fare",
+          "accessed": "2026-12-09"
+        },
+        {
+          "url": "https://jr-shinkansen.net/en/articles/sanyo-timetable/",
+          "supports": "time",
+          "accessed": "2026-12-09"
+        }
+      ]
+    },
+    {
+      "from": "kobe",
+      "to": "nagoya",
+      "mode": "shinkansen",
+      "approx_minutes": 62,
+      "cost_range_jpy": [
+        7470,
+        8430
+      ],
+      "approx": true,
+      "direct": true,
+      "fastest_train": "direct train",
+      "sources": [
+        {
+          "url": "https://jr-shinkansen.net/en/articles/nagoya-kobe/",
+          "supports": "fare",
+          "accessed": "2026-12-09"
+        },
+        {
+          "url": "https://jr-shinkansen.net/en/articles/sanyo-timetable/",
+          "supports": "time",
+          "accessed": "2026-12-09"
+        }
+      ]
+    },
+    {
+      "from": "himeji",
+      "to": "nagoya",
+      "mode": "shinkansen",
+      "approx_minutes": 79,
+      "cost_range_jpy": [
+        8240,
+        9300
+      ],
+      "approx": true,
+      "direct": true,
+      "fastest_train": "direct train",
+      "sources": [
+        {
+          "url": "https://jr-shinkansen.net/en/articles/nagoya-himeji/",
+          "supports": "fare",
+          "accessed": "2026-12-09"
+        },
+        {
+          "url": "https://jr-shinkansen.net/en/articles/sanyo-timetable/",
+          "supports": "time",
+          "accessed": "2026-12-09"
+        }
+      ]
+    },
+    {
+      "from": "nagoya",
+      "to": "okayama",
+      "mode": "shinkansen",
+      "approx_minutes": 93,
+      "cost_range_jpy": [
+        10550,
+        11610
+      ],
+      "approx": true,
+      "direct": true,
+      "fastest_train": "direct train",
+      "sources": [
+        {
+          "url": "https://jr-shinkansen.net/en/articles/nagoya-okayama/",
+          "supports": "fare",
+          "accessed": "2026-12-09"
+        },
+        {
+          "url": "https://jr-shinkansen.net/en/articles/sanyo-timetable/",
+          "supports": "time",
+          "accessed": "2026-12-09"
+        }
+      ]
+    },
+    {
+      "from": "fukuyama",
+      "to": "nagoya",
+      "mode": "shinkansen",
+      "approx_minutes": 111,
+      "cost_range_jpy": [
+        11770,
+        13040
+      ],
+      "approx": true,
+      "direct": true,
+      "fastest_train": "direct train",
+      "sources": [
+        {
+          "url": "https://jr-shinkansen.net/en/articles/nagoya-fukuyama/",
+          "supports": "fare",
+          "accessed": "2026-12-09"
+        },
+        {
+          "url": "https://jr-shinkansen.net/en/articles/sanyo-timetable/",
+          "supports": "time",
+          "accessed": "2026-12-09"
+        }
+      ]
+    },
+    {
+      "from": "hiroshima",
+      "to": "nagoya",
+      "mode": "shinkansen",
+      "approx_minutes": 132,
+      "cost_range_jpy": [
+        13540,
+        14810
+      ],
+      "approx": true,
+      "direct": true,
+      "fastest_train": "direct train",
+      "sources": [
+        {
+          "url": "https://jr-shinkansen.net/en/articles/nagoya-hiroshima/",
+          "supports": "fare",
+          "accessed": "2026-12-09"
+        },
+        {
+          "url": "https://jr-shinkansen.net/en/articles/sanyo-timetable/",
+          "supports": "time",
+          "accessed": "2026-12-09"
+        }
+      ]
+    },
+    {
+      "from": "nagoya",
+      "to": "shinyamaguchi",
+      "mode": "shinkansen",
+      "approx_minutes": 163,
+      "cost_range_jpy": [
+        15400,
+        16880
+      ],
+      "approx": true,
+      "direct": true,
+      "fastest_train": "direct train",
+      "sources": [
+        {
+          "url": "https://jr-shinkansen.net/en/articles/nagoya-yamaguchi/",
+          "supports": "fare",
+          "accessed": "2026-12-09"
+        },
+        {
+          "url": "https://jr-shinkansen.net/en/articles/sanyo-timetable/",
+          "supports": "time",
+          "accessed": "2026-12-09"
+        }
+      ]
+    },
+    {
+      "from": "fukuoka",
+      "to": "nagoya",
+      "mode": "shinkansen",
+      "approx_minutes": 197,
+      "cost_range_jpy": [
+        17830,
+        19310
+      ],
+      "approx": true,
+      "direct": true,
+      "fastest_train": "direct train",
+      "sources": [
+        {
+          "url": "https://jr-shinkansen.net/en/articles/nagoya-hakata/",
+          "supports": "fare",
+          "accessed": "2026-12-09"
+        },
+        {
+          "url": "https://jr-shinkansen.net/en/articles/sanyo-timetable/",
+          "supports": "time",
+          "accessed": "2026-12-09"
+        }
+      ]
+    },
+    {
+      "from": "gifu",
+      "to": "osaka",
+      "mode": "shinkansen",
+      "approx_minutes": 49,
+      "cost_range_jpy": [
+        5170,
+        5700
+      ],
+      "approx": true,
+      "direct": true,
+      "fastest_train": "direct train",
+      "sources": [
+        {
+          "url": "https://jr-shinkansen.net/en/articles/osaka-gifu/",
+          "supports": "fare",
+          "accessed": "2026-12-09"
+        },
+        {
+          "url": "https://jr-shinkansen.net/en/articles/tokaido-timetable/",
+          "supports": "time",
+          "accessed": "2026-12-09"
+        }
+      ]
+    },
+    {
+      "from": "kyoto",
+      "to": "maibara",
+      "mode": "shinkansen",
+      "approx_minutes": 19,
+      "cost_range_jpy": [
+        2160,
+        3460
+      ],
+      "approx": true,
+      "direct": true,
+      "fastest_train": "direct train",
+      "sources": [
+        {
+          "url": "https://jr-shinkansen.net/en/articles/maibara-kyoto/",
+          "supports": "fare",
+          "accessed": "2026-12-09"
+        },
+        {
+          "url": "https://jr-shinkansen.net/en/articles/tokaido-timetable/",
+          "supports": "time",
+          "accessed": "2026-12-09"
+        }
+      ]
+    },
+    {
+      "from": "maibara",
+      "to": "osaka",
+      "mode": "shinkansen",
+      "approx_minutes": 34,
+      "cost_range_jpy": [
+        4510,
+        5040
+      ],
+      "approx": true,
+      "direct": true,
+      "fastest_train": "direct train",
+      "sources": [
+        {
+          "url": "https://jr-shinkansen.net/en/articles/osaka-maibara/",
+          "supports": "fare",
+          "accessed": "2026-12-09"
+        },
+        {
+          "url": "https://jr-shinkansen.net/en/articles/tokaido-timetable/",
+          "supports": "time",
+          "accessed": "2026-12-09"
+        }
+      ]
+    },
+    {
+      "from": "kyoto",
+      "to": "osaka",
+      "mode": "shinkansen",
+      "approx_minutes": 14,
+      "cost_range_jpy": [
+        1450,
+        3070
+      ],
+      "approx": true,
+      "direct": true,
+      "fastest_train": "direct train",
+      "sources": [
+        {
+          "url": "https://jr-shinkansen.net/en/articles/osaka-kyoto/",
+          "supports": "fare",
+          "accessed": "2026-12-09"
+        },
+        {
+          "url": "https://jr-shinkansen.net/en/articles/tokaido-timetable/",
+          "supports": "time",
+          "accessed": "2026-12-09"
+        }
+      ]
+    },
+    {
+      "from": "kobe",
+      "to": "kyoto",
+      "mode": "shinkansen",
+      "approx_minutes": 29,
+      "cost_range_jpy": [
+        2880,
+        3840
+      ],
+      "approx": true,
+      "direct": true,
+      "fastest_train": "direct train",
+      "sources": [
+        {
+          "url": "https://jr-shinkansen.net/en/articles/kyoto-kobe/",
+          "supports": "fare",
+          "accessed": "2026-12-09"
+        },
+        {
+          "url": "https://jr-shinkansen.net/en/articles/tokaido-timetable/",
+          "supports": "time",
+          "accessed": "2026-12-09"
+        }
+      ]
+    },
+    {
+      "from": "himeji",
+      "to": "kyoto",
+      "mode": "shinkansen",
+      "approx_minutes": 52,
+      "cost_range_jpy": [
+        4740,
+        5700
+      ],
+      "approx": true,
+      "direct": true,
+      "fastest_train": "direct train",
+      "sources": [
+        {
+          "url": "https://jr-shinkansen.net/en/articles/kyoto-himeji/",
+          "supports": "fare",
+          "accessed": "2026-12-09"
+        },
+        {
+          "url": "https://jr-shinkansen.net/en/articles/tokaido-timetable/",
+          "supports": "time",
+          "accessed": "2026-12-09"
+        }
+      ]
+    },
+    {
+      "from": "kyoto",
+      "to": "okayama",
+      "mode": "shinkansen",
+      "approx_minutes": 85,
+      "cost_range_jpy": [
+        7140,
+        8100
+      ],
+      "approx": true,
+      "direct": true,
+      "fastest_train": "direct train",
+      "sources": [
+        {
+          "url": "https://jr-shinkansen.net/en/articles/kyoto-okayama/",
+          "supports": "fare",
+          "accessed": "2026-12-09"
+        },
+        {
+          "url": "https://jr-shinkansen.net/en/articles/tokaido-timetable/",
+          "supports": "time",
+          "accessed": "2026-12-09"
+        }
+      ]
+    },
+    {
+      "from": "hiroshima",
+      "to": "kyoto",
+      "mode": "shinkansen",
+      "approx_minutes": 167,
+      "cost_range_jpy": [
+        10770,
+        11940
+      ],
+      "approx": true,
+      "direct": true,
+      "fastest_train": "direct train",
+      "sources": [
+        {
+          "url": "https://jr-shinkansen.net/en/articles/kyoto-hiroshima/",
+          "supports": "fare",
+          "accessed": "2026-12-09"
+        },
+        {
+          "url": "https://jr-shinkansen.net/en/articles/tokaido-timetable/",
+          "supports": "time",
+          "accessed": "2026-12-09"
+        }
+      ]
+    },
+    {
+      "from": "kobe",
+      "to": "osaka",
+      "mode": "shinkansen",
+      "approx_minutes": 12,
+      "cost_range_jpy": [
+        1530,
+        3070
+      ],
+      "approx": true,
+      "direct": true,
+      "fastest_train": "direct train",
+      "sources": [
+        {
+          "url": "https://jr-shinkansen.net/en/articles/osaka-kobe/",
+          "supports": "fare",
+          "accessed": "2026-12-09"
+        },
+        {
+          "url": "https://jr-shinkansen.net/en/articles/tokaido-timetable/",
+          "supports": "time",
+          "accessed": "2026-12-09"
+        }
+      ]
+    },
+    {
+      "from": "himeji",
+      "to": "osaka",
+      "mode": "shinkansen",
+      "approx_minutes": 28,
+      "cost_range_jpy": [
+        3220,
+        3870
+      ],
+      "approx": true,
+      "direct": true,
+      "fastest_train": "direct train",
+      "sources": [
+        {
+          "url": "https://jr-shinkansen.net/en/articles/osaka-himeji/",
+          "supports": "fare",
+          "accessed": "2026-12-09"
+        },
+        {
+          "url": "https://jr-shinkansen.net/en/articles/sanyo-timetable/",
+          "supports": "time",
+          "accessed": "2026-12-09"
+        }
+      ]
+    },
+    {
+      "from": "okayama",
+      "to": "osaka",
+      "mode": "shinkansen",
+      "approx_minutes": 44,
+      "cost_range_jpy": [
+        5610,
+        6260
+      ],
+      "approx": true,
+      "direct": true,
+      "fastest_train": "direct train",
+      "sources": [
+        {
+          "url": "https://jr-shinkansen.net/en/articles/osaka-okayama/",
+          "supports": "fare",
+          "accessed": "2026-12-09"
+        },
+        {
+          "url": "https://jr-shinkansen.net/en/articles/sanyo-timetable/",
+          "supports": "time",
+          "accessed": "2026-12-09"
+        }
+      ]
+    },
+    {
+      "from": "fukuyama",
+      "to": "osaka",
+      "mode": "shinkansen",
+      "approx_minutes": 62,
+      "cost_range_jpy": [
+        7470,
+        8330
+      ],
+      "approx": true,
+      "direct": true,
+      "fastest_train": "direct train",
+      "sources": [
+        {
+          "url": "https://jr-shinkansen.net/en/articles/osaka-fukuyama/",
+          "supports": "fare",
+          "accessed": "2026-12-09"
+        },
+        {
+          "url": "https://jr-shinkansen.net/en/articles/sanyo-timetable/",
+          "supports": "time",
+          "accessed": "2026-12-09"
+        }
+      ]
+    },
+    {
+      "from": "hiroshima",
+      "to": "osaka",
+      "mode": "shinkansen",
+      "approx_minutes": 81,
+      "cost_range_jpy": [
+        9670,
+        10530
+      ],
+      "approx": true,
+      "direct": true,
+      "fastest_train": "direct train",
+      "sources": [
+        {
+          "url": "https://jr-shinkansen.net/en/articles/osaka-hiroshima/",
+          "supports": "fare",
+          "accessed": "2026-12-09"
+        },
+        {
+          "url": "https://jr-shinkansen.net/en/articles/sanyo-timetable/",
+          "supports": "time",
+          "accessed": "2026-12-09"
+        }
+      ]
+    },
+    {
+      "from": "osaka",
+      "to": "shinyamaguchi",
+      "mode": "shinkansen",
+      "approx_minutes": 113,
+      "cost_range_jpy": [
+        12320,
+        13390
+      ],
+      "approx": true,
+      "direct": true,
+      "fastest_train": "direct train",
+      "sources": [
+        {
+          "url": "https://jr-shinkansen.net/en/articles/osaka-yamaguchi/",
+          "supports": "fare",
+          "accessed": "2026-12-09"
+        },
+        {
+          "url": "https://jr-shinkansen.net/en/articles/sanyo-timetable/",
+          "supports": "time",
+          "accessed": "2026-12-09"
+        }
+      ]
+    },
+    {
+      "from": "fukuoka",
+      "to": "osaka",
+      "mode": "shinkansen",
+      "approx_minutes": 144,
+      "cost_range_jpy": [
+        14750,
+        15640
+      ],
+      "approx": true,
+      "direct": true,
+      "fastest_train": "direct train",
+      "sources": [
+        {
+          "url": "https://jr-shinkansen.net/en/articles/osaka-hakata/",
+          "supports": "fare",
+          "accessed": "2026-12-09"
+        },
+        {
+          "url": "https://jr-shinkansen.net/en/articles/sanyo-timetable/",
+          "supports": "time",
+          "accessed": "2026-12-09"
+        }
+      ]
+    },
+    {
+      "from": "kumamoto",
+      "to": "osaka",
+      "mode": "shinkansen",
+      "approx_minutes": 179,
+      "cost_range_jpy": [
+        18960,
+        20030
+      ],
+      "approx": true,
+      "direct": true,
+      "fastest_train": "direct train",
+      "sources": [
+        {
+          "url": "https://jr-shinkansen.net/en/articles/osaka-kumamoto/",
+          "supports": "fare",
+          "accessed": "2026-12-09"
+        },
+        {
+          "url": "https://jr-shinkansen.net/en/articles/sanyo-timetable/",
+          "supports": "time",
+          "accessed": "2026-12-09"
+        }
+      ]
+    },
+    {
+      "from": "himeji",
+      "to": "kobe",
+      "mode": "shinkansen",
+      "approx_minutes": 16,
+      "cost_range_jpy": [
+        2720,
+        3570
+      ],
+      "approx": true,
+      "direct": true,
+      "fastest_train": "direct train",
+      "sources": [
+        {
+          "url": "https://jr-shinkansen.net/en/articles/kobe-himeji/",
+          "supports": "fare",
+          "accessed": "2026-12-09"
+        },
+        {
+          "url": "https://jr-shinkansen.net/en/articles/sanyo-timetable/",
+          "supports": "time",
+          "accessed": "2026-12-09"
+        }
+      ]
+    },
+    {
+      "from": "kobe",
+      "to": "okayama",
+      "mode": "shinkansen",
+      "approx_minutes": 31,
+      "cost_range_jpy": [
+        5170,
+        6020
+      ],
+      "approx": true,
+      "direct": true,
+      "fastest_train": "direct train",
+      "sources": [
+        {
+          "url": "https://jr-shinkansen.net/en/articles/kobe-okayama/",
+          "supports": "fare",
+          "accessed": "2026-12-09"
+        },
+        {
+          "url": "https://jr-shinkansen.net/en/articles/sanyo-timetable/",
+          "supports": "time",
+          "accessed": "2026-12-09"
+        }
+      ]
+    },
+    {
+      "from": "fukuyama",
+      "to": "kobe",
+      "mode": "shinkansen",
+      "approx_minutes": 49,
+      "cost_range_jpy": [
+        7140,
+        8200
+      ],
+      "approx": true,
+      "direct": true,
+      "fastest_train": "direct train",
+      "sources": [
+        {
+          "url": "https://jr-shinkansen.net/en/articles/kobe-fukuyama/",
+          "supports": "fare",
+          "accessed": "2026-12-09"
+        },
+        {
+          "url": "https://jr-shinkansen.net/en/articles/sanyo-timetable/",
+          "supports": "time",
+          "accessed": "2026-12-09"
+        }
+      ]
+    },
+    {
+      "from": "hiroshima",
+      "to": "kobe",
+      "mode": "shinkansen",
+      "approx_minutes": 68,
+      "cost_range_jpy": [
+        9670,
+        10530
+      ],
+      "approx": true,
+      "direct": true,
+      "fastest_train": "direct train",
+      "sources": [
+        {
+          "url": "https://jr-shinkansen.net/en/articles/kobe-hiroshima/",
+          "supports": "fare",
+          "accessed": "2026-12-09"
+        },
+        {
+          "url": "https://jr-shinkansen.net/en/articles/sanyo-timetable/",
+          "supports": "time",
+          "accessed": "2026-12-09"
+        }
+      ]
+    },
+    {
+      "from": "kobe",
+      "to": "shinyamaguchi",
+      "mode": "shinkansen",
+      "approx_minutes": 100,
+      "cost_range_jpy": [
+        12100,
+        13170
+      ],
+      "approx": true,
+      "direct": true,
+      "fastest_train": "direct train",
+      "sources": [
+        {
+          "url": "https://jr-shinkansen.net/en/articles/kobe-yamaguchi/",
+          "supports": "fare",
+          "accessed": "2026-12-09"
+        },
+        {
+          "url": "https://jr-shinkansen.net/en/articles/sanyo-timetable/",
+          "supports": "time",
+          "accessed": "2026-12-09"
+        }
+      ]
+    },
+    {
+      "from": "fukuoka",
+      "to": "kobe",
+      "mode": "shinkansen",
+      "approx_minutes": 132,
+      "cost_range_jpy": [
+        14420,
+        15310
+      ],
+      "approx": true,
+      "direct": true,
+      "fastest_train": "direct train",
+      "sources": [
+        {
+          "url": "https://jr-shinkansen.net/en/articles/kobe-hakata/",
+          "supports": "fare",
+          "accessed": "2026-12-09"
+        },
+        {
+          "url": "https://jr-shinkansen.net/en/articles/sanyo-timetable/",
+          "supports": "time",
+          "accessed": "2026-12-09"
+        }
+      ]
+    },
+    {
+      "from": "kobe",
+      "to": "kumamoto",
+      "mode": "shinkansen",
+      "approx_minutes": 167,
+      "cost_range_jpy": [
+        18630,
+        19700
+      ],
+      "approx": true,
+      "direct": true,
+      "fastest_train": "direct train",
+      "sources": [
+        {
+          "url": "https://jr-shinkansen.net/en/articles/kobe-kumamoto/",
+          "supports": "fare",
+          "accessed": "2026-12-09"
+        },
+        {
+          "url": "https://jr-shinkansen.net/en/articles/sanyo-timetable/",
+          "supports": "time",
+          "accessed": "2026-12-09"
+        }
+      ]
+    },
+    {
+      "from": "hiroshima",
+      "to": "okayama",
+      "mode": "shinkansen",
+      "approx_minutes": 35,
+      "cost_range_jpy": [
+        5610,
+        6260
+      ],
+      "approx": true,
+      "direct": true,
+      "fastest_train": "direct train",
+      "sources": [
+        {
+          "url": "https://jr-shinkansen.net/en/articles/okayama-hiroshima/",
+          "supports": "fare",
+          "accessed": "2026-12-09"
+        },
+        {
+          "url": "https://jr-shinkansen.net/en/articles/sanyo-timetable/",
+          "supports": "time",
+          "accessed": "2026-12-09"
+        }
+      ]
+    },
+    {
+      "from": "fukuoka",
+      "to": "okayama",
+      "mode": "shinkansen",
+      "approx_minutes": 97,
+      "cost_range_jpy": [
+        12100,
+        13170
+      ],
+      "approx": true,
+      "direct": true,
+      "fastest_train": "direct train",
+      "sources": [
+        {
+          "url": "https://jr-shinkansen.net/en/articles/okayama-hakata/",
+          "supports": "fare",
+          "accessed": "2026-12-09"
+        },
+        {
+          "url": "https://jr-shinkansen.net/en/articles/sanyo-timetable/",
+          "supports": "time",
+          "accessed": "2026-12-09"
+        }
+      ]
+    },
+    {
+      "from": "fukuyama",
+      "to": "hiroshima",
+      "mode": "shinkansen",
+      "approx_minutes": 23,
+      "cost_range_jpy": [
+        4510,
+        5360
+      ],
+      "approx": true,
+      "direct": true,
+      "fastest_train": "direct train",
+      "sources": [
+        {
+          "url": "https://jr-shinkansen.net/en/articles/fukuyama-hiroshima/",
+          "supports": "fare",
+          "accessed": "2026-12-09"
+        },
+        {
+          "url": "https://jr-shinkansen.net/en/articles/sanyo-timetable/",
+          "supports": "time",
+          "accessed": "2026-12-09"
+        }
+      ]
+    },
+    {
+      "from": "hiroshima",
+      "to": "shinyamaguchi",
+      "mode": "shinkansen",
+      "approx_minutes": 31,
+      "cost_range_jpy": [
+        4840,
+        5380
+      ],
+      "approx": true,
+      "direct": true,
+      "fastest_train": "direct train",
+      "sources": [
+        {
+          "url": "https://jr-shinkansen.net/en/articles/hiroshima-yamaguchi/",
+          "supports": "fare",
+          "accessed": "2026-12-09"
+        },
+        {
+          "url": "https://jr-shinkansen.net/en/articles/sanyo-timetable/",
+          "supports": "time",
+          "accessed": "2026-12-09"
+        }
+      ]
+    },
+    {
+      "from": "fukuoka",
+      "to": "hiroshima",
+      "mode": "shinkansen",
+      "approx_minutes": 61,
+      "cost_range_jpy": [
+        8570,
+        9430
+      ],
+      "approx": true,
+      "direct": true,
+      "fastest_train": "direct train",
+      "sources": [
+        {
+          "url": "https://jr-shinkansen.net/en/articles/hiroshima-hakata/",
+          "supports": "fare",
+          "accessed": "2026-12-09"
+        },
+        {
+          "url": "https://jr-shinkansen.net/en/articles/sanyo-timetable/",
+          "supports": "time",
+          "accessed": "2026-12-09"
+        }
+      ]
+    },
+    {
+      "from": "hiroshima",
+      "to": "kumamoto",
+      "mode": "shinkansen",
+      "approx_minutes": 97,
+      "cost_range_jpy": [
+        13660,
+        14520
+      ],
+      "approx": true,
+      "direct": true,
+      "fastest_train": "direct train",
+      "sources": [
+        {
+          "url": "https://jr-shinkansen.net/en/articles/hiroshima-kumamoto/",
+          "supports": "fare",
+          "accessed": "2026-12-09"
+        },
+        {
+          "url": "https://jr-shinkansen.net/en/articles/sanyo-timetable/",
+          "supports": "time",
+          "accessed": "2026-12-09"
+        }
+      ]
+    },
+    {
+      "from": "fukuoka",
+      "to": "shinyamaguchi",
+      "mode": "shinkansen",
+      "approx_minutes": 34,
+      "cost_range_jpy": [
+        5170,
+        5820
+      ],
+      "approx": true,
+      "direct": true,
+      "fastest_train": "direct train",
+      "sources": [
+        {
+          "url": "https://jr-shinkansen.net/en/articles/yamaguchi-hakata/",
+          "supports": "fare",
+          "accessed": "2026-12-09"
+        },
+        {
+          "url": "https://jr-shinkansen.net/en/articles/sanyo-timetable/",
+          "supports": "time",
+          "accessed": "2026-12-09"
+        }
+      ]
+    },
+    {
+      "from": "fukuoka",
+      "to": "kumamoto",
+      "mode": "shinkansen",
+      "approx_minutes": 33,
+      "cost_range_jpy": [
+        5310,
+        5840
+      ],
+      "approx": true,
+      "direct": true,
+      "fastest_train": "direct train",
+      "sources": [
+        {
+          "url": "https://jr-shinkansen.net/en/articles/hakata-kumamoto/",
+          "supports": "fare",
+          "accessed": "2026-12-09"
+        },
+        {
+          "url": "https://jr-shinkansen.net/en/articles/kyushu-timetable/",
+          "supports": "time",
+          "accessed": "2026-12-09"
+        }
+      ]
+    }
+  ],
+  "cities": [
+    {
+      "id": "Gifu/Takayama",
+      "hub": "nagano",
+      "straight_line_km": 69.6,
+      "approx_local_minutes": 242,
+      "approx": true,
+      "basis": "nearest hub by straight-line distance between OpenStreetMap coordinates of the hub station and the average position of our own verified records for this city; the minutes follow the rough local-transfer rule of the Part 4 design (section 3.4: 10 min plus 18 km/h road-equivalent)"
+    },
+    {
+      "id": "Shizuoka/Numazu",
+      "hub": "atami",
+      "straight_line_km": 17.2,
+      "approx_local_minutes": 67,
+      "approx": true,
+      "basis": "nearest hub by straight-line distance between OpenStreetMap coordinates of the hub station and the average position of our own verified records for this city; the minutes follow the rough local-transfer rule of the Part 4 design (section 3.4: 10 min plus 18 km/h road-equivalent)"
+    },
+    {
+      "id": "Kanagawa/Kamakura",
+      "hub": "yokohama",
+      "straight_line_km": 23.4,
+      "approx_local_minutes": 88,
+      "approx": true,
+      "basis": "nearest hub by straight-line distance between OpenStreetMap coordinates of the hub station and the average position of our own verified records for this city; the minutes follow the rough local-transfer rule of the Part 4 design (section 3.4: 10 min plus 18 km/h road-equivalent)"
+    },
+    {
+      "id": "Kyoto/Kyoto",
+      "hub": "kyoto",
+      "straight_line_km": 2.5,
+      "approx_local_minutes": 18,
+      "approx": true,
+      "basis": "nearest hub by straight-line distance between OpenStreetMap coordinates of the hub station and the average position of our own verified records for this city; the minutes follow the rough local-transfer rule of the Part 4 design (section 3.4: 10 min plus 18 km/h road-equivalent)"
+    },
+    {
+      "id": "Tokyo/Bunkyo",
+      "hub": "tokyo",
+      "straight_line_km": 2.2,
+      "approx_local_minutes": 17,
+      "approx": true,
+      "basis": "nearest hub by straight-line distance between OpenStreetMap coordinates of the hub station and the average position of our own verified records for this city; the minutes follow the rough local-transfer rule of the Part 4 design (section 3.4: 10 min plus 18 km/h road-equivalent)"
+    },
+    {
+      "id": "Tokyo/Taito",
+      "hub": "tokyo",
+      "straight_line_km": 4.6,
+      "approx_local_minutes": 25,
+      "approx": true,
+      "basis": "nearest hub by straight-line distance between OpenStreetMap coordinates of the hub station and the average position of our own verified records for this city; the minutes follow the rough local-transfer rule of the Part 4 design (section 3.4: 10 min plus 18 km/h road-equivalent)"
+    },
+    {
+      "id": "Kyoto/Uji",
+      "hub": "kyoto",
+      "straight_line_km": 10.9,
+      "approx_local_minutes": 46,
+      "approx": true,
+      "basis": "nearest hub by straight-line distance between OpenStreetMap coordinates of the hub station and the average position of our own verified records for this city; the minutes follow the rough local-transfer rule of the Part 4 design (section 3.4: 10 min plus 18 km/h road-equivalent)"
+    },
+    {
+      "id": "Tokyo/Setagaya",
+      "hub": "tokyo",
+      "straight_line_km": 9.3,
+      "approx_local_minutes": 41,
+      "approx": true,
+      "basis": "nearest hub by straight-line distance between OpenStreetMap coordinates of the hub station and the average position of our own verified records for this city; the minutes follow the rough local-transfer rule of the Part 4 design (section 3.4: 10 min plus 18 km/h road-equivalent)"
+    },
+    {
+      "id": "Tokyo/Minato",
+      "hub": "tokyo",
+      "straight_line_km": 3.7,
+      "approx_local_minutes": 22,
+      "approx": true,
+      "basis": "nearest hub by straight-line distance between OpenStreetMap coordinates of the hub station and the average position of our own verified records for this city; the minutes follow the rough local-transfer rule of the Part 4 design (section 3.4: 10 min plus 18 km/h road-equivalent)"
+    },
+    {
+      "id": "Tokyo/Shibuya",
+      "hub": "tokyo",
+      "straight_line_km": 5.4,
+      "approx_local_minutes": 28,
+      "approx": true,
+      "basis": "nearest hub by straight-line distance between OpenStreetMap coordinates of the hub station and the average position of our own verified records for this city; the minutes follow the rough local-transfer rule of the Part 4 design (section 3.4: 10 min plus 18 km/h road-equivalent)"
+    },
+    {
+      "id": "Tokyo/Tokyo",
+      "hub": "tokyo",
+      "straight_line_km": 2.3,
+      "approx_local_minutes": 18,
+      "approx": true,
+      "basis": "nearest hub by straight-line distance between OpenStreetMap coordinates of the hub station and the average position of our own verified records for this city; the minutes follow the rough local-transfer rule of the Part 4 design (section 3.4: 10 min plus 18 km/h road-equivalent)"
+    },
+    {
+      "id": "Tokyo/Shinjuku",
+      "hub": "tokyo",
+      "straight_line_km": 5,
+      "approx_local_minutes": 27,
+      "approx": true,
+      "basis": "nearest hub by straight-line distance between OpenStreetMap coordinates of the hub station and the average position of our own verified records for this city; the minutes follow the rough local-transfer rule of the Part 4 design (section 3.4: 10 min plus 18 km/h road-equivalent)"
+    },
+    {
+      "id": "Ibaraki/Oarai",
+      "hub": "tokyo",
+      "straight_line_km": 101.5,
+      "approx_local_minutes": 300,
+      "approx": true,
+      "basis": "nearest hub by straight-line distance between OpenStreetMap coordinates of the hub station and the average position of our own verified records for this city; the minutes follow the rough local-transfer rule of the Part 4 design (section 3.4: 10 min plus 18 km/h road-equivalent)"
+    },
+    {
+      "id": "Kanagawa/Hakone",
+      "hub": "odawara",
+      "straight_line_km": 10.8,
+      "approx_local_minutes": 46,
+      "approx": true,
+      "basis": "nearest hub by straight-line distance between OpenStreetMap coordinates of the hub station and the average position of our own verified records for this city; the minutes follow the rough local-transfer rule of the Part 4 design (section 3.4: 10 min plus 18 km/h road-equivalent)"
+    },
+    {
+      "id": "Saitama/Chichibu",
+      "hub": "tokyo",
+      "straight_line_km": 70.8,
+      "approx_local_minutes": 246,
+      "approx": true,
+      "basis": "nearest hub by straight-line distance between OpenStreetMap coordinates of the hub station and the average position of our own verified records for this city; the minutes follow the rough local-transfer rule of the Part 4 design (section 3.4: 10 min plus 18 km/h road-equivalent)"
+    },
+    {
+      "id": "Saitama/Kuki",
+      "hub": "tokyo",
+      "straight_line_km": 47.5,
+      "approx_local_minutes": 168,
+      "approx": true,
+      "basis": "nearest hub by straight-line distance between OpenStreetMap coordinates of the hub station and the average position of our own verified records for this city; the minutes follow the rough local-transfer rule of the Part 4 design (section 3.4: 10 min plus 18 km/h road-equivalent)"
+    },
+    {
+      "id": "Tokyo/Chiyoda",
+      "hub": "tokyo",
+      "straight_line_km": 0.9,
+      "approx_local_minutes": 13,
+      "approx": true,
+      "basis": "nearest hub by straight-line distance between OpenStreetMap coordinates of the hub station and the average position of our own verified records for this city; the minutes follow the rough local-transfer rule of the Part 4 design (section 3.4: 10 min plus 18 km/h road-equivalent)"
+    },
+    {
+      "id": "Tottori/Hokuei",
+      "hub": "okayama",
+      "straight_line_km": 93.2,
+      "approx_local_minutes": 300,
+      "approx": true,
+      "basis": "nearest hub by straight-line distance between OpenStreetMap coordinates of the hub station and the average position of our own verified records for this city; the minutes follow the rough local-transfer rule of the Part 4 design (section 3.4: 10 min plus 18 km/h road-equivalent)"
+    },
+    {
+      "id": "Aichi/Nagoya",
+      "hub": "nagoya",
+      "straight_line_km": 1.2,
+      "approx_local_minutes": 14,
+      "approx": true,
+      "basis": "nearest hub by straight-line distance between OpenStreetMap coordinates of the hub station and the average position of our own verified records for this city; the minutes follow the rough local-transfer rule of the Part 4 design (section 3.4: 10 min plus 18 km/h road-equivalent)"
+    },
+    {
+      "id": "Ehime/Matsuyama",
+      "hub": "hiroshima",
+      "straight_line_km": 67.2,
+      "approx_local_minutes": 234,
+      "approx": true,
+      "basis": "nearest hub by straight-line distance between OpenStreetMap coordinates of the hub station and the average position of our own verified records for this city; the minutes follow the rough local-transfer rule of the Part 4 design (section 3.4: 10 min plus 18 km/h road-equivalent)"
+    },
+    {
+      "id": "Gifu/Hida",
+      "hub": "nagano",
+      "straight_line_km": 84.5,
+      "approx_local_minutes": 292,
+      "approx": true,
+      "basis": "nearest hub by straight-line distance between OpenStreetMap coordinates of the hub station and the average position of our own verified records for this city; the minutes follow the rough local-transfer rule of the Part 4 design (section 3.4: 10 min plus 18 km/h road-equivalent)"
+    },
+    {
+      "id": "Oita/Hita",
+      "hub": "kumamoto",
+      "straight_line_km": 58.4,
+      "approx_local_minutes": 205,
+      "approx": true,
+      "basis": "nearest hub by straight-line distance between OpenStreetMap coordinates of the hub station and the average position of our own verified records for this city; the minutes follow the rough local-transfer rule of the Part 4 design (section 3.4: 10 min plus 18 km/h road-equivalent)"
+    },
+    {
+      "id": "Tokushima/Naruto",
+      "hub": "himeji",
+      "straight_line_km": 67.9,
+      "approx_local_minutes": 236,
+      "approx": true,
+      "basis": "nearest hub by straight-line distance between OpenStreetMap coordinates of the hub station and the average position of our own verified records for this city; the minutes follow the rough local-transfer rule of the Part 4 design (section 3.4: 10 min plus 18 km/h road-equivalent)"
+    },
+    {
+      "id": "Hyogo/Awaji",
+      "hub": "kobe",
+      "straight_line_km": 22.5,
+      "approx_local_minutes": 85,
+      "approx": true,
+      "basis": "nearest hub by straight-line distance between OpenStreetMap coordinates of the hub station and the average position of our own verified records for this city; the minutes follow the rough local-transfer rule of the Part 4 design (section 3.4: 10 min plus 18 km/h road-equivalent)"
+    },
+    {
+      "id": "Kagoshima/Yakushima",
+      "hub": "kumamoto",
+      "straight_line_km": 271.7,
+      "approx_local_minutes": 300,
+      "approx": true,
+      "basis": "nearest hub by straight-line distance between OpenStreetMap coordinates of the hub station and the average position of our own verified records for this city; the minutes follow the rough local-transfer rule of the Part 4 design (section 3.4: 10 min plus 18 km/h road-equivalent)"
+    },
+    {
+      "id": "Kumamoto/Kumamoto",
+      "hub": "kumamoto",
+      "straight_line_km": 0,
+      "approx_local_minutes": 10,
+      "approx": true,
+      "basis": "nearest hub by straight-line distance between OpenStreetMap coordinates of the hub station and the average position of our own verified records for this city; the minutes follow the rough local-transfer rule of the Part 4 design (section 3.4: 10 min plus 18 km/h road-equivalent)"
+    },
+    {
+      "id": "Nagano/Iida",
+      "hub": "nagano",
+      "straight_line_km": 41,
+      "approx_local_minutes": 147,
+      "approx": true,
+      "basis": "nearest hub by straight-line distance between OpenStreetMap coordinates of the hub station and the average position of our own verified records for this city; the minutes follow the rough local-transfer rule of the Part 4 design (section 3.4: 10 min plus 18 km/h road-equivalent)"
+    },
+    {
+      "id": "Nara/Nara",
+      "hub": "osaka",
+      "straight_line_km": 31.8,
+      "approx_local_minutes": 116,
+      "approx": true,
+      "basis": "nearest hub by straight-line distance between OpenStreetMap coordinates of the hub station and the average position of our own verified records for this city; the minutes follow the rough local-transfer rule of the Part 4 design (section 3.4: 10 min plus 18 km/h road-equivalent)"
+    },
+    {
+      "id": "Osaka/Osaka",
+      "hub": "osaka",
+      "straight_line_km": 6.4,
+      "approx_local_minutes": 31,
+      "approx": true,
+      "basis": "nearest hub by straight-line distance between OpenStreetMap coordinates of the hub station and the average position of our own verified records for this city; the minutes follow the rough local-transfer rule of the Part 4 design (section 3.4: 10 min plus 18 km/h road-equivalent)"
+    },
+    {
+      "id": "Saitama/Tokorozawa",
+      "hub": "tokyo",
+      "straight_line_km": 33.2,
+      "approx_local_minutes": 121,
+      "approx": true,
+      "basis": "nearest hub by straight-line distance between OpenStreetMap coordinates of the hub station and the average position of our own verified records for this city; the minutes follow the rough local-transfer rule of the Part 4 design (section 3.4: 10 min plus 18 km/h road-equivalent)"
+    },
+    {
+      "id": "Tokyo/Koganei",
+      "hub": "tokyo",
+      "straight_line_km": 23.4,
+      "approx_local_minutes": 88,
+      "approx": true,
+      "basis": "nearest hub by straight-line distance between OpenStreetMap coordinates of the hub station and the average position of our own verified records for this city; the minutes follow the rough local-transfer rule of the Part 4 design (section 3.4: 10 min plus 18 km/h road-equivalent)"
+    },
+    {
+      "id": "Tottori/Tottori",
+      "hub": "himeji",
+      "straight_line_km": 90.2,
+      "approx_local_minutes": 300,
+      "approx": true,
+      "basis": "nearest hub by straight-line distance between OpenStreetMap coordinates of the hub station and the average position of our own verified records for this city; the minutes follow the rough local-transfer rule of the Part 4 design (section 3.4: 10 min plus 18 km/h road-equivalent)"
+    },
+    {
+      "id": "Yamagata/Obanazawa",
+      "hub": "niigata",
+      "straight_line_km": 147.5,
+      "approx_local_minutes": 300,
+      "approx": true,
+      "basis": "nearest hub by straight-line distance between OpenStreetMap coordinates of the hub station and the average position of our own verified records for this city; the minutes follow the rough local-transfer rule of the Part 4 design (section 3.4: 10 min plus 18 km/h road-equivalent)"
+    },
+    {
+      "id": "Yamanashi/Fujiyoshida",
+      "hub": "odawara",
+      "straight_line_km": 42.5,
+      "approx_local_minutes": 152,
+      "approx": true,
+      "basis": "nearest hub by straight-line distance between OpenStreetMap coordinates of the hub station and the average position of our own verified records for this city; the minutes follow the rough local-transfer rule of the Part 4 design (section 3.4: 10 min plus 18 km/h road-equivalent)"
+    },
+    {
+      "id": "Ehime/Iyo",
+      "hub": "hiroshima",
+      "straight_line_km": 81.9,
+      "approx_local_minutes": 283,
+      "approx": true,
+      "basis": "nearest hub by straight-line distance between OpenStreetMap coordinates of the hub station and the average position of our own verified records for this city; the minutes follow the rough local-transfer rule of the Part 4 design (section 3.4: 10 min plus 18 km/h road-equivalent)"
+    },
+    {
+      "id": "Fukuoka/Dazaifu",
+      "hub": "fukuoka",
+      "straight_line_km": 17.1,
+      "approx_local_minutes": 67,
+      "approx": true,
+      "basis": "nearest hub by straight-line distance between OpenStreetMap coordinates of the hub station and the average position of our own verified records for this city; the minutes follow the rough local-transfer rule of the Part 4 design (section 3.4: 10 min plus 18 km/h road-equivalent)"
+    },
+    {
+      "id": "Fukuoka/Fukuoka",
+      "hub": "fukuoka",
+      "straight_line_km": 0,
+      "approx_local_minutes": 10,
+      "approx": true,
+      "basis": "nearest hub by straight-line distance between OpenStreetMap coordinates of the hub station and the average position of our own verified records for this city; the minutes follow the rough local-transfer rule of the Part 4 design (section 3.4: 10 min plus 18 km/h road-equivalent)"
+    },
+    {
+      "id": "Gifu/Shirakawa",
+      "hub": "nagano",
+      "straight_line_km": 98,
+      "approx_local_minutes": 300,
+      "approx": true,
+      "basis": "nearest hub by straight-line distance between OpenStreetMap coordinates of the hub station and the average position of our own verified records for this city; the minutes follow the rough local-transfer rule of the Part 4 design (section 3.4: 10 min plus 18 km/h road-equivalent)"
+    },
+    {
+      "id": "Gunma/Nakanojo",
+      "hub": "niigata",
+      "straight_line_km": 138.9,
+      "approx_local_minutes": 300,
+      "approx": true,
+      "basis": "nearest hub by straight-line distance between OpenStreetMap coordinates of the hub station and the average position of our own verified records for this city; the minutes follow the rough local-transfer rule of the Part 4 design (section 3.4: 10 min plus 18 km/h road-equivalent)"
+    },
+    {
+      "id": "Hokkaido/Kamishihoro",
+      "hub": "hakodate",
+      "straight_line_km": 264.9,
+      "approx_local_minutes": 300,
+      "approx": true,
+      "basis": "nearest hub by straight-line distance between OpenStreetMap coordinates of the hub station and the average position of our own verified records for this city; the minutes follow the rough local-transfer rule of the Part 4 design (section 3.4: 10 min plus 18 km/h road-equivalent)"
+    },
+    {
+      "id": "Hyogo/Minamiawaji",
+      "hub": "himeji",
+      "straight_line_km": 62.4,
+      "approx_local_minutes": 218,
+      "approx": true,
+      "basis": "nearest hub by straight-line distance between OpenStreetMap coordinates of the hub station and the average position of our own verified records for this city; the minutes follow the rough local-transfer rule of the Part 4 design (section 3.4: 10 min plus 18 km/h road-equivalent)"
+    },
+    {
+      "id": "Iwate/Yamada",
+      "hub": "hakodate",
+      "straight_line_km": 278,
+      "approx_local_minutes": 300,
+      "approx": true,
+      "basis": "nearest hub by straight-line distance between OpenStreetMap coordinates of the hub station and the average position of our own verified records for this city; the minutes follow the rough local-transfer rule of the Part 4 design (section 3.4: 10 min plus 18 km/h road-equivalent)"
+    },
+    {
+      "id": "Kanagawa/Fujisawa",
+      "hub": "yokohama",
+      "straight_line_km": 25.8,
+      "approx_local_minutes": 96,
+      "approx": true,
+      "basis": "nearest hub by straight-line distance between OpenStreetMap coordinates of the hub station and the average position of our own verified records for this city; the minutes follow the rough local-transfer rule of the Part 4 design (section 3.4: 10 min plus 18 km/h road-equivalent)"
+    },
+    {
+      "id": "Nagano/Yamanouchi",
+      "hub": "niigata",
+      "straight_line_km": 142.5,
+      "approx_local_minutes": 300,
+      "approx": true,
+      "basis": "nearest hub by straight-line distance between OpenStreetMap coordinates of the hub station and the average position of our own verified records for this city; the minutes follow the rough local-transfer rule of the Part 4 design (section 3.4: 10 min plus 18 km/h road-equivalent)"
+    },
+    {
+      "id": "Oita/Beppu",
+      "hub": "shinyamaguchi",
+      "straight_line_km": 88.1,
+      "approx_local_minutes": 300,
+      "approx": true,
+      "basis": "nearest hub by straight-line distance between OpenStreetMap coordinates of the hub station and the average position of our own verified records for this city; the minutes follow the rough local-transfer rule of the Part 4 design (section 3.4: 10 min plus 18 km/h road-equivalent)"
+    },
+    {
+      "id": "Oita/Yufu",
+      "hub": "kumamoto",
+      "straight_line_km": 74.9,
+      "approx_local_minutes": 260,
+      "approx": true,
+      "basis": "nearest hub by straight-line distance between OpenStreetMap coordinates of the hub station and the average position of our own verified records for this city; the minutes follow the rough local-transfer rule of the Part 4 design (section 3.4: 10 min plus 18 km/h road-equivalent)"
+    },
+    {
+      "id": "Okayama/Kurashiki",
+      "hub": "okayama",
+      "straight_line_km": 20,
+      "approx_local_minutes": 77,
+      "approx": true,
+      "basis": "nearest hub by straight-line distance between OpenStreetMap coordinates of the hub station and the average position of our own verified records for this city; the minutes follow the rough local-transfer rule of the Part 4 design (section 3.4: 10 min plus 18 km/h road-equivalent)"
+    },
+    {
+      "id": "Tokyo/Chuo",
+      "hub": "tokyo",
+      "straight_line_km": 1.4,
+      "approx_local_minutes": 15,
+      "approx": true,
+      "basis": "nearest hub by straight-line distance between OpenStreetMap coordinates of the hub station and the average position of our own verified records for this city; the minutes follow the rough local-transfer rule of the Part 4 design (section 3.4: 10 min plus 18 km/h road-equivalent)"
+    },
+    {
+      "id": "Tokyo/Meguro",
+      "hub": "tokyo",
+      "straight_line_km": 7.1,
+      "approx_local_minutes": 34,
+      "approx": true,
+      "basis": "nearest hub by straight-line distance between OpenStreetMap coordinates of the hub station and the average position of our own verified records for this city; the minutes follow the rough local-transfer rule of the Part 4 design (section 3.4: 10 min plus 18 km/h road-equivalent)"
+    },
+    {
+      "id": "Tokyo/Toshima",
+      "hub": "tokyo",
+      "straight_line_km": 6.2,
+      "approx_local_minutes": 31,
+      "approx": true,
+      "basis": "nearest hub by straight-line distance between OpenStreetMap coordinates of the hub station and the average position of our own verified records for this city; the minutes follow the rough local-transfer rule of the Part 4 design (section 3.4: 10 min plus 18 km/h road-equivalent)"
+    },
+    {
+      "id": "Yamaguchi/Ube",
+      "hub": "shinyamaguchi",
+      "straight_line_km": 19.3,
+      "approx_local_minutes": 74,
+      "approx": true,
+      "basis": "nearest hub by straight-line distance between OpenStreetMap coordinates of the hub station and the average position of our own verified records for this city; the minutes follow the rough local-transfer rule of the Part 4 design (section 3.4: 10 min plus 18 km/h road-equivalent)"
+    },
+    {
+      "id": "Yamanashi/Minobu",
+      "hub": "shizuoka",
+      "straight_line_km": 48.6,
+      "approx_local_minutes": 172,
+      "approx": true,
+      "basis": "nearest hub by straight-line distance between OpenStreetMap coordinates of the hub station and the average position of our own verified records for this city; the minutes follow the rough local-transfer rule of the Part 4 design (section 3.4: 10 min plus 18 km/h road-equivalent)"
+    },
+    {
+      "id": "Aichi/Nagakute",
+      "hub": "nagoya",
+      "straight_line_km": 19.2,
+      "approx_local_minutes": 74,
+      "approx": true,
+      "basis": "nearest hub by straight-line distance between OpenStreetMap coordinates of the hub station and the average position of our own verified records for this city; the minutes follow the rough local-transfer rule of the Part 4 design (section 3.4: 10 min plus 18 km/h road-equivalent)"
+    },
+    {
+      "id": "Aomori/Hirosaki",
+      "hub": "hakodate",
+      "straight_line_km": 130.3,
+      "approx_local_minutes": 300,
+      "approx": true,
+      "basis": "nearest hub by straight-line distance between OpenStreetMap coordinates of the hub station and the average position of our own verified records for this city; the minutes follow the rough local-transfer rule of the Part 4 design (section 3.4: 10 min plus 18 km/h road-equivalent)"
+    },
+    {
+      "id": "Ehime/Ozu",
+      "hub": "hiroshima",
+      "straight_line_km": 99.2,
+      "approx_local_minutes": 300,
+      "approx": true,
+      "basis": "nearest hub by straight-line distance between OpenStreetMap coordinates of the hub station and the average position of our own verified records for this city; the minutes follow the rough local-transfer rule of the Part 4 design (section 3.4: 10 min plus 18 km/h road-equivalent)"
+    },
+    {
+      "id": "Ehime/Yawatahama",
+      "hub": "hiroshima",
+      "straight_line_km": 104.6,
+      "approx_local_minutes": 300,
+      "approx": true,
+      "basis": "nearest hub by straight-line distance between OpenStreetMap coordinates of the hub station and the average position of our own verified records for this city; the minutes follow the rough local-transfer rule of the Part 4 design (section 3.4: 10 min plus 18 km/h road-equivalent)"
+    },
+    {
+      "id": "Fukuoka/Chikugo",
+      "hub": "kumamoto",
+      "straight_line_km": 47.7,
+      "approx_local_minutes": 169,
+      "approx": true,
+      "basis": "nearest hub by straight-line distance between OpenStreetMap coordinates of the hub station and the average position of our own verified records for this city; the minutes follow the rough local-transfer rule of the Part 4 design (section 3.4: 10 min plus 18 km/h road-equivalent)"
+    },
+    {
+      "id": "Fukuoka/Chikushino",
+      "hub": "fukuoka",
+      "straight_line_km": 18.3,
+      "approx_local_minutes": 71,
+      "approx": true,
+      "basis": "nearest hub by straight-line distance between OpenStreetMap coordinates of the hub station and the average position of our own verified records for this city; the minutes follow the rough local-transfer rule of the Part 4 design (section 3.4: 10 min plus 18 km/h road-equivalent)"
+    },
+    {
+      "id": "Fukuoka/Yanagawa",
+      "hub": "kumamoto",
+      "straight_line_km": 51.2,
+      "approx_local_minutes": 181,
+      "approx": true,
+      "basis": "nearest hub by straight-line distance between OpenStreetMap coordinates of the hub station and the average position of our own verified records for this city; the minutes follow the rough local-transfer rule of the Part 4 design (section 3.4: 10 min plus 18 km/h road-equivalent)"
+    },
+    {
+      "id": "Fukushima/Aizuwakamatsu",
+      "hub": "niigata",
+      "straight_line_km": 96.5,
+      "approx_local_minutes": 300,
+      "approx": true,
+      "basis": "nearest hub by straight-line distance between OpenStreetMap coordinates of the hub station and the average position of our own verified records for this city; the minutes follow the rough local-transfer rule of the Part 4 design (section 3.4: 10 min plus 18 km/h road-equivalent)"
+    },
+    {
+      "id": "Gifu/Gero",
+      "hub": "nagano",
+      "straight_line_km": 41,
+      "approx_local_minutes": 147,
+      "approx": true,
+      "basis": "nearest hub by straight-line distance between OpenStreetMap coordinates of the hub station and the average position of our own verified records for this city; the minutes follow the rough local-transfer rule of the Part 4 design (section 3.4: 10 min plus 18 km/h road-equivalent)"
+    },
+    {
+      "id": "Gifu/Gujo",
+      "hub": "gifu",
+      "straight_line_km": 54.2,
+      "approx_local_minutes": 191,
+      "approx": true,
+      "basis": "nearest hub by straight-line distance between OpenStreetMap coordinates of the hub station and the average position of our own verified records for this city; the minutes follow the rough local-transfer rule of the Part 4 design (section 3.4: 10 min plus 18 km/h road-equivalent)"
+    },
+    {
+      "id": "Gunma/Kusatsu",
+      "hub": "nagano",
+      "straight_line_km": 147,
+      "approx_local_minutes": 300,
+      "approx": true,
+      "basis": "nearest hub by straight-line distance between OpenStreetMap coordinates of the hub station and the average position of our own verified records for this city; the minutes follow the rough local-transfer rule of the Part 4 design (section 3.4: 10 min plus 18 km/h road-equivalent)"
+    },
+    {
+      "id": "Gunma/Shibukawa",
+      "hub": "tokyo",
+      "straight_line_km": 118.4,
+      "approx_local_minutes": 300,
+      "approx": true,
+      "basis": "nearest hub by straight-line distance between OpenStreetMap coordinates of the hub station and the average position of our own verified records for this city; the minutes follow the rough local-transfer rule of the Part 4 design (section 3.4: 10 min plus 18 km/h road-equivalent)"
+    },
+    {
+      "id": "Hiroshima/Hatsukaichi",
+      "hub": "hiroshima",
+      "straight_line_km": 18.3,
+      "approx_local_minutes": 71,
+      "approx": true,
+      "basis": "nearest hub by straight-line distance between OpenStreetMap coordinates of the hub station and the average position of our own verified records for this city; the minutes follow the rough local-transfer rule of the Part 4 design (section 3.4: 10 min plus 18 km/h road-equivalent)"
+    },
+    {
+      "id": "Hiroshima/Hiroshima",
+      "hub": "hiroshima",
+      "straight_line_km": 6,
+      "approx_local_minutes": 30,
+      "approx": true,
+      "basis": "nearest hub by straight-line distance between OpenStreetMap coordinates of the hub station and the average position of our own verified records for this city; the minutes follow the rough local-transfer rule of the Part 4 design (section 3.4: 10 min plus 18 km/h road-equivalent)"
+    },
+    {
+      "id": "Hiroshima/Onomichi",
+      "hub": "fukuyama",
+      "straight_line_km": 17.4,
+      "approx_local_minutes": 68,
+      "approx": true,
+      "basis": "nearest hub by straight-line distance between OpenStreetMap coordinates of the hub station and the average position of our own verified records for this city; the minutes follow the rough local-transfer rule of the Part 4 design (section 3.4: 10 min plus 18 km/h road-equivalent)"
+    },
+    {
+      "id": "Hiroshima/Otake",
+      "hub": "hiroshima",
+      "straight_line_km": 30.6,
+      "approx_local_minutes": 112,
+      "approx": true,
+      "basis": "nearest hub by straight-line distance between OpenStreetMap coordinates of the hub station and the average position of our own verified records for this city; the minutes follow the rough local-transfer rule of the Part 4 design (section 3.4: 10 min plus 18 km/h road-equivalent)"
+    },
+    {
+      "id": "Hokkaido/Hakodate",
+      "hub": "hakodate",
+      "straight_line_km": 0,
+      "approx_local_minutes": 10,
+      "approx": true,
+      "basis": "nearest hub by straight-line distance between OpenStreetMap coordinates of the hub station and the average position of our own verified records for this city; the minutes follow the rough local-transfer rule of the Part 4 design (section 3.4: 10 min plus 18 km/h road-equivalent)"
+    },
+    {
+      "id": "Hokkaido/Otaru",
+      "hub": "hakodate",
+      "straight_line_km": 161.6,
+      "approx_local_minutes": 300,
+      "approx": true,
+      "basis": "nearest hub by straight-line distance between OpenStreetMap coordinates of the hub station and the average position of our own verified records for this city; the minutes follow the rough local-transfer rule of the Part 4 design (section 3.4: 10 min plus 18 km/h road-equivalent)"
+    },
+    {
+      "id": "Hokkaido/Shikaoi",
+      "hub": "hakodate",
+      "straight_line_km": 258.3,
+      "approx_local_minutes": 300,
+      "approx": true,
+      "basis": "nearest hub by straight-line distance between OpenStreetMap coordinates of the hub station and the average position of our own verified records for this city; the minutes follow the rough local-transfer rule of the Part 4 design (section 3.4: 10 min plus 18 km/h road-equivalent)"
+    },
+    {
+      "id": "Ibaraki/Daigo",
+      "hub": "tokyo",
+      "straight_line_km": 132,
+      "approx_local_minutes": 300,
+      "approx": true,
+      "basis": "nearest hub by straight-line distance between OpenStreetMap coordinates of the hub station and the average position of our own verified records for this city; the minutes follow the rough local-transfer rule of the Part 4 design (section 3.4: 10 min plus 18 km/h road-equivalent)"
+    },
+    {
+      "id": "Kagawa/Takamatsu",
+      "hub": "okayama",
+      "straight_line_km": 38,
+      "approx_local_minutes": 137,
+      "approx": true,
+      "basis": "nearest hub by straight-line distance between OpenStreetMap coordinates of the hub station and the average position of our own verified records for this city; the minutes follow the rough local-transfer rule of the Part 4 design (section 3.4: 10 min plus 18 km/h road-equivalent)"
+    },
+    {
+      "id": "Kanagawa/Hiratsuka",
+      "hub": "odawara",
+      "straight_line_km": 19.2,
+      "approx_local_minutes": 74,
+      "approx": true,
+      "basis": "nearest hub by straight-line distance between OpenStreetMap coordinates of the hub station and the average position of our own verified records for this city; the minutes follow the rough local-transfer rule of the Part 4 design (section 3.4: 10 min plus 18 km/h road-equivalent)"
+    },
+    {
+      "id": "Kanagawa/Kawasaki",
+      "hub": "yokohama",
+      "straight_line_km": 10.3,
+      "approx_local_minutes": 44,
+      "approx": true,
+      "basis": "nearest hub by straight-line distance between OpenStreetMap coordinates of the hub station and the average position of our own verified records for this city; the minutes follow the rough local-transfer rule of the Part 4 design (section 3.4: 10 min plus 18 km/h road-equivalent)"
+    },
+    {
+      "id": "Kanagawa/Yokohama",
+      "hub": "yokohama",
+      "straight_line_km": 6.2,
+      "approx_local_minutes": 31,
+      "approx": true,
+      "basis": "nearest hub by straight-line distance between OpenStreetMap coordinates of the hub station and the average position of our own verified records for this city; the minutes follow the rough local-transfer rule of the Part 4 design (section 3.4: 10 min plus 18 km/h road-equivalent)"
+    },
+    {
+      "id": "Kumamoto/Aso",
+      "hub": "kumamoto",
+      "straight_line_km": 36.5,
+      "approx_local_minutes": 132,
+      "approx": true,
+      "basis": "nearest hub by straight-line distance between OpenStreetMap coordinates of the hub station and the average position of our own verified records for this city; the minutes follow the rough local-transfer rule of the Part 4 design (section 3.4: 10 min plus 18 km/h road-equivalent)"
+    },
+    {
+      "id": "Kumamoto/Mashiki",
+      "hub": "kumamoto",
+      "straight_line_km": 8.5,
+      "approx_local_minutes": 38,
+      "approx": true,
+      "basis": "nearest hub by straight-line distance between OpenStreetMap coordinates of the hub station and the average position of our own verified records for this city; the minutes follow the rough local-transfer rule of the Part 4 design (section 3.4: 10 min plus 18 km/h road-equivalent)"
+    },
+    {
+      "id": "Kumamoto/Mifune",
+      "hub": "kumamoto",
+      "straight_line_km": 10.9,
+      "approx_local_minutes": 46,
+      "approx": true,
+      "basis": "nearest hub by straight-line distance between OpenStreetMap coordinates of the hub station and the average position of our own verified records for this city; the minutes follow the rough local-transfer rule of the Part 4 design (section 3.4: 10 min plus 18 km/h road-equivalent)"
+    },
+    {
+      "id": "Kumamoto/Minamiaso",
+      "hub": "kumamoto",
+      "straight_line_km": 23.9,
+      "approx_local_minutes": 90,
+      "approx": true,
+      "basis": "nearest hub by straight-line distance between OpenStreetMap coordinates of the hub station and the average position of our own verified records for this city; the minutes follow the rough local-transfer rule of the Part 4 design (section 3.4: 10 min plus 18 km/h road-equivalent)"
+    },
+    {
+      "id": "Kumamoto/Minamioguni",
+      "hub": "kumamoto",
+      "straight_line_km": 49.9,
+      "approx_local_minutes": 176,
+      "approx": true,
+      "basis": "nearest hub by straight-line distance between OpenStreetMap coordinates of the hub station and the average position of our own verified records for this city; the minutes follow the rough local-transfer rule of the Part 4 design (section 3.4: 10 min plus 18 km/h road-equivalent)"
+    },
+    {
+      "id": "Kumamoto/Takamori",
+      "hub": "kumamoto",
+      "straight_line_km": 36.7,
+      "approx_local_minutes": 132,
+      "approx": true,
+      "basis": "nearest hub by straight-line distance between OpenStreetMap coordinates of the hub station and the average position of our own verified records for this city; the minutes follow the rough local-transfer rule of the Part 4 design (section 3.4: 10 min plus 18 km/h road-equivalent)"
+    },
+    {
+      "id": "Kumamoto/Uto",
+      "hub": "kumamoto",
+      "straight_line_km": 17,
+      "approx_local_minutes": 67,
+      "approx": true,
+      "basis": "nearest hub by straight-line distance between OpenStreetMap coordinates of the hub station and the average position of our own verified records for this city; the minutes follow the rough local-transfer rule of the Part 4 design (section 3.4: 10 min plus 18 km/h road-equivalent)"
+    },
+    {
+      "id": "Miyagi/Kesennuma",
+      "hub": "niigata",
+      "straight_line_km": 239.9,
+      "approx_local_minutes": 300,
+      "approx": true,
+      "basis": "nearest hub by straight-line distance between OpenStreetMap coordinates of the hub station and the average position of our own verified records for this city; the minutes follow the rough local-transfer rule of the Part 4 design (section 3.4: 10 min plus 18 km/h road-equivalent)"
+    },
+    {
+      "id": "Nagano/Nagano",
+      "hub": "nagano",
+      "straight_line_km": 0,
+      "approx_local_minutes": 10,
+      "approx": true,
+      "basis": "nearest hub by straight-line distance between OpenStreetMap coordinates of the hub station and the average position of our own verified records for this city; the minutes follow the rough local-transfer rule of the Part 4 design (section 3.4: 10 min plus 18 km/h road-equivalent)"
+    },
+    {
+      "id": "Niigata/Niigata",
+      "hub": "niigata",
+      "straight_line_km": 0,
+      "approx_local_minutes": 10,
+      "approx": true,
+      "basis": "nearest hub by straight-line distance between OpenStreetMap coordinates of the hub station and the average position of our own verified records for this city; the minutes follow the rough local-transfer rule of the Part 4 design (section 3.4: 10 min plus 18 km/h road-equivalent)"
+    },
+    {
+      "id": "Oita/Kusu",
+      "hub": "kumamoto",
+      "straight_line_km": 67.6,
+      "approx_local_minutes": 235,
+      "approx": true,
+      "basis": "nearest hub by straight-line distance between OpenStreetMap coordinates of the hub station and the average position of our own verified records for this city; the minutes follow the rough local-transfer rule of the Part 4 design (section 3.4: 10 min plus 18 km/h road-equivalent)"
+    },
+    {
+      "id": "Okayama/Maniwa",
+      "hub": "okayama",
+      "straight_line_km": 62.2,
+      "approx_local_minutes": 217,
+      "approx": true,
+      "basis": "nearest hub by straight-line distance between OpenStreetMap coordinates of the hub station and the average position of our own verified records for this city; the minutes follow the rough local-transfer rule of the Part 4 design (section 3.4: 10 min plus 18 km/h road-equivalent)"
+    },
+    {
+      "id": "Okayama/Nagi",
+      "hub": "okayama",
+      "straight_line_km": 56.2,
+      "approx_local_minutes": 197,
+      "approx": true,
+      "basis": "nearest hub by straight-line distance between OpenStreetMap coordinates of the hub station and the average position of our own verified records for this city; the minutes follow the rough local-transfer rule of the Part 4 design (section 3.4: 10 min plus 18 km/h road-equivalent)"
+    },
+    {
+      "id": "Shiga/Toyosato",
+      "hub": "maibara",
+      "straight_line_km": 13.4,
+      "approx_local_minutes": 55,
+      "approx": true,
+      "basis": "nearest hub by straight-line distance between OpenStreetMap coordinates of the hub station and the average position of our own verified records for this city; the minutes follow the rough local-transfer rule of the Part 4 design (section 3.4: 10 min plus 18 km/h road-equivalent)"
+    },
+    {
+      "id": "Shimane/Okuizumo",
+      "hub": "fukuyama",
+      "straight_line_km": 80.6,
+      "approx_local_minutes": 279,
+      "approx": true,
+      "basis": "nearest hub by straight-line distance between OpenStreetMap coordinates of the hub station and the average position of our own verified records for this city; the minutes follow the rough local-transfer rule of the Part 4 design (section 3.4: 10 min plus 18 km/h road-equivalent)"
+    },
+    {
+      "id": "Shizuoka/Kakegawa",
+      "hub": "hamamatsu",
+      "straight_line_km": 25.1,
+      "approx_local_minutes": 94,
+      "approx": true,
+      "basis": "nearest hub by straight-line distance between OpenStreetMap coordinates of the hub station and the average position of our own verified records for this city; the minutes follow the rough local-transfer rule of the Part 4 design (section 3.4: 10 min plus 18 km/h road-equivalent)"
+    },
+    {
+      "id": "Shizuoka/Shimizu",
+      "hub": "shizuoka",
+      "straight_line_km": 12.6,
+      "approx_local_minutes": 52,
+      "approx": true,
+      "basis": "nearest hub by straight-line distance between OpenStreetMap coordinates of the hub station and the average position of our own verified records for this city; the minutes follow the rough local-transfer rule of the Part 4 design (section 3.4: 10 min plus 18 km/h road-equivalent)"
+    },
+    {
+      "id": "Tochigi/Ashikaga",
+      "hub": "tokyo",
+      "straight_line_km": 73.9,
+      "approx_local_minutes": 256,
+      "approx": true,
+      "basis": "nearest hub by straight-line distance between OpenStreetMap coordinates of the hub station and the average position of our own verified records for this city; the minutes follow the rough local-transfer rule of the Part 4 design (section 3.4: 10 min plus 18 km/h road-equivalent)"
+    },
+    {
+      "id": "Tochigi/Nikko",
+      "hub": "tokyo",
+      "straight_line_km": 127,
+      "approx_local_minutes": 300,
+      "approx": true,
+      "basis": "nearest hub by straight-line distance between OpenStreetMap coordinates of the hub station and the average position of our own verified records for this city; the minutes follow the rough local-transfer rule of the Part 4 design (section 3.4: 10 min plus 18 km/h road-equivalent)"
+    },
+    {
+      "id": "Tokushima/Matsushige",
+      "hub": "himeji",
+      "straight_line_km": 77,
+      "approx_local_minutes": 267,
+      "approx": true,
+      "basis": "nearest hub by straight-line distance between OpenStreetMap coordinates of the hub station and the average position of our own verified records for this city; the minutes follow the rough local-transfer rule of the Part 4 design (section 3.4: 10 min plus 18 km/h road-equivalent)"
+    },
+    {
+      "id": "Tokushima/Miyoshi",
+      "hub": "fukuyama",
+      "straight_line_km": 80.9,
+      "approx_local_minutes": 280,
+      "approx": true,
+      "basis": "nearest hub by straight-line distance between OpenStreetMap coordinates of the hub station and the average position of our own verified records for this city; the minutes follow the rough local-transfer rule of the Part 4 design (section 3.4: 10 min plus 18 km/h road-equivalent)"
+    },
+    {
+      "id": "Tokyo/Hachioji",
+      "hub": "yokohama",
+      "straight_line_km": 35.4,
+      "approx_local_minutes": 128,
+      "approx": true,
+      "basis": "nearest hub by straight-line distance between OpenStreetMap coordinates of the hub station and the average position of our own verified records for this city; the minutes follow the rough local-transfer rule of the Part 4 design (section 3.4: 10 min plus 18 km/h road-equivalent)"
+    },
+    {
+      "id": "Tokyo/Kita",
+      "hub": "tokyo",
+      "straight_line_km": 6.4,
+      "approx_local_minutes": 31,
+      "approx": true,
+      "basis": "nearest hub by straight-line distance between OpenStreetMap coordinates of the hub station and the average position of our own verified records for this city; the minutes follow the rough local-transfer rule of the Part 4 design (section 3.4: 10 min plus 18 km/h road-equivalent)"
+    },
+    {
+      "id": "Tokyo/Mitaka",
+      "hub": "tokyo",
+      "straight_line_km": 17.6,
+      "approx_local_minutes": 69,
+      "approx": true,
+      "basis": "nearest hub by straight-line distance between OpenStreetMap coordinates of the hub station and the average position of our own verified records for this city; the minutes follow the rough local-transfer rule of the Part 4 design (section 3.4: 10 min plus 18 km/h road-equivalent)"
+    },
+    {
+      "id": "Tokyo/Nakano",
+      "hub": "tokyo",
+      "straight_line_km": 9.5,
+      "approx_local_minutes": 42,
+      "approx": true,
+      "basis": "nearest hub by straight-line distance between OpenStreetMap coordinates of the hub station and the average position of our own verified records for this city; the minutes follow the rough local-transfer rule of the Part 4 design (section 3.4: 10 min plus 18 km/h road-equivalent)"
+    },
+    {
+      "id": "Tokyo/Okutama",
+      "hub": "odawara",
+      "straight_line_km": 69.3,
+      "approx_local_minutes": 241,
+      "approx": true,
+      "basis": "nearest hub by straight-line distance between OpenStreetMap coordinates of the hub station and the average position of our own verified records for this city; the minutes follow the rough local-transfer rule of the Part 4 design (section 3.4: 10 min plus 18 km/h road-equivalent)"
+    },
+    {
+      "id": "Tokyo/Oshima",
+      "hub": "atami",
+      "straight_line_km": 100.3,
+      "approx_local_minutes": 300,
+      "approx": true,
+      "basis": "nearest hub by straight-line distance between OpenStreetMap coordinates of the hub station and the average position of our own verified records for this city; the minutes follow the rough local-transfer rule of the Part 4 design (section 3.4: 10 min plus 18 km/h road-equivalent)"
+    },
+    {
+      "id": "Tokyo/Suginami",
+      "hub": "tokyo",
+      "straight_line_km": 10.6,
+      "approx_local_minutes": 45,
+      "approx": true,
+      "basis": "nearest hub by straight-line distance between OpenStreetMap coordinates of the hub station and the average position of our own verified records for this city; the minutes follow the rough local-transfer rule of the Part 4 design (section 3.4: 10 min plus 18 km/h road-equivalent)"
+    },
+    {
+      "id": "Tokyo/Sumida",
+      "hub": "tokyo",
+      "straight_line_km": 3.3,
+      "approx_local_minutes": 21,
+      "approx": true,
+      "basis": "nearest hub by straight-line distance between OpenStreetMap coordinates of the hub station and the average position of our own verified records for this city; the minutes follow the rough local-transfer rule of the Part 4 design (section 3.4: 10 min plus 18 km/h road-equivalent)"
+    },
+    {
+      "id": "Wakayama/Koya",
+      "hub": "osaka",
+      "straight_line_km": 58.3,
+      "approx_local_minutes": 204,
+      "approx": true,
+      "basis": "nearest hub by straight-line distance between OpenStreetMap coordinates of the hub station and the average position of our own verified records for this city; the minutes follow the rough local-transfer rule of the Part 4 design (section 3.4: 10 min plus 18 km/h road-equivalent)"
+    },
+    {
+      "id": "Wakayama/Shirahama",
+      "hub": "kobe",
+      "straight_line_km": 115.9,
+      "approx_local_minutes": 300,
+      "approx": true,
+      "basis": "nearest hub by straight-line distance between OpenStreetMap coordinates of the hub station and the average position of our own verified records for this city; the minutes follow the rough local-transfer rule of the Part 4 design (section 3.4: 10 min plus 18 km/h road-equivalent)"
+    },
+    {
+      "id": "Yamagata/Yamagata",
+      "hub": "niigata",
+      "straight_line_km": 127.8,
+      "approx_local_minutes": 300,
+      "approx": true,
+      "basis": "nearest hub by straight-line distance between OpenStreetMap coordinates of the hub station and the average position of our own verified records for this city; the minutes follow the rough local-transfer rule of the Part 4 design (section 3.4: 10 min plus 18 km/h road-equivalent)"
+    },
+    {
+      "id": "Yamanashi/Fuefuki",
+      "hub": "odawara",
+      "straight_line_km": 64.1,
+      "approx_local_minutes": 224,
+      "approx": true,
+      "basis": "nearest hub by straight-line distance between OpenStreetMap coordinates of the hub station and the average position of our own verified records for this city; the minutes follow the rough local-transfer rule of the Part 4 design (section 3.4: 10 min plus 18 km/h road-equivalent)"
+    },
+    {
+      "id": "Yamanashi/Fujikawaguchiko",
+      "hub": "odawara",
+      "straight_line_km": 56,
+      "approx_local_minutes": 197,
+      "approx": true,
+      "basis": "nearest hub by straight-line distance between OpenStreetMap coordinates of the hub station and the average position of our own verified records for this city; the minutes follow the rough local-transfer rule of the Part 4 design (section 3.4: 10 min plus 18 km/h road-equivalent)"
+    },
+    {
+      "id": "Yamanashi/Hokuto",
+      "hub": "nagano",
+      "straight_line_km": 87.3,
+      "approx_local_minutes": 300,
+      "approx": true,
+      "basis": "nearest hub by straight-line distance between OpenStreetMap coordinates of the hub station and the average position of our own verified records for this city; the minutes follow the rough local-transfer rule of the Part 4 design (section 3.4: 10 min plus 18 km/h road-equivalent)"
+    },
+    {
+      "id": "Chiba/Chiba",
+      "hub": "tokyo",
+      "straight_line_km": null,
+      "approx_local_minutes": null,
+      "approx": true,
+      "basis": "the data bank carries no coordinates for this city yet; assigned to the hub of its own prefecture, local time unknown"
+    },
+    {
+      "id": "Hokkaido/Minamiaso",
+      "hub": "hakodate",
+      "straight_line_km": null,
+      "approx_local_minutes": null,
+      "approx": true,
+      "basis": "the data bank carries no coordinates for this city yet; assigned to the hub of its own prefecture, local time unknown"
+    },
+    {
+      "id": "Kanagawa/Yokosuka",
+      "hub": "yokohama",
+      "straight_line_km": null,
+      "approx_local_minutes": null,
+      "approx": true,
+      "basis": "the data bank carries no coordinates for this city yet; assigned to the hub of its own prefecture, local time unknown"
+    },
+    {
+      "id": "Osaka/Hirakata",
+      "hub": "osaka",
+      "straight_line_km": null,
+      "approx_local_minutes": null,
+      "approx": true,
+      "basis": "the data bank carries no coordinates for this city yet; assigned to the hub of its own prefecture, local time unknown"
+    },
+    {
+      "id": "Saitama/Saitama",
+      "hub": "tokyo",
+      "straight_line_km": null,
+      "approx_local_minutes": null,
+      "approx": true,
+      "basis": "the data bank carries no coordinates for this city yet; assigned to the hub of its own prefecture, local time unknown"
+    },
+    {
+      "id": "Tokushima/Tokushima",
+      "hub": "okayama",
+      "straight_line_km": null,
+      "approx_local_minutes": null,
+      "approx": true,
+      "basis": "the data bank carries no coordinates for this city yet; assigned to the hub of its own prefecture, local time unknown"
+    },
+    {
+      "id": "Tokyo/Koto",
+      "hub": "tokyo",
+      "straight_line_km": null,
+      "approx_local_minutes": null,
+      "approx": true,
+      "basis": "the data bank carries no coordinates for this city yet; assigned to the hub of its own prefecture, local time unknown"
+    }
+  ]
+}
