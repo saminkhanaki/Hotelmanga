@@ -4,11 +4,14 @@ Plain JSON records, one file per record, checked automatically on every push.
 
 ```
 data/
-  schema/       JSON Schemas: anime, location, hotel, event
+  schema/       JSON Schemas: anime, location, hotel, event, venue, ticket_link, transport_route
   anime/        <slug>.json
   locations/    <slug>.json
   hotels/       <slug>.json   (slug = the stay/ page slug)
   events/       <yyyy>-<slug>.json
+  venues/       <slug>.json   restaurants, cafes, bars, arcades, shops near a hotel or in a cluster (added 2026-12-09)
+  tickets/      <slug>.json   where and when to buy a ticket or early booking (added 2026-12-09)
+  transport_routes/ <slug>.json  airport to city area (added 2026-12-09)
   index.json    the flattened file the trip planner reads (built, never edited by hand)
   walk-times.json  the walking time of every hotel <-> place pair (built)
 ```
@@ -48,3 +51,17 @@ The database keeps growing after launch, one small batch at a time. The order is
 7. **Check** - `node scripts/validate-data.mjs` must pass before the batch is committed.
 
 Only `verified` records are committed. Drafts, notes and the walking-time cache stay in the project folder, because this repo is public.
+
+
+## The data bank tables added on 2026-12-09 (venue, ticket_link, transport_route, new hotel fields)
+The sheets of `hotelmanga-data-bank-templates.xlsx` are filled by hand (Gemini did not deliver), reviewed by Claude and verified by Samin. Full guide: `docs/data-bank-import.md`.
+
+```
+python scripts/xlsx-to-csv.py hotelmanga-data-bank-templates.xlsx venue venue.csv          # export one sheet
+node scripts/import-bank.mjs venue venue.csv                                               # check + write drafts outside the repo
+node scripts/import-bank.mjs venue venue.csv --into-repo --verified-by Samin --verified-on 2026-12-09   # only rows with status "verified"
+node scripts/build-index.mjs --write && node scripts/validate-data.mjs
+```
+- New hotel fields (all optional): `styles_confirmed`, `nightly_usd_min/max`, `agoda_hotel_id`, `google_place_id`, `pet_friendly`, `allows_children`, `children_note`, `is_capsule`, `gender_policy`, `nearest_station`, `station_walk_min`, `checkin_note`, `luggage_note`, `coord_source`, and `cluster_scores[{cluster_id, mood_user, mood_claude, extra_points, extra_direct}]` (the per-cluster mood of `Part-4-hotel-bank-scoring.md`). `build-index.mjs` copies them into `index.json` (cluster scores go into each `hotels[].clusters[]` entry).
+- `index.json` now also holds `venues`, `tickets` and `transport_routes` (verified records only; empty until the first batch is verified).
+- Unknown stays empty (`null`), never guessed. `google_place_id` is copied from Google or left empty.

@@ -1,0 +1,34 @@
+{
+  "stay_id": "s1",
+  "hotel_id": "9h-nine-hours-suidobashi",
+  "mode": "planner",
+  "total_price": {
+    "amount": 46000,
+    "currency": "JPY",
+    "approx": true
+  },
+  "nightly_price": {
+    "amount": 9200,
+    "currency": "JPY",
+    "approx": true
+  },
+  "price_kind": "estimate",
+  "fit": "ok",
+  "reason": "A design capsule hotel in Suidobashi, about 1 km from Akihabara and Jimbocho, so the first days need no train rides.",
+  "book_ref": {
+    "ref_id": "b-hotel-s1",
+    "kind": "hotel",
+    "target_id": "9h-nine-hours-suidobashi",
+    "params": {
+      "checkin": "2027-04-02",
+      "checkout": "2027-04-07",
+      "adults": 2,
+      "children": 0
+    }
+  },
+  "seen_hotel_ids": [
+    "9h-nine-hours-suidobashi"
+  ],
+  "exhausted": false,
+  "warnings": []
+}

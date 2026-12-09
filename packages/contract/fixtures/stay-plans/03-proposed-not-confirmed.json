@@ -1,0 +1,22 @@
+{
+  "stays": [
+    {
+      "stay_id": "s1",
+      "base_id": "b1",
+      "category": "general",
+      "nights": 6,
+      "check_in": "2027-06-14",
+      "check_out": "2027-06-20",
+      "status": "proposed",
+      "hotel_id": null
+    }
+  ],
+  "hotel_changes": 0,
+  "warnings": [
+    {
+      "code": "SLIGHTLY_OVER_BUDGET",
+      "severity": "info",
+      "stay_id": "s1"
+    }
+  ]
+}

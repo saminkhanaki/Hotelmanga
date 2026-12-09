@@ -1,0 +1,40 @@
+{
+  "stay_id": "s1",
+  "hotel_id": "sequence-suidobashi",
+  "mode": "planner",
+  "total_price": {
+    "amount": 198000,
+    "currency": "JPY",
+    "approx": true
+  },
+  "nightly_price": {
+    "amount": 33000,
+    "currency": "JPY",
+    "approx": true
+  },
+  "price_kind": "live",
+  "fit": "slightly_over",
+  "reason": "A premium hotel 800 m from Suidobashi's anime places, with a high guest score.",
+  "book_ref": {
+    "ref_id": "b-hotel-s1",
+    "kind": "hotel",
+    "target_id": "sequence-suidobashi",
+    "params": {
+      "checkin": "2027-06-14",
+      "checkout": "2027-06-20",
+      "adults": 1,
+      "children": 0
+    }
+  },
+  "seen_hotel_ids": [
+    "sequence-suidobashi"
+  ],
+  "exhausted": false,
+  "warnings": [
+    {
+      "code": "SLIGHTLY_OVER_BUDGET",
+      "severity": "info",
+      "stay_id": "s1"
+    }
+  ]
+}

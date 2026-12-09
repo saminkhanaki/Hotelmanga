@@ -1,0 +1,40 @@
+{
+  "edit_id": "e-7d2f81",
+  "trip_id": "t4k7m2x9qa",
+  "from_version": 2,
+  "to_version": 3,
+  "request": {
+    "trip_id": "t4k7m2x9qa",
+    "base_version": 2,
+    "kind": "remove_item",
+    "day": 3,
+    "target_ref_id": "shibuya-hikarie",
+    "text": "Remove Shibuya Hikarie, we are not interested.",
+    "stay_id": null,
+    "new_dates": null
+  },
+  "scope": "one_day",
+  "affected_days": [
+    3
+  ],
+  "estimate": {
+    "op": "day_edit",
+    "credits": 5,
+    "placeholder": true,
+    "lines": [
+      {
+        "op": "day_edit",
+        "units": 1,
+        "credits": 5
+      }
+    ],
+    "affordable": true,
+    "from_daily": 5,
+    "from_packs": 0
+  },
+  "needs_confirmation": false,
+  "status": "applied",
+  "credits_charged": 5,
+  "created_at": "2026-12-10T09:12:00Z",
+  "applied_at": "2026-12-10T09:12:20Z"
+}

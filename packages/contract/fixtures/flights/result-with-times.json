@@ -1,0 +1,145 @@
+{
+  "offers": [
+    {
+      "offer_id": "ist-hnd-0402-0412-a",
+      "outbound": {
+        "from": "IST",
+        "to": "HND",
+        "depart_local": "2027-04-01T23:55",
+        "arrive_local": "2027-04-02T18:05",
+        "assumed_time": false,
+        "duration_min": 840,
+        "stops": 0,
+        "carrier": "Turkish Airlines"
+      },
+      "inbound": {
+        "from": "HND",
+        "to": "IST",
+        "depart_local": "2027-04-12T00:45",
+        "arrive_local": "2027-04-12T06:30",
+        "assumed_time": false,
+        "duration_min": 825,
+        "stops": 0,
+        "carrier": "Turkish Airlines"
+      },
+      "price": {
+        "amount": 78000,
+        "currency": "JPY",
+        "approx": true
+      },
+      "price_kind": "cached_approx",
+      "rank_tags": [
+        "cheapest",
+        "balanced"
+      ],
+      "total_minutes": 1665,
+      "nights": 10,
+      "provider_ref": "tp:ist-hnd-0402-0412-a"
+    },
+    {
+      "offer_id": "ist-nrt-0401-0412-b",
+      "outbound": {
+        "from": "IST",
+        "to": "NRT",
+        "depart_local": "2027-04-01T21:10",
+        "arrive_local": "2027-04-02T16:20",
+        "assumed_time": false,
+        "duration_min": 850,
+        "stops": 0,
+        "carrier": "Turkish Airlines"
+      },
+      "inbound": {
+        "from": "NRT",
+        "to": "IST",
+        "depart_local": "2027-04-12T18:20",
+        "arrive_local": "2027-04-13T00:20",
+        "assumed_time": false,
+        "duration_min": 840,
+        "stops": 0,
+        "carrier": "Turkish Airlines"
+      },
+      "price": {
+        "amount": 91500,
+        "currency": "JPY",
+        "approx": true
+      },
+      "price_kind": "cached_approx",
+      "rank_tags": [
+        "fastest"
+      ],
+      "total_minutes": 1690,
+      "nights": 10,
+      "provider_ref": "tp:ist-nrt-0401-0412-b"
+    },
+    {
+      "offer_id": "ist-hnd-0403-0413-c",
+      "outbound": {
+        "from": "IST",
+        "to": "HND",
+        "depart_local": "2027-04-03T01:05",
+        "arrive_local": "2027-04-03T19:20",
+        "assumed_time": false,
+        "duration_min": 855,
+        "stops": 0,
+        "carrier": "Pegasus"
+      },
+      "inbound": {
+        "from": "HND",
+        "to": "IST",
+        "depart_local": "2027-04-13T09:40",
+        "arrive_local": "2027-04-13T15:50",
+        "assumed_time": false,
+        "duration_min": 850,
+        "stops": 1,
+        "carrier": "Pegasus"
+      },
+      "price": {
+        "amount": 84200,
+        "currency": "JPY",
+        "approx": true
+      },
+      "price_kind": "cached_approx",
+      "rank_tags": [
+        "balanced"
+      ],
+      "total_minutes": 1705,
+      "nights": 10,
+      "provider_ref": "tp:ist-hnd-0403-0413-c"
+    }
+  ],
+  "no_result_reason": null,
+  "shift_days_tried": 0,
+  "airports_tried": [
+    "HND",
+    "NRT"
+  ],
+  "exhausted": false,
+  "warnings": [],
+  "choice": null,
+  "links": {
+    "b-flight-ist-hnd-0402-0412-a": [
+      {
+        "label": "Check this fare",
+        "url": "https://example.com/go/aviasales?t=ist-hnd-0402-0412-a",
+        "partner": "aviasales",
+        "sponsored": true
+      }
+    ],
+    "b-flight-ist-nrt-0401-0412-b": [
+      {
+        "label": "Check this fare",
+        "url": "https://example.com/go/aviasales?t=ist-nrt-0401-0412-b",
+        "partner": "aviasales",
+        "sponsored": true
+      }
+    ],
+    "b-flight-ist-hnd-0403-0413-c": [
+      {
+        "label": "Check this fare",
+        "url": "https://example.com/go/aviasales?t=ist-hnd-0403-0413-c",
+        "partner": "aviasales",
+        "sponsored": true
+      }
+    ]
+  }
+}

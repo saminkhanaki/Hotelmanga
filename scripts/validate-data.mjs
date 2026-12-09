@@ -3,45 +3,12 @@
 // Usage: node scripts/validate-data.mjs [dataDir]
 import { readFileSync, readdirSync, existsSync } from 'node:fs';
 import { join, basename, resolve } from 'node:path';
+import { check } from './lib/schema-check.mjs';
 
 const root = resolve(process.argv[2] || 'data');
-const folders = { anime: 'anime', location: 'locations', hotel: 'hotels', event: 'events' };
+const folders = { anime: 'anime', location: 'locations', hotel: 'hotels', event: 'events', venue: 'venues', ticket_link: 'tickets', transport_route: 'transport_routes' };
 const errors = [];
 const err = (file, msg) => errors.push(`${file}: ${msg}`);
-
-// Minimal JSON Schema subset: type, const, enum, required, properties,
-// additionalProperties:false, items, minItems, uniqueItems, minLength, pattern, minimum, maximum.
-function check(schema, value, path, out) {
-  if (schema.const !== undefined && value !== schema.const) out.push(`${path}: must be ${JSON.stringify(schema.const)}`);
-  if (schema.enum && !schema.enum.includes(value)) out.push(`${path}: must be one of ${schema.enum.join('|')} (got ${JSON.stringify(value)})`);
-  if (schema.type) {
-    const types = [].concat(schema.type);
-    const t = value === null ? 'null' : Array.isArray(value) ? 'array' : Number.isInteger(value) ? 'integer' : typeof value;
-    const ok = types.some((x) => x === t || (x === 'number' && t === 'integer'));
-    if (!ok) { out.push(`${path}: expected ${types.join('|')}, got ${t}`); return; }
-  }
-  if (typeof value === 'string') {
-    if (schema.minLength && value.length < schema.minLength) out.push(`${path}: too short`);
-    if (schema.pattern && !new RegExp(schema.pattern).test(value)) out.push(`${path}: "${value}" does not match ${schema.pattern}`);
-  }
-  if (typeof value === 'number') {
-    if (schema.minimum !== undefined && value < schema.minimum) out.push(`${path}: below ${schema.minimum}`);
-    if (schema.maximum !== undefined && value > schema.maximum) out.push(`${path}: above ${schema.maximum}`);
-  }
-  if (Array.isArray(value)) {
-    if (schema.minItems && value.length < schema.minItems) out.push(`${path}: needs at least ${schema.minItems} item(s)`);
-    if (schema.uniqueItems && new Set(value.map((v) => JSON.stringify(v))).size !== value.length) out.push(`${path}: duplicate items`);
-    if (schema.items) value.forEach((v, i) => check(schema.items, v, `${path}[${i}]`, out));
-  }
-  if (value && typeof value === 'object' && !Array.isArray(value)) {
-    for (const k of schema.required || []) if (!(k in value)) out.push(`${path}.${k}: required field missing`);
-    const props = schema.properties || {};
-    for (const [k, v] of Object.entries(value)) {
-      if (props[k]) check(props[k], v, `${path}.${k}`, out);
-      else if (schema.additionalProperties === false) out.push(`${path}.${k}: unknown field`);
-    }
-  }
-}
 
 const inJapan = (lat, lng) => lat >= 24 && lat <= 46 && lng >= 122.5 && lng <= 146.5;
 
@@ -96,10 +63,45 @@ for (const [id, r] of records.hotel) {
 }
 for (const [id, r] of records.event) r.anime_ids?.forEach((x) => ref(`events/${id}.json`, 'anime_ids', x, 'anime'));
 
+// Data bank tables added 2026-12-09 (venues, tickets, airport transport) and the new hotel fields
+const clusterIds = new Set();
+const clFile = join(root, 'cluster-links.json');
+if (existsSync(clFile)) for (const c of JSON.parse(readFileSync(clFile, 'utf8')).clusters || []) clusterIds.add(c.id);
+const refCluster = (label, kind, id) => { if (clusterIds.size && !clusterIds.has(id)) err(label, `${kind} "${id}" is not a cluster in cluster-links.json`); };
+for (const [id, r] of records.venue) {
+  const label = `venues/${id}.json`;
+  refCluster(label, 'cluster_id', r.cluster_id);
+  (r.also_cluster_ids || []).forEach((x) => refCluster(label, 'also_cluster_ids', x));
+  (r.nearest_hotel_ids || []).forEach((x) => ref(label, 'nearest_hotel_ids', x, 'hotel'));
+  (r.anime_ids || []).forEach((x) => ref(label, 'anime_ids', x, 'anime'));
+  if (typeof r.lat === 'number' !== (typeof r.lng === 'number')) err(label, 'lat and lng must both be set or both empty');
+  if (r.coord_source === 'none' && typeof r.lat === 'number') err(label, 'coord_source is "none" but coordinates are set');
+  if (r.coord_source !== 'none' && typeof r.lat !== 'number') err(label, `coord_source "${r.coord_source}" needs lat and lng`);
+  if ((r.nearest_hotel_ids || []).length === 0 && r.walk_min_from_hotel != null) err(label, 'walk_min_from_hotel needs nearest_hotel_ids');
+}
+for (const [id, r] of records.ticket_link) {
+  const label = `tickets/${id}.json`;
+  if (!r.target_id && !r.target_name) err(label, 'needs target_id or target_name');
+  const kindToType = { location: 'location', event: 'event', venue: 'venue', transport: 'transport_route' };
+  if (r.target_id && !records[kindToType[r.target_type]].has(r.target_id)) err(label, `target_id "${r.target_id}" does not exist as ${r.target_type}`);
+}
+for (const [id, r] of records.transport_route) {
+  const label = `transport_routes/${id}.json`;
+  if (r.cost_jpy_max < r.cost_jpy_min) err(label, 'cost_jpy_max is below cost_jpy_min');
+  if (/^c\d{3}$/.test(r.to_area)) refCluster(label, 'to_area', r.to_area);
+}
+for (const [id, r] of records.hotel) {
+  const label = `hotels/${id}.json`;
+  if (r.nightly_usd_min != null && r.nightly_usd_max != null && r.nightly_usd_max < r.nightly_usd_min) err(label, 'nightly_usd_max is below nightly_usd_min');
+  (r.cluster_scores || []).forEach((c) => refCluster(label, 'cluster_scores.cluster_id', c.cluster_id));
+  if (r.is_capsule === true && r.allows_children === true && r.status === 'verified') err(label, 'capsule hotel marked allows_children yes: check the source (most capsule hotels refuse children)');
+}
+
 // Verified records must not point at non-verified ones (only verified data reaches the planner)
 const verifiedRefs = (label, r, list, type) => { for (const x of list) { const t = records[type].get(x); if (t && t.status !== 'verified' && r.status === 'verified') err(label, `verified record references non-verified ${type} "${x}"`); } };
 for (const [id, r] of records.hotel) { verifiedRefs(`hotels/${id}.json`, r, r.anime_ids || [], 'anime'); verifiedRefs(`hotels/${id}.json`, r, (r.location_ids || []).map((x) => x.id), 'location'); }
 for (const [id, r] of records.location) verifiedRefs(`locations/${id}.json`, r, r.anime_ids || [], 'anime');
+for (const [id, r] of records.venue) { verifiedRefs(`venues/${id}.json`, r, r.anime_ids || [], 'anime'); verifiedRefs(`venues/${id}.json`, r, r.nearest_hotel_ids || [], 'hotel'); }
 
 const total = Object.values(records).reduce((n, m) => n + m.size, 0);
 if (errors.length) {

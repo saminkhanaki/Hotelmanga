@@ -1,0 +1,26 @@
+{
+  "stays": [
+    {
+      "stay_id": "s1",
+      "base_id": "b1",
+      "category": "otaku-districts",
+      "nights": 4,
+      "check_in": "2027-05-08",
+      "check_out": "2027-05-12",
+      "status": "confirmed",
+      "hotel_id": "shibuya-hotel-en"
+    },
+    {
+      "stay_id": "s2",
+      "base_id": "b2",
+      "category": "manga-sleepover",
+      "nights": 6,
+      "check_in": "2027-05-12",
+      "check_out": "2027-05-18",
+      "status": "confirmed",
+      "hotel_id": "hotel-tavinos-kyoto"
+    }
+  ],
+  "hotel_changes": 1,
+  "warnings": []
+}
