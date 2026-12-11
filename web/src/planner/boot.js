@@ -1,7 +1,7 @@
 // Loads the data bank and the connector status, then starts the planner chat.
 import { startPlanner } from './ui.js';
 const post = async (route, body) => {
-  try { const r = await fetch('/api/' + route, { method: 'POST', headers: { 'content-type': 'application/json' }, body: JSON.stringify(body) }); const j = await r.json().catch(() => ({})); return r.ok ? j : { error: j.error || 'error' }; } catch { return { error: 'network' }; }
+  try { const r = await fetch('/api/' + route, { method: 'POST', headers: { 'content-type': 'application/json' }, body: JSON.stringify(body) }); const j = await r.json().catch(() => ({})); return r.ok ? j : { error: j.error || 'error', message: j.message || null }; } catch { return { error: 'network' }; }
 };
 (async () => {
   const root = document.getElementById('pm-loading');

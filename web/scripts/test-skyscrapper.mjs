@@ -26,9 +26,10 @@ try {
   if (!tk) { console.log(`Stopped. Requests used in this run: ${used() - start}. Send the output above to Claude.`); process.exit(1); }
   const day = (n) => new Date(Date.now() + n * 86400000).toISOString().slice(0, 10), depart = day(60), ret = day(70);
   console.log(`Flight search London -> Tokyo ${depart} / ${ret} (economy, 1 adult)`);
-  const j = await searchFlights(env, { skyId: 'LOND', entityId: '27544008' }, tk, { depart, ret, cabin: 'economy', adults: 1, currency: 'USD' });
+  const { j, polled } = await searchFlights(env, { skyId: 'LOND', entityId: '27544008' }, tk, { depart, ret, cabin: 'economy', adults: 1, currency: 'USD' });
   console.log('Top-level keys:', Object.keys(j || {}), '| data keys:', Object.keys(j?.data || {}), '| context:', JSON.stringify(j?.data?.context || {}).replace(/"sessionId":"[^"]*"/, '"sessionId":"..."'));
   const n = normalise(j, depart, ret);
+  console.log('Follow-up poll used:', polled);
   console.log('Itineraries:', j?.data?.itineraries?.length ?? 0, '| usable:', n.offers.length);
   for (const o of n.offers.slice(0, 3)) console.log(`- $${Math.round(o.price)} | going ${o.out?.from}->${o.out?.to} ${o.out?.departAt} -> ${o.out?.arriveAt}, stops ${o.out?.stops} | return ${o.back?.departAt} -> ${o.back?.arriveAt}, stops ${o.back?.stops} | ${o.out?.airline}`);
   if (!n.offers.length) console.log('Nothing usable. First itinerary or message (trimmed):', trim(j?.data?.itineraries?.[0] || j?.message || j));

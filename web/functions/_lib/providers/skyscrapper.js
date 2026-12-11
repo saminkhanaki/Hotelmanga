@@ -10,6 +10,9 @@ import { ProviderError } from '../util.js';
 const HOST = 'sky-scrapper.p.rapidapi.com';
 const CITY = { tokyo: 'Tokyo', osaka: 'Osaka' };
 const CABIN = { economy: 'economy', 'premium economy': 'premium_economy', 'business / first': 'business', business: 'business', first: 'first' };
+const NAME = { IST: 'Istanbul', LON: 'London', DXB: 'Dubai', NYC: 'New York', SIN: 'Singapore', PAR: 'Paris', BER: 'Berlin', FRA: 'Frankfurt', DOH: 'Doha', THR: 'Tehran', LAX: 'Los Angeles', SYD: 'Sydney', YTO: 'Toronto', AMS: 'Amsterdam', MAD: 'Madrid', ROM: 'Rome', MOW: 'Moscow', DEL: 'Delhi', BKK: 'Bangkok' };
+// ids from the Sky Scrapper docs: no request needed
+const SEED = { 'place:london': { skyId: 'LOND', entityId: '27544008', title: 'London' } };
 const DAY = 24 * 3600 * 1000;
 const keyOf = (env) => env.RAPID_API_KEY || env.RAPIDAPI_KEY;
 
@@ -46,6 +49,7 @@ export function placeOf(x) {
 export async function resolvePlace(env, query) {
   const q = String(query).trim(); const ck = 'place:' + q.toLowerCase();
   const hit = env.__store.get(ck); if (hit) return hit.value;
+  if (SEED[ck]) return SEED[ck];
   const j = await call(env, '/api/v1/flights/searchAirport', { query: q, locale: 'en-US' });
   const list = j?.data || [];
   const pick = list.find((x) => x.navigation?.entityType === 'CITY' && placeOf(x)) || list.find((x) => placeOf(x));
@@ -56,14 +60,15 @@ export async function resolvePlace(env, query) {
   return v;
 }
 
-/** One flight search; if Sky Scrapper says "incomplete", ONE counted follow-up poll with the sessionId. */
+/** One flight search. If Sky Scrapper says "incomplete" or returns nothing but a sessionId, ONE counted follow-up poll.
+ *  Returns {j, polled, capHit}: capHit means the poll was needed but the cap was reached. */
 export async function searchFlights(env, o, d, { depart, ret, cabin, adults, currency }) {
-  const j = await call(env, '/api/v2/flights/searchFlights', { originSkyId: o.skyId, destinationSkyId: d.skyId, originEntityId: o.entityId, destinationEntityId: d.entityId, date: depart, returnDate: ret, cabinClass: cabin, adults: String(adults), sortBy: 'best', currency, market: 'en-US', countryCode: 'US' });
-  const ctx = j?.data?.context;
-  if (ctx?.status === 'incomplete' && ctx.sessionId && !(j.data.itineraries || []).length) {
-    try { const j2 = await call(env, '/api/v2/flights/searchIncomplete', { sessionId: ctx.sessionId }); if (j2?.data) return j2; } catch (e) { if (!(e instanceof CapReached)) throw e; }
+  let j = await call(env, '/api/v2/flights/searchFlights', { originSkyId: o.skyId, destinationSkyId: d.skyId, originEntityId: o.entityId, destinationEntityId: d.entityId, date: depart, returnDate: ret, cabinClass: cabin, adults: String(adults), sortBy: 'best', currency, market: 'en-US', countryCode: 'US' });
+  const ctx = j?.data?.context; let polled = false, capHit = false;
+  if (ctx?.sessionId && (ctx.status === 'incomplete' || !(j.data.itineraries || []).length)) {
+    try { const j2 = await call(env, '/api/v2/flights/searchIncomplete', { sessionId: ctx.sessionId }); polled = true; if (j2?.data) j = j2; } catch (e) { if (e instanceof CapReached) capHit = true; else throw e; }
   }
-  return j;
+  return { j, polled, capHit };
 }
 
 const leg = (l) => l ? ({ from: l.origin?.displayCode || null, to: l.destination?.displayCode || null, departAt: l.departure || null, arriveAt: l.arrival || null, durationMin: l.durationInMinutes ?? null, stops: l.stopCount ?? null, airline: l.carriers?.marketing?.[0]?.name || null }) : null;
@@ -77,29 +82,34 @@ export function normalise(j, depart, ret) {
 
 export default {
   id: 'skyscrapper', kind: 'flights_live', requires: ['RAPID_API_KEY', '__store'],
+  /** result.state: ok | none (really no flights) | loading (search still running, try again later) | capped (cap reached) | unknown_airport */
   async run(env, p) {
     const per = period(env), cap = capOf(env), st = env.__store;
     const quota = () => ({ used: st.used(per), cap });
     const origin = String(p.origin || '').toUpperCase().replace(/[^A-Z]/g, '').slice(0, 3);
     const destQ = CITY[String(p.destination || 'tokyo').toLowerCase()] || String(p.destination || '').replace(/[^A-Za-z ]/g, '').slice(0, 30);
     const depart = String(p.depart || ''), ret = String(p.return || '');
-    if (origin.length !== 3 || !destQ || !/^\d{4}-\d{2}-\d{2}$/.test(depart) || !/^\d{4}-\d{2}-\d{2}$/.test(ret)) return { provider: 'skyscrapper', offers: [], notes: ['bad_params'], quota: quota() };
+    if (origin.length !== 3 || !destQ || !/^\d{4}-\d{2}-\d{2}$/.test(depart) || !/^\d{4}-\d{2}-\d{2}$/.test(ret)) return { provider: 'skyscrapper', state: 'unknown_airport', offers: [], notes: ['bad_params'], quota: quota() };
     const cabin = CABIN[String(p.cabin || 'economy').toLowerCase()] || 'economy';
     const adults = Math.max(1, Math.min(9, Number(p.adults) || 1)), currency = String(p.currency || 'USD').toUpperCase().slice(0, 3);
+    const originQ = NAME[origin] || origin;
     const sk = `search:${origin}:${destQ.toLowerCase()}:${depart}:${ret}:${cabin}:${adults}:${currency}`;
-    const base = { provider: 'skyscrapper', origin, destination: destQ };
+    const base = { provider: 'skyscrapper', origin, destination: destQ, adults, cabin, currency };
     const cached = st.get(sk);
-    if (cached && Date.now() - Date.parse(cached.at) < DAY) return { ...base, ...cached.value, fromCache: true, cachedAt: cached.at, quota: quota() };
+    if (cached) { const age = Date.now() - Date.parse(cached.at), ttl = cached.value.state === 'none' ? 3600 * 1000 : DAY; if (age < ttl) return { ...base, ...cached.value, fromCache: true, cachedAt: cached.at, quota: quota() }; }
+    const capped = () => ({ ...base, state: 'capped', offers: [], capped: true, notes: [`Live flight checks are used up (${cap} of ${cap}). Showing the cached Aviasales fares instead.`], quota: quota() });
     try {
-      const o = await resolvePlace(env, origin), d = await resolvePlace(env, destQ);
-      if (!o || !d) return { ...base, offers: [], notes: ['Sky Scrapper did not know one of the airports.'], quota: quota() };
-      const j = await searchFlights(env, o, d, { depart, ret, cabin, adults, currency });
+      const o = await resolvePlace(env, originQ), d = await resolvePlace(env, destQ);
+      if (!o || !d) return { ...base, state: 'unknown_airport', offers: [], notes: ['Sky Scrapper did not know one of the airports.'], quota: quota() };
+      const { j, polled, capHit } = await searchFlights(env, o, d, { depart, ret, cabin, adults, currency });
       const n = normalise(j, depart, ret);
-      const out = { offers: n.offers, incomplete: n.incomplete, notes: n.offers.length ? ['Live prices from Sky Scrapper. The exact price and conditions are confirmed on the booking site at payment.'] : ['Sky Scrapper found no flights for these dates.'], checked_at: new Date().toISOString() };
-      if (n.offers.length) st.set(sk, out); // never cache an empty or failed answer
+      const state = n.offers.length ? 'ok' : capHit ? 'capped' : n.incomplete ? 'loading' : 'none';
+      const notes = { ok: ['Live prices from Sky Scrapper. Aviasales can show different prices: it uses other sources and updates at other times. The exact price is confirmed on the booking site at payment.'], none: ['Sky Scrapper found no flights for these dates and travellers.'], loading: ['Sky Scrapper was still collecting results. Try again in a minute (uses 1 more live check).'], capped: [`The result was still loading and the live checks are used up (${cap} of ${cap}).`] }[state];
+      const out = { state, offers: n.offers, incomplete: n.incomplete, polled, passengers: adults, priceIs: 'total', places: { from: o.title, to: d.title }, notes, checked_at: new Date().toISOString() };
+      if (state === 'ok' || state === 'none') st.set(sk, out); // never cache loading/capped/failed answers
       return { ...base, ...out, quota: quota() };
     } catch (e) {
-      if (e instanceof CapReached) return { ...base, offers: [], capped: true, notes: [`Live flight checks are used up (${cap} of ${cap}). Showing the cached Aviasales fares instead.`], quota: quota() };
+      if (e instanceof CapReached) return capped();
       throw e;
     }
   },

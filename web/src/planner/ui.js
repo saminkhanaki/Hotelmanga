@@ -222,13 +222,17 @@ const o=[];const base=S.start,L=S.days;const span=S.flex?14:2;const WIN=S.winW>0
  const liveRes={};const hm=t=>String(t||'').slice(11,16),hrs=t=>+String(t).slice(11,13)+(+String(t).slice(14,16))/60,dOf=t=>UTC(+t.slice(0,4),+t.slice(5,7),+t.slice(8,10));
  const stopTx=n=>n==null?'':n?`${n} stop${n>1?'s':''}`:'direct';
  const legTx=(t,l)=>l?`${t}: <b>${fmtD(dOf(l.departAt))} ${hm(l.departAt)}</b> ${l.from} → <b>${fmtD(dOf(l.arriveAt))} ${hm(l.arriveAt)}</b> ${l.to} (local times) · ${stopTx(l.stops)}${l.durationMin?' · '+Math.floor(l.durationMin/60)+' h '+l.durationMin%60+' min':''}${l.airline?' · '+l.airline:''}`:'';
- function liveHtml(r){if(!r||r.error)return '<span class="fine">Live check did not work this time. The cached fares above still apply.</span>';
-  const q=r.quota?` Live checks used: ${r.quota.used} of ${r.quota.cap}.`:'';
-  if(r.capped)return `<b>Live checks are used up</b>${q} Showing the cached Aviasales fares (may be old).`;
-  const o=r.offers&&r.offers[0];if(!o||!o.out)return `<span class="fine">No live flight found for these dates.${q}</span>`;
-  return `<b>Live price ≈ $${Math.round(o.price)}</b> per adult${r.fromCache?' (saved answer, no new check used)':''}${r.incomplete?' · <i>partial result</i>':''}<br>${legTx('Going',o.out)}<br>${legTx('Return',o.back)}<br><span class="fine">${q} Confirm the final price on the booking site.</span>`}
+ function liveHtml(r){const q=r&&r.quota?` Live checks used: ${r.quota.used} of ${r.quota.cap}.`:'';
+  if(!r||r.error)return `<b>The live check failed.</b> ${r&&r.message?r.message+'. ':''}The cached fares above still apply.${q}`;
+  const when=r.cachedAt||r.checked_at,ts=when?new Date(when).toLocaleString('en-GB',{day:'numeric',month:'short',hour:'2-digit',minute:'2-digit'}):'';
+  if(r.state==='capped'||r.capped)return `<b>Live checks are used up</b>${q} Showing the cached Aviasales fares (may be old).`;
+  if(r.state==='loading')return `<b>Sky Scrapper was still collecting results.</b> Press the button again in a minute (it uses 1 more check).${q}`;
+  if(r.state==='unknown_airport')return `<b>Sky Scrapper did not recognise one of the airports.</b>${q}`;
+  const o=r.offers&&r.offers[0];if(!o||!o.out)return `<b>No live flights found</b> for these exact dates and ${r.passengers||1} traveller(s) in ${r.cabin||'economy'}. Try another option, or check the Aviasales button.${q}`;
+  const n=r.passengers||1,tot=Math.round(o.price);
+  return `<b>Live price: $${tot.toLocaleString('en-US')} for ${n} traveller${n>1?'s':''} in total${n>1?` (about $${Math.round(o.price/n).toLocaleString('en-US')} each)`:''}</b> · ${r.places?r.places.from+' ⇄ '+r.places.to:''} · ${r.cabin||'economy'}<br>${legTx('Going',o.out)}<br>${legTx('Return',o.back)}<br><span class="fine">Checked ${ts}${r.fromCache?' (saved answer, no new check used)':''}.${r.incomplete?' Partial result.':''}${q} Aviasales can show a different price: it uses other sources and updates at other times. Confirm the final price on the booking site.</span>`}
  function liveBox(i){if(!api.has('flights_live')||!iataOf(S.origin))return;const box=el('','');box.style.marginTop='8px';panel.appendChild(box);
-  const show=()=>{box.innerHTML=liveRes[i]?liveHtml(liveRes[i]):'<button class="go ghost">Check live price and flight times (uses 1 live check)</button>';const bt=box.querySelector('button');if(bt)bt.onclick=async()=>{bt.disabled=true;bt.textContent='Checking live…';const c=pick[i];
+  const show=()=>{const r0=liveRes[i],done=r0&&r0.state==='ok';box.innerHTML=(r0?liveHtml(r0)+'<br>':'')+(done?'':`<button class="go ghost">${r0?'Try the live check again':'Check live price and flight times'} (uses 1 live check)</button>`);const bt=box.querySelector('button');if(bt)bt.onclick=async()=>{bt.disabled=true;bt.textContent='Checking live…';const c=pick[i];
     const r=await api.post('flights-live',{origin:iataOf(S.origin),destination:GCODE[c.gin]||'tokyo',depart:isoD(c.out),return:isoD(c.back),adults:S.pax||1,cabin:(S.cabinShown||S.cabin||['Economy'])[0],currency:'USD'});
     if(sel!==i)return;liveRes[i]=r;show()}};show()}
  cont.onclick=()=>{if(sel<0)return;const i=sel;clean();user(labels[i]);
