@@ -6,6 +6,7 @@
 //   - counts every real request in the store and refuses when the hard cap is reached (env.SKY_REQUEST_CAP, default 20);
 //   - caches every answer on disk (airport ids forever, searches 24 h), so the same route/date costs nothing the second time.
 import { ProviderError } from '../util.js';
+import { asList } from './live-common.js';
 
 const HOST = 'sky-scrapper.p.rapidapi.com';
 const CITY = { tokyo: 'Tokyo', osaka: 'Osaka' };
@@ -90,8 +91,7 @@ export async function searchFlights(env, o, d, { depart, ret, cabin, adults, cur
   return { j, polled, capHit };
 }
 
-/** Sky Scrapper sometimes sends lists as objects, null or not at all: always give back a plain array. */
-export const asList = (x) => (Array.isArray(x) ? x : x && typeof x === 'object' ? Object.values(x) : []);
+export { asList };
 const leg = (l) => l ? ({ from: l.origin?.displayCode || null, to: l.destination?.displayCode || null, departAt: l.departure || null, arriveAt: l.arrival || null, durationMin: l.durationInMinutes ?? null, stops: l.stopCount ?? null, airline: l.carriers?.marketing?.[0]?.name || null }) : null;
 /** Common result shape for every live provider. Times are local to each airport ("2026-12-20T14:30:00"). */
 export function normalise(j, depart, ret) {
@@ -107,7 +107,7 @@ export default {
   async run(env0, p) {
     const env = { ...env0, __budget: { left: 3, max: 3 } };
     const per = period(env), cap = capOf(env), st = env.__store;
-    const quota = () => ({ used: st.used(per), cap });
+    const quota = () => ({ used: st.used(per), cap, label: env.SKY_CAP_PERIOD === 'month' ? 'this month' : 'in total' });
     const origin = String(p.origin || '').toUpperCase().replace(/[^A-Z]/g, '').slice(0, 3);
     const destQ = CITY[String(p.destination || 'tokyo').toLowerCase()] || String(p.destination || '').replace(/[^A-Za-z ]/g, '').slice(0, 30);
     const depart = String(p.depart || ''), ret = String(p.return || '');

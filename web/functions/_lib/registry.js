@@ -2,14 +2,15 @@
 //   { id, kind, requires: ['ENV_NAME'], run(env, params) }
 // and add it to the list below. The site code talks to /api/<kind> only, never to a provider directly,
 // so a provider can be swapped or added without touching the planner screens.
-//   kinds now: hotel_price, flights (cached fares), flights_live (real prices and times; Sky Scrapper, Kayak can be added later), place_info, llm_chat
+//   kinds now: hotel_price, flights (cached fares), flights_live (real prices and times; first enabled wins: SerpApi Google Flights, then Sky Scrapper; Kayak can be added later; ?provider=id picks one), place_info, llm_chat
 import agoda from './providers/agoda.js';
 import travelpayouts from './providers/travelpayouts.js';
 import tripadvisor from './providers/tripadvisor.js';
 import anthropic from './providers/anthropic.js';
 import skyscrapper from './providers/skyscrapper.js';
+import serpapi from './providers/serpapi.js';
 
-export const PROVIDERS = [agoda, travelpayouts, skyscrapper, tripadvisor, anthropic];
+export const PROVIDERS = [agoda, travelpayouts, serpapi, skyscrapper, tripadvisor, anthropic];
 
 export const enabled = (env, p) => p.requires.every((k) => env[k]);
 

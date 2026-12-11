@@ -22,3 +22,8 @@ Deploy: Cloudflare Pages project "hotelmanga-preview", root directory `web`, bui
 - Only works in the local test server (needs the disk store `web/.cache/skyscrapper.json`: cache + request counter). The hosted site never calls it.
 - Hard cap: `SKY_REQUEST_CAP` (default 20, the free plan). On the paid plan set `SKY_REQUEST_CAP=10600` and `SKY_CAP_PERIOD=month`. When the cap is hit the planner says so and shows the cached Aviasales fares.
 - Test the key with at most 2 requests: double-click `scripts/test-skyscrapper.bat` (or `node scripts/test-skyscrapper.mjs`).
+
+### Live flights: SerpApi (Google Flights) is the default live provider
+- `functions/_lib/providers/serpapi.js`, key `SERPAPI_KEY`. First enabled `flights_live` provider wins (SerpApi, then Sky Scrapper); `?provider=skyscrapper` picks the other one. Shared result shape: see `providers/live-common.js`.
+- One check = at most 2 searches (the search, then the return flights of the cheapest outbound, to get the return departure time). Cap `SERPAPI_CAP` (default 250 a month), counted in `web/.cache/skyscrapper.json`. Raw finished answers are saved there too.
+- Tests: `scripts/test-serpapi-parse.mjs` (offline), `scripts/test-serpapi.bat` (1 real search).
