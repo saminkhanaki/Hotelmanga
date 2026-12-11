@@ -1,4 +1,7 @@
 ---
+import { execSync } from 'node:child_process';
+let sha = 'unknown'; try { sha = execSync('git rev-parse --short HEAD').toString().trim(); } catch {}
+const build = `${sha} · ${new Date().toISOString().slice(0, 16).replace('T', ' ')} UTC`;
 import Layout from '../layouts/Layout.astro';
 ---
 <Layout title="Plan your trip" description="Tell us the anime you love and we build your day-by-day Japan trip with the stays closest to the real places." current="/planner/">
@@ -11,6 +14,7 @@ import Layout from '../layouts/Layout.astro';
       <div class="bar"><input id="ft" placeholder="Or just type: 7 days in April, I love Your Name..." aria-label="Type your answer or trip idea"><button id="fs" type="button">Send</button></div>
     </div>
     <p class="status" id="pm-live"></p>
+    <p id="build-marker" style="opacity:.6;font-size:12px;margin-top:4px">Planner build: {build}</p>
     <noscript><p>The planner needs JavaScript. You can still <a href="/anime/">pick an anime</a> or <a href="/stay/">browse stays</a>.</p></noscript>
   </section>
   <script>

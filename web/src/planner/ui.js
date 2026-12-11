@@ -109,7 +109,7 @@ function parseDates(text){const t=String(text).toLowerCase().replace(/,/g,' ').r
  return N}
 let ONTEXT=null; // set while a step reads typed text itself; async, resolves true when it handled the text
 let LASTQ='';
-async function llmStep(step,text,extra){if(!api.has('llm_chat'))return null;const r=await api.post('chat',{step,text,...extra});return r&&!r.error&&r.result?r.result:null}
+async function llmStep(step,text,extra){if(!api.has('llm_chat')){console.log('[planner] no llm_chat connector, using the local parser');return null}const r=await api.post('chat',{step,text,...extra});console.log('[planner] haiku',step,JSON.stringify(text),'->',JSON.stringify(r));return r&&!r.error&&r.result?r.result:null}
 const isoP=x=>/^\d{4}-\d{2}-\d{2}$/.test(x||'')?new Date(x+'T00:00:00Z'):null;
 const intP=(x,lo,hi)=>Number.isInteger(x)&&x>=lo&&x<=hi?x:null;
 async function datesFromText(v){const w=bot('Reading your dates…');let N=null;
