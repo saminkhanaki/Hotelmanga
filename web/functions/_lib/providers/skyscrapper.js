@@ -22,11 +22,17 @@ const capOf = (env) => Math.max(0, Number(env.SKY_REQUEST_CAP) || 20);
 export class CapReached extends Error {}
 
 /** One counted request. Throws CapReached when the cap is used up.
- *  The counter goes up before the request; it is given back when no answer came (not reachable, timeout) or RapidAPI refused it (403, 429, 5xx), because those are not charged.
+ *  - A finished ("complete") answer is saved on disk exactly as received (resp:...), so a parsing problem or a second press never costs a second request.
+ *  - env.__budget limits how many real requests ONE check may make (airport lookup + search + one follow-up).
+ *  - The counter goes up before the request; it is given back when no answer came (not reachable, timeout) or RapidAPI refused it (403, 429, 5xx).
  *  Errors say which step failed and what the API answered (never the key). */
 async function call(env, path, qs) {
   const st = env.__store, per = period(env), cap = capOf(env), step = path.split('/').pop();
+  const rk = 'resp:' + path + '?' + new URLSearchParams(Object.entries(qs).sort()).toString();
+  const saved = st.get(rk); if (saved && Date.now() - Date.parse(saved.at) < DAY) return saved.value;
+  if (env.__budget && env.__budget.left <= 0) throw new ProviderError('skyscrapper', `${step}: safety stop, this check already used its ${env.__budget.max} requests`, 429);
   if (st.used(per) >= cap) throw new CapReached();
+  if (env.__budget) env.__budget.left--;
   st.inc(per, path + ' ' + new URLSearchParams(qs).toString().slice(0, 120));
   const ctl = new AbortController(); const t = setTimeout(() => ctl.abort(), 25000);
   const fail = (msg, status, refund) => { if (refund) st.dec(per); console.log(`[skyscrapper] ${step} failed: ${msg}`); return new ProviderError('skyscrapper', `${step}: ${msg}`, status); };
@@ -36,6 +42,9 @@ async function call(env, path, qs) {
     const apiMsg = String(j?.message?.[0]?.message || j?.message || j?.error?.message || j?.error || text || '').replace(/\s+/g, ' ').slice(0, 160);
     if (!r.ok) throw fail(`HTTP ${r.status}${r.status === 403 ? ' (key not subscribed to Sky Scrapper?)' : r.status === 429 ? ' (quota or rate limit)' : ''} ${apiMsg}`.trim(), r.status === 429 ? 429 : 502, r.status === 403 || r.status === 429 || r.status >= 500);
     if (j?.status === false) throw fail(`the API said no: ${apiMsg}`, 502, false);
+    // keep what was really received, for offline inspection (itineraries cut to 12 to keep the file small); only finished answers are reused
+    const keep = j?.data && Array.isArray(j.data.itineraries) && j.data.itineraries.length > 12 ? { ...j, data: { ...j.data, itineraries: j.data.itineraries.slice(0, 12) } } : j;
+    if (j?.data?.context?.status === 'complete' || step === 'searchAirport') st.set(rk, keep); else st.set('raw:last:' + step, keep);
     return j;
   } catch (e) {
     if (e instanceof ProviderError) throw e;
@@ -65,13 +74,18 @@ export async function resolvePlace(env, query) {
   return v;
 }
 
-/** One flight search. If Sky Scrapper says "incomplete" or returns nothing but a sessionId, ONE counted follow-up poll.
- *  Returns {j, polled, capHit}: capHit means the poll was needed but the cap was reached. */
+/** One flight search. If Sky Scrapper says "incomplete", wait a few seconds INSIDE this call and make ONE follow-up request.
+ *  Never more than 2 requests, so one check costs at most 2 (plus a one-time airport lookup).
+ *  Returns {j, polled, capHit}; the answer with more itineraries wins, so partial results are kept. */
 export async function searchFlights(env, o, d, { depart, ret, cabin, adults, currency }) {
   let j = await call(env, '/api/v2/flights/searchFlights', { originSkyId: o.skyId, destinationSkyId: d.skyId, originEntityId: o.entityId, destinationEntityId: d.entityId, date: depart, returnDate: ret, cabinClass: cabin, adults: String(adults), sortBy: 'best', currency, market: 'en-US', countryCode: 'US' });
   const ctx = j?.data?.context; let polled = false, capHit = false;
-  if (ctx?.sessionId && (ctx.status === 'incomplete' || !asList(j.data.itineraries).length)) {
-    try { const j2 = await call(env, '/api/v2/flights/searchIncomplete', { sessionId: ctx.sessionId }); polled = true; if (j2?.data) j = j2; } catch (e) { if (e instanceof CapReached) capHit = true; else throw e; }
+  if (ctx?.sessionId && ctx.status === 'incomplete') {
+    await new Promise((r) => setTimeout(r, Number(env.SKY_POLL_DELAY_MS ?? 4000)));
+    try {
+      const j2 = await call(env, '/api/v2/flights/searchIncomplete', { sessionId: ctx.sessionId }); polled = true;
+      if (j2?.data && asList(j2.data.itineraries).length >= asList(j?.data?.itineraries).length) j = j2;
+    } catch (e) { if (e instanceof CapReached) capHit = true; else if (!asList(j?.data?.itineraries).length) throw e; }
   }
   return { j, polled, capHit };
 }
@@ -90,7 +104,8 @@ export function normalise(j, depart, ret) {
 export default {
   id: 'skyscrapper', kind: 'flights_live', requires: ['RAPID_API_KEY', '__store'],
   /** result.state: ok | none (really no flights) | loading (search still running, try again later) | capped (cap reached) | unknown_airport */
-  async run(env, p) {
+  async run(env0, p) {
+    const env = { ...env0, __budget: { left: 3, max: 3 } };
     const per = period(env), cap = capOf(env), st = env.__store;
     const quota = () => ({ used: st.used(per), cap });
     const origin = String(p.origin || '').toUpperCase().replace(/[^A-Z]/g, '').slice(0, 3);
@@ -103,7 +118,7 @@ export default {
     const sk = `search:${origin}:${destQ.toLowerCase()}:${depart}:${ret}:${cabin}:${adults}:${currency}`;
     const base = { provider: 'skyscrapper', origin, destination: destQ, adults, cabin, currency };
     const cached = st.get(sk);
-    if (cached) { const age = Date.now() - Date.parse(cached.at), ttl = cached.value.state === 'none' ? 3600 * 1000 : DAY; if (age < ttl) return { ...base, ...cached.value, fromCache: true, cachedAt: cached.at, quota: quota() }; }
+    if (cached) { const age = Date.now() - Date.parse(cached.at), ttl = cached.value.state === 'none' ? 3600 * 1000 : cached.value.incomplete ? 600 * 1000 : DAY; if (age < ttl) return { ...base, ...cached.value, fromCache: true, cachedAt: cached.at, quota: quota() }; }
     const capped = () => ({ ...base, state: 'capped', offers: [], capped: true, notes: [`Live flight checks are used up (${cap} of ${cap}). Showing the cached Aviasales fares instead.`], quota: quota() });
     try {
       const o = await resolvePlace(env, originQ), d = await resolvePlace(env, destQ);
@@ -113,9 +128,9 @@ export default {
       st.set('raw:lastsearch', { dataKeys: Object.keys(j?.data || {}), itinerariesType: Array.isArray(its0) ? 'array' : typeof its0, context: j?.data?.context, first: asList(its0)[0] }); // so the real shape can be inspected later
       const n = normalise(j, depart, ret);
       const state = n.offers.length ? 'ok' : capHit ? 'capped' : n.incomplete ? 'loading' : 'none';
-      const notes = { ok: ['Live prices from Sky Scrapper. Aviasales can show different prices: it uses other sources and updates at other times. The exact price is confirmed on the booking site at payment.'], none: ['Sky Scrapper found no flights for these dates and travellers.'], loading: ['Sky Scrapper was still collecting results. Try again in a minute (uses 1 more live check).'], capped: [`The result was still loading and the live checks are used up (${cap} of ${cap}).`] }[state];
+      const notes = { ok: ['Live prices from Sky Scrapper. Aviasales can show different prices: it uses other sources and updates at other times. The exact price is confirmed on the booking site at payment.'], none: ['Sky Scrapper found no flights for these dates and travellers.'], loading: ['Sky Scrapper was still collecting results. Try again in a few minutes (uses up to 2 more live checks).'], capped: [`The result was still loading and the live checks are used up (${cap} of ${cap}).`] }[state];
       const out = { state, offers: n.offers, incomplete: n.incomplete, polled, passengers: adults, priceIs: 'total', places: { from: o.title, to: d.title }, notes, checked_at: new Date().toISOString() };
-      if (state === 'ok' || state === 'none') st.set(sk, out); // never cache loading/capped/failed answers
+      if (state === 'ok' || state === 'none') st.set(sk, out); // partial results (incomplete) are kept for 10 minutes // never cache loading/capped/failed answers
       return { ...base, ...out, quota: quota() };
     } catch (e) {
       if (e instanceof CapReached) return capped();
