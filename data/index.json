@@ -1,5 +1,5 @@
 {
- "generated_on": "2026-12-05",
+ "generated_on": "2026-12-11",
  "generator": "scripts/build-index.mjs",
  "note": "Only verified records. The planner reads this file; it never reads data/*.json at runtime.",
  "counts": {
@@ -24102,7 +24102,8 @@
     "agoda_url": null,
     "trip_url": "https://www.trip.com/t/gUbIRgfKFU2",
     "hotels_url": null
-   }
+   },
+   "closed": true
   },
   {
    "id": "casa-kamakura-espressobed",
@@ -41953,6 +41954,7 @@
    "end": "2027-01-11",
    "typical_month": 10,
    "official_url": "https://ao-eva.exhibit.jp/outline/osaka",
+   "ticket_url": null,
    "confirmed_for_year": 2026
   },
   {
@@ -41972,6 +41974,7 @@
    "end": "2027-01-11",
    "typical_month": 10,
    "official_url": "https://event.bandainamco-am.co.jp/cx/kimetsu2026_06/",
+   "ticket_url": null,
    "confirmed_for_year": 2026
   },
   {
@@ -41991,6 +41994,7 @@
    "end": "2027-01-11",
    "typical_month": 12,
    "official_url": "https://tvconanten-30th.jp/",
+   "ticket_url": null,
    "confirmed_for_year": 2026
   },
   {
@@ -42010,6 +42014,7 @@
    "end": "2027-03-31",
    "typical_month": 12,
    "official_url": "https://www.aquaworld-oarai.com/2026/12/03/girls-und-panzer/",
+   "ticket_url": null,
    "confirmed_for_year": 2026
   },
   {
@@ -42029,6 +42034,7 @@
    "end": "2027-01-25",
    "typical_month": 12,
    "official_url": "https://jujutsuten.com/",
+   "ticket_url": null,
    "confirmed_for_year": 2026
   },
   {
@@ -42048,6 +42054,7 @@
    "end": null,
    "typical_month": 8,
    "official_url": "https://www.city.hida.gifu.jp/soshiki/15/86505.html",
+   "ticket_url": null,
    "confirmed_for_year": 2026
   },
   {
@@ -42069,6 +42076,7 @@
    "end": "2027-05-14",
    "typical_month": 2,
    "official_url": "https://ghiblipark-exhibition.jp/yokosuka/index.html",
+   "ticket_url": null,
    "confirmed_for_year": 2027
   },
   {
@@ -42086,6 +42094,7 @@
    "end": "2027-03-28",
    "typical_month": 3,
    "official_url": "https://anime-japan.jp/",
+   "ticket_url": null,
    "confirmed_for_year": 2027
   },
   {
@@ -42103,6 +42112,7 @@
    "end": "2027-08-29",
    "typical_month": 8,
    "official_url": "https://anisama.tv/",
+   "ticket_url": null,
    "confirmed_for_year": 2027
   },
   {
@@ -42122,6 +42132,7 @@
    "end": "2026-05-05",
    "typical_month": 4,
    "official_url": "https://navi.city.chichibu.lg.jp/anime/2023/04/2586",
+   "ticket_url": null,
    "confirmed_for_year": 2026
   },
   {
@@ -42141,6 +42152,7 @@
    "end": "2027-02-14",
    "typical_month": 12,
    "official_url": "https://www.ashikaga.co.jp/news/details.php?id=870&type=news",
+   "ticket_url": null,
    "confirmed_for_year": 2026
   },
   {
@@ -42158,6 +42170,7 @@
    "end": "2026-12-03",
    "typical_month": 12,
    "official_url": "https://navi.city.chichibu.lg.jp/info/2026/10/31171/",
+   "ticket_url": null,
    "confirmed_for_year": 2026
   },
   {
@@ -42177,6 +42190,7 @@
    "end": "2026-10-11",
    "typical_month": 10,
    "official_url": "https://navi.city.chichibu.lg.jp/anime/2023/04/2586/",
+   "ticket_url": null,
    "confirmed_for_year": 2026
   },
   {
@@ -42194,6 +42208,7 @@
    "end": "2027-08-15",
    "typical_month": 8,
    "official_url": "https://www.comiket.co.jp/",
+   "ticket_url": null,
    "confirmed_for_year": 2027
   },
   {
@@ -42211,6 +42226,7 @@
    "end": "2026-12-31",
    "typical_month": 12,
    "official_url": "https://www.comiket.co.jp/",
+   "ticket_url": null,
    "confirmed_for_year": 2026
   },
   {
@@ -42228,6 +42244,7 @@
    "end": "2026-07-14",
    "typical_month": 7,
    "official_url": "http://enoshimajinja.or.jp/omatsuri/",
+   "ticket_url": null,
    "confirmed_for_year": 2026
   },
   {
@@ -42247,6 +42264,7 @@
    "end": "2026-12-20",
    "typical_month": 9,
    "official_url": "https://www.keihan.co.jp/euphonium",
+   "ticket_url": null,
    "confirmed_for_year": 2026
   },
   {
@@ -42266,6 +42284,7 @@
    "end": "2026-12-20",
    "typical_month": 9,
    "official_url": "https://www.keihan.co.jp/euphonium",
+   "ticket_url": null,
    "confirmed_for_year": 2026
   },
   {
@@ -42283,6 +42302,7 @@
    "end": "2026-07-31",
    "typical_month": 7,
    "official_url": "https://ja.kyoto.travel/event/major/gion/",
+   "ticket_url": null,
    "confirmed_for_year": 2026
   },
   {
@@ -42300,6 +42320,7 @@
    "end": "2026-09-05",
    "typical_month": 8,
    "official_url": "https://www.gujohachiman.com/kanko/odori_schedule.html",
+   "ticket_url": null,
    "confirmed_for_year": 2026
   },
   {
@@ -42317,6 +42338,7 @@
    "end": "2026-07-15",
    "typical_month": 7,
    "official_url": "https://www.hakatayamakasa.com/162358.html",
+   "ticket_url": null,
    "confirmed_for_year": 2026
   },
   {
@@ -42336,6 +42358,7 @@
    "end": "2026-10-10",
    "typical_month": 10,
    "official_url": "https://www.kankou-gifu.jp/event/detail_1074.html",
+   "ticket_url": null,
    "confirmed_for_year": 2026
   },
   {
@@ -42353,6 +42376,7 @@
    "end": "2026-12-20",
    "typical_month": 12,
    "official_url": "https://www.jumpfesta.com/",
+   "ticket_url": null,
    "confirmed_for_year": 2026
   },
   {
@@ -42372,6 +42396,7 @@
    "end": "2026-04-19",
    "typical_month": 4,
    "official_url": "https://www.trip-kamakura.com/subsite/detail.php?id=8",
+   "ticket_url": null,
    "confirmed_for_year": 2026
   },
   {
@@ -42391,6 +42416,7 @@
    "end": null,
    "typical_month": 6,
    "official_url": "https://koenji-hikawa.com/kisho_jinja/",
+   "ticket_url": null,
    "confirmed_for_year": null
   },
   {
@@ -42408,6 +42434,7 @@
    "end": "2026-10-03",
    "typical_month": 10,
    "official_url": "https://kurokawaonsen.or.jp/",
+   "ticket_url": null,
    "confirmed_for_year": 2026
   },
   {
@@ -42428,6 +42455,7 @@
    "end": "2027-02-28",
    "typical_month": 11,
    "official_url": "https://www.kyotoanimation.co.jp/event/kyoani-anime-exhibition",
+   "ticket_url": null,
    "confirmed_for_year": 2026
   },
   {
@@ -42447,6 +42475,7 @@
    "end": "2027-03-22",
    "typical_month": 3,
    "official_url": "https://www.lovelive-anime.jp/uranohoshi/live.php",
+   "ticket_url": null,
    "confirmed_for_year": 2027
   },
   {
@@ -42466,6 +42495,7 @@
    "end": "2026-12-30",
    "typical_month": 12,
    "official_url": "https://www.city.kuki.lg.jp/miryoku/anime_character/1006013.html",
+   "ticket_url": null,
    "confirmed_for_year": 2026
   },
   {
@@ -42483,6 +42513,7 @@
    "end": "2026-10-18",
    "typical_month": 10,
    "official_url": "https://www.machiasobi.com/",
+   "ticket_url": null,
    "confirmed_for_year": 2026
   },
   {
@@ -42502,6 +42533,7 @@
    "end": "2026-12-20",
    "typical_month": 12,
    "official_url": "https://naruto-official.com/news/01_2696",
+   "ticket_url": null,
    "confirmed_for_year": 2026
   },
   {
@@ -42519,6 +42551,7 @@
    "end": null,
    "typical_month": 4,
    "official_url": "https://chokaigi.jp/",
+   "ticket_url": null,
    "confirmed_for_year": 2026
   },
   {
@@ -42538,6 +42571,7 @@
    "end": "2026-07-26",
    "typical_month": 7,
    "official_url": "https://www.city.numazu.shizuoka.jp/newcalender/ivent_syousai.php?look_ym=2026-07-26",
+   "ticket_url": null,
    "confirmed_for_year": 2026
   },
   {
@@ -42557,6 +42591,7 @@
    "end": "2026-11-15",
    "typical_month": 11,
    "official_url": "https://girls-und-panzer-finale.jp/202609-article-ank/",
+   "ticket_url": null,
    "confirmed_for_year": 2026
   },
   {
@@ -42576,6 +42611,7 @@
    "end": "2026-08-23",
    "typical_month": 8,
    "official_url": "https://onepiece-day.com/",
+   "ticket_url": null,
    "confirmed_for_year": 2026
   },
   {
@@ -42595,6 +42631,7 @@
    "end": "2027-03-14",
    "typical_month": 1,
    "official_url": "https://kotan.jp/",
+   "ticket_url": null,
    "confirmed_for_year": 2027
   },
   {
@@ -42614,6 +42651,7 @@
    "end": "2026-12-14",
    "typical_month": 12,
    "official_url": "https://shimotsukimatsuri.com/",
+   "ticket_url": null,
    "confirmed_for_year": 2026
   },
   {
@@ -42633,6 +42671,7 @@
    "end": "2026-10-25",
    "typical_month": 10,
    "official_url": "https://shimokitazawa-curryfes.com/",
+   "ticket_url": null,
    "confirmed_for_year": 2026
   },
   {
@@ -42652,6 +42691,7 @@
    "end": null,
    "typical_month": 4,
    "official_url": "https://oidehita.com/archives/63005",
+   "ticket_url": null,
    "confirmed_for_year": null
   },
   {
@@ -42671,6 +42711,7 @@
    "end": "2026-07-18",
    "typical_month": 7,
    "official_url": "https://shiranejinja.jp/event/",
+   "ticket_url": null,
    "confirmed_for_year": 2026
   },
   {
@@ -42692,6 +42733,7 @@
    "end": "2027-02-28",
    "typical_month": 11,
    "official_url": "https://shizuoka-anime.com/stamprally2026",
+   "ticket_url": null,
    "confirmed_for_year": 2026
   },
   {
@@ -42709,6 +42751,7 @@
    "end": "2027-09-20",
    "typical_month": 9,
    "official_url": "https://tgs.cesa.or.jp/",
+   "ticket_url": null,
    "confirmed_for_year": 2027
   },
   {
@@ -42728,6 +42771,7 @@
    "end": "2027-03-14",
    "typical_month": 10,
    "official_url": "https://www.city.ube.yamaguchi.jp/kyouyou/event/1029387.html",
+   "ticket_url": null,
    "confirmed_for_year": 2026
   },
   {
@@ -42745,6 +42789,7 @@
    "end": null,
    "typical_month": 7,
    "official_url": "https://wonfes.jp/",
+   "ticket_url": null,
    "confirmed_for_year": 2026
   },
   {
@@ -42762,6 +42807,7 @@
    "end": "2027-02-14",
    "typical_month": 2,
    "official_url": "https://wonfes.jp/specialsite/",
+   "ticket_url": null,
    "confirmed_for_year": 2027
   }
  ]

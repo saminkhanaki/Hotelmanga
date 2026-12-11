@@ -162,6 +162,13 @@
         "integer",
         "null"
       ]
+    },
+    "ticket_url": {
+      "type": [
+        "string",
+        "null"
+      ],
+      "pattern": "^https?://\\S+$"
     }
   }
 }
