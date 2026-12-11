@@ -16,3 +16,9 @@ Deploy: Cloudflare Pages project "hotelmanga-preview", root directory `web`, bui
 - Connectors (server side, keys never reach the browser): `functions/_lib/registry.js` lists them. Add a new API = one file in `functions/_lib/providers/` + one line in the registry. Kinds: hotel_price (Agoda), flights (Travelpayouts), place_info (Tripadvisor Terra), llm_chat (Claude Haiku).
 - Keys (Cloudflare Pages > Settings > Variables, as secrets): AGODA_API_KEY, TRAVELPAYOUTS_TOKEN, TRIPADVISOR_API_KEY, ANTHROPIC_API_KEY, optional TRAVELPAYOUTS_MARKER. A missing key only switches that connector off.
 - Try on a computer: double-click `scripts/start-planner-test.bat` (reads `%USERPROFILE%\Downloads\.env`) or `node scripts/planner-local.mjs <path-to-.env>`, then open http://localhost:4322/planner/.
+
+## Live flights (Sky Scrapper on RapidAPI)
+- Provider `functions/_lib/providers/skyscrapper.js`, kind `flights_live`, route `/api/flights-live`. Key: `RAPID_API_KEY` in `.env` (host is built in). Kayak can be added later as another `flights_live` provider with the same result shape.
+- Only works in the local test server (needs the disk store `web/.cache/skyscrapper.json`: cache + request counter). The hosted site never calls it.
+- Hard cap: `SKY_REQUEST_CAP` (default 20, the free plan). On the paid plan set `SKY_REQUEST_CAP=10600` and `SKY_CAP_PERIOD=month`. When the cap is hit the planner says so and shows the cached Aviasales fares.
+- Test the key with at most 2 requests: double-click `scripts/test-skyscrapper.bat` (or `node scripts/test-skyscrapper.mjs`).

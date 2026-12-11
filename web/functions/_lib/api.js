@@ -9,7 +9,7 @@ export async function handleApi(request, env) {
   const url = new URL(request.url);
   const route = url.pathname.replace(/^\/api\/?/, '').replace(/\/$/, '');
   if (route === 'status') return json({ ok: true, providers: status(env) }); // only yes/no flags, never keys
-  const kinds = { 'hotel-prices': 'hotel_price', flights: 'flights', 'place-info': 'place_info', chat: 'llm_chat' };
+  const kinds = { 'hotel-prices': 'hotel_price', flights: 'flights', 'flights-live': 'flights_live', 'place-info': 'place_info', chat: 'llm_chat' };
   const kind = kinds[route];
   if (!kind) return json({ error: 'not_found' }, 404);
   if (request.method !== 'POST') return json({ error: 'use_post' }, 405);

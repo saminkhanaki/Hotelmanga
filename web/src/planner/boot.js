@@ -9,7 +9,7 @@ const post = async (route, body) => {
     const [index, st] = await Promise.all([fetch('/data/index.json').then((r) => r.json()), fetch('/api/status').then((r) => r.json()).catch(() => ({ providers: [] }))]);
     const on = new Set((st.providers || []).filter((p) => p.enabled).map((p) => p.kind));
     const api = { has: (k) => on.has(k), post };
-    document.getElementById('pm-live').textContent = 'Live connections: ' + [['hotel_price', 'Agoda prices'], ['flights', 'Flight prices'], ['place_info', 'Place ratings'], ['llm_chat', 'Free-text chat']].map(([k, n]) => `${n} ${on.has(k) ? '✓' : '✗'}`).join(' · ');
+    document.getElementById('pm-live').textContent = 'Live connections: ' + [['hotel_price', 'Agoda prices'], ['flights', 'Flight prices'], ['flights_live', 'Live flights'], ['place_info', 'Place ratings'], ['llm_chat', 'Free-text chat']].map(([k, n]) => `${n} ${on.has(k) ? '✓' : '✗'}`).join(' · ');
     root?.remove();
     startPlanner(index, api);
   } catch (e) { if (root) root.textContent = 'The planner could not load its data. Please reload.'; console.error(e); }
