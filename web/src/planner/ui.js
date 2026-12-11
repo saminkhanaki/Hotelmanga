@@ -205,10 +205,17 @@ const o=[];const base=S.start,L=S.days;const span=S.flex?14:2;const WIN=S.winW>0
  const cont=document.createElement('button');cont.className='go';cont.textContent='Continue with this flight';cont.disabled=true;cont.style.opacity='.5';log.appendChild(cont);
  const extra=chips2(['I already have tickets / one-way / already in Japan','Change my dates'],x=>{clean();user(x);if(x==='Change my dates'){S.evNo=[];qDates();return}askHave()});
  const clean=()=>{grid.remove();panel.remove();cont.remove();extra.remove()};
- labels.forEach((lb,i)=>{const b=document.createElement('button');b.className='chip';b.textContent=lb;b.onclick=()=>{sel=i;[...grid.children].forEach((c,j)=>c.classList.toggle('on',j===i));
-   const f=fares[i];const links=(f&&(f.links||(f.link?[{platform:'Aviasales',url:f.link}]:[])))||[];
-   panel.style.display='';panel.innerHTML=`<b>Selected:</b> ${lb}${flightButtons(links)}<br><span class="fine">You can pick another option. It becomes final only when you press Continue.</span>`;
-   cont.disabled=false;cont.style.opacity='1'};grid.appendChild(b)});
+ const linkCache={};
+ async function linksFor(i){const f=fares[i];if(f&&(f.links||f.link))return f.links||[{platform:'Aviasales',url:f.link}];
+  if(linkCache[i])return linkCache[i]; // no cached fare: still build the search link (with our marker) on the server
+  const c=pick[i];const r=api.has('flights')&&iataOf(S.origin)?await api.post('flights',{origin:iataOf(S.origin),pairs:[{depart:isoD(c.out),return:isoD(c.back),destination:GCODE[c.gin]||'tokyo'}],adults:S.pax||1,currency:'USD'}):null;
+  const o=r&&r.offers&&r.offers[0];return linkCache[i]=o?(o.links||[{platform:'Aviasales',url:o.link}]):[]}
+ labels.forEach((lb,i)=>{const b=document.createElement('button');b.className='chip';b.textContent=lb;b.onclick=async()=>{sel=i;[...grid.children].forEach((c,j)=>c.classList.toggle('on',j===i));
+   panel.style.display='';panel.innerHTML=`<b>Selected:</b> ${lb}<br><span class="fine">Preparing the booking links…</span>`;cont.disabled=false;cont.style.opacity='1';
+   panel.scrollIntoView({block:'nearest'});
+   const links=await linksFor(i);if(sel!==i)return;
+   panel.innerHTML=`<b>Selected:</b> ${lb}${flightButtons(links)}<br><span class="fine">You can pick another option. It becomes final only when you press Continue.</span>`;
+   cont.scrollIntoView({block:'nearest'})};grid.appendChild(b)});
  cont.onclick=()=>{if(sel<0)return;const i=sel;clean();user(labels[i]);
   S.fareLinks=null;S.start=pick[i].out;S.days=pick[i].len;S.N=S.days;S.gin=pick[i].gin;S.gout=pick[i].gout;S.m=S.start.toLocaleDateString('en-GB',{month:'long',year:'numeric',timeZone:'UTC'});
   bot(`Good: <b>${S.days} days</b> in Japan, ${fmtD(pick[i].out)} to ${fmtD(pick[i].back)}.`,'Engine: the plan below is built for exactly this number of days.');events()};
