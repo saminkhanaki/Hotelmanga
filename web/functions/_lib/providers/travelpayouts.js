@@ -15,7 +15,7 @@ async function runPairs(env, p) {
   const origin = String(p.origin || '').toUpperCase().replace(/[^A-Z]/g, '').slice(0, 3);
   if (origin.length !== 3) return { provider: 'travelpayouts', offers: [], notes: ['no_origin'] };
   const cur = (p.currency || 'usd').toLowerCase(); const adults = Math.max(1, Math.min(9, Number(p.adults) || 1));
-  const pairs = (p.pairs || []).slice(0, 16).filter((x) => /^\d{4}-\d{2}-\d{2}$/.test(x.depart) && /^\d{4}-\d{2}-\d{2}$/.test(x.return));
+  const pairs = (p.pairs || []).slice(0, 30).filter((x) => /^\d{4}-\d{2}-\d{2}$/.test(x.depart) && /^\d{4}-\d{2}-\d{2}$/.test(x.return));
   const offers = await Promise.all(pairs.map(async (x) => {
     const dest = CITY_CODE[String(x.destination || 'tokyo').toLowerCase()] || String(x.destination).toUpperCase().replace(/[^A-Z]/g, '').slice(0, 3);
     const search = withMarker(`https://www.aviasales.com/search/${origin}${ddmm(x.depart)}${dest}${ddmm(x.return)}${adults}`, env); // always works, even without a cached fare

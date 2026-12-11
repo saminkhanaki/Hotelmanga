@@ -93,6 +93,11 @@ function parseDates(text){const t=String(text).toLowerCase().replace(/,/g,' ').r
  else if(/\b(a|one)\s+week\b/.test(t))N.min=N.max=7;else if(/\b(two|2)\s+weeks?\b|\bfortnight\b/.test(t))N.min=N.max=14;else if(/\b(three|3)\s+weeks?\b/.test(t))N.min=N.max=21;
  if(N.min&&N.min<2){N.min=N.max=null}
  if(N.max)N.max=Math.min(30,N.max);if(N.min)N.min=Math.min(30,N.min);
+ const NUM={a:1,an:1,one:1,two:2,three:3,four:4,five:5,six:6};
+ const rel=t.match(/\b(?:in|within|during)?\s*the\s+next\s+(\d+|a|an|one|two|three|four|five|six)\s+(months?|weeks?)\b|\bnext\s+(\d+|a|an|one|two|three|four|five|six)\s+(months?|weeks?)\b/);
+ if(rel){const n=+(rel[1]||rel[3])||NUM[rel[1]||rel[3]],mon=/month/.test(rel[2]||rel[4]);const f=addD(todayU(),1),e=mon?UTC(f.getUTCFullYear(),f.getUTCMonth()+1+n,f.getUTCDate()):addD(f,7*n);
+  N.from=f;N.to=addD(e,-(N.min||7));if(N.to<N.from)N.to=N.from;return N}
+ if(/\bnext month\b/.test(t)){const n=todayU();N.from=UTC(n.getUTCFullYear(),n.getUTCMonth()+2,1);N.to=addD(UTC(n.getUTCFullYear(),n.getUTCMonth()+3,1),-(N.min||7)-1);return N}
  const yrM=t.match(/\b(20\d\d)\b/);const yr=yrM?+yrM[1]:null;
  // day range inside one month: "10 to 20 march", "march 10-20", "between 10 and 20 march"
  let rg=t.match(new RegExp('\\b(\\d{1,2})\\s*'+SEP+'\\s*(\\d{1,2})\\s+(?:of\\s+)?'+MONTH_RE+'\\b'));let mo,d1,d2;
@@ -117,20 +122,30 @@ let LASTQ='';
 async function llmStep(step,text,extra){if(!api.has('llm_chat')){console.log('[planner] no llm_chat connector, using the local parser');return null}const r=await api.post('chat',{step,text,...extra});console.log('[planner] haiku',step,JSON.stringify(text),'->',JSON.stringify(r));return r&&!r.error&&r.result?r.result:null}
 const isoP=x=>/^\d{4}-\d{2}-\d{2}$/.test(x||'')?new Date(x+'T00:00:00Z'):null;
 const intP=(x,lo,hi)=>Number.isInteger(x)&&x>=lo&&x<=hi?x:null;
-async function datesFromText(v){const w=bot('Reading your dates…');let N=null;
+let PRE=null;
+async function datesFromText(v){const w=bot('Reading your dates…');let N=null;PRE=null;
  const r=await llmStep('dates',v);
- if(r){const f=isoP(r.earliest_start),t=isoP(r.latest_start)||f;const mn=intP(r.min_days,2,30),mx=intP(r.max_days,2,30)||mn;if(f&&f>=todayU()||mn)N={from:f&&f>=todayU()?f:null,to:f&&f>=todayU()?(t&&t>=f?t:f):null,min:mn,max:mx&&mn?Math.max(mx,mn):mn}}
+ if(r){const f=isoP(r.earliest_start),t=isoP(r.latest_start)||f;const mn=intP(r.min_days,2,30),mx=intP(r.max_days,2,30)||mn;PRE=r;if(f&&f>=todayU()||mn)N={from:f&&f>=todayU()?f:null,to:f&&f>=todayU()?(t&&t>=f?t:f):null,min:mn,max:mx&&mn?Math.max(mx,mn):mn}}
  if(!N||(!N.from&&!N.min)){const L=parseDates(v);if(L.from||L.min)N=L}
  w.remove();if(!N||(!N.from&&!N.min))return false;
  const ask=(q,list,tag,fn)=>{ONTEXT=null;PEND=null;clearChips();askText(q,list,tag,fn)};
  const fin=()=>{if(N.to&&N.to>addD(N.from,30))N.to=addD(N.from,30);if(!N.to||N.to<N.from)N.to=N.from;
-  S.start=N.from;S.days=N.min;S.winW=dayDiff(N.to,N.from);S.daysMax=Math.max(N.max||N.min,N.min);S.flex=S.winW>0||S.daysMax>S.days;S.evNo=[];ONTEXT=null;PEND=null;setSend();clearChips();
+  takePre();S.start=N.from;S.days=N.min;S.winW=dayDiff(N.to,N.from);S.daysMax=Math.max(N.max||N.min,N.min);S.flex=S.winW>0||S.daysMax>S.days;S.evNo=[];ONTEXT=null;PEND=null;setSend();clearChips();
   const dr=S.winW>0?`start between ${fmtD(N.from)} and ${fmtD(N.to)}`:`start ${fmtD(N.from)}`;
   bot(`Got it: ${dr}, <b>${S.days}${S.daysMax>S.days?' to '+S.daysMax:''} days</b>.`);evCheck()};
  const needDays=()=>ask('For how many days?',['5 days','7 days','10 days','12 days','14 days'],'Engine: dates were read from the typed text; the trip length is still needed.',async x=>{const q=await readDays(x);if(!q){bot('Please give a number of days, for example "10 days".');return needDays()}N.min=q[0];N.max=q[1];fin()});
  const needStart=()=>ask(`${N.min}${N.max>N.min?' to '+N.max:''} days, noted. When do you want to start? (a month or a date)`,['March 2027','April 2027','May 2027','June 2027'],'Engine: trip length read from the typed text; the start is still needed.',async x=>{const q=await readStart(x);if(!q){bot('I could not read a date there. Try "April 3" or just "April".');return needStart()}N.from=q.from;N.to=q.to;fin()});
  clearChips();
  if(!N.from)needStart();else if(!N.min)needDays();else fin();return true}
+// everything else Haiku found in the same sentence is remembered once, so those questions are not asked again
+function takePre(){const r=PRE;PRE=null;S.pre={};if(!r)return;
+ if(r.culture_mix&&LAB.mix[r.culture_mix])S.pre.mix=LAB.mix[r.culture_mix];
+ const st=Array.isArray(r.stay_styles)?r.stay_styles.map(x=>LAB.cat[x]).filter(Boolean):[];if(st.length)S.pre.stay=st;
+ const cap={budget:70,mid:130,premium:250,luxury:null};
+ if(r.max_price_per_night>0)S.pre.price={n:r.max_price_per_night};
+ else if(r.hotel_tier&&r.hotel_tier in cap)S.pre.price={n:cap[r.hotel_tier],tier:r.hotel_tier};
+ S.cheapest=!!r.cheapest}
+function setPrice(n,tier){S.maxNight=n;S.b=tier?[({budget:'Budget',mid:'Mid',premium:'Premium',luxury:'Luxury'})[tier]]:(n?['Budget','Mid','Premium','Luxury'].slice(0,n<=70?1:n<=130?2:n<=250?3:4):['Mixed'])}
 async function readDays(x){const r=await llmStep('dates',x+' (trip length only)');if(r&&intP(r.min_days,2,30))return [r.min_days,intP(r.max_days,2,30)||r.min_days];const L=parseDates(x);if(L.min)return [L.min,L.max];const n=parseInt(x);return n>=2&&n<=30?[n,n]:null}
 async function readStart(x){const r=await llmStep('dates',x+' (start date only)');const f=isoP(r&&r.earliest_start);if(f&&f>=todayU())return {from:f,to:isoP(r.latest_start)||f};const L=parseDates(x);return L.from?{from:L.from,to:L.to||L.from}:null}
 function clearChips(){if(PEND&&PEND.w)PEND.w.remove();document.querySelectorAll('#log .chips').forEach(c=>c.remove());PEND=null;setSend()}
@@ -167,7 +182,7 @@ const o=[];const base=S.start,L=S.days;const span=S.flex?14:2;const WIN=S.winW>0
  let pick=[],fares=[];
  const evenly=(arr,n)=>arr.length<=n?arr.slice():Array.from({length:n},(_,i)=>arr[Math.round(i*(arr.length-1)/(n-1))]);
  if(api.has('flights')&&iataOf(S.origin)&&GK.length){ // price many combinations (2 gateways x up to 8 date pairs) and show the 5 cheapest
-  const all=[];GK.slice(0,2).forEach(g=>evenly(combos,8).forEach(c=>all.push({...c,gin:g,gout:g})));
+  const all=[];GK.slice(0,2).forEach(g=>evenly(combos,(S.winW||0)>14?12:8).forEach(c=>all.push({...c,gin:g,gout:g})));
   const r=await api.post('flights',{origin:iataOf(S.origin),pairs:all.map(c=>({depart:isoD(c.out),return:isoD(c.back),destination:GCODE[c.gin]||'tokyo'})),adults:S.pax||1,currency:'USD'});
   console.log('[planner] flights',all.length,'pairs ->',r&&r.offers?r.offers.filter(x=>x.price!=null).length+' priced':JSON.stringify(r));
   const offs=(r&&r.offers)||[];const rows=all.map((c,i)=>({c,f:offs[i]||null}));
@@ -201,13 +216,13 @@ function events(){S.evGo=[];const ins=eventsNear(true).slice(0,2);if(!ins.length
  const e=ins[0];S.evJoinNo=S.evJoinNo||[];
  bot(`<b>${e.e[1]}</b> takes place in ${e.e[6]}, ${fmtD(e.st)}${e.en>e.st?' to '+fmtD(e.en):''}, and overlaps your trip. Would you like to join it? If yes, I give that day to the event.`,'Engine: any event whose days overlap the trip (even one day at the start or end) is offered with its city. If the traveller says yes, one day of the plan is given to the event (a day inside the overlap, preferring an ordinary day near the middle of the overlap over an arrival or transfer day).');
  chips(['Yes, join the event','No, skip it'],{next:c=>{if(c[0].startsWith('Yes'))S.evGo.push({...e,dayN:dayDiff(e.mid,S.start)+1,nLo:dayDiff(e.lo,S.start)+1,nHi:dayDiff(e.hi,S.start)+1});else S.evJoinNo.push(e.e[0]);q2()}})}
-function q2(){step(4);bot('Now your stay. Only anime places, or some traditional Japan too (temples, onsen, food)?','Engine: sets <code>culture_mix</code>, which changes the interest weights used to score areas and the share of non-anime days.');
+function q2(){if(S.pre&&S.pre.mix){S.mix=S.pre.mix;delete S.pre.mix;bot(`I noted: <b>${S.mix}</b>.`);return q3()}step(4);bot('Now your stay. Only anime places, or some traditional Japan too (temples, onsen, food)?','Engine: sets <code>culture_mix</code>, which changes the interest weights used to score areas and the share of non-anime days.');
  chips(['Anime only','Mostly anime + some traditional','Equal mix'],{next:s=>{S.mix=s[0];q3()}})}
-function q3(){step(5);bot('What kind of stay do you like? Pick any (or "Surprise me").','Engine: six hotel categories from the data bank, multi-select. Becomes the hotel filter. Asked last, after dates and travellers are known.');
+function q3(){if(S.pre&&S.pre.stay){S.stay=S.pre.stay;delete S.pre.stay;bot(`I noted your stay style: <b>${S.stay.join(', ')}</b>.`);return qPrice()}step(5);bot('What kind of stay do you like? Pick any (or "Surprise me").','Engine: six hotel categories from the data bank, multi-select. Becomes the hotel filter. Asked last, after dates and travellers are known.');
  chips(['Anime Pilgrimage','Manga Sleepover','Otaku Districts','Capsule / Cyberpunk','Character Themed','Traditional Ryokan','Surprise me'],{multi:true,next:s=>{S.stay=s;qPrice()}})}
 function q4(){step(5);bot('And your budget per night, per room?','Engine. Budget uses the 4 price bands, never made-up prices.');
  chips(['Budget','Mid','Premium','Luxury','Mixed'],{multi:true,cta:'Continue',next:b=>{S.b=b;qPrice()}})}
-function qPrice(){askText('And the most you want to pay per night for a room, in US dollars? Type a number (for example 120) or pick one. I will keep only stays whose average price per night for your dates fits. Exact prices are always confirmed on the booking site.',['Up to $60','Up to $100','Up to $150','Up to $250','No limit'],'Engine: the maximum price per night is used to filter hotels with the live Agoda price for the stay dates. Hotels with no live price are kept but marked "price not available".',x=>{const n=parseInt(String(x).replace(/[^0-9]/g,''));S.maxNight=/no limit|unlimited|any/i.test(x)||!(n>0)?null:n;S.b=S.maxNight?['Budget','Mid','Premium','Luxury'].slice(0,S.maxNight<=70?1:S.maxNight<=130?2:S.maxNight<=250?3:4):['Mixed'];q6()})}
+function qPrice(){if(S.pre&&S.pre.price){const p=S.pre.price;delete S.pre.price;setPrice(p.n,p.tier);bot(p.tier?`I noted: <b>${p.tier}</b> hotels${p.n?', up to about $'+p.n+' per night':''}.`:`I noted: up to <b>$${p.n}</b> per night.`);return q6()}askText('And the most you want to pay per night for a room, in US dollars? Type a number (for example 120) or pick one. I will keep only stays whose average price per night for your dates fits. Exact prices are always confirmed on the booking site.',['Up to $60','Up to $100','Up to $150','Up to $250','No limit'],'Engine: the maximum price per night is used to filter hotels with the live Agoda price for the stay dates. Hotels with no live price are kept but marked "price not available".',x=>{const n=parseInt(String(x).replace(/[^0-9]/g,''));setPrice(/no limit|unlimited|any/i.test(x)||!(n>0)?null:n,null);q6()})}
 function q6(){step(6);bot('Optional: how do you want to get around outside the cities?','Engine. Transport decides how non-urban days are written (car, taxi, or a warning).');
  chips(['Rail and metro only','I will rent a car','Mix, you decide','Skip'],{next:s=>{S.tr=s[0];spareStep()}})}
 let FULLMODE=false;
