@@ -9,7 +9,10 @@ import { ProviderError } from '../util.js';
 import { asList } from './live-common.js';
 
 const HOST = 'https://serpapi.com/search.json';
-const CITY = { tokyo: 'TYO', osaka: 'OSA' }; // city codes, like the Aviasales link
+// Google Flights wants AIRPORT codes (comma-separated lists are fine), not city codes like LON/TYO. The Aviasales link keeps city codes.
+const AIRPORTS = { LON: 'LHR,LGW,STN,LTN,LCY', NYC: 'JFK,EWR,LGA', PAR: 'CDG,ORY', IST: 'IST,SAW', MOW: 'SVO,DME,VKO', YTO: 'YYZ,YTZ', ROM: 'FCO,CIA', BKK: 'BKK,DMK', THR: 'IKA,THR', TYO: 'HND,NRT', OSA: 'KIX,ITM' };
+const CITY = { tokyo: 'TYO', osaka: 'OSA' };
+export const airportsFor = (code) => AIRPORTS[code] || code;
 const CLASS = { economy: 1, 'premium economy': 2, 'business / first': 3, business: 3, first: 4 };
 const DAY = 24 * 3600 * 1000;
 const monthKey = () => 'serpapi:' + new Date().toISOString().slice(0, 7);
@@ -74,11 +77,12 @@ export default {
     if (origin.length !== 3 || dest.length !== 3 || !/^\d{4}-\d{2}-\d{2}$/.test(depart) || !/^\d{4}-\d{2}-\d{2}$/.test(ret)) return { provider: 'serpapi', state: 'unknown_airport', offers: [], notes: ['bad_params'], quota: quota() };
     const cabinName = String(p.cabin || 'economy').toLowerCase(), travel_class = CLASS[cabinName] || 1;
     const adults = Math.max(1, Math.min(9, Number(p.adults) || 1)), currency = String(p.currency || 'USD').toUpperCase().slice(0, 3);
-    const sk = `serpsearch:${origin}:${dest}:${depart}:${ret}:${travel_class}:${adults}:${currency}`;
-    const base = { provider: 'serpapi', source: 'Google Flights', origin, destination: dest, adults, cabin: cabinName, currency, places: { from: origin, to: dest } };
+    const dep = airportsFor(origin), arr = airportsFor(dest);
+    const sk = `serpsearch2:${dep}:${arr}:${depart}:${ret}:${travel_class}:${adults}:${currency}`;
+    const base = { provider: 'serpapi', source: 'Google Flights', origin, destination: dest, adults, cabin: cabinName, currency, places: { from: origin, to: dest }, airports: { from: dep, to: arr } };
     const cached = st.get(sk);
     if (cached) { const age = Date.now() - Date.parse(cached.at), ttl = cached.value.state === 'none' ? 3600 * 1000 : DAY; if (age < ttl) return { ...base, ...cached.value, fromCache: true, cachedAt: cached.at, quota: quota() }; }
-    const q = { departure_id: origin, arrival_id: dest, outbound_date: depart, return_date: ret, type: 1, travel_class, adults, currency };
+    const q = { departure_id: dep, arrival_id: arr, outbound_date: depart, return_date: ret, type: 1, travel_class, adults, currency };
     try {
       let out; try { out = await call(env, q, 'search'); } catch (e) { if (e.none) { const r = { state: 'none', offers: [], notes: ['Google Flights found no flights for these dates and travellers.'], checked_at: new Date().toISOString() }; st.set(sk, r); return { ...base, ...r, quota: quota() }; } throw e; }
       st.set('raw:serp:lastsearch', { keys: Object.keys(out || {}), best: asList(out?.best_flights).length, other: asList(out?.other_flights).length, first: asList(out?.best_flights)[0] || asList(out?.other_flights)[0] || null });
