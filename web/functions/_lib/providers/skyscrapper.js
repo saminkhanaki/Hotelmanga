@@ -35,16 +35,35 @@ async function call(env, path, qs) {
   } finally { clearTimeout(t); }
 }
 
-/** {skyId, entityId} for a code or city name. Cached forever on disk. */
+/** Real shape (seen 2026-12-12): data[] items have NO top-level skyId; the ids sit in navigation.relevantFlightParams (and navigation.entityId). */
+export function placeOf(x) {
+  const rp = x?.navigation?.relevantFlightParams || {};
+  const skyId = x?.skyId || rp.skyId || x?.presentation?.skyId || null;
+  const entityId = x?.entityId || rp.entityId || x?.navigation?.entityId || null;
+  return skyId && entityId ? { skyId, entityId: String(entityId), title: x?.presentation?.title || rp.localizedName || null } : null;
+}
+/** {skyId, entityId} for a code or city name. Cached forever on disk (together with the raw first result, for inspection). */
 export async function resolvePlace(env, query) {
   const q = String(query).trim(); const ck = 'place:' + q.toLowerCase();
   const hit = env.__store.get(ck); if (hit) return hit.value;
   const j = await call(env, '/api/v1/flights/searchAirport', { query: q, locale: 'en-US' });
   const list = j?.data || [];
-  const pick = list.find((x) => x.navigation?.entityType === 'CITY') || list[0];
-  if (!pick?.skyId || !pick?.entityId) return null;
-  const v = { skyId: pick.skyId, entityId: String(pick.entityId), title: pick.presentation?.title || q };
-  env.__store.set(ck, v); return v;
+  const pick = list.find((x) => x.navigation?.entityType === 'CITY' && placeOf(x)) || list.find((x) => placeOf(x));
+  const v = pick ? placeOf(pick) : null;
+  env.__store.set('raw:' + ck, { topKeys: Object.keys(j || {}), count: list.length, first: list[0] }); // keep the real shape for inspection
+  if (!v) return null; // never cache a failed lookup
+  env.__store.set(ck, v);
+  return v;
+}
+
+/** One flight search; if Sky Scrapper says "incomplete", ONE counted follow-up poll with the sessionId. */
+export async function searchFlights(env, o, d, { depart, ret, cabin, adults, currency }) {
+  const j = await call(env, '/api/v2/flights/searchFlights', { originSkyId: o.skyId, destinationSkyId: d.skyId, originEntityId: o.entityId, destinationEntityId: d.entityId, date: depart, returnDate: ret, cabinClass: cabin, adults: String(adults), sortBy: 'best', currency, market: 'en-US', countryCode: 'US' });
+  const ctx = j?.data?.context;
+  if (ctx?.status === 'incomplete' && ctx.sessionId && !(j.data.itineraries || []).length) {
+    try { const j2 = await call(env, '/api/v2/flights/searchIncomplete', { sessionId: ctx.sessionId }); if (j2?.data) return j2; } catch (e) { if (!(e instanceof CapReached)) throw e; }
+  }
+  return j;
 }
 
 const leg = (l) => l ? ({ from: l.origin?.displayCode || null, to: l.destination?.displayCode || null, departAt: l.departure || null, arriveAt: l.arrival || null, durationMin: l.durationInMinutes ?? null, stops: l.stopCount ?? null, airline: l.carriers?.marketing?.[0]?.name || null }) : null;
@@ -74,7 +93,7 @@ export default {
     try {
       const o = await resolvePlace(env, origin), d = await resolvePlace(env, destQ);
       if (!o || !d) return { ...base, offers: [], notes: ['Sky Scrapper did not know one of the airports.'], quota: quota() };
-      const j = await call(env, '/api/v2/flights/searchFlights', { originSkyId: o.skyId, destinationSkyId: d.skyId, originEntityId: o.entityId, destinationEntityId: d.entityId, date: depart, returnDate: ret, cabinClass: cabin, adults: String(adults), sortBy: 'best', currency, market: 'en-US', countryCode: 'US' });
+      const j = await searchFlights(env, o, d, { depart, ret, cabin, adults, currency });
       const n = normalise(j, depart, ret);
       const out = { offers: n.offers, incomplete: n.incomplete, notes: n.offers.length ? ['Live prices from Sky Scrapper. The exact price and conditions are confirmed on the booking site at payment.'] : ['Sky Scrapper found no flights for these dates.'], checked_at: new Date().toISOString() };
       if (n.offers.length) st.set(sk, out); // never cache an empty or failed answer

@@ -1,35 +1,38 @@
-// Checks that your Sky Scrapper key works. Makes AT MOST 2 real requests (they count against your 20 free ones).
+// Checks that your Sky Scrapper key works and shows what the API really returns.
+// Makes AT MOST 2 real requests (they count against your free ones); airport lookups are cached on disk, so a second run costs 1 or 0.
 // Usage: node scripts/test-skyscrapper.mjs [path-to-.env]      The key is never printed.
 import { readEnv, makeStore } from './sky-store.mjs';
+import { resolvePlace, searchFlights, normalise } from '../functions/_lib/providers/skyscrapper.js';
 import { existsSync } from 'node:fs';
 import { fileURLToPath } from 'node:url';
 
 const here = (p) => fileURLToPath(new URL(p, import.meta.url));
 const given = process.argv[2];
 const path = [given, here('../.env'), here('../../.env'), (process.env.USERPROFILE || '') + '\\Downloads\\.env'].find((p) => p && existsSync(p));
-const env = readEnv(path); const key = env.RAPID_API_KEY || env.RAPIDAPI_KEY;
-if (!key) { console.log('No RAPID_API_KEY found in your .env file' + (path ? ` (${path})` : ' (no .env file found)') + '. Nothing was sent.'); process.exit(1); }
+const env = readEnv(path);
+if (!(env.RAPID_API_KEY || env.RAPIDAPI_KEY)) { console.log('No RAPID_API_KEY found in your .env file' + (path ? ` (${path})` : ' (no .env file found)') + '. Nothing was sent.'); process.exit(1); }
+env.__store = makeStore(); env.SKY_REQUEST_CAP = env.SKY_REQUEST_CAP || '20';
 console.log('Key found (not shown). Using', path);
-const HOST = 'sky-scrapper.p.rapidapi.com', store = makeStore(), cap = Number(env.SKY_REQUEST_CAP) || 20;
-console.log(`Requests used so far (this computer): ${store.used('total')} of ${cap}`);
-async function get(p, qs, what) {
-  if (store.used('total') >= cap) { console.log('Hard cap reached, nothing sent.'); process.exit(1); }
-  store.inc('total', 'test ' + what);
-  const r = await fetch(`https://${HOST}${p}?${new URLSearchParams(qs)}`, { headers: { 'x-rapidapi-key': key, 'x-rapidapi-host': HOST } });
-  const t = await r.text(); let j = null; try { j = JSON.parse(t); } catch {}
-  console.log(`${what}: HTTP ${r.status}`); if (!r.ok) { console.log(t.slice(0, 300)); process.exit(1); } return j;
+const used = () => env.__store.used('total');
+console.log(`Requests used so far (this computer): ${used()} of ${env.SKY_REQUEST_CAP}`);
+const start = used();
+const trim = (x) => JSON.stringify(x, null, 1).slice(0, 1500);
+try {
+  const tk = await resolvePlace(env, 'Tokyo');
+  const raw = env.__store.get('raw:place:tokyo')?.value;
+  console.log('Airport search "Tokyo": top-level keys =', raw?.topKeys, '| results =', raw?.count);
+  console.log('First result (trimmed):', trim(raw?.first));
+  console.log('Using ids:', tk ? JSON.stringify(tk) : 'NONE FOUND');
+  if (!tk) { console.log(`Stopped. Requests used in this run: ${used() - start}. Send the output above to Claude.`); process.exit(1); }
+  const day = (n) => new Date(Date.now() + n * 86400000).toISOString().slice(0, 10), depart = day(60), ret = day(70);
+  console.log(`Flight search London -> Tokyo ${depart} / ${ret} (economy, 1 adult)`);
+  const j = await searchFlights(env, { skyId: 'LOND', entityId: '27544008' }, tk, { depart, ret, cabin: 'economy', adults: 1, currency: 'USD' });
+  console.log('Top-level keys:', Object.keys(j || {}), '| data keys:', Object.keys(j?.data || {}), '| context:', JSON.stringify(j?.data?.context || {}).replace(/"sessionId":"[^"]*"/, '"sessionId":"..."'));
+  const n = normalise(j, depart, ret);
+  console.log('Itineraries:', j?.data?.itineraries?.length ?? 0, '| usable:', n.offers.length);
+  for (const o of n.offers.slice(0, 3)) console.log(`- $${Math.round(o.price)} | going ${o.out?.from}->${o.out?.to} ${o.out?.departAt} -> ${o.out?.arriveAt}, stops ${o.out?.stops} | return ${o.back?.departAt} -> ${o.back?.arriveAt}, stops ${o.back?.stops} | ${o.out?.airline}`);
+  if (!n.offers.length) console.log('Nothing usable. First itinerary or message (trimmed):', trim(j?.data?.itineraries?.[0] || j?.message || j));
+} catch (e) {
+  console.log('Error:', e.message || e);
 }
-const air = await get('/api/v1/flights/searchAirport', { query: 'Tokyo', locale: 'en-US' }, 'request 1/2 searchAirport "Tokyo"');
-const tk = (air?.data || []).find((x) => x.navigation?.entityType === 'CITY') || air?.data?.[0];
-console.log('Found:', tk ? `${tk.presentation?.title} skyId=${tk.skyId} entityId=${tk.entityId}` : 'nothing');
-if (!tk) process.exit(1);
-const d = new Date(Date.now() + 60 * 86400000), r = new Date(Date.now() + 70 * 86400000), iso = (x) => x.toISOString().slice(0, 10);
-// London (example ids from the Sky Scrapper documentation) -> Tokyo, 10 days, economy, 1 adult
-const fl = await get('/api/v2/flights/searchFlights', { originSkyId: 'LOND', originEntityId: '27544008', destinationSkyId: tk.skyId, destinationEntityId: String(tk.entityId), date: iso(d), returnDate: iso(r), cabinClass: 'economy', adults: '1', sortBy: 'best', currency: 'USD', market: 'en-US', countryCode: 'US' }, `request 2/2 searchFlights LOND -> Tokyo ${iso(d)} / ${iso(r)}`);
-console.log('Search status:', fl?.data?.context?.status, '| itineraries:', fl?.data?.itineraries?.length ?? 0);
-for (const i of (fl?.data?.itineraries || []).slice(0, 3)) {
-  const [o, b] = i.legs || [];
-  console.log(`- ${i.price?.formatted} | out ${o?.origin?.displayCode}->${o?.destination?.displayCode} ${o?.departure} -> ${o?.arrival}, stops ${o?.stopCount} | back ${b?.departure} -> ${b?.arrival}, stops ${b?.stopCount} | ${o?.carriers?.marketing?.[0]?.name}`);
-}
-if (!(fl?.data?.itineraries || []).length) console.log('No itineraries (the key works but this search returned nothing). Raw message:', JSON.stringify(fl?.message || fl?.data?.context || {}).slice(0, 300));
-console.log(`Done. Requests used now: ${store.used('total')} of ${cap}.`);
+console.log(`Done. Requests used in this run: ${used() - start}. Total now: ${used()} of ${env.SKY_REQUEST_CAP}.`);
