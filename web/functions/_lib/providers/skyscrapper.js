@@ -70,17 +70,19 @@ export async function resolvePlace(env, query) {
 export async function searchFlights(env, o, d, { depart, ret, cabin, adults, currency }) {
   let j = await call(env, '/api/v2/flights/searchFlights', { originSkyId: o.skyId, destinationSkyId: d.skyId, originEntityId: o.entityId, destinationEntityId: d.entityId, date: depart, returnDate: ret, cabinClass: cabin, adults: String(adults), sortBy: 'best', currency, market: 'en-US', countryCode: 'US' });
   const ctx = j?.data?.context; let polled = false, capHit = false;
-  if (ctx?.sessionId && (ctx.status === 'incomplete' || !(j.data.itineraries || []).length)) {
+  if (ctx?.sessionId && (ctx.status === 'incomplete' || !asList(j.data.itineraries).length)) {
     try { const j2 = await call(env, '/api/v2/flights/searchIncomplete', { sessionId: ctx.sessionId }); polled = true; if (j2?.data) j = j2; } catch (e) { if (e instanceof CapReached) capHit = true; else throw e; }
   }
   return { j, polled, capHit };
 }
 
+/** Sky Scrapper sometimes sends lists as objects, null or not at all: always give back a plain array. */
+export const asList = (x) => (Array.isArray(x) ? x : x && typeof x === 'object' ? Object.values(x) : []);
 const leg = (l) => l ? ({ from: l.origin?.displayCode || null, to: l.destination?.displayCode || null, departAt: l.departure || null, arriveAt: l.arrival || null, durationMin: l.durationInMinutes ?? null, stops: l.stopCount ?? null, airline: l.carriers?.marketing?.[0]?.name || null }) : null;
 /** Common result shape for every live provider. Times are local to each airport ("2026-12-20T14:30:00"). */
 export function normalise(j, depart, ret) {
-  const its = j?.data?.itineraries || [];
-  const offers = its.filter((i) => Number.isFinite(i.price?.raw)).map((i) => ({ depart, return: ret, price: i.price.raw, priceText: i.price.formatted || null, out: leg(i.legs?.[0]), back: leg(i.legs?.[1]), tags: i.tags || [] }));
+  const its = asList(j?.data?.itineraries);
+  const offers = its.filter((i) => Number.isFinite(i?.price?.raw)).map((i) => { const lg = asList(i.legs); return { depart, return: ret, price: i.price.raw, priceText: i.price.formatted || null, out: leg(lg[0]), back: leg(lg[1]), tags: asList(i.tags) }; });
   offers.sort((a, b) => a.price - b.price);
   return { offers: offers.slice(0, 5), incomplete: j?.data?.context?.status === 'incomplete' };
 }
@@ -107,6 +109,8 @@ export default {
       const o = await resolvePlace(env, originQ), d = await resolvePlace(env, destQ);
       if (!o || !d) return { ...base, state: 'unknown_airport', offers: [], notes: ['Sky Scrapper did not know one of the airports.'], quota: quota() };
       const { j, polled, capHit } = await searchFlights(env, o, d, { depart, ret, cabin, adults, currency });
+      const its0 = j?.data?.itineraries;
+      st.set('raw:lastsearch', { dataKeys: Object.keys(j?.data || {}), itinerariesType: Array.isArray(its0) ? 'array' : typeof its0, context: j?.data?.context, first: asList(its0)[0] }); // so the real shape can be inspected later
       const n = normalise(j, depart, ret);
       const state = n.offers.length ? 'ok' : capHit ? 'capped' : n.incomplete ? 'loading' : 'none';
       const notes = { ok: ['Live prices from Sky Scrapper. Aviasales can show different prices: it uses other sources and updates at other times. The exact price is confirmed on the booking site at payment.'], none: ['Sky Scrapper found no flights for these dates and travellers.'], loading: ['Sky Scrapper was still collecting results. Try again in a minute (uses 1 more live check).'], capped: [`The result was still loading and the live checks are used up (${cap} of ${cap}).`] }[state];
