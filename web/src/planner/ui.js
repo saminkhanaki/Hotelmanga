@@ -179,28 +179,42 @@ const o=[];const base=S.start,L=S.days;const span=S.flex?14:2;const WIN=S.winW>0
  const combos=[];o.forEach(k=>{dls.forEach(dl=>{if(L+dl>=2)combos.push({k,len:L+dl,out:addD(base,k),back:addD(base,k+L+dl)})})});
  bot(`Best flights for you:`,`Engine: checked ${o.length} departure days x 5 return lengths = ${combos.length} combinations for ${S.pax||1} traveller(s) in ${S.cabinShown?S.cabinShown.join(" / "):(S.cabin||["Economy"]).join(" / ")}, ranked by price and flight time together. Mock-up: real date combinations, but no fares or flight times because no flight API is connected yet; the airports are examples. The plan starts in the arrival airport city and ends in the departure airport city.`);
  const GK=Object.keys(GATE).filter(k=>gateCid(GATE[k]));
- let pick=[],fares=[];
+ let pick=[],fares=[];let pricedN=0;
  const evenly=(arr,n)=>arr.length<=n?arr.slice():Array.from({length:n},(_,i)=>arr[Math.round(i*(arr.length-1)/(n-1))]);
- if(api.has('flights')&&iataOf(S.origin)&&GK.length){ // price many combinations (2 gateways x up to 8 date pairs) and show the 5 cheapest
-  const all=[];GK.slice(0,2).forEach(g=>evenly(combos,(S.winW||0)>14?12:8).forEach(c=>all.push({...c,gin:g,gout:g})));
-  const r=await api.post('flights',{origin:iataOf(S.origin),pairs:all.map(c=>({depart:isoD(c.out),return:isoD(c.back),destination:GCODE[c.gin]||'tokyo'})),adults:S.pax||1,currency:'USD'});
-  console.log('[planner] flights',all.length,'pairs ->',r&&r.offers?r.offers.filter(x=>x.price!=null).length+' priced':JSON.stringify(r));
-  const offs=(r&&r.offers)||[];const rows=all.map((c,i)=>({c,f:offs[i]||null}));
-  rows.sort((a,b)=>(a.f&&a.f.price!=null?a.f.price:1e9)-(b.f&&b.f.price!=null?b.f.price:1e9));
-  rows.slice(0,5).forEach(x=>{pick.push(x.c);fares.push(x.f)});
+ if(api.has('flights')&&iataOf(S.origin)&&GK.length){ // cheapest cached fares over the whole window (grouped_prices per month), best prices first
+  const W=S.winW||0,Lmax=Math.max(S.daysMax||L,L),wide=W>0||Lmax>L;
+  const from=wide?S.start:addD(S.start,-2),to=wide?addD(S.start,W):addD(S.start,2),dmin=wide?L:Math.max(2,L-2),dmax=wide?Lmax:L+2;
+  const gates=GK.slice(0,2);
+  const r=await api.post('flights',{origin:iataOf(S.origin),window:{from:isoD(from),to:isoD(to),min_days:dmin,max_days:dmax},destinations:gates.map(g=>GCODE[g]||'tokyo'),adults:S.pax||1,currency:'USD'});
+  console.log('[planner] flights window',isoD(from),isoD(to),dmin+'-'+dmax+'d ->',r&&r.offers?r.offers.length+' priced offers, coverage '+JSON.stringify(r.coverage):JSON.stringify(r));
+  (r&&r.offers||[]).slice(0,5).forEach(o=>{const g=gates.find(x=>(GCODE[x]||'tokyo')===o.destination)||gates[0];const out=new Date(o.depart+'T00:00:00Z'),back=new Date(o.return+'T00:00:00Z');
+   pick.push({out,back,len:o.days,gin:g,gout:g});fares.push(o)});
+  pricedN=pick.length;
  }
- if(!pick.length){ // no live prices: still offer varied real date combinations
-  const want=(S.flex||WIN)?evenly(combos,5):[combos.find(c=>c.k===0&&c.len===L),combos.find(c=>c.k===-1&&c.len===L),combos.find(c=>c.k===1&&c.len===L),combos.find(c=>c.k===0&&c.len===L-1),combos.find(c=>c.k===2&&c.len===L+1)];
-  want.filter(Boolean).forEach(c=>{if(!pick.includes(c))pick.push(c)});
-  pick.forEach(c=>{c.gin=c.gout=GK[0]});fares=pick.map(()=>null);
+ if(pick.length<5){ // fill with unpriced real date combinations, listed BELOW the priced ones
+  const have=new Set(pick.map(c=>isoD(c.out)+isoD(c.back)));
+  const want=(S.flex||WIN)?evenly(combos,8):[combos.find(c=>c.k===0&&c.len===L),combos.find(c=>c.k===-1&&c.len===L),combos.find(c=>c.k===1&&c.len===L),combos.find(c=>c.k===0&&c.len===L-1),combos.find(c=>c.k===2&&c.len===L+1)];
+  want.filter(Boolean).forEach(c=>{if(pick.length<5&&!have.has(isoD(c.out)+isoD(c.back))){pick.push({...c,gin:GK[0],gout:GK[0]});fares.push(null)}});
  }
  const labels=pick.map((c,i)=>{const f=fares[i];const route=c.gin===c.gout?`${GATE[c.gin].n} (${GATE[c.gin].c}) both ways`:`Arrive ${GATE[c.gin].n} (${GATE[c.gin].c}) · Return from ${GATE[c.gout].n} (${GATE[c.gout].c})`;
-  const price=f&&f.price!=null?` · about $${Math.round(f.price)}${f.transfers!=null?' · '+(f.transfers?f.transfers+' stop'+(f.transfers>1?'s':''):'direct'):''}`:' · price not available, check on the site';
+  const price=f&&f.price!=null?` · about $${Math.round(f.price)}${f.transfers!=null?' · '+(f.transfers?f.transfers+' stop'+(f.transfers>1?'s':''):'direct'):''}`:' · no cached fare, check the site';
   return `Depart ${fmtD(c.out)} → Return ${fmtD(c.back)} · ${c.len} days · ${route}${price}`});
- bot('Prices are approximate (cached fares, per adult, economy where known). The exact price is confirmed on the airline or booking site at payment. After you pick one I give you a link to see the price and conditions.');
- const w=chips2([...labels,'I already have tickets / one-way / already in Japan','Change my dates'],x=>{w.remove();user(x);if(x==='Change my dates'){S.evNo=[];qDates();return}const i=labels.indexOf(x);
-  if(i>=0){S.fareLinks=(fares[i]&&(fares[i].links||(fares[i].link?[{platform:'Aviasales',url:fares[i].link}]:[])))||[];S.start=pick[i].out;S.days=pick[i].len;S.N=S.days;S.gin=pick[i].gin;S.gout=pick[i].gout;S.m=S.start.toLocaleDateString('en-GB',{month:'long',year:'numeric',timeZone:'UTC'});bot(`Good: <b>${S.days} days</b> in Japan, ${fmtD(pick[i].out)} to ${fmtD(pick[i].back)}. ${flightButtons(S.fareLinks)}`,'Engine: the plan below is built for exactly this number of days.');events()}
-  else askText('No problem. Type your arrival date and how many days you stay (for example "Apr 3, 10 days"), or just the number of days.',['10 days','8 days','12 days'],'Haiku reads typed dates into arrive, depart and days; the mock-up only reads the number.',t=>{S.gin=S.gout=null;const n=parseInt((String(t).match(/(\d+)\s*(days|day|nights)/i)||String(t).match(/(\d+)\s*$/)||[])[1]);S.days=n||S.days;S.N=S.days;S.m=S.start.toLocaleDateString('en-GB',{month:'long',year:'numeric',timeZone:'UTC'});bot(`Got it: <b>${S.days} days</b>.`);events()})})}
+ bot(pricedN?`I found cached fares for <b>${pricedN}</b> option${pricedN>1?'s':''}, cheapest first. Prices are approximate (from recent searches on Aviasales, per adult). The exact price is confirmed on the booking site at payment. Tap an option to select it, check it on the platform button, then press Continue.`:'I could not find cached fares for these dates (fares are cached from recent Aviasales searches, so some dates have none). Here are real date options without a price: select one and check the price on the platform button.');
+ // select, review on the platform, then Continue: nothing is final until the visitor presses Continue
+ let sel=-1;const grid=el('','chips cards');const panel=el('','m');panel.style.display='none';
+ const cont=document.createElement('button');cont.className='go';cont.textContent='Continue with this flight';cont.disabled=true;cont.style.opacity='.5';log.appendChild(cont);
+ const extra=chips2(['I already have tickets / one-way / already in Japan','Change my dates'],x=>{clean();user(x);if(x==='Change my dates'){S.evNo=[];qDates();return}askHave()});
+ const clean=()=>{grid.remove();panel.remove();cont.remove();extra.remove()};
+ labels.forEach((lb,i)=>{const b=document.createElement('button');b.className='chip';b.textContent=lb;b.onclick=()=>{sel=i;[...grid.children].forEach((c,j)=>c.classList.toggle('on',j===i));
+   const f=fares[i];const links=(f&&(f.links||(f.link?[{platform:'Aviasales',url:f.link}]:[])))||[];
+   panel.style.display='';panel.innerHTML=`<b>Selected:</b> ${lb}${flightButtons(links)}<br><span class="fine">You can pick another option. It becomes final only when you press Continue.</span>`;
+   cont.disabled=false;cont.style.opacity='1'};grid.appendChild(b)});
+ cont.onclick=()=>{if(sel<0)return;const i=sel;clean();user(labels[i]);
+  S.fareLinks=null;S.start=pick[i].out;S.days=pick[i].len;S.N=S.days;S.gin=pick[i].gin;S.gout=pick[i].gout;S.m=S.start.toLocaleDateString('en-GB',{month:'long',year:'numeric',timeZone:'UTC'});
+  bot(`Good: <b>${S.days} days</b> in Japan, ${fmtD(pick[i].out)} to ${fmtD(pick[i].back)}.`,'Engine: the plan below is built for exactly this number of days.');events()};
+ function askHave(){askText('No problem. Type your arrival date and how many days you stay (for example "Apr 3, 10 days"), or just the number of days.',['10 days','8 days','12 days'],'Haiku reads typed dates into arrive, depart and days; the mock-up only reads the number.',t=>{S.gin=S.gout=null;const n=parseInt((String(t).match(/(\d+)\s*(days|day|nights)/i)||String(t).match(/(\d+)\s*$/)||[])[1]);S.days=n||S.days;S.N=S.days;S.m=S.start.toLocaleDateString('en-GB',{month:'long',year:'numeric',timeZone:'UTC'});bot(`Got it: <b>${S.days} days</b>.`);events()})
+ }
+}
 // ---- events: anime events from the data bank within 15 days of the trip
 function eventsNear(IN){const ids=chosenIds();if(!ids.length)return [];const s0=S.start,e0=addD(S.start,S.days);const out=[];
  EVENTS.filter(e=>e[2].some(a=>ids.includes(a))).forEach(e=>{const y0=+e[4].slice(0,4);let best=null;
@@ -476,17 +490,19 @@ async function hotels(){step(8);const p=getPlan(S.sk||0);
    if(list.some(h=>pr(h)==null))note+='Stays marked "availability not confirmed" could not be checked live: please check the booking site before you plan around them. '}
   if(r.hotel.want&&!r.hotel.matched)note=`No stay in your chosen style (${(S.stay||[]).filter(x=>CAT[x]).join(', ')}) is in this area yet. These are the closest. `+note;
   if(note)el(`<div class="fine" style="padding:4px 2px">${note}</div>`);
+  r.chosen=list[0]||null;
+  if(list.length>1)el('<span class="fine">Tap a stay to choose it for your plan (the first one is chosen for you). Check the booking sites first if you like. You can change your choice until you press Continue.</span>','');
   const g=el('','cards');
   list.forEach((h,j)=>{const n=pr(h);const priceHtml=n!=null?`<p class="price"><b>About $${n} per night</b> <span class="fine">average for your dates (Agoda). Check the exact price on the booking site.</span></p>`:`<p class="price"><b>${prices?'Availability not confirmed':'Price not available here'}</b> <span class="fine">${prices?'we could not check this stay live for your dates. Check the booking site.':'check the booking site. Live prices are not connected.'}</span></p>`;
-   gc(g,`<div class="pn"><h4>${h[0]}</h4>${r.hotel.want&&r.hotel.isM(h)?'<span class="badge" style="background:var(--cy);color:#04121a">your style</span>':''}${h[3]?`<span class="badge">${h[3]} · Agoda</span>`:''}</div><p>${h[1].map(c=>`<span class="badge">${catName(c)}</span>`).join('')}<span class="badge">${h[2][0].toUpperCase()+h[2].slice(1)}</span></p><p>About ${h[4]} km from the places, ${r.hotel.u?'by metro or on foot':'by car or taxi'}.</p>${priceHtml}${platButtons(h,prices&&prices[h[5]])}<a class="stay-big" href="/stay/${h[5]}/" target="_blank" rel="noopener">See this stay on HotelManga →</a>`,'hot card '+(j?'':'pick'))})}
+   const card=gc(g,`<div class="pn"><h4>${h[0]}</h4>${r.hotel.want&&r.hotel.isM(h)?'<span class="badge" style="background:var(--cy);color:#04121a">your style</span>':''}${h[3]?`<span class="badge">${h[3]} · Agoda</span>`:''}</div><p>${h[1].map(c=>`<span class="badge">${catName(c)}</span>`).join('')}<span class="badge">${h[2][0].toUpperCase()+h[2].slice(1)}</span></p><p>About ${h[4]} km from the places, ${r.hotel.u?'by metro or on foot':'by car or taxi'}.</p>${priceHtml}${platButtons(h,prices&&prices[h[5]])}<a class="stay-big" href="/stay/${h[5]}/" target="_blank" rel="noopener">See this stay on HotelManga →</a>`,'hot card '+(j?'':'pick'));card.style.cursor='pointer';card.onclick=e=>{if(e.target.closest('a'))return;r.chosen=h;[...g.children].forEach(c=>c.classList.toggle('pick',c===card))}})}
  bot('Booking buttons are affiliate links: we may earn a commission at no extra cost to you.');
- chips(['Show my plan','Change my stay preferences'],{next:s=>{if(s[0].startsWith('Change'))q2();else plan()}})}
+ chips(['Continue with my chosen stays','Change my stay preferences'],{next:s=>{if(s[0].startsWith('Change'))q2();else plan()}})}
 function plan(){step(9);const p=getPlan(S.sk||0);const month=(S.m&&S.m!=='Not sure')?S.m:'your dates';
  bot('Your plan is ready.','Check-out 11:00, check-in 15:00 and train times are examples; the real planner uses each hotel\'s own times and the real timetable (Navitime). Sonnet wrote the short notes on top of the fixed skeleton; the validator checked every id against the data bank before saving. Cost of this plan: about $0.08.');
  let html='',warn=[];
 
  const dt=n=>fmtD(addD(S.start,n-1));
- const hotN=r=>(r&&r.hotel&&!r.hotel.none&&r.hotel.list&&r.hotel.list[0])?r.hotel.list[0][0]:'a stay in '+(r?r.city:'town')+' (no HotelManga stay here yet)';
+ const hotN=r=>(r&&r.hotel&&!r.hotel.none&&r.hotel.list&&r.hotel.list[0])?(r.chosen||r.hotel.list[0])[0]:'a stay in '+(r?r.city:'town')+' (no HotelManga stay here yet)';
  const hh=t=>{const m=Math.round(t*60);return String(Math.floor(m/60)).padStart(2,'0')+':'+String(m%60).padStart(2,'0')};
  const stay=(day,r)=>{const prev=day.regionIdx>0?p.regions[day.regionIdx-1]:null;
   if(day.n===1)return `🏨 Arrive in Japan${S.gin?' at '+GATE[S.gin].c:''}. Check in at <b>${hotN(r)}</b> from 15:00 (or leave your bags there if you arrive early).`;
