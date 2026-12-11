@@ -58,7 +58,42 @@ function q5(){step(1);bot('Who is travelling? Enter how many men, women and chil
   chips(['Economy','Premium economy','Business / First'],{multi:true,next:c=>{S.cabin=c;qDates()}})}};setSend()}
 // ---- dates: exact dates (start + length or end) or flexible (month + length)
 const UTC=(y,m,d)=>new Date(Date.UTC(y,m-1,d)),addD=(d,n)=>new Date(d.getTime()+n*864e5),isoD=d=>d.toISOString().slice(0,10),fmtD=d=>d.toLocaleDateString('en-GB',{weekday:'short',day:'numeric',month:'short',timeZone:'UTC'}),dayDiff=(a,b)=>Math.round((a-b)/864e5);
-function qDates(){step(2);bot('When do you want to travel?','Engine: exact dates or a flexible month. The planner always also checks 2 days before and after your start date and 2 days shorter or longer than your length, like a flight-search site.');
+// ---- typed input at the dates step and "go back" requests (local, no AI call needed)
+const MONTHS=['jan','feb','mar','apr','may','jun','jul','aug','sep','oct','nov','dec'];
+const MONTH_RE='(jan(?:uary)?|feb(?:ruary)?|mar(?:ch)?|apr(?:il)?|may|june?|july?|aug(?:ust)?|sep(?:t(?:ember)?)?|oct(?:ober)?|nov(?:ember)?|dec(?:ember)?)';
+const monthNo=t=>MONTHS.indexOf(t.slice(0,3).toLowerCase())+1;
+function nextOcc(m,d,yr){const now=new Date();let y=yr||now.getUTCFullYear();let t=UTC(y,m,d);if(!yr&&t<UTC(now.getUTCFullYear(),now.getUTCMonth()+1,now.getUTCDate()))t=UTC(y+1,m,d);return t}
+function parseDates(text){const t=String(text).toLowerCase().replace(/,/g,' ').replace(/(\d)(st|nd|rd|th)\b/g,'$1');
+ let days=null;const dm=t.match(/(\d+)\s*(?:-\s*)?(days?|nights?)/);if(dm)days=+dm[1];
+ else if(/\b(a|one)\s+week\b/.test(t))days=7;else if(/\btwo\s+weeks?\b|\b2\s+weeks?\b/.test(t))days=14;else if(/\bthree\s+weeks?\b|\b3\s+weeks?\b/.test(t))days=21;else if(/\b(a|one)\s+fortnight\b/.test(t))days=14;
+ const yrM=t.match(/\b(20\d\d)\b/);const yr=yrM?+yrM[1]:null;
+ const re=new RegExp('(?:\\b'+MONTH_RE+'\\s+(\\d{1,2})\\b|\\b(\\d{1,2})\\s+(?:of\\s+)?'+MONTH_RE+'\\b)','g');const dates=[];let m;
+ while((m=re.exec(t))){const mo=monthNo(m[1]||m[4]),d=+(m[2]||m[3]);if(mo&&d>=1&&d<=31)dates.push({mo,d,i:m.index})}
+ const bare=t.match(new RegExp('\\b'+MONTH_RE+'\\b'));const out={days:days&&days>=2?Math.min(days,30):null,start:null,flex:false,notBefore:false,month:null};
+ if(dates.length>=2&&!/\b(after|before)\b/.test(t)){const a=nextOcc(dates[0].mo,dates[0].d,yr),b=nextOcc(dates[1].mo,dates[1].d,yr);const n=dayDiff(b<a?UTC(a.getUTCFullYear()+1,dates[1].mo,dates[1].d):b,a);if(n>=2&&n<=30){out.start=a;out.days=n;return out}}
+ if(dates.length){const dt=dates[0];const pre=t.slice(Math.max(0,dt.i-14),dt.i);
+  if(/\bafter\b|\bfrom\b.*\bonwards?\b|\bonwards?\b/.test(pre+t.slice(dt.i))&&/\bafter\b|\bonwards?\b/.test(t)){out.start=addD(nextOcc(dt.mo,dt.d,yr),1);out.flex=true;out.notBefore=true;out.month=dt.mo;return out}
+  if(/\bbefore\b|\bby\b|\buntil\b/.test(pre)){const e=nextOcc(dt.mo,dt.d,yr);out.start=addD(e,-(out.days||10)-1);out.flex=true;return out}
+  out.start=nextOcc(dt.mo,dt.d,yr);return out}
+ if(bare){out.month=monthNo(bare[1]);out.start=nextOcc(out.month,10,yr);out.flex=true;return out}
+ return out}
+let ONTEXT=null; // set while a step wants to read typed text itself; returns true when it handled the text
+function datesFromText(v){const r=parseDates(v);
+ if(!r.start&&!r.days)return false;
+ const fin=()=>{S.start=r.start;S.days=r.days;S.flex=r.flex;S.notBefore=r.notBefore;S.evNo=[];ONTEXT=null;PEND=null;setSend();
+  bot(`Got it: ${r.flex?'flexible, '+(r.notBefore?'from '+fmtD(r.start)+' onwards':'around '+r.start.toLocaleDateString('en-GB',{month:'long',year:'numeric',timeZone:'UTC'})):'starting '+fmtD(r.start)}, <b>${r.days} days</b>.`);evCheck()};
+ if(r.start&&r.days){clearChips();fin();return true}
+ if(r.start){clearChips();ONTEXT=null;askText('And for how many days?',['5 days','7 days','10 days','12 days','14 days'],'Engine: dates were read from the typed text; the length is still needed.',x=>{const n=parseInt(x);if(!n){bot('Please give a number of days, for example "10 days".');return}r.days=Math.max(2,Math.min(30,n));fin()});return true}
+ // only a length was typed: keep the question open for the month
+ clearChips();ONTEXT=null;askText(`${r.days} days, noted. Which month, or what start date? (for example "March" or "April 3")`,['March 2027','April 2027','May 2027','June 2027'],'Engine: length read from typed text; month still needed.',x=>{const q=parseDates(x);if(!q.start){bot('I could not read a date there. Try "April 3" or just "April".');return}r.start=q.start;r.flex=q.flex;r.notBefore=q.notBefore;fin()});return true}
+function clearChips(){if(PEND&&PEND.w)PEND.w.remove();document.querySelectorAll('#log .chips').forEach(c=>c.remove());PEND=null;setSend()}
+const BACK_TO={dates:()=>qDates(),date:()=>qDates(),when:()=>qDates(),anime:()=>{S.evNo=[];start()},origin:()=>qOrigin(),'fly from':()=>qOrigin(),traveller:()=>q5(),travel:()=>q5(),cabin:()=>q5(),people:()=>q5(),flight:()=>flights(),stay:()=>q3(),budget:()=>q4(),transport:()=>q6(),culture:()=>q2()};
+function backRequest(v){const t=v.toLowerCase();if(!/\b(back|change|redo|restart|edit|go to|wrong|different|instead)\b/.test(t))return false;
+ const k=Object.keys(BACK_TO).find(k=>t.includes(k));
+ if(k){bot('Sure, let us redo that step.');BACK_TO[k]();return true}
+ if(/\b(back|restart|redo)\b/.test(t)){bot('Which step do you want to change?');chips(['Anime','Origin','Travellers','Dates','Stay type','Budget'],{next:x=>{({Anime:()=>BACK_TO.anime(),Origin:()=>qOrigin(),Travellers:()=>q5(),Dates:()=>qDates(),'Stay type':()=>q3(),Budget:()=>q4()})[x[0]]()}});return true}
+ return false}
+function qDates(){step(2);ONTEXT=datesFromText;bot('When do you want to travel?','Engine: exact dates or a flexible month. The planner always also checks 2 days before and after your start date and 2 days shorter or longer than your length, like a flight-search site.');
  chips(['I know my dates','I am flexible'],{next:x=>{if(x[0]==='I am flexible')return qFlex();
   bot('Enter your start date and either the number of days or the end date. Then press Continue.');
   const st=document.createElement('input');const en=document.createElement('input');st.type=en.type='date';st.value='2027-04-03';let len=10;en.value=isoD(addD(new Date(st.value),len));
@@ -74,7 +109,7 @@ function qFlex(){bot('Which month would you like to travel in?','Engine: with a 
 async function flights(){step(3);S.cabinShown=null;
  if((S.cabin||[]).length===1&&S.cabin[0]==='Business / First'){S.cabinShown=['Economy','Premium economy'];bot('I found no <b>Business / First</b> fares for these dates, so I am showing <b>Economy and Premium economy</b> instead.','Mock-up simulation of the rule: when nothing is found in a chosen class, say so and show the other classes. The real planner does this from the live flight search result.')}
 const o=[];const base=S.start,L=S.days;const span=S.flex?14:2;
- for(let k=-span;k<=span;k+=(S.flex?3:1))o.push(k);
+ for(let k=(S.notBefore?0:-span);k<=span;k+=(S.flex?3:1))o.push(k);
  const combos=[];o.forEach(k=>{for(let dl=-2;dl<=2;dl++){if(L+dl>=2)combos.push({k,len:L+dl,out:addD(base,k),back:addD(base,k+L+dl)})}});
  bot(`Best flights for you:`,`Engine: checked ${o.length} departure days x 5 return lengths = ${combos.length} combinations for ${S.pax||1} traveller(s) in ${S.cabinShown?S.cabinShown.join(" / "):(S.cabin||["Economy"]).join(" / ")}, ranked by price and flight time together. Mock-up: real date combinations, but no fares or flight times because no flight API is connected yet; the airports are examples. The plan starts in the arrival airport city and ends in the departure airport city.`);
  const pick=[];const want=S.flex?[0,3,6,9,12].map(i=>combos.filter(c=>c.len===L)[i]||combos[i]):[combos.find(c=>c.k===0&&c.len===L),combos.find(c=>c.k===-1&&c.len===L),combos.find(c=>c.k===1&&c.len===L),combos.find(c=>c.k===0&&c.len===L-1),combos.find(c=>c.k===2&&c.len===L+1)];
@@ -94,7 +129,7 @@ function eventsNear(IN){const ids=chosenIds();if(!ids.length)return [];const s0=
    const mid0=addD(st,Math.floor(dayDiff(en,st)/2));const inside=dayDiff(en,s0)>=0&&dayDiff(e0,st)>=0;const lo=dayDiff(st,s0)>0?st:s0,hi=dayDiff(en,e0)<0?en:e0;const mid=inside?(dayDiff(mid0,lo)<0?lo:dayDiff(hi,mid0)<0?hi:mid0):mid0;const dist=inside?0:Math.min(Math.abs(dayDiff(mid0,s0)),Math.abs(dayDiff(mid0,e0)));if(!best||dist<best.dist)best={st,en,dist,mid,lo,hi}});
   if(best&&(IN?best.dist===0&&!(S.evJoinNo||[]).includes(e[0]):best.dist>0&&best.dist<=15&&!(S.evNo||[]).includes(e[0])))out.push({e,...best})});
  return out.sort((a,b)=>a.dist-b.dist).slice(0,2)}
-function evCheck(){const ev=eventsNear();if(!ev.length){flights();return}
+function evCheck(){ONTEXT=null;const ev=eventsNear();if(!ev.length){flights();return}
  bot(ev.map(x=>`<b>${x.e[1]}</b> runs ${fmtD(x.st)}${x.en>x.st?' to '+fmtD(x.en):''}, it is ${x.dist} day${x.dist>1?'s':''} from your trip. Would you like to change your dates so you can be there?`).join('<br>'),'Engine: for each event of your anime, the middle day of the event is compared with the start and the end of your trip. If it is outside the trip but within 15 days of either end, the planner offers to change the dates, before any ticket is chosen (Samin, 2026-12-06).');
  chips(['Yes, change my dates','No, keep my dates'],{next:c=>{if(c[0].startsWith('Yes')){qDates()}else{S.evNo=(S.evNo||[]).concat(ev.map(x=>x.e[0]));flights()}}})}
 function events(){S.evGo=[];const ins=eventsNear(true).slice(0,2);if(!ins.length){q2();return}
@@ -383,6 +418,8 @@ function plan(){step(9);const p=getPlan(S.sk||0);const month=(S.m&&S.m!=='Not su
 function finishPend(){const P=PEND;PEND=null;setSend();const s=[...P.sel];user(P.label?P.label():s.join(', '));P.w.remove();P.next(s)}
 function sendFree(){const v=$('#ft').value.trim();
  if(PEND&&PEND.typed&&v){const P=PEND;PEND=null;$('#ft').value='';P.w.remove();user(v);P.next(v);return}
+ if(v&&!(PEND&&PEND.anime)){$('#ft').value='';user(v);if(ONTEXT&&ONTEXT(v))return;if(backRequest(v))return;freeChat(v);return}
+ if(v&&ONTEXT&&!(PEND&&PEND.anime)){const h=ONTEXT;$('#ft').value='';user(v);if(h(v))return;freeChat(v);return}
  if(PEND&&(PEND.anime||!v)){if(!v){if(PEND.sel.size)finishPend();return}
   $('#ft').value='';user(v);const miss=[];
   v.split(/[,;]| and /i).map(x=>x.trim()).filter(Boolean).forEach(t=>{const a=DB.A.find(a=>a[1].toLowerCase().replace(/[.!]/g,'')===t.toLowerCase().replace(/[.!]/g,'')||a[0]===t.toLowerCase().replace(/\s+/g,'-'));if(a){PEND.sel.add(a[1]);[...PEND.w.children].forEach(c=>{if(c.textContent===a[1])c.classList.add('on')});if(![...PEND.w.children].some(c=>c.textContent===a[1])){const b=document.createElement('button');b.className='chip on';b.textContent=a[1];b.onclick=()=>{PEND.sel.has(a[1])?PEND.sel.delete(a[1]):PEND.sel.add(a[1]);b.classList.toggle('on');setSend()};PEND.w.appendChild(b)}}else miss.push(t)});
