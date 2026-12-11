@@ -21,7 +21,7 @@ async function runPairs(env, p) {
     const search = withMarker(`https://www.aviasales.com/search/${origin}${ddmm(x.depart)}${dest}${ddmm(x.return)}${adults}`, env); // always works, even without a cached fare
     const j = await memo(`tpp:${origin}:${dest}:${x.depart}:${x.return}:${cur}`, 10 * 60 * 1000, () => fetchJson('travelpayouts', `${BASE}?origin=${origin}&destination=${dest}&departure_at=${x.depart}&return_at=${x.return}&currency=${cur}&sorting=price&limit=1&one_way=false&token=${encodeURIComponent(env.TRAVELPAYOUTS_TOKEN)}`).catch(() => null));
     const o = j?.data?.[0];
-    return { depart: x.depart, return: x.return, destination: x.destination, price: o && Number.isFinite(o.price) ? o.price : null, currency: cur.toUpperCase(), airline: o?.airline || null, transfers: o?.transfers ?? null, link: search };
+    return { depart: x.depart, return: x.return, destination: x.destination, price: o && Number.isFinite(o.price) ? o.price : null, currency: cur.toUpperCase(), airline: o?.airline || null, transfers: o?.transfers ?? null, link: search, links: [{ platform: 'Aviasales', url: search }] };
   }));
   return { provider: 'travelpayouts', origin, offers, notes: ['Cached fares, about this price. The exact price and conditions are shown on the booking site at payment.'], checked_at: new Date().toISOString() };
 }
