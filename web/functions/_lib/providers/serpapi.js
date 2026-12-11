@@ -96,7 +96,7 @@ export default {
       const n = normalise(out, back, depart, ret);
       const notes = ['Live prices and times from Google Flights (via SerpApi). Aviasales can show different prices: it uses other sources and updates at other times. The exact price is confirmed on the booking site at payment.'];
       if (backNote) notes.push(backNote);
-      const res = { state: 'ok', offers: n.offers, incomplete: false, passengers: adults, priceIs: 'unknown', notes, checked_at: new Date().toISOString() };
+      const res = { state: 'ok', offers: n.offers, incomplete: false, passengers: adults, priceIs: 'total', notes, checked_at: new Date().toISOString() };
       if (!backNote) st.set(sk, res); // never cache a result with missing return details
       return { ...base, ...res, quota: quota() };
     } catch (e) {
