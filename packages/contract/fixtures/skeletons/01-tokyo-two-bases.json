@@ -1,0 +1,511 @@
+{
+  "schema_version": 2,
+  "trip_id": "t4k7m2x9qa",
+  "version": 1,
+  "created": "2026-12-09",
+  "variant": "B",
+  "window": {
+    "arrive_at": "2027-04-02T14:10",
+    "depart_at": "2027-04-12T17:40",
+    "arrival_airport": "HND",
+    "departure_airport": "HND",
+    "nights": 10,
+    "day1_mode": "late_start",
+    "last_day_mode": "early_end",
+    "assumed_time": false,
+    "short_stay": false
+  },
+  "bases": [
+    {
+      "base_id": "b1",
+      "city_key": "Tokyo/Bunkyo",
+      "nights": 5,
+      "check_in": "2027-04-02",
+      "check_out": "2027-04-07",
+      "cluster_ids": [
+        "c005",
+        "c006",
+        "c012",
+        "c017"
+      ]
+    },
+    {
+      "base_id": "b2",
+      "city_key": "Tokyo/Taito",
+      "nights": 5,
+      "check_in": "2027-04-07",
+      "check_out": "2027-04-12",
+      "cluster_ids": [
+        "c004",
+        "c012",
+        "c017"
+      ]
+    }
+  ],
+  "days": [
+    {
+      "day": 1,
+      "date": "2027-04-02",
+      "base_id": "b1",
+      "kind": "arrival",
+      "usable_from": "16:40",
+      "usable_until": "21:00",
+      "usable_minutes": 260,
+      "fill_minutes": 120,
+      "fill_ratio": 0.462,
+      "rides": 0,
+      "transit_minutes": 0,
+      "cluster_ids": [
+        "c005"
+      ],
+      "items": [
+        {
+          "kind": "place",
+          "place_id": "akihabara-electric-town",
+          "cluster_id": "c005",
+          "minutes": 120
+        }
+      ]
+    },
+    {
+      "day": 2,
+      "date": "2027-04-03",
+      "base_id": "b1",
+      "kind": "standard",
+      "usable_from": "09:30",
+      "usable_until": "21:00",
+      "usable_minutes": 690,
+      "fill_minutes": 255,
+      "fill_ratio": 0.37,
+      "rides": 0,
+      "transit_minutes": 0,
+      "cluster_ids": [
+        "c005"
+      ],
+      "items": [
+        {
+          "kind": "place",
+          "place_id": "jimbocho-booktown",
+          "cluster_id": "c005",
+          "minutes": 90
+        },
+        {
+          "kind": "place",
+          "place_id": "gallery-aamo-tokyo-dome-city",
+          "cluster_id": "c005",
+          "minutes": 75
+        },
+        {
+          "kind": "place",
+          "place_id": "kagurazaka",
+          "cluster_id": "c005",
+          "minutes": 60
+        }
+      ]
+    },
+    {
+      "day": 3,
+      "date": "2027-04-04",
+      "base_id": "b1",
+      "kind": "standard",
+      "usable_from": "09:30",
+      "usable_until": "21:00",
+      "usable_minutes": 690,
+      "fill_minutes": 292,
+      "fill_ratio": 0.423,
+      "rides": 2,
+      "transit_minutes": 72,
+      "cluster_ids": [
+        "c006"
+      ],
+      "items": [
+        {
+          "kind": "transfer",
+          "mode": "walk_transit",
+          "from": "hotel",
+          "to": "c006",
+          "approx_min": 36,
+          "distance_km": 7.7
+        },
+        {
+          "kind": "place",
+          "place_id": "meiji-jingu",
+          "cluster_id": "c006",
+          "minutes": 60
+        },
+        {
+          "kind": "place",
+          "place_id": "shibuya-scramble-crossing",
+          "cluster_id": "c006",
+          "minutes": 30
+        },
+        {
+          "kind": "place",
+          "place_id": "shibuya-hikarie",
+          "cluster_id": "c006",
+          "minutes": 40
+        },
+        {
+          "kind": "place",
+          "place_id": "national-art-center-tokyo",
+          "cluster_id": "c006",
+          "minutes": 45
+        },
+        {
+          "kind": "transfer",
+          "mode": "walk_transit",
+          "from": "c006",
+          "to": "hotel",
+          "approx_min": 36,
+          "distance_km": 7.7
+        }
+      ]
+    },
+    {
+      "day": 4,
+      "date": "2027-04-05",
+      "base_id": "b1",
+      "kind": "standard",
+      "usable_from": "09:30",
+      "usable_until": "21:00",
+      "usable_minutes": 690,
+      "fill_minutes": 145,
+      "fill_ratio": 0.21,
+      "rides": 2,
+      "transit_minutes": 50,
+      "cluster_ids": [
+        "c017"
+      ],
+      "items": [
+        {
+          "kind": "transfer",
+          "mode": "walk_transit",
+          "from": "hotel",
+          "to": "c017",
+          "approx_min": 25,
+          "distance_km": 4.5
+        },
+        {
+          "kind": "place",
+          "place_id": "sunshine-60-observation-deck",
+          "cluster_id": "c017",
+          "minutes": 60
+        },
+        {
+          "kind": "place",
+          "place_id": "nozoki-zaka",
+          "cluster_id": "c017",
+          "minutes": 20
+        },
+        {
+          "kind": "transfer",
+          "mode": "walk_transit",
+          "from": "c017",
+          "to": "hotel",
+          "approx_min": 25,
+          "distance_km": 4.5
+        }
+      ]
+    },
+    {
+      "day": 5,
+      "date": "2027-04-06",
+      "base_id": "b1",
+      "kind": "standard",
+      "usable_from": "09:30",
+      "usable_until": "21:00",
+      "usable_minutes": 690,
+      "fill_minutes": 172,
+      "fill_ratio": 0.249,
+      "rides": 2,
+      "transit_minutes": 52,
+      "cluster_ids": [
+        "c012"
+      ],
+      "items": [
+        {
+          "kind": "transfer",
+          "mode": "walk_transit",
+          "from": "hotel",
+          "to": "c012",
+          "approx_min": 26,
+          "distance_km": 4.7
+        },
+        {
+          "kind": "place",
+          "place_id": "tsukiji-outer-market",
+          "cluster_id": "c012",
+          "minutes": 90
+        },
+        {
+          "kind": "place",
+          "place_id": "asahi-inari-shrine-ginza",
+          "cluster_id": "c012",
+          "minutes": 15
+        },
+        {
+          "kind": "transfer",
+          "mode": "walk_transit",
+          "from": "c012",
+          "to": "hotel",
+          "approx_min": 26,
+          "distance_km": 4.7
+        }
+      ]
+    },
+    {
+      "day": 6,
+      "date": "2027-04-07",
+      "base_id": "b2",
+      "kind": "relocation",
+      "usable_from": "13:30",
+      "usable_until": "21:00",
+      "usable_minutes": 450,
+      "fill_minutes": 175,
+      "fill_ratio": 0.389,
+      "rides": 1,
+      "transit_minutes": 30,
+      "cluster_ids": [
+        "c004"
+      ],
+      "items": [
+        {
+          "kind": "transfer",
+          "mode": "walk_transit",
+          "from": "hotel",
+          "to": "hotel",
+          "approx_min": 30,
+          "distance_km": null
+        },
+        {
+          "kind": "place",
+          "place_id": "sensoji-temple",
+          "cluster_id": "c004",
+          "minutes": 60
+        },
+        {
+          "kind": "place",
+          "place_id": "kaminarimon",
+          "cluster_id": "c004",
+          "minutes": 25
+        },
+        {
+          "kind": "place",
+          "place_id": "asakusa-nakamise",
+          "cluster_id": "c004",
+          "minutes": 30
+        }
+      ]
+    },
+    {
+      "day": 7,
+      "date": "2027-04-08",
+      "base_id": "b2",
+      "kind": "standard",
+      "usable_from": "09:30",
+      "usable_until": "21:00",
+      "usable_minutes": 690,
+      "fill_minutes": 280,
+      "fill_ratio": 0.406,
+      "rides": 0,
+      "transit_minutes": 0,
+      "cluster_ids": [
+        "c004"
+      ],
+      "items": [
+        {
+          "kind": "place",
+          "place_id": "kappabashi-dogu",
+          "cluster_id": "c004",
+          "minutes": 60
+        },
+        {
+          "kind": "place",
+          "place_id": "sumida-park",
+          "cluster_id": "c004",
+          "minutes": 40
+        },
+        {
+          "kind": "place",
+          "place_id": "uroko-tachi-bashi",
+          "cluster_id": "c004",
+          "minutes": 15
+        },
+        {
+          "kind": "place",
+          "place_id": "ryogoku-edotokyo-museum",
+          "cluster_id": "c004",
+          "minutes": 120
+        }
+      ]
+    },
+    {
+      "day": 8,
+      "date": "2027-04-09",
+      "base_id": "b2",
+      "kind": "standard",
+      "usable_from": "09:30",
+      "usable_until": "21:00",
+      "usable_minutes": 690,
+      "fill_minutes": 131,
+      "fill_ratio": 0.19,
+      "rides": 2,
+      "transit_minutes": 56,
+      "cluster_ids": [
+        "c005"
+      ],
+      "items": [
+        {
+          "kind": "transfer",
+          "mode": "walk_transit",
+          "from": "hotel",
+          "to": "c005",
+          "approx_min": 28,
+          "distance_km": 5.3
+        },
+        {
+          "kind": "place",
+          "place_id": "university-of-tokyo-hongo",
+          "cluster_id": "c005",
+          "minutes": 45
+        },
+        {
+          "kind": "place",
+          "place_id": "ochanomizu-station",
+          "cluster_id": "c005",
+          "minutes": 15
+        },
+        {
+          "kind": "transfer",
+          "mode": "walk_transit",
+          "from": "c005",
+          "to": "hotel",
+          "approx_min": 28,
+          "distance_km": 5.3
+        }
+      ]
+    },
+    {
+      "day": 9,
+      "date": "2027-04-10",
+      "base_id": "b2",
+      "kind": "standard",
+      "usable_from": "09:30",
+      "usable_until": "21:00",
+      "usable_minutes": 690,
+      "fill_minutes": 147,
+      "fill_ratio": 0.213,
+      "rides": 2,
+      "transit_minutes": 72,
+      "cluster_ids": [
+        "c017"
+      ],
+      "items": [
+        {
+          "kind": "transfer",
+          "mode": "walk_transit",
+          "from": "hotel",
+          "to": "c017",
+          "approx_min": 36,
+          "distance_km": 7.8
+        },
+        {
+          "kind": "place",
+          "place_id": "yanaka-ginza",
+          "cluster_id": "c017",
+          "minutes": 45
+        },
+        {
+          "kind": "place",
+          "place_id": "tabata-station-north",
+          "cluster_id": "c017",
+          "minutes": 15
+        },
+        {
+          "kind": "transfer",
+          "mode": "walk_transit",
+          "from": "c017",
+          "to": "hotel",
+          "approx_min": 36,
+          "distance_km": 7.8
+        }
+      ]
+    },
+    {
+      "day": 10,
+      "date": "2027-04-11",
+      "base_id": "b2",
+      "kind": "standard",
+      "usable_from": "09:30",
+      "usable_until": "21:00",
+      "usable_minutes": 690,
+      "fill_minutes": 149,
+      "fill_ratio": 0.216,
+      "rides": 2,
+      "transit_minutes": 74,
+      "cluster_ids": [
+        "c012"
+      ],
+      "items": [
+        {
+          "kind": "transfer",
+          "mode": "walk_transit",
+          "from": "hotel",
+          "to": "c012",
+          "approx_min": 37,
+          "distance_km": 8.1
+        },
+        {
+          "kind": "place",
+          "place_id": "national-police-agency",
+          "cluster_id": "c012",
+          "minutes": 40
+        },
+        {
+          "kind": "place",
+          "place_id": "chidorigafuchi-police-box",
+          "cluster_id": "c012",
+          "minutes": 20
+        },
+        {
+          "kind": "transfer",
+          "mode": "walk_transit",
+          "from": "c012",
+          "to": "hotel",
+          "approx_min": 37,
+          "distance_km": 8.1
+        }
+      ]
+    },
+    {
+      "day": 11,
+      "date": "2027-04-12",
+      "base_id": "b2",
+      "kind": "departure",
+      "usable_from": "09:30",
+      "usable_until": "14:40",
+      "usable_minutes": 310,
+      "fill_minutes": 0,
+      "fill_ratio": 0.0,
+      "rides": 0,
+      "transit_minutes": 0,
+      "cluster_ids": [],
+      "items": []
+    }
+  ],
+  "legs": [
+    {
+      "from_base": "b1",
+      "to_base": "b2",
+      "mode": "local_transit",
+      "approx_hours": 0.5,
+      "source": "estimate"
+    }
+  ],
+  "warnings": [
+    {
+      "code": "ESTIMATE_ONLY",
+      "severity": "info"
+    }
+  ]
+}

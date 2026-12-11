@@ -1,0 +1,25 @@
+{
+  "op": "composite",
+  "credits": 80,
+  "placeholder": true,
+  "lines": [
+    {
+      "op": "itinerary_day",
+      "units": 11,
+      "credits": 66
+    },
+    {
+      "op": "itinerary_overhead",
+      "units": 1,
+      "credits": 10
+    },
+    {
+      "op": "hotel_proposal",
+      "units": 2,
+      "credits": 4
+    }
+  ],
+  "affordable": true,
+  "from_daily": 80,
+  "from_packs": 0
+}

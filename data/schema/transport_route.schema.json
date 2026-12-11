@@ -1,0 +1,142 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Transport route",
+  "description": "How to get from an airport to a city area or cluster (data bank table added 2026-12-09). Approximate minutes and cost range with a source, never a timetable. to_area is a cluster id (c001...) or a city name.",
+  "type": "object",
+  "required": [
+    "id",
+    "type",
+    "country",
+    "status",
+    "sources",
+    "verified_by",
+    "verified_on",
+    "updated",
+    "from_airport",
+    "to_area",
+    "mode",
+    "typical_minutes",
+    "cost_jpy_min",
+    "cost_jpy_max",
+    "howto_note",
+    "last_checked"
+  ],
+  "additionalProperties": false,
+  "properties": {
+    "id": {
+      "type": "string",
+      "pattern": "^[a-z0-9]+(-[a-z0-9]+)*$"
+    },
+    "type": {
+      "const": "transport_route"
+    },
+    "country": {
+      "type": "string",
+      "pattern": "^[A-Z]{2}$"
+    },
+    "status": {
+      "enum": [
+        "draft",
+        "checked",
+        "verified"
+      ]
+    },
+    "sources": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "url",
+          "supports",
+          "accessed"
+        ],
+        "additionalProperties": false,
+        "properties": {
+          "url": {
+            "type": "string",
+            "pattern": "^https?://\\S+$"
+          },
+          "supports": {
+            "type": "string",
+            "minLength": 1
+          },
+          "accessed": {
+            "type": "string",
+            "pattern": "^\\d{4}-\\d{2}-\\d{2}$"
+          }
+        }
+      }
+    },
+    "verified_by": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "verified_on": {
+      "type": [
+        "string",
+        "null"
+      ],
+      "pattern": "^\\d{4}-\\d{2}-\\d{2}$"
+    },
+    "updated": {
+      "type": "string",
+      "pattern": "^\\d{4}-\\d{2}-\\d{2}$"
+    },
+    "notes": {
+      "type": "string"
+    },
+    "from_airport": {
+      "type": "string",
+      "pattern": "^[A-Z]{3}$"
+    },
+    "to_area": {
+      "type": "string",
+      "minLength": 1
+    },
+    "mode": {
+      "enum": [
+        "train",
+        "limousine-bus",
+        "shuttle",
+        "taxi"
+      ]
+    },
+    "typical_minutes": {
+      "type": "integer",
+      "minimum": 1,
+      "maximum": 600
+    },
+    "cost_jpy_min": {
+      "type": "integer",
+      "minimum": 0
+    },
+    "cost_jpy_max": {
+      "type": "integer",
+      "minimum": 0
+    },
+    "howto_note": {
+      "type": "string",
+      "minLength": 1,
+      "maxLength": 600
+    },
+    "booking_url": {
+      "type": [
+        "string",
+        "null"
+      ],
+      "pattern": "^https?://\\S+$"
+    },
+    "late_night_note": {
+      "type": "string"
+    },
+    "luggage_note": {
+      "type": "string"
+    },
+    "last_checked": {
+      "type": "string",
+      "pattern": "^\\d{4}-\\d{2}-\\d{2}$"
+    }
+  }
+}

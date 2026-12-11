@@ -1,5 +1,5 @@
 {
- "generated_on": "2026-12-05",
+ "generated_on": "2026-12-09",
  "generator": "scripts/build-index.mjs",
  "note": "Only verified records. The planner reads this file; it never reads data/*.json at runtime.",
  "counts": {
@@ -8,7 +8,10 @@
   "hotels": 118,
   "events": 45,
   "walk_pairs": 889,
-  "clusters": 75
+  "clusters": 75,
+  "venues": 0,
+  "tickets": 0,
+  "transport_routes": 0
  },
  "filters": {
   "anime": [
@@ -42764,5 +42767,8 @@
    "official_url": "https://wonfes.jp/specialsite/",
    "confirmed_for_year": 2027
   }
- ]
+ ],
+ "venues": [],
+ "tickets": [],
+ "transport_routes": []
 }

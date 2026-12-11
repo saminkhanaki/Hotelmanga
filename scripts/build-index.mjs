@@ -30,6 +30,9 @@ const anime = onlyVerified(rd('anime'));
 const locations = onlyVerified(rd('locations'));
 const hotels = onlyVerified(rd('hotels'));
 const events = onlyVerified(rd('events'));
+const venues = onlyVerified(rd('venues'));
+const tickets = onlyVerified(rd('tickets'));
+const transportRoutes = onlyVerified(rd('transport_routes'));
 
 const locById = new Map(locations.map((l) => [l.id, l]));
 const hotelById = new Map(hotels.map((h) => [h.id, h]));
@@ -57,6 +60,8 @@ const kmBetween = (a, b) => {
 };
 
 // ---------------------------------------------------------------- hotels
+const HOTEL_BANK_FIELDS = ['styles_confirmed', 'nightly_usd_min', 'nightly_usd_max', 'agoda_hotel_id', 'google_place_id', 'pet_friendly', 'allows_children',
+  'children_note', 'is_capsule', 'gender_policy', 'nearest_station', 'station_walk_min', 'checkin_note', 'luggage_note'];
 const hotelsOut = hotels.map((h) => {
   const places = (h.location_ids || []).map((x) => {
     const l = locById.get(x.id);
@@ -75,7 +80,12 @@ const hotelsOut = hotels.map((h) => {
     };
   }).filter((p) => p.minutes_walk <= WALK_MAX).sort((a, b) => a.minutes_walk - b.minutes_walk);
 
-  const links = CL.hotels[h.id] || [];
+  // per-cluster mood and extra points (Part-4-hotel-bank-scoring.md) are merged into the cluster links
+  const scoreOf = new Map((h.cluster_scores || []).map((c) => [c.cluster_id, c]));
+  const links = (CL.hotels[h.id] || []).map((l) => {
+    const sc = scoreOf.get(l.cluster_id);
+    return sc ? { ...l, mood_user: sc.mood_user ?? null, mood_claude: sc.mood_claude ?? null, extra_points: sc.extra_points ?? 0, extra_direct: !!sc.extra_direct } : l;
+  });
   // anime of the places of the clusters the guest can reach (home + reachable)
   const reachAnime = new Set();
   for (const l of links) for (const pid of clusterById.get(l.cluster_id)?.place_ids || []) for (const a of locById.get(pid)?.anime_ids || []) reachAnime.add(a);
@@ -108,6 +118,8 @@ const hotelsOut = hotels.map((h) => {
     cluster_anime_ids: [...reachAnime].sort(),
     locations: places,
     booking: h.booking || null,
+    // traveller-need and price fields from the data bank (only present when the record has them)
+    ...Object.fromEntries(HOTEL_BANK_FIELDS.filter((k) => h[k] !== undefined).map((k) => [k, h[k]])),
   };
 });
 
@@ -244,6 +256,15 @@ const cityList = [...cities.values()].map((c) => ({
   hotel_ids: c.hotel_ids.sort(),
 })).sort((a, b) => b.hotel_count + b.location_count - (a.hotel_count + a.location_count) || a.id.localeCompare(b.id));
 
+// ---------------------------------------------------------------- data bank tables (venues, tickets, airport transport)
+const pick = (r, keys) => Object.fromEntries(keys.filter((k) => r[k] !== undefined).map((k) => [k, r[k]]));
+const venuesOut = venues.map((v) => pick(v, ['id', 'name_en', 'name_jp', 'kind', 'cluster_id', 'also_cluster_ids', 'google_place_id', 'lat', 'lng', 'nearest_hotel_ids', 'walk_min_from_hotel',
+  'price_band', 'hours_note', 'closed_days', 'reservation_needed', 'reservation_url', 'solo_friendly', 'vegetarian_option', 'halal_note', 'anime_ids', 'why_pick', 'map_url'])).sort((a, b) => a.id.localeCompare(b.id));
+const ticketsOut = tickets.map((t) => pick(t, ['id', 'target_type', 'target_id', 'target_name', 'title', 'official_url', 'affiliate_url', 'sale_opens_rule', 'sells_out_risk', 'needs_passport_name',
+  'price_note', 'language_note', 'book_how_far_ahead', 'last_checked'])).sort((a, b) => a.id.localeCompare(b.id));
+const transportOut = transportRoutes.map((t) => pick(t, ['id', 'from_airport', 'to_area', 'mode', 'typical_minutes', 'cost_jpy_min', 'cost_jpy_max', 'howto_note', 'booking_url', 'late_night_note',
+  'luggage_note', 'last_checked'])).sort((a, b) => a.id.localeCompare(b.id));
+
 const index = {
   generated_on: TODAY,
   generator: 'scripts/build-index.mjs',
@@ -255,13 +276,16 @@ const index = {
     events: eventsOut.length,
     walk_pairs: walk.size,
     clusters: CL.clusters.length,
+    venues: venuesOut.length,
+    tickets: ticketsOut.length,
+    transport_routes: transportOut.length,
   },
   filters: {
     anime: animeOut.map((a) => ({ id: a.id, title_en: a.title_en, title_jp: a.title_jp, location_count: a.location_ids.length, hotel_count: a.hotel_ids.length, event_count: a.event_ids.length })),
     hotel_categories: [...countBy(hotelsOut, (h) => h.categories)].map(([id, count]) => ({ id, count })).sort((a, b) => b.count - a.count || a.id.localeCompare(b.id)),
     hotel_interests: [...countBy(hotelsOut, (h) => h.interests)].map(([id, count]) => ({ id, count })).sort((a, b) => b.count - a.count || a.id.localeCompare(b.id)),
     location_interests: [...countBy(locationsOut, (l) => l.interests)].map(([id, count]) => ({ id, count })).sort((a, b) => b.count - a.count || a.id.localeCompare(b.id)),
-    price_bands: [...countBy(hotelsOut, (h) => [h.price_band])].map(([id, count]) => ({ id, count })).sort((a, b) => a.id.localeCompare(b.id)),
+    price_bands: [...countBy(hotelsOut, (h) => [h.price_band || 'unspecified'])].map(([id, count]) => ({ id, count })).sort((a, b) => a.id.localeCompare(b.id)),
     prefectures: [...countBy([...hotelsOut, ...locationsOut], (x) => [x.prefecture])].map(([id, count]) => ({ id, count })).sort((a, b) => b.count - a.count || a.id.localeCompare(b.id)),
     cities: cityList.map((c) => ({ id: c.id, prefecture: c.prefecture, city: c.city, hotel_count: c.hotel_count, location_count: c.location_count, event_count: c.event_count })),
   },
@@ -271,6 +295,9 @@ const index = {
   locations: locationsOut,
   hotels: hotelsOut,
   events: eventsOut,
+  venues: venuesOut,
+  tickets: ticketsOut,
+  transport_routes: transportOut,
 };
 
 const outFile = path.join(dataDir, 'index.json');

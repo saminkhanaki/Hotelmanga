@@ -1,0 +1,44 @@
+{
+  "schema_version": 2,
+  "anime_ids": [],
+  "culture_mix": "equal",
+  "origin": null,
+  "travellers": {
+    "men": 0,
+    "women": 2,
+    "child_ages": [],
+    "pet": false
+  },
+  "flight_mode": "own_tickets",
+  "cabins": [
+    "economy"
+  ],
+  "flight_ranking": "balanced",
+  "dates": {
+    "start_date": "2027-10-03",
+    "end_date": "2027-10-15",
+    "month": null,
+    "nights": null
+  },
+  "nightly_cap_jpy": null,
+  "total_budget": {
+    "amount_jpy": 900000,
+    "scope": "everything"
+  },
+  "stay_styles": [
+    "ryokan",
+    "general"
+  ],
+  "stay_free_text": null,
+  "stay_hints": [],
+  "hotel_mode": null,
+  "pace": "relaxed",
+  "transport": "mix",
+  "side_interests": [
+    "onsen",
+    "food"
+  ],
+  "first_trip": false,
+  "seed": null,
+  "locale": "en"
+}

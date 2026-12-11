@@ -1,0 +1,71 @@
+{
+  "offers": [
+    {
+      "offer_id": "gru-nrt-0614-0620-a",
+      "outbound": {
+        "from": "GRU",
+        "to": "NRT",
+        "depart_local": "2027-06-13T12:00",
+        "arrive_local": "2027-06-14T12:00",
+        "assumed_time": true,
+        "duration_min": null,
+        "stops": null,
+        "carrier": null
+      },
+      "inbound": {
+        "from": "NRT",
+        "to": "GRU",
+        "depart_local": "2027-06-20T12:00",
+        "arrive_local": "2027-06-20T12:00",
+        "assumed_time": true,
+        "duration_min": null,
+        "stops": null,
+        "carrier": null
+      },
+      "price": {
+        "amount": 405000,
+        "currency": "JPY",
+        "approx": true
+      },
+      "price_kind": "cached_approx",
+      "rank_tags": [
+        "cheapest",
+        "fastest",
+        "balanced"
+      ],
+      "total_minutes": null,
+      "nights": 6,
+      "provider_ref": "tp:gru-nrt-0614-0620-a"
+    }
+  ],
+  "no_result_reason": null,
+  "shift_days_tried": 0,
+  "airports_tried": [
+    "NRT"
+  ],
+  "exhausted": false,
+  "warnings": [
+    {
+      "code": "ASSUMED_FLIGHT_TIME",
+      "severity": "warn"
+    },
+    {
+      "code": "SHORT_STAY",
+      "severity": "info",
+      "params": {
+        "nights": 6
+      }
+    }
+  ],
+  "choice": null,
+  "links": {
+    "b-flight-gru-nrt-0614-0620-a": [
+      {
+        "label": "Check this fare",
+        "url": "https://example.com/go/aviasales?t=gru-nrt-0614-0620-a",
+        "partner": "aviasales",
+        "sponsored": true
+      }
+    ]
+  }
+}

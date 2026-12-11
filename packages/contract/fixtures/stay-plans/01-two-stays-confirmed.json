@@ -1,0 +1,26 @@
+{
+  "stays": [
+    {
+      "stay_id": "s1",
+      "base_id": "b1",
+      "category": "capsule-cyberpunk",
+      "nights": 5,
+      "check_in": "2027-04-02",
+      "check_out": "2027-04-07",
+      "status": "confirmed",
+      "hotel_id": "9h-nine-hours-suidobashi"
+    },
+    {
+      "stay_id": "s2",
+      "base_id": "b2",
+      "category": "ryokan",
+      "nights": 5,
+      "check_in": "2027-04-07",
+      "check_out": "2027-04-12",
+      "status": "confirmed",
+      "hotel_id": "ryokan-asakusa-shigetsu"
+    }
+  ],
+  "hotel_changes": 1,
+  "warnings": []
+}

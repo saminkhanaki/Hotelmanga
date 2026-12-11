@@ -1,0 +1,30 @@
+{
+  "stay_id": "s1",
+  "hotel_id": null,
+  "mode": "planner",
+  "total_price": null,
+  "nightly_price": null,
+  "price_kind": "unknown",
+  "fit": "ok",
+  "reason": "We have no stay of our own in this area yet, so this opens an area search.",
+  "book_ref": {
+    "ref_id": "b-area-s1",
+    "kind": "area_search",
+    "target_id": null,
+    "params": {
+      "area": "Tokyo Bunkyo",
+      "checkin": "2027-06-14",
+      "checkout": "2027-06-20",
+      "adults": 1
+    }
+  },
+  "seen_hotel_ids": [],
+  "exhausted": false,
+  "warnings": [
+    {
+      "code": "NO_HOME_HOTEL",
+      "severity": "warn",
+      "stay_id": "s1"
+    }
+  ]
+}
