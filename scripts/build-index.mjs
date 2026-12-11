@@ -285,7 +285,7 @@ const index = {
     hotel_categories: [...countBy(hotelsOut, (h) => h.categories)].map(([id, count]) => ({ id, count })).sort((a, b) => b.count - a.count || a.id.localeCompare(b.id)),
     hotel_interests: [...countBy(hotelsOut, (h) => h.interests)].map(([id, count]) => ({ id, count })).sort((a, b) => b.count - a.count || a.id.localeCompare(b.id)),
     location_interests: [...countBy(locationsOut, (l) => l.interests)].map(([id, count]) => ({ id, count })).sort((a, b) => b.count - a.count || a.id.localeCompare(b.id)),
-    price_bands: [...countBy(hotelsOut, (h) => [h.price_band])].map(([id, count]) => ({ id, count })).sort((a, b) => a.id.localeCompare(b.id)),
+    price_bands: [...countBy(hotelsOut, (h) => [h.price_band || 'unspecified'])].map(([id, count]) => ({ id, count })).sort((a, b) => a.id.localeCompare(b.id)),
     prefectures: [...countBy([...hotelsOut, ...locationsOut], (x) => [x.prefecture])].map(([id, count]) => ({ id, count })).sort((a, b) => b.count - a.count || a.id.localeCompare(b.id)),
     cities: cityList.map((c) => ({ id: c.id, prefecture: c.prefecture, city: c.city, hotel_count: c.hotel_count, location_count: c.location_count, event_count: c.event_count })),
   },

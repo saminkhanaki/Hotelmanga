@@ -244,7 +244,7 @@ function toNewHotel(g) {
   const anime = new Set(); for (const cid2 of g.scores.keys()) clusterAnime(cid2).forEach((a) => anime.add(a));
   const missing = [], review = [];
   const priceBand = g.overrides.price_band;
-  if (!priceBand) missing.push('price_band');
+  // price_band is optional and rough: hotel prices move a lot, so the planner uses live prices. Never a blocker.
   if (!g.overrides.prefecture) review.push(`prefecture/city taken from the name of cluster ${cid}: check them`);
   const rec = {
     id: g.id, type: 'hotel', country: 'JP', status: g.status === 'verified' ? 'draft' : g.status, // a new hotel is verified only after the enrichment is reviewed
@@ -254,7 +254,7 @@ function toNewHotel(g) {
     categories: g.overrides.categories ? list(g.overrides.categories) : [...cats], ...(g.overrides.styles_confirmed ? { styles_confirmed: list(g.overrides.styles_confirmed) } : {}),
     prefecture: g.overrides.prefecture || place.prefecture, city: g.overrides.city || place.city,
     lat: g.maps ? g.maps.lat : null, lng: g.maps ? g.maps.lng : null, coord_source: g.maps ? 'maps-link' : 'none',
-    price_band: priceBand, anime_ids: [...anime].sort(), listed_on_stay: false,
+    ...(priceBand ? { price_band: priceBand } : {}), anime_ids: [...anime].sort(), listed_on_stay: false,
     ...g.flags, cluster_scores: [...g.scores.values()],
   };
   if (!rec.prefecture) missing.push('prefecture');
