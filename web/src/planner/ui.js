@@ -7,7 +7,7 @@ export function buildDB(index) {
   const hid = new Map(index.hotels.map((h) => [h.id, h]));
   const C = {};
   for (const c of index.clusters) {
-    const hs = (c.home_hotels || []).map((x) => { const h = hid.get(x.hotel_id ?? x); return h ? [h.name_en, h.categories || [], h.price_band, h.guest_rating ? h.guest_rating.score : null, Math.round((x.distance_km ?? 1) * 10) / 10, h.id] : null; }).filter(Boolean);
+    const hs = (c.home_hotels || []).map((x) => { const h = hid.get(x.hotel_id ?? x); return h && !h.closed ? [h.name_en, h.categories || [], h.price_band, h.guest_rating ? h.guest_rating.score : null, Math.round((x.distance_km ?? 1) * 10) / 10, h.id] : null; }).filter(Boolean);
     const r = (c.reachable_hotels || [])[0]; const rh = r && hid.get(r.hotel_id ?? r);
     C[c.id] = { n: c.name.split(' - ')[0], u: c.area === 'urban' ? 1 : 0, la: c.centre.lat, lo: c.centre.lng, h: hs, nr: rh ? [rh.name_en, r.distance_km] : null };
   }
@@ -18,7 +18,7 @@ const H = new Map(index.hotels.map((h) => [h.id, h]));
 
 const log=document.getElementById('log'),$=s=>document.querySelector(s);
 const STEPS=['Anime','Origin & travellers','Dates','Flights','Anime vs culture','Stay & budget','Optional','Route sketches','Hotels','Final plan'];
-const EVENTS=index.events.map((e)=>[e.id,e.name,e.anime_ids||[],e.recurrence,e.start,e.end,e.city]);
+const EVENTS=index.events.map((e)=>[e.id,e.name,e.anime_ids||[],e.recurrence,e.start,e.end,e.city,e.official_url||null,e.lat,e.lng,e.venue||null,e.ticket_url||null]);
 function step(i){$('#stepl').textContent='Step '+(i+1)+'/'+STEPS.length;}
 let NEWTURN=false; // after the visitor answers, show the START of the next content instead of jumping to the bottom
 function el(h,c){const d=document.createElement('div');d.className=c||'';d.innerHTML=h;log.appendChild(d);
@@ -69,7 +69,7 @@ function q5(){step(1);bot('Who is travelling? Enter how many men, women and chil
   bot('I set <b>'+txt()+(G.pet?', with a pet':'')+'</b>. Change it with the + and − buttons if needed, then press Continue.');return true};
  PEND={sel:new Set([1]),w,anime:false,label:()=>txt()+(G.pet?', with a pet':''),next:()=>{
   if(G.men+G.women+G.kids===0){bot('Please add at least one traveller.');q5();return}
-  S.who=txt();S.pax=G.men+G.women+G.kids;S.kids=G.kids>0;S.pets=G.pet;
+  S.who=txt();S.pax=G.men+G.women+G.kids;S.nAd=Math.max(1,G.men+G.women);S.nCh=G.kids;S.kids=G.kids>0;S.pets=G.pet;
   S.needs=[];if(G.pet)S.needs.push('Travelling with a pet');if(G.men===0&&G.women>0)S.needs.push('Women only');if(G.women===0&&G.men>0)S.needs.push('Men only');
   bot('Which cabin for the flights? Pick one or more.','Engine: asked first so the flight search ranks the right fares. If nothing is found in a chosen class, the planner says so and shows the other classes (Samin, 2026-12-06).');
   chips(['Economy','Premium economy','Business / First'],{multi:true,next:c=>{S.cabin=c;qDates()}})}};setSend()}
@@ -468,13 +468,21 @@ function flightButtons(links){const L=(links||[]).filter(l=>/^https:\/\//.test(l
  if(!L.length)return '<br>Price not available here. Check the site of your airline or a flight search site.';
  return `<br>See this flight, its price and conditions (opens in a new tab). The exact price is confirmed on the booking site at payment.<div class="plat">${L.map(l=>{const [t,c]=FLIGHT_PLAT[l.platform]||[l.platform[0],'#555'];return `<a class="pbtn" href="${l.url}" target="_blank" rel="sponsored noopener" title="Open on ${l.platform}" aria-label="See this flight on ${l.platform}"><span class="pi" style="background:${c}">${t}</span>${l.platform}</a>`}).join('')}</div>`}
 const PLAT={'Agoda':['A','#e0003c'],'Trip.com':['T','#287dfa'],'Booking.com':['B','#003b95'],'Hotels.com':['H','#d32f2f']};
-function platButtons(h,price){const rec=h[5]?H.get(h[5]):null;const links=rec?partnerLinks(rec):[];
- const ag=price&&price.link;const L=links.map(([n,u])=>[n,n==='Agoda'&&ag?ag:u]).filter(([n,u])=>/^https:\/\//.test(u||''));
+const stayDates=(p,i)=>{const start=S.start?addD(S.start,0):UTC(2027,4,10);let off=0;for(let k=0;k<i;k++)off+=p.regions[k].nights;const ci=addD(start,off);return {ci:isoD(ci),co:isoD(addD(ci,p.regions[i].nights)),n:p.regions[i].nights,ad:S.nAd||S.pax||2,ch:S.nCh||0}};
+// Put the traveller's dates and guests into a platform link (Agoda, Trip.com, Booking.com). Hotels.com is left as is.
+function withStay(name,url,st){if(!st||!/^https:\/\//.test(url||''))return url;
+ const add=(u,o)=>{try{const x=new URL(u);for(const k in o)x.searchParams.set(k,o[k]);return x.toString()}catch(e){return u}};
+ if(name==='Booking.com')return add(url,{checkin:st.ci,checkout:st.co,group_adults:st.ad,group_children:st.ch,no_rooms:1});
+ if(name==='Agoda')return add(url,{checkIn:st.ci,checkOut:st.co,los:st.n,rooms:1,adults:st.ad,children:st.ch});
+ if(name==='Trip.com'){if(/trip\.com\/t\//.test(url))return url;return add(url,{checkIn:st.ci,checkOut:st.co,adult:st.ad,children:st.ch,crn:1})}
+ return url}
+function platButtons(h,price,st){const rec=h[5]?H.get(h[5]):null;const links=rec?partnerLinks(rec):[];
+ const ag=price&&price.link;const L=links.map(([n,u])=>[n,withStay(n,n==='Agoda'&&ag?ag:u,st)]).filter(([n,u])=>/^https:\/\//.test(u||''));
  if(!L.length)return '<p class="fine">No booking link for this stay yet. Please book on your usual site.</p>';
  return `<div class="plat">${L.map(([n,u])=>{const [t,c]=PLAT[n]||[n[0],'#555'];return `<a class="pbtn" href="${u}" target="_blank" rel="sponsored noopener" title="Open on ${n}" aria-label="Open this stay on ${n}"><span class="pi" style="background:${c}">${t}</span>${n}</a>`}).join('')}</div>`}
 async function stayPrices(p,i,list){if(!api.has('hotel_price'))return null;
  const start=S.start?addD(S.start,0):UTC(2027,4,10);let off=0;for(let k=0;k<i;k++)off+=p.regions[k].nights;const ci=addD(start,off);
- const res=await api.post('hotel-prices',{hotels:list.map(h=>({id:h[5],name:h[0],prefecture:(H.get(h[5])||{}).prefecture,agoda_hotel_id:(H.get(h[5])||{}).agoda_hotel_id||null})),checkin:isoD(ci),checkout:isoD(addD(ci,p.regions[i].nights)),adults:S.pax||2,children:S.kids?1:0,currency:'USD'});
+ const res=await api.post('hotel-prices',{hotels:list.map(h=>({id:h[5],name:h[0],prefecture:(H.get(h[5])||{}).prefecture,agoda_hotel_id:(H.get(h[5])||{}).agoda_hotel_id||null})),checkin:isoD(ci),checkout:isoD(addD(ci,p.regions[i].nights)),adults:S.nAd||S.pax||2,children:S.nCh||0,currency:'USD'});
  console.log('[planner] hotel prices region',i,res&&res.prices?Object.keys(res.prices).length+' priced of '+list.length:JSON.stringify(res));
  return res&&res.prices?res.prices:null}
 async function hotels(){step(8);const p=getPlan(S.sk||0);
@@ -501,7 +509,7 @@ async function hotels(){step(8);const p=getPlan(S.sk||0);
   if(list.length>1)el('<span class="fine">Tap a stay to choose it for your plan (the first one is chosen for you). Check the booking sites first if you like. You can change your choice until you press Continue.</span>','');
   const g=el('','cards');
   list.forEach((h,j)=>{const n=pr(h);const priceHtml=n!=null?`<p class="price"><b>About $${n} per night</b> <span class="fine">average for your dates (Agoda). Check the exact price on the booking site.</span></p>`:`<p class="price"><b>${prices?'Availability not confirmed':'Price not available here'}</b> <span class="fine">${prices?'we could not check this stay live for your dates. Check the booking site.':'check the booking site. Live prices are not connected.'}</span></p>`;
-   const card=gc(g,`<div class="pn"><h4>${h[0]}</h4>${r.hotel.want&&r.hotel.isM(h)?'<span class="badge" style="background:var(--cy);color:#04121a">your style</span>':''}${h[3]?`<span class="badge">${h[3]} · Agoda</span>`:''}</div><p>${h[1].map(c=>`<span class="badge">${catName(c)}</span>`).join('')}<span class="badge">${h[2][0].toUpperCase()+h[2].slice(1)}</span></p><p>About ${h[4]} km from the places, ${r.hotel.u?'by metro or on foot':'by car or taxi'}.</p>${priceHtml}${platButtons(h,prices&&prices[h[5]])}<a class="stay-big" href="/stay/${h[5]}/" target="_blank" rel="noopener">See this stay on HotelManga →</a>`,'hot card '+(j?'':'pick'));card.style.cursor='pointer';card.onclick=e=>{if(e.target.closest('a'))return;r.chosen=h;[...g.children].forEach(c=>c.classList.toggle('pick',c===card))}})}
+   const card=gc(g,`<div class="pn"><h4>${h[0]}</h4>${r.hotel.want&&r.hotel.isM(h)?'<span class="badge" style="background:var(--cy);color:#04121a">your style</span>':''}${h[3]?`<span class="badge">${h[3]} · Agoda</span>`:''}</div><p>${h[1].map(c=>`<span class="badge">${catName(c)}</span>`).join('')}<span class="badge">${h[2][0].toUpperCase()+h[2].slice(1)}</span></p><p>About ${h[4]} km from the places, ${r.hotel.u?'by metro or on foot':'by car or taxi'}.</p>${priceHtml}${platButtons(h,prices&&prices[h[5]],stayDates(p,i))}<a class="stay-big" href="/stay/${h[5]}/" target="_blank" rel="noopener">See this stay on HotelManga →</a>`,'hot card '+(j?'':'pick'));card.style.cursor='pointer';card.onclick=e=>{if(e.target.closest('a'))return;r.chosen=h;[...g.children].forEach(c=>c.classList.toggle('pick',c===card))}})}
  bot('Booking buttons are affiliate links: we may earn a commission at no extra cost to you.');
  chips(['Continue with my chosen stays','Change my stay preferences'],{next:s=>{if(s[0].startsWith('Change'))q2();else plan()}})}
 function plan(){step(9);const p=getPlan(S.sk||0);const month=(S.m&&S.m!=='Not sure')?S.m:'your dates';
@@ -518,8 +526,11 @@ function plan(){step(9);const p=getPlan(S.sk||0);const month=(S.m&&S.m!=='Not su
  const stayEnd=()=>{const lr=p.regions[p.regions.length-1];return `🏨 Check out of <b>${hotN(lr)}</b> at 11:00, then go to the airport for your flight home (be there 3 h before departure).`};
  (S.evGo||[]).forEach(x=>{const inW=p.days.filter(d=>!d.evd&&d.n>=x.nLo&&d.n<=x.nHi&&d.n<=S.days);const ord=inW.filter(d=>!d.first&&!d.xfer&&!d.free);const inEv=inW.filter(d=>p.regions[d.regionIdx].city===x.e[6]||(DB.C[d.base&&d.base.cid]&&DB.C[d.base.cid].n.split(' / ').includes(x.e[6])));const c=(inEv.length?inEv:(ord.length?ord:inW)).sort((a,b)=>((a.xfer||a.first)?5:0)+Math.abs(a.n-x.dayN)-(((b.xfer||b.first)?5:0)+Math.abs(b.n-x.dayN)))[0];if(c)c.evd={...x,base:!(p.regions[c.regionIdx].city===x.e[6]||(c.base&&DB.C[c.base.cid]&&DB.C[c.base.cid].n.split(' / ').includes(x.e[6])))}});
  p.days.forEach(day=>{const r=p.regions[day.regionIdx],d=day.d;const u=d.u;
-  if(day.evd){const x=day.evd;const q=`https://www.google.com/maps/search/${encodeURIComponent(x.e[6]+' '+x.e[1])}`;
-   html+=`<div class="day"><h4>Day ${day.n} · ${dt(day.n)} · Event day · ${x.e[6]}</h4><div class="it stay">${stay(day,r)}</div><div class="it"><span class="badge">event day you chose</span>${x.base?'<span class="badge">your base is '+r.city+': about 1-2 h each way by rail, check Navitime</span>':''}</div><div class="it"><b>${x.e[1]}</b> runs ${fmtD(x.st)}${x.en>x.st?' to '+fmtD(x.en):''}. Today belongs to the event; check the official programme for times. <a href="${q}" target="_blank" style="color:var(--cy)">open in Google Maps</a></div><div class="it"><b>Lunch and evening</b>: around the event area, you decide on the spot.</div></div>`;return}
+  if(day.evd){const x=day.evd;const e=x.e;const bc=DB.C[r.baseCid];const far=x.base&&bc&&e[8]!=null?rail(km(bc.la,bc.lo,e[8],e[9])):0;
+   const L=(u,t)=>`<a href="${u}" target="_blank" rel="noopener" style="color:var(--cy)">${t}</a>`;
+   const links=[e[7]?L(e[7],'official event page'):'',e[11]?L(e[11],'tickets'):'',(e[8]!=null&&e[9]!=null)?L(`https://www.google.com/maps/search/?api=1&query=${e[8]},${e[9]}`,'exact spot on the map'):''].filter(Boolean);
+   const farTxt=far>2.5?`<div class="it"><span class="badge">heads-up: ${e[6]} is about ${far} h each way from ${r.city} by rail</span> That is not a realistic day trip. Plan to sleep in ${e[6]} for this day (or choose another event). Check Navitime for the real timetable.</div>`:'';
+   html+=`<div class="day"><h4>Day ${day.n} · ${dt(day.n)} · Event day · ${e[6]}</h4><div class="it stay">${stay(day,r)}</div><div class="it"><span class="badge">event day you chose</span>${x.base&&far<=2.5?'<span class="badge">your base is '+r.city+': about '+(far||1.5)+' h each way by rail, check Navitime</span>':''}</div>${farTxt}<div class="it"><b>${e[1]}</b>${e[10]?' · '+e[10]:''} runs ${fmtD(x.st)}${x.en>x.st?' to '+fmtD(x.en):''}. Today belongs to the event; check the official programme for times and for tickets.${links.length?'<br>'+links.join(' · '):'<br><span style="color:var(--soft)">We have no official link for this event yet.</span>'}</div><div class="it"><b>Lunch and evening</b>: around the event area, you decide on the spot.</div></div>`;return}
   if(day.live){const q=t=>`https://www.google.com/maps/search/${t}/@${day.la},${day.lo},14z`;
    html+=`<div class="day"><h4>Day ${day.n} · ${dt(day.n)} · Non-anime day · ${r.city}</h4><div class="it stay">${stay(day,r)}</div><div class="it"><span class="badge">non-anime day: top sights found live</span></div><div class="it"><b>Top-rated sights in ${r.city}</b>: a few well-reviewed places for this day, read live when you open the plan from Google Places (place IDs only are stored) and Wikivoyage/Wikipedia (with attribution). <span style="color:var(--soft)">Suggestion, not verified by us.</span> · <a href="${q('tourist+attractions')}" target="_blank" style="color:var(--cy)">see them in Google Maps</a></div><div class="it"><b>Lunch nearby</b>: <a href="${q('restaurants')}" target="_blank" style="color:var(--cy)">restaurants and cafés around here</a></div><div class="it"><b>Evening</b>: <a href="${q('izakaya')}" target="_blank" style="color:var(--cy)">izakaya, bars and night views</a>. You decide on the spot.</div></div>`;return}
   if(day.free){const T={arrive:['Arrival day','Land, check in and settle. Easy dinner near the hotel and an early night; tomorrow you travel on.'],return:['Last night near the airport','Back near your departure airport: souvenirs, last favourite meals, packing. Easy transfer for your flight home.'],start:['Arrive · rest day','Slow start after the flight: check in, short walk around the hotel, an easy dinner. Early night to beat jet lag.'],end:['Free day · buffer','Souvenirs, last favourite meals, packing, and an easy transfer for your flight home.'],spread:['Light day','Sleep in, laundry, cafés and shopping, or an onsen / sento. No fixed schedule.']}[day.free];
@@ -574,7 +585,7 @@ async function liveFares(pick){const out=pick.map(()=>null);const o=iataOf(S.ori
 async function livePrices(p){if(!api.has('hotel_price'))return;
  p.regions.forEach(async(r,i)=>{if(r.hotel.none)return;const list=r.hotel.list;const start=S.start?addD(S.start,0):UTC(2027,4,10);
   let off=0;for(let k=0;k<i;k++)off+=p.regions[k].nights;const ci=addD(start,off);
-  const res=await api.post('hotel-prices',{hotels:list.map(h=>({id:h[5],name:h[0],prefecture:(H.get(h[5])||{}).prefecture,agoda_hotel_id:(H.get(h[5])||{}).agoda_hotel_id||null})),checkin:isoD(ci),checkout:isoD(addD(ci,r.nights)),adults:S.pax||2,children:S.kids?1:0,currency:'USD'});
+  const res=await api.post('hotel-prices',{hotels:list.map(h=>({id:h[5],name:h[0],prefecture:(H.get(h[5])||{}).prefecture,agoda_hotel_id:(H.get(h[5])||{}).agoda_hotel_id||null})),checkin:isoD(ci),checkout:isoD(addD(ci,r.nights)),adults:S.nAd||S.pax||2,children:S.nCh||0,currency:'USD'});
   if(!res||!res.prices)return;Object.entries(res.prices).forEach(([id,v])=>{if(!v.per_night)return;document.querySelectorAll(`[data-live="${id}"]`).forEach(e=>{e.textContent=`About $${Math.round(v.per_night)} per night for these dates (live from Agoda, test)`;e.style.color='var(--cy)'});
    document.querySelectorAll(`[data-price="${id}"]`).forEach(e=>{e.textContent=`about $${Math.round(v.per_night)} / night`})})})}
 function wireActs(){log.querySelectorAll('[data-act]').forEach(b=>{if(b._w)return;b._w=1;b.onclick=async()=>{const a=b.dataset.act;

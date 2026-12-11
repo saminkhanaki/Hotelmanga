@@ -108,6 +108,7 @@ const hotelsOut = hotels.map((h) => {
     cluster_anime_ids: [...reachAnime].sort(),
     locations: places,
     booking: h.booking || null,
+    ...(h.closed === true ? { closed: true } : {}),
   };
 });
 
@@ -210,6 +211,7 @@ const eventsOut = events.map((e) => ({
   end: e.end || null,
   typical_month: e.typical_month ?? null,
   official_url: e.official_url || null,
+  ticket_url: e.ticket_url || null,
   confirmed_for_year: e.confirmed_for_year ?? null,
 }));
 
