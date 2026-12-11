@@ -21,20 +21,25 @@ const capOf = (env) => Math.max(0, Number(env.SKY_REQUEST_CAP) || 20);
 
 export class CapReached extends Error {}
 
-/** One counted request. Throws CapReached when the cap is used up. */
+/** One counted request. Throws CapReached when the cap is used up.
+ *  The counter goes up before the request; it is given back when no answer came (not reachable, timeout) or RapidAPI refused it (403, 429, 5xx), because those are not charged.
+ *  Errors say which step failed and what the API answered (never the key). */
 async function call(env, path, qs) {
-  const st = env.__store, per = period(env), cap = capOf(env);
+  const st = env.__store, per = period(env), cap = capOf(env), step = path.split('/').pop();
   if (st.used(per) >= cap) throw new CapReached();
   st.inc(per, path + ' ' + new URLSearchParams(qs).toString().slice(0, 120));
   const ctl = new AbortController(); const t = setTimeout(() => ctl.abort(), 25000);
+  const fail = (msg, status, refund) => { if (refund) st.dec(per); console.log(`[skyscrapper] ${step} failed: ${msg}`); return new ProviderError('skyscrapper', `${step}: ${msg}`, status); };
   try {
     const r = await fetch(`https://${HOST}${path}?${new URLSearchParams(qs)}`, { headers: { 'x-rapidapi-key': keyOf(env), 'x-rapidapi-host': HOST }, signal: ctl.signal });
     const text = await r.text(); let j = null; try { j = JSON.parse(text); } catch {}
-    if (!r.ok) throw new ProviderError('skyscrapper', `Sky Scrapper answered ${r.status}${r.status === 403 ? ' (key not subscribed to Sky Scrapper?)' : r.status === 429 ? ' (quota used up)' : ''}`, r.status === 429 ? 429 : 502);
+    const apiMsg = String(j?.message?.[0]?.message || j?.message || j?.error?.message || j?.error || text || '').replace(/\s+/g, ' ').slice(0, 160);
+    if (!r.ok) throw fail(`HTTP ${r.status}${r.status === 403 ? ' (key not subscribed to Sky Scrapper?)' : r.status === 429 ? ' (quota or rate limit)' : ''} ${apiMsg}`.trim(), r.status === 429 ? 429 : 502, r.status === 403 || r.status === 429 || r.status >= 500);
+    if (j?.status === false) throw fail(`the API said no: ${apiMsg}`, 502, false);
     return j;
   } catch (e) {
     if (e instanceof ProviderError) throw e;
-    throw new ProviderError('skyscrapper', e.name === 'AbortError' ? 'Sky Scrapper timed out' : 'Sky Scrapper not reachable');
+    throw fail(e.name === 'AbortError' ? 'timed out after 25 s' : 'not reachable (' + (e.cause?.code || e.message || 'network') + ')', 502, true);
   } finally { clearTimeout(t); }
 }
 

@@ -23,6 +23,7 @@ export async function handleApi(request, env) {
     return json(await provider.run(env, params));
   } catch (e) {
     if (e instanceof ProviderError) return json({ error: 'provider_error', provider: e.provider, message: e.message }, e.status);
-    return json({ error: 'server_error' }, 500);
+    console.log('[api] ' + route + ' crashed:', e && e.stack ? e.stack.split('\n').slice(0, 4).join(' | ') : e);
+    return json({ error: 'server_error', message: 'Internal error: ' + String(e && e.message || e).slice(0, 160) }, 500);
   }
 }

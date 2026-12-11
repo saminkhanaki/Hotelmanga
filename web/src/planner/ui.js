@@ -223,7 +223,7 @@ const o=[];const base=S.start,L=S.days;const span=S.flex?14:2;const WIN=S.winW>0
  const stopTx=n=>n==null?'':n?`${n} stop${n>1?'s':''}`:'direct';
  const legTx=(t,l)=>l?`${t}: <b>${fmtD(dOf(l.departAt))} ${hm(l.departAt)}</b> ${l.from} → <b>${fmtD(dOf(l.arriveAt))} ${hm(l.arriveAt)}</b> ${l.to} (local times) · ${stopTx(l.stops)}${l.durationMin?' · '+Math.floor(l.durationMin/60)+' h '+l.durationMin%60+' min':''}${l.airline?' · '+l.airline:''}`:'';
  function liveHtml(r){const q=r&&r.quota?` Live checks used: ${r.quota.used} of ${r.quota.cap}.`:'';
-  if(!r||r.error)return `<b>The live check failed.</b> ${r&&r.message?r.message+'. ':''}The cached fares above still apply.${q}`;
+  if(!r||r.error)return `<b>The live check failed.</b> <span class="fine">Reason: ${r&&r.message?r.message:(r&&r.error)||'no answer from the planner server (is the server window still open?)'}.</span> The cached fares above still apply.`;
   const when=r.cachedAt||r.checked_at,ts=when?new Date(when).toLocaleString('en-GB',{day:'numeric',month:'short',hour:'2-digit',minute:'2-digit'}):'';
   if(r.state==='capped'||r.capped)return `<b>Live checks are used up</b>${q} Showing the cached Aviasales fares (may be old).`;
   if(r.state==='loading')return `<b>Sky Scrapper was still collecting results.</b> Press the button again in a minute (it uses 1 more check).${q}`;

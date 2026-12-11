@@ -20,6 +20,8 @@ export function makeStore(file = FILE) {
     get(key) { return load().cache[key] ?? null; },
     set(key, value) { const d = load(); d.cache[key] = { at: new Date().toISOString(), value }; save(d); },
     used(period) { return load().used[period] || 0; },
+    /** gives one request back (used when the API never answered) */
+    dec(period) { const d = load(); d.used[period] = Math.max(0, (d.used[period] || 0) - 1); save(d); },
     /** counts one real API request (called BEFORE the request, so failures count too, like the real quota) */
     inc(period, what) { const d = load(); d.used[period] = (d.used[period] || 0) + 1; d.log = [...(d.log || []), { at: new Date().toISOString(), what }].slice(-200); save(d); return d.used[period]; },
   };
