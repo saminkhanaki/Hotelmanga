@@ -59,6 +59,7 @@ const YN = { yes: true, y: true, true: true, no: false, n: false, false: false }
 function yn(r, col, { required = false } = {}) {
   const v = (r[col] ?? '').toLowerCase();
   if (v === '') { if (required) add('WARN', r._row, col, 'empty (unknown). Never guessed, stays null'); return null; }
+  if (v === 'unknown' || v === 'نامشخص') return null; // "unknown" is a real answer: kept as null, never turned into no
   if (!(v in YN)) { add('ERROR', r._row, col, `must be yes or no (got "${r[col]}")`); return null; }
   return YN[v];
 }

@@ -23,6 +23,8 @@ Cells with a comma must be in double quotes (the exporter quotes everything). Th
 Drafts go to `../HotelManga/03-Phase2-Build/drafts` (outside this public repo) unless `--out` says otherwise. Every row is checked before anything is written; a bad row is listed in `import-report-*.csv` and skipped. Exit code 1 means at least one ERROR.
 Checks: required columns, lists and yes/no cells, a source for every row ("no source, no row"), ids exist (clusters, hotels, anime, places, events), coordinates read from the Google Maps link (`coord_source = maps-link`; the OSM script can overwrite them), inside Japan, and within 8 km (urban) or 70 km (non-urban) of the cluster centre, the full schema.
 
+Yes/no cells (pet_friendly, allows_children, is_capsule...) may also say `unknown` (or stay empty). Unknown is stored as null and is never changed to `no`, so a real no and a not-yet-known stay different.
+
 ## 3. Review and verify
 1. Claude reads the drafts and the report, fixes the sheet (sets `status` to `checked`; may add `price_band`, `mood_claude` or `prefecture`/`city` columns to the hotels table).
 2. Samin opens a few Maps links per batch and sets `status` to `verified` for the approved rows.
