@@ -130,7 +130,7 @@ async function datesFromText(v){const w=bot('Reading your dates…');let N=null;
  if(N&&/\bnext\s+(?:\d+|a|an|one|two|three|four|five|six)?\s*(?:m[a-z]*ths?|weeks?)\b/i.test(v)){const L=parseDates(v);if(L.from&&L.to){N.from=L.from;N.to=L.to}}
  w.remove();if(!N||(!N.from&&!N.min))return false;
  const ask=(q,list,tag,fn)=>{ONTEXT=null;PEND=null;clearChips();askText(q,list,tag,fn)};
- const fin=()=>{if(N.to&&N.to>addD(N.from,30))N.to=addD(N.from,30);if(!N.to||N.to<N.from)N.to=N.from;
+ const fin=()=>{if(N.to&&N.to>addD(N.from,125))N.to=addD(N.from,125);if(!N.to||N.to<N.from)N.to=N.from;
   takePre();S.start=N.from;S.days=N.min;S.winW=dayDiff(N.to,N.from);S.daysMax=Math.max(N.max||N.min,N.min);S.flex=S.winW>0||S.daysMax>S.days;S.evNo=[];ONTEXT=null;PEND=null;setSend();clearChips();
   const dr=S.winW>0?`start between ${fmtD(N.from)} and ${fmtD(N.to)}`:`start ${fmtD(N.from)}`;
   bot(`Got it: ${dr}, <b>${S.days}${S.daysMax>S.days?' to '+S.daysMax:''} days</b>.`);evCheck()};
@@ -357,12 +357,12 @@ function build(k){ // k: 0 most anime, 1 balanced (traditional), 2 easy (one bas
   const pred=ids.length?(p=>p.a.some(a=>ids.includes(a))):(p=>p.i.some(x=>['otak','mang'].includes(x)));
   let units=unitsFor(pred);if(!units.length)units=unitsFor(p=>p.pf==='Tokyo'&&p.a.length);
   const plan={days:[],regions:[],left:[],added:[],ids,warn:[]};
-  let bases=makeBases(units,{startFirst:S.arrH!=null?Math.min(19,Math.max(11,Math.round((S.arrH+2.5)*2)/2)):14.5,limit}).sort((a,b)=>b.score-a.score);
+  let bases=makeBases(units,{startFirst:Math.min(20,Math.max(16,Math.round(((S.arrH!=null?S.arrH:12)+4)*2)/2)),limit}).sort((a,b)=>b.score-a.score);
   // a base needs at least 2 days; try a second day from nearby places, else drop it (unless it is the only one)
   bases=bases.filter((b,i)=>{if(b.days.length>=2)return true;
     const pool=PL.filter(p=>p.cid&&p.pf===b.pf&&p.t!=='station'&&p.m>=20&&!b.days.some(d=>d.items.some(x=>x.id===p.id))&&toArea(b,p.cid,DB.C[p.cid].u)*2<=DAY_MIN);
     if(pool.reduce((a,p)=>a+p.m+15,0)>=240){const un={cid:b.cid,pf:b.pf,u:b.u,city:DB.C[b.cid].n,score:0,hit:[],anime:[],items:seq(pool.slice(0,8).map(p=>({n:p.n,m:p.m,id:p.id,la:p.la,lo:p.lo,hit:false})))};
-      b.units.push(un);b.days=packDays(b.units,{start:[14.5,9.5],limit,base:b});fillShort(b,limit);return b.days.length>=2||i===0}
+      b.units.push(un);b.days=packDays(b.units,{start:[Math.min(20,Math.max(16,Math.round(((S.arrH!=null?S.arrH:12)+4)*2)/2)),9.5],limit,base:b});fillShort(b,limit);return b.days.length>=2||i===0}
     plan.left.push(...b.units.flatMap(u=>u.hit));return bases.length===1});
   const maxB=k===2?1:(N>=12?4:3);
   if(bases.length>maxB){bases.slice(maxB).forEach(b=>plan.left.push(...b.units.flatMap(u=>u.hit)));bases=bases.slice(0,maxB)}
@@ -548,7 +548,7 @@ function plan(){step(9);const p=getPlan(S.sk||0);const month=(S.m&&S.m!=='Not su
  const hotN=r=>(r&&r.hotel&&!r.hotel.none&&r.hotel.list&&r.hotel.list[0])?(r.chosen||r.hotel.list[0])[0]:'a stay in '+(r?r.city:'town')+' (no HotelManga stay here yet)';
  const hh=t=>{const m=Math.round(t*60);return String(Math.floor(m/60)).padStart(2,'0')+':'+String(m%60).padStart(2,'0')};
  const stay=(day,r)=>{const prev=day.regionIdx>0?p.regions[day.regionIdx-1]:null;
-  if(day.n===1)return `🏨 Arrive in Japan${S.gin?' at '+GATE[S.gin].c:''}. Check in at <b>${hotN(r)}</b> from 15:00 (or leave your bags there if you arrive early).${S.arrH!=null?' Your flight lands around '+hh(S.arrH)+', so allow about 2 hours to reach the city and start sightseeing after that.':''}`;
+  if(day.n===1)return `🏨 Arrive in Japan${S.gin?' at '+GATE[S.gin].c:''}. Check in at <b>${hotN(r)}</b> from 15:00 (or leave your bags there if you arrive early).`;
   if(day.xfer&&prev)return `🏨 Check out of <b>${hotN(prev)}</b> at 11:00. Be at the station by 12:15 for a train around 12:30 to ${r.city} (about ${day.xfer} h). Check in at <b>${hotN(r)}</b> from 15:00 (you arrive around ${hh(12.5+day.xfer)}).`;
   return `🏨 Stay at <b>${hotN(r)}</b>.`};
  const stayEnd=()=>{const lr=p.regions[p.regions.length-1];return `🏨 Check out of <b>${hotN(lr)}</b> at 11:00, then go to the airport for your flight home (be there 3 h before departure${S.depH!=null?': your flight leaves around '+hh(S.depH)+', so leave the hotel by about '+hh(Math.max(0,S.depH-4.5)):''}).`};
@@ -572,19 +572,39 @@ function plan(){step(9);const p=getPlan(S.sk||0);const month=(S.m&&S.m!=='Not su
   const rl=d.items.filter(i=>!i.meal);
   const gm=i=>`https://www.google.com/maps/search/?api=1&query=${i.la},${i.lo}`;
   const near=(q)=>rl.length?`https://www.google.com/maps/search/${q}/@${rl[0].la},${rl[0].lo},16z`:'#';
+  const arr=day.first&&day.n===1,L0=S.arrH!=null?S.arrH:12,lateArr=arr&&L0+4>=20.5;
+  const rl0=rl;if(arr)rl.splice(0,rl.length,...(lateArr?[]:rl0.slice(0,2)));
   const cap=(day.first||day.xfer)?'2-3':'5-6',capN=(day.first||day.xfer)?3:6;
   const rows=[];
-  rows.push(rl.length<=capN?`<b>${rl.length} place${rl.length>1?'s':''} in this area</b>: an easy day, you can see all of them.`:`<b>${rl.length} places in this area</b>. A full day fits about ${cap} of them, so pick the ones you like and take them in any order.`);
-  rl.forEach(i=>rows.push(`• <a href="${gm(i)}" target="_blank" style="color:var(--cy)">${i.n}</a> · about ${i.m} min${i.hit?'':' <span style="color:var(--soft)">(nearby)</span>'} <span style="color:var(--soft)">· open in Google Maps</span><span class="ta" data-p="${i.id}"></span>`));
+  if(arr){const ck=hh(L0+2.5);rows.push(`<b>On landing (around ${hh(L0)}${S.arrH==null?', assumed: your flight time is not known yet':''})</b>: immigration, baggage and customs take about 1 to 1.5 h. Pick up your Suica / Pasmo card and your eSIM or pocket Wi-Fi, then take the train or airport bus to the city (about 1 h). You are at the hotel around ${ck}.`);
+   rows.push(`<b>Afternoon</b>: check in from 15:00 (or leave your bags and have a first meal nearby). Rest a little; the first day is deliberately light.`)}
+  rows.push(arr?(lateArr?'<b>Tonight</b>: you land late, so there is no sightseeing today: just check in, an easy dinner near the hotel (a convenience store or ramen shop is fine) and an early night.':`<b>Evening, light</b>: ${rl.length?(rl.length>1?'1 or 2 places':'one place')+' close to the hotel, then an easy dinner and an early night to beat jet lag.':'an easy walk around the hotel, an easy dinner and an early night to beat jet lag.'}`):rl.length<=capN?`<b>${rl.length} place${rl.length>1?'s':''} in this area</b>: an easy day, you can see all of them.`:`<b>${rl.length} places in this area</b>. A full day fits about ${cap} of them, so pick the ones you like and take them in any order.`);
+  let cum=0;const early=!arr&&!day.xfer&&!first;
+  rl.forEach(i=>{if(early&&cum===0)rows.push('<b>Morning</b> (from about 09:30)');if(early&&cum>=200&&!rows.some(x=>/^<b>Afternoon/.test(x)))rows.push('<b>Afternoon</b>');cum+=i.m+15;rows.push(`• <a href="${gm(i)}" target="_blank" style="color:var(--cy)">${i.n}</a> · about ${i.m} min${i.hit?'':' <span style="color:var(--soft)">(nearby)</span>'} <span style="color:var(--soft)">· open in Google Maps</span><span class="ta" data-p="${i.id}"></span>`)});
   if(api.has('place_info')&&rl.length)rows.push(`<button class="go ghost" data-act="ratings" data-ids="${rl.map(i=>i.id).join(',')}">Show Tripadvisor ratings</button>`);
   const used=new Set(d.items.map(x=>x.id));
   const food=[]; // restaurants come from the expansion-phase restaurant list (names, then Google place_id); until then only a Google Maps search
-  rows.push(food.length?`<b>Lunch nearby</b>: ${food.map(q=>`<a href="${gm(q)}" target="_blank" style="color:var(--cy)">${q.n}</a>`).join(' · ')}`:`<b>Lunch nearby</b>: 3 restaurants within a short walk (verified list, shown here once the restaurant data is added) · <a href="${near('restaurants')}" target="_blank" style="color:var(--cy)">see restaurants around here in Google Maps</a>`);
-  rows.push(`<b>Evening</b>: nightlife ideas around here (izakaya, bars, night views) · <a href="${near('izakaya')}" target="_blank" style="color:var(--cy)">see what is open in Google Maps</a>. You decide on the spot.`);
+  if(!arr)rows.push(food.length?`<b>Lunch nearby</b>: ${food.map(q=>`<a href="${gm(q)}" target="_blank" style="color:var(--cy)">${q.n}</a>`).join(' · ')}`:`<b>Lunch nearby</b>: 3 restaurants within a short walk (verified list, shown here once the restaurant data is added) · <a href="${near('restaurants')}" target="_blank" style="color:var(--cy)">see restaurants around here in Google Maps</a>`);
+  if(!arr)rows.push(`<b>Evening</b>: nightlife ideas around here (izakaya, bars, night views) · <a href="${near('izakaya')}" target="_blank" style="color:var(--cy)">see what is open in Google Maps</a>. You decide on the spot.`);
   if(!u.u)rows.push('<a href="#" style="color:var(--cy)">Book a car (DiscoverCars) / private taxi tour (Viator)</a>');
   html+=`<div class="day"><h4>Day ${day.n} · ${dt(day.n)} · ${title}</h4><div class="it stay">${stay(day,r)}</div><div class="it">${day.trip?'':''}${badge}</div>${rows.map(x=>`<div class="it">${x}</div>`).join('')}</div>`});
- html+=`<div class="day"><h4>Day ${p.days.length+1} · ${dt(p.days.length+1)} · Departure</h4><div class="it stay">${stayEnd()}</div><div class="it">${S.gout?'Flight home from '+GATE[S.gout].n+' ('+GATE[S.gout].c+')':'Back to your airport'}; flights link: Aviasales</div></div>`;
- el(`<div class="card"><h4>Your plan · ${total()} nights · ${month}</h4><p>${p.regions.map(r=>r.city+' '+r.nights).join(' → ')}</p><p>${p.count} places · about ${p.hours} h of visits</p>${html}
+ const D=S.depH!=null?S.depH:12,leave=Math.max(5,D-4.5),late=leave>=13;
+ html+=`<div class="day"><h4>Day ${p.days.length+1} · ${dt(p.days.length+1)} · Departure</h4><div class="it stay">${stayEnd()}</div><div class="it"><b>Flight</b>: ${S.gout?'home from '+GATE[S.gout].n+' ('+GATE[S.gout].c+')':'back to your airport'}, around ${hh(D)}${S.depH==null?' (assumed: your flight time is not known yet)':''}. Be at the airport 3 h before (check-in and bag drop for an international flight) and allow about 1 to 1.5 h from the city. So <b>leave the hotel around ${hh(leave)}</b>.</div><div class="it">${late?`<b>Morning</b>: a free, light morning near the hotel for last souvenirs (Don Quijote, Pokémon Center, a convenience-store snack run) and one last favourite meal. Pack, and check out by 11:00.`:'<b>Today</b>: no sightseeing, the flight comes first. Check out and go straight to the airport; buy last snacks at the airport.'} Flights link: Aviasales.</div></div>`;
+ const nm=i=>i.n,sumRows=p.regions.map((r,i)=>{const ds=p.days.filter(d=>d.regionIdx===i);if(!ds.length)return '';const a=ds[0].n,z=ds[ds.length-1].n;const ev=ds.find(d=>d.evd);const foc=ev?[ev.evd.e[1]]:[...new Set(ds.flatMap(d=>(d.d.items||[]).filter(x=>!x.meal&&x.hit).map(nm)))].slice(0,3);
+  return `<tr><td>${a===z?a:a+'-'+z}</td><td>${a===z?dt(a):dt(a)+' - '+dt(z)}</td><td>${r.city}</td><td>${foc.join(', ')||'free time, shopping, rest'}</td><td>${hotN(r)}</td></tr>`}).join('');
+ const sumTable=`<div style="overflow-x:auto"><table class="sumtab" style="border-collapse:collapse;width:100%;font-size:.88rem;margin:6px 0"><thead><tr><th>Days</th><th>Dates</th><th>City</th><th>Focus</th><th>Stay</th></tr></thead><tbody>${sumRows}<tr><td>${p.days.length+1}</td><td>${dt(p.days.length+1)}</td><td>Departure</td><td>Flight home</td><td></td></tr></tbody></table></div><style>.sumtab th,.sumtab td{border:1px solid var(--line,#3a3560);padding:5px 8px;text-align:left;vertical-align:top}</style>`;
+ const allNames=p.days.flatMap(d=>(d.d.items||[]).map(x=>x.n||'')).join(' ').toLowerCase();const mo=S.start.getUTCMonth()+1,dd=S.start.getUTCDate();
+ const tips=['Get a Suica or Pasmo card on day 1 (it also works on phones) and an eSIM or pocket Wi-Fi for maps and translation.'];
+ if(p.regions.length>1)tips.push('You change hotels '+(p.regions.length-1)+' time'+(p.regions.length>2?'s':'')+': a small suitcase or a luggage forwarding service (Takkyubin) makes the rail days easier. Keep room in your bag for merchandise.');
+ if(/ghibli|universal|usj|nintendo/.test(allNames))tips.push('Timed-ticket places (Ghibli Museum, Universal Studios Japan, Super Nintendo World) sell out weeks ahead: book as soon as the dates are final.');
+ tips.push('Book your first hotels now; cities with festivals or events fill up early.');
+ if(mo===12&&dd>=22||mo===1&&dd<=5)tips.push('New Year: many shops, restaurants and some sights close from about 29 Dec to 3 Jan, but big shopping areas such as Akihabara open again early in January. Check opening days before you go.');
+ if(mo===3&&dd>=18||mo===4&&dd<=10)tips.push('Cherry blossom time: peak dates change every year, so check the forecast; hotels fill up 10 to 12 weeks ahead.');
+ if(mo===4&&dd>=24||mo===5&&dd<=6)tips.push('Golden Week (about 29 Apr to 5 May): trains and hotels are very busy and expensive.');
+ if(mo===11)tips.push('Autumn leaves peak in mid to late November in Kyoto: book early.');
+ if(mo>=12||mo<=2)tips.push('Winter is cold and mostly dry and clear: bring layers and good walking shoes.');
+ el(`<div class="card"><h4>Your plan · ${total()} nights · ${month}</h4><p>${p.regions.map(r=>r.city+' '+r.nights).join(' → ')}</p><p>${p.count} places · about ${p.hours} h of visits</p>${sumTable}${html}
+ <p class="fine"><b>Good to know</b></p><ul class="fine">${tips.map(x=>'<li>'+x+'</li>').join('')}</ul>
  <p class="fine">${p.left.length?'Left out for lack of nights: '+[...new Set(p.left)].join(', ')+'. ':''}${warn.length?'Warnings: '+[...new Set(warn)].join('; ')+'. ':''}All times are estimates: check Google Maps or Navitime on the day.</p>
  <div style="display:flex;gap:8px;margin-top:8px;flex-wrap:wrap"><button class="go ghost" data-act="print">Save as PDF</button><button class="go ghost" data-act="edit">Change something</button></div></div>`);
  bot('Every Book button opens the list of partners. Have a great trip!');wireActs()}
