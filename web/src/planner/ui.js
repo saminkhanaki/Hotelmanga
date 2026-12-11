@@ -20,7 +20,12 @@ const log=document.getElementById('log'),$=s=>document.querySelector(s);
 const STEPS=['Anime','Origin & travellers','Dates','Flights','Anime vs culture','Stay & budget','Optional','Route sketches','Hotels','Final plan'];
 const EVENTS=index.events.map((e)=>[e.id,e.name,e.anime_ids||[],e.recurrence,e.start,e.end,e.city]);
 function step(i){$('#stepl').textContent='Step '+(i+1)+'/'+STEPS.length;}
-function el(h,c){const d=document.createElement('div');d.className=c||'';d.innerHTML=h;log.appendChild(d);log.scrollTop=log.scrollHeight;return d}
+let NEWTURN=false; // after the visitor answers, show the START of the next content instead of jumping to the bottom
+function el(h,c){const d=document.createElement('div');d.className=c||'';d.innerHTML=h;log.appendChild(d);
+ if(c==='m u'){log.scrollTop=log.scrollHeight;NEWTURN=true}
+ else if(NEWTURN){NEWTURN=false;log.scrollTop=Math.max(0,d.getBoundingClientRect().top-log.getBoundingClientRect().top+log.scrollTop-8)}
+ return d}
+function gc(g,h,c){const d=document.createElement('div');d.className=c||'';d.innerHTML=h;g.appendChild(d);return d} // a card inside a grid
 const bot=(h)=>{if(h&&!/^Reading|^Thinking/.test(h))LASTQ=String(h).replace(/<[^>]*>/g,'');return el(h,'m')};
 const user=h=>el(h,'m u');
 let PEND=null;
@@ -44,7 +49,7 @@ function start(){step(0);
 
 // ---- new question order (Samin, 2026-12-06): anime, origin, travellers + cabin, dates, flights, events, then the stay questions
 function askText(prompt,list,tag,done){ONTEXT=null;bot(prompt,tag);const w=chips2(list,x=>{PEND=null;w.remove();user(x);done(x)});PEND={sel:new Set(),w,typed:true,next:done}}
-function chips2(list,cb){const w=el('','chips');list.forEach(x=>{const b=document.createElement('button');b.className='chip';b.textContent=x;b.onclick=()=>cb(x);w.appendChild(b)});return w}
+function chips2(list,cb,cls){const w=el('','chips'+((cls||list.some(x=>/^Depart /.test(x)))?' cards':''));list.forEach(x=>{const b=document.createElement('button');b.className='chip';b.textContent=x;b.onclick=()=>cb(x);w.appendChild(b)});return w}
 function qOrigin(){step(1);askText('Where will you fly from? Pick a city or type yours.',['Istanbul','London','Dubai','New York','Singapore'],'Engine: origin airport, used for the flight search (Aviasales and partner APIs). Typed cities are matched to airports by Haiku.',async x=>{const r=await llmStep('origin',x);const code=r&&(r.iata||'').length===3?r.iata.toUpperCase():null;S.origin=(r&&r.city)||x;if(code&&!iataOf(S.origin))S.origin=code;q5()})}
 function q5(){step(1);bot('Who is travelling? Enter how many men, women and children, and tick the box if a pet comes along. Then press Continue.','Engine: exact numbers go to the flight and hotel searches, so only flights and stays with room for this group are shown, and they set the guest rules: children remove capsule hotels; pets, adults-only, women-only and men-only use new hotel data fields (guest_policy, pets, children_ok) (Samin, 2026-12-06).');
  const G={men:1,women:1,kids:0,pet:false};
@@ -201,7 +206,8 @@ function q2(){step(4);bot('Now your stay. Only anime places, or some traditional
 function q3(){step(5);bot('What kind of stay do you like? Pick any (or "Surprise me").','Engine: six hotel categories from the data bank, multi-select. Becomes the hotel filter. Asked last, after dates and travellers are known.');
  chips(['Anime Pilgrimage','Manga Sleepover','Otaku Districts','Capsule / Cyberpunk','Character Themed','Traditional Ryokan','Surprise me'],{multi:true,next:s=>{S.stay=s;q4()}})}
 function q4(){step(5);bot('And your budget per night, per room?','Engine. Budget uses the 4 price bands, never made-up prices.');
- chips(['Budget','Mid','Premium','Luxury','Mixed'],{multi:true,cta:'Continue',next:b=>{S.b=b;q6()}})}
+ chips(['Budget','Mid','Premium','Luxury','Mixed'],{multi:true,cta:'Continue',next:b=>{S.b=b;qPrice()}})}
+function qPrice(){askText('And the most you want to pay per night for a room, in US dollars? Type a number (for example 120) or pick one. I will keep only stays whose average price per night for your dates fits. Exact prices are always confirmed on the booking site.',['Up to $60','Up to $100','Up to $150','Up to $250','No limit'],'Engine: the maximum price per night is used to filter hotels with the live Agoda price for the stay dates. Hotels with no live price are kept but marked "price not available".',x=>{const n=parseInt(String(x).replace(/[^0-9]/g,''));S.maxNight=/no limit|unlimited|any/i.test(x)||!(n>0)?null:n;q6()})}
 function q6(){step(6);bot('Optional: how do you want to get around outside the cities?','Engine. Transport decides how non-urban days are written (car, taxi, or a warning).');
  chips(['Rail and metro only','I will rent a car','Mix, you decide','Skip'],{next:s=>{S.tr=s[0];spareStep()}})}
 let FULLMODE=false;
@@ -391,7 +397,7 @@ function pickHotel(cid){const c=DB.C[cid];if(!c.h.length)return {none:1,near:c.n
   const isM=h=>want.some(w=>h[1].includes(w)||(w==='manga-sleepover'&&h[1].includes('manga-kissa')));
   const sc=h=>(isM(h)?100:0)+(bands.length&&bands.includes(h[2])?15:0)+(h[3]||7)*2-h[4]*0.3;
   const ok=h=>!(S.kids&&h[1].includes('capsule-cyberpunk')); // children: capsule hotels are removed
-  const hs=c.h.filter(ok).sort((a,b)=>sc(b)-sc(a));if(!hs.length)return {none:1,near:c.nr};const top=hs.slice(0,3);return {list:top,km:hs[0][4],u:c.u,want:want.length,matched:top.filter(isM).length,isM}}
+  const hs=c.h.filter(ok).sort((a,b)=>sc(b)-sc(a));if(!hs.length)return {none:1,near:c.nr};const top=hs.slice(0,3);return {all:hs.slice(0,8),list:top,km:hs[0][4],u:c.u,want:want.length,matched:top.filter(isM).length,isM}}
 function total(){if(S.N)return S.N;const t=S.n||'7 nights';return t.startsWith('3')?4:t.startsWith('9')?10:t.startsWith('13')?14:7}
 const hh=t=>String(Math.floor(t/60)).padStart(2,'0')+':'+String(t%60).padStart(2,'0');
 const plansCache={};const getPlan=k=>plansCache[k]||(plansCache[k]=build(k));
@@ -405,8 +411,9 @@ function sketches(){step(7);for(const k in plansCache)delete plansCache[k];
  const MINA=Math.ceil(total()*0.6);const seen=new Set();const good=[];
  [0,1,2].forEach(k=>{const p=getPlan(k);const key=p.regions.map(r=>r.city+r.nights).join('>');if(p.active>=MINA&&!seen.has(key)){seen.add(key);good.push(k)}});
  if(good.length<3)bot(good.length?`I could not build more than <b>${good.length} plan${good.length>1?'s':''}</b> for you with these anime.`:`I could not build a plan for you with these anime.`,'Engine: a plan is shown only if most of the days have real activities; duplicates are hidden. The 60% rule works silently and is not announced (Samin, 2026-12-05).');
+ const gridEl=el('','cards');
  good.forEach(k=>{const p=getPlan(k);const route=p.regions.map(r=>r.city+' '+r.nights).join(' → ');
-  const c=el(`<h4>${info[k][0]}</h4><p><b>${route}</b></p><p>${info[k][1]}</p><p>${p.count} places · about ${p.hours} h of visits · ${p.full} full days${p.nonAnime?', <span style="color:var(--cy)">'+p.nonAnime+' non-anime day'+(p.nonAnime>1?'s':'')+'</span>':''}${p.freeN?', <span style="color:var(--cy)">'+p.freeN+' light day'+(p.freeN>1?'s':'')+' ('+({start:'at the start',end:'at the end',spread:'spread out'}[p.spareMode])+')</span>':''}${p.half?', <span style="color:#ffb86b">'+p.half+' half days</span>':''}${p.added.length?' · added: '+p.added.join(', '):''}${p.left.length?' · <span style="color:#ffb86b">left out: '+[...new Set(p.left)].slice(0,4).join(', ')+(p.left.length>4?'…':'')+'</span>':''}</p><button class="go" style="margin-top:8px">Pick this</button>`,'card');
+  const c=gc(gridEl,`<h4>${info[k][0]}</h4><p><b>${route}</b></p><p>${info[k][1]}</p><p>${p.count} places · about ${p.hours} h of visits · ${p.full} full days${p.nonAnime?', <span style="color:var(--cy)">'+p.nonAnime+' non-anime day'+(p.nonAnime>1?'s':'')+'</span>':''}${p.freeN?', <span style="color:var(--cy)">'+p.freeN+' light day'+(p.freeN>1?'s':'')+' ('+({start:'at the start',end:'at the end',spread:'spread out'}[p.spareMode])+')</span>':''}${p.half?', <span style="color:#ffb86b">'+p.half+' half days</span>':''}${p.added.length?' · added: '+p.added.join(', '):''}${p.left.length?' · <span style="color:#ffb86b">left out: '+[...new Set(p.left)].slice(0,4).join(', ')+(p.left.length>4?'…':'')+'</span>':''}</p><button class="go" style="margin-top:8px">Pick this</button>`,'card');
   c.querySelector('button').onclick=()=>{[...log.querySelectorAll('.card')].forEach(x=>x.style.display='none');user(info[k][0]);S.sk=k;edit(k)}});
  if(good.length<3){bot('Want to add another anime? I will then build the plan'+(good.length===2?'':'s')+' I could not make.');
   chips(['Add another anime','No, I will pick from these'],{next:x=>{if(x[0]!=='Add another anime')return;[...log.querySelectorAll('.card')].forEach(y=>y.style.display='none');
@@ -420,15 +427,37 @@ function bookPanel(h){const rec=h[5]?H.get(h[5]):null;const links=rec?partnerLin
  return `<details class="book"><summary>Book this stay</summary><div><p class="fine"><b>Choose where to book</b></p>${links.map(([n,u])=>`<a class="opt" href="${u}" target="_blank" rel="sponsored noopener">${n} <span data-price="${n==='Agoda'?h[5]:''}">Check price</span></a>`).join('')}
  <p class="fine">Affiliate links: we may earn a commission at no extra cost to you. Prices and availability are shown by the booking site.</p></div></details>`}
 const catName=c=>({'anime-pilgrimage':'Anime Pilgrimage','manga-sleepover':'Manga Sleepover','otaku-districts':'Otaku Districts','capsule-cyberpunk':'Capsule / Cyberpunk','character-themed':'Character Themed','ryokan':'Traditional Ryokan','manga-kissa':'Manga Sleepover','general':'General'}[c]);
-function hotels(){step(8);const p=getPlan(S.sk||0);
+const PLAT={'Agoda':['A','#e0003c'],'Trip.com':['T','#287dfa'],'Booking.com':['B','#003b95'],'Hotels.com':['H','#d32f2f']};
+function platButtons(h,price){const rec=h[5]?H.get(h[5]):null;const links=rec?partnerLinks(rec):[];
+ const ag=price&&price.link;const L=links.map(([n,u])=>[n,n==='Agoda'&&ag?ag:u]).filter(([n,u])=>/^https:\/\//.test(u||''));
+ if(!L.length)return '<p class="fine">No booking link for this stay yet. Please book on your usual site.</p>';
+ return `<div class="plat">${L.map(([n,u])=>{const [t,c]=PLAT[n]||[n[0],'#555'];return `<a class="pbtn" href="${u}" target="_blank" rel="sponsored noopener" title="Open on ${n}" aria-label="Open this stay on ${n}"><span class="pi" style="background:${c}">${t}</span>${n}</a>`}).join('')}</div>`}
+async function stayPrices(p,i,list){if(!api.has('hotel_price'))return null;
+ const start=S.start?addD(S.start,0):UTC(2027,4,10);let off=0;for(let k=0;k<i;k++)off+=p.regions[k].nights;const ci=addD(start,off);
+ const res=await api.post('hotel-prices',{hotels:list.map(h=>({id:h[5],name:h[0],prefecture:(H.get(h[5])||{}).prefecture,agoda_hotel_id:(H.get(h[5])||{}).agoda_hotel_id||null})),checkin:isoD(ci),checkout:isoD(addD(ci,p.regions[i].nights)),adults:S.pax||2,children:S.kids?1:0,currency:'USD'});
+ console.log('[planner] hotel prices region',i,res&&res.prices?Object.keys(res.prices).length+' priced of '+list.length:JSON.stringify(res));
+ return res&&res.prices?res.prices:null}
+async function hotels(){step(8);const p=getPlan(S.sk||0);
  const nd=S.needs||[];
  if(S.kids)bot('Because you travel with children, I removed capsule hotels (most do not accept children).','Engine: rule applied to the hotel list.');
  if(nd.includes('Travelling with a pet')||nd.includes('Women only')||nd.includes('Men only'))bot('Note: our hotel data does not yet say which stays are pet-friendly, women-only or men-only. In the real planner these fields are filled in the data bank and used as a hard filter; until then, please check the hotel page before booking.','Data gap: new fields guest_policy, pets and children_ok for every hotel (design 2.7).');
- p.regions.forEach((r,i)=>{bot(`Stay ${i+1} · <b>${r.city}, ${r.nights} night${r.nights>1?'s':''}</b>. `+(r.hotel.none?'Honest answer for this area:':'Best matches for your style:'),r.hotel.none?'Engine: no HotelManga stay in the area home radius, so it shows the nearest listed stay and an Agoda area-search link (Part 5).':'Engine: home hotels of the base area, filtered by your categories and price band, ranked by base score. Real records.');
-  if(r.hotel.none)el(`<div class="hot card"><h4>No HotelManga stay in this area yet</h4><p>${r.hotel.near?'Nearest listed: '+r.hotel.near[0]+', about '+r.hotel.near[1]+' km away.':'No listed stay within range.'}</p><p><span style="color:var(--soft)">Please check Agoda or your usual site for stays in this area.</span></p></div>`);
-  else {if(r.hotel.want&&!r.hotel.matched)el(`<div class="fine" style="padding:4px 2px">No stay in your chosen style (${(S.stay||[]).filter(x=>CAT[x]).join(', ')}) is in this area yet. These are the closest in your price range.</div>`);
-   r.hotel.list.forEach((h,j)=>el(`<div class="hot card ${j?'':'pick'}"><div class="pn"><h4>${h[0]}</h4>${r.hotel.want&&r.hotel.isM(h)?'<span class="badge" style="background:var(--cy);color:#04121a">your style</span>':''}${h[3]?`<span class="badge">${h[3]} · Agoda</span>`:''}</div><p>${h[1].map(c=>`<span class="badge">${catName(c)}</span>`).join('')}<span class="badge">${h[2][0].toUpperCase()+h[2].slice(1)}</span></p><p>About ${h[4]} km from the places, ${r.hotel.u?'by metro or on foot':'by car or taxi'}.</p><p><a href="/stay/${h[5]}/" target="_blank" rel="noopener" style="color:var(--cy)">See stay page →</a></p><p class="live" data-live="${h[5]}"></p>${bookPanel(h)}</div>`))}});
- livePrices(p);chips(['Show my plan','Change my stay preferences'],{next:s=>{if(s[0].startsWith('Change'))q2();else plan()}})}
+ bot('Prices below are the <b>average price per night</b> for your dates, from Agoda when available'+(S.maxNight?`, kept to <b>$${S.maxNight} or less</b>`:'')+'. The exact price is always confirmed on the booking site at payment.');
+ for(let i=0;i<p.regions.length;i++){const r=p.regions[i];
+  bot(`Stay ${i+1} · <b>${r.city}, ${r.nights} night${r.nights>1?'s':''}</b>. `+(r.hotel.none?'Honest answer for this area:':'Best matches for your style:'),r.hotel.none?'Engine: no HotelManga stay in the area home radius, so it shows the nearest listed stay and an Agoda area-search link (Part 5).':'Engine: home hotels of the base area, filtered by your categories, price limit and live price, ranked by base score. Real records.');
+  if(r.hotel.none){el(`<div class="hot card"><h4>No HotelManga stay in this area yet</h4><p>${r.hotel.near?'Nearest listed: '+r.hotel.near[0]+', about '+r.hotel.near[1]+' km away.':'No listed stay within range.'}</p><p><span style="color:var(--soft)">Please check Agoda or your usual site for stays in this area.</span></p></div>`);continue}
+  const w=bot('Checking prices…');const prices=await stayPrices(p,i,r.hotel.all||r.hotel.list);w.remove();
+  const pr=h=>prices&&prices[h[5]]&&prices[h[5]].per_night?Math.round(prices[h[5]].per_night):null;
+  let list=r.hotel.list,note='';
+  if(prices){const all=r.hotel.all;const ok=all.filter(h=>pr(h)!=null&&(!S.maxNight||pr(h)<=S.maxNight)),none=all.filter(h=>pr(h)==null);
+   list=[...ok,...(S.maxNight?none:none)].slice(0,3);
+   if(!ok.length&&S.maxNight){const priced=all.filter(h=>pr(h)!=null).sort((a,b)=>pr(a)-pr(b));if(priced.length){list=priced.slice(0,3);note=`No stay with a live price of $${S.maxNight} or less is in this area for your dates. These are the cheapest we found.`}}}
+  if(r.hotel.want&&!r.hotel.matched)note=`No stay in your chosen style (${(S.stay||[]).filter(x=>CAT[x]).join(', ')}) is in this area yet. These are the closest. `+note;
+  if(note)el(`<div class="fine" style="padding:4px 2px">${note}</div>`);
+  const g=el('','cards');
+  list.forEach((h,j)=>{const n=pr(h);const priceHtml=n!=null?`<p class="price"><b>About $${n} per night</b> <span class="fine">average for your dates (Agoda). Check the exact price on the booking site.</span></p>`:`<p class="price"><b>Price not available here</b> <span class="fine">check the booking site.${prices?'':' Live prices are not connected.'}</span></p>`;
+   gc(g,`<div class="pn"><h4>${h[0]}</h4>${r.hotel.want&&r.hotel.isM(h)?'<span class="badge" style="background:var(--cy);color:#04121a">your style</span>':''}${h[3]?`<span class="badge">${h[3]} · Agoda</span>`:''}</div><p>${h[1].map(c=>`<span class="badge">${catName(c)}</span>`).join('')}<span class="badge">${h[2][0].toUpperCase()+h[2].slice(1)}</span></p><p>About ${h[4]} km from the places, ${r.hotel.u?'by metro or on foot':'by car or taxi'}.</p>${priceHtml}${platButtons(h,prices&&prices[h[5]])}<a class="stay-big" href="/stay/${h[5]}/" target="_blank" rel="noopener">See this stay on HotelManga →</a>`,'hot card '+(j?'':'pick'))})}
+ bot('Booking buttons are affiliate links: we may earn a commission at no extra cost to you.');
+ chips(['Show my plan','Change my stay preferences'],{next:s=>{if(s[0].startsWith('Change'))q2();else plan()}})}
 function plan(){step(9);const p=getPlan(S.sk||0);const month=(S.m&&S.m!=='Not sure')?S.m:'your dates';
  bot('Your plan is ready.','Check-out 11:00, check-in 15:00 and train times are examples; the real planner uses each hotel\'s own times and the real timetable (Navitime). Sonnet wrote the short notes on top of the fixed skeleton; the validator checked every id against the data bank before saving. Cost of this plan: about $0.08.');
  let html='',warn=[];
