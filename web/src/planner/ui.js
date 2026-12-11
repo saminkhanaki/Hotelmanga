@@ -94,9 +94,9 @@ function parseDates(text){const t=String(text).toLowerCase().replace(/,/g,' ').r
  if(N.min&&N.min<2){N.min=N.max=null}
  if(N.max)N.max=Math.min(30,N.max);if(N.min)N.min=Math.min(30,N.min);
  const NUM={a:1,an:1,one:1,two:2,three:3,four:4,five:5,six:6};
- const rel=t.match(/\b(?:in|within|during)?\s*the\s+next\s+(\d+|a|an|one|two|three|four|five|six)\s+(months?|weeks?)\b|\bnext\s+(\d+|a|an|one|two|three|four|five|six)\s+(months?|weeks?)\b/);
- if(rel){const n=+(rel[1]||rel[3])||NUM[rel[1]||rel[3]],mon=/month/.test(rel[2]||rel[4]);const f=addD(todayU(),1),e=mon?UTC(f.getUTCFullYear(),f.getUTCMonth()+1+n,f.getUTCDate()):addD(f,7*n);
-  N.from=f;N.to=addD(e,-(N.min||7));if(N.to<N.from)N.to=N.from;return N}
+ const rel=t.match(/\b(?:in|within|during)?\s*the\s+next\s+(\d+|a|an|one|two|three|four|five|six)\s+(m[a-z]*ths?|weeks?)\b|\bnext\s+(\d+|a|an|one|two|three|four|five|six)\s+(m[a-z]*ths?|weeks?)\b|\b(?:in|within)\s+the\s+next\s+(month)\b/);
+ if(rel){const n=rel[5]?1:(+(rel[1]||rel[3])||NUM[rel[1]||rel[3]]),mon=rel[5]?true:/^m/.test(rel[2]||rel[4]);const f=addD(todayU(),1),e=mon?UTC(f.getUTCFullYear(),f.getUTCMonth()+n,f.getUTCDate()):addD(f,7*n);
+  N.from=f;N.to=e;if(N.to<N.from)N.to=N.from;return N} // the trip may START anywhere in the period, it may end after it
  if(/\bnext month\b/.test(t)){const n=todayU();N.from=UTC(n.getUTCFullYear(),n.getUTCMonth()+2,1);N.to=addD(UTC(n.getUTCFullYear(),n.getUTCMonth()+3,1),-(N.min||7)-1);return N}
  const yrM=t.match(/\b(20\d\d)\b/);const yr=yrM?+yrM[1]:null;
  // day range inside one month: "10 to 20 march", "march 10-20", "between 10 and 20 march"
@@ -127,6 +127,7 @@ async function datesFromText(v){const w=bot('Reading your dates…');let N=null;
  const r=await llmStep('dates',v);
  if(r){const f=isoP(r.earliest_start),t=isoP(r.latest_start)||f;const mn=intP(r.min_days,2,30),mx=intP(r.max_days,2,30)||mn;PRE=r;if(f&&f>=todayU()||mn)N={from:f&&f>=todayU()?f:null,to:f&&f>=todayU()?(t&&t>=f?t:f):null,min:mn,max:mx&&mn?Math.max(mx,mn):mn}}
  if(!N||(!N.from&&!N.min)){const L=parseDates(v);if(L.from||L.min)N=L}
+ if(N&&/\bnext\s+(?:\d+|a|an|one|two|three|four|five|six)?\s*(?:m[a-z]*ths?|weeks?)\b/i.test(v)){const L=parseDates(v);if(L.from&&L.to){N.from=L.from;N.to=L.to}}
  w.remove();if(!N||(!N.from&&!N.min))return false;
  const ask=(q,list,tag,fn)=>{ONTEXT=null;PEND=null;clearChips();askText(q,list,tag,fn)};
  const fin=()=>{if(N.to&&N.to>addD(N.from,30))N.to=addD(N.from,30);if(!N.to||N.to<N.from)N.to=N.from;
@@ -197,9 +198,9 @@ const o=[];const base=S.start,L=S.days;const span=S.flex?14:2;const WIN=S.winW>0
   want.filter(Boolean).forEach(c=>{if(pick.length<5&&!have.has(isoD(c.out)+isoD(c.back))){pick.push({...c,gin:GK[0],gout:GK[0]});fares.push(null)}});
  }
  const labels=pick.map((c,i)=>{const f=fares[i];const route=c.gin===c.gout?`${GATE[c.gin].n} (${GATE[c.gin].c}) both ways`:`Arrive ${GATE[c.gin].n} (${GATE[c.gin].c}) · Return from ${GATE[c.gout].n} (${GATE[c.gout].c})`;
-  const price=f&&f.price!=null?` · about $${Math.round(f.price)}${f.transfers!=null?' · '+(f.transfers?f.transfers+' stop'+(f.transfers>1?'s':''):'direct'):''}`:' · no cached fare, check the site';
+  const price=f&&f.price!=null?` · cached ≈ $${Math.round(f.price)} (may be old)${f.transfers!=null?' · '+(f.transfers?f.transfers+' stop'+(f.transfers>1?'s':''):'direct'):''}`:' · no cached fare, check the site';
   return `Depart ${fmtD(c.out)} → Return ${fmtD(c.back)} · ${c.len} days · ${route}${price}`});
- bot(pricedN?`I found cached fares for <b>${pricedN}</b> option${pricedN>1?'s':''}, cheapest first. Prices are approximate (from recent searches on Aviasales, per adult). The exact price is confirmed on the booking site at payment. Tap an option to select it, check it on the platform button, then press Continue.`:'I could not find cached fares for these dates (fares are cached from recent Aviasales searches, so some dates have none). Here are real date options without a price: select one and check the price on the platform button.');
+ bot(pricedN?`I found cached fares for <b>${pricedN}</b> option${pricedN>1?'s':''}, cheapest first. <b>These prices are cached from past Aviasales searches (per adult) and can be out of date: the live price on the site is often higher.</b> Use them only to compare dates, and check the real price with the platform button. The exact price is confirmed on the booking site at payment. Tap an option to select it, check it on the platform button, then press Continue.`:'I could not find cached fares for these dates (fares are cached from recent Aviasales searches, so some dates have none). Here are real date options without a price: select one and check the price on the platform button.');
  // select, review on the platform, then Continue: nothing is final until the visitor presses Continue
  let sel=-1;const grid=el('','chips cards');const panel=el('','m');panel.style.display='none';
  const cont=document.createElement('button');cont.className='go';cont.textContent='Continue with this flight';cont.disabled=true;cont.style.opacity='.5';log.appendChild(cont);
@@ -217,8 +218,18 @@ const o=[];const base=S.start,L=S.days;const span=S.flex?14:2;const WIN=S.winW>0
    panel.innerHTML=`<b>Selected:</b> ${lb}${flightButtons(links)}<br><span class="fine">You can pick another option. It becomes final only when you press Continue.</span>`;
    cont.scrollIntoView({block:'nearest'})};grid.appendChild(b)});
  cont.onclick=()=>{if(sel<0)return;const i=sel;clean();user(labels[i]);
-  S.fareLinks=null;S.start=pick[i].out;S.days=pick[i].len;S.N=S.days;S.gin=pick[i].gin;S.gout=pick[i].gout;S.m=S.start.toLocaleDateString('en-GB',{month:'long',year:'numeric',timeZone:'UTC'});
-  bot(`Good: <b>${S.days} days</b> in Japan, ${fmtD(pick[i].out)} to ${fmtD(pick[i].back)}.`,'Engine: the plan below is built for exactly this number of days.');events()};
+  S.fareLinks=null;const off=arrOff();S.flyOut=pick[i].out;S.flyBack=pick[i].back;S.arrH=null;S.depH=null;S.start=addD(pick[i].out,off);S.days=Math.max(2,pick[i].len-off);S.N=S.days;S.gin=pick[i].gin;S.gout=pick[i].gout;S.m=S.start.toLocaleDateString('en-GB',{month:'long',year:'numeric',timeZone:'UTC'});
+  bot(`Good: your flight leaves on <b>${fmtD(pick[i].out)}</b>${off?`. Long flights from ${S.origin} normally land the next day, so I start your stay on <b>${fmtD(S.start)}</b>`:''}. Your return flight leaves Japan on <b>${fmtD(pick[i].back)}</b>. That gives <b>${S.days} days</b> in Japan, and the plan is built between your arrival and that flight.`,'Engine: cached fares carry no flight times, so the arrival day is estimated from the distance (long-haul routes land the next day). The visitor can type the real times next (Samin, 2026-12-11).');askTimes()};
+ function askTimes(){askText('Optional: do you know your exact arrival in Japan and your return flight time? Type them from your ticket, for example "arrive 13 Dec 14:30, leave 24 Dec 18:00". If you do not know yet, press the button and I use typical times. The first day starts after you land and the last day ends before you must be at the airport.',['I do not know yet, use typical times'],'Engine: parses the first date and time as the arrival and the second as the departure; the plan start day, the number of days, the first day start hour and the last-day airport time follow them.',t=>{
+   const M={jan:0,feb:1,mar:2,apr:3,may:4,jun:5,jul:6,aug:7,sep:8,oct:9,nov:10,dec:11},tx=String(t).toLowerCase();
+   const tm=[...tx.matchAll(/\b(\d{1,2})[:.h](\d{2})\s*(am|pm)?|\b(\d{1,2})\s*(am|pm)\b/g)].map(m=>{let h=m[1]!=null?+m[1]:+m[4];const mi=m[2]?+m[2]:0,ap=m[3]||m[5];if(ap==='pm'&&h<12)h+=12;if(ap==='am'&&h===12)h=0;return h+mi/60}).filter(x=>x>=0&&x<24);
+   const dm=[...tx.matchAll(/\b(\d{1,2})\s*(?:st|nd|rd|th)?\s*(jan|feb|mar|apr|may|jun|jul|aug|sep|oct|nov|dec)[a-z]*|\b(jan|feb|mar|apr|may|jun|jul|aug|sep|oct|nov|dec)[a-z]*\s*(\d{1,2})\b/g)].map(m=>{const d=+(m[1]||m[4]),mo=M[m[2]||m[3]];let y=S.flyOut.getUTCFullYear();let dt=UTC(y,mo,d);if(dayDiff(dt,S.flyOut)<-1)dt=UTC(y+1,mo,d);return dt});
+   if(/skip|know yet|typical|dont|don't/.test(tx)&&!tm.length&&!dm.length){bot(`Typical times it is: I plan from the afternoon of <b>${fmtD(S.start)}</b> and the last day ends before your flight on ${fmtD(S.flyBack)}.`);events();return}
+   if(!tm.length&&!dm.length){bot('I could not read that. Type for example "arrive 13 Dec 14:30, leave 24 Dec 18:00", or press the button.');askTimes();return}
+   if(dm[0])S.start=dm[0];if(dm[1])S.flyBack=dm[1];S.days=Math.max(2,dayDiff(S.flyBack,S.start));S.N=S.days;S.m=S.start.toLocaleDateString('en-GB',{month:'long',year:'numeric',timeZone:'UTC'});
+   const hh2=x=>String(Math.floor(x)).padStart(2,'0')+':'+String(Math.round((x%1)*60)).padStart(2,'0');
+   if(tm[0]!=null)S.arrH=tm[0];if(tm[1]!=null)S.depH=tm[1];
+   bot(`Noted: you arrive on <b>${fmtD(S.start)}</b>${S.arrH!=null?' around '+hh2(S.arrH):''} and leave on <b>${fmtD(S.flyBack)}</b>${S.depH!=null?' around '+hh2(S.depH):''}. That is <b>${S.days} days</b> in Japan.`);events()})}
  function askHave(){askText('No problem. Type your arrival date and how many days you stay (for example "Apr 3, 10 days"), or just the number of days.',['10 days','8 days','12 days'],'Haiku reads typed dates into arrive, depart and days; the mock-up only reads the number.',t=>{S.gin=S.gout=null;const n=parseInt((String(t).match(/(\d+)\s*(days|day|nights)/i)||String(t).match(/(\d+)\s*$/)||[])[1]);S.days=n||S.days;S.N=S.days;S.m=S.start.toLocaleDateString('en-GB',{month:'long',year:'numeric',timeZone:'UTC'});bot(`Got it: <b>${S.days} days</b>.`);events()})
  }
 }
@@ -346,7 +357,7 @@ function build(k){ // k: 0 most anime, 1 balanced (traditional), 2 easy (one bas
   const pred=ids.length?(p=>p.a.some(a=>ids.includes(a))):(p=>p.i.some(x=>['otak','mang'].includes(x)));
   let units=unitsFor(pred);if(!units.length)units=unitsFor(p=>p.pf==='Tokyo'&&p.a.length);
   const plan={days:[],regions:[],left:[],added:[],ids,warn:[]};
-  let bases=makeBases(units,{startFirst:14.5,limit}).sort((a,b)=>b.score-a.score);
+  let bases=makeBases(units,{startFirst:S.arrH!=null?Math.min(19,Math.max(11,Math.round((S.arrH+2.5)*2)/2)):14.5,limit}).sort((a,b)=>b.score-a.score);
   // a base needs at least 2 days; try a second day from nearby places, else drop it (unless it is the only one)
   bases=bases.filter((b,i)=>{if(b.days.length>=2)return true;
     const pool=PL.filter(p=>p.cid&&p.pf===b.pf&&p.t!=='station'&&p.m>=20&&!b.days.some(d=>d.items.some(x=>x.id===p.id))&&toArea(b,p.cid,DB.C[p.cid].u)*2<=DAY_MIN);
@@ -537,10 +548,10 @@ function plan(){step(9);const p=getPlan(S.sk||0);const month=(S.m&&S.m!=='Not su
  const hotN=r=>(r&&r.hotel&&!r.hotel.none&&r.hotel.list&&r.hotel.list[0])?(r.chosen||r.hotel.list[0])[0]:'a stay in '+(r?r.city:'town')+' (no HotelManga stay here yet)';
  const hh=t=>{const m=Math.round(t*60);return String(Math.floor(m/60)).padStart(2,'0')+':'+String(m%60).padStart(2,'0')};
  const stay=(day,r)=>{const prev=day.regionIdx>0?p.regions[day.regionIdx-1]:null;
-  if(day.n===1)return `🏨 Arrive in Japan${S.gin?' at '+GATE[S.gin].c:''}. Check in at <b>${hotN(r)}</b> from 15:00 (or leave your bags there if you arrive early).`;
+  if(day.n===1)return `🏨 Arrive in Japan${S.gin?' at '+GATE[S.gin].c:''}. Check in at <b>${hotN(r)}</b> from 15:00 (or leave your bags there if you arrive early).${S.arrH!=null?' Your flight lands around '+hh(S.arrH)+', so allow about 2 hours to reach the city and start sightseeing after that.':''}`;
   if(day.xfer&&prev)return `🏨 Check out of <b>${hotN(prev)}</b> at 11:00. Be at the station by 12:15 for a train around 12:30 to ${r.city} (about ${day.xfer} h). Check in at <b>${hotN(r)}</b> from 15:00 (you arrive around ${hh(12.5+day.xfer)}).`;
   return `🏨 Stay at <b>${hotN(r)}</b>.`};
- const stayEnd=()=>{const lr=p.regions[p.regions.length-1];return `🏨 Check out of <b>${hotN(lr)}</b> at 11:00, then go to the airport for your flight home (be there 3 h before departure).`};
+ const stayEnd=()=>{const lr=p.regions[p.regions.length-1];return `🏨 Check out of <b>${hotN(lr)}</b> at 11:00, then go to the airport for your flight home (be there 3 h before departure${S.depH!=null?': your flight leaves around '+hh(S.depH)+', so leave the hotel by about '+hh(Math.max(0,S.depH-4.5)):''}).`};
  (S.evGo||[]).forEach(x=>{const inW=p.days.filter(d=>!d.evd&&d.n>=x.nLo&&d.n<=x.nHi&&d.n<=S.days);const ord=inW.filter(d=>!d.first&&!d.xfer&&!d.free);const inEv=inW.filter(d=>p.regions[d.regionIdx].city===x.e[6]||(DB.C[d.base&&d.base.cid]&&DB.C[d.base.cid].n.split(' / ').includes(x.e[6])));const c=(inEv.length?inEv:(ord.length?ord:inW)).sort((a,b)=>((a.xfer||a.first)?5:0)+Math.abs(a.n-x.dayN)-(((b.xfer||b.first)?5:0)+Math.abs(b.n-x.dayN)))[0];if(c)c.evd={...x,base:!(p.regions[c.regionIdx].city===x.e[6]||(c.base&&DB.C[c.base.cid]&&DB.C[c.base.cid].n.split(' / ').includes(x.e[6])))}});
  p.days.forEach(day=>{const r=p.regions[day.regionIdx],d=day.d;const u=d.u;
   if(day.evd){const x=day.evd;const e=x.e;const bc=DB.C[r.baseCid];const far=x.base&&bc&&e[8]!=null?rail(km(bc.la,bc.lo,e[8],e[9])):0;
@@ -591,6 +602,9 @@ function sendFree(){const v=$('#ft').value.trim();
  if(!v)return;$('#ft').value='';user(v);freeChat(v)}
 $('#fs').onclick=sendFree;$('#ft').onkeydown=e=>{if(e.key==='Enter')sendFree()};
 function partnerLinks(h){const b=h.booking||{};const o=[];if(b.agoda_url)o.push(['Agoda',b.agoda_url]);if(b.trip_url)o.push(['Trip.com',b.trip_url]);if(b.hotels_url)o.push(['Hotels.com',b.hotels_url]);if(typeof b.booking_url==='string'&&/(^|\.)booking\.com\//.test(b.booking_url.replace(/^https?:\/\//,'')))o.push(['Booking.com',b.booking_url]);return o}
+const ORG={IST:[41,29],LON:[51.5,-0.1],DXB:[25.2,55.4],NYC:[40.7,-74],SIN:[1.4,103.9],PAR:[48.9,2.4],BER:[52.4,13.5],FRA:[50,8.6],DOH:[25.3,51.6],THR:[35.4,51.2],LAX:[34,-118.4],SYD:[-33.9,151.2],YTO:[43.7,-79.4],AMS:[52.3,4.8],MAD:[40.5,-3.6],ROM:[41.8,12.2],MOW:[55.4,37.9],DEL:[28.6,77.1],BKK:[13.7,100.7]};
+// most long flights to Japan land the next day: estimate that from the distance (exact times are not in cached data)
+function arrOff(){const o=ORG[iataOf(S.origin)];if(!o)return 0;return km(o[0],o[1],35.7,139.7)>=6500?1:0}
 const IATA={istanbul:'IST',london:'LON',dubai:'DXB','new york':'NYC',singapore:'SIN',paris:'PAR',berlin:'BER',frankfurt:'FRA',doha:'DOH',tehran:'THR','los angeles':'LAX',sydney:'SYD',toronto:'YTO',amsterdam:'AMS',madrid:'MAD',rome:'ROM',moscow:'MOW',delhi:'DEL',bangkok:'BKK'};
 const iataOf=(t)=>{const s=String(t||'').trim();if(/^[A-Za-z]{3}$/.test(s))return s.toUpperCase();return IATA[s.toLowerCase()]||null};
 const GCODE={Tokyo:'tokyo',Osaka:'osaka',Nagoya:'NGO',Fukuoka:'FUK'};
