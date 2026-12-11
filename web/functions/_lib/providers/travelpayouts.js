@@ -7,10 +7,30 @@ const CITY_CODE = { tokyo: 'TYO', osaka: 'OSA' }; // city codes cover all airpor
 const addDays = (iso, d) => { const t = new Date(iso + 'T00:00:00Z'); t.setUTCDate(t.getUTCDate() + d); return t.toISOString().slice(0, 10); };
 const diffDays = (a, b) => Math.round((new Date(b) - new Date(a)) / 86400000);
 
+const ddmm = (iso) => iso.slice(8, 10) + iso.slice(5, 7);
+const withMarker = (url, env) => url + (env.TRAVELPAYOUTS_MARKER ? (url.includes('?') ? '&' : '?') + 'marker=' + encodeURIComponent(env.TRAVELPAYOUTS_MARKER) : '');
+
+/** Priced list for exact date pairs: params {origin, pairs:[{depart,return,destination}], adults, currency}. One entry per pair, price null when the cache has none. */
+async function runPairs(env, p) {
+  const origin = String(p.origin || '').toUpperCase().replace(/[^A-Z]/g, '').slice(0, 3);
+  if (origin.length !== 3) return { provider: 'travelpayouts', offers: [], notes: ['no_origin'] };
+  const cur = (p.currency || 'usd').toLowerCase(); const adults = Math.max(1, Math.min(9, Number(p.adults) || 1));
+  const pairs = (p.pairs || []).slice(0, 16).filter((x) => /^\d{4}-\d{2}-\d{2}$/.test(x.depart) && /^\d{4}-\d{2}-\d{2}$/.test(x.return));
+  const offers = await Promise.all(pairs.map(async (x) => {
+    const dest = CITY_CODE[String(x.destination || 'tokyo').toLowerCase()] || String(x.destination).toUpperCase().replace(/[^A-Z]/g, '').slice(0, 3);
+    const search = withMarker(`https://www.aviasales.com/search/${origin}${ddmm(x.depart)}${dest}${ddmm(x.return)}${adults}`, env); // always works, even without a cached fare
+    const j = await memo(`tpp:${origin}:${dest}:${x.depart}:${x.return}:${cur}`, 10 * 60 * 1000, () => fetchJson('travelpayouts', `${BASE}?origin=${origin}&destination=${dest}&departure_at=${x.depart}&return_at=${x.return}&currency=${cur}&sorting=price&limit=1&one_way=false&token=${encodeURIComponent(env.TRAVELPAYOUTS_TOKEN)}`).catch(() => null));
+    const o = j?.data?.[0];
+    return { depart: x.depart, return: x.return, destination: x.destination, price: o && Number.isFinite(o.price) ? o.price : null, currency: cur.toUpperCase(), airline: o?.airline || null, transfers: o?.transfers ?? null, link: search };
+  }));
+  return { provider: 'travelpayouts', origin, offers, notes: ['Cached fares, about this price. The exact price and conditions are shown on the booking site at payment.'], checked_at: new Date().toISOString() };
+}
+
 export default {
   id: 'travelpayouts', kind: 'flights', requires: ['TRAVELPAYOUTS_TOKEN'],
   /** params: {origin:'IST', destination:'tokyo'|'osaka'|IATA, depart:'YYYY-MM-DD', nights, adults, currency} */
   async run(env, p) {
+    if (Array.isArray(p.pairs)) return runPairs(env, p);
     const origin = String(p.origin || '').toUpperCase().replace(/[^A-Z]/g, '').slice(0, 3);
     if (origin.length !== 3) return { provider: 'travelpayouts', offers: [], notes: ['Type your departure airport or city code (for example IST, DXB, LON).'] };
     const dest = CITY_CODE[String(p.destination || 'tokyo').toLowerCase()] || String(p.destination).toUpperCase().slice(0, 3);

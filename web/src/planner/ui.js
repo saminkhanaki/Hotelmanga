@@ -158,14 +158,28 @@ const o=[];const base=S.start,L=S.days;const span=S.flex?14:2;const WIN=S.winW>0
  const dls=WIN?Array.from({length:Math.min(6,(S.daysMax||L)-L+1)},(_,i)=>i):[-2,-1,0,1,2];
  const combos=[];o.forEach(k=>{dls.forEach(dl=>{if(L+dl>=2)combos.push({k,len:L+dl,out:addD(base,k),back:addD(base,k+L+dl)})})});
  bot(`Best flights for you:`,`Engine: checked ${o.length} departure days x 5 return lengths = ${combos.length} combinations for ${S.pax||1} traveller(s) in ${S.cabinShown?S.cabinShown.join(" / "):(S.cabin||["Economy"]).join(" / ")}, ranked by price and flight time together. Mock-up: real date combinations, but no fares or flight times because no flight API is connected yet; the airports are examples. The plan starts in the arrival airport city and ends in the departure airport city.`);
- const pick=[];const want=S.flex?[0,3,6,9,12].map(i=>combos.filter(c=>c.len===L)[i]||combos[i]):[combos.find(c=>c.k===0&&c.len===L),combos.find(c=>c.k===-1&&c.len===L),combos.find(c=>c.k===1&&c.len===L),combos.find(c=>c.k===0&&c.len===L-1),combos.find(c=>c.k===2&&c.len===L+1)];
- want.filter(Boolean).forEach(c=>{if(!pick.includes(c))pick.push(c)});
- const GK=Object.keys(GATE).filter(k=>gateCid(GATE[k]));const pat=[[0,0],[0,Math.min(1,GK.length-1)],[Math.min(1,GK.length-1),Math.min(1,GK.length-1)],[0,0],[Math.min(2,GK.length-1),Math.min(2,GK.length-1)]];
- pick.forEach((c,i)=>{const [a,b2]=pat[i]||[0,0];c.gin=GK[a];c.gout=GK[b2]});
- const fares=await liveFares(pick);
- const labels=pick.map((c,i)=>`Depart ${fmtD(c.out)} → Return ${fmtD(c.back)} · ${c.len} days · Arrive ${GATE[c.gin].n} (${GATE[c.gin].c}) · Return from ${GATE[c.gout].n} (${GATE[c.gout].c})${fares[i]?' · about $'+fares[i].price+(fares[i].transfers!=null?' · '+(fares[i].transfers?fares[i].transfers+' stop'+(fares[i].transfers>1?'s':''):'direct'):''):''}`);
+ const GK=Object.keys(GATE).filter(k=>gateCid(GATE[k]));
+ let pick=[],fares=[];
+ const evenly=(arr,n)=>arr.length<=n?arr.slice():Array.from({length:n},(_,i)=>arr[Math.round(i*(arr.length-1)/(n-1))]);
+ if(api.has('flights')&&iataOf(S.origin)&&GK.length){ // price many combinations (2 gateways x up to 8 date pairs) and show the 5 cheapest
+  const all=[];GK.slice(0,2).forEach(g=>evenly(combos,8).forEach(c=>all.push({...c,gin:g,gout:g})));
+  const r=await api.post('flights',{origin:iataOf(S.origin),pairs:all.map(c=>({depart:isoD(c.out),return:isoD(c.back),destination:GCODE[c.gin]||'tokyo'})),adults:S.pax||1,currency:'USD'});
+  console.log('[planner] flights',all.length,'pairs ->',r&&r.offers?r.offers.filter(x=>x.price!=null).length+' priced':JSON.stringify(r));
+  const offs=(r&&r.offers)||[];const rows=all.map((c,i)=>({c,f:offs[i]||null}));
+  rows.sort((a,b)=>(a.f&&a.f.price!=null?a.f.price:1e9)-(b.f&&b.f.price!=null?b.f.price:1e9));
+  rows.slice(0,5).forEach(x=>{pick.push(x.c);fares.push(x.f)});
+ }
+ if(!pick.length){ // no live prices: still offer varied real date combinations
+  const want=(S.flex||WIN)?evenly(combos,5):[combos.find(c=>c.k===0&&c.len===L),combos.find(c=>c.k===-1&&c.len===L),combos.find(c=>c.k===1&&c.len===L),combos.find(c=>c.k===0&&c.len===L-1),combos.find(c=>c.k===2&&c.len===L+1)];
+  want.filter(Boolean).forEach(c=>{if(!pick.includes(c))pick.push(c)});
+  pick.forEach(c=>{c.gin=c.gout=GK[0]});fares=pick.map(()=>null);
+ }
+ const labels=pick.map((c,i)=>{const f=fares[i];const route=c.gin===c.gout?`${GATE[c.gin].n} (${GATE[c.gin].c}) both ways`:`Arrive ${GATE[c.gin].n} (${GATE[c.gin].c}) · Return from ${GATE[c.gout].n} (${GATE[c.gout].c})`;
+  const price=f&&f.price!=null?` · about $${Math.round(f.price)}${f.transfers!=null?' · '+(f.transfers?f.transfers+' stop'+(f.transfers>1?'s':''):'direct'):''}`:' · price not available, check on the site';
+  return `Depart ${fmtD(c.out)} → Return ${fmtD(c.back)} · ${c.len} days · ${route}${price}`});
+ bot('Prices are approximate (cached fares, per adult, economy where known). The exact price is confirmed on the airline or booking site at payment. After you pick one I give you a link to see the price and conditions.');
  const w=chips2([...labels,'I already have tickets / one-way / already in Japan','Change my dates'],x=>{w.remove();user(x);if(x==='Change my dates'){S.evNo=[];qDates();return}const i=labels.indexOf(x);
-  if(i>=0){S.fareLink=fares[i]&&fares[i].link||null;S.start=pick[i].out;S.days=pick[i].len;S.N=S.days;S.gin=pick[i].gin;S.gout=pick[i].gout;S.m=S.start.toLocaleDateString('en-GB',{month:'long',year:'numeric',timeZone:'UTC'});bot(`Good: <b>${S.days} days</b> in Japan, ${fmtD(pick[i].out)} to ${fmtD(pick[i].back)}. ${S.fareLink?'<a href="'+S.fareLink+'" target="_blank" rel="sponsored noopener" style="color:var(--cy)">Check these fares on Aviasales →</a>':''}`,'Engine: the plan below is built for exactly this number of days.');events()}
+  if(i>=0){S.fareLink=(fares[i]&&fares[i].link)||null;S.start=pick[i].out;S.days=pick[i].len;S.N=S.days;S.gin=pick[i].gin;S.gout=pick[i].gout;S.m=S.start.toLocaleDateString('en-GB',{month:'long',year:'numeric',timeZone:'UTC'});bot(`Good: <b>${S.days} days</b> in Japan, ${fmtD(pick[i].out)} to ${fmtD(pick[i].back)}. ${S.fareLink?'<br><a href="'+S.fareLink+'" target="_blank" rel="sponsored noopener" style="color:var(--cy)">See this flight, its price and conditions on Aviasales →</a> (opens in a new tab; the exact price is confirmed there at payment)':'<br>Price not available here, check on the site of your airline.'}`,'Engine: the plan below is built for exactly this number of days.');events()}
   else askText('No problem. Type your arrival date and how many days you stay (for example "Apr 3, 10 days"), or just the number of days.',['10 days','8 days','12 days'],'Haiku reads typed dates into arrive, depart and days; the mock-up only reads the number.',t=>{S.gin=S.gout=null;const n=parseInt((String(t).match(/(\d+)\s*(days|day|nights)/i)||String(t).match(/(\d+)\s*$/)||[])[1]);S.days=n||S.days;S.N=S.days;S.m=S.start.toLocaleDateString('en-GB',{month:'long',year:'numeric',timeZone:'UTC'});bot(`Got it: <b>${S.days} days</b>.`);events()})})}
 // ---- events: anime events from the data bank within 15 days of the trip
 function eventsNear(IN){const ids=chosenIds();if(!ids.length)return [];const s0=S.start,e0=addD(S.start,S.days);const out=[];
