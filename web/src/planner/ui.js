@@ -226,7 +226,7 @@ const o=[];const base=S.start,L=S.days;const span=S.flex?14:2;const WIN=S.winW>0
   const leg=(f,fc,t,tc,d)=>`from:${f} (${fc}),to:${t} (${tc}),departure:${dmy(d)}TANYT,fromType:METROCODE,toType:METROCODE`;
   const prm={'flight-type':'on',mode:'search',trip:'roundtrip',leg1:leg(on,o,dn,dc,c.out),leg2:leg(dn,dc,on,o,c.back),options:'cabinclass:'+(EXP_CABIN[(S.cabin||[])[0]]||'economy'),fromDate:dmy(c.out),toDate:dmy(c.back),d1:ymd(c.out),d2:ymd(c.back),passengers:`adults:${S.nAd||S.pax||1},infantinlap:N`};
   const landing='https://www.expedia.co.uk/Flights-Search?'+Object.entries(prm).map(([k,v])=>k+'='+val(v)).join('&');
-  return {platform:'Expedia',url:'https://expedia.com/affiliate?siteid=1&landingPage='+encodeURIComponent(landing)+'&camref='+EXPEDIA_AFF.camref+'&creativeref='+EXPEDIA_AFF.creativeref+'&adref='+EXPEDIA_AFF.adref}}
+  return {platform:'Expedia',url:'https://expedia.com/affiliate?siteid=1&landingPage='+encodeURIComponent(landing).replace(/\(/g,'%28').replace(/\)/g,'%29')+'&camref='+EXPEDIA_AFF.camref+'&creativeref='+EXPEDIA_AFF.creativeref+'&adref='+EXPEDIA_AFF.adref}}
  async function linksFor(i){const base=await linksFor0(i);return [...(base||[]),tripFlight(pick[i]),expediaFlight(pick[i])].filter(Boolean)}
  async function linksFor0(i){const f=fares[i];if(f&&(f.links||f.link))return f.links||[{platform:'Aviasales',url:f.link}];
   if(linkCache[i])return linkCache[i]; // no cached fare: still build the search link (with our marker) on the server
