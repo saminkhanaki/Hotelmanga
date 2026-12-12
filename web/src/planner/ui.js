@@ -207,10 +207,15 @@ const o=[];const base=S.start,L=S.days;const span=S.flex?14:2;const WIN=S.winW>0
  const extra=chips2(['I already have tickets / one-way / already in Japan','Change my dates'],x=>{clean();user(x);if(x==='Change my dates'){S.evNo=[];qDates();return}askHave()});
  const clean=()=>{grid.remove();panel.remove();cont.remove();extra.remove()};
  const linkCache={};
- // Trip.com flights deep link: same trip as the Aviasales link, with the same affiliate IDs as our Trip.com hotel links (Allianceid + SID)
- const TRIP_AFF={Allianceid:'7977215',SID:'301114528'},TRIP_CLASS={'Economy':'y','Premium economy':'s','Business / First':'c'};
- function tripFlight(c){const o=iataOf(S.origin);if(!o||!c)return null;const q=new URLSearchParams({dcity:o.toLowerCase(),acity:(GCODE[c.gin]||'tokyo').replace('tokyo','tyo').replace('osaka','osa').toLowerCase(),ddate:isoD(c.out),rdate:isoD(c.back),triptype:'rt',class:TRIP_CLASS[(S.cabin||[])[0]]||'y',quantity:String(S.nAd||S.pax||1),childqty:String(S.nCh||0),babyqty:'0',searchboxarg:'t',lowpricesource:'searchform',locale:'en-US',curr:'USD',...TRIP_AFF});
-  return {platform:'Trip.com',url:'https://www.trip.com/flights/showfarefirst?'+q}}
+ // Trip.com flights link in the official partner format (generated in the Trip.com partner tool):
+ //   /flights/<Origin>-to-<Dest>/tickets-<ORI>-<DES>?flighttype=S&dcity=&acity=&Allianceid=&SID=&trip_sub1=&trip_sub3=<flights code>
+ // CONFIRMED: path, dcity, acity, Allianceid, SID, trip_sub1, trip_sub3. NOT CONFIRMED (best guess, ignored by Trip.com if wrong): flighttype=RT, ddate, rdate, triptype, class, quantity, childqty.
+ const TRIP_AFF={Allianceid:'7977215',SID:'301114528'},TRIP_FLIGHT_CODE='D22081866',TRIP_CLASS={'Economy':'y','Premium economy':'s','Business / First':'c'};
+ const CITYNAME=Object.fromEntries(Object.entries(IATA).map(([n,c])=>[c,n.replace(/\b\w/g,x=>x.toUpperCase()).replace(/\s+/g,'-')]));
+ const DESTCODE={Tokyo:['TYO','Tokyo'],Osaka:['OSA','Osaka'],Nagoya:['NGO','Nagoya'],Fukuoka:['FUK','Fukuoka']};
+ function tripFlight(c){const o=iataOf(S.origin);if(!o||!c)return null;const [dc,dn]=DESTCODE[c.gin]||DESTCODE.Tokyo;const on=CITYNAME[o]||o;
+  const q=new URLSearchParams({flighttype:'RT',dcity:o,acity:dc,ddate:isoD(c.out),rdate:isoD(c.back),triptype:'rt',class:TRIP_CLASS[(S.cabin||[])[0]]||'y',quantity:String(S.nAd||S.pax||1),childqty:String(S.nCh||0),...TRIP_AFF,trip_sub1:'',trip_sub3:TRIP_FLIGHT_CODE});
+  return {platform:'Trip.com',url:`https://www.trip.com/flights/${on}-to-${dn}/tickets-${o}-${dc}?`+q}}
  async function linksFor(i){const base=await linksFor0(i);return [...(base||[]),tripFlight(pick[i])].filter(Boolean)}
  async function linksFor0(i){const f=fares[i];if(f&&(f.links||f.link))return f.links||[{platform:'Aviasales',url:f.link}];
   if(linkCache[i])return linkCache[i]; // no cached fare: still build the search link (with our marker) on the server
