@@ -207,7 +207,28 @@ const o=[];const base=S.start,L=S.days;const span=S.flex?14:2;const WIN=S.winW>0
  const extra=chips2(['I already have tickets / one-way / already in Japan','Change my dates'],x=>{clean();user(x);if(x==='Change my dates'){S.evNo=[];qDates();return}askHave()});
  const clean=()=>{grid.remove();panel.remove();cont.remove();extra.remove()};
  const linkCache={};
- async function linksFor(i){const f=fares[i];if(f&&(f.links||f.link))return f.links||[{platform:'Aviasales',url:f.link}];
+ // Trip.com flights link in the official partner format (generated in the Trip.com partner tool):
+ //   /flights/<Origin>-to-<Dest>/tickets-<ORI>-<DES>?flighttype=S&dcity=&acity=&Allianceid=&SID=&trip_sub1=&trip_sub3=<flights code>
+ // CONFIRMED: path, dcity, acity, Allianceid, SID, trip_sub1, trip_sub3. NOT CONFIRMED (best guess, ignored by Trip.com if wrong): flighttype=RT, ddate, rdate, triptype, class, quantity, childqty.
+ const TRIP_AFF={Allianceid:'7977215',SID:'301114528'},TRIP_FLIGHT_CODE='D22081866',TRIP_CLASS={'Economy':'y','Premium economy':'s','Business / First':'c'};
+ const CITYNAME=Object.fromEntries(Object.entries(IATA).map(([n,c])=>[c,n.replace(/\b\w/g,x=>x.toUpperCase()).replace(/\s+/g,'-')]));
+ const DESTCODE={Tokyo:['TYO','Tokyo'],Osaka:['OSA','Osaka'],Nagoya:['NGO','Nagoya'],Fukuoka:['FUK','Fukuoka']};
+ function tripFlight(c){const o=iataOf(S.origin);if(!o||!c)return null;const [dc,dn]=DESTCODE[c.gin]||DESTCODE.Tokyo;const on=CITYNAME[o]||o;
+  const q=new URLSearchParams({flighttype:'RT',dcity:o,acity:dc,ddate:isoD(c.out),rdate:isoD(c.back),triptype:'rt',class:TRIP_CLASS[(S.cabin||[])[0]]||'y',quantity:String(S.nAd||S.pax||1),childqty:String(S.nCh||0),...TRIP_AFF,trip_sub1:'',trip_sub3:TRIP_FLIGHT_CODE});
+  return {platform:'Trip.com',url:`https://www.trip.com/flights/${on}-to-${dn}/tickets-${o}-${dc}?`+q}}
+ // Expedia flights link through the Expedia Travel Creator affiliate wrapper (format copied from the link builder's example).
+ // CONFIRMED from the example: wrapper (siteid, landingPage, camref, creativeref, adref), expedia.co.uk Flights-Search, leg1 syntax, TANYT, d1=YYYY-M-D, dd/mm/yyyy dates, cabinclass:economy, passengers=adults:N,infantinlap:N.
+ // GUESSED (round trip is not in the example): trip=roundtrip, leg2, toDate, d2, fromType/toType:METROCODE for city codes, cabin words premiumeconomy/business/first, no children (Expedia needs their ages).
+ const EXPEDIA_AFF={camref:'1100l5HYBM',creativeref:'1011l87747',adref:'PZUrfV3p0c'},EXP_CABIN={'Economy':'economy','Premium economy':'premiumeconomy','Business / First':'business'};
+ function expediaFlight(c){const o=iataOf(S.origin);if(!o||!c)return null;const [dc,dn]=DESTCODE[c.gin]||DESTCODE.Tokyo;const on=(CITYNAME[o]||o).replace(/-/g,' ');
+  const dmy=d=>isoD(d).split('-').reverse().join('/'),ymd=d=>{const [y,m,dd]=isoD(d).split('-');return `${+y}-${+m}-${+dd}`};
+  const val=v=>encodeURIComponent(v).replace(/%3A/g,':').replace(/%2C/g,',').replace(/%2F/g,'/'); // same escaping as the example: inside the landing page only spaces are escaped; brackets are escaped once, by the outer encoding
+  const leg=(f,fc,t,tc,d)=>`from:${f} (${fc}),to:${t} (${tc}),departure:${dmy(d)}TANYT,fromType:METROCODE,toType:METROCODE`;
+  const prm={'flight-type':'on',mode:'search',trip:'roundtrip',leg1:leg(on,o,dn,dc,c.out),leg2:leg(dn,dc,on,o,c.back),options:'cabinclass:'+(EXP_CABIN[(S.cabin||[])[0]]||'economy'),fromDate:dmy(c.out),toDate:dmy(c.back),d1:ymd(c.out),d2:ymd(c.back),passengers:`adults:${S.nAd||S.pax||1},infantinlap:N`};
+  const landing='https://www.expedia.co.uk/Flights-Search?'+Object.entries(prm).map(([k,v])=>k+'='+val(v)).join('&');
+  return {platform:'Expedia',url:'https://expedia.com/affiliate?siteid=1&landingPage='+encodeURIComponent(landing).replace(/\(/g,'%28').replace(/\)/g,'%29')+'&camref='+EXPEDIA_AFF.camref+'&creativeref='+EXPEDIA_AFF.creativeref+'&adref='+EXPEDIA_AFF.adref}}
+ async function linksFor(i){const base=await linksFor0(i);return [...(base||[]),tripFlight(pick[i]),expediaFlight(pick[i])].filter(Boolean)}
+ async function linksFor0(i){const f=fares[i];if(f&&(f.links||f.link))return f.links||[{platform:'Aviasales',url:f.link}];
   if(linkCache[i])return linkCache[i]; // no cached fare: still build the search link (with our marker) on the server
   const c=pick[i];const r=api.has('flights')&&iataOf(S.origin)?await api.post('flights',{origin:iataOf(S.origin),pairs:[{depart:isoD(c.out),return:isoD(c.back),destination:GCODE[c.gin]||'tokyo'}],adults:S.pax||1,currency:'USD'}):null;
   const o=r&&r.offers&&r.offers[0];return linkCache[i]=o?(o.links||[{platform:'Aviasales',url:o.link}]):[]}
@@ -216,14 +237,36 @@ const o=[];const base=S.start,L=S.days;const span=S.flex?14:2;const WIN=S.winW>0
    panel.scrollIntoView({block:'nearest'});
    const links=await linksFor(i);if(sel!==i)return;
    panel.innerHTML=`<b>Selected:</b> ${lb}${flightButtons(links)}<br><span class="fine">You can pick another option. It becomes final only when you press Continue.</span>`;
+   liveBox(i);
    cont.scrollIntoView({block:'nearest'})};grid.appendChild(b)});
+ // live prices and times (Sky Scrapper): only on request, one search per option, answers are cached on disk, the number of checks is capped
+ const liveRes={};const hm=t=>String(t||'').slice(11,16),hrs=t=>+String(t).slice(11,13)+(+String(t).slice(14,16))/60,dOf=t=>UTC(+t.slice(0,4),+t.slice(5,7),+t.slice(8,10));
+ const stopTx=n=>n==null?'':n?`${n} stop${n>1?'s':''}`:'direct';
+ const legTx=(t,l)=>l?`${t}: <b>${fmtD(dOf(l.departAt))} ${hm(l.departAt)}</b> ${l.from} → <b>${fmtD(dOf(l.arriveAt))} ${hm(l.arriveAt)}</b> ${l.to} (local times) · ${stopTx(l.stops)}${l.durationMin?' · '+Math.floor(l.durationMin/60)+' h '+l.durationMin%60+' min':''}${l.airline?' · '+l.airline:''}`:'';
+ function liveHtml(r){const q=r&&r.quota?` Live checks used ${r.quota.label||''}: ${r.quota.used} of ${r.quota.cap}.`:'';
+  if(!r||r.error)return `<b>The live check failed.</b> <span class="fine">Reason: ${r&&r.message?r.message:(r&&r.error)||'no answer from the planner server (is the server window still open?)'}.</span> The cached fares above still apply.`;
+  const when=r.cachedAt||r.checked_at,ts=when?new Date(when).toLocaleString('en-GB',{day:'numeric',month:'short',hour:'2-digit',minute:'2-digit'}):'';
+  if(r.state==='capped'||r.capped)return `<b>Live checks are used up</b>${q} Showing the cached Aviasales fares (may be old).`;
+  if(r.state==='loading')return `<b>Sky Scrapper had not finished collecting flights and found none yet.</b> Waiting a few minutes before pressing again helps (it uses up to 2 more checks).${q}`;
+  if(r.state==='unknown_airport')return `<b>Sky Scrapper did not recognise one of the airports.</b>${q}`;
+  const o=r.offers&&r.offers[0];if(!o||!o.out)return `<b>No live flights found</b> for these exact dates and ${r.passengers||1} traveller(s) in ${r.cabin||'economy'}. Try another option, or check the Aviasales button.${q}`;
+  const n=r.passengers||1,tot=Math.round(o.price),pi=r.priceIs||'total',fm=x=>'$'+Math.round(x).toLocaleString('en-US');
+  const priceTx=n<2?fm(tot):pi==='total'?`${fm(tot)} for ${n} travellers in total (about ${fm(tot/n)} each)`:pi==='per_person'?`${fm(tot)} per traveller (${fm(tot*n)} for ${n})`:`${fm(tot)} (search made for ${n} travellers; check on the booking site whether this is per person or in total)`;
+  return `<b>Live price: ${priceTx}</b> · ${r.places?r.places.from+' ⇄ '+r.places.to:''} · ${r.cabin||'economy'}${r.source?' · '+r.source:''}<br>${legTx('Going',o.out)}<br>${o.back?legTx('Return',o.back):'<i>Return flight details were not loaded.</i>'}<br><span class="fine">Checked ${ts}${r.fromCache?' (saved answer, no new check used)':''}.${r.incomplete?' <b>Partial result</b>: the search had not finished, so a cheaper flight may exist.':''}${q} Aviasales usually shows a similar total (in a real test it was within about 2%), but it uses other sources and updates at other times. Confirm the final price on the booking site.</span>`}
+ function liveBox(i){if(!api.has('flights_live')||!iataOf(S.origin))return;const box=el('','');box.style.marginTop='8px';panel.appendChild(box);
+  const show=()=>{const r0=liveRes[i],done=r0&&r0.state==='ok';box.innerHTML=(r0?liveHtml(r0)+'<br>':'')+(done?'':`<button class="go ghost">${r0?'Try the live check again':'Check live price and flight times'} (uses 1 live check)</button>`);const bt=box.querySelector('button');if(bt)bt.onclick=async()=>{bt.disabled=true;bt.textContent='Checking live, this can take up to 15 seconds…';const c=pick[i];
+    const r=await api.post('flights-live',{origin:iataOf(S.origin),destination:GCODE[c.gin]||'tokyo',depart:isoD(c.out),return:isoD(c.back),adults:S.pax||1,cabin:(S.cabinShown||S.cabin||['Economy'])[0],currency:'USD'});
+    if(sel!==i)return;liveRes[i]=r;show()}};show()}
  cont.onclick=()=>{if(sel<0)return;const i=sel;clean();user(labels[i]);
   S.fareLinks=null;const off=arrOff();S.flyOut=pick[i].out;S.flyBack=pick[i].back;S.arrH=null;S.depH=null;S.start=addD(pick[i].out,off);S.days=Math.max(2,pick[i].len-off);S.N=S.days;S.gin=pick[i].gin;S.gout=pick[i].gout;S.m=S.start.toLocaleDateString('en-GB',{month:'long',year:'numeric',timeZone:'UTC'});
+  const lv=liveRes[i]&&liveRes[i].offers&&liveRes[i].offers[0];
+  if(lv&&lv.out&&lv.back&&lv.out.arriveAt&&lv.back.departAt){S.start=dOf(lv.out.arriveAt);S.flyBack=dOf(lv.back.departAt);S.arrH=hrs(lv.out.arriveAt);S.depH=hrs(lv.back.departAt);S.days=Math.max(2,dayDiff(S.flyBack,S.start));S.N=S.days;S.m=S.start.toLocaleDateString('en-GB',{month:'long',year:'numeric',timeZone:'UTC'});
+   bot(`Good: your flight lands in Japan on <b>${fmtD(S.start)} at ${hm(lv.out.arriveAt)}</b> and your return flight leaves on <b>${fmtD(S.flyBack)} at ${hm(lv.back.departAt)}</b> (times from the live flight search). That gives <b>${S.days} days</b> in Japan, and the plan starts after you land and ends before you must be at the airport.`,'Engine: exact local arrival and departure times from the live flight search (Sky Scrapper) set the first-day start, the last-day airport time and the number of days.');events();return}
   bot(`Good: your flight leaves on <b>${fmtD(pick[i].out)}</b>${off?`. Long flights from ${S.origin} normally land the next day, so I start your stay on <b>${fmtD(S.start)}</b>`:''}. Your return flight leaves Japan on <b>${fmtD(pick[i].back)}</b>. That gives <b>${S.days} days</b> in Japan, and the plan is built between your arrival and that flight.`,'Engine: cached fares carry no flight times, so the arrival day is estimated from the distance (long-haul routes land the next day). The visitor can type the real times next (Samin, 2026-12-11).');askTimes()};
  function askTimes(){askText('Optional: do you know your exact arrival in Japan and your return flight time? Type them from your ticket, for example "arrive 13 Dec 14:30, leave 24 Dec 18:00". If you do not know yet, press the button and I use typical times. The first day starts after you land and the last day ends before you must be at the airport.',['I do not know yet, use typical times'],'Engine: parses the first date and time as the arrival and the second as the departure; the plan start day, the number of days, the first day start hour and the last-day airport time follow them.',t=>{
    const M={jan:0,feb:1,mar:2,apr:3,may:4,jun:5,jul:6,aug:7,sep:8,oct:9,nov:10,dec:11},tx=String(t).toLowerCase();
    const tm=[...tx.matchAll(/\b(\d{1,2})[:.h](\d{2})\s*(am|pm)?|\b(\d{1,2})\s*(am|pm)\b/g)].map(m=>{let h=m[1]!=null?+m[1]:+m[4];const mi=m[2]?+m[2]:0,ap=m[3]||m[5];if(ap==='pm'&&h<12)h+=12;if(ap==='am'&&h===12)h=0;return h+mi/60}).filter(x=>x>=0&&x<24);
-   const dm=[...tx.matchAll(/\b(\d{1,2})\s*(?:st|nd|rd|th)?\s*(jan|feb|mar|apr|may|jun|jul|aug|sep|oct|nov|dec)[a-z]*|\b(jan|feb|mar|apr|may|jun|jul|aug|sep|oct|nov|dec)[a-z]*\s*(\d{1,2})\b/g)].map(m=>{const d=+(m[1]||m[4]),mo=M[m[2]||m[3]];let y=S.flyOut.getUTCFullYear();let dt=UTC(y,mo,d);if(dayDiff(dt,S.flyOut)<-1)dt=UTC(y+1,mo,d);return dt});
+   const dm=[...tx.matchAll(/\b(\d{1,2})\s*(?:st|nd|rd|th)?\s*(jan|feb|mar|apr|may|jun|jul|aug|sep|oct|nov|dec)[a-z]*|\b(jan|feb|mar|apr|may|jun|jul|aug|sep|oct|nov|dec)[a-z]*\s*(\d{1,2})\b/g)].map(m=>{const d=+(m[1]||m[4]),mo=M[m[2]||m[3]];let y=S.flyOut.getUTCFullYear();let dt=UTC(y,mo+1,d);if(dayDiff(dt,S.flyOut)<-1)dt=UTC(y+1,mo+1,d);return dt});
    if(/skip|know yet|typical|dont|don't/.test(tx)&&!tm.length&&!dm.length){bot(`Typical times it is: I plan from the afternoon of <b>${fmtD(S.start)}</b> and the last day ends before your flight on ${fmtD(S.flyBack)}.`);events();return}
    if(!tm.length&&!dm.length){bot('I could not read that. Type for example "arrive 13 Dec 14:30, leave 24 Dec 18:00", or press the button.');askTimes();return}
    if(dm[0])S.start=dm[0];if(dm[1])S.flyBack=dm[1];S.days=Math.max(2,dayDiff(S.flyBack,S.start));S.N=S.days;S.m=S.start.toLocaleDateString('en-GB',{month:'long',year:'numeric',timeZone:'UTC'});
@@ -485,7 +528,7 @@ function bookPanel(h){const rec=h[5]?H.get(h[5]):null;const links=rec?partnerLin
  return `<details class="book"><summary>Book this stay</summary><div><p class="fine"><b>Choose where to book</b></p>${links.map(([n,u])=>`<a class="opt" href="${u}" target="_blank" rel="sponsored noopener">${n} <span data-price="${n==='Agoda'?h[5]:''}">Check price</span></a>`).join('')}
  <p class="fine">Affiliate links: we may earn a commission at no extra cost to you. Prices and availability are shown by the booking site.</p></div></details>`}
 const catName=c=>({'anime-pilgrimage':'Anime Pilgrimage','manga-sleepover':'Manga Sleepover','otaku-districts':'Otaku Districts','capsule-cyberpunk':'Capsule / Cyberpunk','character-themed':'Character Themed','ryokan':'Traditional Ryokan','manga-kissa':'Manga Sleepover','general':'General'}[c]);
-const FLIGHT_PLAT={'Aviasales':['✈','#00a7e1']}; // add more flight platforms here when we get more affiliate programs
+const FLIGHT_PLAT={'Aviasales':['✈','#00a7e1'],'Trip.com':['T','#287dfa'],'Expedia':['E','#fbcc33']}; // add more flight platforms here when we get more affiliate programs
 function flightButtons(links){const L=(links||[]).filter(l=>/^https:\/\//.test(l.url||''));
  if(!L.length)return '<br>Price not available here. Check the site of your airline or a flight search site.';
  return `<br>See this flight, its price and conditions (opens in a new tab). The exact price is confirmed on the booking site at payment.<div class="plat">${L.map(l=>{const [t,c]=FLIGHT_PLAT[l.platform]||[l.platform[0],'#555'];return `<a class="pbtn" href="${l.url}" target="_blank" rel="sponsored noopener" title="Open on ${l.platform}" aria-label="See this flight on ${l.platform}"><span class="pi" style="background:${c}">${t}</span>${l.platform}</a>`}).join('')}</div>`}
