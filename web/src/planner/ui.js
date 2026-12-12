@@ -216,7 +216,18 @@ const o=[];const base=S.start,L=S.days;const span=S.flex?14:2;const WIN=S.winW>0
  function tripFlight(c){const o=iataOf(S.origin);if(!o||!c)return null;const [dc,dn]=DESTCODE[c.gin]||DESTCODE.Tokyo;const on=CITYNAME[o]||o;
   const q=new URLSearchParams({flighttype:'RT',dcity:o,acity:dc,ddate:isoD(c.out),rdate:isoD(c.back),triptype:'rt',class:TRIP_CLASS[(S.cabin||[])[0]]||'y',quantity:String(S.nAd||S.pax||1),childqty:String(S.nCh||0),...TRIP_AFF,trip_sub1:'',trip_sub3:TRIP_FLIGHT_CODE});
   return {platform:'Trip.com',url:`https://www.trip.com/flights/${on}-to-${dn}/tickets-${o}-${dc}?`+q}}
- async function linksFor(i){const base=await linksFor0(i);return [...(base||[]),tripFlight(pick[i])].filter(Boolean)}
+ // Expedia flights link through the Expedia Travel Creator affiliate wrapper (format copied from the link builder's example).
+ // CONFIRMED from the example: wrapper (siteid, landingPage, camref, creativeref, adref), expedia.co.uk Flights-Search, leg1 syntax, TANYT, d1=YYYY-M-D, dd/mm/yyyy dates, cabinclass:economy, passengers=adults:N,infantinlap:N.
+ // GUESSED (round trip is not in the example): trip=roundtrip, leg2, toDate, d2, fromType/toType:METROCODE for city codes, cabin words premiumeconomy/business/first, no children (Expedia needs their ages).
+ const EXPEDIA_AFF={camref:'1100l5HYBM',creativeref:'1011l87747',adref:'PZUrfV3p0c'},EXP_CABIN={'Economy':'economy','Premium economy':'premiumeconomy','Business / First':'business'};
+ function expediaFlight(c){const o=iataOf(S.origin);if(!o||!c)return null;const [dc,dn]=DESTCODE[c.gin]||DESTCODE.Tokyo;const on=(CITYNAME[o]||o).replace(/-/g,' ');
+  const dmy=d=>isoD(d).split('-').reverse().join('/'),ymd=d=>{const [y,m,dd]=isoD(d).split('-');return `${+y}-${+m}-${+dd}`};
+  const val=v=>encodeURIComponent(v).replace(/%3A/g,':').replace(/%2C/g,',').replace(/%2F/g,'/'); // same escaping as the example: inside the landing page only spaces are escaped; brackets are escaped once, by the outer encoding
+  const leg=(f,fc,t,tc,d)=>`from:${f} (${fc}),to:${t} (${tc}),departure:${dmy(d)}TANYT,fromType:METROCODE,toType:METROCODE`;
+  const prm={'flight-type':'on',mode:'search',trip:'roundtrip',leg1:leg(on,o,dn,dc,c.out),leg2:leg(dn,dc,on,o,c.back),options:'cabinclass:'+(EXP_CABIN[(S.cabin||[])[0]]||'economy'),fromDate:dmy(c.out),toDate:dmy(c.back),d1:ymd(c.out),d2:ymd(c.back),passengers:`adults:${S.nAd||S.pax||1},infantinlap:N`};
+  const landing='https://www.expedia.co.uk/Flights-Search?'+Object.entries(prm).map(([k,v])=>k+'='+val(v)).join('&');
+  return {platform:'Expedia',url:'https://expedia.com/affiliate?siteid=1&landingPage='+encodeURIComponent(landing)+'&camref='+EXPEDIA_AFF.camref+'&creativeref='+EXPEDIA_AFF.creativeref+'&adref='+EXPEDIA_AFF.adref}}
+ async function linksFor(i){const base=await linksFor0(i);return [...(base||[]),tripFlight(pick[i]),expediaFlight(pick[i])].filter(Boolean)}
  async function linksFor0(i){const f=fares[i];if(f&&(f.links||f.link))return f.links||[{platform:'Aviasales',url:f.link}];
   if(linkCache[i])return linkCache[i]; // no cached fare: still build the search link (with our marker) on the server
   const c=pick[i];const r=api.has('flights')&&iataOf(S.origin)?await api.post('flights',{origin:iataOf(S.origin),pairs:[{depart:isoD(c.out),return:isoD(c.back),destination:GCODE[c.gin]||'tokyo'}],adults:S.pax||1,currency:'USD'}):null;
@@ -517,7 +528,7 @@ function bookPanel(h){const rec=h[5]?H.get(h[5]):null;const links=rec?partnerLin
  return `<details class="book"><summary>Book this stay</summary><div><p class="fine"><b>Choose where to book</b></p>${links.map(([n,u])=>`<a class="opt" href="${u}" target="_blank" rel="sponsored noopener">${n} <span data-price="${n==='Agoda'?h[5]:''}">Check price</span></a>`).join('')}
  <p class="fine">Affiliate links: we may earn a commission at no extra cost to you. Prices and availability are shown by the booking site.</p></div></details>`}
 const catName=c=>({'anime-pilgrimage':'Anime Pilgrimage','manga-sleepover':'Manga Sleepover','otaku-districts':'Otaku Districts','capsule-cyberpunk':'Capsule / Cyberpunk','character-themed':'Character Themed','ryokan':'Traditional Ryokan','manga-kissa':'Manga Sleepover','general':'General'}[c]);
-const FLIGHT_PLAT={'Aviasales':['✈','#00a7e1'],'Trip.com':['T','#287dfa']}; // add more flight platforms here when we get more affiliate programs
+const FLIGHT_PLAT={'Aviasales':['✈','#00a7e1'],'Trip.com':['T','#287dfa'],'Expedia':['E','#fbcc33']}; // add more flight platforms here when we get more affiliate programs
 function flightButtons(links){const L=(links||[]).filter(l=>/^https:\/\//.test(l.url||''));
  if(!L.length)return '<br>Price not available here. Check the site of your airline or a flight search site.';
  return `<br>See this flight, its price and conditions (opens in a new tab). The exact price is confirmed on the booking site at payment.<div class="plat">${L.map(l=>{const [t,c]=FLIGHT_PLAT[l.platform]||[l.platform[0],'#555'];return `<a class="pbtn" href="${l.url}" target="_blank" rel="sponsored noopener" title="Open on ${l.platform}" aria-label="See this flight on ${l.platform}"><span class="pi" style="background:${c}">${t}</span>${l.platform}</a>`}).join('')}</div>`}
