@@ -6,7 +6,7 @@ import Footer from '../components/Footer.astro';
 // PUBLIC_TP_DRIVE=1 is set in the build environment (set it for Cloudflare's Preview environment only, not Production).
 import driveSnippet from '../data/travelpayouts-drive.html?raw';
 const driveOn = import.meta.env.PUBLIC_TP_DRIVE === '1' && driveSnippet.trim().length > 0;
-const { title, description = 'Plan your anime pilgrimage to Japan: real places, the stays closest to them, one trip plan.', current = '', ogImage = '/og-default.png', noNav = false } = Astro.props;
+const { title, description = 'Plan your anime pilgrimage to Japan: real places, the stays closest to them, one trip plan.', current = '', ogImage = '/og-default.png', noNav = false, noindex = false } = Astro.props;
 const site = Astro.site ?? new URL('https://hotelmanga.com');
 const canonical = new URL(Astro.url.pathname, site).href;
 const og = new URL(ogImage, site).href;
@@ -41,6 +41,7 @@ const fullTitle = title ? `${title} | HotelManga` : 'HotelManga: plan your anime
   <meta property="og:description" content={description} />
   <meta property="og:image" content={og} />
   <meta name="twitter:card" content="summary_large_image" />
+  {noindex && <meta name="robots" content="noindex, nofollow" />}
   <slot name="head" />
 </head>
 <body>

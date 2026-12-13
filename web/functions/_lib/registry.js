@@ -12,10 +12,10 @@ import serpapi from './providers/serpapi.js';
 
 export const PROVIDERS = [agoda, travelpayouts, serpapi, skyscrapper, tripadvisor, anthropic];
 
-export const enabled = (env, p) => p.requires.every((k) => env[k]);
+export const enabled = (env, p) => (p.isEnabled ? p.isEnabled(env) : p.requires.every((k) => env[k]));
 
 export function status(env) {
-  return PROVIDERS.map((p) => ({ id: p.id, kind: p.kind, enabled: enabled(env, p), needs: p.requires }));
+  return PROVIDERS.map((p) => ({ id: p.id, kind: p.kind, enabled: enabled(env, p), needs: p.needsFor ? p.needsFor(env) : p.requires }));
 }
 export function providerFor(env, kind, wanted) {
   const list = PROVIDERS.filter((p) => p.kind === kind && (!wanted || p.id === wanted));

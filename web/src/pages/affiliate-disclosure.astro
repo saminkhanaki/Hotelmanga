@@ -1,7 +1,20 @@
 ---
 import Layout from '../layouts/Layout.astro';
-import ComingSoon from '../components/ComingSoon.astro';
 ---
-<Layout title="Affiliate disclosure" current="">
-  <ComingSoon title="Affiliate disclosure" text="Some links on this site are affiliate links: when you book through them we may earn a commission at no extra cost to you. The full text will be published here before the site goes live." />
+<Layout title="Affiliate disclosure" description="How HotelManga earns money and how that does and does not affect what we show.">
+  <section class="wrap prose legal">
+    <h1>Affiliate disclosure</h1>
+    <p><small>Last updated: December 2026</small></p>
+    <p>HotelManga is free to use. Some booking buttons and links on this site, including the ones in the trip planner, are affiliate links. If you click one and book, the partner may pay us a commission. It never costs you more.</p>
+    <h2>Our partners</h2>
+    <p>Right now these include Agoda, Trip.com and Aviasales / Travelpayouts, and we may add others (for example Booking.com, Expedia or Viator). A link to a partner is marked as a booking or partner link where you see it.</p>
+    <h2>What this does not change</h2>
+    <ul>
+      <li>The planner chooses places and hotels from our own checked data. A hotel is not shown because it pays us more.</li>
+      <li>Hotels we have not checked are never invented. When we have no checked hotel for an area, the planner says so.</li>
+      <li>Prices shown are approximate (price bands or cached fares). The partner's own page shows the final price and conditions.</li>
+    </ul>
+    <p>This statement follows the U.S. FTC endorsement guidelines (16 CFR Part 255). Questions: <a href="mailto:info@hotelmanga.com">info@hotelmanga.com</a>.</p>
+  </section>
 </Layout>
+<style>.legal { padding-block: 32px; max-width: 760px; } .legal h2 { margin-top: 1.6em; } .legal li { margin-bottom: .5em; }</style>
