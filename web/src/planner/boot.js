@@ -11,6 +11,9 @@ const post = async (route, body) => {
     const api = { has: (k) => on.has(k), post };
     document.getElementById('pm-live').textContent = 'Live connections: ' + [['hotel_price', 'Agoda prices'], ['flights', 'Flight prices'], ['flights_live', 'Live flights'], ['place_info', 'Place ratings'], ['llm_chat', 'Free-text chat']].map(([k, n]) => `${n} ${on.has(k) ? '✓' : '✗'}`).join(' · ');
     root?.remove();
-    startPlanner(index, api);
+    if (new URLSearchParams(location.search).get('v') === '2') {
+      const [{ startPlannerV2 }, matrix] = await Promise.all([import('./v2.js'), fetch('/data/travel-matrix.json').then((r) => r.json())]);
+      startPlannerV2(index, matrix);
+    } else startPlanner(index, api);
   } catch (e) { if (root) root.textContent = 'The planner could not load its data. Please reload.'; console.error(e); }
 })();
