@@ -122,8 +122,8 @@ function parseDates(text){const t=String(text).toLowerCase().replace(/,/g,' ').r
  if(bare){const mo2=monthNo(bare[1]);N.from=nextOcc(mo2,1,yr);N.to=monthEnd(mo2,yr);if(N.from<todayU())N.from=todayU();return N}
  return N}
 let ONTEXT=null; // set while a step reads typed text itself; async, resolves true when it handled the text
-let LASTQ='';let LLMERR=0;
-async function llmStep(step,text,extra){if(!api.has('llm_chat')){console.log('[planner] no llm_chat connector, using the local parser');return null}const r=await api.post('chat',{step,text,...extra});console.log('[planner] haiku',step,JSON.stringify(text),'->',JSON.stringify(r));if(r&&r.error&&!LLMERR){LLMERR=1;bot('The language model could not answer ('+r.error+(r.message?': '+r.message:'')+'). I will read what I can with simple rules; the buttons always work.')}return r&&!r.error&&r.result?r.result:null}
+let LASTQ='';let LLMERR=0,LLMLAST=null;
+async function llmStep(step,text,extra){if(!api.has('llm_chat')){console.log('[planner] no llm_chat connector, using the local parser');return null}const r=await api.post('chat',{step,text,...extra});LLMLAST=r&&r.error||null;console.log('[planner] haiku',step,JSON.stringify(text),'->',JSON.stringify(r));if(r&&r.error==='no_credit'&&!LLMERR){LLMERR=1;bot('Your free credit for today is used up, so typing is paused. The buttons still work, and your credit refills tomorrow.')}else if(r&&r.error&&!LLMERR){LLMERR=1;bot('The language model could not answer ('+r.error+(r.message?': '+r.message:'')+'). I will read what I can with simple rules; the buttons always work.')}return r&&!r.error&&r.result?r.result:null}
 const isoP=x=>/^\d{4}-\d{2}-\d{2}$/.test(x||'')?new Date(x+'T00:00:00Z'):null;
 const intP=(x,lo,hi)=>Number.isInteger(x)&&x>=lo&&x<=hi?x:null;
 let PRE=null;
@@ -669,7 +669,7 @@ function sendFree(){const v=$('#ft').value.trim();
  if(PEND&&(PEND.anime||!v)){if(!v){if(PEND.sel.size)finishPend();return}
   $('#ft').value='';user(v);
   const parts=v.split(/[,;]| and /i).map(x=>x.trim()).filter(Boolean);
-  if(!api.has('llm_chat')||parts.every(t=>animeByName(t))){localAnime(parts);return}
+  if(!api.has('llm_chat')){localAnime(parts);return}
   animeIntake(v);return}
  if(!v)return;$('#ft').value='';user(v);freeChat(v)}
 $('#fs').onclick=sendFree;$('#ft').onkeydown=e=>{if(e.key==='Enter')sendFree()};
@@ -680,7 +680,7 @@ function localAnime(parts){const miss=[];parts.forEach(t=>{const a=animeByName(t
 // typed text at the anime step: the model decides what it is (anime names, a whole trip request, a greeting) and fills every later step it can
 async function animeIntake(v){const P=PEND;const w=bot('Thinking…');
  const r=await llmStep('revise',v,{where:'Anime',question:LASTQ,brief:{},animeList:DB.A.map(a=>a[1])});w.remove();
- if(!r){bot('The language model did not answer just now, so I read this as anime names only.');localAnime(v.split(/[,;]| and /i).map(x=>x.trim()).filter(Boolean));return}
+ if(!r){if(LLMLAST!=='no_credit')bot('The language model did not answer just now, so I read this as anime names only.');localAnime(v.split(/[,;]| and /i).map(x=>x.trim()).filter(Boolean));return}
  const res=readRevision(r,{today:todayU(),iataOf,parseDates});const c=res.changes;
  const names=[],unknown=[];(c.anime||[]).forEach(t=>{const a=animeByName(t)||DB.A.find(a=>a[1].toLowerCase().includes(t.toLowerCase())&&t.length>=4);a?names.push(a[1]):unknown.push(t)});
  delete c.anime;const said=applyBrief(c);names.forEach(n=>selectAnime(P,n));setSend();

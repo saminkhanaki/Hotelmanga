@@ -1,12 +1,34 @@
 // Loads the data bank and the connector status, then starts the planner chat.
 import { startPlanner } from './ui.js';
+import { newLedger, refill, charge, InsufficientCredits } from '../../../planner/src/index.ts';
+// Every language-model turn costs credits (this device; the server-side ledger arrives with sign-in). Chatting is the visitor's free choice, it just uses the daily credit faster.
+const LKEY = 'hm-credits-v1';
+let cfg = {};
+const ledgerNow = () => { const today = new Date().toISOString().slice(0, 10), now = new Date().toISOString(); let l; try { l = JSON.parse(localStorage.getItem(LKEY) || 'null'); } catch {} if (!l || !l.daily_cap) l = newLedger('device', 'guest', today, now); return refill(l, today, now); };
+const saveLedger = (l) => { try { localStorage.setItem(LKEY, JSON.stringify({ ...l, entries: l.entries.slice(-30) })); } catch {} const m = document.getElementById('pm-credits'); if (m) m.textContent = 'Free credits today: ' + Math.floor(l.balance_daily + l.balance_packs); };
+let tsPromise = null;
+function turnstileToken() {
+  if (!cfg.turnstile_site_key) return Promise.resolve(null);
+  return new Promise((resolve) => {
+    const run = () => { const box = document.createElement('div'); box.style.display = 'none'; document.body.appendChild(box); window.turnstile.render(box, { sitekey: cfg.turnstile_site_key, appearance: 'interaction-only', callback: (t) => { resolve(t); box.remove(); }, 'error-callback': () => { resolve(null); box.remove(); } }); };
+    if (window.turnstile) return run();
+    tsPromise ??= new Promise((ok) => { const sc = document.createElement('script'); sc.src = 'https://challenges.cloudflare.com/turnstile/v0/api.js?render=explicit'; sc.onload = ok; sc.onerror = ok; document.head.appendChild(sc); });
+    tsPromise.then(() => (window.turnstile ? run() : resolve(null)));
+  });
+}
 const post = async (route, body) => {
-  try { const r = await fetch('/api/' + route, { method: 'POST', headers: { 'content-type': 'application/json' }, body: JSON.stringify(body) }); const j = await r.json().catch(() => ({})); return r.ok ? j : { error: j.error || 'error', message: j.message || null }; } catch { return { error: 'network' }; }
+  let led = null;
+  if (route === 'chat') {
+    try { led = charge(ledgerNow(), 'chat_turn', 1, new Date().toISOString()); } catch (e) { if (e instanceof InsufficientCredits) return { error: 'no_credit' }; }
+    if (cfg.turnstile_required || cfg.turnstile_site_key) body = { ...body, turnstile: await turnstileToken() };
+  }
+  try { const r = await fetch('/api/' + route, { method: 'POST', headers: { 'content-type': 'application/json' }, body: JSON.stringify(body) }); if (led && r.ok) saveLedger(led); const j = await r.json().catch(() => ({})); return r.ok ? j : { error: j.error || 'error', message: j.message || null }; } catch { return { error: 'network' }; }
 };
 (async () => {
   const root = document.getElementById('pm-loading');
   try {
     const [index, st] = await Promise.all([fetch('/data/index.json').then((r) => r.json()), fetch('/api/status').then((r) => r.json()).catch(() => ({ providers: [] }))]);
+    cfg = st.config || {};saveLedger(ledgerNow());
     const on = new Set((st.providers || []).filter((p) => p.enabled).map((p) => p.kind));
     const api = { has: (k) => on.has(k), post };
     document.getElementById('pm-live').textContent = 'Live connections: ' + [['hotel_price', 'Agoda prices'], ['flights', 'Flight prices'], ['flights_live', 'Live flights'], ['place_info', 'Place ratings'], ['llm_chat', 'Free-text chat']].map(([k, n]) => `${n} ${on.has(k) ? '✓' : '✗'}`).join(' · ');
