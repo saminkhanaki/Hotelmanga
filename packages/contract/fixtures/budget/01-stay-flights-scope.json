@@ -1,0 +1,51 @@
+{
+  "scope": "stay_flights",
+  "nights": 6,
+  "lines": [
+    {
+      "key": "total",
+      "label": "Your total budget",
+      "kind": "budget",
+      "amount_jpy": 450000,
+      "approx": false
+    },
+    {
+      "key": "flights",
+      "label": "Flights (cached fare)",
+      "kind": "deduction",
+      "amount_jpy": -405000,
+      "approx": true
+    },
+    {
+      "key": "local_transport",
+      "label": "Local transport (estimate, not deducted)",
+      "kind": "not_deducted",
+      "amount_jpy": 40000,
+      "approx": true
+    },
+    {
+      "key": "food",
+      "label": "Food (estimate, not deducted)",
+      "kind": "not_deducted",
+      "amount_jpy": 90000,
+      "approx": true
+    },
+    {
+      "key": "remainder",
+      "label": "Left for the hotel",
+      "kind": "remainder",
+      "amount_jpy": 45000,
+      "approx": true
+    },
+    {
+      "key": "per_night",
+      "label": "Per night",
+      "kind": "remainder",
+      "amount_jpy": 7500,
+      "approx": true
+    }
+  ],
+  "remainder_jpy": 45000,
+  "per_night_jpy": 7500,
+  "cap_exceeds_remainder": true
+}

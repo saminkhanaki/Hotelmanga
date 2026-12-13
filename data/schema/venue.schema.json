@@ -1,0 +1,241 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Venue",
+  "description": "A restaurant, cafe, bar, arcade or shop near a hotel or inside a cluster (data bank table added 2026-12-09). Facts only, in our own words; no ratings, no opening hours.",
+  "type": "object",
+  "required": [
+    "id",
+    "type",
+    "country",
+    "status",
+    "sources",
+    "verified_by",
+    "verified_on",
+    "updated",
+    "name_en",
+    "kind",
+    "cluster_id",
+    "price_band",
+    "hours_note",
+    "reservation_needed",
+    "why_pick",
+    "map_url",
+    "coord_source"
+  ],
+  "additionalProperties": false,
+  "properties": {
+    "id": {
+      "type": "string",
+      "pattern": "^[a-z0-9]+(-[a-z0-9]+)*$"
+    },
+    "type": {
+      "const": "venue"
+    },
+    "country": {
+      "type": "string",
+      "pattern": "^[A-Z]{2}$"
+    },
+    "status": {
+      "enum": [
+        "draft",
+        "checked",
+        "verified"
+      ]
+    },
+    "sources": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "url",
+          "supports",
+          "accessed"
+        ],
+        "additionalProperties": false,
+        "properties": {
+          "url": {
+            "type": "string",
+            "pattern": "^https?://\\S+$"
+          },
+          "supports": {
+            "type": "string",
+            "minLength": 1
+          },
+          "accessed": {
+            "type": "string",
+            "pattern": "^\\d{4}-\\d{2}-\\d{2}$"
+          }
+        }
+      }
+    },
+    "verified_by": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "verified_on": {
+      "type": [
+        "string",
+        "null"
+      ],
+      "pattern": "^\\d{4}-\\d{2}-\\d{2}$"
+    },
+    "updated": {
+      "type": "string",
+      "pattern": "^\\d{4}-\\d{2}-\\d{2}$"
+    },
+    "notes": {
+      "type": "string"
+    },
+    "name_en": {
+      "type": "string",
+      "minLength": 1
+    },
+    "name_jp": {
+      "type": "string"
+    },
+    "kind": {
+      "enum": [
+        "ramen",
+        "conveyor-sushi",
+        "izakaya",
+        "street-food",
+        "restaurant",
+        "cafe",
+        "maid-cafe",
+        "themed-cafe",
+        "collab-cafe",
+        "bar",
+        "arcade",
+        "shop-otaku",
+        "konbini-pick"
+      ]
+    },
+    "cluster_id": {
+      "type": "string",
+      "pattern": "^c\\d{3}$"
+    },
+    "also_cluster_ids": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "pattern": "^c\\d{3}$"
+      },
+      "uniqueItems": true
+    },
+    "google_place_id": {
+      "type": [
+        "string",
+        "null"
+      ],
+      "pattern": "^ChIJ[A-Za-z0-9_-]+$"
+    },
+    "osm_ref": {
+      "type": [
+        "string",
+        "null"
+      ],
+      "pattern": "^(node|way|relation)/\\d+$"
+    },
+    "lat": {
+      "type": [
+        "number",
+        "null"
+      ],
+      "minimum": -90,
+      "maximum": 90
+    },
+    "lng": {
+      "type": [
+        "number",
+        "null"
+      ],
+      "minimum": -180,
+      "maximum": 180
+    },
+    "coord_source": {
+      "enum": [
+        "osm",
+        "maps-link",
+        "none"
+      ]
+    },
+    "nearest_hotel_ids": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "pattern": "^[a-z0-9]+(-[a-z0-9]+)*$"
+      },
+      "uniqueItems": true
+    },
+    "walk_min_from_hotel": {
+      "type": [
+        "integer",
+        "null"
+      ],
+      "minimum": 0,
+      "maximum": 60
+    },
+    "price_band": {
+      "enum": [
+        "budget",
+        "mid",
+        "premium"
+      ]
+    },
+    "hours_note": {
+      "type": "string",
+      "minLength": 1
+    },
+    "closed_days": {
+      "type": "string"
+    },
+    "reservation_needed": {
+      "enum": [
+        "yes",
+        "no",
+        "recommended"
+      ]
+    },
+    "reservation_url": {
+      "type": [
+        "string",
+        "null"
+      ],
+      "pattern": "^https?://\\S+$"
+    },
+    "solo_friendly": {
+      "type": [
+        "boolean",
+        "null"
+      ]
+    },
+    "vegetarian_option": {
+      "type": [
+        "boolean",
+        "null"
+      ]
+    },
+    "halal_note": {
+      "type": "string"
+    },
+    "anime_ids": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "pattern": "^[a-z0-9]+(-[a-z0-9]+)*$"
+      },
+      "uniqueItems": true
+    },
+    "why_pick": {
+      "type": "string",
+      "minLength": 1,
+      "maxLength": 400
+    },
+    "map_url": {
+      "type": "string",
+      "pattern": "^https?://\\S+$"
+    }
+  }
+}

@@ -1,0 +1,418 @@
+openapi: 3.1.0
+info:
+  title: HotelManga planner API (v2)
+  version: 0.2.0
+  description: |
+    Contract of the planner Worker (Part 4-m0, frozen 2026-12-09). Types live in `packages/contract/src`, JSON Schemas in
+    `packages/contract/schemas/contract.schema.json` (objects below are referenced from there).
+
+    Rules for every endpoint:
+    - Ids come from `data/index.json`. Only `verified` records are used.
+    - Model output never contains a URL. URLs appear only as `ResolvedLink` inside the `links` map, built by the server from a `BookRef`.
+    - Every response of a credit-spending call carries the spent amount in the header `X-Credits-Charged`.
+    - Errors use the body `ApiError` with a code from the list in `components.schemas.ErrorCode`.
+    - `/api/plan` answers 409 `STAYS_NOT_CONFIRMED` until every stay has a confirmed hotel.
+    - Credits: heavy changes (hotel change, date change, re-layout) are two-step: the first call returns the estimate
+      (`CONFIRMATION_REQUIRED` or an `Edit` with `needs_confirmation: true`), the second confirms and is charged.
+servers:
+  - url: /
+    description: Same origin as the site (Cloudflare Worker route)
+security:
+  - session: []
+tags:
+  - name: flow
+    description: The v2 flow, in order. Chat, flights, budget, stays, hotels, plan, edit.
+  - name: account
+    description: Credits and saved trips.
+paths:
+  /api/chat:
+    post:
+      tags: [flow]
+      summary: Conversation turn (Haiku). Streams Server-Sent Events.
+      description: |
+        Events: `token` (ChatTokenEvent, many), `result` (ChatResultEvent, once), `error` (ApiError, then the stream ends).
+        The first request of a session needs the header `X-Turnstile-Token`. Messages are limited to 500 characters.
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema: { $ref: '#/components/schemas/ChatRequest' }
+      responses:
+        '200':
+          description: SSE stream
+          content:
+            text/event-stream:
+              schema: { $ref: '#/components/schemas/ChatResultEvent' }
+        default: { $ref: '#/components/responses/Error' }
+  /api/flights:
+    post:
+      tags: [flow]
+      summary: Search, shift or choose a round trip (cheapest, fastest, balanced).
+      description: |
+        `search` returns up to 3 ranked offers. `next` moves on after a rejection: dates shift 1 to 3 days, then airports (HND/NRT, KIX for Osaka).
+        `choose` locks the trip window (`FlightChoice.locked`). Missing API times become 12:00 with `assumed_time: true` and an
+        `ASSUMED_FLIGHT_TIME` warning. A stay under 10 nights is returned only when the user asked for it or fixed a date.
+        For `own_tickets`, `one_way` and `in_japan` the arrival and departure are typed (`typed_window`).
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema: { $ref: '../packages/contract/schemas/contract.schema.json#/$defs/FlightSearchRequest' }
+      responses:
+        '200':
+          description: Ranked offers (or an empty list with a reason)
+          content:
+            application/json:
+              schema: { $ref: '../packages/contract/schemas/contract.schema.json#/$defs/FlightSearchResult' }
+        default: { $ref: '#/components/responses/Error' }
+  /api/budget/scope:
+    post:
+      tags: [flow]
+      summary: Budget scope calculator (pure arithmetic, no credits).
+      description: Deducts only the items inside the chosen scope; other items are returned as `not_deducted` lines.
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema: { $ref: '../packages/contract/schemas/contract.schema.json#/$defs/BudgetScopeInput' }
+      responses:
+        '200':
+          description: The calculation line by line
+          content:
+            application/json:
+              schema: { $ref: '../packages/contract/schemas/contract.schema.json#/$defs/BudgetScopeResult' }
+        default: { $ref: '#/components/responses/Error' }
+  /api/stays:
+    post:
+      tags: [flow]
+      summary: Build the layout and allocate nights to stay styles (creates the trip on the first call).
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema: { $ref: '#/components/schemas/StaysRequest' }
+      responses:
+        '200':
+          description: Stay plan and the skeleton the hotels belong to
+          content:
+            application/json:
+              schema: { $ref: '#/components/schemas/StaysResponse' }
+        default: { $ref: '#/components/responses/Error' }
+  /api/hotels/propose:
+    post:
+      tags: [flow]
+      summary: Planner mode. One confirmation card per stay, no alternatives shown.
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema: { $ref: '#/components/schemas/HotelsProposeRequest' }
+      responses:
+        '200':
+          description: Proposals with server-built booking links
+          content:
+            application/json:
+              schema: { $ref: '#/components/schemas/HotelsProposeResponse' }
+        default: { $ref: '#/components/responses/Error' }
+  /api/hotels/alternatives:
+    post:
+      tags: [flow]
+      summary: Alternatives after a rejection (planner mode) or the next hotel (manual mode).
+      description: |
+        `planner_reject` returns every other valid hotel for the stay and never states how many exist.
+        `manual_next` returns one hotel; when none is new, the first one again with `exhausted: true`.
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema: { $ref: '#/components/schemas/HotelsAlternativesRequest' }
+      responses:
+        '200':
+          description: Hotel choices
+          content:
+            application/json:
+              schema: { $ref: '#/components/schemas/HotelsAlternativesResponse' }
+        default: { $ref: '#/components/responses/Error' }
+  /api/hotels/confirm:
+    post:
+      tags: [flow]
+      summary: Confirm the hotel of one stay (hotel_id null confirms an area-search fallback).
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema: { $ref: '#/components/schemas/HotelsConfirmRequest' }
+      responses:
+        '200':
+          description: Updated stay plan
+          content:
+            application/json:
+              schema: { $ref: '#/components/schemas/HotelsConfirmResponse' }
+        default: { $ref: '#/components/responses/Error' }
+  /api/plan:
+    post:
+      tags: [flow]
+      summary: Write the itinerary (engine, then Sonnet writer, validator, one repair retry, template fallback).
+      description: |
+        Refused with 409 `STAYS_NOT_CONFIRMED` until every stay is confirmed. `accepted_credits` must equal the estimate the user saw,
+        otherwise 409 `CONFIRMATION_REQUIRED` with the estimate in `details`. The closing note (prices are approximate and were
+        fetched when the answer was written) is always present.
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema: { $ref: '#/components/schemas/PlanRequest' }
+      responses:
+        '200':
+          description: The written trip
+          content:
+            application/json:
+              schema: { $ref: '#/components/schemas/TripView' }
+        default: { $ref: '#/components/responses/Error' }
+  /api/plan/edit:
+    post:
+      tags: [flow]
+      summary: Edit a written plan (remove, replace, add, change hotel, change dates).
+      description: |
+        One-day edits apply at once (only the affected day is rewritten, all checks run again, the other days stay byte-identical).
+        A hotel or date change is a re-layout: the first call returns the proposed `Edit` with the estimate and
+        `needs_confirmation: true`; the second call sends `confirm_edit_id` and applies and charges it. `base_version` must be the latest
+        version or the call fails with 409 `TRIP_VERSION_CONFLICT`. The previous version is kept for undo.
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema: { $ref: '#/components/schemas/PlanEditRequest' }
+      responses:
+        '200':
+          description: The edit and, when applied, the new trip
+          content:
+            application/json:
+              schema: { $ref: '#/components/schemas/PlanEditResponse' }
+        default: { $ref: '#/components/responses/Error' }
+  /api/credits:
+    get:
+      tags: [account]
+      summary: Balance, cap and ledger of the signed-in account.
+      responses:
+        '200':
+          description: Credits
+          content:
+            application/json:
+              schema: { $ref: '#/components/schemas/CreditsResponse' }
+        default: { $ref: '#/components/responses/Error' }
+  /api/credits/estimate:
+    post:
+      tags: [account]
+      summary: Estimate the credit cost of an operation before it runs.
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema: { $ref: '#/components/schemas/CreditEstimateRequest' }
+      responses:
+        '200':
+          description: The estimate
+          content:
+            application/json:
+              schema: { $ref: '../packages/contract/schemas/contract.schema.json#/$defs/CreditEstimate' }
+        default: { $ref: '#/components/responses/Error' }
+  /api/trip/{id}:
+    get:
+      tags: [account]
+      summary: Load a saved trip (latest version) with server-built links. Used by /trip/<id>/.
+      parameters:
+        - name: id
+          in: path
+          required: true
+          schema: { type: string }
+      responses:
+        '200':
+          description: The trip
+          content:
+            application/json:
+              schema: { $ref: '#/components/schemas/TripView' }
+        default: { $ref: '#/components/responses/Error' }
+components:
+  securitySchemes:
+    session:
+      type: http
+      scheme: bearer
+      description: Session token (guest) or sign-in token (email code). Sign-in is built in 4-m7.
+  responses:
+    Error:
+      description: Error (see ErrorCode for the codes and their HTTP status)
+      content:
+        application/json:
+          schema: { $ref: '../packages/contract/schemas/contract.schema.json#/$defs/ApiError' }
+  schemas:
+    ErrorCode:
+      type: string
+      description: |
+        Codes and HTTP status (source of truth: packages/contract/error-codes.json):
+        INVALID_REQUEST = 400
+        MESSAGE_TOO_LONG = 400
+        UNAUTHENTICATED = 401
+        INSUFFICIENT_CREDITS = 402
+        TURNSTILE_REQUIRED = 403
+        TURNSTILE_FAILED = 403
+        FORBIDDEN = 403
+        NOT_FOUND = 404
+        TRIP_VERSION_CONFLICT = 409
+        FLIGHT_NOT_LOCKED = 409
+        STAYS_NOT_CONFIRMED = 409
+        CONFIRMATION_REQUIRED = 409
+        TRIP_EXPIRED = 410
+        PAYLOAD_TOO_LARGE = 413
+        UNSUPPORTED_DESTINATION = 422
+        DATE_IN_PAST = 422
+        NIGHTS_OUT_OF_RANGE = 422
+        PLAN_VALIDATION_FAILED = 422
+        RATE_LIMITED = 429
+        INTERNAL = 500
+        PROVIDER_UNAVAILABLE = 502
+        DAILY_CAP_REACHED = 503
+        LLM_DISABLED = 503
+      enum: [INVALID_REQUEST, MESSAGE_TOO_LONG, UNAUTHENTICATED, INSUFFICIENT_CREDITS, TURNSTILE_REQUIRED, TURNSTILE_FAILED, FORBIDDEN, NOT_FOUND, TRIP_VERSION_CONFLICT, FLIGHT_NOT_LOCKED, STAYS_NOT_CONFIRMED, CONFIRMATION_REQUIRED, TRIP_EXPIRED, PAYLOAD_TOO_LARGE, UNSUPPORTED_DESTINATION, DATE_IN_PAST, NIGHTS_OUT_OF_RANGE, PLAN_VALIDATION_FAILED, RATE_LIMITED, INTERNAL, PROVIDER_UNAVAILABLE, DAILY_CAP_REACHED, LLM_DISABLED]
+    Step:
+      type: string
+      enum: [anime, origin, travellers, flight, events, budget, stay_style, hotel_mode, hotels, plan, edit, done]
+    ChatRequest:
+      type: object
+      required: [session_id, trip_id, step, message, brief]
+      properties:
+        session_id: { type: string }
+        trip_id: { type: [string, 'null'] }
+        step: { $ref: '#/components/schemas/Step' }
+        message: { type: string, maxLength: 500 }
+        brief: { oneOf: [{ $ref: '../packages/contract/schemas/contract.schema.json#/$defs/Brief' }, { type: 'null' }] }
+    ChatTokenEvent:
+      type: object
+      required: [text]
+      properties:
+        text: { type: string }
+    ChatResultEvent:
+      type: object
+      required: [reply, brief_patch, next_step, edit_request, credits_charged, warnings]
+      properties:
+        reply: { type: string }
+        brief_patch: { type: object, description: Partial Brief; the client merges it }
+        next_step: { $ref: '#/components/schemas/Step' }
+        edit_request: { oneOf: [{ $ref: '../packages/contract/schemas/contract.schema.json#/$defs/EditRequest' }, { type: 'null' }] }
+        credits_charged: { type: number }
+        warnings:
+          type: array
+          items: { $ref: '../packages/contract/schemas/contract.schema.json#/$defs/Warning' }
+    StaysRequest:
+      type: object
+      required: [trip_id, brief, flight, variant]
+      properties:
+        trip_id: { type: [string, 'null'] }
+        brief: { $ref: '../packages/contract/schemas/contract.schema.json#/$defs/Brief' }
+        flight: { $ref: '../packages/contract/schemas/contract.schema.json#/$defs/FlightChoice' }
+        variant: { type: string, enum: [A, B, C] }
+    StaysResponse:
+      type: object
+      required: [trip_id, version, stay_plan, skeleton, estimate]
+      properties:
+        trip_id: { type: string }
+        version: { type: integer }
+        stay_plan: { $ref: '../packages/contract/schemas/contract.schema.json#/$defs/StayPlan' }
+        skeleton: { $ref: '../packages/contract/schemas/contract.schema.json#/$defs/Skeleton' }
+        estimate: { $ref: '../packages/contract/schemas/contract.schema.json#/$defs/CreditEstimate' }
+    HotelsProposeRequest:
+      type: object
+      required: [trip_id, stay_id]
+      properties:
+        trip_id: { type: string }
+        stay_id: { type: [string, 'null'], description: null means every stay that is not confirmed yet }
+    HotelsProposeResponse:
+      type: object
+      required: [proposals, links]
+      properties:
+        proposals:
+          type: array
+          items: { $ref: '../packages/contract/schemas/contract.schema.json#/$defs/HotelChoice' }
+        links: { $ref: '../packages/contract/schemas/contract.schema.json#/$defs/LinkMap' }
+    HotelsAlternativesRequest:
+      type: object
+      required: [trip_id, stay_id, mode, seen_hotel_ids]
+      properties:
+        trip_id: { type: string }
+        stay_id: { type: string }
+        mode: { type: string, enum: [planner_reject, manual_next] }
+        seen_hotel_ids:
+          type: array
+          items: { type: string }
+    HotelsAlternativesResponse:
+      type: object
+      required: [alternatives, links]
+      properties:
+        alternatives:
+          type: array
+          items: { $ref: '../packages/contract/schemas/contract.schema.json#/$defs/HotelChoice' }
+        links: { $ref: '../packages/contract/schemas/contract.schema.json#/$defs/LinkMap' }
+    HotelsConfirmRequest:
+      type: object
+      required: [trip_id, stay_id, hotel_id]
+      properties:
+        trip_id: { type: string }
+        stay_id: { type: string }
+        hotel_id: { type: [string, 'null'] }
+    HotelsConfirmResponse:
+      type: object
+      required: [stay_plan, all_confirmed, version]
+      properties:
+        stay_plan: { $ref: '../packages/contract/schemas/contract.schema.json#/$defs/StayPlan' }
+        all_confirmed: { type: boolean }
+        version: { type: integer }
+    PlanRequest:
+      type: object
+      required: [trip_id, accepted_credits]
+      properties:
+        trip_id: { type: string }
+        accepted_credits: { type: [number, 'null'] }
+    TripView:
+      type: object
+      required: [trip, links, credits]
+      properties:
+        trip: { $ref: '../packages/contract/schemas/contract.schema.json#/$defs/Trip' }
+        links: { $ref: '../packages/contract/schemas/contract.schema.json#/$defs/LinkMap' }
+        credits: { $ref: '#/components/schemas/CreditsSummary' }
+    PlanEditRequest:
+      type: object
+      required: [request, confirm_edit_id]
+      properties:
+        request: { $ref: '../packages/contract/schemas/contract.schema.json#/$defs/EditRequest' }
+        confirm_edit_id: { type: [string, 'null'] }
+    PlanEditResponse:
+      type: object
+      required: [edit, trip_view]
+      properties:
+        edit: { $ref: '../packages/contract/schemas/contract.schema.json#/$defs/Edit' }
+        trip_view:
+          oneOf:
+            - { $ref: '#/components/schemas/TripView' }
+            - { type: 'null' }
+    CreditsSummary:
+      type: object
+      required: [balance_daily, balance_packs, daily_cap, plan_unit, next_refill_at]
+      properties:
+        balance_daily: { type: number }
+        balance_packs: { type: number }
+        daily_cap: { type: number }
+        plan_unit: { type: number }
+        next_refill_at: { type: string, format: date-time }
+    CreditsResponse:
+      type: object
+      required: [summary, ledger]
+      properties:
+        summary: { $ref: '#/components/schemas/CreditsSummary' }
+        ledger: { $ref: '../packages/contract/schemas/contract.schema.json#/$defs/CreditLedger' }
+    CreditEstimateRequest:
+      type: object
+      required: [op, trip_id, units]
+      properties:
+        op: { type: string, description: 'a CreditOp, or new_plan, hotel_change, date_change, day_edit' }
+        trip_id: { type: [string, 'null'] }
+        units: { type: [number, 'null'] }

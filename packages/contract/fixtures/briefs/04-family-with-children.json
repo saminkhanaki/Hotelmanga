@@ -1,0 +1,52 @@
+{
+  "schema_version": 2,
+  "anime_ids": [
+    "my-neighbor-totoro",
+    "spirited-away"
+  ],
+  "culture_mix": "equal",
+  "origin": {
+    "kind": "airport",
+    "value": "LHR"
+  },
+  "travellers": {
+    "men": 1,
+    "women": 1,
+    "child_ages": [
+      2,
+      8
+    ],
+    "pet": false
+  },
+  "flight_mode": "search",
+  "cabins": [
+    "economy"
+  ],
+  "flight_ranking": "balanced",
+  "dates": {
+    "start_date": "2027-08-10",
+    "end_date": null,
+    "month": null,
+    "nights": null
+  },
+  "nightly_cap_jpy": 35000,
+  "total_budget": null,
+  "stay_styles": [
+    "general",
+    "ryokan"
+  ],
+  "stay_free_text": "last 2 nights a regular hotel near the airport",
+  "stay_hints": [
+    {
+      "category": "general",
+      "nights": 2
+    }
+  ],
+  "hotel_mode": "planner",
+  "pace": "relaxed",
+  "transport": "mix",
+  "side_interests": [],
+  "first_trip": false,
+  "seed": null,
+  "locale": "en"
+}

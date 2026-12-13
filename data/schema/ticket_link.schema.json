@@ -1,0 +1,155 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Ticket link",
+  "description": "Where and when to buy a ticket or an early booking (data bank table added 2026-12-09). The planner links to the official page; prices are notes, never live prices. target_id or target_name is required.",
+  "type": "object",
+  "required": [
+    "id",
+    "type",
+    "country",
+    "status",
+    "sources",
+    "verified_by",
+    "verified_on",
+    "updated",
+    "target_type",
+    "title",
+    "official_url",
+    "sale_opens_rule",
+    "sells_out_risk",
+    "last_checked"
+  ],
+  "additionalProperties": false,
+  "properties": {
+    "id": {
+      "type": "string",
+      "pattern": "^[a-z0-9]+(-[a-z0-9]+)*$"
+    },
+    "type": {
+      "const": "ticket_link"
+    },
+    "country": {
+      "type": "string",
+      "pattern": "^[A-Z]{2}$"
+    },
+    "status": {
+      "enum": [
+        "draft",
+        "checked",
+        "verified"
+      ]
+    },
+    "sources": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "url",
+          "supports",
+          "accessed"
+        ],
+        "additionalProperties": false,
+        "properties": {
+          "url": {
+            "type": "string",
+            "pattern": "^https?://\\S+$"
+          },
+          "supports": {
+            "type": "string",
+            "minLength": 1
+          },
+          "accessed": {
+            "type": "string",
+            "pattern": "^\\d{4}-\\d{2}-\\d{2}$"
+          }
+        }
+      }
+    },
+    "verified_by": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "verified_on": {
+      "type": [
+        "string",
+        "null"
+      ],
+      "pattern": "^\\d{4}-\\d{2}-\\d{2}$"
+    },
+    "updated": {
+      "type": "string",
+      "pattern": "^\\d{4}-\\d{2}-\\d{2}$"
+    },
+    "notes": {
+      "type": "string"
+    },
+    "target_type": {
+      "enum": [
+        "location",
+        "event",
+        "transport",
+        "venue"
+      ]
+    },
+    "target_id": {
+      "type": [
+        "string",
+        "null"
+      ],
+      "pattern": "^[a-z0-9]+(-[a-z0-9]+)*$"
+    },
+    "target_name": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "title": {
+      "type": "string",
+      "minLength": 1
+    },
+    "official_url": {
+      "type": "string",
+      "pattern": "^https?://\\S+$"
+    },
+    "affiliate_url": {
+      "type": [
+        "string",
+        "null"
+      ],
+      "pattern": "^https?://\\S+$"
+    },
+    "sale_opens_rule": {
+      "type": "string",
+      "minLength": 1
+    },
+    "sells_out_risk": {
+      "enum": [
+        "high",
+        "medium",
+        "low"
+      ]
+    },
+    "needs_passport_name": {
+      "type": [
+        "boolean",
+        "null"
+      ]
+    },
+    "price_note": {
+      "type": "string"
+    },
+    "language_note": {
+      "type": "string"
+    },
+    "book_how_far_ahead": {
+      "type": "string"
+    },
+    "last_checked": {
+      "type": "string",
+      "pattern": "^\\d{4}-\\d{2}-\\d{2}$"
+    }
+  }
+}

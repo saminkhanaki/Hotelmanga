@@ -1,0 +1,45 @@
+{
+  "schema_version": 2,
+  "anime_ids": [
+    "your-name"
+  ],
+  "culture_mix": "mostly_anime",
+  "origin": {
+    "kind": "city",
+    "value": "Sao Paulo"
+  },
+  "travellers": {
+    "men": 1,
+    "women": 1,
+    "child_ages": [],
+    "pet": false
+  },
+  "flight_mode": "search",
+  "cabins": [
+    "economy"
+  ],
+  "flight_ranking": "fastest",
+  "dates": {
+    "start_date": "2027-06-14",
+    "end_date": "2027-06-20",
+    "month": null,
+    "nights": 6
+  },
+  "nightly_cap_jpy": 30000,
+  "total_budget": {
+    "amount_jpy": 450000,
+    "scope": "stay_flights"
+  },
+  "stay_styles": [
+    "general"
+  ],
+  "stay_free_text": null,
+  "stay_hints": [],
+  "hotel_mode": "planner",
+  "pace": "balanced",
+  "transport": "mix",
+  "side_interests": [],
+  "first_trip": false,
+  "seed": null,
+  "locale": "en"
+}

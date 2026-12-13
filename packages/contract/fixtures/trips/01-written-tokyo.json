@@ -1,0 +1,1642 @@
+{
+  "schema_version": 2,
+  "trip_id": "t4k7m2x9qa",
+  "version": 2,
+  "status": "written",
+  "created": "2026-12-09",
+  "updated": "2026-12-09",
+  "brief": {
+    "schema_version": 2,
+    "anime_ids": [
+      "death-note",
+      "suzume"
+    ],
+    "culture_mix": "mostly_anime",
+    "origin": {
+      "kind": "airport",
+      "value": "IST"
+    },
+    "travellers": {
+      "men": 1,
+      "women": 1,
+      "child_ages": [],
+      "pet": false
+    },
+    "flight_mode": "search",
+    "cabins": [
+      "economy"
+    ],
+    "flight_ranking": "balanced",
+    "dates": {
+      "start_date": "2027-04-02",
+      "end_date": null,
+      "month": null,
+      "nights": null
+    },
+    "nightly_cap_jpy": 22000,
+    "total_budget": null,
+    "stay_styles": [
+      "capsule-cyberpunk",
+      "ryokan"
+    ],
+    "stay_free_text": null,
+    "stay_hints": [],
+    "hotel_mode": "planner",
+    "pace": "balanced",
+    "transport": "mix",
+    "side_interests": [
+      "shopping"
+    ],
+    "first_trip": true,
+    "seed": null,
+    "locale": "en"
+  },
+  "flight": {
+    "offer": {
+      "offer_id": "ist-hnd-0402-0412-a",
+      "outbound": {
+        "from": "IST",
+        "to": "HND",
+        "depart_local": "2027-04-01T23:55",
+        "arrive_local": "2027-04-02T18:05",
+        "assumed_time": false,
+        "duration_min": 840,
+        "stops": 0,
+        "carrier": "Turkish Airlines"
+      },
+      "inbound": {
+        "from": "HND",
+        "to": "IST",
+        "depart_local": "2027-04-12T00:45",
+        "arrive_local": "2027-04-12T06:30",
+        "assumed_time": false,
+        "duration_min": 825,
+        "stops": 0,
+        "carrier": "Turkish Airlines"
+      },
+      "price": {
+        "amount": 78000,
+        "currency": "JPY",
+        "approx": true
+      },
+      "price_kind": "cached_approx",
+      "rank_tags": [
+        "cheapest",
+        "balanced"
+      ],
+      "total_minutes": 1665,
+      "nights": 10,
+      "provider_ref": "tp:ist-hnd-0402-0412-a"
+    },
+    "locked": {
+      "arrive_at": "2027-04-02T14:10",
+      "depart_at": "2027-04-12T17:40",
+      "arrival_airport": "HND",
+      "departure_airport": "HND",
+      "nights": 10,
+      "day1_mode": "late_start",
+      "last_day_mode": "early_end",
+      "assumed_time": false,
+      "short_stay": false
+    },
+    "chosen_at": "2026-12-09T18:05:00Z"
+  },
+  "budget": null,
+  "stay_plan": {
+    "stays": [
+      {
+        "stay_id": "s1",
+        "base_id": "b1",
+        "category": "capsule-cyberpunk",
+        "nights": 5,
+        "check_in": "2027-04-02",
+        "check_out": "2027-04-07",
+        "status": "confirmed",
+        "hotel_id": "9h-nine-hours-suidobashi"
+      },
+      {
+        "stay_id": "s2",
+        "base_id": "b2",
+        "category": "ryokan",
+        "nights": 5,
+        "check_in": "2027-04-07",
+        "check_out": "2027-04-12",
+        "status": "confirmed",
+        "hotel_id": "ryokan-asakusa-shigetsu"
+      }
+    ],
+    "hotel_changes": 1,
+    "warnings": []
+  },
+  "hotel_choices": [
+    {
+      "stay_id": "s1",
+      "hotel_id": "9h-nine-hours-suidobashi",
+      "mode": "planner",
+      "total_price": {
+        "amount": 46000,
+        "currency": "JPY",
+        "approx": true
+      },
+      "nightly_price": {
+        "amount": 9200,
+        "currency": "JPY",
+        "approx": true
+      },
+      "price_kind": "estimate",
+      "fit": "ok",
+      "reason": "A design capsule hotel in Suidobashi, about 1 km from Akihabara and Jimbocho, so the first days need no train rides.",
+      "book_ref": {
+        "ref_id": "b-hotel-s1",
+        "kind": "hotel",
+        "target_id": "9h-nine-hours-suidobashi",
+        "params": {
+          "checkin": "2027-04-02",
+          "checkout": "2027-04-07",
+          "adults": 2,
+          "children": 0
+        }
+      },
+      "seen_hotel_ids": [
+        "9h-nine-hours-suidobashi"
+      ],
+      "exhausted": false,
+      "warnings": []
+    },
+    {
+      "stay_id": "s2",
+      "hotel_id": "ryokan-asakusa-shigetsu",
+      "mode": "planner",
+      "total_price": {
+        "amount": 150000,
+        "currency": "JPY",
+        "approx": true
+      },
+      "nightly_price": {
+        "amount": 30000,
+        "currency": "JPY",
+        "approx": true
+      },
+      "price_kind": "estimate",
+      "fit": "slightly_over",
+      "reason": "A traditional ryokan 200 m from Sensoji with a very high guest score.",
+      "book_ref": {
+        "ref_id": "b-hotel-s2",
+        "kind": "hotel",
+        "target_id": "ryokan-asakusa-shigetsu",
+        "params": {
+          "checkin": "2027-04-07",
+          "checkout": "2027-04-12",
+          "adults": 2,
+          "children": 0
+        }
+      },
+      "seen_hotel_ids": [
+        "ryokan-asakusa-shigetsu"
+      ],
+      "exhausted": false,
+      "warnings": [
+        {
+          "code": "SLIGHTLY_OVER_BUDGET",
+          "severity": "info",
+          "stay_id": "s2"
+        }
+      ]
+    }
+  ],
+  "skeleton": {
+    "schema_version": 2,
+    "trip_id": "t4k7m2x9qa",
+    "version": 1,
+    "created": "2026-12-09",
+    "variant": "B",
+    "window": {
+      "arrive_at": "2027-04-02T14:10",
+      "depart_at": "2027-04-12T17:40",
+      "arrival_airport": "HND",
+      "departure_airport": "HND",
+      "nights": 10,
+      "day1_mode": "late_start",
+      "last_day_mode": "early_end",
+      "assumed_time": false,
+      "short_stay": false
+    },
+    "bases": [
+      {
+        "base_id": "b1",
+        "city_key": "Tokyo/Bunkyo",
+        "nights": 5,
+        "check_in": "2027-04-02",
+        "check_out": "2027-04-07",
+        "cluster_ids": [
+          "c005",
+          "c006",
+          "c012",
+          "c017"
+        ]
+      },
+      {
+        "base_id": "b2",
+        "city_key": "Tokyo/Taito",
+        "nights": 5,
+        "check_in": "2027-04-07",
+        "check_out": "2027-04-12",
+        "cluster_ids": [
+          "c004",
+          "c012",
+          "c017"
+        ]
+      }
+    ],
+    "days": [
+      {
+        "day": 1,
+        "date": "2027-04-02",
+        "base_id": "b1",
+        "kind": "arrival",
+        "usable_from": "16:40",
+        "usable_until": "21:00",
+        "usable_minutes": 260,
+        "fill_minutes": 120,
+        "fill_ratio": 0.462,
+        "rides": 0,
+        "transit_minutes": 0,
+        "cluster_ids": [
+          "c005"
+        ],
+        "items": [
+          {
+            "kind": "place",
+            "place_id": "akihabara-electric-town",
+            "cluster_id": "c005",
+            "minutes": 120
+          }
+        ]
+      },
+      {
+        "day": 2,
+        "date": "2027-04-03",
+        "base_id": "b1",
+        "kind": "standard",
+        "usable_from": "09:30",
+        "usable_until": "21:00",
+        "usable_minutes": 690,
+        "fill_minutes": 255,
+        "fill_ratio": 0.37,
+        "rides": 0,
+        "transit_minutes": 0,
+        "cluster_ids": [
+          "c005"
+        ],
+        "items": [
+          {
+            "kind": "place",
+            "place_id": "jimbocho-booktown",
+            "cluster_id": "c005",
+            "minutes": 90
+          },
+          {
+            "kind": "place",
+            "place_id": "gallery-aamo-tokyo-dome-city",
+            "cluster_id": "c005",
+            "minutes": 75
+          },
+          {
+            "kind": "place",
+            "place_id": "kagurazaka",
+            "cluster_id": "c005",
+            "minutes": 60
+          }
+        ]
+      },
+      {
+        "day": 3,
+        "date": "2027-04-04",
+        "base_id": "b1",
+        "kind": "standard",
+        "usable_from": "09:30",
+        "usable_until": "21:00",
+        "usable_minutes": 690,
+        "fill_minutes": 292,
+        "fill_ratio": 0.423,
+        "rides": 2,
+        "transit_minutes": 72,
+        "cluster_ids": [
+          "c006"
+        ],
+        "items": [
+          {
+            "kind": "transfer",
+            "mode": "walk_transit",
+            "from": "hotel",
+            "to": "c006",
+            "approx_min": 36,
+            "distance_km": 7.7
+          },
+          {
+            "kind": "place",
+            "place_id": "meiji-jingu",
+            "cluster_id": "c006",
+            "minutes": 60
+          },
+          {
+            "kind": "place",
+            "place_id": "shibuya-scramble-crossing",
+            "cluster_id": "c006",
+            "minutes": 30
+          },
+          {
+            "kind": "place",
+            "place_id": "shibuya-hikarie",
+            "cluster_id": "c006",
+            "minutes": 40
+          },
+          {
+            "kind": "place",
+            "place_id": "national-art-center-tokyo",
+            "cluster_id": "c006",
+            "minutes": 45
+          },
+          {
+            "kind": "transfer",
+            "mode": "walk_transit",
+            "from": "c006",
+            "to": "hotel",
+            "approx_min": 36,
+            "distance_km": 7.7
+          }
+        ]
+      },
+      {
+        "day": 4,
+        "date": "2027-04-05",
+        "base_id": "b1",
+        "kind": "standard",
+        "usable_from": "09:30",
+        "usable_until": "21:00",
+        "usable_minutes": 690,
+        "fill_minutes": 145,
+        "fill_ratio": 0.21,
+        "rides": 2,
+        "transit_minutes": 50,
+        "cluster_ids": [
+          "c017"
+        ],
+        "items": [
+          {
+            "kind": "transfer",
+            "mode": "walk_transit",
+            "from": "hotel",
+            "to": "c017",
+            "approx_min": 25,
+            "distance_km": 4.5
+          },
+          {
+            "kind": "place",
+            "place_id": "sunshine-60-observation-deck",
+            "cluster_id": "c017",
+            "minutes": 60
+          },
+          {
+            "kind": "place",
+            "place_id": "nozoki-zaka",
+            "cluster_id": "c017",
+            "minutes": 20
+          },
+          {
+            "kind": "transfer",
+            "mode": "walk_transit",
+            "from": "c017",
+            "to": "hotel",
+            "approx_min": 25,
+            "distance_km": 4.5
+          }
+        ]
+      },
+      {
+        "day": 5,
+        "date": "2027-04-06",
+        "base_id": "b1",
+        "kind": "standard",
+        "usable_from": "09:30",
+        "usable_until": "21:00",
+        "usable_minutes": 690,
+        "fill_minutes": 172,
+        "fill_ratio": 0.249,
+        "rides": 2,
+        "transit_minutes": 52,
+        "cluster_ids": [
+          "c012"
+        ],
+        "items": [
+          {
+            "kind": "transfer",
+            "mode": "walk_transit",
+            "from": "hotel",
+            "to": "c012",
+            "approx_min": 26,
+            "distance_km": 4.7
+          },
+          {
+            "kind": "place",
+            "place_id": "tsukiji-outer-market",
+            "cluster_id": "c012",
+            "minutes": 90
+          },
+          {
+            "kind": "place",
+            "place_id": "asahi-inari-shrine-ginza",
+            "cluster_id": "c012",
+            "minutes": 15
+          },
+          {
+            "kind": "transfer",
+            "mode": "walk_transit",
+            "from": "c012",
+            "to": "hotel",
+            "approx_min": 26,
+            "distance_km": 4.7
+          }
+        ]
+      },
+      {
+        "day": 6,
+        "date": "2027-04-07",
+        "base_id": "b2",
+        "kind": "relocation",
+        "usable_from": "13:30",
+        "usable_until": "21:00",
+        "usable_minutes": 450,
+        "fill_minutes": 175,
+        "fill_ratio": 0.389,
+        "rides": 1,
+        "transit_minutes": 30,
+        "cluster_ids": [
+          "c004"
+        ],
+        "items": [
+          {
+            "kind": "transfer",
+            "mode": "walk_transit",
+            "from": "hotel",
+            "to": "hotel",
+            "approx_min": 30,
+            "distance_km": null
+          },
+          {
+            "kind": "place",
+            "place_id": "sensoji-temple",
+            "cluster_id": "c004",
+            "minutes": 60
+          },
+          {
+            "kind": "place",
+            "place_id": "kaminarimon",
+            "cluster_id": "c004",
+            "minutes": 25
+          },
+          {
+            "kind": "place",
+            "place_id": "asakusa-nakamise",
+            "cluster_id": "c004",
+            "minutes": 30
+          }
+        ]
+      },
+      {
+        "day": 7,
+        "date": "2027-04-08",
+        "base_id": "b2",
+        "kind": "standard",
+        "usable_from": "09:30",
+        "usable_until": "21:00",
+        "usable_minutes": 690,
+        "fill_minutes": 280,
+        "fill_ratio": 0.406,
+        "rides": 0,
+        "transit_minutes": 0,
+        "cluster_ids": [
+          "c004"
+        ],
+        "items": [
+          {
+            "kind": "place",
+            "place_id": "kappabashi-dogu",
+            "cluster_id": "c004",
+            "minutes": 60
+          },
+          {
+            "kind": "place",
+            "place_id": "sumida-park",
+            "cluster_id": "c004",
+            "minutes": 40
+          },
+          {
+            "kind": "place",
+            "place_id": "uroko-tachi-bashi",
+            "cluster_id": "c004",
+            "minutes": 15
+          },
+          {
+            "kind": "place",
+            "place_id": "ryogoku-edotokyo-museum",
+            "cluster_id": "c004",
+            "minutes": 120
+          }
+        ]
+      },
+      {
+        "day": 8,
+        "date": "2027-04-09",
+        "base_id": "b2",
+        "kind": "standard",
+        "usable_from": "09:30",
+        "usable_until": "21:00",
+        "usable_minutes": 690,
+        "fill_minutes": 131,
+        "fill_ratio": 0.19,
+        "rides": 2,
+        "transit_minutes": 56,
+        "cluster_ids": [
+          "c005"
+        ],
+        "items": [
+          {
+            "kind": "transfer",
+            "mode": "walk_transit",
+            "from": "hotel",
+            "to": "c005",
+            "approx_min": 28,
+            "distance_km": 5.3
+          },
+          {
+            "kind": "place",
+            "place_id": "university-of-tokyo-hongo",
+            "cluster_id": "c005",
+            "minutes": 45
+          },
+          {
+            "kind": "place",
+            "place_id": "ochanomizu-station",
+            "cluster_id": "c005",
+            "minutes": 15
+          },
+          {
+            "kind": "transfer",
+            "mode": "walk_transit",
+            "from": "c005",
+            "to": "hotel",
+            "approx_min": 28,
+            "distance_km": 5.3
+          }
+        ]
+      },
+      {
+        "day": 9,
+        "date": "2027-04-10",
+        "base_id": "b2",
+        "kind": "standard",
+        "usable_from": "09:30",
+        "usable_until": "21:00",
+        "usable_minutes": 690,
+        "fill_minutes": 147,
+        "fill_ratio": 0.213,
+        "rides": 2,
+        "transit_minutes": 72,
+        "cluster_ids": [
+          "c017"
+        ],
+        "items": [
+          {
+            "kind": "transfer",
+            "mode": "walk_transit",
+            "from": "hotel",
+            "to": "c017",
+            "approx_min": 36,
+            "distance_km": 7.8
+          },
+          {
+            "kind": "place",
+            "place_id": "yanaka-ginza",
+            "cluster_id": "c017",
+            "minutes": 45
+          },
+          {
+            "kind": "place",
+            "place_id": "tabata-station-north",
+            "cluster_id": "c017",
+            "minutes": 15
+          },
+          {
+            "kind": "transfer",
+            "mode": "walk_transit",
+            "from": "c017",
+            "to": "hotel",
+            "approx_min": 36,
+            "distance_km": 7.8
+          }
+        ]
+      },
+      {
+        "day": 10,
+        "date": "2027-04-11",
+        "base_id": "b2",
+        "kind": "standard",
+        "usable_from": "09:30",
+        "usable_until": "21:00",
+        "usable_minutes": 690,
+        "fill_minutes": 149,
+        "fill_ratio": 0.216,
+        "rides": 2,
+        "transit_minutes": 74,
+        "cluster_ids": [
+          "c012"
+        ],
+        "items": [
+          {
+            "kind": "transfer",
+            "mode": "walk_transit",
+            "from": "hotel",
+            "to": "c012",
+            "approx_min": 37,
+            "distance_km": 8.1
+          },
+          {
+            "kind": "place",
+            "place_id": "national-police-agency",
+            "cluster_id": "c012",
+            "minutes": 40
+          },
+          {
+            "kind": "place",
+            "place_id": "chidorigafuchi-police-box",
+            "cluster_id": "c012",
+            "minutes": 20
+          },
+          {
+            "kind": "transfer",
+            "mode": "walk_transit",
+            "from": "c012",
+            "to": "hotel",
+            "approx_min": 37,
+            "distance_km": 8.1
+          }
+        ]
+      },
+      {
+        "day": 11,
+        "date": "2027-04-12",
+        "base_id": "b2",
+        "kind": "departure",
+        "usable_from": "09:30",
+        "usable_until": "14:40",
+        "usable_minutes": 310,
+        "fill_minutes": 0,
+        "fill_ratio": 0.0,
+        "rides": 0,
+        "transit_minutes": 0,
+        "cluster_ids": [],
+        "items": []
+      }
+    ],
+    "legs": [
+      {
+        "from_base": "b1",
+        "to_base": "b2",
+        "mode": "local_transit",
+        "approx_hours": 0.5,
+        "source": "estimate"
+      }
+    ],
+    "warnings": [
+      {
+        "code": "ESTIMATE_ONLY",
+        "severity": "info"
+      }
+    ]
+  },
+  "days": [
+    {
+      "day": 1,
+      "date": "2027-04-02",
+      "base_id": "b1",
+      "kind": "arrival",
+      "usable_from": "16:40",
+      "usable_until": "21:00",
+      "usable_minutes": 260,
+      "fill_minutes": 120,
+      "fill_ratio": 0.462,
+      "rides": 0,
+      "transit_minutes": 0,
+      "cluster_ids": [
+        "c005"
+      ],
+      "items": [
+        {
+          "kind": "place",
+          "place_id": "akihabara-electric-town",
+          "cluster_id": "c005",
+          "minutes": 120
+        }
+      ],
+      "stay_line": {
+        "mode": "check_in",
+        "hotel_id": "9h-nine-hours-suidobashi",
+        "from_hotel_id": null
+      },
+      "theme": "Landing in Akihabara",
+      "summary": "Land, settle in near Suidobashi and take a first evening walk through Akihabara.",
+      "arrival_block": {
+        "airport": "HND",
+        "transfer_route_id": null,
+        "transfer_ref": {
+          "ref_id": "b-shuttle-d1",
+          "kind": "shuttle",
+          "target_id": null,
+          "params": {
+            "airport": "HND",
+            "area": "Bunkyo"
+          }
+        },
+        "check_in_note": "Check-in is usually from the afternoon; ask the front desk about luggage storage if you arrive early.",
+        "dinner": [
+          {
+            "kind": "restaurant",
+            "source": "api",
+            "ref_id": "api:place-demo-1",
+            "name": "Example Izakaya Suidobashi",
+            "why": "A casual dinner spot a few minutes from the hotel.",
+            "approx_minutes": null,
+            "price_note": "about 3,000 yen per person",
+            "label": "suggestion_not_verified",
+            "book_ref": null
+          },
+          {
+            "kind": "restaurant",
+            "source": "api",
+            "ref_id": "api:place-demo-2",
+            "name": "Example Ramen Jimbocho",
+            "why": "Quick ramen near the station.",
+            "approx_minutes": null,
+            "price_note": "about 1,200 yen per person",
+            "label": "suggestion_not_verified",
+            "book_ref": null
+          }
+        ],
+        "bar": {
+          "kind": "bar",
+          "source": "api",
+          "ref_id": "api:place-demo-3",
+          "name": "Example Bar Suidobashi",
+          "why": "A small bar a few hundred metres from the hotel.",
+          "approx_minutes": null,
+          "price_note": null,
+          "label": "suggestion_not_verified",
+          "book_ref": null
+        }
+      },
+      "sources_used": [
+        "bank",
+        "api"
+      ],
+      "suggestions": [
+        {
+          "kind": "visit",
+          "source": "bank",
+          "ref_id": "akihabara-electric-town",
+          "name": "Akihabara Electric Town",
+          "why": "A verified place from our data bank for your anime.",
+          "approx_minutes": 120,
+          "price_note": null,
+          "label": "verified",
+          "book_ref": null
+        }
+      ]
+    },
+    {
+      "day": 2,
+      "date": "2027-04-03",
+      "base_id": "b1",
+      "kind": "standard",
+      "usable_from": "09:30",
+      "usable_until": "21:00",
+      "usable_minutes": 690,
+      "fill_minutes": 255,
+      "fill_ratio": 0.37,
+      "rides": 0,
+      "transit_minutes": 0,
+      "cluster_ids": [
+        "c005"
+      ],
+      "items": [
+        {
+          "kind": "place",
+          "place_id": "jimbocho-booktown",
+          "cluster_id": "c005",
+          "minutes": 90
+        },
+        {
+          "kind": "place",
+          "place_id": "gallery-aamo-tokyo-dome-city",
+          "cluster_id": "c005",
+          "minutes": 75
+        },
+        {
+          "kind": "place",
+          "place_id": "kagurazaka",
+          "cluster_id": "c005",
+          "minutes": 60
+        }
+      ],
+      "stay_line": {
+        "mode": "stay",
+        "hotel_id": "9h-nine-hours-suidobashi",
+        "from_hotel_id": null
+      },
+      "theme": "Book streets and a studio gallery",
+      "summary": "A relaxed day with a few places close together.",
+      "arrival_block": null,
+      "sources_used": [
+        "bank"
+      ],
+      "suggestions": [
+        {
+          "kind": "visit",
+          "source": "bank",
+          "ref_id": "jimbocho-booktown",
+          "name": "Jimbocho Book Town",
+          "why": "A verified place from our data bank for your anime.",
+          "approx_minutes": 90,
+          "price_note": null,
+          "label": "verified",
+          "book_ref": null
+        },
+        {
+          "kind": "visit",
+          "source": "bank",
+          "ref_id": "gallery-aamo-tokyo-dome-city",
+          "name": "Gallery AaMo, Tokyo Dome City",
+          "why": "A verified place from our data bank for your anime.",
+          "approx_minutes": 75,
+          "price_note": null,
+          "label": "verified",
+          "book_ref": null
+        },
+        {
+          "kind": "visit",
+          "source": "bank",
+          "ref_id": "kagurazaka",
+          "name": "Kagurazaka",
+          "why": "A verified place from our data bank for your anime.",
+          "approx_minutes": 60,
+          "price_note": null,
+          "label": "verified",
+          "book_ref": null
+        }
+      ]
+    },
+    {
+      "day": 3,
+      "date": "2027-04-04",
+      "base_id": "b1",
+      "kind": "standard",
+      "usable_from": "09:30",
+      "usable_until": "21:00",
+      "usable_minutes": 690,
+      "fill_minutes": 292,
+      "fill_ratio": 0.423,
+      "rides": 2,
+      "transit_minutes": 72,
+      "cluster_ids": [
+        "c006"
+      ],
+      "items": [
+        {
+          "kind": "transfer",
+          "mode": "walk_transit",
+          "from": "hotel",
+          "to": "c006",
+          "approx_min": 36,
+          "distance_km": 7.7
+        },
+        {
+          "kind": "place",
+          "place_id": "meiji-jingu",
+          "cluster_id": "c006",
+          "minutes": 60
+        },
+        {
+          "kind": "place",
+          "place_id": "shibuya-scramble-crossing",
+          "cluster_id": "c006",
+          "minutes": 30
+        },
+        {
+          "kind": "place",
+          "place_id": "shibuya-hikarie",
+          "cluster_id": "c006",
+          "minutes": 40
+        },
+        {
+          "kind": "place",
+          "place_id": "national-art-center-tokyo",
+          "cluster_id": "c006",
+          "minutes": 45
+        },
+        {
+          "kind": "transfer",
+          "mode": "walk_transit",
+          "from": "c006",
+          "to": "hotel",
+          "approx_min": 36,
+          "distance_km": 7.7
+        }
+      ],
+      "stay_line": {
+        "mode": "stay",
+        "hotel_id": "9h-nine-hours-suidobashi",
+        "from_hotel_id": null
+      },
+      "theme": "Shibuya and Meiji Jingu",
+      "summary": "A relaxed day with a few places close together.",
+      "arrival_block": null,
+      "sources_used": [
+        "bank"
+      ],
+      "suggestions": [
+        {
+          "kind": "visit",
+          "source": "bank",
+          "ref_id": "meiji-jingu",
+          "name": "Meiji Jingu Shrine",
+          "why": "A verified place from our data bank for your anime.",
+          "approx_minutes": 60,
+          "price_note": null,
+          "label": "verified",
+          "book_ref": null
+        },
+        {
+          "kind": "visit",
+          "source": "bank",
+          "ref_id": "shibuya-scramble-crossing",
+          "name": "Shibuya Scramble Crossing",
+          "why": "A verified place from our data bank for your anime.",
+          "approx_minutes": 30,
+          "price_note": null,
+          "label": "verified",
+          "book_ref": null
+        },
+        {
+          "kind": "visit",
+          "source": "bank",
+          "ref_id": "shibuya-hikarie",
+          "name": "Shibuya Hikarie",
+          "why": "A verified place from our data bank for your anime.",
+          "approx_minutes": 40,
+          "price_note": null,
+          "label": "verified",
+          "book_ref": null
+        },
+        {
+          "kind": "visit",
+          "source": "bank",
+          "ref_id": "national-art-center-tokyo",
+          "name": "The National Art Center, Tokyo",
+          "why": "A verified place from our data bank for your anime.",
+          "approx_minutes": 45,
+          "price_note": null,
+          "label": "verified",
+          "book_ref": null
+        }
+      ]
+    },
+    {
+      "day": 4,
+      "date": "2027-04-05",
+      "base_id": "b1",
+      "kind": "standard",
+      "usable_from": "09:30",
+      "usable_until": "21:00",
+      "usable_minutes": 690,
+      "fill_minutes": 145,
+      "fill_ratio": 0.21,
+      "rides": 2,
+      "transit_minutes": 50,
+      "cluster_ids": [
+        "c017"
+      ],
+      "items": [
+        {
+          "kind": "transfer",
+          "mode": "walk_transit",
+          "from": "hotel",
+          "to": "c017",
+          "approx_min": 25,
+          "distance_km": 4.5
+        },
+        {
+          "kind": "place",
+          "place_id": "sunshine-60-observation-deck",
+          "cluster_id": "c017",
+          "minutes": 60
+        },
+        {
+          "kind": "place",
+          "place_id": "nozoki-zaka",
+          "cluster_id": "c017",
+          "minutes": 20
+        },
+        {
+          "kind": "transfer",
+          "mode": "walk_transit",
+          "from": "c017",
+          "to": "hotel",
+          "approx_min": 25,
+          "distance_km": 4.5
+        }
+      ],
+      "stay_line": {
+        "mode": "stay",
+        "hotel_id": "9h-nine-hours-suidobashi",
+        "from_hotel_id": null
+      },
+      "theme": "Ikebukuro and old Tokyo streets",
+      "summary": "A relaxed day with a few places close together.",
+      "arrival_block": null,
+      "sources_used": [
+        "bank"
+      ],
+      "suggestions": [
+        {
+          "kind": "visit",
+          "source": "bank",
+          "ref_id": "sunshine-60-observation-deck",
+          "name": "Sunshine 60 Observation Deck",
+          "why": "A verified place from our data bank for your anime.",
+          "approx_minutes": 60,
+          "price_note": null,
+          "label": "verified",
+          "book_ref": null
+        },
+        {
+          "kind": "visit",
+          "source": "bank",
+          "ref_id": "nozoki-zaka",
+          "name": "Nozoki-zaka (Fujimi-zaka)",
+          "why": "A verified place from our data bank for your anime.",
+          "approx_minutes": 20,
+          "price_note": null,
+          "label": "verified",
+          "book_ref": null
+        }
+      ]
+    },
+    {
+      "day": 5,
+      "date": "2027-04-06",
+      "base_id": "b1",
+      "kind": "standard",
+      "usable_from": "09:30",
+      "usable_until": "21:00",
+      "usable_minutes": 690,
+      "fill_minutes": 172,
+      "fill_ratio": 0.249,
+      "rides": 2,
+      "transit_minutes": 52,
+      "cluster_ids": [
+        "c012"
+      ],
+      "items": [
+        {
+          "kind": "transfer",
+          "mode": "walk_transit",
+          "from": "hotel",
+          "to": "c012",
+          "approx_min": 26,
+          "distance_km": 4.7
+        },
+        {
+          "kind": "place",
+          "place_id": "tsukiji-outer-market",
+          "cluster_id": "c012",
+          "minutes": 90
+        },
+        {
+          "kind": "place",
+          "place_id": "asahi-inari-shrine-ginza",
+          "cluster_id": "c012",
+          "minutes": 15
+        },
+        {
+          "kind": "transfer",
+          "mode": "walk_transit",
+          "from": "c012",
+          "to": "hotel",
+          "approx_min": 26,
+          "distance_km": 4.7
+        }
+      ],
+      "stay_line": {
+        "mode": "stay",
+        "hotel_id": "9h-nine-hours-suidobashi",
+        "from_hotel_id": null
+      },
+      "theme": "Tsukiji and a Ginza shrine",
+      "summary": "A relaxed day with a few places close together.",
+      "arrival_block": null,
+      "sources_used": [
+        "bank"
+      ],
+      "suggestions": [
+        {
+          "kind": "visit",
+          "source": "bank",
+          "ref_id": "tsukiji-outer-market",
+          "name": "Tsukiji Outer Market",
+          "why": "A verified place from our data bank for your anime.",
+          "approx_minutes": 90,
+          "price_note": null,
+          "label": "verified",
+          "book_ref": null
+        },
+        {
+          "kind": "visit",
+          "source": "bank",
+          "ref_id": "asahi-inari-shrine-ginza",
+          "name": "Asahi Inari Shrine",
+          "why": "A verified place from our data bank for your anime.",
+          "approx_minutes": 15,
+          "price_note": null,
+          "label": "verified",
+          "book_ref": null
+        }
+      ]
+    },
+    {
+      "day": 6,
+      "date": "2027-04-07",
+      "base_id": "b2",
+      "kind": "relocation",
+      "usable_from": "13:30",
+      "usable_until": "21:00",
+      "usable_minutes": 450,
+      "fill_minutes": 175,
+      "fill_ratio": 0.389,
+      "rides": 1,
+      "transit_minutes": 30,
+      "cluster_ids": [
+        "c004"
+      ],
+      "items": [
+        {
+          "kind": "transfer",
+          "mode": "walk_transit",
+          "from": "hotel",
+          "to": "hotel",
+          "approx_min": 30,
+          "distance_km": null
+        },
+        {
+          "kind": "place",
+          "place_id": "sensoji-temple",
+          "cluster_id": "c004",
+          "minutes": 60
+        },
+        {
+          "kind": "place",
+          "place_id": "kaminarimon",
+          "cluster_id": "c004",
+          "minutes": 25
+        },
+        {
+          "kind": "place",
+          "place_id": "asakusa-nakamise",
+          "cluster_id": "c004",
+          "minutes": 30
+        }
+      ],
+      "stay_line": {
+        "mode": "change",
+        "hotel_id": "ryokan-asakusa-shigetsu",
+        "from_hotel_id": "9h-nine-hours-suidobashi"
+      },
+      "theme": "Moving to Asakusa",
+      "summary": "Check out, ride across town and check in at the ryokan in Asakusa.",
+      "arrival_block": null,
+      "sources_used": [
+        "bank"
+      ],
+      "suggestions": [
+        {
+          "kind": "visit",
+          "source": "bank",
+          "ref_id": "sensoji-temple",
+          "name": "Sensoji Temple (Asakusa Kannon)",
+          "why": "A verified place from our data bank for your anime.",
+          "approx_minutes": 60,
+          "price_note": null,
+          "label": "verified",
+          "book_ref": null
+        },
+        {
+          "kind": "visit",
+          "source": "bank",
+          "ref_id": "kaminarimon",
+          "name": "Kaminarimon Gate (Sensoji)",
+          "why": "A verified place from our data bank for your anime.",
+          "approx_minutes": 25,
+          "price_note": null,
+          "label": "verified",
+          "book_ref": null
+        },
+        {
+          "kind": "visit",
+          "source": "bank",
+          "ref_id": "asakusa-nakamise",
+          "name": "Nakamise Shopping Street",
+          "why": "A verified place from our data bank for your anime.",
+          "approx_minutes": 30,
+          "price_note": null,
+          "label": "verified",
+          "book_ref": null
+        }
+      ]
+    },
+    {
+      "day": 7,
+      "date": "2027-04-08",
+      "base_id": "b2",
+      "kind": "standard",
+      "usable_from": "09:30",
+      "usable_until": "21:00",
+      "usable_minutes": 690,
+      "fill_minutes": 280,
+      "fill_ratio": 0.406,
+      "rides": 0,
+      "transit_minutes": 0,
+      "cluster_ids": [
+        "c004"
+      ],
+      "items": [
+        {
+          "kind": "place",
+          "place_id": "kappabashi-dogu",
+          "cluster_id": "c004",
+          "minutes": 60
+        },
+        {
+          "kind": "place",
+          "place_id": "sumida-park",
+          "cluster_id": "c004",
+          "minutes": 40
+        },
+        {
+          "kind": "place",
+          "place_id": "uroko-tachi-bashi",
+          "cluster_id": "c004",
+          "minutes": 15
+        },
+        {
+          "kind": "place",
+          "place_id": "ryogoku-edotokyo-museum",
+          "cluster_id": "c004",
+          "minutes": 120
+        }
+      ],
+      "stay_line": {
+        "mode": "stay",
+        "hotel_id": "ryokan-asakusa-shigetsu",
+        "from_hotel_id": null
+      },
+      "theme": "Kappabashi and Ryogoku",
+      "summary": "A relaxed day with a few places close together.",
+      "arrival_block": null,
+      "sources_used": [
+        "bank"
+      ],
+      "suggestions": [
+        {
+          "kind": "visit",
+          "source": "bank",
+          "ref_id": "kappabashi-dogu",
+          "name": "Kappabashi Kitchen Town",
+          "why": "A verified place from our data bank for your anime.",
+          "approx_minutes": 60,
+          "price_note": null,
+          "label": "verified",
+          "book_ref": null
+        },
+        {
+          "kind": "visit",
+          "source": "bank",
+          "ref_id": "sumida-park",
+          "name": "Sumida Park",
+          "why": "A verified place from our data bank for your anime.",
+          "approx_minutes": 40,
+          "price_note": null,
+          "label": "verified",
+          "book_ref": null
+        },
+        {
+          "kind": "visit",
+          "source": "bank",
+          "ref_id": "uroko-tachi-bashi",
+          "name": "Kototoi Bridge",
+          "why": "A verified place from our data bank for your anime.",
+          "approx_minutes": 15,
+          "price_note": null,
+          "label": "verified",
+          "book_ref": null
+        },
+        {
+          "kind": "visit",
+          "source": "bank",
+          "ref_id": "ryogoku-edotokyo-museum",
+          "name": "Edo-Tokyo Museum",
+          "why": "A verified place from our data bank for your anime.",
+          "approx_minutes": 120,
+          "price_note": null,
+          "label": "verified",
+          "book_ref": null
+        }
+      ]
+    },
+    {
+      "day": 8,
+      "date": "2027-04-09",
+      "base_id": "b2",
+      "kind": "standard",
+      "usable_from": "09:30",
+      "usable_until": "21:00",
+      "usable_minutes": 690,
+      "fill_minutes": 131,
+      "fill_ratio": 0.19,
+      "rides": 2,
+      "transit_minutes": 56,
+      "cluster_ids": [
+        "c005"
+      ],
+      "items": [
+        {
+          "kind": "transfer",
+          "mode": "walk_transit",
+          "from": "hotel",
+          "to": "c005",
+          "approx_min": 28,
+          "distance_km": 5.3
+        },
+        {
+          "kind": "place",
+          "place_id": "university-of-tokyo-hongo",
+          "cluster_id": "c005",
+          "minutes": 45
+        },
+        {
+          "kind": "place",
+          "place_id": "ochanomizu-station",
+          "cluster_id": "c005",
+          "minutes": 15
+        },
+        {
+          "kind": "transfer",
+          "mode": "walk_transit",
+          "from": "c005",
+          "to": "hotel",
+          "approx_min": 28,
+          "distance_km": 5.3
+        }
+      ],
+      "stay_line": {
+        "mode": "stay",
+        "hotel_id": "ryokan-asakusa-shigetsu",
+        "from_hotel_id": null
+      },
+      "theme": "Hongo and Ochanomizu",
+      "summary": "A relaxed day with a few places close together.",
+      "arrival_block": null,
+      "sources_used": [
+        "bank"
+      ],
+      "suggestions": [
+        {
+          "kind": "visit",
+          "source": "bank",
+          "ref_id": "university-of-tokyo-hongo",
+          "name": "University of Tokyo, Hongo Campus",
+          "why": "A verified place from our data bank for your anime.",
+          "approx_minutes": 45,
+          "price_note": null,
+          "label": "verified",
+          "book_ref": null
+        },
+        {
+          "kind": "visit",
+          "source": "bank",
+          "ref_id": "ochanomizu-station",
+          "name": "JR Ochanomizu Station",
+          "why": "A verified place from our data bank for your anime.",
+          "approx_minutes": 15,
+          "price_note": null,
+          "label": "verified",
+          "book_ref": null
+        }
+      ]
+    },
+    {
+      "day": 9,
+      "date": "2027-04-10",
+      "base_id": "b2",
+      "kind": "standard",
+      "usable_from": "09:30",
+      "usable_until": "21:00",
+      "usable_minutes": 690,
+      "fill_minutes": 147,
+      "fill_ratio": 0.213,
+      "rides": 2,
+      "transit_minutes": 72,
+      "cluster_ids": [
+        "c017"
+      ],
+      "items": [
+        {
+          "kind": "transfer",
+          "mode": "walk_transit",
+          "from": "hotel",
+          "to": "c017",
+          "approx_min": 36,
+          "distance_km": 7.8
+        },
+        {
+          "kind": "place",
+          "place_id": "yanaka-ginza",
+          "cluster_id": "c017",
+          "minutes": 45
+        },
+        {
+          "kind": "place",
+          "place_id": "tabata-station-north",
+          "cluster_id": "c017",
+          "minutes": 15
+        },
+        {
+          "kind": "transfer",
+          "mode": "walk_transit",
+          "from": "c017",
+          "to": "hotel",
+          "approx_min": 36,
+          "distance_km": 7.8
+        }
+      ],
+      "stay_line": {
+        "mode": "stay",
+        "hotel_id": "ryokan-asakusa-shigetsu",
+        "from_hotel_id": null
+      },
+      "theme": "Yanaka walk",
+      "summary": "A relaxed day with a few places close together.",
+      "arrival_block": null,
+      "sources_used": [
+        "bank"
+      ],
+      "suggestions": [
+        {
+          "kind": "visit",
+          "source": "bank",
+          "ref_id": "yanaka-ginza",
+          "name": "Yanaka Ginza Shopping Street",
+          "why": "A verified place from our data bank for your anime.",
+          "approx_minutes": 45,
+          "price_note": null,
+          "label": "verified",
+          "book_ref": null
+        },
+        {
+          "kind": "visit",
+          "source": "bank",
+          "ref_id": "tabata-station-north",
+          "name": "JR Tabata Station North Exit",
+          "why": "A verified place from our data bank for your anime.",
+          "approx_minutes": 15,
+          "price_note": null,
+          "label": "verified",
+          "book_ref": null
+        }
+      ]
+    },
+    {
+      "day": 10,
+      "date": "2027-04-11",
+      "base_id": "b2",
+      "kind": "standard",
+      "usable_from": "09:30",
+      "usable_until": "21:00",
+      "usable_minutes": 690,
+      "fill_minutes": 149,
+      "fill_ratio": 0.216,
+      "rides": 2,
+      "transit_minutes": 74,
+      "cluster_ids": [
+        "c012"
+      ],
+      "items": [
+        {
+          "kind": "transfer",
+          "mode": "walk_transit",
+          "from": "hotel",
+          "to": "c012",
+          "approx_min": 37,
+          "distance_km": 8.1
+        },
+        {
+          "kind": "place",
+          "place_id": "national-police-agency",
+          "cluster_id": "c012",
+          "minutes": 40
+        },
+        {
+          "kind": "place",
+          "place_id": "chidorigafuchi-police-box",
+          "cluster_id": "c012",
+          "minutes": 20
+        },
+        {
+          "kind": "transfer",
+          "mode": "walk_transit",
+          "from": "c012",
+          "to": "hotel",
+          "approx_min": 37,
+          "distance_km": 8.1
+        }
+      ],
+      "stay_line": {
+        "mode": "stay",
+        "hotel_id": "ryokan-asakusa-shigetsu",
+        "from_hotel_id": null
+      },
+      "theme": "Police-box landmarks",
+      "summary": "A relaxed day with a few places close together.",
+      "arrival_block": null,
+      "sources_used": [
+        "bank"
+      ],
+      "suggestions": [
+        {
+          "kind": "visit",
+          "source": "bank",
+          "ref_id": "national-police-agency",
+          "name": "National Police Agency Headquarters",
+          "why": "A verified place from our data bank for your anime.",
+          "approx_minutes": 40,
+          "price_note": null,
+          "label": "verified",
+          "book_ref": null
+        },
+        {
+          "kind": "visit",
+          "source": "bank",
+          "ref_id": "chidorigafuchi-police-box",
+          "name": "Chidorigafuchi Police Box",
+          "why": "A verified place from our data bank for your anime.",
+          "approx_minutes": 20,
+          "price_note": null,
+          "label": "verified",
+          "book_ref": null
+        }
+      ]
+    },
+    {
+      "day": 11,
+      "date": "2027-04-12",
+      "base_id": "b2",
+      "kind": "departure",
+      "usable_from": "09:30",
+      "usable_until": "14:40",
+      "usable_minutes": 310,
+      "fill_minutes": 0,
+      "fill_ratio": 0.0,
+      "rides": 0,
+      "transit_minutes": 0,
+      "cluster_ids": [],
+      "items": [],
+      "stay_line": {
+        "mode": "check_out",
+        "hotel_id": "ryokan-asakusa-shigetsu",
+        "from_hotel_id": null
+      },
+      "theme": "Last morning",
+      "summary": "A relaxed day with a few places close together.",
+      "arrival_block": null,
+      "sources_used": [
+        "bank"
+      ],
+      "suggestions": []
+    }
+  ],
+  "warnings": [
+    {
+      "code": "ESTIMATE_ONLY",
+      "severity": "info"
+    }
+  ],
+  "closing_note": "Prices are approximate and were fetched when this answer was written."
+}

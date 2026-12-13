@@ -1,0 +1,45 @@
+{
+  "schema_version": 2,
+  "anime_ids": [
+    "demon-slayer",
+    "sound-euphonium"
+  ],
+  "culture_mix": "equal",
+  "origin": {
+    "kind": "airport",
+    "value": "IST"
+  },
+  "travellers": {
+    "men": 1,
+    "women": 1,
+    "child_ages": [],
+    "pet": false
+  },
+  "flight_mode": "search",
+  "cabins": [
+    "economy",
+    "premium_economy"
+  ],
+  "flight_ranking": "cheapest",
+  "dates": {
+    "start_date": null,
+    "end_date": null,
+    "month": "2027-05",
+    "nights": 10
+  },
+  "nightly_cap_jpy": 18000,
+  "total_budget": null,
+  "stay_styles": [
+    "manga-sleepover",
+    "otaku-districts"
+  ],
+  "stay_free_text": null,
+  "stay_hints": [],
+  "hotel_mode": "manual",
+  "pace": "relaxed",
+  "transport": "rail_metro",
+  "side_interests": [],
+  "first_trip": false,
+  "seed": null,
+  "locale": "en"
+}

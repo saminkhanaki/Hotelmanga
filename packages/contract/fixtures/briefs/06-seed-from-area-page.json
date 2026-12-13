@@ -1,0 +1,43 @@
+{
+  "schema_version": 2,
+  "anime_ids": [
+    "hyouka"
+  ],
+  "culture_mix": "mostly_anime",
+  "origin": {
+    "kind": "airport",
+    "value": "JFK"
+  },
+  "travellers": {
+    "men": 1,
+    "women": 1,
+    "child_ages": [],
+    "pet": false
+  },
+  "flight_mode": "search",
+  "cabins": [
+    "economy"
+  ],
+  "flight_ranking": "balanced",
+  "dates": {
+    "start_date": null,
+    "end_date": null,
+    "month": "2027-11",
+    "nights": null
+  },
+  "nightly_cap_jpy": null,
+  "total_budget": null,
+  "stay_styles": [],
+  "stay_free_text": null,
+  "stay_hints": [],
+  "hotel_mode": null,
+  "pace": "balanced",
+  "transport": "car",
+  "side_interests": [],
+  "first_trip": false,
+  "seed": {
+    "anime_id": "hyouka",
+    "cluster_id": "c002"
+  },
+  "locale": "de"
+}

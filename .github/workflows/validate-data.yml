@@ -12,3 +12,6 @@ jobs:
           node-version: 20
       - run: node scripts/validate-data.mjs
       - run: node scripts/build-index.mjs --check
+      - run: node scripts/build-contract-schemas.mjs --check
+      - run: node scripts/validate-contract.mjs
+      - run: node scripts/test-import-bank.mjs

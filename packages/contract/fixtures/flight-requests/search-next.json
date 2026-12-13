@@ -1,0 +1,59 @@
+{
+  "brief": {
+    "schema_version": 2,
+    "anime_ids": [
+      "death-note",
+      "suzume"
+    ],
+    "culture_mix": "mostly_anime",
+    "origin": {
+      "kind": "airport",
+      "value": "IST"
+    },
+    "travellers": {
+      "men": 1,
+      "women": 1,
+      "child_ages": [],
+      "pet": false
+    },
+    "flight_mode": "search",
+    "cabins": [
+      "economy"
+    ],
+    "flight_ranking": "balanced",
+    "dates": {
+      "start_date": "2027-04-02",
+      "end_date": null,
+      "month": null,
+      "nights": null
+    },
+    "nightly_cap_jpy": 22000,
+    "total_budget": null,
+    "stay_styles": [
+      "capsule-cyberpunk",
+      "ryokan"
+    ],
+    "stay_free_text": null,
+    "stay_hints": [],
+    "hotel_mode": "planner",
+    "pace": "balanced",
+    "transport": "mix",
+    "side_interests": [
+      "shopping"
+    ],
+    "first_trip": true,
+    "seed": null,
+    "locale": "en"
+  },
+  "action": "next",
+  "rejected_offer_ids": [
+    "ist-hnd-0402-0412-a"
+  ],
+  "shift_days_tried": 1,
+  "airports_tried": [
+    "HND",
+    "NRT"
+  ],
+  "offer_id": null,
+  "typed_window": null
+}

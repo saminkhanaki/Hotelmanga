@@ -1,0 +1,321 @@
+{
+  "schema_version": 2,
+  "trip_id": "t2w6n4z1pe",
+  "version": 1,
+  "created": "2026-12-09",
+  "variant": "C",
+  "window": {
+    "arrive_at": "2027-06-14T12:00",
+    "depart_at": "2027-06-20T12:00",
+    "arrival_airport": "NRT",
+    "departure_airport": "NRT",
+    "nights": 6,
+    "day1_mode": "late_start",
+    "last_day_mode": "transfer_morning",
+    "assumed_time": true,
+    "short_stay": true
+  },
+  "bases": [
+    {
+      "base_id": "b1",
+      "city_key": "Tokyo/Bunkyo",
+      "nights": 6,
+      "check_in": "2027-06-14",
+      "check_out": "2027-06-20",
+      "cluster_ids": [
+        "c005",
+        "c004",
+        "c012",
+        "c017",
+        "c006"
+      ]
+    }
+  ],
+  "days": [
+    {
+      "day": 1,
+      "date": "2027-06-14",
+      "base_id": "b1",
+      "kind": "arrival",
+      "usable_from": "14:30",
+      "usable_until": "21:00",
+      "usable_minutes": 390,
+      "fill_minutes": 120,
+      "fill_ratio": 0.308,
+      "rides": 0,
+      "transit_minutes": 0,
+      "cluster_ids": [
+        "c005"
+      ],
+      "items": [
+        {
+          "kind": "place",
+          "place_id": "akihabara-electric-town",
+          "cluster_id": "c005",
+          "minutes": 120
+        }
+      ]
+    },
+    {
+      "day": 2,
+      "date": "2027-06-15",
+      "base_id": "b1",
+      "kind": "standard",
+      "usable_from": "09:30",
+      "usable_until": "21:00",
+      "usable_minutes": 690,
+      "fill_minutes": 255,
+      "fill_ratio": 0.37,
+      "rides": 0,
+      "transit_minutes": 0,
+      "cluster_ids": [
+        "c005"
+      ],
+      "items": [
+        {
+          "kind": "place",
+          "place_id": "jimbocho-booktown",
+          "cluster_id": "c005",
+          "minutes": 90
+        },
+        {
+          "kind": "place",
+          "place_id": "gallery-aamo-tokyo-dome-city",
+          "cluster_id": "c005",
+          "minutes": 75
+        },
+        {
+          "kind": "place",
+          "place_id": "kagurazaka",
+          "cluster_id": "c005",
+          "minutes": 60
+        }
+      ]
+    },
+    {
+      "day": 3,
+      "date": "2027-06-16",
+      "base_id": "b1",
+      "kind": "standard",
+      "usable_from": "09:30",
+      "usable_until": "21:00",
+      "usable_minutes": 690,
+      "fill_minutes": 282,
+      "fill_ratio": 0.409,
+      "rides": 2,
+      "transit_minutes": 62,
+      "cluster_ids": [
+        "c004"
+      ],
+      "items": [
+        {
+          "kind": "transfer",
+          "mode": "walk_transit",
+          "from": "hotel",
+          "to": "c004",
+          "approx_min": 31,
+          "distance_km": 6.2
+        },
+        {
+          "kind": "place",
+          "place_id": "sensoji-temple",
+          "cluster_id": "c004",
+          "minutes": 60
+        },
+        {
+          "kind": "place",
+          "place_id": "kaminarimon",
+          "cluster_id": "c004",
+          "minutes": 25
+        },
+        {
+          "kind": "place",
+          "place_id": "asakusa-nakamise",
+          "cluster_id": "c004",
+          "minutes": 30
+        },
+        {
+          "kind": "place",
+          "place_id": "kappabashi-dogu",
+          "cluster_id": "c004",
+          "minutes": 60
+        },
+        {
+          "kind": "transfer",
+          "mode": "walk_transit",
+          "from": "c004",
+          "to": "hotel",
+          "approx_min": 31,
+          "distance_km": 6.2
+        }
+      ]
+    },
+    {
+      "day": 4,
+      "date": "2027-06-17",
+      "base_id": "b1",
+      "kind": "standard",
+      "usable_from": "09:30",
+      "usable_until": "21:00",
+      "usable_minutes": 690,
+      "fill_minutes": 172,
+      "fill_ratio": 0.249,
+      "rides": 2,
+      "transit_minutes": 52,
+      "cluster_ids": [
+        "c012"
+      ],
+      "items": [
+        {
+          "kind": "transfer",
+          "mode": "walk_transit",
+          "from": "hotel",
+          "to": "c012",
+          "approx_min": 26,
+          "distance_km": 4.7
+        },
+        {
+          "kind": "place",
+          "place_id": "tsukiji-outer-market",
+          "cluster_id": "c012",
+          "minutes": 90
+        },
+        {
+          "kind": "place",
+          "place_id": "asahi-inari-shrine-ginza",
+          "cluster_id": "c012",
+          "minutes": 15
+        },
+        {
+          "kind": "transfer",
+          "mode": "walk_transit",
+          "from": "c012",
+          "to": "hotel",
+          "approx_min": 26,
+          "distance_km": 4.7
+        }
+      ]
+    },
+    {
+      "day": 5,
+      "date": "2027-06-18",
+      "base_id": "b1",
+      "kind": "standard",
+      "usable_from": "09:30",
+      "usable_until": "21:00",
+      "usable_minutes": 690,
+      "fill_minutes": 170,
+      "fill_ratio": 0.246,
+      "rides": 2,
+      "transit_minutes": 50,
+      "cluster_ids": [
+        "c017"
+      ],
+      "items": [
+        {
+          "kind": "transfer",
+          "mode": "walk_transit",
+          "from": "hotel",
+          "to": "c017",
+          "approx_min": 25,
+          "distance_km": 4.5
+        },
+        {
+          "kind": "place",
+          "place_id": "sunshine-60-observation-deck",
+          "cluster_id": "c017",
+          "minutes": 60
+        },
+        {
+          "kind": "place",
+          "place_id": "yanaka-ginza",
+          "cluster_id": "c017",
+          "minutes": 45
+        },
+        {
+          "kind": "transfer",
+          "mode": "walk_transit",
+          "from": "c017",
+          "to": "hotel",
+          "approx_min": 25,
+          "distance_km": 4.5
+        }
+      ]
+    },
+    {
+      "day": 6,
+      "date": "2027-06-19",
+      "base_id": "b1",
+      "kind": "standard",
+      "usable_from": "09:30",
+      "usable_until": "21:00",
+      "usable_minutes": 690,
+      "fill_minutes": 177,
+      "fill_ratio": 0.257,
+      "rides": 2,
+      "transit_minutes": 72,
+      "cluster_ids": [
+        "c006"
+      ],
+      "items": [
+        {
+          "kind": "transfer",
+          "mode": "walk_transit",
+          "from": "hotel",
+          "to": "c006",
+          "approx_min": 36,
+          "distance_km": 7.9
+        },
+        {
+          "kind": "place",
+          "place_id": "meiji-jingu",
+          "cluster_id": "c006",
+          "minutes": 60
+        },
+        {
+          "kind": "place",
+          "place_id": "shibuya-scramble-crossing",
+          "cluster_id": "c006",
+          "minutes": 30
+        },
+        {
+          "kind": "transfer",
+          "mode": "walk_transit",
+          "from": "c006",
+          "to": "hotel",
+          "approx_min": 36,
+          "distance_km": 7.9
+        }
+      ]
+    },
+    {
+      "day": 7,
+      "date": "2027-06-20",
+      "base_id": "b1",
+      "kind": "departure",
+      "usable_from": "09:30",
+      "usable_until": "09:30",
+      "usable_minutes": 0,
+      "fill_minutes": 0,
+      "fill_ratio": 0,
+      "rides": 0,
+      "transit_minutes": 0,
+      "cluster_ids": [],
+      "items": []
+    }
+  ],
+  "legs": [],
+  "warnings": [
+    {
+      "code": "ASSUMED_FLIGHT_TIME",
+      "severity": "warn"
+    },
+    {
+      "code": "SHORT_STAY",
+      "severity": "info",
+      "params": {
+        "nights": 6
+      }
+    }
+  ]
+}

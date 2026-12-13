@@ -1,0 +1,13 @@
+{
+  "name": "@hotelmanga/contract",
+  "version": "0.2.0",
+  "private": true,
+  "description": "Planner v2 data contract (Part 4-m0): TypeScript types, JSON Schemas, error codes and fixtures. Types only, no logic.",
+  "type": "module",
+  "types": "src/index.ts",
+  "exports": {
+    ".": "./src/index.ts",
+    "./schema": "./schemas/contract.schema.json",
+    "./error-codes": "./error-codes.json"
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "$comment": "Source of truth for API error codes. src/errors.ts and docs/planner-api.openapi.yaml must list exactly these codes (scripts/validate-contract.mjs checks it).",
+  "codes": [
+    { "code": "INVALID_REQUEST", "http": 400, "retryable": false, "message": "The request is malformed or a field is missing." },
+    { "code": "MESSAGE_TOO_LONG", "http": 400, "retryable": false, "message": "Messages are limited to 500 characters." },
+    { "code": "UNAUTHENTICATED", "http": 401, "retryable": false, "message": "Sign in to continue." },
+    { "code": "INSUFFICIENT_CREDITS", "http": 402, "retryable": false, "message": "Not enough credits for this step." },
+    { "code": "TURNSTILE_REQUIRED", "http": 403, "retryable": true, "message": "A human check is needed first." },
+    { "code": "TURNSTILE_FAILED", "http": 403, "retryable": true, "message": "The human check failed. Try again." },
+    { "code": "FORBIDDEN", "http": 403, "retryable": false, "message": "This trip belongs to another account." },
+    { "code": "NOT_FOUND", "http": 404, "retryable": false, "message": "Trip, stay or hotel not found." },
+    { "code": "TRIP_VERSION_CONFLICT", "http": 409, "retryable": false, "message": "The trip changed since you loaded it. Reload and try again." },
+    { "code": "FLIGHT_NOT_LOCKED", "http": 409, "retryable": false, "message": "Choose or enter flights first." },
+    { "code": "STAYS_NOT_CONFIRMED", "http": 409, "retryable": false, "message": "Confirm a hotel for every stay before the itinerary is written." },
+    { "code": "CONFIRMATION_REQUIRED", "http": 409, "retryable": false, "message": "This change is heavy. Confirm the credit estimate to continue." },
+    { "code": "TRIP_EXPIRED", "http": 410, "retryable": false, "message": "This saved trip has expired." },
+    { "code": "PAYLOAD_TOO_LARGE", "http": 413, "retryable": false, "message": "The request body is too large." },
+    { "code": "UNSUPPORTED_DESTINATION", "http": 422, "retryable": false, "message": "The planner covers Japan only for now." },
+    { "code": "DATE_IN_PAST", "http": 422, "retryable": false, "message": "The dates must be in the future." },
+    { "code": "NIGHTS_OUT_OF_RANGE", "http": 422, "retryable": false, "message": "Trips are 2 to 21 nights." },
+    { "code": "PLAN_VALIDATION_FAILED", "http": 422, "retryable": false, "message": "The plan did not pass the checks; a template plan was used instead." },
+    { "code": "RATE_LIMITED", "http": 429, "retryable": true, "message": "Too many requests. Try again in a moment." },
+    { "code": "INTERNAL", "http": 500, "retryable": true, "message": "Something went wrong on our side." },
+    { "code": "PROVIDER_UNAVAILABLE", "http": 502, "retryable": true, "message": "A data provider did not answer." },
+    { "code": "DAILY_CAP_REACHED", "http": 503, "retryable": true, "message": "The planner is in offline mode for today." },
+    { "code": "LLM_DISABLED", "http": 503, "retryable": true, "message": "The AI part is switched off; offline mode is available." }
+  ]
+}

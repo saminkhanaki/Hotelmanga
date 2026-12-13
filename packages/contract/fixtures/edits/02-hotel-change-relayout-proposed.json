@@ -1,0 +1,50 @@
+{
+  "edit_id": "e-9a10c4",
+  "trip_id": "t4k7m2x9qa",
+  "from_version": 3,
+  "to_version": null,
+  "request": {
+    "trip_id": "t4k7m2x9qa",
+    "base_version": 3,
+    "kind": "change_hotel",
+    "day": null,
+    "target_ref_id": null,
+    "text": "Please use a different hotel for the first five nights.",
+    "stay_id": "s1",
+    "new_dates": null
+  },
+  "scope": "relayout",
+  "affected_days": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11
+  ],
+  "estimate": {
+    "op": "hotel_change_relayout",
+    "credits": 66,
+    "placeholder": true,
+    "lines": [
+      {
+        "op": "hotel_change_relayout",
+        "units": 11,
+        "credits": 66
+      }
+    ],
+    "affordable": true,
+    "from_daily": 66,
+    "from_packs": 0
+  },
+  "needs_confirmation": true,
+  "status": "proposed",
+  "credits_charged": 0,
+  "created_at": "2026-12-10T09:30:00Z",
+  "applied_at": null
+}
