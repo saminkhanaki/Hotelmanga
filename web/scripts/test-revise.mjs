@@ -15,6 +15,12 @@ r = readRevision({ max_price_per_night: 90, culture_mix: 'equal_mix' }, ctx); as
 r = readRevision({ origin_city: 'Istanbul' }, ctx); assert.equal(whatNext(r.changes, 9), 'flights');
 // garbage values are dropped
 r = readRevision({ min_days: 99, men: -3, cabin: ['Space'], stay_styles: ['x'] }, ctx); assert.deepEqual(r.changes, {});
+// the full sentence from the anime step: "2 weeks in april, demon slayer, for a couple, from Chicago, economy, mid hotels under 110"
+r = readRevision({ earliest_start: '2027-04-01', latest_start: '2027-04-30', min_days: 14, max_days: 14, adults: 2, origin_city: 'Chicago', origin_iata: 'CHI', cabin: ['Economy'], hotel_tier: 'mid', max_price_per_night: 110, anime_titles: ['Demon Slayer'] }, { ...ctx, iataOf: (s) => ({ chi: 'CHI' })[String(s).toLowerCase()] || ctx.iataOf(s) });
+assert.equal(r.changes.origin, 'CHI'); assert.equal(r.changes.dates.min, 14); assert.equal(r.changes.dates.to.toISOString().slice(0, 10), '2027-04-30');
+assert.deepEqual([r.changes.travellers.men, r.changes.travellers.women], [1, 1]); assert.deepEqual(r.changes.cabin, ['Economy']); assert.equal(r.changes.price.n, 110); assert.deepEqual(r.changes.anime, ['Demon Slayer']);
+// a greeting changes nothing and gets a question
+r = readRevision({ clarify: 'Hi! Which trip would you like to plan?', anime_titles: [] }, ctx); assert.deepEqual(r.changes, {}); assert.match(r.clarify, /Which trip/);
 // local fallback without the model
 const lc = { ...ctx, parseDates: () => ({ from: new Date('2027-02-05T00:00:00Z'), to: new Date('2027-02-05T00:00:00Z') }) };
 r = readLocal('I prefer Feb 5 departure from london', lc); assert.equal(r.changes.origin, 'london'); assert.ok(r.changes.dates.from);

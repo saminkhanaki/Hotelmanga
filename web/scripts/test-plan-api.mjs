@@ -107,4 +107,12 @@ assert.equal(r.status, 200); assert.equal(r.body.result.origin_iata, 'LON'); ass
 assert.match(JSON.stringify(reviseBody), /Current planner step: Flights/); assert.match(JSON.stringify(reviseBody), /Istanbul/);
 assert.ok(reviseBody.tools[0].input_schema.properties.clarify);
 globalThis.fetch = realFetch;
+
+// diagnostic route: shows whether the model really answers, with the provider's own error text (never the key)
+globalThis.fetch = async (u) => String(u).includes('api.anthropic.com') ? new Response(JSON.stringify({ content: [{ type: 'tool_use', input: { ok: true } }] })) : realFetch(u);
+let chk = await (await handleApi(new Request('https://x.test/api/llm-check'), dataEnv)).json(); assert.equal(chk.ok, true); assert.equal(chk.model, 'claude-haiku-5-5');
+globalThis.fetch = async (u) => String(u).includes('api.anthropic.com') ? new Response(JSON.stringify({ error: { type: 'not_found_error', message: 'model: nope' } }), { status: 404 }) : realFetch(u);
+chk = await (await handleApi(new Request('https://x.test/api/llm-check'), dataEnv)).json(); assert.equal(chk.ok, false); assert.match(chk.error, /answered 404: model: nope/);
+chk = await (await handleApi(new Request('https://x.test/api/llm-check'), { ASSETS: env.ASSETS })).json(); assert.equal(chk.enabled, false);
+globalThis.fetch = realFetch;
 console.log('plan API: all checks passed');
