@@ -5,6 +5,7 @@ import { mkdirSync, copyFileSync, writeFileSync, rmSync } from 'node:fs';
 const pub = new URL('../public/', import.meta.url);
 mkdirSync(new URL('data/', pub), { recursive: true });
 copyFileSync(new URL('../../data/index.json', import.meta.url), new URL('data/index.json', pub));
+copyFileSync(new URL('../../data/travel-matrix.json', import.meta.url), new URL('data/travel-matrix.json', pub)); // read by the plan engine routes (/api/plan/*)
 if (process.env.HM_INDEXABLE === '1') {
   writeFileSync(new URL('robots.txt', pub), 'User-agent: *\nAllow: /\n\nSitemap: https://hotelmanga.com/sitemap-index.xml\n');
   rmSync(new URL('_headers', pub), { force: true });

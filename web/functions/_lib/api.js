@@ -1,6 +1,7 @@
 // One entry for every /api/* call. Used by the Cloudflare Pages Function and by the local test server.
 import { status, providerFor } from './registry.js';
 import { ProviderError } from './util.js';
+import { PLAN_ROUTES, handlePlan } from './plan-api.js';
 
 const json = (data, status = 200) => new Response(JSON.stringify(data), { status, headers: { 'content-type': 'application/json', 'cache-control': 'no-store', 'x-robots-tag': 'noindex' } });
 const MAX_BODY = 20000;
@@ -9,6 +10,7 @@ export async function handleApi(request, env) {
   const url = new URL(request.url);
   const route = url.pathname.replace(/^\/api\/?/, '').replace(/\/$/, '');
   if (route === 'status') return json({ ok: true, providers: status(env) }); // only yes/no flags, never keys
+  if (PLAN_ROUTES.includes(route)) return handlePlan(route, request, env);
   const kinds = { 'hotel-prices': 'hotel_price', flights: 'flights', 'flights-live': 'flights_live', 'place-info': 'place_info', chat: 'llm_chat' };
   const kind = kinds[route];
   if (!kind) return json({ error: 'not_found' }, 404);
