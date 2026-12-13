@@ -11,3 +11,4 @@ jobs:
         with:
           node-version: 22
       - run: node --test planner/test/*.test.ts
+      - run: node web/scripts/test-plan-api.mjs
