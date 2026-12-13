@@ -6,6 +6,7 @@ import { readFileSync, existsSync, statSync } from 'node:fs';
 import { extname, join, normalize } from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { handleApi } from '../functions/_lib/api.js';
+import { makeStore } from './sky-store.mjs';
 
 const args = process.argv.slice(2);
 const envPath = args.find((a) => !a.startsWith('--')) || process.env.HM_ENV_FILE;
@@ -13,6 +14,7 @@ const port = +(args.find((a) => a.startsWith('--port='))?.slice(7) || 4322);
 const env = {};
 if (envPath && existsSync(envPath)) for (const l of readFileSync(envPath, 'utf8').split(/\r?\n/)) { const m = l.match(/^\s*([A-Z_0-9]+)\s*=\s*(.*)$/); if (m) env[m[1]] = m[2].trim().replace(/^["']|["']$/g, ''); }
 else console.log('No .env file given: the planner runs in offline mode (no live prices, flights, ratings or chat).');
+env.__store = makeStore(); // disk cache + request counter for the live-flight connector (web/.cache, not committed)
 const dist = fileURLToPath(new URL('../dist/', import.meta.url));
 const TYPES = { '.html': 'text/html; charset=utf-8', '.js': 'text/javascript', '.css': 'text/css', '.json': 'application/json', '.svg': 'image/svg+xml', '.png': 'image/png', '.jpg': 'image/jpeg', '.webp': 'image/webp', '.ico': 'image/x-icon', '.woff2': 'font/woff2', '.woff': 'font/woff', '.xml': 'application/xml', '.txt': 'text/plain' };
 

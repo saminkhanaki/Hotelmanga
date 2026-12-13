@@ -339,6 +339,9 @@
         }
       }
     },
+    "closed": {
+      "type": "boolean"
+    },
     "styles_confirmed": {
       "type": "array",
       "items": {

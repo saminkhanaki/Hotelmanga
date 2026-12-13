@@ -118,6 +118,7 @@ const hotelsOut = hotels.map((h) => {
     cluster_anime_ids: [...reachAnime].sort(),
     locations: places,
     booking: h.booking || null,
+    ...(h.closed === true ? { closed: true } : {}),
     // traveller-need and price fields from the data bank (only present when the record has them)
     ...Object.fromEntries(HOTEL_BANK_FIELDS.filter((k) => h[k] !== undefined).map((k) => [k, h[k]])),
   };
@@ -222,6 +223,7 @@ const eventsOut = events.map((e) => ({
   end: e.end || null,
   typical_month: e.typical_month ?? null,
   official_url: e.official_url || null,
+  ticket_url: e.ticket_url || null,
   confirmed_for_year: e.confirmed_for_year ?? null,
 }));
 

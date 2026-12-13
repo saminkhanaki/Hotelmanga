@@ -9,7 +9,7 @@ export async function handleApi(request, env) {
   const url = new URL(request.url);
   const route = url.pathname.replace(/^\/api\/?/, '').replace(/\/$/, '');
   if (route === 'status') return json({ ok: true, providers: status(env) }); // only yes/no flags, never keys
-  const kinds = { 'hotel-prices': 'hotel_price', flights: 'flights', 'place-info': 'place_info', chat: 'llm_chat' };
+  const kinds = { 'hotel-prices': 'hotel_price', flights: 'flights', 'flights-live': 'flights_live', 'place-info': 'place_info', chat: 'llm_chat' };
   const kind = kinds[route];
   if (!kind) return json({ error: 'not_found' }, 404);
   if (request.method !== 'POST') return json({ error: 'use_post' }, 405);
@@ -23,6 +23,7 @@ export async function handleApi(request, env) {
     return json(await provider.run(env, params));
   } catch (e) {
     if (e instanceof ProviderError) return json({ error: 'provider_error', provider: e.provider, message: e.message }, e.status);
-    return json({ error: 'server_error' }, 500);
+    console.log('[api] ' + route + ' crashed:', e && e.stack ? e.stack.split('\n').slice(0, 4).join(' | ') : e);
+    return json({ error: 'server_error', message: 'Internal error: ' + String(e && e.message || e).slice(0, 160) }, 500);
   }
 }

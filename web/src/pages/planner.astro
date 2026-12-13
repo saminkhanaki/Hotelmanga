@@ -1,4 +1,7 @@
 ---
+import { execSync } from 'node:child_process';
+let sha = 'unknown'; try { sha = execSync('git rev-parse --short HEAD').toString().trim(); } catch {}
+const build = `${sha} · ${new Date().toISOString().slice(0, 16).replace('T', ' ')} UTC`;
 import Layout from '../layouts/Layout.astro';
 ---
 <Layout title="Plan your trip" description="Tell us the anime you love and we build your day-by-day Japan trip with the stays closest to the real places." current="/planner/">
@@ -11,6 +14,7 @@ import Layout from '../layouts/Layout.astro';
       <div class="bar"><input id="ft" placeholder="Or just type: 7 days in April, I love Your Name..." aria-label="Type your answer or trip idea"><button id="fs" type="button">Send</button></div>
     </div>
     <p class="status" id="pm-live"></p>
+    <p id="build-marker" style="opacity:.6;font-size:12px;margin-top:4px">Planner build: {build}</p>
     <noscript><p>The planner needs JavaScript. You can still <a href="/anime/">pick an anime</a> or <a href="/stay/">browse stays</a>.</p></noscript>
   </section>
   <script>
@@ -18,7 +22,7 @@ import Layout from '../layouts/Layout.astro';
   </script>
 </Layout>
 <style is:global>
-  .planner { padding-block: 32px; max-width: 760px; }
+  .planner { padding-block: 32px; max-width: 1180px; }
   .beta, .planner .status { font-size: 13px; }
   /* Chat look from Samin's mock-up (look B), scoped to .pm and mapped to the site's night/day tokens. */
   .pm { --r: var(--bg-raised); --r2: var(--bg-raised-2); --soft: var(--ink-soft); --pink: var(--accent); --cy: var(--accent-2); --pink-ink: var(--accent-ink); --cy-ink: var(--accent-2-ink);
@@ -41,12 +45,20 @@ import Layout from '../layouts/Layout.astro';
   .pm .bar { padding: 10px 12px; border-top: 1px solid var(--line); display: flex; gap: 8px; }
   .pm .bar input { flex: 1; min-width: 0; background: var(--r2); border: 1px solid var(--line); color: var(--ink); border-radius: 999px; padding: 10px 14px; font: inherit; }
   .pm .bar button { border: 0; background: var(--pink); color: var(--pink-ink); border-radius: 999px; padding: 0 18px; font-weight: 800; cursor: pointer; }
-  .pm .badge { display: inline-block; font-size: 11px; padding: 2px 8px; border-radius: 999px; border: 1px solid var(--line); color: var(--cy); margin: 0 4px 2px 0; }
+  .pm .badge { white-space: nowrap; display: inline-block; font-size: 11px; padding: 2px 8px; border-radius: 999px; border: 1px solid var(--line); color: var(--cy); margin: 0 4px 2px 0; }
   .pm .badge.car { color: #ffb86b; border-color: #ffb86b66; }
   .pm .hot { display: flex; flex-direction: column; gap: 6px; }
   .pm .pn { display: flex; justify-content: space-between; gap: 8px; align-items: center; }
   .pm details.book summary { list-style: none; cursor: pointer; background: var(--pink); color: var(--pink-ink); text-align: center; border-radius: 12px; padding: 10px; font-weight: 800; margin-top: 6px; }
   .pm details.book summary::-webkit-details-marker { display: none; }
+  .pm .cards { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 300px), 1fr)); gap: 12px; align-self: stretch; }
+  .pm .chips.cards .chip { border-radius: 14px; text-align: left; line-height: 1.35; padding: 12px 14px; }
+  .pm .cards .card { margin: 0; display: flex; flex-direction: column; }
+  .pm .plat { display: flex; flex-wrap: wrap; gap: 8px; margin: 8px 0 6px; }
+  .pm .pbtn { display: inline-flex; align-items: center; gap: 6px; border: 1px solid var(--line); background: var(--r2); border-radius: 10px; padding: 5px 10px 5px 5px; font-size: 13px; font-weight: 700; color: var(--ink); text-decoration: none; }
+  .pm .pbtn:hover { border-color: var(--cy); }
+  .pm .pi { display: inline-grid; place-items: center; width: 24px; height: 24px; border-radius: 7px; color: #fff; font-weight: 800; font-size: 13px; }
+  .pm .stay-big { display: block; text-align: center; margin-top: auto; background: var(--pink); color: var(--pink-ink); border-radius: 12px; padding: 11px; font-weight: 800; text-decoration: none; }
   .pm .opt { display: flex; justify-content: space-between; padding: 10px 12px; margin-top: 6px; border: 1px solid var(--line); border-radius: 12px; background: var(--r2); color: var(--ink); text-decoration: none; font-weight: 700; }
   .pm .opt span { font-weight: 500; color: var(--cy); font-size: 13px; }
   .pm .fine { font-size: 12px; color: var(--soft); margin: 6px 0 0; }
