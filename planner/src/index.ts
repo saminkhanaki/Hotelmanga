@@ -10,3 +10,4 @@ export * from './notes.ts';
 export * from './flights.ts';
 export * from './budget.ts';
 export * from './credits.ts';
+export * from './stays.ts';
