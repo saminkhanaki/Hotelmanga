@@ -1,0 +1,83 @@
+﻿hotel_id,hotel_name,status,agoda_id,agoda_name_in_file,manual_agoda_url,review_flag
+c001-h01,Aiso,id_in_url,10672645,,https://www.agoda.com/ja-jp/aiso-h10672645/hotel/uji-jp.html?cid=1844104&ds=UNtihzOmmSUtzWnz,ID taken from the URL; not in the Agoda partner data file.
+c001-h03,Business Hotel Daiyasu,no_agoda_page,,,,
+c001-h05,Connect inn 伏見墨染,no_agoda_page,,,,
+c001-h07,Guest House Locokokoro,no_agoda_page,,,,
+c001-h08,HG Cozy Hotel No.28,deleted,,,,
+c001-h09,Hinode Ryokan,no_agoda_page,,,,
+c001-h12,Iris Inn Joyo,no_agoda_page,,,,
+c001-h13,Kameishiro,no_agoda_page,,,,
+c001-h14,Kinkiso,deleted,,,,
+c001-h15,Komorebi,deleted,,,,
+c001-h17,Momoyama Irohakan,no_agoda_page,,,,
+c001-h18,PLUM INN JOYO,no_agoda_page,,,,
+c001-h21,Teradaya Inn,no_agoda_page,,,,
+c001-h22,Toyoko Inn JR Uji-eki Minami-guchi,unresolved,,,https://www.agoda.com/toyoko-inn-jr-uji-eki-minami-guchi/hotel/uji-jp.html?countryId=3&finalPriceView=1&isShowMobileAppPrice=false&cid=1844104&numberOfBedrooms=&familyMode=false&adults=2&children=0&rooms=1&maxRooms=0&checkIn=2027-02-17&isCalendarCallout=false&childAges=&numberOfGuest=0&missingChildAges=false&travellerType=1&showReviewSubmissionEntry=false&currencyCode=USD&isFreeOccSearch=false&flightSearchCriteria=%5Bobject+Object%5D&los=2&searchrequestid=817763cc-d916-42cd-bc9a-d7a34e25577b&ds=G8kJySV5klgOZED0,"NOT IN AGODA FILE: no Toyoko Inn near Uji station in the partner data file (nearest is Hotel Trend JR Uji Ekimae, a different hotel). URL kept."
+c001-h24,Uji Daiichi Hotel,no_agoda_page,,,,
+c001-h25,Uji Riverside Villa,no_agoda_page,,,,
+c001-h27,Umenoya,no_agoda_page,,,,
+c001-h28,Urban Inn Fushimi,no_agoda_page,,,,
+c001-h30,ゲストハウス東海道五十四次伏見宿,deleted,,,,
+c001-h31,トラベラーズ道 麒麟舎,slug_matched_to_file,1155042,Tabibitoyado Kirinya Hostel in Uji,https://www.agoda.com/tabibitoyado-kirinya-hostel-in-uji/hotel/uji-jp.html?countryId=3&finalPriceView=1&isShowMobileAppPrice=false&cid=1844104&numberOfBedrooms=&familyMode=false&adults=2&children=0&rooms=1&maxRooms=0&checkIn=2027-02-17&isCalendarCallout=false&childAges=&numberOfGuest=0&missingChildAges=false&travellerType=1&showReviewSubmissionEntry=false&currencyCode=USD&isFreeOccSearch=false&flightSearchCriteria=%5Bobject+Object%5D&tspTypes=6&los=2&searchrequestid=ce1b67e3-ec8e-4d27-a68c-0bd7312262e7&ds=G8kJySV5klgOZED0,
+c001-h33,京都伏見宿,deleted,,,,
+c001-h34,京都誠明館,deleted,,,,
+c001-h35,伏水舎(簡易宿所),slug_matched_to_file,967810,Maison Fushimi,https://www.agoda.com/maison-fushimi/hotel/kyoto-jp.html?cid=1844104&ds=SB8i2QxU3qtujS8q,"MISMATCH: Agoda name is ""Maison Fushimi"", Google name is 伏水舎(簡易宿所). Only 11 m apart, probably the same place, please check."
+c001-h36,塔見茶屋,id_in_url,85379974,,https://www.agoda.com/tomi-chaya-japanese-hotel-h85379974/hotel/uji-jp.html?cid=1844104&ds=u8sUstVxy3JLIAHt,ID taken from the URL; not in the Agoda partner data file.
+c001-h37,壱番庵,deleted,,,,
+c001-h38,宇治「千本桜」,deleted,,,,
+c001-h39,宇治壱番宿にがうり,slug_matched_to_file,40206887,Uji-Ichibanyado-Nigauri,https://www.agoda.com/uji-ichibanyado-nigauri_14/hotel/all/uji-jp.html?countryId=3&finalPriceView=1&isShowMobileAppPrice=false&cid=1844104&numberOfBedrooms=&familyMode=false&adults=2&children=0&rooms=1&maxRooms=0&checkIn=2027-02-17&isCalendarCallout=false&childAges=&numberOfGuest=0&missingChildAges=false&travellerType=1&showReviewSubmissionEntry=false&currencyCode=USD&isFreeOccSearch=false&flightSearchCriteria=%5Bobject+Object%5D&los=2&searchrequestid=13cf79d2-4042-465b-8f48-a5b4be9cf671&ds=G8kJySV5klgOZED0,"AMBIGUOUS: two Agoda listings for this place (40206887 at 2 m with 12 reviews, and 85380289 at 533 m with 0 reviews). The URL slug ends in _14. Using 40206887, please check."
+c001-h40,宇治市の民宿 ふくや,deleted,,,,
+c001-h42,湧泉 yusen 千家 chika,deleted,,,,
+c001-h43,町宿枩邑,id_in_url,55428540,,https://www.agoda.com/h55428540/hotel/all/kyoto-jp.html?countryId=3&finalPriceView=1&isShowMobileAppPrice=false&cid=1844104&numberOfBedrooms=&familyMode=false&adults=2&children=0&rooms=1&maxRooms=0&checkIn=2027-02-17&isCalendarCallout=false&childAges=&numberOfGuest=0&missingChildAges=false&travellerType=1&showReviewSubmissionEntry=false&currencyCode=USD&isFreeOccSearch=false&flightSearchCriteria=%5Bobject+Object%5D&los=2&searchrequestid=a5439014-3095-4374-85e8-f485e6018ac2&ds=G8kJySV5klgOZED0,ID taken from the URL; not in the Agoda partner data file.
+c002-h08,Daruma Guest House,unresolved,,,https://www.agoda.com/guest-house-daruma/hotel/toyama-jp.html?cid=1844104&ds=pmRPnO3i3hyP7UAM,"NOT IN AGODA FILE: URL is guest-house-daruma (city ""toyama""). The only match in the file is in Anan, 340 km away. URL kept."
+c002-h19,IORI TAKAYAMA,id_in_url,1981543,IORI Stay,https://www.agoda.com/iori-stay-h1981543/hotel/takayama-jp.html?cid=1844104&ds=hPYy4efRDPogIMOb,"MISMATCH: Agoda name is ""IORI Stay"", Google name is IORI TAKAYAMA. 351 m from the Google point, please check it is the same place."
+c002-h20,Iroha Ryokan,no_agoda_page,,,,
+c002-h25,KAjette,unresolved,,,https://www.agoda.com/kajette/hotel/takayama-jp.html?cid=1844104&ds=bgsylTPw0H6eacyP,
+c002-h37,U.G. HOSTEL TAKAYAMA,unresolved,,,https://www.agoda.com/ug-hostel-takayama/hotel/takayama-jp.html?cid=1844104&ds=Ir1spz8vLkGTdFtJ,
+c002-h38,すみや 青花,slug_matched_to_file,21823197,Sumiya Seica,https://www.agoda.com/sumiya-seica/hotel/takayama-jp.html?cid=1844104&ds=F9i3IJ8XXZcHX%2BIE,
+c002-h39,古民家 ゲストハウス Fuji House,no_agoda_page,,,,
+c002-h40,大町旅館,no_agoda_page,,,,
+c002-h41,本陣平野屋 櫻明荘,deleted,,,,
+c002-h42,祭STAY,deleted,,,,
+c002-h44,飛騨高山さんのまちハウス,id_in_url,38064697,Hida Takayama's Town House,https://www.agoda.com/hida-takayamas-town-house/hotel/takayama-jp.html?selectedproperty=38064697&cid=1844104&ds=RP2oZCGNOVbjuJob,
+c003-h01,Adachi,no_agoda_page,,,,
+c003-h05,Guesthouse Nora,id_in_url,11156136,,https://www.agoda.com/nora-h11156136/hotel/numazu-jp.html?cid=1844104&ds=UsP9xLg4VmHMpqeB,ID taken from the URL; not in the Agoda partner data file.
+c003-h10,Izu Nagaoka-Onsen Hotel Kona Besso,no_agoda_page,,,,
+c003-h17,Mikadoya Hotel,deleted,,,,
+c003-h18,Nishiuraso,no_agoda_page,,,,
+c003-h22,Shiosai,no_agoda_page,,,,
+c003-h24,SHUNYOSO YAMAYA,no_agoda_page,,,,
+c003-h26,ホテル茜,no_agoda_page,,,,
+c003-h27,ヴィラ 山魚亭,no_agoda_page,,,,
+c003-h28,三介荘,id_in_url,62141842,,https://www.agoda.com/h62141842/hotel/shizuoka-jp.html?cid=1844104&ds=MXXrAynegX4T8XSW,ID taken from the URL; not in the Agoda partner data file.
+c003-h30,伊豆長岡温泉 一條,no_agoda_page,,,,
+c003-h31,割烹旅館 新叶 （フレンチ・イタリアン）,id_in_url,98945075,,https://www.agoda.com/shinkanou-gourmet-ryokan-h98945075/hotel/numazu-jp.html?cid=1844104&ds=UCr6opXzy2OP%2FmwS,ID taken from the URL; not in the Agoda partner data file.
+c003-h32,去来庵 松城館,no_agoda_page,,,,
+c003-h33,古奈別荘(古奈ホテル),deleted,,,,
+c003-h34,大仁温泉 一二三荘,no_agoda_page,,,,
+c003-h37,楽山やすだ,id_in_url,11278551,Rakuzan Yasuda,https://www.agoda.com/rakuzan-yasuda-h11278551/hotel/izu-jp.html?cid=1844104&ds=USD1QO2qgMHbnLUN,
+c003-h40,ＫＫＲ伊豆長岡 千歳荘,unresolved,,,https://www.agoda.com/kkr-izu-nagaoka-chitoseso/hotel/izu-jp.html?cid=1844104&ds=QvbZCzzWT1jvQLi0,
+c004-h20,Hotel μ,slug_matched_to_file,4491180,Hotel Mju-Adult Only,https://www.agoda.com/hotel-mju-adult-only/hotel/tokyo-jp.html?cid=1844104&ds=shI%2F21briJ4cTZOR,
+c004-h41,Tsuruya Ryokan,id_in_url,98954582,,https://www.agoda.com/tsuruya-ryokan-tokyo-h98954582/hotel/tokyo-jp.html?countryId=3&finalPriceView=1&isShowMobileAppPrice=false&cid=1844104&numberOfBedrooms=&familyMode=false&adults=2&children=0&rooms=1&maxRooms=0&checkIn=2027-02-17&isCalendarCallout=false&childAges=&numberOfGuest=0&missingChildAges=false&travellerType=1&showReviewSubmissionEntry=false&currencyCode=USD&isFreeOccSearch=false&los=2&searchrequestid=9abafa8a-05fc-4a52-bf1d-db2956685eee&ds=QCYF%2F%2FYaPr3Hd0Om,ID taken from the URL; not in the Agoda partner data file.
+c004-h43,ゲストハウス宴 浅草 / Guest House En ASAKUSA,deleted,,,,
+c005-h39,Tokyo Ryokan (東京旅館) in Asakusa,no_agoda_page,,,,
+c006-h14,Homeikan Main Building,slug_matched_to_file,9074428,Homeikan Main Building/Daimachi Annex,https://www.agoda.com/ryokan-homeikan-honkan-daimachi-annex/hotel/tokyo-jp.html?cid=1844104&ds=F2JZMJ1YO6Uxwrqb,
+c006-h23,Keiunsō,unresolved,,,https://www.agoda.com/keiunso-hotel/hotel/tokyo-jp.html?cid=1844104&ds=YqkLMdH303GHC5Ok,
+c006-h42,Yadokan,no_agoda_page,,,,
+c006-h45,カプセルホテル510 レディースサウナ５１０,unresolved,,,https://www.agoda.com/capsule-hotel-shinjuku-510/hotel/tokyo-jp.html?cid=1844104&ds=nn9Z%2FjQIoVXLtgQV,
+c007-h25,Ryokan Seiko Honkan,no_agoda_page,,,,
+c007-h31,Tama Ryokan,id_in_url,16344552,,https://www.agoda.com/tama-ryokan-h16344552/hotel/tokyo-jp.html?cid=1844104&ds=VMGocigY61B2fqCO,"ID taken from the URL; not in the Agoda partner data file. CHECK: earlier name-guess ""hotel aima"" was dropped; the URL says Tama Ryokan (h16344552), which is not in the partner data file."
+c007-h37,Yadokan,no_agoda_page,,,,
+c007-h39,yuenbettei daita,slug_matched_to_file,31486186,YUEN BETTEI DAITA,https://www.agoda.com/onsen-ryokan-yuen-bettei-daita/hotel/tokyo-jp.html?cid=1844104&ds=wk1Ij0l5jMM0spJ%2F,
+c008-h02,AQA ART 江の島,slug_matched_to_file,60632679,AQA ART Enoshima,https://www.agoda.com/aqa-art/hotel/yokohama-jp.html?countryId=3&finalPriceView=1&isShowMobileAppPrice=false&cid=1833981&numberOfBedrooms=&familyMode=false&adults=2&children=0&rooms=1&maxRooms=0&checkIn=2027-01-12&isCalendarCallout=false&childAges=&numberOfGuest=0&missingChildAges=false&travellerType=1&showReviewSubmissionEntry=false&currencyCode=TRY&isFreeOccSearch=false&los=2&searchrequestid=a7c47789-071f-436f-b228-7a45abaf3035&ds=AmOh7xWJDSHNQtKL,
+c008-h05,Ebisuya,id_in_url,10565061,Shonan Enoshima Oryori Ryokan Ebisuya (Katase/Enoshima),https://www.agoda.com/shonan-enoshima-oryori-ryokan-ebisuya-katase-enoshima-h10565061/hotel/kamakura-jp.html?cid=1844104&ds=sTfW98CHa3wNe6P1,
+c008-h09,Guesthouse Kamakura ZEN-JI,no_agoda_page,,,,
+c008-h21,Kakiya,unresolved,,,https://www.agoda.com/kakiya-ryokan/hotel/yokohama-jp.html?cid=1844104&ds=C%2BZcvoN9DeBJ28q0,
+c008-h22,Kamakura Cocon Hotel,unresolved,,,https://www.agoda.com/kamakura-cocon/hotel/all/kamakura-jp.html?countryId=3&finalPriceView=1&isShowMobileAppPrice=false&cid=1844104&numberOfBedrooms=&familyMode=false&adults=2&children=0&rooms=1&maxRooms=0&checkIn=2027-02-17&isCalendarCallout=false&childAges=&numberOfGuest=0&missingChildAges=false&travellerType=1&showReviewSubmissionEntry=false&currencyCode=USD&isFreeOccSearch=false&los=2&searchrequestid=9abafa8a-05fc-4a52-bf1d-db2956685eee&ds=QCYF%2F%2FYaPr3Hd0Om,"UNSURE: closest name in the file is ""Tosei Hotel Cocone Kamakura"" (28811367), but the URL says kamakura-cocon. Not filled, please check."
+c008-h26,Kotsubo Kaigan Rinka,slug_matched_to_file,10672927,Kotsubo Kaigan Linca,https://www.agoda.com/rinka/hotel/kamakura-jp.html?cid=1844104&ds=fXjg4i8lHnSzLYag,"NAME VARIANT: Agoda says ""Kotsubo Kaigan Linca"", Google says Rinka. Same area, likely the same place, please check."
+c008-h28,Minshuku Ryokan Shigesuke,no_agoda_page,,,,
+c008-h30,Port lights,slug_matched_to_file,4629014,Minato-no-Akari,https://www.agoda.com/minato-no-akari_2/hotel/kamakura-jp.html?countryId=3&finalPriceView=1&isShowMobileAppPrice=false&cid=1844104&numberOfBedrooms=&familyMode=false&adults=2&children=0&rooms=1&maxRooms=0&checkIn=2027-02-17&isCalendarCallout=false&childAges=&numberOfGuest=0&missingChildAges=false&travellerType=1&showReviewSubmissionEntry=false&currencyCode=USD&isFreeOccSearch=false&tspTypes=17&los=2&searchrequestid=90549ead-6e80-4d76-9381-5dd3abb48eb9&ds=QCYF%2F%2FYaPr3Hd0Om,"NAME VARIANT: Google says ""Port lights"", Agoda says ""Minato-no-Akari"" (Kamakura). Same meaning in Japanese, likely the same, please check."
+c008-h34,Super Hotel Shonan Fujisawa Station South,slug_matched_to_file,6472317,Super Hotel Shonan Fujisawaeki Minamiguchi,https://www.agoda.com/super-hotel-shonan-fujisawaeki-minamiguchi/hotel/kamakura-jp.html?cid=1844104&ds=gC1rhHLRd1FUmRi%2F,
+c008-h37,Taisenkaku,no_agoda_page,,,,
+c008-h39,Trawl トロール,slug_matched_to_file,91336571,Trawl,https://www.agoda.com/trawl-koshigoe/hotel/yokohama-jp.html?cid=1844104&ds=tNcp9rFaJ%2FMB9hxZ,
+c008-h43,ゲストハウス SUN-SUI鎌倉,unresolved,,,https://www.agoda.com/gest-house-sun-sui/hotel/kamakura-jp.html?cid=1844104&ds=Bsi3K3aRUhdPwO31,
