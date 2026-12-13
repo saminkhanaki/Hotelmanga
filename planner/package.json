@@ -1,0 +1,9 @@
+{
+  "name": "@hotelmanga/planner",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Planner v2 plan engine core (Part 4-m1): pure library, no network, no LLM.",
+  "exports": { ".": "./src/index.ts" },
+  "scripts": { "test": "node --test test/*.test.ts" }
+}
