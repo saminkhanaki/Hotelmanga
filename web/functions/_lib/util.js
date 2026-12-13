@@ -31,3 +31,14 @@ export function nameScore(a, b) {
   const [s, l] = x.length <= y.length ? [x, y] : [y, x];
   return s.filter((w) => l.includes(w)).length / s.length;
 }
+
+/** Turnstile: when TURNSTILE_SECRET is set, routes that cost money need a valid token. Without the secret the check is off. */
+export async function turnstileOk(env, token, ip) {
+  if (!env.TURNSTILE_SECRET) return true;
+  if (!token || typeof token !== 'string') return false;
+  try {
+    const r = await fetch('https://challenges.cloudflare.com/turnstile/v0/siteverify', { method: 'POST', body: new URLSearchParams({ secret: env.TURNSTILE_SECRET, response: token.slice(0, 2100), remoteip: ip || '' }) });
+    return !!(await r.json()).success;
+  } catch { return false; }
+}
+

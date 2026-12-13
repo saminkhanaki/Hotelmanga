@@ -39,4 +39,61 @@ assert.equal((await post('credits/estimate', { lines: [{ op: 'itinerary_day', un
 assert.equal((await post('credits/estimate', { lines: [{ op: 'nope', units: 1 }] })).status, 400);
 const get = await handleApi(new Request('https://x.test/api/plan/sketches'), env);
 assert.equal(get.status, 405);
+// ---- keyed routes with the outside services replaced by stubs (no network, no keys)
+const realFetch = globalThis.fetch;
+const keyed = { ...env, TRAVELPAYOUTS_TOKEN: 't', TRAVELPAYOUTS_MARKER: 'm1', ANTHROPIC_API_KEY: 'k' };
+const postK = async (route, body, e = keyed) => { const r = await handleApi(new Request(`https://x.test/api/${route}`, { method: 'POST', body: JSON.stringify(body) }), e); return { status: r.status, body: await r.json() }; };
+const lockedBrief = { ...brief, dates: { start_date: '2027-04-02', end_date: null, month: null, nights: 10 } };
+
+// no key: flights say so, writer returns the template notes
+r = await post('flights/offers', { origin: 'IST', brief: lockedBrief });
+assert.equal(r.status, 200); assert.equal(r.body.available, false);
+r = await post('plan/write', { skeleton });
+assert.equal(r.status, 200); assert.equal(r.body.source, 'template'); assert.equal(Object.keys(r.body.notes).length, 11);
+
+let tpCalls = 0;
+globalThis.fetch = async (u, init) => {
+  const url = String(u);
+  if (url.startsWith('https://x.test/data/')) return realFetch(url);
+  if (url.includes('api.travelpayouts.com')) { tpCalls++; const dep = new URL(url).searchParams.get('departure_at'); const dest = new URL(url).searchParams.get('destination'); return new Response(JSON.stringify({ data: [{ price: dest === 'NRT' ? 82000 : 90000, airline: 'TK', transfers: 0, duration: 800, departure_at: dep, return_at: new URL(url).searchParams.get('return_at') }] })); }
+  if (url.includes('api.anthropic.com')) {
+    const days = JSON.parse(JSON.parse(init.body).messages[0].content);
+    return new Response(JSON.stringify({ content: [{ type: 'tool_use', input: { days: days.map((d) => ({ day: d.day, text: d.day === 2 ? 'Read more at https://evil.example today' : `Day ${d.day} is a relaxed day with time to enjoy ${d.visits[0] || 'the neighbourhood'}.` })) } }] }));
+  }
+  throw new Error('unexpected fetch ' + url);
+};
+const dataEnv = { ...keyed, ASSETS: { fetch: async (u) => env.ASSETS.fetch(u) } };
+r = await postK('flights/offers', { origin: 'IST', brief: lockedBrief }, dataEnv);
+assert.equal(r.status, 200); assert.equal(r.body.available, true); assert.ok(tpCalls > 0);
+assert.ok(r.body.offers.length >= 1 && r.body.offers.length <= 3);
+assert.ok(r.body.offers.every((o) => o.price.currency === 'JPY' && o.price.approx && o.outbound.assumed_time && o.nights >= 10 && /^https:\/\/www\.aviasales\.com\//.test(o.link)));
+assert.ok(r.body.offers.some((o) => o.rank_tags.includes('cheapest')));
+r = await postK('plan/write', { skeleton }, dataEnv);
+assert.equal(r.status, 200); assert.equal(r.body.source, 'ai');
+assert.ok(!/evil\.example/.test(JSON.stringify(r.body.notes)), 'a note with a link must be replaced by the template');
+assert.match(r.body.notes['3'], /relaxed day/);
+
+// Turnstile: with a secret set, a missing or wrong token is refused (the check call is stubbed)
+const tsEnv = { ...dataEnv, TURNSTILE_SECRET: 's' };
+globalThis.fetch = async (u, init) => String(u).includes('turnstile') ? new Response(JSON.stringify({ success: String(init.body).includes('response=good') })) : realFetch(u);
+r = await postK('plan/write', { skeleton }, tsEnv); assert.equal(r.status, 403);
+// Same writer through DeepSeek: only settings change (LLM_PROVIDER + key), no code change
+globalThis.fetch = async (u, init) => {
+  const url = String(u);
+  if (url.startsWith('https://x.test/data/')) return realFetch(url);
+  if (url.includes('api.deepseek.com')) {
+    assert.match(init.headers.authorization, /^Bearer /);
+    const body = JSON.parse(init.body); assert.equal(body.model, 'deepseek-chat');
+    const days = JSON.parse(body.messages[1].content);
+    return new Response(JSON.stringify({ choices: [{ message: { tool_calls: [{ function: { arguments: JSON.stringify({ days: days.map((d) => ({ day: d.day, text: `Day ${d.day}: a calm day with time for ${d.visits[0] || 'a stroll nearby'}.` })) }) } }] } }] }));
+  }
+  throw new Error('unexpected fetch ' + url);
+};
+const dsEnv = { ASSETS: env.ASSETS, LLM_PROVIDER: 'deepseek', DEEPSEEK_API_KEY: 'k' };
+r = await postK('plan/write', { skeleton }, dsEnv);
+assert.equal(r.body.source, 'ai'); assert.match(r.body.notes['3'], /calm day/);
+const st = await (await handleApi(new Request('https://x.test/api/status'), dsEnv)).json();
+assert.equal(st.config.llm_provider, 'deepseek'); assert.equal(st.config.writer, true);
+assert.ok(JSON.stringify(st).indexOf('DEEPSEEK_API_KEY') >= 0 && !JSON.stringify(st).includes('"k"'));
+globalThis.fetch = realFetch;
 console.log('plan API: all checks passed');

@@ -1,7 +1,26 @@
 ---
 import Layout from '../layouts/Layout.astro';
-import ComingSoon from '../components/ComingSoon.astro';
 ---
-<Layout title="Privacy" current="">
-  <ComingSoon title="Privacy" text="Our privacy policy will be published here before the site goes live." />
+<Layout title="Privacy" description="What HotelManga collects, what the trip planner does with what you type, and your choices.">
+  <section class="wrap prose legal">
+    <h1>Privacy</h1>
+    <p><small>Last updated: December 2026. Questions: <a href="mailto:info@hotelmanga.com">info@hotelmanga.com</a></small></p>
+    <h2>The short version</h2>
+    <p>You do not need an account to use HotelManga. We do not sell your data. The trip planner keeps your plan in your own browser and in the link you choose to share.</p>
+    <h2>The trip planner</h2>
+    <ul>
+      <li><b>What you tell it</b> (anime, dates, travellers, budget, stay style) is used in your browser to build your plan. If you type a free-text message, or when the plan is written, that text and the plan's place names are sent to our language-model provider (Anthropic by default; DeepSeek if we switch to it) only to read your message or write short day descriptions. We do not send your name, email or payment details, because we do not collect them.</li>
+      <li><b>Flight prices:</b> the departure city and dates are sent to our flight-price partner (Travelpayouts / Aviasales) to look up cached fares.</li>
+      <li><b>Share links</b> contain your plan choices inside the link itself (nothing is stored on our servers). Anyone who has the link can see the plan, so share it only with people you trust.</li>
+      <li><b>Daily credit:</b> a counter for your free daily planning credit is stored in your browser (local storage). Clearing browser data resets it.</li>
+      <li><b>Bot protection:</b> we may use Cloudflare Turnstile before a planning step that costs money. It checks that you are a person and may set a technical cookie.</li>
+    </ul>
+    <h2>Booking links and affiliates</h2>
+    <p>Booking buttons open partner sites (for example Agoda, Trip.com, Aviasales, Booking.com). Those sites set their own cookies and have their own privacy policies. If you book through our link we may earn a commission at no extra cost to you. See the <a href="/affiliate-disclosure/">affiliate disclosure</a>.</p>
+    <h2>Logs and analytics</h2>
+    <p>Our host (Cloudflare) keeps standard technical logs (IP address, browser type, pages requested) for security and reliability. We use only anonymous, aggregated statistics about visits.</p>
+    <h2>Your choices</h2>
+    <p>You can clear your browser data at any time, use the site without the free-text box, or write to us to ask what we hold (we hold no account data) or to ask for removal of anything you sent us.</p>
+  </section>
 </Layout>
+<style>.legal { padding-block: 32px; max-width: 760px; } .legal h2 { margin-top: 1.6em; } .legal li { margin-bottom: .5em; }</style>

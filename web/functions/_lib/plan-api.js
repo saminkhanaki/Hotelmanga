@@ -2,6 +2,9 @@
 // POST /api/plan/sketches, /api/plan/skeleton, /api/plan/validate, /api/flights/lock, /api/flights/shortlist,
 // /api/stays/allocate, /api/stays/propose, /api/stays/alternatives, /api/credits/estimate
 import * as P from '../../../planner/src/index.ts';
+import { providerFor, enabled, PROVIDERS } from './registry.js';
+import { ProviderError, turnstileOk } from './util.js';
+import { callTool } from './llm.js';
 
 const MAX_BODY = 300000;
 const json = (data, status = 200) => new Response(JSON.stringify(data), { status, headers: { 'content-type': 'application/json', 'cache-control': 'no-store', 'x-robots-tag': 'noindex' } });
@@ -26,7 +29,24 @@ const okWindow = (w) => isObj(w) && WINDOW_KEYS.every((k) => k in w) && /^\d{4}-
 const okBrief = (b) => isObj(b) && Array.isArray(b.anime_ids) && isObj(b.travellers) && Array.isArray(b.travellers.child_ages) && isObj(b.dates);
 const cleanSeed = (s) => String(s ?? '').slice(0, 64);
 
-export const PLAN_ROUTES = ['plan/sketches', 'plan/skeleton', 'plan/validate', 'flights/lock', 'flights/shortlist', 'stays/allocate', 'stays/propose', 'stays/alternatives', 'credits/estimate'];
+const URLISH = /https?:|www\.|\.com\b|\.jp\b|@|\bwa\.me\b/i;
+/** The writer's text is dropped (template used instead) when it has a link, a price or the wrong length. */
+function safeText(t) {
+  if (typeof t !== 'string' || t.length < 10 || t.length > 420) return false;
+  if (URLISH.test(t) || /[¥$€£]\s?\d|\d\s?(yen|usd|dollars)\b/i.test(t)) return false;
+  return true;
+}
+
+async function writeDays(env, facts) {
+  const schema = { type: 'object', properties: { days: { type: 'array', items: { type: 'object', properties: { day: { type: 'integer' }, text: { type: 'string', description: 'max 280 characters, plain text' } }, required: ['day', 'text'] } } }, required: ['days'] };
+  const system = 'You write short, friendly day intros (max 2 sentences, plain English) for an anime-trip plan to Japan. Use ONLY the place names listed for that day. Never add other places, hotels, restaurants, prices, opening hours, times or links. If a day has no visits, say it is a light day for rest, food and wandering near the hotel. Arrival and departure days are light. Call submit_days.';
+  try {
+    const { input } = await callTool(env, { role: 'write', system, tool: { name: 'submit_days', description: 'One short friendly intro per day.', schema }, user: JSON.stringify(facts), maxTokens: 2500, timeoutMs: 45000 });
+    return Object.fromEntries((input?.days ?? []).filter((d) => Number.isInteger(d.day)).map((d) => [d.day, d.text]));
+  } catch (e) { console.log('[plan/write] writer failed:', String(e.message || e).slice(0, 120)); return {}; }
+}
+
+export const PLAN_ROUTES = ['flights/offers', 'plan/write', 'plan/sketches', 'plan/skeleton', 'plan/validate', 'flights/lock', 'flights/shortlist', 'stays/allocate', 'stays/propose', 'stays/alternatives', 'credits/estimate'];
 
 export async function handlePlan(route, request, env) {
   if (request.method !== 'POST') return json({ error: 'use_post' }, 405);
@@ -45,6 +65,44 @@ export async function handlePlan(route, request, env) {
         if (!Array.isArray(b.offers)) return bad('offers must be a list');
         const offers = isObj(b.brief) && okBrief(b.brief) ? P.acceptable(b.offers, b.brief) : b.offers;
         return json({ offers: P.shortlist(offers) });
+      }
+      case 'flights/offers': {
+        // Cached fares from Travelpayouts for the dates the visitor typed, shifted 0-3 days, HND and NRT. Switches on with TRAVELPAYOUTS_TOKEN.
+        const prov = providerFor(env, 'flights');
+        if (!prov) return json({ available: false, offers: [], reason: 'not_configured' });
+        const origin = String(b.origin || '').toUpperCase().replace(/[^A-Z]/g, '').slice(0, 3);
+        if (origin.length !== 3 || !okBrief(b.brief)) return bad('send origin (3 letters) and brief');
+        const queries = P.searchWindow(b.brief, b.region === 'kansai' ? 'kansai' : 'kanto').slice(0, 24);
+        if (!queries.length) return json({ available: true, offers: [], reason: 'no_dates' });
+        const pairs = queries.map((q) => ({ depart: q.out_date, return: q.ret_date, destination: q.airport }));
+        const adults = Math.max(1, (b.brief.travellers.men || 0) + (b.brief.travellers.women || 0));
+        let res;
+        try { res = await prov.run(env, { origin, pairs, adults, currency: 'jpy' }); } catch (e) { if (e instanceof ProviderError) return json({ available: true, offers: [], reason: 'provider_error' }); throw e; }
+        const noon = P.CONSTANTS.assumed_flight_time;
+        const offers = res.offers.filter((o) => o.price != null).map((o) => {
+          const nights = Math.round((Date.parse(o.return) - Date.parse(o.depart)) / 86400000);
+          const id = `${origin}-${o.destination}-${o.depart}-${o.return}`;
+          const leg = (from, to, d) => ({ from, to, depart_local: `${d}T${noon}`, arrive_local: `${d}T${noon}`, assumed_time: true, duration_min: o.duration_min ?? null, stops: o.transfers ?? null, carrier: o.airline ?? null });
+          return { offer_id: id, outbound: leg(origin, o.destination, o.depart), inbound: leg(o.destination, origin, o.return), price: { amount: Math.round(o.price), currency: 'JPY', approx: true }, price_kind: 'cached_approx', rank_tags: [], total_minutes: o.duration_min ? o.duration_min * 2 : null, nights, provider_ref: `tp:${id}`, link: o.link };
+        });
+        const ok = P.acceptable(offers, b.brief);
+        const picks = P.shortlist(ok).map((o) => ({ ...o, link: offers.find((x) => x.offer_id === o.offer_id)?.link }));
+        return json({ available: true, offers: picks, note: res.notes?.[0] ?? null });
+      }
+      case 'plan/write': {
+        // Short day intros from the plan's own facts. Switches on with the language-model key; otherwise (or when the answer is unsafe) the template notes are returned.
+        if (!isObj(b.skeleton) || !Array.isArray(b.skeleton.days)) return bad('skeleton missing');
+        const { idx } = await load(env, request.url);
+        const template = P.templateNotes(b.skeleton, idx);
+        const prov = PROVIDERS.find((p) => p.kind === 'llm_chat');
+        if (!prov || !enabled(env, prov)) return json({ notes: template, source: 'template' });
+        if (!(await turnstileOk(env, b.turnstile, request.headers.get('cf-connecting-ip')))) return json({ error: 'turnstile_failed' }, 403);
+        const places = new Map(idx.locations.map((p) => [p.id, p.name_en]));
+        const facts = b.skeleton.days.slice(0, 32).map((d) => ({ day: d.day, kind: d.kind, date: d.date, visits: d.items.filter((i) => i.kind === 'place').map((i) => places.get(i.place_id)).filter(Boolean), event: d.items.filter((i) => i.kind === 'event').length > 0 }));
+        const notes = await writeDays(env, facts);
+        const out = { ...template }; let used = 0;
+        for (const [day, text] of Object.entries(notes)) if (out[day] !== undefined && safeText(text)) { out[day] = text; used++; }
+        return json({ notes: out, source: used ? 'ai' : 'template' });
       }
       case 'credits/estimate': {
         if (!Array.isArray(b.lines) || b.lines.length > 20) return bad('lines must be a short list');

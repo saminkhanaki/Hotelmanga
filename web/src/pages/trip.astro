@@ -1,0 +1,40 @@
+---
+import Layout from '../layouts/Layout.astro';
+---
+<Layout title="Your trip plan" description="Your HotelManga trip plan." noindex={true}>
+  <section class="wrap tripview">
+    <h1>Your trip plan</h1>
+    <p id="trip-msg">Loading your plan…</p>
+    <div id="trip-root" class="pm-print"></div>
+    <p class="noprint"><button id="trip-print" class="go" type="button" hidden>Print this plan</button> <a id="trip-edit" class="go ghost" href="/planner/" hidden>Plan another trip</a></p>
+  </section>
+  <script>
+    import { decodeTrip, rebuildTrip } from '../planner/trip-share.js';
+    import { renderPlan } from '../planner/plan-view.js';
+    const msg = document.getElementById('trip-msg');
+    (async () => {
+      const p = decodeTrip(location.hash);
+      if (!p) { msg.textContent = 'This plan link is not valid. Start a new plan from the planner.'; (document.getElementById('trip-edit') as HTMLElement).hidden = false; return; }
+      try {
+        const [index, matrix] = await Promise.all([fetch('/data/index.json').then((r) => r.json()), fetch('/data/travel-matrix.json').then((r) => r.json())]);
+        renderPlan(document.getElementById('trip-root'), index, rebuildTrip(index, matrix, p));
+        msg.textContent = 'Shared plan. Prices are approximate.';
+        const pr = document.getElementById('trip-print') as HTMLButtonElement; pr.hidden = false; pr.onclick = () => window.print();
+        (document.getElementById('trip-edit') as HTMLElement).hidden = false;
+      } catch (e) { msg.textContent = 'The plan could not be loaded. Please reload.'; console.error(e); }
+    })();
+  </script>
+</Layout>
+<style is:global>
+  .tripview { padding-block: 32px; max-width: 860px; }
+  .tripview .v2plan { display: grid; gap: 12px; }
+  .tripview .card { background: var(--bg-raised); border: 1px solid var(--line); border-radius: 14px; padding: 14px; }
+  .tripview .card h4 { margin: 0 0 4px; } .tripview .card p { margin: 3px 0; color: var(--ink-soft); }
+  .tripview .plat { display: flex; flex-wrap: wrap; gap: 8px; margin: 8px 0 4px; }
+  .tripview .pbtn { border: 1px solid var(--line); border-radius: 10px; padding: 6px 12px; font-weight: 700; text-decoration: none; color: var(--ink); background: var(--bg-raised-2); }
+  .tripview .badge { display: inline-block; font-size: 11px; padding: 2px 8px; border-radius: 999px; border: 1px solid var(--line); margin-right: 4px; }
+  .tripview .go { background: var(--accent-2); color: var(--accent-2-ink); border: 0; border-radius: 999px; padding: 11px 20px; font: inherit; font-weight: 800; cursor: pointer; text-decoration: none; display: inline-block; }
+  .tripview .go.ghost { background: transparent; color: var(--ink); border: 1px solid var(--line); }
+  .tripview .closing { font-size: 13px; color: var(--ink-soft); }
+  @media print { nav, header, footer, .noprint, .tripview h1 + p { display: none !important; } .tripview .card { break-inside: avoid; } .tripview .card:nth-of-type(n+1) { box-shadow: none; } }
+</style>

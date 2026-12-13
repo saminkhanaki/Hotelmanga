@@ -11,3 +11,4 @@ export * from './flights.ts';
 export * from './budget.ts';
 export * from './credits.ts';
 export * from './stays.ts';
+export { CONSTANTS, CREDIT_COSTS } from './constants.ts';
