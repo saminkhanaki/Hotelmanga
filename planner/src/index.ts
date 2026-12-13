@@ -7,3 +7,4 @@ export { buildSkeleton, dayCost, transportFor } from './engine.ts';
 export type { Edits, BuildOpts } from './engine.ts';
 export * from './validate.ts';
 export * from './notes.ts';
+export * from './flights.ts';
