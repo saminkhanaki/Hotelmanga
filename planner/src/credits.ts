@@ -1,5 +1,5 @@
 import type { CreditEstimate, CreditLedger, CreditOp, LedgerEntry } from '../../packages/contract/src/index.ts';
-import costs from '../../config/credit-costs.json' with { type: 'json' };
+import { CREDIT_COSTS as costs } from './constants.ts';
 
 /**
  * Credit ledger rules (design 2.15.7, decisions 2026-12-09 and 2026-12-13). Pure functions: each returns a new

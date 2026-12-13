@@ -1,4 +1,4 @@
-import constants from '../../packages/contract/constants.json' with { type: 'json' };
+import { CONSTANTS as constants } from './constants.ts';
 import type { LockedWindow } from './types.ts';
 
 export const C = constants;
