@@ -8,3 +8,5 @@ export type { Edits, BuildOpts } from './engine.ts';
 export * from './validate.ts';
 export * from './notes.ts';
 export * from './flights.ts';
+export * from './budget.ts';
+export * from './credits.ts';
