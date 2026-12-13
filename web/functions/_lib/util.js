@@ -17,7 +17,7 @@ export async function fetchJson(provider, url, init = {}, timeoutMs = 12000) {
   try {
     const r = await fetch(url, { ...init, signal: ctl.signal });
     const text = await r.text(); let json = null; try { json = JSON.parse(text); } catch {}
-    if (!r.ok) throw new ProviderError(provider, `${provider} answered ${r.status}`, r.status === 429 ? 429 : 502);
+    if (!r.ok) throw new ProviderError(provider, `${provider} answered ${r.status}` + (json && json.error && (json.error.message || json.error.type) ? ': ' + String(json.error.message || json.error.type).slice(0, 140) : ''), r.status === 429 ? 429 : 502);
     return json;
   } catch (e) {
     if (e instanceof ProviderError) throw e;

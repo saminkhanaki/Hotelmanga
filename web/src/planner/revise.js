@@ -14,11 +14,12 @@ export function readRevision(r, ctx) {
   const c = out.changes;
   const city = typeof r.origin_city === 'string' ? r.origin_city.trim().slice(0, 60) : '';
   const code = typeof r.origin_iata === 'string' && /^[A-Za-z]{3}$/.test(r.origin_iata) ? r.origin_iata.toUpperCase() : null;
-  if (city || code) { const ok = ctx.iataOf(code || city) || ctx.iataOf(city); if (ok) c.origin = city || code; else out.clarify = `I do not know the airport for "${city || code}". Which city or airport code should I use?`; }
+  if (city || code) { const ok = ctx.iataOf(code || city) || ctx.iataOf(city); if (ok) c.origin = city && ctx.iataOf(city) ? city : (code || city); else out.clarify = `I do not know the airport for "${city || code}". Which city or airport code should I use?`; }
   const f = iso(r.earliest_start), t = iso(r.latest_start) || f, mn = int(r.min_days, 2, 30), mx = int(r.max_days, 2, 30) || mn;
   if (f && f < ctx.today) out.clarify = out.clarify || 'That date is already in the past. Which date in the future do you mean?';
   else if (f || mn) c.dates = { from: f, to: f ? (t >= f ? t : f) : null, min: mn, max: mn ? Math.max(mx, mn) : null };
-  const men = int(r.men, 0, 9), women = int(r.women, 0, 9), kids = int(r.children, 0, 9);
+  let men = int(r.men, 0, 9), women = int(r.women, 0, 9); const kids = int(r.children, 0, 9), ad = int(r.adults, 1, 9);
+  if (ad && men == null && women == null) { men = Math.ceil(ad / 2); women = Math.floor(ad / 2); }
   if (men != null || women != null || kids != null || typeof r.pet === 'boolean') c.travellers = { men, women, kids, pet: typeof r.pet === 'boolean' ? r.pet : null };
   const cab = (Array.isArray(r.cabin) ? r.cabin : []).filter((x) => ['Economy', 'Premium economy', 'Business / First'].includes(x)); if (cab.length) c.cabin = cab;
   if (r.max_price_per_night > 0) c.price = { n: Math.round(r.max_price_per_night), tier: null };
