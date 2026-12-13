@@ -95,5 +95,16 @@ assert.equal(r.body.source, 'ai'); assert.match(r.body.notes['3'], /calm day/);
 const st = await (await handleApi(new Request('https://x.test/api/status'), dsEnv)).json();
 assert.equal(st.config.llm_provider, 'deepseek'); assert.equal(st.config.writer, true);
 assert.ok(JSON.stringify(st).indexOf('DEEPSEEK_API_KEY') >= 0 && !JSON.stringify(st).includes('"k"'));
+
+// free text at any step: the "revise" step reaches the model with the brief and returns its structured answer
+let reviseBody = null;
+globalThis.fetch = async (u, init) => {
+  if (String(u).includes('api.anthropic.com')) { reviseBody = JSON.parse(init.body); return new Response(JSON.stringify({ content: [{ type: 'tool_use', input: { origin_city: 'London', origin_iata: 'LON', earliest_start: '2027-02-05', latest_start: '2027-02-05', clarify: null } }] })); }
+  return realFetch(u, init);
+};
+r = await postK('chat', { step: 'revise', text: 'I prefer Feb 5 departure from london', where: 'Flights', question: 'Best flights for you', brief: { origin: 'Istanbul', days: 14 } }, dataEnv);
+assert.equal(r.status, 200); assert.equal(r.body.result.origin_iata, 'LON'); assert.equal(r.body.result.earliest_start, '2027-02-05');
+assert.match(JSON.stringify(reviseBody), /Current planner step: Flights/); assert.match(JSON.stringify(reviseBody), /Istanbul/);
+assert.ok(reviseBody.tools[0].input_schema.properties.clarify);
 globalThis.fetch = realFetch;
 console.log('plan API: all checks passed');
