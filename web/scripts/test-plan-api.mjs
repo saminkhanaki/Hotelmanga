@@ -144,3 +144,6 @@ for (const [st, cat] of [[401, 'key_rejected'], [404, 'model_or_url_not_found'],
 }
 globalThis.fetch = realFetch;
 console.log('plan API: all checks passed');
+globalThis.fetch = haiku([{ type: 'tool_use', input: { plans: '[{"name":"Anime first","why":"x","regions":[{"pf":"Tokyo","nights":6}]}]' } }]);
+r = await postK('chat', { step: 'plans', text: '', payload: { total_nights: 10, candidates: [{ pf: 'Tokyo' }] } }, dataEnv);
+assert.equal(r.body.result.plans[0].regions[0].nights, 6); assert.match(seen.messages[0].content, /Brief and candidates/);
