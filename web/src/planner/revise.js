@@ -126,3 +126,27 @@ export function scanAnime(text, titles) {
   const t = norm(text), tw = t.split(' ');
   return titles.filter((x) => { const n = norm(x).replace(/!/g, ''); if (t.includes(n)) return true; const words = n.split(' ').filter((w) => w.length > 2); const hit = words.filter((w) => tw.some((y) => near(w, y))); return words.length >= 2 && hit.length >= Math.min(words.length, 2) && words.slice(0, 2).every((w) => tw.some((y) => near(w, y))); });
 }
+
+const timeOk = (x) => (/^([01]?\d|2[0-3]):[0-5]\d$/.test(String(x || '')) ? String(x).padStart(5, '0') : null);
+/** Flight times typed at the flight step. Each side counts only when the model quoted the visitor's own words for it. */
+export function readFlightTimes(r, ctx) {
+  const out = { arrival: { date: null, time: null }, departure: { date: null, time: null }, answer: null };
+  if (!r || typeof r !== 'object') return out;
+  let ev = r.evidence; if (typeof ev === 'string') { try { ev = JSON.parse(ev); } catch { ev = null; } }
+  const gate = (side) => { if (typeof ctx.text !== 'string') return true; const q = ev && typeof ev === 'object' ? ev[side] : null; return q ? quoted(ctx.text, q) : /\d/.test(ctx.text); };
+  const day = (x) => { const d = iso(x); return d && d >= ctx.today ? x : null; };
+  if (gate('arrival')) { out.arrival.date = day(r.arrival_date); out.arrival.time = timeOk(r.arrival_time); }
+  if (gate('departure')) { out.departure.date = day(r.departure_date); out.departure.time = timeOk(r.departure_time); }
+  if (typeof r.answer === 'string' && r.answer.trim()) out.answer = r.answer.trim().slice(0, 600);
+  return out;
+}
+/** The four confirmed values are the source of truth for the itinerary. */
+export function checkFlightTimes({ arrDate, arrTime, depDate, depTime }) {
+  if (!iso(arrDate) || !timeOk(arrTime) || !iso(depDate) || !timeOk(depTime)) return { ok: false, error: 'Please fill in all four: arrival date and time, departure date and time.' };
+  const days = Math.round((iso(depDate) - iso(arrDate)) / 864e5);
+  if (days < 2) return { ok: false, error: 'Your departure must be at least 2 days after you land, so there is time to plan.' };
+  if (days > 30) return { ok: false, error: 'That is more than 30 days in Japan. Please check the dates.' };
+  return { ok: true, days, arrH: +timeOk(arrTime).slice(0, 2) + +timeOk(arrTime).slice(3) / 60, depH: +timeOk(depTime).slice(0, 2) + +timeOk(depTime).slice(3) / 60 };
+}
+/** Event dates with years when the run is long or crosses a new year ("17 Oct 2026 to 14 Feb 2027"). */
+export function fmtEventRange(st, en, fmt, fmtY) { const long = (en - st) / 864e5 >= 60 || st.getUTCFullYear() !== en.getUTCFullYear(); return long ? `${fmtY(st)} to ${fmtY(en)}` : (en > st ? `${fmt(st)} to ${fmt(en)}` : fmt(st)); }

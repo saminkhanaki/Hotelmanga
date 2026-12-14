@@ -1,5 +1,5 @@
 import assert from 'node:assert/strict';
-import { readRevision, readLocal, whatNext, moneyFrom, startsToCatch, scanAnime } from '../src/planner/revise.js';
+import { readFlightTimes, checkFlightTimes, fmtEventRange, readRevision, readLocal, whatNext, moneyFrom, startsToCatch, scanAnime } from '../src/planner/revise.js';
 const ctx = { today: new Date('2026-12-14T00:00:00Z'), iataOf: (s) => ({ london: 'LON', lon: 'LON', istanbul: 'IST' })[String(s).toLowerCase()] || null };
 // the reported case: "I prefer Feb 5 departure from london" at the flight step
 let r = readRevision({ origin_city: 'London', origin_iata: 'LON', earliest_start: '2027-02-05', latest_start: '2027-02-05', min_days: null }, ctx);
@@ -82,6 +82,18 @@ let x5 = readRevision({ answer: 'بله، فارسی بلدم. چه سفری م�
 // when the model returns nothing usable, titles are still found by name
 const titles = ['Demon Slayer', 'Jujutsu Kaisen', 'Love Live! Sunshine!!', 'One Piece'];
 assert.deepEqual(scanAnime(M1, titles), ['Jujutsu Kaisen', 'Love Live! Sunshine!!']); assert.deepEqual(scanAnime('hi there', titles), []); assert.deepEqual(scanAnime('I love jujutsi Kaisen and Love live sunshine', titles), ['Jujutsu Kaisen', 'Love Live! Sunshine!!']);
+// ---- flight times: the typed sentence from the screenshot fills arrival; the confirmed four values drive the plan
+let ft = readFlightTimes({ arrival_date: '2027-02-09', arrival_time: '18:10', departure_date: null, departure_time: null, evidence: { arrival: 'land in japan on 18:10 same day', departure: null } }, { ...ctx, text: 'no it is just first leg. i departure at 6:20 9 feb and will land in japan on 18:10 same day' });
+assert.deepEqual(ft.arrival, { date: '2027-02-09', time: '18:10' }); assert.deepEqual(ft.departure, { date: null, time: null });
+ft = readFlightTimes({ arrival_date: '2027-02-09', arrival_time: '18:10', departure_date: '2027-02-23', departure_time: '9:05', evidence: { arrival: 'something else entirely', departure: 'leave 23 Feb 9:05' } }, { ...ctx, text: 'arrive 9 Feb 18:10, leave 23 Feb 9:05' });
+assert.equal(ft.arrival.date, null, 'a quote that is not in the text drops that side'); assert.equal(ft.departure.time, '09:05');
+ft = readFlightTimes({ arrival_date: '2026-01-01', arrival_time: '25:99' }, { ...ctx }); assert.deepEqual(ft.arrival, { date: null, time: null });
+ft = readFlightTimes({ answer: 'I understood arrival 9 Feb 18:10; departure is still missing.' }, { ...ctx, text: 'did you understand?' }); assert.match(ft.answer, /still missing/);
+let ck = checkFlightTimes({ arrDate: '2027-02-09', arrTime: '18:10', depDate: '2027-02-23', depTime: '09:05' }); assert.ok(ck.ok); assert.equal(ck.days, 14); assert.equal(ck.arrH, 18 + 10 / 60);
+assert.ok(!checkFlightTimes({ arrDate: '2027-02-09', arrTime: '', depDate: '2027-02-23', depTime: '09:05' }).ok); assert.ok(!checkFlightTimes({ arrDate: '2027-02-09', arrTime: '10:00', depDate: '2027-02-10', depTime: '09:05' }).ok);
+// event ranges that cross a new year show the years
+const f1 = (d) => d.toISOString().slice(5, 10), f2 = (d) => d.toISOString().slice(0, 10);
+assert.equal(fmtEventRange(new Date('2026-10-17T00:00:00Z'), new Date('2027-02-14T00:00:00Z'), f1, f2), '2026-10-17 to 2027-02-14'); assert.equal(fmtEventRange(new Date('2027-03-20T00:00:00Z'), new Date('2027-03-22T00:00:00Z'), f1, f2), '03-20 to 03-22');
 // local fallback without the model
 const lc = { ...ctx, parseDates: () => ({ from: new Date('2027-02-05T00:00:00Z'), to: new Date('2027-02-05T00:00:00Z') }) };
 r = readLocal('I prefer Feb 5 departure from london', lc); assert.equal(r.changes.origin, 'london'); assert.ok(r.changes.dates.from);
