@@ -1,6 +1,6 @@
 // HotelManga planner (test version). The chat flow, rules and texts are Samin's mock-up (part-4-mockup/planner-mockup.html),
 // running on the real data bank (data/index.json). Live data comes from the /api/* connectors and fails softly.
-import { flexMonths, readRevision, readLocal, whatNext, normalizeTime, maskTime, genderGroup, genderOk, GENDER_WHY, readFlightTimes, checkFlightTimes, fmtEventRange, scanAnime, moneyFrom, toUsd, money, USD_PER, startsToCatch as startsToCatchEv } from './revise.js';
+import { flexMonths, FLEX_MIN, FLEX_LENS, flexLenFrom, readRevision, readLocal, whatNext, normalizeTime, maskTime, genderGroup, genderOk, GENDER_WHY, readFlightTimes, checkFlightTimes, fmtEventRange, scanAnime, moneyFrom, toUsd, money, USD_PER, startsToCatch as startsToCatchEv } from './revise.js';
 import { buildRequest as buildItinReq, validate as validateItin } from './itinerary.js';
 export function buildDB(index) {
   const short = (t) => t.replace(/\s*\(.*?\)/, '').split(':')[0].trim();
@@ -136,6 +136,8 @@ async function datesFromText(v){const w=bot('Reading your dates…');let N=null;
  if(!N||(!N.from&&!N.min)){const L=parseDates(v);if(L.from||L.min)N=L}
  if(N&&/\bnext\s+(?:\d+|a|an|one|two|three|four|five|six)?\s*(?:m[a-z]*ths?|weeks?)\b/i.test(v)){const L=parseDates(v);if(L.from&&L.to){N.from=L.from;N.to=L.to}}
  w.remove();if(!N||(!N.from&&!N.min))return false;
+ const flexish=!N.from||(N.to&&N.to>N.from)||(N.max&&N.max>N.min);
+ if(N.min&&N.min<FLEX_MIN&&flexish){bot(`The minimum trip length is 1 week (7 days), so ${N.min} day${N.min>1?'s':''} is too short.`);N.min=N.max=null}
  const ask=(q,list,tag,fn)=>{ONTEXT=null;PEND=null;clearChips();askText(q,list,tag,fn)};
  const fin=()=>{if(N.to&&N.to>addD(N.from,125))N.to=addD(N.from,125);if(!N.to||N.to<N.from)N.to=N.from;
   takePre();S.start=N.from;S.days=N.min;S.winW=dayDiff(N.to,N.from);S.daysMax=Math.max(N.max||N.min,N.min);S.flex=S.winW>0||S.daysMax>S.days;S.evNo=[];ONTEXT=null;PEND=null;setSend();clearChips();
@@ -179,7 +181,13 @@ function qDates(){step(2);if(S.txt&&S.txt.dates&&S.start&&S.days){delete S.txt.d
 function qFlex(){bot('Which month would you like to travel in?','Engine: with a flexible choice the flight search checks many more departure days of that month. The first month starts about 10 days from today (real date), the rest follow.');
  const FM=flexMonths(new Date());
  chips(FM.map(x=>x.label),{next:m=>{const f=FM.find(x=>x.label===m[0])||FM[0];bot('And for how many days?');
-  chips(['5 days','7 days','10 days','12 days','14 days'],{next:d=>{S.start=UTC(f.start.getUTCFullYear(),f.start.getUTCMonth()+1,f.start.getUTCDate());S.days=parseInt(d[0]);S.flex=true;S.winW=0;evCheck()}});ONTEXT=datesFromText}});ONTEXT=datesFromText}
+  flexDays(n=>{S.start=UTC(f.start.getUTCFullYear(),f.start.getUTCMonth()+1,f.start.getUTCDate());S.days=n;S.flex=true;S.winW=0;evCheck()})}});ONTEXT=datesFromText}
+// flexible trips are at least 1 week; the length is always asked, never assumed
+function flexDays(fn){askText('How long do you want to stay? A trip is at least 1 week.',FLEX_LENS,'Engine: with a flexible choice the length is asked explicitly; the minimum is 7 days, a shorter typed number is explained and asked again (Samin, 2026-12-14).',async x=>{
+  const n=await readFlexDays(x);if(n==null){bot('Please give a number of days or weeks, at least 7, for example "10 days" or "2 weeks".');return flexDays(fn)}
+  if(n<FLEX_MIN){bot(`The minimum trip length is 1 week (7 days), so ${n} day${n>1?'s':''} is too short. How many days would you like, 7 or more?`);return flexDays(fn)}
+  fn(n)})}
+async function readFlexDays(x){const m=flexLenFrom(x);if(m!=null)return m;const q=await readDays(x);return q?q[0]:null}
 // ---- flights: up to 5 best combinations from start-2..start+2 outbound and length-2..length+2 return
 async function flights(){step(3);S.txt={};S.cabinShown=null;
  if((S.cabin||[]).length===1&&S.cabin[0]==='Business / First'){S.cabinShown=['Economy','Premium economy'];bot('I found no <b>Business / First</b> fares for these dates, so I am showing <b>Economy and Premium economy</b> instead.','Mock-up simulation of the rule: when nothing is found in a chosen class, say so and show the other classes. The real planner does this from the live flight search result.')}

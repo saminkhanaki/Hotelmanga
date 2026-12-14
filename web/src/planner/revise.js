@@ -199,3 +199,14 @@ export function flexMonths(today, count = 4, leadDays = 10) {
   }
   return out;
 }
+
+export const FLEX_MIN = 7;
+export const FLEX_LENS = ['1 week (7 days)', '10 days', '2 weeks (14 days)', '3 weeks (21 days)'];
+/** Trip length from a chip or short typed text ("10 days", "2 weeks", "1 week (7 days)"); null when it is not clear. */
+export function flexLenFrom(x) {
+  const t = String(x || '').toLowerCase().trim();
+  let m = t.match(/\((\d+)\s*days?\)/) || t.match(/^(\d{1,2})\s*(?:days?|nights?)?$/); if (m) return +m[1];
+  m = t.match(/^(\d{1,2}|a|one|two|three|four)\s*weeks?$/);
+  if (m) { const n = { a: 1, one: 1, two: 2, three: 3, four: 4 }[m[1]] || +m[1]; return n * 7; }
+  return null;
+}
