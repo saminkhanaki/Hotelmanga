@@ -1,7 +1,7 @@
 // HotelManga planner (test version). The chat flow, rules and texts are Samin's mock-up (part-4-mockup/planner-mockup.html),
 // running on the real data bank (data/index.json). Live data comes from the /api/* connectors and fails softly.
 import { flexMonths, FLEX_MIN, FLEX_LENS, flexLenFrom, readRevision, readLocal, whatNext, normalizeTime, maskTime, genderGroup, genderOk, GENDER_WHY, readFlightTimes, checkFlightTimes, fmtEventRange, scanAnime, moneyFrom, toUsd, money, USD_PER, startsToCatch as startsToCatchEv } from './revise.js';
-import { buildRequest as buildItinReq, validate as validateItin, validatePlans as validatePlansAI } from './itinerary.js';
+import { trimToTotal, buildRequest as buildItinReq, validate as validateItin, validatePlans as validatePlansAI } from './itinerary.js';
 export function buildDB(index) {
   const short = (t) => t.replace(/\s*\(.*?\)/, '').split(':')[0].trim();
   const A = index.anime.map((a) => [a.id, short(a.title_en), a.location_ids.length]).sort((a, b) => b[2] - a[2]);
@@ -478,6 +478,7 @@ function build(k,F){ // F: plan structure proposed by the AI planner ({regions:[
     if(h>XFER_MAX){plan.left.push(...bases[i].units.flatMap(u=>u.hit));plan.warn.push('Dropped '+bases[i].units[0].city.split(' / ')[0]+': more than 5 h of travel from the previous stay');bases.splice(i,1)}else i++}
   bases.forEach((b,i)=>{if(i>0){const h=rail(km(cen(bases[i-1]).la,cen(bases[i-1]).lo,cen(b).la,cen(b).lo));b.days=packDays(b.units,{start:[Math.min(17,Math.round((10+h)*2)/2),9.5],limit,base:b});fillShort(b,limit)}});
   const tot=()=>bases.reduce((s,p)=>s+p.days.length,0);
+  if(F){const lens=trimToTotal(bases.map(b=>b.days.length),NN);bases.forEach((b,i)=>{b.days.slice(lens[i]).forEach(d=>plan.left.push(...d.items.filter(x=>x.hit).map(x=>x.n)));b.days.length=lens[i]});bases=bases.filter(b=>b.days.length)} // the plan never has more days than the trip
   const SHARE={'Anime only':0,'Mostly anime + some traditional':0.25,'Equal mix':0.5}[S.mix]||0; // share of NON-anime days the user asked for
   const animeSlots=(FULLMODE||F)?99:NN-Math.round(NN*SHARE);
   while(tot()>animeSlots&&bases.length){const p=bases.slice().sort((a,b)=>a.score/a.days.length-b.score/b.days.length)[0];
@@ -604,7 +605,7 @@ let AIR=null;
  if(good.length<3)bot(good.length?`I could not build more than <b>${good.length} plan${good.length>1?'s':''}</b> for you with these anime.`:`I could not build a plan for you with these anime.`,'Engine: a plan is shown only if most of the days have real activities; duplicates are hidden. The 60% rule works silently and is not announced (Samin, 2026-12-05).');
  const gridEl=el('','cards');
  good.forEach((k,gi)=>{const p=getPlan(k);const LET='ABC'[gi]+' · ';const route=p.regions.map(r=>r.city+' '+r.nights).join(' → ');
-  const c=gc(gridEl,`<h4>${LET+info[k][0]}</h4><p><b>${route}</b></p><p>${info[k][1]}</p><p>${p.count} places · about ${p.hours} h of visits · ${p.full} full days${p.nonAnime?', <span style="color:var(--cy)">'+p.nonAnime+' non-anime day'+(p.nonAnime>1?'s':'')+'</span>':''}${p.freeN?', <span style="color:var(--cy)">'+p.freeN+' light day'+(p.freeN>1?'s':'')+' ('+({start:'at the start',end:'at the end',spread:'spread out'}[p.spareMode])+')</span>':''}${p.half?', <span style="color:#ffb86b">'+p.half+' half days</span>':''}${p.added.length?' · added: '+p.added.join(', '):''}${p.left.length?' · <span style="color:#ffb86b">left out: '+[...new Set(p.left)].slice(0,4).join(', ')+(p.left.length>4?'…':'')+'</span>':''}</p><button class="go" style="margin-top:8px">Pick this</button>`,'card');
+  const c=gc(gridEl,`<h4>${LET+info[k][0]}</h4><p><b>${route}</b></p><p>${info[k][1]}${(p.ai&&p.ai.regions.some(f=>p.regions.filter(x=>x.pf===f.pf).reduce((a,x)=>a+x.nights,0)<f.nights))?' <i>Adjusted to fit your flight times.</i>':''}</p><p>${p.count} places to visit</p><button class="go" style="margin-top:8px">Pick this</button>`,'card');
   c.querySelector('button').onclick=()=>{[...log.querySelectorAll('.card')].forEach(x=>x.style.display='none');user(LET+info[k][0]);S.sk=k;edit(k)}});
  if(good.length<3){bot('Want to add another anime? I will then build the plan'+(good.length===2?'':'s')+' I could not make.');
   chips(['Add another anime','No, I will pick from these'],{next:x=>{if(x[0]!=='Add another anime')return;[...log.querySelectorAll('.card')].forEach(y=>y.style.display='none');

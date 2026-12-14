@@ -56,3 +56,11 @@ console.log('itinerary: all checks passed');
   assert.equal(v.plans.length, 1); assert.equal(v.rejected[0].reason, 'more nights than the area has places for');
   console.log('max_nights ok');
 }
+{
+  const { trimToTotal } = await import('../src/planner/itinerary.js');
+  assert.deepEqual(trimToTotal([6, 2, 4, 1], 11), [4, 2, 4, 1]); // 13 -> 11, longest first
+  assert.deepEqual(trimToTotal([2, 2, 2], 4), [2, 2, 0]);
+  assert.deepEqual(trimToTotal([5, 3], 20), [5, 3]);
+  for (const [l, n] of [[[9, 9, 9], 11], [[3, 2, 2, 2], 5], [[1], 0]]) { const r = trimToTotal(l, n); assert.ok(r.reduce((a, b) => a + b, 0) <= n && r.every((x) => x >= 0)); }
+  console.log('trimToTotal ok');
+}
