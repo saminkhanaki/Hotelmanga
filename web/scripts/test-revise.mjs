@@ -121,3 +121,9 @@ console.log('revise: all checks passed');
   f = flexMonths(new Date(Date.UTC(2026, 10, 25)), 4); assert.deepEqual(f.map((x) => x.label), ['December 2026', 'January 2027', 'February 2027', 'March 2027']);
   console.log('flexMonths ok');
 }
+{
+  const { flexLenFrom, FLEX_MIN, FLEX_LENS } = await import('../src/planner/revise.js');
+  assert.equal(FLEX_MIN, 7); assert.deepEqual(FLEX_LENS.map(flexLenFrom), [7, 10, 14, 21]);
+  assert.equal(flexLenFrom('2 weeks'), 14); assert.equal(flexLenFrom('3 days'), 3); assert.equal(flexLenFrom('a week'), 7); assert.equal(flexLenFrom('about ten'), null);
+  console.log('flexLen ok');
+}
