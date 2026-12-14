@@ -19,7 +19,7 @@ function turnstileToken() {
 const post = async (route, body) => {
   let led = null;
   if (route === 'chat') {
-    try { led = charge(ledgerNow(), 'chat_turn', 1, new Date().toISOString()); } catch (e) { if (e instanceof InsufficientCredits) return { error: 'no_credit' }; }
+    try { led = charge(ledgerNow(), body && body.step === 'itinerary' ? 'itinerary_overhead' : 'chat_turn', 1, new Date().toISOString()); } catch (e) { if (e instanceof InsufficientCredits) return { error: 'no_credit' }; }
     if (cfg.turnstile_required || cfg.turnstile_site_key) body = { ...body, turnstile: await turnstileToken() };
   }
   try { const r = await fetch('/api/' + route, { method: 'POST', headers: { 'content-type': 'application/json' }, body: JSON.stringify(body) }); if (led && r.ok) saveLedger(led); const j = await r.json().catch(() => ({})); return r.ok ? j : { error: j.error || 'error', message: j.message || null }; } catch { return { error: 'network' }; }

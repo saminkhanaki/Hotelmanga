@@ -1,6 +1,7 @@
 // HotelManga planner (test version). The chat flow, rules and texts are Samin's mock-up (part-4-mockup/planner-mockup.html),
 // running on the real data bank (data/index.json). Live data comes from the /api/* connectors and fails softly.
 import { readRevision, readLocal, whatNext, normalizeTime, maskTime, genderGroup, genderOk, GENDER_WHY, readFlightTimes, checkFlightTimes, fmtEventRange, scanAnime, moneyFrom, toUsd, money, USD_PER, startsToCatch as startsToCatchEv } from './revise.js';
+import { buildRequest as buildItinReq, validate as validateItin } from './itinerary.js';
 export function buildDB(index) {
   const short = (t) => t.replace(/\s*\(.*?\)/, '').split(':')[0].trim();
   const A = index.anime.map((a) => [a.id, short(a.title_en), a.location_ids.length]).sort((a, b) => b[2] - a[2]);
@@ -541,21 +542,57 @@ function sketches(){step(7);for(const k in plansCache)delete plansCache[k];
  const skip=[...new Set(PLALL.filter(p=>p.cid&&DB.C[p.cid]&&!DB.C[p.cid].h.length&&p.a.some(a=>ids.includes(a))).map(p=>DB.C[p.cid].n.split(' / ').pop()))].filter(n=>!have.has(n));
  if(skip.length)bot('Not offered yet: <b>'+skip.join(', ')+'</b>. We have no stay data there yet, so I left those areas out instead of sending you somewhere you cannot book.','Engine: a cluster with no verified hotel is dropped from planning (Samin, 2026-12-05).');
  bot('Here are three ways to do it, built around <b>'+(names.length?names.join(', '):'your stay style')+'</b>.'+(names.length?'':' You picked no anime, so I start from your stay style and general highlights.'),'Engine: scored every area (cluster) against YOUR anime, packed ALL their places into full days (09:30 to about 18:00), counted the days, and added more cities when the anime places did not fill your nights. Haiku only wrote the 1-line blurbs.');
- const info=[['A · Most anime',(S.mix||'')==='Anime only'?'Every place of your anime, then more anime areas nearby if nights remain':'Every place of your anime, then culture days (temples, food, onsen) to fill the nights'],['B · Balanced',(S.mix||'')==='Anime only'?'Anime days first, then more anime areas in another city':'Anime days first, then a traditional stay (temples, gardens, onsen) in another city'],['C · Easy','One hotel, relaxed days (until about 17:00), day trips to nearby areas']];
+ const info=[['Most anime',(S.mix||'')==='Anime only'?'Every place of your anime, then more anime areas nearby if nights remain':'Every place of your anime, then culture days (temples, food, onsen) to fill the nights'],['Balanced',(S.mix||'')==='Anime only'?'Anime days first, then more anime areas in another city':'Anime days first, then a traditional stay (temples, gardens, onsen) in another city'],['Easy','One hotel, relaxed days (until about 17:00), day trips to nearby areas']];
  const MINA=Math.ceil(total()*0.6);const seen=new Set();const good=[];
  [0,1,2].forEach(k=>{const p=getPlan(k);const key=p.regions.map(r=>r.city+r.nights).join('>');if(p.active>=MINA&&!seen.has(key)){seen.add(key);good.push(k)}});
  if(good.length<3)bot(good.length?`I could not build more than <b>${good.length} plan${good.length>1?'s':''}</b> for you with these anime.`:`I could not build a plan for you with these anime.`,'Engine: a plan is shown only if most of the days have real activities; duplicates are hidden. The 60% rule works silently and is not announced (Samin, 2026-12-05).');
  const gridEl=el('','cards');
- good.forEach(k=>{const p=getPlan(k);const route=p.regions.map(r=>r.city+' '+r.nights).join(' → ');
-  const c=gc(gridEl,`<h4>${info[k][0]}</h4><p><b>${route}</b></p><p>${info[k][1]}</p><p>${p.count} places · about ${p.hours} h of visits · ${p.full} full days${p.nonAnime?', <span style="color:var(--cy)">'+p.nonAnime+' non-anime day'+(p.nonAnime>1?'s':'')+'</span>':''}${p.freeN?', <span style="color:var(--cy)">'+p.freeN+' light day'+(p.freeN>1?'s':'')+' ('+({start:'at the start',end:'at the end',spread:'spread out'}[p.spareMode])+')</span>':''}${p.half?', <span style="color:#ffb86b">'+p.half+' half days</span>':''}${p.added.length?' · added: '+p.added.join(', '):''}${p.left.length?' · <span style="color:#ffb86b">left out: '+[...new Set(p.left)].slice(0,4).join(', ')+(p.left.length>4?'…':'')+'</span>':''}</p><button class="go" style="margin-top:8px">Pick this</button>`,'card');
-  c.querySelector('button').onclick=()=>{[...log.querySelectorAll('.card')].forEach(x=>x.style.display='none');user(info[k][0]);S.sk=k;edit(k)}});
+ good.forEach((k,gi)=>{const p=getPlan(k);const LET='ABC'[gi]+' · ';const route=p.regions.map(r=>r.city+' '+r.nights).join(' → ');
+  const c=gc(gridEl,`<h4>${LET+info[k][0]}</h4><p><b>${route}</b></p><p>${info[k][1]}</p><p>${p.count} places · about ${p.hours} h of visits · ${p.full} full days${p.nonAnime?', <span style="color:var(--cy)">'+p.nonAnime+' non-anime day'+(p.nonAnime>1?'s':'')+'</span>':''}${p.freeN?', <span style="color:var(--cy)">'+p.freeN+' light day'+(p.freeN>1?'s':'')+' ('+({start:'at the start',end:'at the end',spread:'spread out'}[p.spareMode])+')</span>':''}${p.half?', <span style="color:#ffb86b">'+p.half+' half days</span>':''}${p.added.length?' · added: '+p.added.join(', '):''}${p.left.length?' · <span style="color:#ffb86b">left out: '+[...new Set(p.left)].slice(0,4).join(', ')+(p.left.length>4?'…':'')+'</span>':''}</p><button class="go" style="margin-top:8px">Pick this</button>`,'card');
+  c.querySelector('button').onclick=()=>{[...log.querySelectorAll('.card')].forEach(x=>x.style.display='none');user(LET+info[k][0]);S.sk=k;edit(k)}});
  if(good.length<3){bot('Want to add another anime? I will then build the plan'+(good.length===2?'':'s')+' I could not make.');
   chips(['Add another anime','No, I will pick from these'],{next:x=>{if(x[0]!=='Add another anime')return;[...log.querySelectorAll('.card')].forEach(y=>y.style.display='none');
    bot('Which one? Pick from these, or type a name below.','Engine: adds titles to the brief and re-runs the whole plan.');
    const rest=DB.A.map(a=>a[1]).filter(a=>!(S.anime||[]).includes(a)).slice(0,6);
    chips(rest,{viaSend:true,anime:true,next:y=>{S.anime=[...(S.anime||[]).filter(a=>a!=='Not sure / none'),...y];spareStep()}})}})}
  else el('<button class="go ghost">Show me others</button>').onclick=()=>bot('Other route sets are not available in this test version yet. You can change your answers by typing below.')}
-function edit(i){bot('Great choice. Next, your stays. If you want anything changed in the plan, just type it below at any time.','Engine: no edit buttons; a typed change goes to Haiku, which updates the brief, and the engine re-runs (Samin, 2026-12-06).');hotels()}
+async function edit(i){bot('Great choice. Next, your stays. If you want anything changed in the plan, just type it below at any time.','Engine: no edit buttons; a typed change goes to Haiku, which updates the brief, and the engine re-runs (Samin, 2026-12-06).');await refine(getPlan(i));hotels()}
+
+// ---- Haiku lays out the days of each stay (module itinerary.js validates everything it returns)
+async function refine(p){
+ if(!api.has('llm_chat')||p.refined)return;p.refined=1;
+ const ok=day=>!day.free&&!day.live&&!day.first&&!day.xfer&&day.n>1&&day.d.items.some(x=>!x.meal);
+ const taken=new Set(p.days.flatMap(x=>x.d.items.map(i=>i.id)));
+ const byId=new Map(PLALL.map(q=>[q.id,q]));
+ let did=0,fail=0,noCredit=false;const jobs=[];
+ p.regions.forEach((r,ri)=>{const days=p.days.filter(x=>x.regionIdx===ri&&ok(x));if(!days.length)return;
+  const base=days[0].base;if(!base)return;
+  const unit=cid=>({cid,u:DB.C[cid].u,city:DB.C[cid].n});
+  const own=days.flatMap(x=>x.d.items.filter(i=>!i.meal&&i.id));
+  const ownIds=new Set(own.map(i=>i.id));
+  const near=PL.filter(q=>q.pf===r.pf&&q.cid&&q.t!=='station'&&q.m>=20&&!taken.has(q.id)&&!ownIds.has(q.id)&&toArea(base,q.cid,DB.C[q.cid].u)*2<=DAY_MIN).sort((a,b)=>toArea(base,a.cid,DB.C[a.cid].u)-toArea(base,b.cid,DB.C[b.cid].u)).slice(0,18);
+  const pool=[...own.map(i=>{const q=byId.get(i.id)||{};const cid=q.cid||(i.u&&i.u.cid);return {id:i.id,n:i.n,m:i.m,la:i.la,lo:i.lo,cid,hit:!!i.hit,u:unit(cid)}}),...near.map(q=>({id:q.id,n:q.n,m:q.m,la:q.la,lo:q.lo,cid:q.cid,hit:false,u:unit(q.cid)}))].filter(q=>q.cid);
+  const reg={city:r.city,days:days.map(x=>({n:x.n,start:Math.min(...x.d.items.filter(i=>!i.meal).map(i=>i.t)),items:x.d.items.filter(i=>!i.meal||true).map(i=>i.meal?i:{...i,id:i.id})})).map(x=>({...x,items:x.items.filter(i=>!i.meal)})),pool,
+   ridesOf:cids=>dayRides(base,cids.map(unit)),maxRides:DAY_RIDES,maxMin:DAY_MIN};
+  jobs.push({r,days,reg})});
+ if(!jobs.length)return;
+ el('<div class="note">Haiku is arranging your days from the places in our data bank…</div>');
+ for(const j of jobs){
+  const r=await llmStep('itinerary','',{payload:buildItinReq(j.reg)});
+  if(!r){if(LLMLAST==='no_credit')noCredit=true;fail++;continue}
+  const v=validateItin(r,j.reg);
+  console.log('[planner] itinerary',j.reg.city,'accepted',v.days.length,'rejected',JSON.stringify(v.rejected));
+  v.days.forEach(a=>{const day=j.days.find(x=>x.n===a.n);const old=day.d;
+   day.d={...old,items:a.items,rides:a.rides,end:a.end,areas:a.areas.map(x=>unit2(x.cid)),cities:[...new Set(a.items.filter(x=>x.u).map(x=>x.u.city))],u:(a.items.find(x=>x.u)||{u:old.u}).u||old.u};
+   day.why=a.why;did++});
+  fail+=v.rejected.length}
+ const rl=d=>d.d.items.filter(i=>!i.meal);
+ p.count=p.days.reduce((s,d)=>s+rl(d).length,0);p.hours=Math.round(p.days.reduce((s,d)=>s+rl(d).reduce((a,i)=>a+i.m,0),0)/60);
+ p.maxRides=Math.max(0,...p.days.map(d=>d.d.rides.n));p.maxMin=Math.max(0,...p.days.map(d=>d.d.rides.min));
+ if(noCredit)bot('Not enough free credit left to let Haiku arrange the days, so I kept the standard layout.');
+ else if(did)bot(`Haiku arranged ${did} day${did>1?'s':''}, checked against our data bank, travel limits and your anime places${fail?`; ${fail} proposal${fail>1?'s were':' was'} rejected and the standard layout stays for ${fail>1?'those days':'that day'}`:''}.`);
+ else bot('Haiku could not improve the layout, so the standard one stays.')}
+const unit2=cid=>({cid,u:DB.C[cid].u,city:DB.C[cid].n});
 function bookPanel(h){const rec=h[5]?H.get(h[5]):null;const links=rec?partnerLinks(rec):[];
  if(!links.length)return '<p class="fine">No partner link for this stay yet. Please book on your usual site.</p>';
  return `<details class="book"><summary>Book this stay</summary><div><p class="fine"><b>Choose where to book</b></p>${links.map(([n,u])=>`<a class="opt" href="${u}" target="_blank" rel="sponsored noopener">${n} <span data-price="${n==='Agoda'?h[5]:''}">Check price</span></a>`).join('')}
@@ -667,7 +704,7 @@ function plan(){step(9);const p=getPlan(S.sk||0);const month=(S.m&&S.m!=='Not su
   if(!arr)rows.push(food.length?`<b>Lunch nearby</b>: ${food.map(q=>`<a href="${gm(q)}" target="_blank" style="color:var(--cy)">${q.n}</a>`).join(' · ')}`:`<b>Lunch nearby</b>: 3 restaurants within a short walk (verified list, shown here once the restaurant data is added) · <a href="${near('restaurants')}" target="_blank" style="color:var(--cy)">see restaurants around here in Google Maps</a>`);
   if(!arr)rows.push(`<b>Evening</b>: nightlife ideas around here (izakaya, bars, night views) · <a href="${near('izakaya')}" target="_blank" style="color:var(--cy)">see what is open in Google Maps</a>. You decide on the spot.`);
   if(!u.u)rows.push('<a href="#" style="color:var(--cy)">Book a car (DiscoverCars) / private taxi tour (Viator)</a>');
-  html+=`<div class="day"><h4>Day ${day.n} · ${dt(day.n)} · ${title}</h4><div class="it stay">${stay(day,r)}</div><div class="it">${day.trip?'':''}${badge}</div>${rows.map(x=>`<div class="it">${x}</div>`).join('')}</div>`});
+  html+=`<div class="day"><h4>Day ${day.n} · ${dt(day.n)} · ${title}</h4><div class="it stay">${stay(day,r)}</div><div class="it">${day.trip?'':''}${badge}</div>${day.why?`<div class="it"><span class="badge">layout</span> ${day.why.replace(/</g,'&lt;')}</div>`:''}${rows.map(x=>`<div class="it">${x}</div>`).join('')}</div>`});
  const D=S.depH!=null?S.depH:12,leave=Math.max(5,D-4.5),late=leave>=13;
  html+=`<div class="day"><h4>Day ${p.days.length+1} · ${dt(p.days.length+1)} · Departure</h4><div class="it stay">${stayEnd()}</div><div class="it"><b>Flight</b>: ${S.gout?'home from '+GATE[S.gout].n+' ('+GATE[S.gout].c+')':'back to your airport'}, around ${hh(D)}${S.depH==null?' (assumed: your flight time is not known yet)':''}. Be at the airport 3 h before (check-in and bag drop for an international flight) and allow about 1 to 1.5 h from the city. So <b>leave the hotel around ${hh(leave)}</b>.</div><div class="it">${late?`<b>Morning</b>: a free, light morning near the hotel for last souvenirs (Don Quijote, Pokémon Center, a convenience-store snack run) and one last favourite meal. Pack, and check out by 11:00.`:'<b>Today</b>: no sightseeing, the flight comes first. Check out and go straight to the airport; buy last snacks at the airport.'} Flights link: Aviasales.</div></div>`;
  const nm=i=>i.n,sumRows=p.regions.map((r,i)=>{const ds=p.days.filter(d=>d.regionIdx===i);if(!ds.length)return '';const a=ds[0].n,z=ds[ds.length-1].n;const ev=ds.find(d=>d.evd);const foc=ev?[ev.evd.e[1]]:[...new Set(ds.flatMap(d=>(d.d.items||[]).filter(x=>!x.meal&&x.hit).map(nm)))].slice(0,3);
