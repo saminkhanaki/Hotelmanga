@@ -1,6 +1,6 @@
 // HotelManga planner (test version). The chat flow, rules and texts are Samin's mock-up (part-4-mockup/planner-mockup.html),
 // running on the real data bank (data/index.json). Live data comes from the /api/* connectors and fails softly.
-import { readRevision, readLocal, whatNext } from './revise.js';
+import { readRevision, readLocal, whatNext, moneyFrom, toUsd, money, USD_PER, startsToCatch as startsToCatchEv } from './revise.js';
 export function buildDB(index) {
   const short = (t) => t.replace(/\s*\(.*?\)/, '').split(':')[0].trim();
   const A = index.anime.map((a) => [a.id, short(a.title_en), a.location_ids.length]).sort((a, b) => b[2] - a[2]);
@@ -147,10 +147,11 @@ function takePre(){const r=PRE;PRE=null;S.pre={};if(!r)return;
  if(r.culture_mix&&LAB.mix[r.culture_mix])S.pre.mix=LAB.mix[r.culture_mix];
  const st=Array.isArray(r.stay_styles)?r.stay_styles.map(x=>LAB.cat[x]).filter(Boolean):[];if(st.length)S.pre.stay=st;
  const cap={budget:70,mid:130,premium:250,luxury:null};
- if(r.max_price_per_night>0)S.pre.price={n:r.max_price_per_night};
+ if(r.max_price_per_night>0&&USD_PER[String(r.price_currency||'').toUpperCase()]){const cu=r.price_currency.toUpperCase();S.pre.price={n:toUsd(r.max_price_per_night,cu),orig:cu==='USD'?null:{n:r.max_price_per_night,cur:cu}}}
  else if(r.hotel_tier&&r.hotel_tier in cap)S.pre.price={n:cap[r.hotel_tier],tier:r.hotel_tier};
  S.cheapest=!!r.cheapest}
-function setPrice(n,tier){S.maxNight=n;S.b=tier?[({budget:'Budget',mid:'Mid',premium:'Premium',luxury:'Luxury'})[tier]]:(n?['Budget','Mid','Premium','Luxury'].slice(0,n<=70?1:n<=130?2:n<=250?3:4):['Mixed'])}
+function priceTxt(p){return p.orig?`${money(p.orig.n,p.orig.cur)} (about $${p.n})`:'$'+p.n}
+function setPrice(n,tier,orig){S.maxNight=n;S.maxOrig=orig||null;S.b=tier?[({budget:'Budget',mid:'Mid',premium:'Premium',luxury:'Luxury'})[tier]]:(n?['Budget','Mid','Premium','Luxury'].slice(0,n<=70?1:n<=130?2:n<=250?3:4):['Mixed'])}
 async function readDays(x){const r=await llmStep('dates',x+' (trip length only)');if(r&&intP(r.min_days,2,30))return [r.min_days,intP(r.max_days,2,30)||r.min_days];const L=parseDates(x);if(L.min)return [L.min,L.max];const n=parseInt(x);return n>=2&&n<=30?[n,n]:null}
 async function readStart(x){const r=await llmStep('dates',x+' (start date only)');const f=isoP(r&&r.earliest_start);if(f&&f>=todayU())return {from:f,to:isoP(r.latest_start)||f};const L=parseDates(x);return L.from?{from:L.from,to:L.to||L.from}:null}
 function clearChips(){if(PEND&&PEND.w)PEND.w.remove();document.querySelectorAll('#log .chips').forEach(c=>c.remove());PEND=null;setSend()}
@@ -281,14 +282,20 @@ const o=[];const base=S.start,L=S.days;const span=S.flex?14:2;const WIN=S.winW>0
  }
 }
 // ---- events: anime events from the data bank within 15 days of the trip
-function eventsNear(IN){const ids=chosenIds();if(!ids.length)return [];const s0=S.start,e0=addD(S.start,S.days);const out=[];
+function eventsNear(IN){const ids=chosenIds();if(!ids.length)return [];const s0=S.start,W=(!IN&&S.winW>0)?S.winW:0,e0=addD(S.start,S.days+W);const out=[];
  EVENTS.filter(e=>e[2].some(a=>ids.includes(a))).forEach(e=>{const y0=+e[4].slice(0,4);let best=null;
   (e[3]==='annual'?[-1,0,1,2]:[0]).forEach(dy=>{const st=UTC(y0+dy+(e[3]==='annual'?(s0.getUTCFullYear()-y0-0):0)-(e[3]==='annual'?dy:0)+(e[3]==='annual'?dy:0),+e[4].slice(5,7),+e[4].slice(8,10));
    let en=UTC(+e[5].slice(0,4)+(st.getUTCFullYear()-y0),+e[5].slice(5,7),+e[5].slice(8,10));if(en<st)en=UTC(en.getUTCFullYear()+1,en.getUTCMonth()+1,en.getUTCDate());
-   const mid0=addD(st,Math.floor(dayDiff(en,st)/2));const inside=dayDiff(en,s0)>=0&&dayDiff(e0,st)>=0;const lo=dayDiff(st,s0)>0?st:s0,hi=dayDiff(en,e0)<0?en:e0;const mid=inside?(dayDiff(mid0,lo)<0?lo:dayDiff(hi,mid0)<0?hi:mid0):mid0;const dist=inside?0:Math.min(Math.abs(dayDiff(mid0,s0)),Math.abs(dayDiff(mid0,e0)));if(!best||dist<best.dist)best={st,en,dist,mid,lo,hi}});
-  if(best&&(IN?best.dist===0&&!(S.evJoinNo||[]).includes(e[0]):best.dist>0&&best.dist<=15&&!(S.evNo||[]).includes(e[0])))out.push({e,...best})});
+   const mid0=addD(st,Math.floor(dayDiff(en,st)/2));const inside=dayDiff(en,s0)>=0&&dayDiff(e0,st)>=0;const lo=dayDiff(st,s0)>0?st:s0,hi=dayDiff(en,e0)<0?en:e0;const mid=inside?(dayDiff(mid0,lo)<0?lo:dayDiff(hi,mid0)<0?hi:mid0):mid0;const dist=inside?0:Math.min(Math.abs(dayDiff(mid0,s0)),Math.abs(dayDiff(mid0,e0)));if(!best||dist<best.dist)best={st,en,dist,mid,lo,hi,win:W>0&&inside}});
+  if(best&&(IN?best.dist===0&&!(S.evJoinNo||[]).includes(e[0]):((best.dist>0&&best.dist<=15)||best.win)&&!(S.evNo||[]).includes(e[0])))out.push({e,...best})});
  return out.sort((a,b)=>a.dist-b.dist).slice(0,2)}
+const startsToCatch=x=>startsToCatchEv(x,{s0:S.start,W:S.winW,L:S.days});
 function evCheck(){ONTEXT=null;const ev=eventsNear();if(!ev.length){flights();return}
+ const inWin=ev.find(x=>x.win&&startsToCatch(x).length);
+ if(inWin){const x=inWin,L=S.days,opts=startsToCatch(x);
+  bot(`<b>${x.e[1]}</b> runs ${fmtD(x.st)}${x.en>x.st?' to '+fmtD(x.en):''}, inside the dates you gave. Do you want me to plan your trip so you catch it? Pick a start date that includes it.`,'Engine: when the traveller gives a month or a range, events of the chosen anime inside that window are found first; the offered start dates make the trip cover the event (fully when the trip is long enough, else partly).');
+  const lab=opts.map(d=>`Start ${fmtD(d)} → back ${fmtD(addD(d,L-1))}`);
+  chips([...lab,'No, any time in my dates'],{next:c=>{const i=lab.indexOf(c[0]);if(i>=0){S.start=opts[i];S.winW=0;S.flex=false;S.daysMax=S.days;S.evNo=[];flights()}else{S.evNo=(S.evNo||[]).concat(ev.map(y=>y.e[0]));flights()}}});return}
  bot(ev.map(x=>`<b>${x.e[1]}</b> runs ${fmtD(x.st)}${x.en>x.st?' to '+fmtD(x.en):''}, it is ${x.dist} day${x.dist>1?'s':''} from your trip. Would you like to change your dates so you can be there?`).join('<br>'),'Engine: for each event of your anime, the middle day of the event is compared with the start and the end of your trip. If it is outside the trip but within 15 days of either end, the planner offers to change the dates, before any ticket is chosen (Samin, 2026-12-06).');
  chips(['Yes, change my dates','No, keep my dates'],{next:c=>{if(c[0].startsWith('Yes')){qDates()}else{S.evNo=(S.evNo||[]).concat(ev.map(x=>x.e[0]));flights()}}})}
 function events(){S.evGo=[];const ins=eventsNear(true).slice(0,2);if(!ins.length){q2();return}
@@ -301,7 +308,12 @@ function q3(){if(S.pre&&S.pre.stay){S.stay=S.pre.stay;delete S.pre.stay;bot(`I n
  chips(['Anime Pilgrimage','Manga Sleepover','Otaku Districts','Capsule / Cyberpunk','Character Themed','Traditional Ryokan','Surprise me'],{multi:true,next:s=>{S.stay=s;qPrice()}})}
 function q4(){step(5);bot('And your budget per night, per room?','Engine. Budget uses the 4 price bands, never made-up prices.');
  chips(['Budget','Mid','Premium','Luxury','Mixed'],{multi:true,cta:'Continue',next:b=>{S.b=b;qPrice()}})}
-function qPrice(){if(S.pre&&S.pre.price){const p=S.pre.price;delete S.pre.price;setPrice(p.n,p.tier);bot(p.tier?`I noted: <b>${p.tier}</b> hotels${p.n?', up to about $'+p.n+' per night':''}.`:`I noted: up to <b>$${p.n}</b> per night.`);return q6()}askText('And the most you want to pay per night for a room, in US dollars? Type a number (for example 120) or pick one. I will keep only stays whose average price per night for your dates fits. Exact prices are always confirmed on the booking site.',['Up to $60','Up to $100','Up to $150','Up to $250','No limit'],'Engine: the maximum price per night is used to filter hotels with the live Agoda price for the stay dates. Hotels with no live price are kept but marked "price not available".',x=>{const n=parseInt(String(x).replace(/[^0-9]/g,''));if(!(n>0)&&!/no limit|unlimited|any|skip/i.test(x)){bot('I did not catch a price. Type a number in US dollars, for example 120, or pick one.');return qPrice()}setPrice(/no limit|unlimited|any/i.test(x)||!(n>0)?null:n,null);q6()})}
+function qPrice(){if(S.pre&&S.pre.price){const p=S.pre.price;delete S.pre.price;setPrice(p.n,p.tier,p.orig);bot(p.tier?`I noted: <b>${p.tier}</b> hotels${p.n?', up to about '+priceTxt(p)+' per night':''}.`:`I noted: up to <b>${priceTxt(p)}</b> per night.`);return q6()}askText('And the most you want to pay per night for a room, ? Type a number (for example 120; I read it as US dollars unless you add £, € or ¥) or pick one. I will keep only stays whose average price per night for your dates fits. Exact prices are always confirmed on the booking site.',['Up to $60','Up to $100','Up to $150','Up to $250','No limit'],'Engine: the maximum price per night is used to filter hotels with the live Agoda price for the stay dates. Hotels with no live price are kept but marked "price not available".',x=>{const mf=moneyFrom(x);
+ if(mf&&!mf.cur){askText(`Which currency is <b>${mf.n}</b> a night?`,['US dollars','British pounds','Euros','Japanese yen'],'Engine: a number without a currency is never assumed to be dollars; the planner asks.',async y=>{const code=(String(y).trim().match(/^[A-Za-z]{3}$/)||[''])[0].toUpperCase();const m2=moneyFrom('1 '+y);const cu=m2&&m2.cur||(USD_PER[code]?code:null);
+   if(!cu){const r=await llmStep('revise','the price is '+mf.n+' per night, currency: '+y,{where:'Budget',question:'currency',brief:{pending_price:mf.n}});const rv=r?readRevision(r,{today:todayU(),iataOf,parseDates}):null;if(rv&&rv.changes.price){setPrice(rv.changes.price.n,null,rv.changes.price.orig);bot(`Noted: up to <b>${priceTxt(rv.changes.price)}</b> a night.`);return q6()}bot('I could not tell the currency. Type a 3-letter code such as USD, EUR, GBP or JPY.');return qPrice()}
+   const u=toUsd(mf.n,cu);setPrice(u,null,cu==='USD'?null:{n:mf.n,cur:cu});bot(`Noted: up to <b>${cu==='USD'?'$'+u:money(mf.n,cu)+' (about $'+u+')'}</b> a night. I compare hotel prices in US dollars with an approximate rate.`);q6()});return}
+ const n=mf?toUsd(mf.n,mf.cur):0;if(!(n>0)&&!/no limit|unlimited|any|skip/i.test(x)){bot('I did not catch a price. Type a number, for example 120 (and the currency if it is not US dollars), or pick one.');return qPrice()}
+ const nl=/no limit|unlimited|any/i.test(x)||!(n>0);setPrice(nl?null:n,null,!nl&&mf.cur!=='USD'?mf:null);if(!nl&&mf.cur!=='USD')bot(`Noted: up to <b>${money(mf.n,mf.cur)}</b> a night, about <b>$${n}</b>. I compare hotel prices in US dollars with an approximate rate.`);q6()})}
 function q6(){step(6);bot('Optional: how do you want to get around outside the cities?','Engine. Transport decides how non-urban days are written (car, taxi, or a warning).');
  chips(['Rail and metro only','I will rent a car','Mix, you decide','Skip'],{next:s=>{S.tr=s[0];spareStep()}})}
 let FULLMODE=false;
@@ -565,7 +577,7 @@ async function hotels(){step(8);let p=getPlan(S.sk||0);
  const nd=S.needs||[];
  if(S.kids)bot('Because you travel with children, I removed capsule hotels (most do not accept children).','Engine: rule applied to the hotel list.');
  if(nd.includes('Travelling with a pet')||nd.includes('Women only')||nd.includes('Men only'))bot('Note: our hotel data does not yet say which stays are pet-friendly, women-only or men-only. In the real planner these fields are filled in the data bank and used as a hard filter; until then, please check the hotel page before booking.','Data gap: new fields guest_policy, pets and children_ok for every hotel (design 2.7).');
- bot('Prices below are the <b>average price per night</b> for your dates, from Agoda when available'+(S.maxNight?`, kept to <b>$${S.maxNight} or less</b>`:'')+'. The exact price is always confirmed on the booking site at payment.');
+ bot('Prices below are the <b>average price per night</b> for your dates, from Agoda when available'+(S.maxNight?`, kept to <b>${S.maxOrig?money(S.maxOrig.n,S.maxOrig.cur)+' (about $'+S.maxNight+')':'$'+S.maxNight} or less</b>`:'')+'. The exact price is always confirmed on the booking site at payment.');
  for(let i=0;i<p.regions.length;i++){const r=p.regions[i];
   bot(`Stay ${i+1} · <b>${r.city}, ${r.nights} night${r.nights>1?'s':''}</b>. `+(r.hotel.none?'Honest answer for this area:':'Best matches for your style:'),r.hotel.none?'Engine: no HotelManga stay in the area home radius, so it shows the nearest listed stay and an Agoda area-search link (Part 5).':'Engine: home hotels of the base area, filtered by your categories, price limit and live price, ranked by base score. Real records.');
   if(r.hotel.none){el(`<div class="hot card"><h4>No HotelManga stay in this area yet</h4><p>${r.hotel.near?'Nearest listed: '+r.hotel.near[0]+', about '+r.hotel.near[1]+' km away.':'No listed stay within range.'}</p><p><span style="color:var(--soft)">Please check Agoda or your usual site for stays in this area.</span></p></div>`);continue}
@@ -679,15 +691,15 @@ function localAnime(parts){const miss=[];parts.forEach(t=>{const a=animeByName(t
   bot(miss.length?`Added what I know. I do not have <b>${miss.join(', ')}</b> in the data bank yet, so I will plan around the others and say so in the plan.`:'Added. Press Continue when you are ready.','Engine: typed titles are matched to the 25 anime in the data bank; unknown ones are reported, never invented.');setSend()}
 // typed text at the anime step: the model decides what it is (anime names, a whole trip request, a greeting) and fills every later step it can
 async function animeIntake(v){const P=PEND;const w=bot('Thinking…');
- const r=await llmStep('revise',v,{where:'Anime',question:LASTQ,brief:{},animeList:DB.A.map(a=>a[1])});w.remove();
+ const r=await llmStep('revise',v,{where:'Anime',question:LASTQ,brief:{pending_price:S.pendPrice||null},animeList:DB.A.map(a=>a[1])});w.remove();
  if(!r){if(LLMLAST!=='no_credit')bot('The language model did not answer just now, so I read this as anime names only.');localAnime(v.split(/[,;]| and /i).map(x=>x.trim()).filter(Boolean));return}
  const res=readRevision(r,{today:todayU(),iataOf,parseDates});const c=res.changes;
  const names=[],unknown=[];(c.anime||[]).forEach(t=>{const a=animeByName(t)||DB.A.find(a=>a[1].toLowerCase().includes(t.toLowerCase())&&t.length>=4);a?names.push(a[1]):unknown.push(t)});
- delete c.anime;const said=applyBrief(c);names.forEach(n=>selectAnime(P,n));setSend();
+ delete c.anime;if(res.askPrice)S.pendPrice=res.askPrice;else if(c.price)S.pendPrice=null;const said=applyBrief(c);names.forEach(n=>selectAnime(P,n));setSend();
  const parts=[];if(names.length)parts.push('anime <b>'+names.join(', ')+'</b>');said.filter(Boolean).forEach(x=>parts.push(x));
  const miss=unknown.length?` I do not have <b>${unknown.join(', ')}</b> in the data bank yet, so I will plan around the others and say so in the plan.`:'';
  if(!parts.length&&!unknown.length){bot(res.clarify||res.answer||'Tell me which anime you love, or describe your trip, for example "2 weeks in April, Demon Slayer, for a couple, from Chicago".');return}
- if(P.sel.size&&(said.length||c.price||c.mix||c.stay||c.tr)){bot('I understood: '+parts.join('; ')+'.'+miss+(res.clarify?' '+res.clarify:''));PEND=null;P.w.remove();setSend();P.next([...P.sel]);return}
+ if(P.sel.size&&!res.askPrice&&(said.length||c.price||c.mix||c.stay||c.tr)){bot('I understood: '+parts.join('; ')+'.'+miss+(res.clarify?' '+res.clarify:''));PEND=null;P.w.remove();setSend();P.next([...P.sel]);return}
  bot((parts.length?'I understood: '+parts.join('; ')+'.':'')+miss+(P.sel.size?' Press Continue when you are ready, or tell me more.':' Which anime do you love? Pick one or type its name.')+(res.clarify?' '+res.clarify:''))}
 function partnerLinks(h){const b=h.booking||{};const o=[];if(b.agoda_url)o.push(['Agoda',b.agoda_url]);if(b.trip_url)o.push(['Trip.com',b.trip_url]);if(b.hotels_url)o.push(['Hotels.com',b.hotels_url]);if(typeof b.booking_url==='string'&&/(^|\.)booking\.com\//.test(b.booking_url.replace(/^https?:\/\//,'')))o.push(['Booking.com',b.booking_url]);return o}
 // arrival half day: no sightseeing unless the flight lands in the morning (then sightseeing starts in the afternoon); unknown landing = noon
@@ -722,7 +734,7 @@ function applyBrief(c){S.txt=S.txt||{};const said=[];
   S.who=[[nm,'man','men'],[nw,'woman','women'],[nk,'child','children']].filter(x=>x[0]>0).map(x=>x[0]+' '+(x[0]===1?x[1]:x[2])).join(', ')||S.who;S.needs=[];if(S.pets)S.needs.push('Travelling with a pet');if(nm===0&&nw>0)S.needs.push('Women only');if(nw===0&&nm>0)S.needs.push('Men only');S.txt.who=1;said.push('travellers: <b>'+S.who+'</b>')}
  if(c.cabin){S.cabin=c.cabin;S.txt.cabin=1;said.push('cabin <b>'+c.cabin.join(' / ')+'</b>')}
  const early=CUR<7;S.pre=S.pre||{};
- if(c.price){if(early)S.pre.price={n:c.price.n,tier:c.price.tier};else setPrice(c.price.n,c.price.tier);said.push(c.price.tier?'<b>'+c.price.tier+'</b> hotels':'up to <b>$'+c.price.n+'</b> a night')}
+ if(c.price){if(early)S.pre.price={n:c.price.n,tier:c.price.tier,orig:c.price.orig};else setPrice(c.price.n,c.price.tier,c.price.orig);said.push(c.price.tier&&!c.price.n?'<b>'+c.price.tier+'</b> hotels':'up to <b>'+priceTxt(c.price)+'</b> a night')}
  if(c.mix){if(early)S.pre.mix=c.mix;else S.mix=c.mix;said.push('<b>'+c.mix+'</b>')}
  if(c.stay){if(early)S.pre.stay=c.stay;else S.stay=c.stay;said.push('stay style <b>'+c.stay.join(', ')+'</b>')}
  if(c.tr){S.tr=c.tr;said.push('<b>'+c.tr+'</b>')}
@@ -734,10 +746,11 @@ async function freeChat(v){
  // typed text that no step read itself: the model works out what changed (or asks one question), the step then runs again with it
  const w=bot('Thinking…');
  const ctx={today:todayU(),iataOf,parseDates};
- const brief={origin:S.origin,start:S.start?isoD(S.start):null,days:S.days,travellers:S.who,cabin:S.cabin,budget:S.b,mix:S.mix,stay:S.stay,transport:S.tr};
+ const brief={pending_price:S.pendPrice||null,origin:S.origin,start:S.start?isoD(S.start):null,days:S.days,travellers:S.who,cabin:S.cabin,budget:S.b,mix:S.mix,stay:S.stay,transport:S.tr};
  const r=await llmStep('revise',v,{where:STEPS[CUR],question:LASTQ,brief});
  let res=r?readRevision(r,ctx):{changes:{},clarify:null,answer:null};
  if(!Object.keys(res.changes).length&&!res.clarify)res=readLocal(v,ctx);
+ if(res.askPrice)S.pendPrice=res.askPrice;else if(res.changes.price)S.pendPrice=null;
  w.remove();
  const c=res.changes;
  if(!Object.keys(c).length){

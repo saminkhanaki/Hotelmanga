@@ -5,6 +5,19 @@ const int = (x, lo, hi) => (Number.isInteger(x) && x >= lo && x <= hi ? x : null
 const MIX = { anime_only: 'Anime only', mostly_anime: 'Mostly anime + some traditional', equal_mix: 'Equal mix' };
 const TR = { rail_only: 'Rail and metro only', rail_taxi: 'Mix, you decide', rent_car: 'I will rent a car' };
 const CAT = { 'anime-pilgrimage': 'Anime Pilgrimage', 'manga-sleepover': 'Manga Sleepover', 'otaku-districts': 'Otaku Districts', 'capsule-cyberpunk': 'Capsule / Cyberpunk', 'character-themed': 'Character Themed', ryokan: 'Traditional Ryokan' };
+// Approximate rates to US dollars (the planner works in USD; hotel prices are checked live at booking). Update when the finance module lands.
+export const USD_PER = { USD: 1, GBP: 1.27, EUR: 1.08, JPY: 0.0067, CAD: 0.73, AUD: 0.65, NZD: 0.6, CHF: 1.12, CNY: 0.14, HKD: 0.128, TWD: 0.031, KRW: 0.00073, SGD: 0.74, MYR: 0.22, THB: 0.028, IDR: 0.000063, PHP: 0.017, VND: 0.00004, INR: 0.012, AED: 0.27, SAR: 0.27, ILS: 0.27, TRY: 0.03, RUB: 0.011, PLN: 0.25, CZK: 0.043, HUF: 0.0027, SEK: 0.095, NOK: 0.093, DKK: 0.145, MXN: 0.05, BRL: 0.18, ARS: 0.001, ZAR: 0.054, EGP: 0.02, IRR: 0.0000238 };
+export const SYMBOL = { USD: '$', GBP: '£', EUR: '€', JPY: '¥' };
+export const toUsd = (n, cur) => Math.round(n * (USD_PER[cur] || 1));
+export const money = (n, cur) => (SYMBOL[cur] || cur + ' ') + Math.round(n).toLocaleString('en-US');
+/** Reads "£120", "120 GBP", "under 90 euros", "15000 yen" from text. Returns {n, cur} or null. */
+export function moneyFrom(text) {
+  const t = String(text); let cur = null;
+  if (/£|\bgbp\b|\bpounds?\b|\bquid\b/i.test(t)) cur = 'GBP'; else if (/€|\beur\b|\beuros?\b/i.test(t)) cur = 'EUR';
+  else if (/¥|\bjpy\b|\byen\b/i.test(t)) cur = 'JPY'; else if (/\busd\b|\$|\bdollars?\b/i.test(t)) cur = 'USD';
+  const m = t.replace(/,/g, '').match(/(\d{2,6})/); if (!m) return null;
+  return { n: +m[1], cur };
+}
 const CAP = { budget: 70, mid: 130, premium: 250, luxury: null };
 
 /** r: model result. ctx: {today: Date, iataOf: fn}. Returns {changes, clarify, answer}; changes holds only fields that really change. */
@@ -22,7 +35,12 @@ export function readRevision(r, ctx) {
   if (ad && men == null && women == null) { men = Math.ceil(ad / 2); women = Math.floor(ad / 2); }
   if (men != null || women != null || kids != null || typeof r.pet === 'boolean') c.travellers = { men, women, kids, pet: typeof r.pet === 'boolean' ? r.pet : null };
   const cab = (Array.isArray(r.cabin) ? r.cabin : []).filter((x) => ['Economy', 'Premium economy', 'Business / First'].includes(x)); if (cab.length) c.cabin = cab;
-  if (r.max_price_per_night > 0) c.price = { n: Math.round(r.max_price_per_night), tier: null };
+  if (r.max_price_per_night > 0) {
+    const cu = typeof r.price_currency === 'string' ? r.price_currency.toUpperCase() : null, amt = Math.round(r.max_price_per_night);
+    if (cu && USD_PER[cu]) c.price = { n: toUsd(amt, cu), tier: null, orig: cu === 'USD' ? null : { n: amt, cur: cu } };
+    else if (cu) { out.clarify = out.clarify || `I cannot convert ${cu} yet. Please give the price in US dollars, euros, pounds or yen.`; }
+    else { out.askPrice = amt; out.clarify = (typeof r.clarify === 'string' && r.clarify.trim()) ? r.clarify.trim().slice(0, 240) : `Which currency is ${amt} a night: US dollars, pounds, euros, yen or another?`; }
+  }
   else if (r.hotel_tier && r.hotel_tier in CAP) c.price = { n: CAP[r.hotel_tier], tier: r.hotel_tier };
   if (MIX[r.culture_mix]) c.mix = MIX[r.culture_mix];
   const st = (Array.isArray(r.stay_styles) ? r.stay_styles : []).map((x) => CAT[x]).filter(Boolean); if (st.length) c.stay = st;
@@ -41,7 +59,7 @@ export function readLocal(text, ctx) {
   if (m && ctx.iataOf(m[1].trim())) c.origin = m[1].trim();
   const d = ctx.parseDates ? ctx.parseDates(t) : {};
   if (d && (d.from || d.min)) c.dates = { from: d.from || null, to: d.to || d.from || null, min: d.min || null, max: d.max || d.min || null };
-  const p = t.match(/\$\s*(\d{2,4})|(\d{2,4})\s*(?:usd|dollars?)/i); if (p) c.price = { n: +(p[1] || p[2]), tier: null };
+  const mf = moneyFrom(t); if (mf && mf.cur && USD_PER[mf.cur]) c.price = { n: toUsd(mf.n, mf.cur), tier: null, orig: mf.cur === 'USD' ? null : mf };
   return { changes: c, clarify: null, answer: null };
 }
 
@@ -55,4 +73,12 @@ export function whatNext(changes, cur) {
   const prefs = k.some((x) => ['price', 'mix', 'stay', 'tr'].includes(x));
   if (prefs && cur >= 7) return 'sketches';
   return 'noted';
+}
+
+/** Start dates (Date, UTC) inside the window [s0, s0+W] whose trip of L days catches the event {st,en}: fully when it fits, else partly. Up to 3, earliest to latest. */
+export function startsToCatch(x, { s0, W, L }) {
+  const day = (d) => Math.round((d.getTime() - s0.getTime()) / 864e5), add = (n) => new Date(s0.getTime() + n * 864e5);
+  const full = [Math.max(day(x.en) - L + 1, 0), Math.min(day(x.st), W)], ov = [Math.max(day(x.st) - L + 1, 0), Math.min(day(x.en), W)];
+  const r = full[0] <= full[1] ? full : ov; if (r[0] > r[1]) return [];
+  return [...new Set([r[0], Math.round((r[0] + r[1]) / 2), r[1]])].map(add);
 }
