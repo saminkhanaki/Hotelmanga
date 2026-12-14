@@ -1,7 +1,7 @@
 // HotelManga planner (test version). The chat flow, rules and texts are Samin's mock-up (part-4-mockup/planner-mockup.html),
 // running on the real data bank (data/index.json). Live data comes from the /api/* connectors and fails softly.
 import { flexMonths, FLEX_MIN, FLEX_LENS, flexLenFrom, readRevision, readLocal, whatNext, normalizeTime, maskTime, genderGroup, genderOk, GENDER_WHY, readFlightTimes, checkFlightTimes, fmtEventRange, scanAnime, moneyFrom, toUsd, money, USD_PER, startsToCatch as startsToCatchEv } from './revise.js';
-import { buildRequest as buildItinReq, validate as validateItin } from './itinerary.js';
+import { buildRequest as buildItinReq, validate as validateItin, validatePlans as validatePlansAI } from './itinerary.js';
 export function buildDB(index) {
   const short = (t) => t.replace(/\s*\(.*?\)/, '').split(':')[0].trim();
   const A = index.anime.map((a) => [a.id, short(a.title_en), a.location_ids.length]).sort((a, b) => b[2] - a[2]);
@@ -438,19 +438,33 @@ function makeBases(units,{startFirst,limit}){ // anime areas -> bases (hotels) -
     b.units.sort((x,y)=>toArea(b,x.cid,x.u)-toArea(b,y.cid,y.u)||y.score-x.score);
     b.days=packDays(b.units,{start:[startFirst,9.5],limit,base:b});fillShort(b,limit)});
   return bases}
-function build(k){ // k: 0 most anime, 1 balanced (traditional), 2 easy (one base, relaxed)
-  const ids=chosenIds();const N=total();const limit=k===2?20*60+30:21*60;
+function build(k,F){ // F: plan structure proposed by the AI planner ({regions:[{pf,nights}],pace}); k: 0 most anime, 1 balanced (traditional), 2 easy (one base, relaxed)
+  const ids=chosenIds();const N=total();const relaxed=F?F.pace==='relaxed':k===2;const limit=relaxed?20*60+30:21*60;
   const pred=ids.length?(p=>p.a.some(a=>ids.includes(a))):(p=>p.i.some(x=>['otak','mang'].includes(x)));
   let units=unitsFor(pred);if(!units.length)units=unitsFor(p=>p.pf==='Tokyo'&&p.a.length);
   const plan={days:[],regions:[],left:[],added:[],ids,warn:[]};
   let bases=makeBases(units,{startFirst:(NOSIGHT()?9.5:Math.min(20,Math.max(15.5,Math.round((S.arrH+4)*2)/2))),limit}).sort((a,b)=>b.score-a.score);
+  if(F){const SF=NOSIGHT()?9.5:Math.min(20,Math.max(15.5,Math.round((S.arrH+4)*2)/2));bases=[];plan.ai=F;
+    F.regions.forEach(f=>{let us=units.filter(u=>u.pf===f.pf),ext=0;
+      if(!us.length){const ex=extensionRegions(new Set(PL.map(q=>q.pf).filter(x=>x!==f.pf)),{mode:'trad',base:null})[0];if(ex){us=ex.units;ext=1}}
+      if(!us.length)return;
+      const bs=makeBases(us,{startFirst:SF,limit}).sort((a,b)=>b.score-a.score);const b=bs[0];if(!b)return;
+      bs.slice(1).forEach(x=>plan.left.push(...x.units.flatMap(u=>u.hit)));if(ext)b.ext=1;
+      if(b.days.length>f.nights){b.days.slice(f.nights).forEach(d=>plan.left.push(...d.items.filter(i=>i.hit).map(i=>i.n)));b.days.length=f.nights}
+      if(b.days.length<f.nights){ // fewer anime days than nights: more places of the same area (data bank), never invented
+        const used=new Set(b.days.flatMap(d=>d.items.map(i=>i.id)));
+        const more=PL.filter(q=>q.cid&&q.pf===f.pf&&q.t!=='station'&&q.m>=20&&!used.has(q.id)&&toArea(b,q.cid,DB.C[q.cid].u)*2<=DAY_MIN);
+        const byC={};more.forEach(q=>(byC[q.cid]=byC[q.cid]||[]).push(q));
+        const us2=Object.entries(byC).map(([cid,ps])=>({cid,pf:f.pf,u:DB.C[cid].u,city:DB.C[cid].n,score:0,hit:[],anime:[],items:seq(ps.slice(0,10).map(q=>({n:q.n,m:q.m,id:q.id,la:q.la,lo:q.lo,hit:false})))}));
+        if(us2.length)packDays(us2,{start:[9.5,9.5],limit,base:b}).forEach(d=>{if(b.days.length<f.nights&&d.items.filter(x=>!x.meal).reduce((a,x)=>a+x.m+15,0)>=240)b.days.push(d)})}
+      bases.push(b)})}
   // a base needs at least 2 days; try a second day from nearby places, else drop it (unless it is the only one)
   bases=bases.filter((b,i)=>{if(b.days.length>=2)return true;
     const pool=PL.filter(p=>p.cid&&p.pf===b.pf&&p.t!=='station'&&p.m>=20&&!b.days.some(d=>d.items.some(x=>x.id===p.id))&&toArea(b,p.cid,DB.C[p.cid].u)*2<=DAY_MIN);
     if(pool.reduce((a,p)=>a+p.m+15,0)>=240){const un={cid:b.cid,pf:b.pf,u:b.u,city:DB.C[b.cid].n,score:0,hit:[],anime:[],items:seq(pool.slice(0,8).map(p=>({n:p.n,m:p.m,id:p.id,la:p.la,lo:p.lo,hit:false})))};
       b.units.push(un);b.days=packDays(b.units,{start:[(NOSIGHT()?9.5:Math.min(20,Math.max(15.5,Math.round((S.arrH+4)*2)/2))),9.5],limit,base:b});fillShort(b,limit);return b.days.length>=2||i===0}
     plan.left.push(...b.units.flatMap(u=>u.hit));return bases.length===1});
-  const maxB=k===2?1:(N>=12?4:3);
+  const maxB=F?6:(k===2?1:(N>=12?4:3));
   if(bases.length>maxB){bases.slice(maxB).forEach(b=>plan.left.push(...b.units.flatMap(u=>u.hit)));bases=bases.slice(0,maxB)}
   // route order and the 5 h rule on lodging-change days
   const cen=b=>({la:DB.C[b.cid].la,lo:DB.C[b.cid].lo});
@@ -465,12 +479,12 @@ function build(k){ // k: 0 most anime, 1 balanced (traditional), 2 easy (one bas
   bases.forEach((b,i)=>{if(i>0){const h=rail(km(cen(bases[i-1]).la,cen(bases[i-1]).lo,cen(b).la,cen(b).lo));b.days=packDays(b.units,{start:[Math.min(17,Math.round((10+h)*2)/2),9.5],limit,base:b});fillShort(b,limit)}});
   const tot=()=>bases.reduce((s,p)=>s+p.days.length,0);
   const SHARE={'Anime only':0,'Mostly anime + some traditional':0.25,'Equal mix':0.5}[S.mix]||0; // share of NON-anime days the user asked for
-  const animeSlots=FULLMODE?99:NN-Math.round(NN*SHARE);
+  const animeSlots=(FULLMODE||F)?99:NN-Math.round(NN*SHARE);
   while(tot()>animeSlots&&bases.length){const p=bases.slice().sort((a,b)=>a.score/a.days.length-b.score/b.days.length)[0];
     const lost=p.days.pop();plan.left.push(...lost.items.filter(i=>i.hit).map(i=>i.n));if(p.days.length<2&&bases.length>1){plan.left.push(...p.days.flatMap(d=>d.items.filter(i=>i.hit).map(i=>i.n)));bases=bases.filter(x=>x!==p)}else if(!p.days.length)bases=bases.filter(x=>x!==p)}
   const used=new Set(bases.map(p=>p.pf));let guard=0;
   const AO=(S.mix||'')==='Anime only';
-  while(!FULLMODE&&(k===1||k===0)&&tot()<NN&&guard++<4&&bases.length){const last=bases[bases.length-1];const ex=extensionRegions(used,{mode:AO?'anime':'trad',base:{la:cen(last).la,lo:cen(last).lo}})[0];if(!ex)break;used.add(ex.pf);
+  while(!FULLMODE&&!F&&(k===1||k===0)&&tot()<NN&&guard++<4&&bases.length){const last=bases[bases.length-1];const ex=extensionRegions(used,{mode:AO?'anime':'trad',base:{la:cen(last).la,lo:cen(last).lo}})[0];if(!ex)break;used.add(ex.pf);
     const nb=makeBases(ex.units,{startFirst:13.5,limit}).sort((a,b)=>b.score-a.score)[0];if(!nb||nb.days.length<2)continue;
     const h=rail(km(cen(last).la,cen(last).lo,cen(nb).la,cen(nb).lo));if(h>XFER_MAX)continue;
     const room=NN-tot();if(nb.days.length>room)nb.days.length=room;if(nb.days.length<2)break;nb.ext=1;bases.push(nb);plan.added.push(ex.pf)}
@@ -544,16 +558,49 @@ function pickHotel(cid){const c=DB.C[cid];if(!c.h.length)return {none:1,near:c.n
   const hs=c.h.filter(ok).sort((a,b)=>sc(b)-sc(a));if(!hs.length)return {none:1,near:c.nr};const top=hs.slice(0,3);return {all:hs.slice(0,12),list:top,km:hs[0][4],u:c.u,want:want.length,matched:top.filter(isM).length,isM}}
 function total(){if(S.N)return S.N;const t=S.n||'7 nights';return t.startsWith('3')?4:t.startsWith('9')?10:t.startsWith('13')?14:7}
 const hh=t=>String(Math.floor(t/60)).padStart(2,'0')+':'+String(t%60).padStart(2,'0');
-const plansCache={};const getPlan=k=>plansCache[k]||(plansCache[k]=build(k));
-function sketches(){step(7);for(const k in plansCache)delete plansCache[k];
+const plansCache={};let AIPLANS=null;const getPlan=k=>plansCache[k]||(plansCache[k]=build(k,AIPLANS?AIPLANS[k]:undefined));
+// ---- the AI planner proposes the plan structures (areas and nights); fixed rules validate them (itinerary.js) and the engine builds the days
+async function aiPlans(){
+ if(!api.has('llm_chat'))return {why:'off'};
+ const ids=chosenIds();const N=total();
+ const pred=ids.length?(p=>p.a.some(a=>ids.includes(a))):(p=>p.i.some(x=>['otak','mang'].includes(x)));
+ let units=unitsFor(pred,{others:false});if(!units.length)units=unitsFor(p=>p.pf==='Tokyo'&&p.a.length,{others:false});
+ const GA=(S.gin&&GATE[S.gin])||GATE.Tokyo,GB=(S.gout&&GATE[S.gout])||GA;
+ const cand={};const add=(pf,us,kind)=>{const la=us.reduce((a,u)=>a+DB.C[u.cid].la,0)/us.length,lo=us.reduce((a,u)=>a+DB.C[u.cid].lo,0)/us.length;
+  cand[pf]={pf,kind,anime_places:us.reduce((a,u)=>a+u.hit.length,0),anime_minutes:us.reduce((a,u)=>a+u.score,0),anime_days:Math.ceil(us.reduce((a,u)=>a+u.score,0)/330),towns:[...new Set(us.map(u=>DB.C[u.cid].n.split(' / ').pop()))].slice(0,5),rail_hours_from_arrival:rail(km(GA.la,GA.lo,la,lo)),la,lo}};
+ const by={};units.forEach(u=>(by[u.pf]=by[u.pf]||[]).push(u));Object.entries(by).forEach(([pf,us])=>add(pf,us,'anime'));
+ extensionRegions(new Set(Object.keys(by)),{mode:'trad',base:GA}).slice(0,6).forEach(r=>add(r.pf,r.units,'culture'));
+ const allMin={};PL.forEach(q=>{if(q.cid&&q.t!=='station')allMin[q.pf]=(allMin[q.pf]||0)+q.m+15});
+ Object.values(cand).forEach(c=>{c.max_nights=Math.floor((allMin[c.pf]||0)/300)});
+ const list=Object.values(cand).filter(c=>c.max_nights>=2).sort((a,b)=>b.anime_minutes-a.anime_minutes).slice(0,12);
+ const maxRegions=S.cities&&S.cities.max?Math.max(1,Math.min(6,S.cities.max)):(N>=12?4:3);
+ const payload={brief:{anime:(S.anime||[]).filter(a=>ALABEL[a]),total_nights:N,max_areas:maxRegions,culture_mix:S.mix||null,travellers:{adults:S.pax||1,children:!!S.kids},hotel_budget_usd_per_night:S.maxNight||null,stay_styles:S.stay||null,light_days:S.spare||null,
+   arrival:{city:GA.n,date:S.start?isoD(S.start):null,hour:S.arrH??null},departure:{city:GB.n,hour:S.depH??null},events:(S.evGo||[]).map(x=>({name:x.e[1],city:x.e[6],between_days:[x.nLo,x.nHi]}))},
+  candidates:list.map(({la,lo,...x})=>x)};
+ const rch=(a,b)=>rail(km(cand[a].la,cand[a].lo,cand[b].la,cand[b].lo));
+ const ctx={candidates:Object.fromEntries(list.map(c=>[c.pf,c])),total:N,maxRegions,minCoverage:ids.length?0.5:0,
+  routeOk:pfs=>{const o=ORD(pfs.map(pf=>({pf,la:cand[pf].la,lo:cand[pf].lo})),GA);for(let i=1;i<o.length;i++)if(rch(o[i-1].pf,o[i].pf)>XFER_MAX)return false;return true},
+  coverage:regs=>{const per=Math.max(2,Math.round(N/maxRegions))*330;const ref=list.map(c=>Math.min(c.anime_minutes,per)).sort((a,b)=>b-a).slice(0,maxRegions).reduce((a,b)=>a+b,0);if(!ref)return 1;const got=regs.reduce((a,r)=>a+Math.min(cand[r.pf].anime_minutes,r.nights*330),0);return Math.min(1,got/ref)}};
+ const r=await llmStep('plans','',{payload});
+ if(!r)return {why:LLMLAST==='no_credit'?'credit':'error'};
+ const v=validatePlansAI(r,ctx);console.log('[planner] plans',JSON.stringify(v));
+ return v.plans.length?{plans:v.plans,rejected:v.rejected.length}:{why:'invalid'}}
+async function sketches(){step(7);for(const k in plansCache)delete plansCache[k];AIPLANS=null;
  const ids=chosenIds();const names=(S.anime||[]).filter(a=>ALABEL[a]);
  const have=new Set(PL.filter(p=>p.a.some(a=>ids.includes(a))).map(p=>DB.C[p.cid].n.split(' / ').pop()));
  const skip=[...new Set(PLALL.filter(p=>p.cid&&DB.C[p.cid]&&!DB.C[p.cid].h.length&&p.a.some(a=>ids.includes(a))).map(p=>DB.C[p.cid].n.split(' / ').pop()))].filter(n=>!have.has(n));
  if(skip.length)bot('Not offered yet: <b>'+skip.join(', ')+'</b>. We have no stay data there yet, so I left those areas out instead of sending you somewhere you cannot book.','Engine: a cluster with no verified hotel is dropped from planning (Samin, 2026-12-05).');
- bot('Here are three ways to do it, built around <b>'+(names.length?names.join(', '):'your stay style')+'</b>.'+(names.length?'':' You picked no anime, so I start from your stay style and general highlights.'),'Engine: scored every area (cluster) against YOUR anime, packed ALL their places into full days (09:30 to about 18:00), counted the days, and added more cities when the anime places did not fill your nights. Haiku only wrote the 1-line blurbs.');
+let AIR=null;
+ if(api.has('llm_chat')){const w=bot('HotelManga Planner is designing your plan options from the places in our data bank…');AIR=await aiPlans();if(w&&w.remove)w.remove()}
+ if(AIR&&AIR.plans)AIPLANS=AIR.plans;
+ else if(AIR&&AIR.why!=='off')bot(AIR.why==='credit'?'Not enough free credit left for the AI planner, so I used the standard route builder.':'The AI planner could not give a usable set of plans just now, so I used the standard route builder.');
+ bot(`Here ${AIPLANS?(['','is one way','are two ways','are three ways'][AIPLANS.length]):'are three ways'} to do it, built around <b>`+(names.length?names.join(', '):'your stay style')+'</b>.'+(names.length?'':' You picked no anime, so I start from your stay style and general highlights.'),'Engine: the AI planner chose which areas to stay in and how many nights each, from data-bank candidates; fixed rules then checked areas, nights, travel legs and anime coverage, and the engine built the days. Without the AI the rule-based builder is used.');
  const info=[['Most anime',(S.mix||'')==='Anime only'?'Every place of your anime, then more anime areas nearby if nights remain':'Every place of your anime, then culture days (temples, food, onsen) to fill the nights'],['Balanced',(S.mix||'')==='Anime only'?'Anime days first, then more anime areas in another city':'Anime days first, then a traditional stay (temples, gardens, onsen) in another city'],['Easy','One hotel, relaxed days (until about 17:00), day trips to nearby areas']];
  const MINA=Math.ceil(total()*0.6);const seen=new Set();const good=[];
- [0,1,2].forEach(k=>{const p=getPlan(k);const key=p.regions.map(r=>r.city+r.nights).join('>');if(p.active>=MINA&&!seen.has(key)){seen.add(key);good.push(k)}});
+ const info0=info.slice();if(AIPLANS)AIPLANS.forEach((a,k)=>{info[k]=[a.name,a.why]});
+ const pick=ks=>ks.forEach(k=>{const p=getPlan(k);console.log('[planner] built',k,JSON.stringify({active:p.active,need:MINA,ai:!!p.ai,regions:p.regions.map(r=>r.city+r.nights),free:p.freeN,left:p.left.length,warn:p.warn}));const key=p.regions.map(r=>r.city+r.nights).join('>');if(p.active>=MINA&&!seen.has(key)){seen.add(key);good.push(k)}});
+ pick(AIPLANS?AIPLANS.map((_,k)=>k):[0,1,2]);
+ if(AIPLANS&&!good.length){AIPLANS=null;for(const k in plansCache)delete plansCache[k];info.splice(0,info.length,...info0);bot('The AI planner\'s options did not pass my checks, so I used the standard route builder.');pick([0,1,2])}
  if(good.length<3)bot(good.length?`I could not build more than <b>${good.length} plan${good.length>1?'s':''}</b> for you with these anime.`:`I could not build a plan for you with these anime.`,'Engine: a plan is shown only if most of the days have real activities; duplicates are hidden. The 60% rule works silently and is not announced (Samin, 2026-12-05).');
  const gridEl=el('','cards');
  good.forEach((k,gi)=>{const p=getPlan(k);const LET='ABC'[gi]+' · ';const route=p.regions.map(r=>r.city+' '+r.nights).join(' → ');
@@ -585,7 +632,7 @@ async function refine(p){
    ridesOf:cids=>dayRides(base,cids.map(unit)),maxRides:DAY_RIDES,maxMin:DAY_MIN};
   jobs.push({r,days,reg})});
  if(!jobs.length)return;
- el('<div class="note">Haiku is arranging your days from the places in our data bank…</div>');
+ el('<div class="note">HotelManga Planner is arranging your days from the places in our data bank…</div>');
  for(const j of jobs){
   const r=await llmStep('itinerary','',{payload:buildItinReq(j.reg)});
   if(!r){if(LLMLAST==='no_credit')noCredit=true;fail++;continue}
@@ -598,9 +645,9 @@ async function refine(p){
  const rl=d=>d.d.items.filter(i=>!i.meal);
  p.count=p.days.reduce((s,d)=>s+rl(d).length,0);p.hours=Math.round(p.days.reduce((s,d)=>s+rl(d).reduce((a,i)=>a+i.m,0),0)/60);
  p.maxRides=Math.max(0,...p.days.map(d=>d.d.rides.n));p.maxMin=Math.max(0,...p.days.map(d=>d.d.rides.min));
- if(noCredit)bot('Not enough free credit left to let Haiku arrange the days, so I kept the standard layout.');
- else if(did)bot(`Haiku arranged ${did} day${did>1?'s':''}, checked against our data bank, travel limits and your anime places${fail?`; ${fail} proposal${fail>1?'s were':' was'} rejected and the standard layout stays for ${fail>1?'those days':'that day'}`:''}.`);
- else bot('Haiku could not improve the layout, so the standard one stays.')}
+ if(noCredit)bot('Not enough free credit left to let HotelManga Planner arrange the days, so I kept the standard layout.');
+ else if(did)bot(`HotelManga Planner arranged ${did} day${did>1?'s':''}, checked against our data bank, travel limits and your anime places${fail?`; ${fail} proposal${fail>1?'s were':' was'} rejected and the standard layout stays for ${fail>1?'those days':'that day'}`:''}.`);
+ else bot('HotelManga Planner could not improve the layout, so the standard one stays.')}
 const unit2=cid=>({cid,u:DB.C[cid].u,city:DB.C[cid].n});
 function bookPanel(h){const rec=h[5]?H.get(h[5]):null;const links=rec?partnerLinks(rec):[];
  if(!links.length)return '<p class="fine">No partner link for this stay yet. Please book on your usual site.</p>';

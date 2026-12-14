@@ -35,3 +35,24 @@ const rt = retime([P('a', 120, 'x'), P('b', 120, 'x'), P('c', 120, 'x')], 570); 
 // request lists only data bank places and keeps wishes
 const q = buildRequest(mk()); assert.deepEqual(q.days[0].must_keep, ['1']); assert.ok(q.places.every((p) => p.source === 'data_bank'));
 console.log('itinerary: all checks passed');
+{
+  const { validatePlans } = await import('../src/planner/itinerary.js');
+  const ctx = { candidates: { Tokyo: {}, Kyoto: {}, Osaka: {}, Nagano: {} }, total: 10, maxRegions: 3, routeOk: (pfs) => !pfs.includes('Nagano'), coverage: (rs) => (rs.some((r) => r.pf === 'Tokyo') ? 0.8 : 0.2), minCoverage: 0.5 };
+  const ok = { name: 'Anime first', why: 'x', regions: [{ pf: 'Tokyo', nights: 6 }, { pf: 'Kyoto', nights: 4 }] };
+  const v = validatePlans({ plans: [ok, { ...ok, name: 'dup', regions: [{ pf: 'Kyoto', nights: 4 }, { pf: 'Tokyo', nights: 6 }] },
+    { name: 'a', regions: [{ pf: 'Paris', nights: 5 }] }, { name: 'b', regions: [{ pf: 'Tokyo', nights: 1 }, { pf: 'Kyoto', nights: 9 }] },
+    { name: 'c', regions: [{ pf: 'Tokyo', nights: 6 }, { pf: 'Osaka', nights: 6 }] }, { name: 'd', regions: [{ pf: 'Tokyo', nights: 5 }, { pf: 'Nagano', nights: 5 }] },
+    { name: 'e', regions: [{ pf: 'Kyoto', nights: 5 }, { pf: 'Osaka', nights: 5 }] }, { name: 'f', regions: [{ pf: 'Tokyo', nights: 4 }, { pf: 'Tokyo', nights: 6 }] },
+    { name: 'g', regions: [{ pf: 'Tokyo', nights: 3 }, { pf: 'Kyoto', nights: 3 }, { pf: 'Osaka', nights: 3 }, { pf: 'Nagano', nights: 3 }] }] }, ctx);
+  assert.equal(v.plans.length, 1); assert.equal(v.plans[0].name, 'Anime first');
+  assert.deepEqual(v.rejected.map((x) => x.reason), ['same as another plan', 'area not supplied', 'less than 2 nights in an area', 'nights do not match the trip length', 'a leg is too long', 'covers too little of your anime', 'area repeated', 'too many areas']);
+  for (const bad of [null, {}, { plans: 'x' }, { plans: [null] }]) assert.equal(validatePlans(bad, ctx).plans.length, 0);
+  console.log('validatePlans ok');
+}
+{
+  const { validatePlans } = await import('../src/planner/itinerary.js');
+  const ctx = { candidates: { A: { max_nights: 3 }, B: { max_nights: 8 } }, total: 8, maxRegions: 3, routeOk: () => true, coverage: () => 1, minCoverage: 0 };
+  const v = validatePlans({ plans: [{ name: 'x', regions: [{ pf: 'A', nights: 5 }, { pf: 'B', nights: 3 }] }, { name: 'y', regions: [{ pf: 'A', nights: 3 }, { pf: 'B', nights: 5 }] }] }, ctx);
+  assert.equal(v.plans.length, 1); assert.equal(v.rejected[0].reason, 'more nights than the area has places for');
+  console.log('max_nights ok');
+}

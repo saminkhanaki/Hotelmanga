@@ -80,3 +80,38 @@ export function validate(res, region) {
   if (dup || wishes.some((id) => !finalIds.has(id))) return { days: [], rejected: [...rejected, ...accepted.map((a) => ({ day: a.n, reason: 'wish check failed' }))] };
   return { days: accepted, rejected };
 }
+
+/**
+ * Check the plan structures Haiku proposed (which areas, how many nights each).
+ * ctx: {candidates:{pf:{kind:'anime'|'culture'}}, total, maxRegions, routeOk:(pfs)=>bool, coverage:(regions)=>0..1, minCoverage}
+ * res: {plans:[{name, why, pace, regions:[{pf, nights}]}]}
+ * Only areas we supplied (they all have verified hotels), at least 2 nights per area, nights within the trip length,
+ * a travel route with no leg over the limit, and enough of the visitor's anime covered. Returns {plans, rejected}.
+ */
+export function validatePlans(res, ctx) {
+  const out = [], rejected = [], seen = new Set();
+  const list = Array.isArray(res && res.plans) ? res.plans : [];
+  for (const p of list.slice(0, 10)) {
+    const name = String((p && p.name) || '').replace(/[<>]/g, '').slice(0, 40).trim();
+    const regs = Array.isArray(p && p.regions) ? p.regions : [];
+    const why = (reason) => rejected.push({ plan: name || '?', reason });
+    if (!regs.length) { why('no areas'); continue; }
+    const pfs = regs.map((r) => String(r && r.pf)); const nights = regs.map((r) => Math.round(Number(r && r.nights)));
+    if (pfs.some((pf) => !ctx.candidates[pf])) { why('area not supplied'); continue; }
+    if (new Set(pfs).size !== pfs.length) { why('area repeated'); continue; }
+    if (nights.some((n) => !(n >= 2))) { why('less than 2 nights in an area'); continue; }
+    if (pfs.some((pf, i) => ctx.candidates[pf].max_nights != null && nights[i] > ctx.candidates[pf].max_nights)) { why('more nights than the area has places for'); continue; }
+    if (regs.length > ctx.maxRegions) { why('too many areas'); continue; }
+    const sum = nights.reduce((a, b) => a + b, 0);
+    if (sum > ctx.total || sum < Math.max(2, ctx.total - 3)) { why('nights do not match the trip length'); continue; }
+    if (!ctx.routeOk(pfs)) { why('a leg is too long'); continue; }
+    const regions = pfs.map((pf, i) => ({ pf, nights: nights[i] }));
+    if (ctx.coverage(regions) < ctx.minCoverage) { why('covers too little of your anime'); continue; }
+    const key = [...regions].sort((a, b) => a.pf.localeCompare(b.pf)).map((r) => r.pf + r.nights).join('|');
+    if (seen.has(key)) { why('same as another plan'); continue; }
+    seen.add(key);
+    out.push({ name: name || 'Plan', why: String((p && p.why) || '').replace(/[<>]/g, '').slice(0, 240), pace: p && p.pace === 'relaxed' ? 'relaxed' : 'normal', regions });
+    if (out.length === 3) break;
+  }
+  return { plans: out, rejected };
+}
