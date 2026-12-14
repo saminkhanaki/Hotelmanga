@@ -1,5 +1,5 @@
 import assert from 'node:assert/strict';
-import { readFlightTimes, checkFlightTimes, fmtEventRange, readRevision, readLocal, whatNext, moneyFrom, startsToCatch, scanAnime } from '../src/planner/revise.js';
+import { genderGroup, genderOk, GENDER_WHY, readFlightTimes, checkFlightTimes, fmtEventRange, readRevision, readLocal, whatNext, moneyFrom, startsToCatch, scanAnime } from '../src/planner/revise.js';
 const ctx = { today: new Date('2026-12-14T00:00:00Z'), iataOf: (s) => ({ london: 'LON', lon: 'LON', istanbul: 'IST' })[String(s).toLowerCase()] || null };
 // the reported case: "I prefer Feb 5 departure from london" at the flight step
 let r = readRevision({ origin_city: 'London', origin_iata: 'LON', earliest_start: '2027-02-05', latest_start: '2027-02-05', min_days: null }, ctx);
@@ -94,6 +94,11 @@ assert.ok(!checkFlightTimes({ arrDate: '2027-02-09', arrTime: '', depDate: '2027
 // event ranges that cross a new year show the years
 const f1 = (d) => d.toISOString().slice(5, 10), f2 = (d) => d.toISOString().slice(0, 10);
 assert.equal(fmtEventRange(new Date('2026-10-17T00:00:00Z'), new Date('2027-02-14T00:00:00Z'), f1, f2), '2026-10-17 to 2027-02-14'); assert.equal(fmtEventRange(new Date('2027-03-20T00:00:00Z'), new Date('2027-03-22T00:00:00Z'), f1, f2), '03-20 to 03-22');
+// ---- gender: never guessed; unknown means only hotels without a gender restriction
+assert.equal(genderGroup({ men: null, women: null, adultsOnly: 1 }), 'unknown'); assert.equal(genderGroup({ men: 1, women: 1 }), 'mixed'); assert.equal(genderGroup({ men: 0, women: 2 }), 'women'); assert.equal(genderGroup({ men: 1, women: 0 }), 'men'); assert.equal(genderGroup({}), 'unknown');
+for (const pol of [null, undefined, 'mixed']) for (const g of ['unknown', 'women', 'men', 'mixed']) assert.ok(genderOk(pol, g));
+assert.ok(!genderOk('women-only', 'unknown')); assert.ok(!genderOk('men-only', 'unknown')); assert.ok(!genderOk('women-only', 'mixed')); assert.ok(!genderOk('women-only', 'men')); assert.ok(genderOk('women-only', 'women')); assert.ok(genderOk('men-only', 'men'));
+assert.match(GENDER_WHY, /gender restrictions/); assert.match(GENDER_WHY, /do not have to say/);
 // local fallback without the model
 const lc = { ...ctx, parseDates: () => ({ from: new Date('2027-02-05T00:00:00Z'), to: new Date('2027-02-05T00:00:00Z') }) };
 r = readLocal('I prefer Feb 5 departure from london', lc); assert.equal(r.changes.origin, 'london'); assert.ok(r.changes.dates.from);

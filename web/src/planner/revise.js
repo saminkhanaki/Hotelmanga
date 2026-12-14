@@ -150,3 +150,20 @@ export function checkFlightTimes({ arrDate, arrTime, depDate, depTime }) {
 }
 /** Event dates with years when the run is long or crosses a new year ("17 Oct 2026 to 14 Feb 2027"). */
 export function fmtEventRange(st, en, fmt, fmtY) { const long = (en - st) / 864e5 >= 60 || st.getUTCFullYear() !== en.getUTCFullYear(); return long ? `${fmtY(st)} to ${fmtY(en)}` : (en > st ? `${fmt(st)} to ${fmt(en)}` : fmt(st)); }
+
+/** Who is travelling, for hotels with a gender policy. Unknown (not stated) is never guessed. */
+export function genderGroup({ men = null, women = null, adultsOnly = 0 }) {
+  if (adultsOnly || men == null || women == null) return 'unknown';
+  if (men > 0 && women > 0) return 'mixed';
+  if (women > 0) return 'women';
+  if (men > 0) return 'men';
+  return 'unknown';
+}
+/** A hotel with a gender restriction is allowed only when the whole group fits it. Unknown group: only hotels without a restriction. */
+export function genderOk(policy, group) {
+  if (!policy || policy === 'mixed') return true;
+  if (policy === 'women-only') return group === 'women';
+  if (policy === 'men-only') return group === 'men';
+  return true;
+}
+export const GENDER_WHY = 'I ask because some hotels in Japan have gender restrictions (for example women-only or men-only floors and capsule hotels). You do not have to say. If you prefer not to, that is fine: I will only consider hotels without gender restrictions.';
