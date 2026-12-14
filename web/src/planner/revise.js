@@ -21,9 +21,21 @@ export function moneyFrom(text) {
 const CAP = { budget: 70, mid: 130, premium: 250, luxury: null };
 
 /** r: model result. ctx: {today: Date, iataOf: fn}. Returns {changes, clarify, answer}; changes holds only fields that really change. */
-export function readRevision(r, ctx) {
-  const out = { changes: {}, clarify: null, answer: null };
-  if (!r || typeof r !== 'object') return out;
+const norm = (x) => String(x || '').toLowerCase().replace(/\s+/g, ' ').trim();
+/** A field counts only when the model quoted the visitor's own words for it and the quote really is in the text (any language). */
+export const quoted = (text, q) => { const t = norm(text), e = norm(q); return e.length >= 1 && t.includes(e); };
+const GROUPS = { origin: ['origin_city', 'origin_iata'], dates: ['earliest_start', 'latest_start', 'min_days', 'max_days'], travellers: ['men', 'women', 'children', 'adults', 'pet'], cabin: ['cabin'], price: ['max_price_per_night', 'price_currency', 'hotel_tier'], anime: ['anime_titles'], stay: ['stay_styles'], mix: ['culture_mix'], transport: ['transport'] };
+export function readRevision(r0, ctx) {
+  const out = { changes: {}, clarify: null, answer: null, dropped: [] };
+  if (!r0 || typeof r0 !== 'object') return out;
+  let r = r0;
+  if (typeof ctx.text === 'string') { // drop every field group the visitor did not actually say
+    r = { ...r0 }; const ev = r0.evidence && typeof r0.evidence === 'object' ? r0.evidence : {};
+    for (const [g, keys] of Object.entries(GROUPS)) {
+      const filled = keys.some((k) => { const v = r0[k]; return Array.isArray(v) ? v.length > 0 : v !== null && v !== undefined && v !== false; });
+      if (filled && !quoted(ctx.text, ev[g])) { out.dropped.push(g); for (const k of keys) r[k] = Array.isArray(r0[k]) ? [] : null; }
+    }
+  }
   const c = out.changes;
   const city = typeof r.origin_city === 'string' ? r.origin_city.trim().slice(0, 60) : '';
   const code = typeof r.origin_iata === 'string' && /^[A-Za-z]{3}$/.test(r.origin_iata) ? r.origin_iata.toUpperCase() : null;
@@ -32,8 +44,7 @@ export function readRevision(r, ctx) {
   if (f && f < ctx.today) out.clarify = out.clarify || 'That date is already in the past. Which date in the future do you mean?';
   else if (f || mn) c.dates = { from: f, to: f ? (t >= f ? t : f) : null, min: mn, max: mn ? Math.max(mx, mn) : null };
   let men = int(r.men, 0, 9), women = int(r.women, 0, 9); const kids = int(r.children, 0, 9), ad = int(r.adults, 1, 9);
-  if (ad && men == null && women == null) { men = Math.ceil(ad / 2); women = Math.floor(ad / 2); }
-  if (men != null || women != null || kids != null || typeof r.pet === 'boolean') c.travellers = { men, women, kids, pet: typeof r.pet === 'boolean' ? r.pet : null };
+  if (men != null || women != null || kids != null || ad || typeof r.pet === 'boolean') c.travellers = { men, women, kids, adults: men == null && women == null ? ad : null, pet: typeof r.pet === 'boolean' ? r.pet : null };
   const cab = (Array.isArray(r.cabin) ? r.cabin : []).filter((x) => ['Economy', 'Premium economy', 'Business / First'].includes(x)); if (cab.length) c.cabin = cab;
   if (r.max_price_per_night > 0) {
     const cu = typeof r.price_currency === 'string' ? r.price_currency.toUpperCase() : null, amt = Math.round(r.max_price_per_night);
@@ -48,7 +59,7 @@ export function readRevision(r, ctx) {
   const an = (Array.isArray(r.anime_titles) ? r.anime_titles : []).map((x) => String(x).slice(0, 80)).filter(Boolean).slice(0, 6); if (an.length) c.anime = an;
   if (typeof r.clarify === 'string' && r.clarify.trim() && !Object.keys(c).length) out.clarify = r.clarify.trim().slice(0, 240);
   else if (typeof r.clarify === 'string' && r.clarify.trim()) out.clarify = out.clarify || r.clarify.trim().slice(0, 240);
-  if (typeof r.answer === 'string' && r.answer.trim()) out.answer = r.answer.trim().slice(0, 300);
+  if (typeof r.answer === 'string' && r.answer.trim()) out.answer = r.answer.trim().slice(0, 600);
   return out;
 }
 
