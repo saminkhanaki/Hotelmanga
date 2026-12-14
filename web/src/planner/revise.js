@@ -120,8 +120,9 @@ export function startsToCatch(x, { s0, W, L }) {
   return [...new Set([r[0], Math.round((r[0] + r[1]) / 2), r[1]])].map(add);
 }
 
-/** Fallback when the model gave nothing usable: anime titles found by name in the text. */
+const near = (a, b) => { if (a === b) return true; if (Math.abs(a.length - b.length) > 1 || a.length < 5) return false; let i = 0, j = 0, d = 0; while (i < a.length && j < b.length) { if (a[i] === b[j]) { i++; j++; continue; } if (++d > 1) return false; if (a.length > b.length) i++; else if (a.length < b.length) j++; else { i++; j++; } } return d + (a.length - i) + (b.length - j) <= 1; };
+/** Fallback when the model gave nothing usable: anime titles found by name in the text (one-letter typos allowed). */
 export function scanAnime(text, titles) {
-  const t = norm(text);
-  return titles.filter((x) => { const n = norm(x).replace(/!/g, ''); const words = n.split(' ').filter((w) => w.length > 2); return t.includes(n) || (words.length >= 2 && words.filter((w) => t.includes(w)).length >= Math.min(words.length, 2) && words.slice(0, 2).every((w) => t.includes(w))); });
+  const t = norm(text), tw = t.split(' ');
+  return titles.filter((x) => { const n = norm(x).replace(/!/g, ''); if (t.includes(n)) return true; const words = n.split(' ').filter((w) => w.length > 2); const hit = words.filter((w) => tw.some((y) => near(w, y))); return words.length >= 2 && hit.length >= Math.min(words.length, 2) && words.slice(0, 2).every((w) => tw.some((y) => near(w, y))); });
 }

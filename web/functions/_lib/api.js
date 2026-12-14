@@ -19,8 +19,8 @@ export async function handleApi(request, env) {
     }
     try {
       const r = await callTool(env, { role: 'read', system: 'Call the tool with ok=true.', tool: { name: 'ping', description: 'ping', schema: { type: 'object', properties: { ok: { type: 'boolean' } }, required: ['ok'] } }, user: 'ping', maxTokens: 50, timeoutMs: 15000 });
-      return json({ ok: !!(r.input && r.input.ok), enabled: true, provider: providerName(env), model: modelFor(env), turnstile_required: !!env.TURNSTILE_SECRET });
-    } catch (e) { return json({ ok: false, enabled: true, provider: providerName(env), model: modelFor(env), turnstile_required: !!env.TURNSTILE_SECRET, status: e.status || null, error: String(e && e.message || e).slice(0, 200) }); }
+      return json({ ok: !!(r.input && r.input.ok), enabled: true, provider: providerName(env), model: modelFor(env), answered_model: r.model || null, stop_reason: r.stop || null, blocks: r.blocks || null, tokens: r.usage || null, turnstile_required: !!env.TURNSTILE_SECRET });
+    } catch (e) { const m = String(e && e.message || e); return json({ ok: false, enabled: true, provider: providerName(env), model: modelFor(env), turnstile_required: !!env.TURNSTILE_SECRET, status: e.status || null, category: /answered 401|answered 403/.test(m) ? 'key_rejected' : /answered 404/.test(m) ? 'model_or_url_not_found' : /answered 400/.test(m) ? 'request_rejected' : /answered 429/.test(m) ? 'rate_limited' : /timed out/.test(m) ? 'timeout' : /not reachable/.test(m) ? 'network' : /answered 5/.test(m) ? 'provider_down' : 'other', error: m.slice(0, 200) }); }
   }
   if (PLAN_ROUTES.includes(route)) return handlePlan(route, request, env);
   const kinds = { 'hotel-prices': 'hotel_price', flights: 'flights', 'flights-live': 'flights_live', 'place-info': 'place_info', chat: 'llm_chat' };
