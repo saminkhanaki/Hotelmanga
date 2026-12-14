@@ -115,3 +115,16 @@ export function validatePlans(res, ctx) {
   }
   return { plans: out, rejected };
 }
+
+/** Shorten per-area day counts until they fit `limit` days: take a day from the longest area (never below 2 days); if every area is at 2, drop the last area. Returns the new counts (an area dropped = 0). */
+export function trimToTotal(lens, limit, minDays = 2) {
+  const out = lens.slice(); const sum = () => out.reduce((a, b) => a + b, 0);
+  let guard = 200;
+  while (sum() > limit && guard-- > 0) {
+    let bi = -1; out.forEach((n, i) => { if (n > minDays && (bi < 0 || n > out[bi])) bi = i; });
+    if (bi >= 0) { out[bi]--; continue; }
+    let li = -1; out.forEach((n, i) => { if (n > 0) li = i; }); if (li < 0) break;
+    out[li] = 0;
+  }
+  return out;
+}
