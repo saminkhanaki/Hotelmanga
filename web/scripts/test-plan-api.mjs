@@ -115,4 +115,26 @@ globalThis.fetch = async (u) => String(u).includes('api.anthropic.com') ? new Re
 chk = await (await handleApi(new Request('https://x.test/api/llm-check'), dataEnv)).json(); assert.equal(chk.ok, false); assert.match(chk.error, /answered 404: model: nope/);
 chk = await (await handleApi(new Request('https://x.test/api/llm-check'), { ASSETS: env.ASSETS })).json(); assert.equal(chk.enabled, false);
 globalThis.fetch = realFetch;
+
+// Haiku robustness: stringified values, wrapped answers, plain-text chat, big output budget, forced vs optional tool use
+let seen = null;
+const haiku = (content, extra = {}) => async (u, init) => { if (String(u).includes('api.anthropic.com')) { seen = JSON.parse(init.body); return new Response(JSON.stringify({ content, stop_reason: 'tool_use', model: 'claude-haiku-5-5', ...extra })); } return realFetch(u, init); };
+globalThis.fetch = haiku([{ type: 'tool_use', input: { min_days: '14', max_days: '14', anime_titles: '["Jujutsu Kaisen","Love Live! Sunshine!!"]', cities_min: '3', evidence: '{"dates":"2 weeks"}', pet: 'false', origin_city: 'null', cabin: 'Economy' } }]);
+r = await postK('chat', { step: 'revise', text: 'two weeks, jujutsu kaisen and love live', where: 'Anime', brief: {}, animeList: ['Jujutsu Kaisen'] }, dataEnv);
+assert.equal(r.body.result.min_days, 14); assert.deepEqual(r.body.result.anime_titles, ['Jujutsu Kaisen', 'Love Live! Sunshine!!']); assert.equal(r.body.result.cities_min, 3);
+assert.deepEqual(r.body.result.evidence, { dates: '2 weeks' }); assert.equal(r.body.result.pet, false); assert.equal(r.body.result.origin_city, null); assert.deepEqual(r.body.result.cabin, ['Economy']);
+assert.ok(seen.max_tokens >= 1000, 'revise needs a big output budget'); assert.ok(!seen.tool_choice || seen.tool_choice.type !== 'tool', 'revise lets the model chat in plain text');
+globalThis.fetch = haiku([{ type: 'tool_use', input: { input: { origin_city: 'London' } } }]);
+r = await postK('chat', { step: 'revise', text: 'from london', brief: {} }, dataEnv); assert.equal(r.body.result.origin_city, 'London');
+globalThis.fetch = haiku([{ type: 'text', text: 'بله، فارسی بلدم. چه سفری مد نظر دارید؟' }]);
+r = await postK('chat', { step: 'revise', text: 'فارسی هم بلدی؟', brief: {} }, dataEnv); assert.match(r.body.result.answer, /بله/);
+globalThis.fetch = haiku([], { stop_reason: 'max_tokens' });
+r = await postK('chat', { step: 'revise', text: 'x', brief: {} }, dataEnv); assert.equal(r.body.error, 'no_result'); assert.match(r.body.message, /max_tokens/);
+globalThis.fetch = haiku([{ type: 'tool_use', input: { ok: true } }]);
+chk = await (await handleApi(new Request('https://x.test/api/llm-check'), dataEnv)).json(); assert.equal(chk.ok, true); assert.equal(chk.stop_reason, 'tool_use'); assert.equal(chk.answered_model, 'claude-haiku-5-5');
+for (const [st, cat] of [[401, 'key_rejected'], [404, 'model_or_url_not_found'], [400, 'request_rejected'], [529, 'provider_down']]) {
+  globalThis.fetch = async (u) => String(u).includes('api.anthropic.com') ? new Response(JSON.stringify({ error: { message: 'x' } }), { status: st }) : realFetch(u);
+  chk = await (await handleApi(new Request('https://x.test/api/llm-check'), dataEnv)).json(); assert.equal(chk.category, cat, String(st));
+}
+globalThis.fetch = realFetch;
 console.log('plan API: all checks passed');

@@ -81,7 +81,7 @@ assert.equal(x4.changes.price.orig.cur, 'GBP'); assert.equal(x4.changes.origin, 
 let x5 = readRevision({ answer: 'بله، فارسی بلدم. چه سفری مد نظر دارید؟', evidence: {} }, { ...ctx, text: 'فارسی هم بلدی؟' }); assert.match(x5.answer, /بله/);
 // when the model returns nothing usable, titles are still found by name
 const titles = ['Demon Slayer', 'Jujutsu Kaisen', 'Love Live! Sunshine!!', 'One Piece'];
-assert.deepEqual(scanAnime(M1, titles), ['Jujutsu Kaisen', 'Love Live! Sunshine!!']); assert.deepEqual(scanAnime('hi there', titles), []);
+assert.deepEqual(scanAnime(M1, titles), ['Jujutsu Kaisen', 'Love Live! Sunshine!!']); assert.deepEqual(scanAnime('hi there', titles), []); assert.deepEqual(scanAnime('I love jujutsi Kaisen and Love live sunshine', titles), ['Jujutsu Kaisen', 'Love Live! Sunshine!!']);
 // local fallback without the model
 const lc = { ...ctx, parseDates: () => ({ from: new Date('2027-02-05T00:00:00Z'), to: new Date('2027-02-05T00:00:00Z') }) };
 r = readLocal('I prefer Feb 5 departure from london', lc); assert.equal(r.changes.origin, 'london'); assert.ok(r.changes.dates.from);

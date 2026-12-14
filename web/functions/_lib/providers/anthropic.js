@@ -1,7 +1,7 @@
 // Anthropic (Claude Haiku) for the free-text chat: understands what the visitor types and fills the trip brief.
 // It never names places or hotels: it can only change brief fields, the plan engine does the rest.
 // Tripadvisor / Agoda data is never sent here.
-import { callTool, llmEnabled, llmNeeds, providerName } from '../llm.js';
+import { callTool, llmEnabled, llmNeeds, providerName, coerceBySchema } from '../llm.js';
 
 const SYSTEM = `You are the HotelManga trip-planner assistant for anime fans visiting Japan. Be friendly and very short (max 2 sentences).
 Your only job: understand what the visitor types and call update_brief with the fields you can fill. Use only the anime ids given in the list. Never invent places, hotels, prices or times; the planner adds them.
@@ -59,10 +59,16 @@ async function runStep(env, p) {
   let extra = '';
   if (p.step === 'choice') extra = `\nQuestion: ${String(p.question || '').slice(0, 300)}\nOptions:\n${(p.options || []).slice(0, 12).map((o) => '- ' + String(o).slice(0, 120)).join('\n')}\n${p.multi ? 'More than one option may be chosen.' : 'Choose exactly one option.'}`;
   if (p.step === 'revise') extra = `\nCurrent planner step: ${String(p.where || '').slice(0, 60)}\nQuestion on screen: ${String(p.question || '').slice(0, 300)}\nCurrent brief: ${JSON.stringify(p.brief || {}).slice(0, 800)}${Array.isArray(p.animeList) ? '\nKnown anime: ' + p.animeList.slice(0, 40).map((x) => String(x).slice(0, 60)).join('; ') : ''}`;
-  const tool = { name: 'submit_step', description: def.description, input_schema: { type: 'object', properties: def.schema, required: Object.keys(def.schema) } };
-  const { input: out } = await callTool(env, { role: 'read', system: STEP_SYSTEM.replace('{TODAY}', today), tool: { name: 'submit_step', description: def.description, schema: tool.input_schema }, user: `Step: ${p.step}${extra}\nVisitor typed: ${text}`, maxTokens: p.step === 'revise' ? 500 : 300, timeoutMs: 20000 });
-  if (!out) return { provider: providerName(env), error: 'no_result' };
-  return { provider: providerName(env), step: p.step, result: out };
+  const revise = p.step === 'revise';
+  const tool = { name: 'submit_step', description: def.description, input_schema: { type: 'object', properties: def.schema, required: revise ? [] : Object.keys(def.schema) } };
+  // revise: the model may answer in plain text when the visitor is just chatting or asking for advice; everything else is a forced tool call
+  const system = STEP_SYSTEM.replace('{TODAY}', today) + (revise ? ' When the visitor gives trip details, call submit_step. When they only chat or ask a question with no trip detail, you may instead reply in plain text in their language (at most 3 sentences, general knowledge only, no invented hotel names or prices).' : '');
+  const r = await callTool(env, { role: 'read', system, tool: { name: 'submit_step', description: def.description, schema: tool.input_schema }, user: `Step: ${p.step}${extra}\nVisitor typed: ${text}`, maxTokens: revise ? 1500 : 800, timeoutMs: 25000, optionalText: revise });
+  let out = r.input ? coerceBySchema(r.input, def.schema) : null;
+  if (!out && revise && r.text) out = { answer: r.text.slice(0, 600) };
+  const meta = { stop: r.stop ?? null, blocks: r.blocks ?? null, model: r.model ?? null, usage: r.usage ?? null };
+  if (!out) return { provider: providerName(env), error: 'no_result', message: `model gave no tool call (stop: ${meta.stop})`, meta };
+  return { provider: providerName(env), step: p.step, result: out, meta };
 }
 
 export default {
