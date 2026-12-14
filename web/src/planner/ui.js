@@ -51,7 +51,7 @@ function start(){step(0);
 // ---- new question order (Samin, 2026-12-06): anime, origin, travellers + cabin, dates, flights, events, then the stay questions
 function askText(prompt,list,tag,done){ONTEXT=null;bot(prompt,tag);const w=chips2(list,x=>{PEND=null;w.remove();user(x);done(x)});PEND={sel:new Set(),w,typed:true,next:done}}
 function chips2(list,cb,cls){const w=el('','chips'+((cls||list.some(x=>/^Depart /.test(x)))?' cards':''));list.forEach(x=>{const b=document.createElement('button');b.className='chip';b.textContent=x;b.onclick=()=>cb(x);w.appendChild(b)});return w}
-function qOrigin(){step(1);if(S.txt&&S.txt.origin&&S.origin){delete S.txt.origin;bot(`Flying from <b>${S.origin}</b>, noted.`);return q5()}askText('Where will you fly from? Pick a city or type yours.',['Istanbul','London','Dubai','New York','Singapore'],'Engine: origin airport, used for the flight search (Aviasales and partner APIs). Typed cities are matched to airports by Haiku.',async x=>{const r=await llmStep('origin',x);const code=r&&(r.iata||'').length===3?r.iata.toUpperCase():null;if(api.has('llm_chat')&&!(r&&r.city)&&!code&&!iataOf(x)){bot('I could not find an airport for that. Type a city name (for example London) or a 3-letter airport code.');return qOrigin()}S.origin=(r&&r.city)||x;if(code&&!iataOf(S.origin))S.origin=code;q5()})}
+function qOrigin(){step(1);if(S.txt&&S.txt.origin&&S.origin){delete S.txt.origin;bot(`Flying from <b>${S.origin}</b>, noted.`);return q5()}askText('Where will you fly from? Pick a city or type yours.',['Istanbul','London','Dubai','New York','Singapore'],'Engine: origin airport, used for the flight search (Aviasales and partner APIs). Typed cities are matched to airports by Haiku.',async x=>{const r=await llmStep('origin',x);const code=r&&(r.iata||'').length===3?r.iata.toUpperCase():null;if(api.has('llm_chat')&&!(r&&r.city)&&!code&&!iataOf(x)){const ch=await freeChat(x);if(!ch)qOrigin();return}S.origin=(r&&r.city)||x;if(code&&!iataOf(S.origin))S.origin=code;q5()})}
 function q5(){step(1);if(S.txt&&S.txt.who&&S.who){delete S.txt.who;bot(`Travellers: <b>${S.who}</b>${S.pets?', with a pet':''}.`);return qCabin()}bot('Who is travelling? Enter how many men, women and children, and tick the box if a pet comes along. Then press Continue.','Engine: exact numbers go to the flight and hotel searches, so only flights and stays with room for this group are shown, and they set the guest rules: children remove capsule hotels; pets, adults-only, women-only and men-only use new hotel data fields (guest_policy, pets, children_ok) (Samin, 2026-12-06).');
  const G={men:1,women:1,kids:0,pet:false};
  const txt=()=>[[G.men,'man','men'],[G.women,'woman','women'],[G.kids,'child','children']].filter(x=>x[0]>0).map(x=>x[0]+' '+(x[0]===1?x[1]:x[2])).join(', ')||'nobody yet';
@@ -63,14 +63,13 @@ function q5(){step(1);if(S.txt&&S.txt.who&&S.who){delete S.txt.who;bot(`Travelle
  ONTEXT=async v=>{const r=await llmStep('travellers',v);let n=null;
   if(r){n={men:intP(r.men,0,9),women:intP(r.women,0,9),kids:intP(r.children,0,9),pet:r.pet}}
   else{const t=v.toLowerCase(),g=re=>{const m=t.match(re);return m?+m[1]:null};n={men:g(/(\d+)\s*(?:men|man|male)/),women:g(/(\d+)\s*(?:women|woman|female)/),kids:g(/(\d+)\s*(?:kids?|child|children)/),pet:/\b(pet|dog|cat)\b/.test(t)?true:null};
-   const ad=g(/(\d+)\s*adults?/);if(ad&&n.men==null&&n.women==null){n.men=Math.ceil(ad/2);n.women=Math.floor(ad/2)}
-   if(/\bcouple\b/.test(t)&&n.men==null&&n.women==null){n.men=1;n.women=1}if(/\b(solo|alone|just me|myself)\b/.test(t)&&n.men==null&&n.women==null){n.men=1;n.women=0}}
+   }
   if(n.men==null&&n.women==null&&n.kids==null&&n.pet==null)return false;
   if(n.men!=null)G.men=n.men;if(n.women!=null)G.women=n.women;if(n.kids!=null)G.kids=n.kids;if(typeof n.pet==='boolean')G.pet=n.pet;paint();
   bot('I set <b>'+txt()+(G.pet?', with a pet':'')+'</b>. Change it with the + and − buttons if needed, then press Continue.');return true};
  PEND={sel:new Set([1]),w,anime:false,label:()=>txt()+(G.pet?', with a pet':''),next:()=>{
   if(G.men+G.women+G.kids===0){bot('Please add at least one traveller.');q5();return}
-  S.who=txt();S.men=G.men;S.women=G.women;S.pax=G.men+G.women+G.kids;S.nAd=Math.max(1,G.men+G.women);S.nCh=G.kids;S.kids=G.kids>0;S.pets=G.pet;
+  S.adultsOnly=0;S.who=txt();S.men=G.men;S.women=G.women;S.pax=G.men+G.women+G.kids;S.nAd=Math.max(1,G.men+G.women);S.nCh=G.kids;S.kids=G.kids>0;S.pets=G.pet;
   S.needs=[];if(G.pet)S.needs.push('Travelling with a pet');if(G.men===0&&G.women>0)S.needs.push('Women only');if(G.women===0&&G.men>0)S.needs.push('Men only');
   qCabin()}};setSend()}
 function qCabin(){if(S.txt&&S.txt.cabin&&S.cabin&&S.cabin.length){delete S.txt.cabin;bot(`Cabin: <b>${S.cabin.join(' / ')}</b>.`);return qDates()}
@@ -310,7 +309,7 @@ function q4(){step(5);bot('And your budget per night, per room?','Engine. Budget
  chips(['Budget','Mid','Premium','Luxury','Mixed'],{multi:true,cta:'Continue',next:b=>{S.b=b;qPrice()}})}
 function qPrice(){if(S.pre&&S.pre.price){const p=S.pre.price;delete S.pre.price;setPrice(p.n,p.tier,p.orig);bot(p.tier?`I noted: <b>${p.tier}</b> hotels${p.n?', up to about '+priceTxt(p)+' per night':''}.`:`I noted: up to <b>${priceTxt(p)}</b> per night.`);return q6()}askText('And the most you want to pay per night for a room, ? Type a number (for example 120; I read it as US dollars unless you add £, € or ¥) or pick one. I will keep only stays whose average price per night for your dates fits. Exact prices are always confirmed on the booking site.',['Up to $60','Up to $100','Up to $150','Up to $250','No limit'],'Engine: the maximum price per night is used to filter hotels with the live Agoda price for the stay dates. Hotels with no live price are kept but marked "price not available".',x=>{const mf=moneyFrom(x);
  if(mf&&!mf.cur){askText(`Which currency is <b>${mf.n}</b> a night?`,['US dollars','British pounds','Euros','Japanese yen'],'Engine: a number without a currency is never assumed to be dollars; the planner asks.',async y=>{const code=(String(y).trim().match(/^[A-Za-z]{3}$/)||[''])[0].toUpperCase();const m2=moneyFrom('1 '+y);const cu=m2&&m2.cur||(USD_PER[code]?code:null);
-   if(!cu){const r=await llmStep('revise','the price is '+mf.n+' per night, currency: '+y,{where:'Budget',question:'currency',brief:{pending_price:mf.n}});const rv=r?readRevision(r,{today:todayU(),iataOf,parseDates}):null;if(rv&&rv.changes.price){setPrice(rv.changes.price.n,null,rv.changes.price.orig);bot(`Noted: up to <b>${priceTxt(rv.changes.price)}</b> a night.`);return q6()}bot('I could not tell the currency. Type a 3-letter code such as USD, EUR, GBP or JPY.');return qPrice()}
+   if(!cu){const r=await llmStep('revise','the price is '+mf.n+' per night, currency: '+y,{where:'Budget',question:'currency',brief:{pending_price:mf.n}});const rv=r?readRevision(r,{today:todayU(),iataOf,parseDates,text:'the price is '+mf.n+' per night, currency: '+y}):null;if(rv&&rv.changes.price){setPrice(rv.changes.price.n,null,rv.changes.price.orig);bot(`Noted: up to <b>${priceTxt(rv.changes.price)}</b> a night.`);return q6()}bot('I could not tell the currency. Type a 3-letter code such as USD, EUR, GBP or JPY.');return qPrice()}
    const u=toUsd(mf.n,cu);setPrice(u,null,cu==='USD'?null:{n:mf.n,cur:cu});bot(`Noted: up to <b>${cu==='USD'?'$'+u:money(mf.n,cu)+' (about $'+u+')'}</b> a night. I compare hotel prices in US dollars with an approximate rate.`);q6()});return}
  const n=mf?toUsd(mf.n,mf.cur):0;if(!(n>0)&&!/no limit|unlimited|any|skip/i.test(x)){bot('I did not catch a price. Type a number, for example 120 (and the currency if it is not US dollars), or pick one.');return qPrice()}
  const nl=/no limit|unlimited|any/i.test(x)||!(n>0);setPrice(nl?null:n,null,!nl&&mf.cur!=='USD'?mf:null);if(!nl&&mf.cur!=='USD')bot(`Noted: up to <b>${money(mf.n,mf.cur)}</b> a night, about <b>$${n}</b>. I compare hotel prices in US dollars with an approximate rate.`);q6()})}
@@ -693,14 +692,14 @@ function localAnime(parts){const miss=[];parts.forEach(t=>{const a=animeByName(t
 async function animeIntake(v){const P=PEND;const w=bot('Thinking…');
  const r=await llmStep('revise',v,{where:'Anime',question:LASTQ,brief:{pending_price:S.pendPrice||null},animeList:DB.A.map(a=>a[1])});w.remove();
  if(!r){if(LLMLAST!=='no_credit')bot('The language model did not answer just now, so I read this as anime names only.');localAnime(v.split(/[,;]| and /i).map(x=>x.trim()).filter(Boolean));return}
- const res=readRevision(r,{today:todayU(),iataOf,parseDates});const c=res.changes;
+ const res=readRevision(r,{today:todayU(),iataOf,parseDates,text:v});const c=res.changes;if(res.answer)bot(res.answer);
  const names=[],unknown=[];(c.anime||[]).forEach(t=>{const a=animeByName(t)||DB.A.find(a=>a[1].toLowerCase().includes(t.toLowerCase())&&t.length>=4);a?names.push(a[1]):unknown.push(t)});
  delete c.anime;if(res.askPrice)S.pendPrice=res.askPrice;else if(c.price)S.pendPrice=null;const said=applyBrief(c);names.forEach(n=>selectAnime(P,n));setSend();
  const parts=[];if(names.length)parts.push('anime <b>'+names.join(', ')+'</b>');said.filter(Boolean).forEach(x=>parts.push(x));
  const miss=unknown.length?` I do not have <b>${unknown.join(', ')}</b> in the data bank yet, so I will plan around the others and say so in the plan.`:'';
- if(!parts.length&&!unknown.length){bot(res.clarify||res.answer||'Tell me which anime you love, or describe your trip, for example "2 weeks in April, Demon Slayer, for a couple, from Chicago".');return}
+ if(!parts.length&&!unknown.length){if(res.clarify)bot(res.clarify);else if(!res.answer)bot('I did not find a trip detail in that. Anime is optional: you can tell me where you fly from, when, how many travel, or what kind of stay you like.');return}
  if(P.sel.size&&!res.askPrice&&(said.length||c.price||c.mix||c.stay||c.tr)){bot('I understood: '+parts.join('; ')+'.'+miss+(res.clarify?' '+res.clarify:''));PEND=null;P.w.remove();setSend();P.next([...P.sel]);return}
- bot((parts.length?'I understood: '+parts.join('; ')+'.':'')+miss+(P.sel.size?' Press Continue when you are ready, or tell me more.':' Which anime do you love? Pick one or type its name.')+(res.clarify?' '+res.clarify:''))}
+ bot((parts.length?'I understood: '+parts.join('; ')+'.':'')+miss+(P.sel.size?' Press Continue when you are ready, or tell me more.':' Anime is optional: pick one, type one, or press "Not sure / none".')+(res.clarify?' '+res.clarify:''))}
 function partnerLinks(h){const b=h.booking||{};const o=[];if(b.agoda_url)o.push(['Agoda',b.agoda_url]);if(b.trip_url)o.push(['Trip.com',b.trip_url]);if(b.hotels_url)o.push(['Hotels.com',b.hotels_url]);if(typeof b.booking_url==='string'&&/(^|\.)booking\.com\//.test(b.booking_url.replace(/^https?:\/\//,'')))o.push(['Booking.com',b.booking_url]);return o}
 // arrival half day: no sightseeing unless the flight lands in the morning (then sightseeing starts in the afternoon); unknown landing = noon
 const NOSIGHT=()=>!(S.arrH!=null&&S.arrH<12);
@@ -730,8 +729,11 @@ function applyBrief(c){S.txt=S.txt||{};const said=[];
  if(c.origin){S.origin=c.origin;S.txt.origin=1;said.push('flying from <b>'+c.origin+'</b>')}
  if(c.dates){const d=c.dates;if(d.from&&d.from>=todayU()){S.start=d.from;S.winW=d.to?dayDiff(d.to,d.from):0;S.flex=S.winW>0}if(d.min){S.days=d.min;S.daysMax=Math.max(d.max||d.min,d.min);S.flex=S.flex||S.daysMax>S.days;if(S.N)S.N=S.days}else if(d.from)S.daysMax=S.days;S.evNo=[];S.txt.dates=1;
   said.push((d.from?'start <b>'+fmtD(S.start)+(S.winW>0?' to '+fmtD(d.to):'')+'</b>':'')+(d.min?(d.from?', ':'')+'<b>'+S.days+(S.daysMax>S.days?' to '+S.daysMax:'')+' days</b>':''))}
- if(c.travellers){const t=c.travellers;const nm=(t.men!=null?t.men:(S.men!=null?S.men:1)),nw=(t.women!=null?t.women:(S.women!=null?S.women:1)),nk=(t.kids!=null?t.kids:(S.nCh||0));S.men=nm;S.women=nw;S.pax=nm+nw+nk;S.nAd=Math.max(1,nm+nw);S.nCh=nk;S.kids=nk>0;if(t.pet!=null)S.pets=t.pet;
-  S.who=[[nm,'man','men'],[nw,'woman','women'],[nk,'child','children']].filter(x=>x[0]>0).map(x=>x[0]+' '+(x[0]===1?x[1]:x[2])).join(', ')||S.who;S.needs=[];if(S.pets)S.needs.push('Travelling with a pet');if(nm===0&&nw>0)S.needs.push('Women only');if(nw===0&&nm>0)S.needs.push('Men only');S.txt.who=1;said.push('travellers: <b>'+S.who+'</b>')}
+ if(c.travellers){const t=c.travellers;let nm,nw;const nk=(t.kids!=null?t.kids:(S.nCh||0));
+  if(t.adults){nm=0;nw=0;S.adultsOnly=t.adults;S.men=null;S.women=null}else{nm=t.men!=null?t.men:(S.men!=null?S.men:0);nw=t.women!=null?t.women:(S.women!=null?S.women:0);S.adultsOnly=0;S.men=nm;S.women=nw}
+  const ad=S.adultsOnly||nm+nw;S.pax=ad+nk;S.nAd=Math.max(1,ad);S.nCh=nk;S.kids=nk>0;if(t.pet!=null)S.pets=t.pet;
+  S.who=(S.adultsOnly?[[S.adultsOnly,'adult','adults'],[nk,'child','children']]:[[nm,'man','men'],[nw,'woman','women'],[nk,'child','children']]).filter(x=>x[0]>0).map(x=>x[0]+' '+(x[0]===1?x[1]:x[2])).join(', ')||S.who;
+  S.needs=[];if(S.pets)S.needs.push('Travelling with a pet');if(!S.adultsOnly){if(nm===0&&nw>0)S.needs.push('Women only');if(nw===0&&nm>0)S.needs.push('Men only')}S.txt.who=1;said.push('travellers: <b>'+S.who+'</b>'+(S.adultsOnly?' (I did not assume men or women)':''))}
  if(c.cabin){S.cabin=c.cabin;S.txt.cabin=1;said.push('cabin <b>'+c.cabin.join(' / ')+'</b>')}
  const early=CUR<7;S.pre=S.pre||{};
  if(c.price){if(early)S.pre.price={n:c.price.n,tier:c.price.tier,orig:c.price.orig};else setPrice(c.price.n,c.price.tier,c.price.orig);said.push(c.price.tier&&!c.price.n?'<b>'+c.price.tier+'</b> hotels':'up to <b>'+priceTxt(c.price)+'</b> a night')}
@@ -745,16 +747,17 @@ let CUR=0;
 async function freeChat(v){
  // typed text that no step read itself: the model works out what changed (or asks one question), the step then runs again with it
  const w=bot('Thinking…');
- const ctx={today:todayU(),iataOf,parseDates};
+ const ctx={today:todayU(),iataOf,parseDates,text:v};
  const brief={pending_price:S.pendPrice||null,origin:S.origin,start:S.start?isoD(S.start):null,days:S.days,travellers:S.who,cabin:S.cabin,budget:S.b,mix:S.mix,stay:S.stay,transport:S.tr};
  const r=await llmStep('revise',v,{where:STEPS[CUR],question:LASTQ,brief});
  let res=r?readRevision(r,ctx):{changes:{},clarify:null,answer:null};
  if(!Object.keys(res.changes).length&&!res.clarify)res=readLocal(v,ctx);
  if(res.askPrice)S.pendPrice=res.askPrice;else if(res.changes.price)S.pendPrice=null;
  w.remove();
- const c=res.changes;
+ const c=res.changes;if(res.answer&&Object.keys(c).length)bot(res.answer);
  if(!Object.keys(c).length){
-  bot(res.clarify||res.answer||(r?'I could not tell what you want to change. Tell me, for example, "leave on Feb 5", "fly from London" or "up to $100 a night", or use the buttons.':'I could not read that without the chat connector. Please use the buttons, or type something like "fly from London on Feb 5".'));return}
+  if(res.answer)bot(res.answer);
+  if(res.clarify||!res.answer)bot(res.clarify||(r?'I could not tell what you want to change. Tell me, for example, "leave on Feb 5", "fly from London" or "up to $100 a night", or use the buttons.':'I could not read that without the chat connector. Please use the buttons, or type something like "fly from London on Feb 5".'));return false}
  const said=applyBrief(c);
  const next=whatNext(c,CUR);
  bot('Updated: '+said.filter(Boolean).join('; ')+'.'+(res.clarify?' '+res.clarify:''));
@@ -765,6 +768,7 @@ async function freeChat(v){
  else if(CUR===1&&(!S.origin||!S.who)){go(!S.origin?qOrigin:q5)}
  else if(CUR===2){go(S.start&&S.days?evCheck:qDates)}
  else if(CUR>=4&&CUR<=6){go(!S.mix?q2:!S.stay?q3:!S.b?qPrice:!S.tr?q6:spareStep)}
+ return true
 }
 
 start();
