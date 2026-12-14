@@ -21,3 +21,26 @@ r = chooseStays(hs('u1', 'b'), { price, sold, cap: null }); assert.equal(r.pick[
 // nothing at all
 r = chooseStays(hs('x'), { price, sold, cap: 120 }); assert.equal(r.list.length, 0); assert.equal(r.hidden, 1);
 console.log('stays: all checks passed');
+{
+  const { nextPage } = await import('../src/planner/stays.js');
+  const mk = (id, ...c) => [id, c, 'mid', 8, 1, id];
+  const cats = (h) => h[1], used = new Set();
+  const all = [mk('c1', 'capsule-cyberpunk'), mk('c2', 'capsule-cyberpunk'), mk('c3', 'capsule-cyberpunk'), mk('c4', 'capsule-cyberpunk', 'manga-sleepover'), mk('g1', 'general'), mk('r1', 'ryokan'), mk('c5', 'capsule-cyberpunk'), mk('g2', 'general')];
+  const match = (h) => h[1].includes('capsule-cyberpunk');
+  // the reported case: all top-ranked stays are capsule hotels, the visitor did not ask for capsule only
+  let p1 = nextPage(all, used, { cats, match, onlyCapsule: false }).map((h) => h[0]);
+  assert.equal(p1.length, 3); assert.ok(p1.includes('g1') || p1.includes('r1'), 'one regular option'); assert.ok(p1.filter((x) => x.startsWith('c')).length <= 2);
+  p1.forEach((id) => used.add(all.find((h) => h[0] === id)));
+  const p2 = nextPage(all, used, { cats, match, onlyCapsule: false }).map((h) => h[0]);
+  assert.ok(p2.every((id) => !p1.includes(id)), 'no repeats on the next page'); assert.equal(p2.length, 3);
+  p2.forEach((id) => used.add(all.find((h) => h[0] === id)));
+  const p3 = nextPage(all, used, { cats, match, onlyCapsule: false }).map((h) => h[0]);
+  assert.equal(p1.length + p2.length + p3.length, 8); assert.equal(new Set([...p1, ...p2, ...p3]).size, 8);
+  p3.forEach((id) => used.add(all.find((h) => h[0] === id)));
+  assert.equal(nextPage(all, used, { cats, match }).length, 0, 'nothing left');
+  // capsule only: no contrast forced
+  const only = nextPage(all, new Set(), { cats, match, onlyCapsule: true }).map((h) => h[0]); assert.deepEqual(only, ['c1', 'c2', 'c3']);
+  // fewer than a page left
+  assert.equal(nextPage(all.slice(0, 2), new Set(), { cats, match }).length, 2);
+  console.log('nextPage ok');
+}
