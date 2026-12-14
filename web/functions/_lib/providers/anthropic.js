@@ -42,9 +42,10 @@ const STEP_TOOLS = {
     stay_styles: { type: 'array', items: { type: 'string', enum: ['anime-pilgrimage', 'manga-sleepover', 'otaku-districts', 'capsule-cyberpunk', 'character-themed', 'ryokan'] } },
     transport: { type: ['string', 'null'], enum: ['rail_only', 'rail_taxi', 'rent_car', null] },
     anime_titles: { type: 'array', items: { type: 'string' }, description: 'anime titles the visitor names' },
+    cities_min: { type: ['integer', 'null'], description: 'fewest cities/bases the visitor wants to see ("3-5 cities" = 3)' }, cities_max: { type: ['integer', 'null'], description: 'most cities ("3-5 cities" = 5)' },
     evidence: { type: 'object', description: 'For EVERY field you filled, the exact words copied from the visitor message that state it (same language, same spelling). A field without a quote is thrown away. Never fill a field from a guess, a default or an earlier turn.', properties: {
       origin: { type: ['string', 'null'] }, dates: { type: ['string', 'null'] }, travellers: { type: ['string', 'null'] }, cabin: { type: ['string', 'null'] }, price: { type: ['string', 'null'] },
-      anime: { type: ['string', 'null'] }, stay: { type: ['string', 'null'] }, mix: { type: ['string', 'null'] }, transport: { type: ['string', 'null'] } } },
+      anime: { type: ['string', 'null'] }, stay: { type: ['string', 'null'] }, cities: { type: ['string', 'null'] }, mix: { type: ['string', 'null'] }, transport: { type: ['string', 'null'] } } },
     clarify: { type: ['string', 'null'] }, answer: { type: ['string', 'null'] } } },
   choice: { description: 'Which of the offered options the visitor chose. Copy option texts exactly from the list; empty array if none can be told.', schema: { choices: { type: 'array', items: { type: 'string' } } } },
 };
