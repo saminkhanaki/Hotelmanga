@@ -32,3 +32,26 @@ export function chooseStays(all, { price, sold, cap, limit = 3 }) {
   const list = unk.slice(0, limit);
   return { list, pick: null, over, kind: 'unpriced', hidden };
 }
+
+/**
+ * Next page of stays (default 3) from `ordered` (already filtered by budget and availability, best first), skipping `used`.
+ * Variety: at most 2 of the same type on a page (capsule counts as one type); one slot goes to a regular, non-capsule option
+ * for contrast unless the visitor asked for capsule hotels only. Returns up to `limit` stays, never repeating `used`.
+ * cats(h): category list of a stay. match(h): fits the visitor's chosen style. onlyCapsule: the visitor wants capsule only.
+ */
+export function nextPage(ordered, used, { limit = 3, cats, match, onlyCapsule = false, ranked = true }) {
+  const rem = ordered.filter((h) => !used.has(h));
+  if (!ranked || rem.length <= limit) return rem.slice(0, limit);
+  const isCap = (h) => cats(h).includes('capsule-cyberpunk');
+  const type = (h) => (isCap(h) ? 'capsule' : cats(h)[0] || 'general');
+  const regular = (h) => !isCap(h) && (cats(h).includes('general') || !cats(h).length || !match(h));
+  const picks = [], cnt = {};
+  const add = (h) => { picks.push(h); cnt[type(h)] = (cnt[type(h)] || 0) + 1; };
+  const roomFor = (h) => onlyCapsule || (cnt[type(h)] || 0) < 2;
+  const contrast = onlyCapsule ? null : (rem.find((h) => regular(h) && !match(h)) || rem.find(regular) || null);
+  for (const h of rem) { if (picks.length >= limit - (contrast ? 1 : 0)) break; if (h !== contrast && match(h) && roomFor(h)) add(h); }
+  if (contrast && !picks.includes(contrast)) add(contrast);
+  for (const h of rem) { if (picks.length >= limit) break; if (!picks.includes(h) && roomFor(h)) add(h); }
+  for (const h of rem) { if (picks.length >= limit) break; if (!picks.includes(h)) add(h); } // relax the type limit when there is nothing else
+  return picks;
+}
