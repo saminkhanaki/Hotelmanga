@@ -131,6 +131,9 @@ r = await postK('chat', { step: 'revise', text: 'فارسی هم بلدی؟', br
 globalThis.fetch = haiku([{ type: 'tool_use', input: { arrival_date: '2027-02-09', arrival_time: '18:10', departure_date: null, departure_time: null, evidence: { arrival: 'land in japan on 18:10' } } }]);
 r = await postK('chat', { step: 'flighttimes', text: 'i depart at 6:20 9 feb and will land in japan on 18:10 same day', around: '2027-02-09' }, dataEnv);
 assert.equal(r.body.result.arrival_time, '18:10'); assert.match(JSON.stringify(seen), /Trip date around: 2027-02-09/); assert.match(JSON.stringify(seen.messages), /LANDS in Japan|flighttimes/i);
+globalThis.fetch = haiku([{ type: 'tool_use', input: { days: '[{"day":2,"ids":["a","b"],"why":"close together"}]' } }]);
+r = await postK('chat', { step: 'itinerary', text: '', payload: { region: 'Tokyo', places: [{ id: 'a' }, { id: 'b' }] } }, dataEnv);
+assert.equal(r.body.result.days[0].ids.length, 2); assert.match(JSON.stringify(seen.messages), /Region data/); assert.match(seen.messages[0].content, /"id":"a"/);
 globalThis.fetch = haiku([], { stop_reason: 'max_tokens' });
 r = await postK('chat', { step: 'revise', text: 'x', brief: {} }, dataEnv); assert.equal(r.body.error, 'no_result'); assert.match(r.body.message, /max_tokens/);
 globalThis.fetch = haiku([{ type: 'tool_use', input: { ok: true } }]);
