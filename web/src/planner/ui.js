@@ -1,6 +1,6 @@
 // HotelManga planner (test version). The chat flow, rules and texts are Samin's mock-up (part-4-mockup/planner-mockup.html),
 // running on the real data bank (data/index.json). Live data comes from the /api/* connectors and fails softly.
-import { readRevision, readLocal, whatNext, normalizeTime, maskTime, genderGroup, genderOk, GENDER_WHY, readFlightTimes, checkFlightTimes, fmtEventRange, scanAnime, moneyFrom, toUsd, money, USD_PER, startsToCatch as startsToCatchEv } from './revise.js';
+import { flexMonths, readRevision, readLocal, whatNext, normalizeTime, maskTime, genderGroup, genderOk, GENDER_WHY, readFlightTimes, checkFlightTimes, fmtEventRange, scanAnime, moneyFrom, toUsd, money, USD_PER, startsToCatch as startsToCatchEv } from './revise.js';
 import { buildRequest as buildItinReq, validate as validateItin } from './itinerary.js';
 export function buildDB(index) {
   const short = (t) => t.replace(/\s*\(.*?\)/, '').split(':')[0].trim();
@@ -142,7 +142,7 @@ async function datesFromText(v){const w=bot('Reading your dates…');let N=null;
   const dr=S.winW>0?`start between ${fmtD(N.from)} and ${fmtD(N.to)}`:`start ${fmtD(N.from)}`;
   bot(`Got it: ${dr}, <b>${S.days}${S.daysMax>S.days?' to '+S.daysMax:''} days</b>.`);evCheck()};
  const needDays=()=>ask('For how many days?',['5 days','7 days','10 days','12 days','14 days'],'Engine: dates were read from the typed text; the trip length is still needed.',async x=>{const q=await readDays(x);if(!q){bot('Please give a number of days, for example "10 days".');return needDays()}N.min=q[0];N.max=q[1];fin()});
- const needStart=()=>ask(`${N.min}${N.max>N.min?' to '+N.max:''} days, noted. When do you want to start? (a month or a date)`,['March 2027','April 2027','May 2027','June 2027'],'Engine: trip length read from the typed text; the start is still needed.',async x=>{const q=await readStart(x);if(!q){bot('I could not read a date there. Try "April 3" or just "April".');return needStart()}N.from=q.from;N.to=q.to;fin()});
+ const needStart=()=>ask(`${N.min}${N.max>N.min?' to '+N.max:''} days, noted. When do you want to start? (a month or a date)`,flexMonths(new Date()).map(x=>x.label),'Engine: trip length read from the typed text; the start is still needed.',async x=>{const q=await readStart(x);if(!q){bot('I could not read a date there. Try "April 3" or just "April".');return needStart()}N.from=q.from;N.to=q.to;fin()});
  clearChips();
  if(!N.from)needStart();else if(!N.min)needDays();else fin();return true}
 // everything else Haiku found in the same sentence is remembered once, so those questions are not asked again
@@ -170,15 +170,16 @@ function backRequest(v){const t=v.toLowerCase();if(!/\b(go back|back to|change (
 function qDates(){step(2);if(S.txt&&S.txt.dates&&S.start&&S.days){delete S.txt.dates;bot(`Dates: from <b>${fmtD(S.start)}</b>${S.winW>0?' (any start up to '+fmtD(addD(S.start,S.winW))+')':''}, <b>${S.days}${S.daysMax>S.days?' to '+S.daysMax:''} days</b>.`);return evCheck()}S.winW=0;S.daysMax=null;bot('When do you want to travel?','Engine: exact dates or a flexible month. The planner always also checks 2 days before and after your start date and 2 days shorter or longer than your length, like a flight-search site.');
  chips(['I know my dates','I am flexible'],{next:x=>{if(x[0]==='I am flexible')return qFlex();
   bot('Enter your start date and either the number of days or the end date. Then press Continue.');
-  const st=document.createElement('input');const en=document.createElement('input');st.type=en.type='date';st.value='2027-04-03';let len=10;en.value=isoD(addD(new Date(st.value),len));
+  const st=document.createElement('input');const en=document.createElement('input');st.type=en.type='date';st.min=isoD(todayU());st.value=isoD(addD(todayU(),14));let len=10;en.value=isoD(addD(new Date(st.value),len));
   const w=el(`<div class="card" style="display:grid;gap:8px"><label>Start date <input id="d_st" type="date" value="${st.value}"></label><label>Number of days <button class="chip" id="d_m" style="padding:4px 12px">−</button> <b id="d_n">${len}</b> <button class="chip" id="d_p" style="padding:4px 12px">+</button></label><label>or end date <input id="d_en" type="date" value="${en.value}"></label></div>`);
   const q=i=>w.querySelector(i);const sync=()=>{q('#d_n').textContent=len;q('#d_en').value=isoD(addD(new Date(q('#d_st').value),len))};
   q('#d_m').onclick=()=>{len=Math.max(2,len-1);sync()};q('#d_p').onclick=()=>{len=Math.min(30,len+1);sync()};q('#d_st').onchange=sync;
   q('#d_en').onchange=()=>{len=Math.max(2,Math.min(30,dayDiff(new Date(q('#d_en').value),new Date(q('#d_st').value))));sync()};
   PEND={sel:new Set([1]),w,anime:false,label:()=>`${fmtD(new Date(q('#d_st').value))}, ${len} days`,next:()=>{S.start=new Date(q('#d_st').value);S.days=len;S.flex=false;S.winW=0;evCheck()}};ONTEXT=datesFromText;setSend()}});ONTEXT=datesFromText}
-function qFlex(){bot('Which month would you like to travel in?','Engine: with a flexible choice the flight search checks many more departure days of that month.');
- chips(['March 2027','April 2027','May 2027','June 2027'],{next:m=>{const mon={March:3,April:4,May:5,June:6}[m[0].split(' ')[0]];bot('And for how many days?');
-  chips(['5 days','7 days','10 days','12 days','14 days'],{next:d=>{S.start=UTC(2027,mon,10);S.days=parseInt(d[0]);S.flex=true;S.winW=0;evCheck()}});ONTEXT=datesFromText}});ONTEXT=datesFromText}
+function qFlex(){bot('Which month would you like to travel in?','Engine: with a flexible choice the flight search checks many more departure days of that month. The first month starts about 10 days from today (real date), the rest follow.');
+ const FM=flexMonths(new Date());
+ chips(FM.map(x=>x.label),{next:m=>{const f=FM.find(x=>x.label===m[0])||FM[0];bot('And for how many days?');
+  chips(['5 days','7 days','10 days','12 days','14 days'],{next:d=>{S.start=UTC(f.start.getUTCFullYear(),f.start.getUTCMonth()+1,f.start.getUTCDate());S.days=parseInt(d[0]);S.flex=true;S.winW=0;evCheck()}});ONTEXT=datesFromText}});ONTEXT=datesFromText}
 // ---- flights: up to 5 best combinations from start-2..start+2 outbound and length-2..length+2 return
 async function flights(){step(3);S.txt={};S.cabinShown=null;
  if((S.cabin||[]).length===1&&S.cabin[0]==='Business / First'){S.cabinShown=['Economy','Premium economy'];bot('I found no <b>Business / First</b> fares for these dates, so I am showing <b>Economy and Premium economy</b> instead.','Mock-up simulation of the rule: when nothing is found in a chosen class, say so and show the other classes. The real planner does this from the live flight search result.')}

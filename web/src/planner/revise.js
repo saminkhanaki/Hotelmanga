@@ -184,3 +184,18 @@ export function maskTime(raw) {
   const d = String(raw || '').replace(/[^\d]/g, '').slice(0, 4); if (d.length <= 2) return d;
   return +d.slice(0, 2) > 23 ? d.slice(0, 1) + ':' + d.slice(1, 3) : d.slice(0, 2) + ':' + d.slice(2); // "905" = 9:05, "1435" = 14:35
 }
+
+const MON_NAMES = ['January', 'February', 'March', 'April', 'May', 'June', 'July', 'August', 'September', 'October', 'November', 'December'];
+/** Month options for "I am flexible": start about 10 days after `today` (a Date or {y,m,d}), then the next months.
+ *  The first option starts on that day itself; the others start on the 10th. A month that is almost over (earliest start after the 24th) is skipped. */
+export function flexMonths(today, count = 4, leadDays = 10) {
+  const t = new Date(Date.UTC(today.getUTCFullYear(), today.getUTCMonth(), today.getUTCDate() + leadDays));
+  let y = t.getUTCFullYear(), m = t.getUTCMonth(); const first = t.getUTCDate() <= 24;
+  if (!first) { m++; if (m > 11) { m = 0; y++; } }
+  const out = [];
+  for (let i = 0; i < count; i++) {
+    const mm = (m + i) % 12, yy = y + Math.floor((m + i) / 12);
+    out.push({ label: `${MON_NAMES[mm]} ${yy}`, year: yy, month: mm + 1, start: (i === 0 && first) ? t : new Date(Date.UTC(yy, mm, 10)) });
+  }
+  return out;
+}
