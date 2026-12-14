@@ -109,3 +109,15 @@ const lc = { ...ctx, parseDates: () => ({ from: new Date('2027-02-05T00:00:00Z')
 r = readLocal('I prefer Feb 5 departure from london', lc); assert.equal(r.changes.origin, 'london'); assert.ok(r.changes.dates.from);
 assert.deepEqual(readLocal('hello there', { ...ctx, parseDates: () => ({}) }).changes, {});
 console.log('revise: all checks passed');
+
+// flexible month options start near today, never in the past
+{
+  const { flexMonths } = await import('../src/planner/revise.js');
+  let f = flexMonths(new Date(Date.UTC(2026, 11, 14)));
+  assert.deepEqual(f.map((x) => x.label), ['December 2026', 'January 2027', 'February 2027', 'March 2027']);
+  assert.equal(f[0].start.toISOString().slice(0, 10), '2026-12-24'); assert.equal(f[1].start.toISOString().slice(0, 10), '2027-01-10');
+  f = flexMonths(new Date(Date.UTC(2026, 11, 20))); assert.equal(f[0].label, 'January 2027');
+  f = flexMonths(new Date(Date.UTC(2027, 5, 1))); assert.equal(f[0].label, 'June 2027'); assert.equal(f[0].start.toISOString().slice(0, 10), '2027-06-11');
+  f = flexMonths(new Date(Date.UTC(2026, 10, 25)), 4); assert.deepEqual(f.map((x) => x.label), ['December 2026', 'January 2027', 'February 2027', 'March 2027']);
+  console.log('flexMonths ok');
+}
