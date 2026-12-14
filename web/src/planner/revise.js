@@ -167,3 +167,20 @@ export function genderOk(policy, group) {
   return true;
 }
 export const GENDER_WHY = 'I ask because some hotels in Japan have gender restrictions (for example women-only or men-only floors and capsule hotels). You do not have to say. If you prefer not to, that is fine: I will only consider hotels without gender restrictions.';
+
+/** 24-hour time from what a person types: "14:35", "1435", "9:05", "905", "6.20", also "6:20pm". Returns "HH:MM" or null. */
+export function normalizeTime(x) {
+  const t = String(x || '').trim().toLowerCase().replace(/\s+/g, '');
+  const m = t.match(/^(\d{1,2})(?:[:.h]?(\d{2}))?(am|pm)?$/) || t.match(/^(\d{3,4})(am|pm)?$/);
+  if (!m) return null;
+  let h, mi, ap;
+  if (m.length === 3 && m[1].length >= 3) { const d = m[1].padStart(4, '0'); h = +d.slice(0, 2); mi = +d.slice(2); ap = m[2]; } else { h = +m[1]; mi = m[2] != null ? +m[2] : 0; ap = m[3]; }
+  if (ap === 'pm' && h < 12) h += 12; if (ap === 'am' && h === 12) h = 0;
+  if (h > 23 || mi > 59) return null;
+  return String(h).padStart(2, '0') + ':' + String(mi).padStart(2, '0');
+}
+/** Keeps the box 24-hour while typing: digits only, a colon after the hour. */
+export function maskTime(raw) {
+  const d = String(raw || '').replace(/[^\d]/g, '').slice(0, 4); if (d.length <= 2) return d;
+  return +d.slice(0, 2) > 23 ? d.slice(0, 1) + ':' + d.slice(1, 3) : d.slice(0, 2) + ':' + d.slice(2); // "905" = 9:05, "1435" = 14:35
+}

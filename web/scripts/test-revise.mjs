@@ -1,5 +1,5 @@
 import assert from 'node:assert/strict';
-import { genderGroup, genderOk, GENDER_WHY, readFlightTimes, checkFlightTimes, fmtEventRange, readRevision, readLocal, whatNext, moneyFrom, startsToCatch, scanAnime } from '../src/planner/revise.js';
+import { normalizeTime, maskTime, genderGroup, genderOk, GENDER_WHY, readFlightTimes, checkFlightTimes, fmtEventRange, readRevision, readLocal, whatNext, moneyFrom, startsToCatch, scanAnime } from '../src/planner/revise.js';
 const ctx = { today: new Date('2026-12-14T00:00:00Z'), iataOf: (s) => ({ london: 'LON', lon: 'LON', istanbul: 'IST' })[String(s).toLowerCase()] || null };
 // the reported case: "I prefer Feb 5 departure from london" at the flight step
 let r = readRevision({ origin_city: 'London', origin_iata: 'LON', earliest_start: '2027-02-05', latest_start: '2027-02-05', min_days: null }, ctx);
@@ -99,6 +99,11 @@ assert.equal(genderGroup({ men: null, women: null, adultsOnly: 1 }), 'unknown');
 for (const pol of [null, undefined, 'mixed']) for (const g of ['unknown', 'women', 'men', 'mixed']) assert.ok(genderOk(pol, g));
 assert.ok(!genderOk('women-only', 'unknown')); assert.ok(!genderOk('men-only', 'unknown')); assert.ok(!genderOk('women-only', 'mixed')); assert.ok(!genderOk('women-only', 'men')); assert.ok(genderOk('women-only', 'women')); assert.ok(genderOk('men-only', 'men'));
 assert.match(GENDER_WHY, /gender restrictions/); assert.match(GENDER_WHY, /do not have to say/);
+// ---- 24-hour times, whatever the browser locale
+for (const [a, b] of [['14:35', '14:35'], ['1435', '14:35'], ['9:05', '09:05'], ['905', '09:05'], ['6.20', '06:20'], ['18', '18:00'], ['6:20pm', '18:20'], ['12:05am', '00:05'], ['12pm', '12:00'], ['0000', '00:00'], [' 23:59 ', '23:59']]) assert.equal(normalizeTime(a), b, a);
+for (const bad of ['24:00', '12:60', 'abc', '', null, '1:2:3', '99']) assert.equal(normalizeTime(bad), null, String(bad));
+assert.equal(maskTime('1435'), '14:35'); assert.equal(maskTime('14'), '14'); assert.equal(maskTime('1'), '1'); assert.equal(maskTime('14:3a5'), '14:35'); assert.equal(maskTime('143599'), '14:35'); assert.equal(maskTime('905'), '9:05'); assert.equal(maskTime('9:05'), '9:05'); assert.equal(maskTime('620'), '6:20'); assert.equal(maskTime('0620'), '06:20'); assert.equal(normalizeTime(maskTime('905')), '09:05'); assert.equal(normalizeTime(maskTime('1810')), '18:10');
+assert.ok(checkFlightTimes({ arrDate: '2027-02-09', arrTime: normalizeTime('1810'), depDate: '2027-02-23', depTime: normalizeTime('905') }).ok);
 // local fallback without the model
 const lc = { ...ctx, parseDates: () => ({ from: new Date('2027-02-05T00:00:00Z'), to: new Date('2027-02-05T00:00:00Z') }) };
 r = readLocal('I prefer Feb 5 departure from london', lc); assert.equal(r.changes.origin, 'london'); assert.ok(r.changes.dates.from);
