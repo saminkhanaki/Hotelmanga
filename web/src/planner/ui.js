@@ -1,6 +1,7 @@
 // HotelManga planner (test version). The chat flow, rules and texts are Samin's mock-up (part-4-mockup/planner-mockup.html),
 // running on the real data bank (data/index.json). Live data comes from the /api/* connectors and fails softly.
 import { flexMonths, FLEX_MIN, FLEX_LENS, flexLenFrom, readRevision, readLocal, whatNext, normalizeTime, maskTime, genderGroup, genderOk, GENDER_WHY, readFlightTimes, checkFlightTimes, fmtEventRange, scanAnime, moneyFrom, toUsd, money, USD_PER, startsToCatch as startsToCatchEv } from './revise.js';
+import { chooseStays } from './stays.js';
 import { trimToTotal, buildRequest as buildItinReq, validate as validateItin, validatePlans as validatePlansAI } from './itinerary.js';
 export function buildDB(index) {
   const short = (t) => t.replace(/\s*\(.*?\)/, '').split(':')[0].trim();
@@ -696,19 +697,21 @@ async function hotels(){step(8);let p=getPlan(S.sk||0);
   const pr=h=>prices&&prices[h[5]]&&prices[h[5]].per_night?Math.round(prices[h[5]].per_night):null;
   const sold=h=>!!(prices&&prices[h[5]]&&prices[h[5]].available===false);
   let list=r.hotel.list.filter(h=>!sold(h)),note='';
-  if(prices){const all=r.hotel.all.filter(h=>!sold(h));const ok=all.filter(h=>pr(h)!=null&&(!S.maxNight||pr(h)<=S.maxNight)),unk=all.filter(h=>pr(h)==null);
-   const gone=r.hotel.all.length-all.length;
-   list=[...ok,...unk].slice(0,3);
-   if(gone)note+=`${gone} stay${gone>1?'s are':' is'} sold out for your dates and ${gone>1?'were':'was'} left out. `;
-   if(!ok.length&&S.maxNight){const priced=all.filter(h=>pr(h)!=null).sort((a,b)=>pr(a)-pr(b));if(priced.length){list=[...priced.slice(0,3),...unk].slice(0,3);note+=`No available stay of $${S.maxNight} or less is in this area for your dates. These are the cheapest we found. `}}
+  let over=new Map(),pick=null;
+  if(prices){const cs=chooseStays(r.hotel.all,{price:pr,sold,cap:S.maxNight||null});list=cs.list;over=cs.over;pick=cs.pick;
+   const capTxt=S.maxOrig?money(S.maxOrig.n,S.maxOrig.cur)+' (about $'+S.maxNight+')':'$'+S.maxNight;
+   if(cs.hidden)note+=`${cs.hidden} stay${cs.hidden>1?'s are':' is'} sold out for your dates and ${cs.hidden>1?'were':'was'} left out. `;
+   if(cs.kind==='tolerance')note+=`Nothing in this area is within your ${capTxt} budget for your dates, so these are up to 20% over it (each shows how much). `;
+   if(cs.kind==='fit'&&over.size)note+=`Some options are up to 20% over your ${capTxt} budget; each shows how much. `;
+   if(cs.kind==='none')note+=`No available stay of ${capTxt} or less (or within 20% over) is in this area for your dates. These are the closest options, each shown with how much it is over your budget. `;
    if(list.some(h=>pr(h)==null))note+='Stays marked "availability not confirmed" could not be checked live: please check the booking site before you plan around them. '}
   if(r.hotel.want&&!r.hotel.matched)note=`No stay in your chosen style (${(S.stay||[]).filter(x=>CAT[x]).join(', ')}) is in this area yet. These are the closest. `+note;
   if(note)el(`<div class="fine" style="padding:4px 2px">${note}</div>`);
-  r.chosen=list[0]||null;
-  if(list.length>1)el('<span class="fine">Tap a stay to choose it for your plan (the first one is chosen for you). Check the booking sites first if you like. You can change your choice until you press Continue.</span>','');
+  r.chosen=pick||list[0]||null;
+  if(list.length>1)el('<span class="fine">Tap a stay to choose it for your plan (the first confirmed one is chosen for you). Check the booking sites first if you like. You can change your choice until you press Continue.</span>','');
   const g=el('','cards');
-  list.forEach((h,j)=>{const n=pr(h);const priceHtml=n!=null?`<p class="price"><b>About $${n} per night</b> <span class="fine">average for your dates (Agoda). Check the exact price on the booking site.</span></p>`:`<p class="price"><b>${prices?'Availability not confirmed':'Price not available here'}</b> <span class="fine">${prices?'we could not check this stay live for your dates. Check the booking site.':'check the booking site. Live prices are not connected.'}</span></p>`;
-   const card=gc(g,`<div class="pn"><h4>${h[0]}</h4>${r.hotel.want&&r.hotel.isM(h)?'<span class="badge" style="background:var(--cy);color:#04121a">your style</span>':''}${h[3]?`<span class="badge">${h[3]} · Agoda</span>`:''}</div><p>${h[1].map(c=>`<span class="badge">${catName(c)}</span>`).join('')}<span class="badge">${h[2][0].toUpperCase()+h[2].slice(1)}</span></p><p>About ${h[4]} km from the places, ${r.hotel.u?'by metro or on foot':'by car or taxi'}.</p>${priceHtml}${platButtons(h,prices&&prices[h[5]],stayDates(p,i))}<a class="stay-big" href="/stay/${h[5]}/" target="_blank" rel="noopener">See this stay on HotelManga →</a>`,'hot card '+(j?'':'pick'));card.style.cursor='pointer';card.onclick=e=>{if(e.target.closest('a'))return;r.chosen=h;[...g.children].forEach(c=>c.classList.toggle('pick',c===card))}})}
+  list.forEach((h,j)=>{const n=pr(h);const priceHtml=n!=null?`<p class="price"><b>About $${n} per night</b>${over.get(h)?` <span class="badge" style="background:#ffb86b;color:#201000">$${Math.round(over.get(h))} over your budget</span>`:''} <span class="fine">average for your dates (Agoda). Check the exact price on the booking site.</span></p>`:`<p class="price"><b>${prices?'Availability not confirmed':'Price not available here'}</b> <span class="fine">${prices?'we could not check this stay live for your dates. Check the booking site.':'check the booking site. Live prices are not connected.'}</span></p>`;
+   const card=gc(g,`<div class="pn"><h4>${h[0]}</h4>${r.hotel.want&&r.hotel.isM(h)?'<span class="badge" style="background:var(--cy);color:#04121a">your style</span>':''}${h[3]?`<span class="badge">${h[3]} · Agoda</span>`:''}</div><p>${h[1].map(c=>`<span class="badge">${catName(c)}</span>`).join('')}<span class="badge">${h[2][0].toUpperCase()+h[2].slice(1)}</span></p><p>About ${h[4]} km from the places, ${r.hotel.u?'by metro or on foot':'by car or taxi'}.</p>${priceHtml}${platButtons(h,prices&&prices[h[5]],stayDates(p,i))}<a class="stay-big" href="/stay/${h[5]}/" target="_blank" rel="noopener">See this stay on HotelManga →</a>`,'hot card '+(j?'':'pick'));card.style.cursor='pointer';if(r.chosen===h){[...g.children].forEach(c=>c.classList.remove('pick'));card.classList.add('pick')}card.onclick=e=>{if(e.target.closest('a'))return;r.chosen=h;[...g.children].forEach(c=>c.classList.toggle('pick',c===card))}})}
  bot('Booking buttons are affiliate links: we may earn a commission at no extra cost to you.');
  chips(['Continue with my chosen stays','Change my stay preferences'],{next:s=>{if(s[0].startsWith('Change'))q2();else plan()}})}
 function plan(){step(9);const p=getPlan(S.sk||0);const month=(S.m&&S.m!=='Not sure')?S.m:'your dates';
