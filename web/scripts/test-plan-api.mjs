@@ -131,7 +131,7 @@ r = await postK('chat', { step: 'revise', text: 'فارسی هم بلدی؟', br
 globalThis.fetch = haiku([], { stop_reason: 'max_tokens' });
 r = await postK('chat', { step: 'revise', text: 'x', brief: {} }, dataEnv); assert.equal(r.body.error, 'no_result'); assert.match(r.body.message, /max_tokens/);
 globalThis.fetch = haiku([{ type: 'tool_use', input: { ok: true } }]);
-chk = await (await handleApi(new Request('https://x.test/api/llm-check'), dataEnv)).json(); assert.equal(chk.ok, true); assert.equal(chk.stop_reason, 'tool_use'); assert.equal(chk.answered_model, 'claude-haiku-5-5');
+chk = await (await handleApi(new Request('https://x.test/api/llm-check'), dataEnv)).json(); assert.equal(chk.ok, true); assert.equal(chk.stop_reason, 'tool_use'); assert.equal(chk.answered_model, 'claude-haiku-5-5'); assert.ok(chk.extraction && chk.extraction.text.includes('jujutsu') && 'raw' in chk.extraction && 'meta' in chk.extraction && Array.isArray(chk.extraction.local_anime_scan));
 for (const [st, cat] of [[401, 'key_rejected'], [404, 'model_or_url_not_found'], [400, 'request_rejected'], [529, 'provider_down']]) {
   globalThis.fetch = async (u) => String(u).includes('api.anthropic.com') ? new Response(JSON.stringify({ error: { message: 'x' } }), { status: st }) : realFetch(u);
   chk = await (await handleApi(new Request('https://x.test/api/llm-check'), dataEnv)).json(); assert.equal(chk.category, cat, String(st));
