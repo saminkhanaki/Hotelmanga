@@ -21,19 +21,44 @@ export function moneyFrom(text) {
 const CAP = { budget: 70, mid: 130, premium: 250, luxury: null };
 
 /** r: model result. ctx: {today: Date, iataOf: fn}. Returns {changes, clarify, answer}; changes holds only fields that really change. */
-const norm = (x) => String(x || '').toLowerCase().replace(/\s+/g, ' ').trim();
-/** A field counts only when the model quoted the visitor's own words for it and the quote really is in the text (any language). */
-export const quoted = (text, q) => { const t = norm(text), e = norm(q); return e.length >= 1 && t.includes(e); };
-const GROUPS = { origin: ['origin_city', 'origin_iata'], dates: ['earliest_start', 'latest_start', 'min_days', 'max_days'], travellers: ['men', 'women', 'children', 'adults', 'pet'], cabin: ['cabin'], price: ['max_price_per_night', 'price_currency', 'hotel_tier'], anime: ['anime_titles'], stay: ['stay_styles'], mix: ['culture_mix'], transport: ['transport'] };
+const norm = (x) => String(x || '').toLowerCase().normalize('NFKC').replace(/[\s‌‏‎]+/g, ' ').replace(/[.,;:!?"'“”‘’()\[\]]/g, '').trim();
+/** True when the quote really is in the typed text: exact after tidying case/punctuation, or most of its words are in the text (the model may shorten or reorder a quote, never invent one). */
+export const quoted = (text, q) => {
+  const t = norm(text), e = norm(q); if (!e) return false; if (t.includes(e)) return true;
+  const w = e.split(' ').filter((x) => x.length > 1 || /\d/.test(x)); if (!w.length) return false;
+  return w.filter((x) => t.includes(x)).length / w.length >= 0.75;
+};
+const GROUPS = { origin: ['origin_city', 'origin_iata'], dates: ['earliest_start', 'latest_start', 'min_days', 'max_days'], travellers: ['men', 'women', 'children', 'adults', 'pet'], cabin: ['cabin'], price: ['max_price_per_night', 'price_currency', 'hotel_tier'], anime: ['anime_titles'], stay: ['stay_styles'], mix: ['culture_mix'], transport: ['transport'], cities: ['cities_min', 'cities_max'] };
+/** The model sometimes sends the evidence as a JSON string, or as a list: accept those. */
+function evidenceOf(r) {
+  let e = r.evidence; if (typeof e === 'string') { try { e = JSON.parse(e); } catch { e = null; } }
+  if (Array.isArray(e)) e = Object.fromEntries(e.filter((x) => x && x.field).map((x) => [x.field, x.quote ?? x.text ?? null]));
+  if (!e || typeof e !== 'object') return null;
+  return Object.values(e).some((v) => typeof v === 'string' && v.trim()) ? e : null; // all empty = the model skipped it
+}
+const has = (r, k) => (Array.isArray(r[k]) ? r[k].length > 0 : r[k] !== null && r[k] !== undefined && r[k] !== false);
+/** No evidence object at all (model ignored it): keep only what can be checked in the text itself. */
+function groundedLocally(g, r, text) {
+  const t = norm(text);
+  if (g === 'origin') return [r.origin_city, r.origin_iata].some((x) => x && t.includes(norm(x)));
+  if (g === 'anime') return (r.anime_titles || []).every((x) => norm(x).split(' ').filter((w) => w.length > 2).some((w) => t.includes(w)));
+  if (g === 'cabin') return /econom|business|first class|premium/.test(t);
+  if (g === 'dates') return /\d|jan|feb|mar|apr|may|jun|jul|aug|sep|oct|nov|dec|week|month|weekend|tomorrow|next/.test(t);
+  if (g === 'travellers') return /\d|alone|solo|myself|just me|couple|family|wife|husband|friend|kid|child|partner|girlfriend|boyfriend|two|three|four/.test(t);
+  if (g === 'price') return /\d/.test(t) || /cheap|budget|luxur|mid|premium/.test(t);
+  if (g === 'cities') return /\d/.test(t) || /cities|city|places/.test(t);
+  return false;
+}
 export function readRevision(r0, ctx) {
   const out = { changes: {}, clarify: null, answer: null, dropped: [] };
   if (!r0 || typeof r0 !== 'object') return out;
   let r = r0;
   if (typeof ctx.text === 'string') { // drop every field group the visitor did not actually say
-    r = { ...r0 }; const ev = r0.evidence && typeof r0.evidence === 'object' ? r0.evidence : {};
+    r = { ...r0 }; const ev = evidenceOf(r0);
     for (const [g, keys] of Object.entries(GROUPS)) {
-      const filled = keys.some((k) => { const v = r0[k]; return Array.isArray(v) ? v.length > 0 : v !== null && v !== undefined && v !== false; });
-      if (filled && !quoted(ctx.text, ev[g])) { out.dropped.push(g); for (const k of keys) r[k] = Array.isArray(r0[k]) ? [] : null; }
+      if (!keys.some((k) => has(r0, k))) continue;
+      const ok = ev ? quoted(ctx.text, ev[g]) : groundedLocally(g, r0, ctx.text);
+      if (!ok) { out.dropped.push(g); for (const k of keys) r[k] = Array.isArray(r0[k]) ? [] : null; }
     }
   }
   const c = out.changes;
@@ -57,6 +82,7 @@ export function readRevision(r0, ctx) {
   const st = (Array.isArray(r.stay_styles) ? r.stay_styles : []).map((x) => CAT[x]).filter(Boolean); if (st.length) c.stay = st;
   if (TR[r.transport]) c.tr = TR[r.transport];
   const an = (Array.isArray(r.anime_titles) ? r.anime_titles : []).map((x) => String(x).slice(0, 80)).filter(Boolean).slice(0, 6); if (an.length) c.anime = an;
+  const cmin = int(r.cities_min, 1, 8), cmax = int(r.cities_max, 1, 8) || cmin; if (cmin) c.cities = { min: cmin, max: Math.max(cmin, cmax) };
   if (typeof r.clarify === 'string' && r.clarify.trim() && !Object.keys(c).length) out.clarify = r.clarify.trim().slice(0, 240);
   else if (typeof r.clarify === 'string' && r.clarify.trim()) out.clarify = out.clarify || r.clarify.trim().slice(0, 240);
   if (typeof r.answer === 'string' && r.answer.trim()) out.answer = r.answer.trim().slice(0, 600);
@@ -92,4 +118,10 @@ export function startsToCatch(x, { s0, W, L }) {
   const full = [Math.max(day(x.en) - L + 1, 0), Math.min(day(x.st), W)], ov = [Math.max(day(x.st) - L + 1, 0), Math.min(day(x.en), W)];
   const r = full[0] <= full[1] ? full : ov; if (r[0] > r[1]) return [];
   return [...new Set([r[0], Math.round((r[0] + r[1]) / 2), r[1]])].map(add);
+}
+
+/** Fallback when the model gave nothing usable: anime titles found by name in the text. */
+export function scanAnime(text, titles) {
+  const t = norm(text);
+  return titles.filter((x) => { const n = norm(x).replace(/!/g, ''); const words = n.split(' ').filter((w) => w.length > 2); return t.includes(n) || (words.length >= 2 && words.filter((w) => t.includes(w)).length >= Math.min(words.length, 2) && words.slice(0, 2).every((w) => t.includes(w))); });
 }

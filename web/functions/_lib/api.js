@@ -13,6 +13,10 @@ export async function handleApi(request, env) {
   if (route === 'status') return json({ ok: true, providers: status(env), config: { turnstile_site_key: env.TURNSTILE_SITE_KEY || null, turnstile_required: !!env.TURNSTILE_SECRET, writer: llmEnabled(env), llm_provider: providerName(env) } }); // only yes/no flags and the public site key, never secrets
   if (route === 'llm-check') { // open in a browser: shows whether the language model really answers (never prints keys)
     if (!llmEnabled(env)) return json({ ok: false, enabled: false, provider: providerName(env), hint: 'No key set for the language model.' });
+    const q = (url.searchParams.get('q') || '').slice(0, 300);
+    if (q) { // /api/llm-check?q=<message>: shows exactly what the model returns for a typed message (no keys)
+      try { const prov = providerFor(env, 'llm_chat'); const r = await prov.run(env, { step: 'revise', text: q, where: 'Anime', question: '', brief: {}, animeList: ['Demon Slayer', 'Jujutsu Kaisen', 'Love Live! Sunshine!!'], ip: 'check' }); return json({ ok: !!r.result, raw: r }); } catch (e) { return json({ ok: false, error: String(e && e.message || e).slice(0, 200) }); }
+    }
     try {
       const r = await callTool(env, { role: 'read', system: 'Call the tool with ok=true.', tool: { name: 'ping', description: 'ping', schema: { type: 'object', properties: { ok: { type: 'boolean' } }, required: ['ok'] } }, user: 'ping', maxTokens: 50, timeoutMs: 15000 });
       return json({ ok: !!(r.input && r.input.ok), enabled: true, provider: providerName(env), model: modelFor(env), turnstile_required: !!env.TURNSTILE_SECRET });

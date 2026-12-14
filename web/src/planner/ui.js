@@ -1,6 +1,6 @@
 // HotelManga planner (test version). The chat flow, rules and texts are Samin's mock-up (part-4-mockup/planner-mockup.html),
 // running on the real data bank (data/index.json). Live data comes from the /api/* connectors and fails softly.
-import { readRevision, readLocal, whatNext, moneyFrom, toUsd, money, USD_PER, startsToCatch as startsToCatchEv } from './revise.js';
+import { readRevision, readLocal, whatNext, scanAnime, moneyFrom, toUsd, money, USD_PER, startsToCatch as startsToCatchEv } from './revise.js';
 export function buildDB(index) {
   const short = (t) => t.replace(/\s*\(.*?\)/, '').split(':')[0].trim();
   const A = index.anime.map((a) => [a.id, short(a.title_en), a.location_ids.length]).sort((a, b) => b[2] - a[2]);
@@ -122,7 +122,7 @@ function parseDates(text){const t=String(text).toLowerCase().replace(/,/g,' ').r
  return N}
 let ONTEXT=null; // set while a step reads typed text itself; async, resolves true when it handled the text
 let LASTQ='';let LLMERR=0,LLMLAST=null;
-async function llmStep(step,text,extra){if(!api.has('llm_chat')){console.log('[planner] no llm_chat connector, using the local parser');return null}const r=await api.post('chat',{step,text,...extra});LLMLAST=r&&r.error||null;console.log('[planner] haiku',step,JSON.stringify(text),'->',JSON.stringify(r));if(r&&r.error==='no_credit'&&!LLMERR){LLMERR=1;bot('Your free credit for today is used up, so typing is paused. The buttons still work, and your credit refills tomorrow.')}else if(r&&r.error&&!LLMERR){LLMERR=1;bot('The language model could not answer ('+r.error+(r.message?': '+r.message:'')+'). I will read what I can with simple rules; the buttons always work.')}return r&&!r.error&&r.result?r.result:null}
+async function llmStep(step,text,extra){if(!api.has('llm_chat')){console.log('[planner] no llm_chat connector, using the local parser');return null}const r=await api.post('chat',{step,text,...extra});LLMLAST=r&&r.error||null;console.log('[planner] haiku',step,JSON.stringify(text),'->',JSON.stringify(r));if(r&&r.error==='no_credit'&&!LLMERR){LLMERR=1;bot('Your free credit for today is used up, so typing is paused. The buttons still work, and your credit refills tomorrow.')}else if(r&&r.error&&LLMERR!==String(r.error+r.message)){LLMERR=String(r.error+r.message);bot('The language model could not answer ('+r.error+(r.message?': '+r.message:'')+'). I will read what I can with simple rules; the buttons always work.')}return r&&!r.error&&r.result?r.result:null}
 const isoP=x=>/^\d{4}-\d{2}-\d{2}$/.test(x||'')?new Date(x+'T00:00:00Z'):null;
 const intP=(x,lo,hi)=>Number.isInteger(x)&&x>=lo&&x<=hi?x:null;
 let PRE=null;
@@ -692,12 +692,18 @@ function localAnime(parts){const miss=[];parts.forEach(t=>{const a=animeByName(t
 async function animeIntake(v){const P=PEND;const w=bot('Thinking…');
  const r=await llmStep('revise',v,{where:'Anime',question:LASTQ,brief:{pending_price:S.pendPrice||null},animeList:DB.A.map(a=>a[1])});w.remove();
  if(!r){if(LLMLAST!=='no_credit')bot('The language model did not answer just now, so I read this as anime names only.');localAnime(v.split(/[,;]| and /i).map(x=>x.trim()).filter(Boolean));return}
- const res=readRevision(r,{today:todayU(),iataOf,parseDates,text:v});const c=res.changes;if(res.answer)bot(res.answer);
+ const ictx={today:todayU(),iataOf,parseDates,text:v};
+ const res=readRevision(r,ictx);const c=res.changes;if(res.answer)bot(res.answer);
+ let usedLocal=false;
+ if(!Object.keys(c).length&&!res.answer&&!res.clarify){ // the model gave nothing usable: read what plain rules can, and say so
+  const lc=readLocal(v,ictx).changes,sc=scanAnime(v,DB.A.map(a=>a[1]));Object.assign(c,lc);if(sc.length)c.anime=[...(c.anime||[]),...sc];usedLocal=Object.keys(c).length>0;
+  console.log('[planner] model gave nothing usable; dropped groups:',res.dropped,'raw:',JSON.stringify(r).slice(0,400));
+  if(usedLocal)bot('The language model did not give a usable reading, so I read only the clear parts myself.')}
  const names=[],unknown=[];(c.anime||[]).forEach(t=>{const a=animeByName(t)||DB.A.find(a=>a[1].toLowerCase().includes(t.toLowerCase())&&t.length>=4);a?names.push(a[1]):unknown.push(t)});
  delete c.anime;if(res.askPrice)S.pendPrice=res.askPrice;else if(c.price)S.pendPrice=null;const said=applyBrief(c);names.forEach(n=>selectAnime(P,n));setSend();
  const parts=[];if(names.length)parts.push('anime <b>'+names.join(', ')+'</b>');said.filter(Boolean).forEach(x=>parts.push(x));
  const miss=unknown.length?` I do not have <b>${unknown.join(', ')}</b> in the data bank yet, so I will plan around the others and say so in the plan.`:'';
- if(!parts.length&&!unknown.length){if(res.clarify)bot(res.clarify);else if(!res.answer)bot('I did not find a trip detail in that. Anime is optional: you can tell me where you fly from, when, how many travel, or what kind of stay you like.');return}
+ if(!parts.length&&!unknown.length){if(res.clarify)bot(res.clarify);else if(!res.answer)bot(res.dropped.length?'I could not confirm '+res.dropped.join(', ')+' from your own words, so I left it out. Please say it again a little more directly.':'The language model returned nothing I can use for that message. Please try again, or use the buttons.');return}
  if(P.sel.size&&!res.askPrice&&(said.length||c.price||c.mix||c.stay||c.tr)){bot('I understood: '+parts.join('; ')+'.'+miss+(res.clarify?' '+res.clarify:''));PEND=null;P.w.remove();setSend();P.next([...P.sel]);return}
  bot((parts.length?'I understood: '+parts.join('; ')+'.':'')+miss+(P.sel.size?' Press Continue when you are ready, or tell me more.':' Anime is optional: pick one, type one, or press "Not sure / none".')+(res.clarify?' '+res.clarify:''))}
 function partnerLinks(h){const b=h.booking||{};const o=[];if(b.agoda_url)o.push(['Agoda',b.agoda_url]);if(b.trip_url)o.push(['Trip.com',b.trip_url]);if(b.hotels_url)o.push(['Hotels.com',b.hotels_url]);if(typeof b.booking_url==='string'&&/(^|\.)booking\.com\//.test(b.booking_url.replace(/^https?:\/\//,'')))o.push(['Booking.com',b.booking_url]);return o}
@@ -734,6 +740,7 @@ function applyBrief(c){S.txt=S.txt||{};const said=[];
   const ad=S.adultsOnly||nm+nw;S.pax=ad+nk;S.nAd=Math.max(1,ad);S.nCh=nk;S.kids=nk>0;if(t.pet!=null)S.pets=t.pet;
   S.who=(S.adultsOnly?[[S.adultsOnly,'adult','adults'],[nk,'child','children']]:[[nm,'man','men'],[nw,'woman','women'],[nk,'child','children']]).filter(x=>x[0]>0).map(x=>x[0]+' '+(x[0]===1?x[1]:x[2])).join(', ')||S.who;
   S.needs=[];if(S.pets)S.needs.push('Travelling with a pet');if(!S.adultsOnly){if(nm===0&&nw>0)S.needs.push('Women only');if(nw===0&&nm>0)S.needs.push('Men only')}S.txt.who=1;said.push('travellers: <b>'+S.who+'</b>'+(S.adultsOnly?' (I did not assume men or women)':''))}
+ if(c.cities){S.cities=c.cities;said.push('<b>'+(c.cities.min===c.cities.max?c.cities.min:c.cities.min+' to '+c.cities.max)+' cities</b> (noted as a preference)')}
  if(c.cabin){S.cabin=c.cabin;S.txt.cabin=1;said.push('cabin <b>'+c.cabin.join(' / ')+'</b>')}
  const early=CUR<7;S.pre=S.pre||{};
  if(c.price){if(early)S.pre.price={n:c.price.n,tier:c.price.tier,orig:c.price.orig};else setPrice(c.price.n,c.price.tier,c.price.orig);said.push(c.price.tier&&!c.price.n?'<b>'+c.price.tier+'</b> hotels':'up to <b>'+priceTxt(c.price)+'</b> a night')}

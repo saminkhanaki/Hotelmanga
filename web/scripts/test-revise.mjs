@@ -1,5 +1,5 @@
 import assert from 'node:assert/strict';
-import { readRevision, readLocal, whatNext, moneyFrom, startsToCatch } from '../src/planner/revise.js';
+import { readRevision, readLocal, whatNext, moneyFrom, startsToCatch, scanAnime } from '../src/planner/revise.js';
 const ctx = { today: new Date('2026-12-14T00:00:00Z'), iataOf: (s) => ({ london: 'LON', lon: 'LON', istanbul: 'IST' })[String(s).toLowerCase()] || null };
 // the reported case: "I prefer Feb 5 departure from london" at the flight step
 let r = readRevision({ origin_city: 'London', origin_iata: 'LON', earliest_start: '2027-02-05', latest_start: '2027-02-05', min_days: null }, ctx);
@@ -47,12 +47,41 @@ r = readRevision({ adults: 1, evidence: { travellers: 'alone, just me' } }, { ..
 assert.equal(r.changes.travellers.adults, 1); assert.equal(r.changes.travellers.men, null); assert.equal(r.changes.travellers.women, null);
 // a quote that is not in the text drops the field, a missing quote too, in any language
 r = readRevision({ earliest_start: '2027-03-01', latest_start: '2027-03-31', evidence: { dates: 'in March' } }, { ...ctx, text: 'I like ryokan' }); assert.ok(!r.changes.dates);
-r = readRevision({ cabin: ['Economy'], evidence: {} }, { ...ctx, text: 'economy please' }); assert.ok(!r.changes.cabin);
+r = readRevision({ cabin: ['Economy'], evidence: { cabin: 'business' } }, { ...ctx, text: 'economy please' }); assert.ok(!r.changes.cabin); r = readRevision({ cabin: ['Economy'], evidence: {} }, { ...ctx, text: 'hello' }); assert.ok(!r.changes.cabin);
 r = readRevision({ max_price_per_night: 120, price_currency: 'GBP', evidence: { price: '120 £' } }, { ...ctx, text: 'less than 120 £ per night' }); assert.equal(r.changes.price.orig.cur, 'GBP');
 r = readRevision({ origin_city: 'London', origin_iata: 'LON', evidence: { origin: 'لندن' } }, { ...ctx, text: 'از لندن می‌رویم' }); assert.equal(r.changes.origin, 'London');
 // no anime, only advice: stay style kept, anime stays empty, the model's own answer is passed on
 r = readRevision({ stay_styles: ['capsule-cyberpunk'], anime_titles: [], answer: 'Capsule hotels in Shinjuku suit that look.', clarify: 'When do you want to go?', evidence: { stay: 'cyberpunk hotels' } }, { ...ctx, text: 'I want cyberpunk hotels' });
 assert.deepEqual(r.changes.stay, ['Capsule / Cyberpunk']); assert.ok(!r.changes.anime); assert.match(r.answer, /Capsule/); assert.match(r.clarify, /When/);
+// ---- regression: realistic messages must keep their stated details, whatever shape the model's evidence has
+const M1 = 'I wanna trip to Japan in February. for about 2 weeks and i want to see 3-5 different cities. also jujutsu kaisen and love live sunshine are my favorite animes';
+const base1 = { earliest_start: '2027-02-01', latest_start: '2027-02-28', min_days: 14, max_days: 14, cities_min: 3, cities_max: 5, anime_titles: ['Jujutsu Kaisen', 'Love Live! Sunshine!!'] };
+const ev1 = { dates: 'in February. for about 2 weeks', cities: '3-5 different cities', anime: 'jujutsu kaisen and love live sunshine' };
+const shapes = { exact: ev1, 'json string': JSON.stringify(ev1), shortened: { dates: 'February', cities: '3-5 cities', anime: 'jujutsu kaisen' }, 'upper/punct': { dates: 'IN FEBRUARY, for about 2 weeks!', cities: '3-5 different cities.', anime: 'Jujutsu Kaisen and Love Live Sunshine' }, 'list form': [{ field: 'dates', quote: 'February' }, { field: 'cities', quote: '3-5 different cities' }, { field: 'anime', quote: 'jujutsu kaisen' }], 'all-null evidence': { dates: null, cities: null, anime: null }, 'no evidence at all': undefined };
+for (const [name, evidence] of Object.entries(shapes)) {
+  const x = readRevision({ ...base1, evidence }, { ...ctx, text: M1 });
+  assert.ok(x.changes.dates && x.changes.dates.min === 14 && iso(x.changes.dates.from) === '2027-02-01', name + ': dates');
+  assert.deepEqual(x.changes.cities, { min: 3, max: 5 }, name + ': cities');
+  assert.deepEqual(x.changes.anime, ['Jujutsu Kaisen', 'Love Live! Sunshine!!'], name + ': anime');
+  assert.equal(x.changes.origin, undefined, name + ': origin stays empty');
+}
+// invented fields are still dropped in every shape (origin never said)
+for (const evidence of [{ origin: 'Sydney', dates: 'February' }, { dates: 'February' }, undefined, '{"dates":"February"}']) {
+  const x = readRevision({ ...base1, origin_city: 'Sydney', origin_iata: 'SYD', evidence }, { ...ctx, text: M1, iataOf: (z) => ({ sydney: 'SYD', syd: 'SYD' })[String(z).toLowerCase()] || null });
+  assert.equal(x.changes.origin, undefined, 'origin Sydney must be dropped: ' + JSON.stringify(evidence));
+}
+// earlier screenshots
+const M3 = '2 weeks in april, demon slayer, for a couple, departure from Chicago with an economy flight and mid range hotels like less than 110 $/night';
+let x3 = readRevision({ earliest_start: '2027-04-01', latest_start: '2027-04-30', min_days: 14, max_days: 14, adults: 2, origin_city: 'Chicago', origin_iata: 'CHI', cabin: ['Economy'], hotel_tier: 'mid', max_price_per_night: 110, price_currency: 'USD', anime_titles: ['Demon Slayer'], evidence: { dates: '2 weeks in april', travellers: 'a couple', origin: 'from Chicago', cabin: 'economy flight', price: 'less than 110 $/night', anime: 'demon slayer' } }, { ...ctx, text: M3, iataOf: (z) => ({ chi: 'CHI', chicago: 'CHI' })[String(z).toLowerCase()] || null });
+assert.deepEqual(Object.keys(x3.changes).sort(), ['anime', 'cabin', 'dates', 'origin', 'price', 'travellers']);
+const M4 = 'March, love live sunshine, a couple from london, economy, less than 120 GBP/night';
+let x4 = readRevision({ earliest_start: '2027-03-01', latest_start: '2027-03-31', adults: 2, origin_city: 'London', cabin: ['Economy'], max_price_per_night: 120, price_currency: 'GBP', anime_titles: ['Love Live! Sunshine!!'], evidence: { dates: 'March', travellers: 'a couple', origin: 'london', cabin: 'economy', price: '120 GBP/night', anime: 'love live sunshine' } }, { ...ctx, text: M4 });
+assert.equal(x4.changes.price.orig.cur, 'GBP'); assert.equal(x4.changes.origin, 'London'); assert.ok(x4.changes.anime);
+// Persian chat: an answer with no fields passes straight through
+let x5 = readRevision({ answer: 'بله، فارسی بلدم. چه سفری مد نظر دارید؟', evidence: {} }, { ...ctx, text: 'فارسی هم بلدی؟' }); assert.match(x5.answer, /بله/);
+// when the model returns nothing usable, titles are still found by name
+const titles = ['Demon Slayer', 'Jujutsu Kaisen', 'Love Live! Sunshine!!', 'One Piece'];
+assert.deepEqual(scanAnime(M1, titles), ['Jujutsu Kaisen', 'Love Live! Sunshine!!']); assert.deepEqual(scanAnime('hi there', titles), []);
 // local fallback without the model
 const lc = { ...ctx, parseDates: () => ({ from: new Date('2027-02-05T00:00:00Z'), to: new Date('2027-02-05T00:00:00Z') }) };
 r = readLocal('I prefer Feb 5 departure from london', lc); assert.equal(r.changes.origin, 'london'); assert.ok(r.changes.dates.from);
