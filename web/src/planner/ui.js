@@ -608,12 +608,7 @@ let AIR=null;
  good.forEach((k,gi)=>{const p=getPlan(k);const LET='ABC'[gi]+' · ';const route=p.regions.map(r=>r.city+' '+r.nights).join(' → ');
   const c=gc(gridEl,`<h4>${LET+info[k][0]}</h4><p><b>${route}</b></p><p>${info[k][1]}${(p.ai&&p.ai.regions.some(f=>p.regions.filter(x=>x.pf===f.pf).reduce((a,x)=>a+x.nights,0)<f.nights))?' <i>Adjusted to fit your flight times.</i>':''}</p><p>${p.count} places to visit</p><button class="go" style="margin-top:8px">Pick this</button>`,'card');
   c.querySelector('button').onclick=()=>{[...log.querySelectorAll('.card')].forEach(x=>x.style.display='none');user(LET+info[k][0]);S.sk=k;edit(k)}});
- if(good.length<3){bot('Want to add another anime? I will then build the plan'+(good.length===2?'':'s')+' I could not make.');
-  chips(['Add another anime','No, I will pick from these'],{next:x=>{if(x[0]!=='Add another anime')return;[...log.querySelectorAll('.card')].forEach(y=>y.style.display='none');
-   bot('Which one? Pick from these, or type a name below.','Engine: adds titles to the brief and re-runs the whole plan.');
-   const rest=DB.A.map(a=>a[1]).filter(a=>!(S.anime||[]).includes(a)).slice(0,6);
-   chips(rest,{viaSend:true,anime:true,next:y=>{S.anime=[...(S.anime||[]).filter(a=>a!=='Not sure / none'),...y];spareStep()}})}})}
- else el('<button class="go ghost">Show me others</button>').onclick=()=>bot('Other route sets are not available in this test version yet. You can change your answers by typing below.')}
+ if(good.length>=3) el('<button class="go ghost">Show me others</button>').onclick=()=>bot('Other route sets are not available in this test version yet. You can change your answers by typing below.')}
 async function edit(i){bot('Great choice. Next, your stays. If you want anything changed in the plan, just type it below at any time.','Engine: no edit buttons; a typed change goes to Haiku, which updates the brief, and the engine re-runs (Samin, 2026-12-06).');await refine(getPlan(i));hotels()}
 
 // ---- Haiku lays out the days of each stay (module itinerary.js validates everything it returns)
