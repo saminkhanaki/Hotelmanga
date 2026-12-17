@@ -1,0 +1,62 @@
+{
+  "id": "marunouchi-hotel",
+  "type": "hotel",
+  "country": "JP",
+  "status": "verified",
+  "sources": [
+    {
+      "url": "https://www.google.com/maps/place/Marunouchi+Hotel/data=!4m10!3m9!1s0x60188bf922c5e9a5:0xa6ac4691a8e0bb1e!5m2!4m1!1i2!8m2!3d35.683357!4d139.766589!16s%2Fg%2F1td4k31h!19sChIJpenFIvmLGGARHrvgqJFGrKY?authuser=0",
+      "supports": "Google Maps place page: address, category, check-in and check-out times",
+      "accessed": "2026-12-17"
+    }
+  ],
+  "verified_by": "Samin",
+  "verified_on": "2026-12-17",
+  "updated": "2026-12-17",
+  "notes": "Check-in 15:00. Check-out 12:00. Extra point: ordinary hotel",
+  "name_en": "Marunouchi Hotel",
+  "categories": [
+    "anime-pilgrimage",
+    "general"
+  ],
+  "prefecture": "Tokyo",
+  "city": "Chiyoda",
+  "lat": 35.683357,
+  "lng": 139.766589,
+  "coord_source": "maps-link",
+  "agoda_hotel_id": 51495,
+  "booking": {
+    "booking_url": null,
+    "agoda_url": "https://www.agoda.com/partners/partnersearch.aspx?hid=51495",
+    "trip_url": null,
+    "hotels_url": null
+  },
+  "anime_ids": [
+    "death-note",
+    "jujutsu-kaisen",
+    "weathering-with-you",
+    "your-name"
+  ],
+  "listed_on_stay": false,
+  "pet_friendly": false,
+  "allows_children": true,
+  "is_capsule": false,
+  "children_note": "Children of any age are welcome. Children 6 years and above will be charged as adults at this property. Cots and extra beds are not available at this property.",
+  "gender_policy": "mixed",
+  "cluster_scores": [
+    {
+      "cluster_id": "c006",
+      "extra_direct": false,
+      "extra_points": 0
+    }
+  ],
+  "base_score": {
+    "D": 38.1,
+    "C": 24.8,
+    "A": 13.5,
+    "F": 0,
+    "R": 0,
+    "total": 76.4,
+    "computed_on": "2026-12-17"
+  }
+}

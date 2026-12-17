@@ -1,0 +1,64 @@
+{
+  "id": "ayun-takayama-central-hotel",
+  "type": "hotel",
+  "country": "JP",
+  "status": "verified",
+  "sources": [
+    {
+      "url": "http://ayun.seishingroup.co.jp/",
+      "supports": "hotel page: room and bath photos plus facilities | Maps place page: address and category plus check-in and check-out times",
+      "accessed": "2026-12-17"
+    },
+    {
+      "url": "https://www.google.com/maps/place/Ayun+Takayama+Central+Hotel/@36.1436786,137.2527954,17z/data=!4m2!3m1!1s0x6002bb29dcfa6e31:0x1278767f2916ccec",
+      "supports": "hotel page: room and bath photos plus facilities | Maps place page: address and category plus check-in and check-out times",
+      "accessed": "2026-12-17"
+    }
+  ],
+  "verified_by": "Samin",
+  "verified_on": "2026-12-17",
+  "updated": "2026-12-17",
+  "notes": "Check-in 15:00 / check-out 10:00. 0.55 km from centre. Extra point: ordinary hotel",
+  "name_en": "Ayun Takayama Central Hotel",
+  "categories": [
+    "anime-pilgrimage",
+    "general"
+  ],
+  "prefecture": "Gifu",
+  "city": "Takayama",
+  "lat": 36.1436786,
+  "lng": 137.2527954,
+  "coord_source": "maps-link",
+  "agoda_hotel_id": 97539139,
+  "booking": {
+    "booking_url": null,
+    "agoda_url": "https://www.agoda.com/partners/partnersearch.aspx?hid=97539139",
+    "trip_url": null,
+    "hotels_url": null
+  },
+  "anime_ids": [
+    "hyouka"
+  ],
+  "listed_on_stay": false,
+  "pet_friendly": false,
+  "allows_children": true,
+  "is_capsule": false,
+  "children_note": "Maps lists the hotel as kid-friendly; no age or bed-sharing rule stated.",
+  "gender_policy": "mixed",
+  "cluster_scores": [
+    {
+      "cluster_id": "c002",
+      "extra_direct": false,
+      "extra_points": 0
+    }
+  ],
+  "base_score": {
+    "D": 32.6,
+    "C": 14.7,
+    "A": 16,
+    "F": 0,
+    "R": 0,
+    "total": 63.3,
+    "computed_on": "2026-12-17"
+  }
+}

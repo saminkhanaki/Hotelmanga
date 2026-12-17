@@ -1,0 +1,69 @@
+{
+  "id": "super-hotel-mito",
+  "type": "hotel",
+  "country": "JP",
+  "status": "verified",
+  "sources": [
+    {
+      "url": "https://www.agoda.com/super-hotel-mito_2/hotel/ibaraki-jp.html",
+      "supports": "Agoda: rooms/photos/house rules | Maps: address/category/location | hotel website: house rules",
+      "accessed": "2026-12-17"
+    },
+    {
+      "url": "https://www.google.com/maps/place/Super+Hotel+Mito/@36.379680799999996,140.4600752,17z/data=!3m1!4b1!4m6!3m5!1s0x60222446708e58a9:0x42d3aed8fe2c367f!8m2!3d36.379680799999996!4d140.4600752!16s%2Fg%2F1tfsn2r3?hl=en",
+      "supports": "Agoda: rooms/photos/house rules | Maps: address/category/location | hotel website: house rules",
+      "accessed": "2026-12-17"
+    },
+    {
+      "url": "https://www.superhotel.co.jp/s_hotels/mito/",
+      "supports": "Agoda: rooms/photos/house rules | Maps: address/category/location | hotel website: house rules",
+      "accessed": "2026-12-17"
+    }
+  ],
+  "verified_by": "Samin",
+  "verified_on": "2026-12-17",
+  "updated": "2026-12-17",
+  "notes": "Check-in from 15:00 / check-out until 10:00 (Agoda). 12.57 km from centre. Second source: hotel website checked. Extra point: ordinary hotel",
+  "name_en": "Super Hotel Mito",
+  "categories": [
+    "anime-pilgrimage",
+    "general"
+  ],
+  "prefecture": "Ibaraki",
+  "city": "Mito",
+  "lat": 36.379680799999996,
+  "lng": 140.4600752,
+  "coord_source": "maps-link",
+  "agoda_hotel_id": 15526246,
+  "booking": {
+    "booking_url": null,
+    "agoda_url": "https://www.agoda.com/super-hotel-mito_2/hotel/ibaraki-jp.html",
+    "trip_url": null,
+    "hotels_url": null
+  },
+  "anime_ids": [
+    "girls-und-panzer"
+  ],
+  "listed_on_stay": false,
+  "pet_friendly": false,
+  "allows_children": true,
+  "is_capsule": false,
+  "children_note": "Agoda lists children of any age as welcome.",
+  "gender_policy": "mixed",
+  "cluster_scores": [
+    {
+      "cluster_id": "c013",
+      "extra_direct": false,
+      "extra_points": 0
+    }
+  ],
+  "base_score": {
+    "D": 28.7,
+    "C": 0,
+    "A": 20,
+    "F": 0,
+    "R": 0,
+    "total": 48.8,
+    "computed_on": "2026-12-17"
+  }
+}

@@ -1,0 +1,69 @@
+{
+  "id": "hakone-onsen-sanso-nakamura",
+  "type": "hotel",
+  "country": "JP",
+  "status": "verified",
+  "sources": [
+    {
+      "url": "https://www.agoda.com/hakone-onsen-sanso-nakamura/hotel/hakone-jp.html",
+      "supports": "Agoda: rooms/photos/rules | Maps: address/category/location | property site: pet/children rules",
+      "accessed": "2026-12-17"
+    },
+    {
+      "url": "https://www.google.com/maps/place/Hakone+Onsen+Sanso+Nakamura/@35.262372,139.0145374,17z/data=!3m1!4b1!4m6!3m5!1s0x60199f0e20a537fb:0x9e10e5c1ceb91715!8m2!3d35.262372!4d139.0145374!16s%2Fg%2F1tg_lpj5?hl=en",
+      "supports": "Agoda: rooms/photos/rules | Maps: address/category/location | property site: pet/children rules",
+      "accessed": "2026-12-17"
+    },
+    {
+      "url": "https://hpdsp.jp/hakonesanso-nakamura/",
+      "supports": "Agoda: rooms/photos/rules | Maps: address/category/location | property site: pet/children rules",
+      "accessed": "2026-12-17"
+    }
+  ],
+  "verified_by": "Samin",
+  "verified_on": "2026-12-17",
+  "updated": "2026-12-17",
+  "notes": "Check-in from 15:00 / check-out until 10:00 (Agoda). 3.62 km from centre. Agoda lists pets as not allowed. Agoda plan (2027-02-01): Japanese Triple Room (Max 2 adults); some room options exclude children; extra bed required for children. Extra point: strong ryokan",
+  "name_en": "Hakone Onsen Sanso Nakamura",
+  "categories": [
+    "anime-pilgrimage",
+    "ryokan"
+  ],
+  "prefecture": "Kanagawa",
+  "city": "Hakone",
+  "lat": 35.262372,
+  "lng": 139.0145374,
+  "coord_source": "maps-link",
+  "agoda_hotel_id": 289684,
+  "booking": {
+    "booking_url": null,
+    "agoda_url": "https://www.agoda.com/hakone-onsen-sanso-nakamura/hotel/hakone-jp.html",
+    "trip_url": null,
+    "hotels_url": null
+  },
+  "anime_ids": [
+    "neon-genesis-evangelion"
+  ],
+  "listed_on_stay": false,
+  "pet_friendly": false,
+  "allows_children": true,
+  "is_capsule": false,
+  "children_note": "Agoda lists children of any age as welcome. Agoda adds: infants under 1 yr stay free with existing bedding; cot/crib on request subject to availability; children aged 1+ need an extra bed; extra beds may cost more.",
+  "gender_policy": "mixed",
+  "cluster_scores": [
+    {
+      "cluster_id": "c018",
+      "extra_direct": false,
+      "extra_points": 3
+    }
+  ],
+  "base_score": {
+    "D": 33.2,
+    "C": 5.1,
+    "A": 14.7,
+    "F": 0,
+    "R": 0,
+    "total": 52.9,
+    "computed_on": "2026-12-17"
+  }
+}

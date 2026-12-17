@@ -1,0 +1,70 @@
+{
+  "id": "hotel-heritage-hanno-sta",
+  "type": "hotel",
+  "country": "JP",
+  "status": "verified",
+  "sources": [
+    {
+      "url": "https://www.agoda.com/hotel-heritage-hanno-sta_2/hotel/saitama-jp.html",
+      "supports": "Agoda: photos/rating/times/rules | Maps: address/category/location/status | official site: pet/children rules",
+      "accessed": "2026-12-17"
+    },
+    {
+      "url": "https://www.google.com/maps/place/Hotel+Heritage+Hanno/@35.8511939,139.3196011,17z/data=!3m1!4b1!4m6!3m5!1s0x6019264bd19b9dbd:0x277c252f1df3a252!8m2!3d35.8511939!4d139.3196011!16s%2Fg%2F1tl0xd1f?hl=en",
+      "supports": "Agoda: photos/rating/times/rules | Maps: address/category/location/status | official site: pet/children rules",
+      "accessed": "2026-12-17"
+    },
+    {
+      "url": "https://hanno-heritagehotel.com/",
+      "supports": "Agoda: photos/rating/times/rules | Maps: address/category/location/status | official site: pet/children rules",
+      "accessed": "2026-12-17"
+    }
+  ],
+  "verified_by": "Samin",
+  "verified_on": "2026-12-17",
+  "updated": "2026-12-17",
+  "notes": "Check-in from 14:00 / check-out until 11:00 (Agoda). 12.48 km from centre. Agoda lists pets as not allowed. Agoda plan: Single room, Smoking (B 18.9 square meters, WIFI available in all rooms) (Max 2 adults); children allowed on plan; extra bed required for children. Booking.com blocked access; Trip.com property page not matched without a browser. Extra point: ordinary hotel",
+  "name_en": "Hotel Heritage Hanno Sta.",
+  "categories": [
+    "anime-pilgrimage",
+    "general"
+  ],
+  "prefecture": "Saitama",
+  "city": "Hanno",
+  "lat": 35.8511939,
+  "lng": 139.3196011,
+  "coord_source": "maps-link",
+  "agoda_hotel_id": 15395919,
+  "booking": {
+    "booking_url": null,
+    "agoda_url": "https://www.agoda.com/hotel-heritage-hanno-sta_2/hotel/saitama-jp.html",
+    "trip_url": null,
+    "hotels_url": null
+  },
+  "anime_ids": [
+    "demon-slayer",
+    "my-neighbor-totoro"
+  ],
+  "listed_on_stay": false,
+  "pet_friendly": false,
+  "allows_children": true,
+  "is_capsule": false,
+  "children_note": "Agoda lists children of any age as welcome.",
+  "gender_policy": "mixed",
+  "cluster_scores": [
+    {
+      "cluster_id": "c035",
+      "extra_direct": false,
+      "extra_points": 0
+    }
+  ],
+  "base_score": {
+    "D": 28.8,
+    "C": 0.2,
+    "A": 20,
+    "F": 0,
+    "R": 0,
+    "total": 49,
+    "computed_on": "2026-12-17"
+  }
+}

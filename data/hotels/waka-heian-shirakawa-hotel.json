@@ -1,0 +1,69 @@
+{
+  "id": "waka-heian-shirakawa-hotel",
+  "type": "hotel",
+  "country": "JP",
+  "status": "verified",
+  "sources": [
+    {
+      "url": "https://www.agoda.com/rinn-heian-shirakawa-h30889493/hotel/kyoto-jp.html",
+      "supports": "Agoda: rooms/photos/house rules | Maps: address/category/location | hotel website: house rules",
+      "accessed": "2026-12-17"
+    },
+    {
+      "url": "https://www.google.com/maps/place/Waka+Heian+Shirakawa+Hotel/@35.0100919,135.7808846,17z/data=!3m1!4b1!4m6!3m5!1s0x600109810e9b163b:0x2fca6e12559989c!8m2!3d35.0100919!4d135.7808846!16s%2Fg%2F11kqdfzkn6?hl=en",
+      "supports": "Agoda: rooms/photos/house rules | Maps: address/category/location | hotel website: house rules",
+      "accessed": "2026-12-17"
+    },
+    {
+      "url": "https://waka-hotels.com/heianshirakawa/",
+      "supports": "Agoda: rooms/photos/house rules | Maps: address/category/location | hotel website: house rules",
+      "accessed": "2026-12-17"
+    }
+  ],
+  "verified_by": "Samin",
+  "verified_on": "2026-12-17",
+  "updated": "2026-12-17",
+  "notes": "Check-in from 15:00 / check-out until 11:00 (Agoda). 0.63 km from centre. Second source: hotel website checked. Agoda lists non-smoking rooms. Extra point: ordinary hotel",
+  "name_en": "Waka Heian Shirakawa Hotel",
+  "categories": [
+    "anime-pilgrimage",
+    "general"
+  ],
+  "prefecture": "Kyoto",
+  "city": "Kyoto",
+  "lat": 35.0100919,
+  "lng": 135.7808846,
+  "coord_source": "maps-link",
+  "agoda_hotel_id": 42245165,
+  "booking": {
+    "booking_url": null,
+    "agoda_url": "https://www.agoda.com/rinn-heian-shirakawa-h30889493/hotel/kyoto-jp.html",
+    "trip_url": null,
+    "hotels_url": null
+  },
+  "anime_ids": [
+    "k-on"
+  ],
+  "listed_on_stay": false,
+  "pet_friendly": false,
+  "allows_children": true,
+  "is_capsule": false,
+  "children_note": "Agoda lists children of any age as welcome.",
+  "gender_policy": "mixed",
+  "cluster_scores": [
+    {
+      "cluster_id": "c016",
+      "extra_direct": false,
+      "extra_points": 0
+    }
+  ],
+  "base_score": {
+    "D": 32.3,
+    "C": 16.5,
+    "A": 17.4,
+    "F": 0,
+    "R": 0,
+    "total": 66.2,
+    "computed_on": "2026-12-17"
+  }
+}

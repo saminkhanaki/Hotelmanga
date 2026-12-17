@@ -1,0 +1,71 @@
+{
+  "id": "hotel-kyotology",
+  "type": "hotel",
+  "country": "JP",
+  "status": "verified",
+  "sources": [
+    {
+      "url": "https://www.agoda.com/kyotology/hotel/kyoto-jp.html",
+      "supports": "Agoda: rooms/photos/rules | Maps: address/open status | property site: pet/children",
+      "accessed": "2026-12-17"
+    },
+    {
+      "url": "https://www.google.com/maps/place/HOTEL+KYOTOLOGY/@34.9867202,135.7732965,17z/data=!3m1!4b1!4m6!3m5!1s0x60010f6ab3bdbf25:0x7688c1c11506bcc6!8m2!3d34.9867202!4d135.7732965!16s%2Fg%2F11j4k68yjs?hl=en",
+      "supports": "Agoda: rooms/photos/rules | Maps: address/open status | property site: pet/children",
+      "accessed": "2026-12-17"
+    },
+    {
+      "url": "https://kyotology.com/",
+      "supports": "Agoda: rooms/photos/rules | Maps: address/open status | property site: pet/children",
+      "accessed": "2026-12-17"
+    }
+  ],
+  "verified_by": "Samin",
+  "verified_on": "2026-12-17",
+  "updated": "2026-12-17",
+  "notes": "Check-in from 16:00 / check-out until 11:00 (Agoda). 5.82 km from centre. Agoda lists pets as not allowed. Agoda plan: Superior: 1 Bed King (Max 2 adults); children allowed on plan; extra bed required for children. Extra point: design theme",
+  "name_en": "HOTEL KYOTOLOGY",
+  "categories": [
+    "anime-pilgrimage",
+    "character-themed"
+  ],
+  "prefecture": "Kyoto",
+  "city": "Kyoto",
+  "lat": 34.9867202,
+  "lng": 135.7732965,
+  "coord_source": "maps-link",
+  "agoda_hotel_id": 67803280,
+  "booking": {
+    "booking_url": null,
+    "agoda_url": "https://www.agoda.com/kyotology/hotel/kyoto-jp.html",
+    "trip_url": null,
+    "hotels_url": null
+  },
+  "anime_ids": [
+    "demon-slayer",
+    "k-on",
+    "sound-euphonium"
+  ],
+  "listed_on_stay": false,
+  "pet_friendly": false,
+  "allows_children": true,
+  "is_capsule": false,
+  "children_note": "Agoda lists children of any age as welcome.",
+  "gender_policy": "mixed",
+  "cluster_scores": [
+    {
+      "cluster_id": "c022",
+      "extra_direct": false,
+      "extra_points": 1
+    }
+  ],
+  "base_score": {
+    "D": 24.6,
+    "C": 14.5,
+    "A": 13.2,
+    "F": 0,
+    "R": 0,
+    "total": 52.3,
+    "computed_on": "2026-12-17"
+  }
+}

@@ -1,0 +1,69 @@
+{
+  "id": "ryokan-yunosako",
+  "type": "hotel",
+  "country": "JP",
+  "status": "verified",
+  "sources": [
+    {
+      "url": "https://www.agoda.com/ryokan-yunosako/hotel/minamioguni-jp.html",
+      "supports": "Agoda: rooms/photos/rules | Maps: address/category/location | property site: pet/children rules",
+      "accessed": "2026-12-17"
+    },
+    {
+      "url": "https://www.google.com/maps/place/Ryokan+Yunosako/@33.0817665,131.1236779,17z/data=!3m1!4b1!4m6!3m5!1s0x3541309e9f3011e1:0x53ff8c99a3b98a6c!8m2!3d33.0817665!4d131.1236779!16s%2Fg%2F1tk1wtzk?hl=en",
+      "supports": "Agoda: rooms/photos/rules | Maps: address/category/location | property site: pet/children rules",
+      "accessed": "2026-12-17"
+    },
+    {
+      "url": "http://www.yunosako.com/",
+      "supports": "Agoda: rooms/photos/rules | Maps: address/category/location | property site: pet/children rules",
+      "accessed": "2026-12-17"
+    }
+  ],
+  "verified_by": "Samin",
+  "verified_on": "2026-12-17",
+  "updated": "2026-12-17",
+  "notes": "Check-in from 14:30 / check-out until 10:30 (Agoda). 27.43 km from centre. Agoda lists pets as not allowed. Agoda plan grid (2027-02-01): no bookable room plan. Extra point: strong ryokan",
+  "name_en": "Ryokan Yunosako",
+  "categories": [
+    "anime-pilgrimage",
+    "ryokan"
+  ],
+  "prefecture": "Kumamoto",
+  "city": "Minamioguni",
+  "lat": 33.0817665,
+  "lng": 131.1236779,
+  "coord_source": "maps-link",
+  "agoda_hotel_id": 39339872,
+  "booking": {
+    "booking_url": null,
+    "agoda_url": "https://www.agoda.com/ryokan-yunosako/hotel/minamioguni-jp.html",
+    "trip_url": null,
+    "hotels_url": null
+  },
+  "anime_ids": [
+    "attack-on-titan"
+  ],
+  "listed_on_stay": false,
+  "pet_friendly": false,
+  "allows_children": true,
+  "is_capsule": false,
+  "children_note": "Agoda lists children of any age as welcome. Agoda adds: infants aged 0-2 yrs stay free with existing bedding; cot/crib on request subject to availability; children aged 3-12 yrs need an extra bed; extra beds may cost more.",
+  "gender_policy": "mixed",
+  "cluster_scores": [
+    {
+      "cluster_id": "c020",
+      "extra_direct": false,
+      "extra_points": 3
+    }
+  ],
+  "base_score": {
+    "D": 26.1,
+    "C": 1.3,
+    "A": 20,
+    "F": 0,
+    "R": 0,
+    "total": 47.5,
+    "computed_on": "2026-12-17"
+  }
+}

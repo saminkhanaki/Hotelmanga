@@ -1,0 +1,71 @@
+{
+  "id": "hotel-2177053",
+  "type": "hotel",
+  "country": "JP",
+  "status": "verified",
+  "sources": [
+    {
+      "url": "https://www.agoda.com/tobitaso/hotel/ibaraki-jp.html",
+      "supports": "Agoda: rooms/photos/house rules | Maps: address/category/location | hotel website: house rules",
+      "accessed": "2026-12-17"
+    },
+    {
+      "url": "https://www.google.com/maps/place/%E3%81%A8%E3%81%B3%E3%81%9F%E8%8D%98/@36.330618,140.58829799999998,17z/data=!3m1!4b1!4m6!3m5!1s0x60223165ae0b5a35:0xecfc97750d8ad11a!8m2!3d36.330618!4d140.58829799999998!16s%2Fg%2F1thp82rl?hl=en",
+      "supports": "Agoda: rooms/photos/house rules | Maps: address/category/location | hotel website: house rules",
+      "accessed": "2026-12-17"
+    },
+    {
+      "url": "https://tobitaso.com/",
+      "supports": "Agoda: rooms/photos/house rules | Maps: address/category/location | hotel website: house rules",
+      "accessed": "2026-12-17"
+    }
+  ],
+  "verified_by": "Samin",
+  "verified_on": "2026-12-17",
+  "updated": "2026-12-17",
+  "notes": "Check-in from 15:00 / check-out until 10:00 (Agoda). 2.02 km from centre. Second source: hotel website checked. Agoda lists a smoke-free property. Extra point: manga|ryokan",
+  "name_en": "とびた荘 #小学生以下は宿泊不可#",
+  "name_jp": "とびた荘",
+  "categories": [
+    "anime-pilgrimage",
+    "ryokan",
+    "manga-sleepover"
+  ],
+  "prefecture": "Ibaraki",
+  "city": "Oarai",
+  "lat": 36.330618,
+  "lng": 140.58829799999998,
+  "coord_source": "maps-link",
+  "agoda_hotel_id": 2177053,
+  "booking": {
+    "booking_url": null,
+    "agoda_url": "https://www.agoda.com/tobitaso/hotel/ibaraki-jp.html",
+    "trip_url": null,
+    "hotels_url": null
+  },
+  "anime_ids": [
+    "girls-und-panzer"
+  ],
+  "listed_on_stay": false,
+  "pet_friendly": false,
+  "allows_children": false,
+  "is_capsule": false,
+  "children_note": "Agoda states that children are not allowed at this property. Minimum guest age is 18.",
+  "gender_policy": "mixed",
+  "cluster_scores": [
+    {
+      "cluster_id": "c013",
+      "extra_direct": false,
+      "extra_points": 5
+    }
+  ],
+  "base_score": {
+    "D": 34,
+    "C": 8.9,
+    "A": 18,
+    "F": 0,
+    "R": 0,
+    "total": 60.9,
+    "computed_on": "2026-12-17"
+  }
+}

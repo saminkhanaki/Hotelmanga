@@ -1,0 +1,74 @@
+{
+  "id": "richmond-hotel-tokyo-suidobashi",
+  "type": "hotel",
+  "country": "JP",
+  "status": "verified",
+  "sources": [
+    {
+      "url": "https://www.agoda.com/richmond-hotel-tokyo-suidobashi/hotel/tokyo-jp.html",
+      "supports": "Agoda: rooms/photos/rules | Maps: address/category/location | property site: pet/children rules | Booking.com: house rules",
+      "accessed": "2026-12-17"
+    },
+    {
+      "url": "https://www.google.com/maps/place/Richmond+Hotel+Tokyo+Suidobashi/@35.7061506,139.7545447,17z/data=!3m1!4b1!4m6!3m5!1s0x60188c38fe1d361f:0x22f1647770f41847!8m2!3d35.7061506!4d139.7545447!16s%2Fg%2F11b5vthzr7?hl=en",
+      "supports": "Agoda: rooms/photos/rules | Maps: address/category/location | property site: pet/children rules | Booking.com: house rules",
+      "accessed": "2026-12-17"
+    },
+    {
+      "url": "https://richmondhotel.jp/suidobashi/",
+      "supports": "Agoda: rooms/photos/rules | Maps: address/category/location | property site: pet/children rules | Booking.com: house rules",
+      "accessed": "2026-12-17"
+    },
+    {
+      "url": "https://www.booking.com/hotel/jp/richmond-tokyo-suidobashi.html",
+      "supports": "Agoda: rooms/photos/rules | Maps: address/category/location | property site: pet/children rules | Booking.com: house rules",
+      "accessed": "2026-12-17"
+    }
+  ],
+  "verified_by": "Samin",
+  "verified_on": "2026-12-17",
+  "updated": "2026-12-17",
+  "notes": "Check-in from 14:00 / check-out until 11:00 (Agoda). 2.69 km from centre. Agoda lists pets as not allowed. Service animals welcome (Agoda); ordinary pets not allowed. Agoda plan grid (2027-02-01): no bookable room plan. Extra point: ordinary hotel",
+  "name_en": "Richmond Hotel Tokyo Suidobashi",
+  "categories": [
+    "anime-pilgrimage",
+    "general"
+  ],
+  "prefecture": "Tokyo",
+  "city": "Bunkyō",
+  "lat": 35.7061506,
+  "lng": 139.7545447,
+  "coord_source": "maps-link",
+  "agoda_hotel_id": 9791527,
+  "booking": {
+    "booking_url": null,
+    "agoda_url": "https://www.agoda.com/richmond-hotel-tokyo-suidobashi/hotel/tokyo-jp.html",
+    "trip_url": null,
+    "hotels_url": null
+  },
+  "anime_ids": [
+    "weathering-with-you"
+  ],
+  "listed_on_stay": false,
+  "pet_friendly": false,
+  "allows_children": true,
+  "is_capsule": false,
+  "children_note": "Agoda lists children of any age as welcome. Agoda adds: infants under 1 yr stay free with existing bedding; cot/crib on request subject to availability; children aged 1+ need an extra bed; extra beds may cost more. Property site provides children's amenities for bed-sharing elementary-and-under guests.",
+  "gender_policy": "mixed",
+  "cluster_scores": [
+    {
+      "cluster_id": "c017",
+      "extra_direct": false,
+      "extra_points": 0
+    }
+  ],
+  "base_score": {
+    "D": 41.9,
+    "C": 24.1,
+    "A": 16.9,
+    "F": 0,
+    "R": 0,
+    "total": 82.9,
+    "computed_on": "2026-12-17"
+  }
+}

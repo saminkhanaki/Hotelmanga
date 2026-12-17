@@ -1,0 +1,74 @@
+{
+  "id": "hotel-1899-tokyo",
+  "type": "hotel",
+  "country": "JP",
+  "status": "verified",
+  "sources": [
+    {
+      "url": "https://www.agoda.com/hotel-1899-tokyo/hotel/tokyo-jp.html",
+      "supports": "Agoda: rooms/photos/house rules | Maps: address/category/location | hotel website: house rules",
+      "accessed": "2026-12-17"
+    },
+    {
+      "url": "https://www.google.com/maps/place/1899+Hotel/@35.6624336,139.7539037,17z/data=!3m1!4b1!4m6!3m5!1s0x60188bc02226b81b:0x7fb504bccc34f7dd!8m2!3d35.6624336!4d139.7539037!16s%2Fg%2F11gghd66xk?hl=en",
+      "supports": "Agoda: rooms/photos/house rules | Maps: address/category/location | hotel website: house rules",
+      "accessed": "2026-12-17"
+    },
+    {
+      "url": "https://1899.jp/hotels/tokyo/",
+      "supports": "Agoda: rooms/photos/house rules | Maps: address/category/location | hotel website: house rules",
+      "accessed": "2026-12-17"
+    }
+  ],
+  "verified_by": "Samin",
+  "verified_on": "2026-12-17",
+  "updated": "2026-12-17",
+  "notes": "Check-in from 15:00 / check-out until 12:00 (Agoda). 1.96 km from centre. Second source: hotel website checked. Agoda lists a smoke-free property. Extra point: tea theme",
+  "name_en": "Hotel 1899 Tokyo",
+  "categories": [
+    "anime-pilgrimage",
+    "character-themed"
+  ],
+  "prefecture": "Tokyo",
+  "city": "Minato",
+  "lat": 35.6624336,
+  "lng": 139.7539037,
+  "coord_source": "maps-link",
+  "agoda_hotel_id": 4641007,
+  "booking": {
+    "booking_url": null,
+    "agoda_url": "https://www.agoda.com/hotel-1899-tokyo/hotel/tokyo-jp.html",
+    "trip_url": null,
+    "hotels_url": null
+  },
+  "anime_ids": [
+    "death-note",
+    "jujutsu-kaisen",
+    "sailor-moon",
+    "spirited-away",
+    "weathering-with-you",
+    "your-name"
+  ],
+  "listed_on_stay": false,
+  "pet_friendly": false,
+  "allows_children": true,
+  "is_capsule": false,
+  "children_note": "Agoda lists children of any age as welcome.",
+  "gender_policy": "mixed",
+  "cluster_scores": [
+    {
+      "cluster_id": "c015",
+      "extra_direct": false,
+      "extra_points": 2
+    }
+  ],
+  "base_score": {
+    "D": 37.1,
+    "C": 24.1,
+    "A": 11.3,
+    "F": 0,
+    "R": 0,
+    "total": 72.5,
+    "computed_on": "2026-12-17"
+  }
+}

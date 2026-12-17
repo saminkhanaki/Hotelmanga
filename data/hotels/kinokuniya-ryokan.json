@@ -1,0 +1,59 @@
+{
+  "id": "kinokuniya-ryokan",
+  "type": "hotel",
+  "country": "JP",
+  "status": "verified",
+  "sources": [
+    {
+      "url": "https://www.google.com/maps/place/Kinokuniya+Ryokan/data=!4m10!3m9!1s0x60184efd04fca95b:0x9ee98f982a5e101f!5m2!4m1!1i2!8m2!3d35.3084458!4d139.4852189!16s%2Fg%2F1tf02fjs!19sChIJW6n8BP1OGGARHxBeKpiP6Z4?authuser=0",
+      "supports": "Google Maps place page: address, category, check-in and check-out times",
+      "accessed": "2026-12-17"
+    }
+  ],
+  "verified_by": "Samin",
+  "verified_on": "2026-12-17",
+  "updated": "2026-12-17",
+  "notes": "Check-in 16:00. Check-out 10:00. Extra point: ryokan",
+  "name_en": "Kinokuniya Ryokan",
+  "categories": [
+    "anime-pilgrimage",
+    "ryokan"
+  ],
+  "prefecture": "Kanagawa",
+  "city": "Fujisawa",
+  "lat": 35.3084458,
+  "lng": 139.4852189,
+  "coord_source": "maps-link",
+  "agoda_hotel_id": 16365478,
+  "booking": {
+    "booking_url": null,
+    "agoda_url": "https://www.agoda.com/partners/partnersearch.aspx?hid=16365478",
+    "trip_url": null,
+    "hotels_url": null
+  },
+  "anime_ids": [
+    "slam-dunk"
+  ],
+  "listed_on_stay": false,
+  "pet_friendly": false,
+  "allows_children": true,
+  "is_capsule": false,
+  "children_note": "Children of all ages are welcome; children 6+ charged as adults; cribs and extra beds not available",
+  "gender_policy": "mixed",
+  "cluster_scores": [
+    {
+      "cluster_id": "c008",
+      "extra_direct": false,
+      "extra_points": 2
+    }
+  ],
+  "base_score": {
+    "D": 32.1,
+    "C": 9.7,
+    "A": 12,
+    "F": 0,
+    "R": 0,
+    "total": 53.9,
+    "computed_on": "2026-12-17"
+  }
+}

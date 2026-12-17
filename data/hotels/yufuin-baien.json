@@ -1,0 +1,70 @@
+{
+  "id": "yufuin-baien",
+  "type": "hotel",
+  "country": "JP",
+  "status": "verified",
+  "sources": [
+    {
+      "url": "https://www.agoda.com/ryokan-meien-to-meisui-no-yado-baien/hotel/yufu-jp.html",
+      "supports": "Agoda: photos/rating/times/rules | Maps: address/category/location/status | official site: pet/children rules",
+      "accessed": "2026-12-17"
+    },
+    {
+      "url": "https://www.google.com/maps/place/Yufuin+Baien+GARDEN+RESORT/@33.2588424,131.3696594,17z/data=!3m1!4b1!4m6!3m5!1s0x3546ae7a9426ed6b:0x33e13638827c91e3!8m2!3d33.2588424!4d131.3696594!16s%2Fg%2F1tdxypz6?hl=en",
+      "supports": "Agoda: photos/rating/times/rules | Maps: address/category/location/status | official site: pet/children rules",
+      "accessed": "2026-12-17"
+    },
+    {
+      "url": "https://www.yufuin-baien.com/",
+      "supports": "Agoda: photos/rating/times/rules | Maps: address/category/location/status | official site: pet/children rules",
+      "accessed": "2026-12-17"
+    }
+  ],
+  "verified_by": "Samin",
+  "verified_on": "2026-12-17",
+  "updated": "2026-12-17",
+  "notes": "Check-in from 15:00 / check-out until 10:30 (Agoda). 13.04 km from centre. The property site states that pets are not accepted for stays. Agoda plan: Family Room for 5 People (Max 2 adults); children allowed on plan; extra bed required for children. Booking.com blocked access; Trip.com property page not matched without a browser. Extra point: strong ryokan",
+  "name_en": "Yufuin Baien",
+  "categories": [
+    "anime-pilgrimage",
+    "ryokan"
+  ],
+  "prefecture": "Oita",
+  "city": "Yufu",
+  "lat": 33.2588424,
+  "lng": 131.3696594,
+  "coord_source": "maps-link",
+  "agoda_hotel_id": 1155918,
+  "booking": {
+    "booking_url": null,
+    "agoda_url": "https://www.agoda.com/ryokan-meien-to-meisui-no-yado-baien/hotel/yufu-jp.html",
+    "trip_url": null,
+    "hotels_url": null
+  },
+  "anime_ids": [
+    "demon-slayer",
+    "suzume"
+  ],
+  "listed_on_stay": false,
+  "pet_friendly": false,
+  "allows_children": true,
+  "is_capsule": false,
+  "children_note": "Agoda lists children of any age as welcome. The property site adds that co-sleeping rules are mentioned; free child-stay conditions are mentioned.",
+  "gender_policy": "mixed",
+  "cluster_scores": [
+    {
+      "cluster_id": "c033",
+      "extra_direct": false,
+      "extra_points": 3
+    }
+  ],
+  "base_score": {
+    "D": 28.7,
+    "C": 1.9,
+    "A": 20,
+    "F": 0,
+    "R": 0,
+    "total": 50.5,
+    "computed_on": "2026-12-17"
+  }
+}

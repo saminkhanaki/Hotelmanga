@@ -1,0 +1,69 @@
+{
+  "id": "the-prince-hakone-lake-ashinoko",
+  "type": "hotel",
+  "country": "JP",
+  "status": "verified",
+  "sources": [
+    {
+      "url": "https://www.agoda.com/the-prince-hakone-lake-ashinoko/hotel/hakone-jp.html",
+      "supports": "Agoda: rooms/photos/rules | Maps: address/category/location | property site: pet/children rules",
+      "accessed": "2026-12-17"
+    },
+    {
+      "url": "https://www.google.com/maps/place/The+Prince+Hakone+Lake+Ashinoko/@35.2136536,139.0081143,17z/data=!3m1!4b1!4m6!3m5!1s0x601998e77df56503:0x1036ea8b0477f7f2!8m2!3d35.2136536!4d139.0081143!16s%2Fg%2F11fr62mvsh?hl=en",
+      "supports": "Agoda: rooms/photos/rules | Maps: address/category/location | property site: pet/children rules",
+      "accessed": "2026-12-17"
+    },
+    {
+      "url": "https://www.princehotels.co.jp/the_prince_hakone/",
+      "supports": "Agoda: rooms/photos/rules | Maps: address/category/location | property site: pet/children rules",
+      "accessed": "2026-12-17"
+    }
+  ],
+  "verified_by": "Samin",
+  "verified_on": "2026-12-17",
+  "updated": "2026-12-17",
+  "notes": "Check-in from 15:00 / check-out until 11:00 (Agoda). 1.87 km from centre. Agoda lists pets as not allowed. Service animals welcome (Agoda); ordinary pets not allowed. Agoda plan (2027-02-01): Superior Twin Room for 4 People - Non-Smoking (Max 2 adults); children allowed; free band 0-5 yrs; extra bed required for children. Extra point: ordinary hotel",
+  "name_en": "The Prince Hakone Lake Ashinoko",
+  "categories": [
+    "anime-pilgrimage",
+    "general"
+  ],
+  "prefecture": "Kanagawa",
+  "city": "Hakone",
+  "lat": 35.2136536,
+  "lng": 139.0081143,
+  "coord_source": "maps-link",
+  "agoda_hotel_id": 196931,
+  "booking": {
+    "booking_url": null,
+    "agoda_url": "https://www.agoda.com/the-prince-hakone-lake-ashinoko/hotel/hakone-jp.html",
+    "trip_url": null,
+    "hotels_url": null
+  },
+  "anime_ids": [
+    "neon-genesis-evangelion"
+  ],
+  "listed_on_stay": false,
+  "pet_friendly": false,
+  "allows_children": true,
+  "is_capsule": false,
+  "children_note": "Agoda lists children of any age as welcome. Agoda adds: infants aged 0-2 yrs stay free with existing bedding; cot/crib on request subject to availability; children aged 3-5 yrs stay free with existing bedding; extra beds may cost more.",
+  "gender_policy": "mixed",
+  "cluster_scores": [
+    {
+      "cluster_id": "c018",
+      "extra_direct": false,
+      "extra_points": 0
+    }
+  ],
+  "base_score": {
+    "D": 34.1,
+    "C": 5.6,
+    "A": 13.3,
+    "F": 0,
+    "R": 0,
+    "total": 53,
+    "computed_on": "2026-12-17"
+  }
+}

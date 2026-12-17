@@ -1,0 +1,75 @@
+{
+  "id": "ooedo-onsen-monogatari-premium-saiki-bekkan",
+  "type": "hotel",
+  "country": "JP",
+  "status": "verified",
+  "sources": [
+    {
+      "url": "https://www.agoda.com/saiki-bekkan/hotel/misasa-jp.html",
+      "supports": "Agoda property page: photos/rating/times/house rules | Maps place page: address/category/location/open status | property site: checked for pet/children rules and facilities | Booking.com: house rules/pet and child policy cross-check",
+      "accessed": "2026-12-17"
+    },
+    {
+      "url": "https://www.google.com/maps/place/Ooedo+Onsen+Premium+Saiki+Annex/@35.413734,133.890387,17z/data=!3m1!4b1!4m6!3m5!1s0x3555db92316b1ba9:0x628bd0546cf24c39!8m2!3d35.413734!4d133.890387!16s%2Fg%2F11cnd51343?hl=en",
+      "supports": "Agoda property page: photos/rating/times/house rules | Maps place page: address/category/location/open status | property site: checked for pet/children rules and facilities | Booking.com: house rules/pet and child policy cross-check",
+      "accessed": "2026-12-17"
+    },
+    {
+      "url": "https://www.ooedoonsen.jp/saikibekkan/",
+      "supports": "Agoda property page: photos/rating/times/house rules | Maps place page: address/category/location/open status | property site: checked for pet/children rules and facilities | Booking.com: house rules/pet and child policy cross-check",
+      "accessed": "2026-12-17"
+    },
+    {
+      "url": "https://www.booking.com/hotel/jp/saiki-bekkan.html",
+      "supports": "Agoda property page: photos/rating/times/house rules | Maps place page: address/category/location/open status | property site: checked for pet/children rules and facilities | Booking.com: house rules/pet and child policy cross-check",
+      "accessed": "2026-12-17"
+    }
+  ],
+  "verified_by": "Samin",
+  "verified_on": "2026-12-17",
+  "updated": "2026-12-17",
+  "notes": "Check-in from 15:00 / check-out until 11:00 (Agoda). 12.77 km from centre. Agoda lists pets as not allowed. Booking.com lists pets as not allowed. Agoda plan check: Standard Japanese Style Room, Indoor Bath, Wooden Building, Garden View - Non-Sm (Max 2 adults); children allowed on plan; extra bed required for children; plan terms mention Extra beds are dependent on the room you choose. Please check the individual room capacity for more details. Extra point: strong ryokan",
+  "name_en": "Ooedo Onsen Monogatari Premium Saiki Bekkan",
+  "categories": [
+    "anime-pilgrimage",
+    "ryokan"
+  ],
+  "prefecture": "Tottori",
+  "city": "Misasa",
+  "lat": 35.413734,
+  "lng": 133.890387,
+  "coord_source": "maps-link",
+  "agoda_hotel_id": 81130532,
+  "booking": {
+    "booking_url": null,
+    "agoda_url": "https://www.agoda.com/saiki-bekkan/hotel/misasa-jp.html",
+    "trip_url": null,
+    "hotels_url": null
+  },
+  "anime_ids": [
+    "detective-conan",
+    "spirited-away"
+  ],
+  "listed_on_stay": false,
+  "pet_friendly": false,
+  "allows_children": true,
+  "is_capsule": false,
+  "children_note": "Agoda lists children of any age as welcome. Agoda adds: infants under 1 year stay free when sharing existing bedding; a cot or crib may be requested subject to availability; children aged 1 and older require an extra bed; an extra bed carries an additional charge. Booking.com lists children of all ages as welcome. children aged 3 and above are charged as adults. extra-bed/crib availability is mentioned. no age restriction for check-in.",
+  "gender_policy": "mixed",
+  "cluster_scores": [
+    {
+      "cluster_id": "c029",
+      "extra_direct": false,
+      "extra_points": 3
+    }
+  ],
+  "base_score": {
+    "D": 28.6,
+    "C": 0,
+    "A": 0,
+    "F": 0,
+    "R": 0,
+    "total": 28.6,
+    "computed_on": "2026-12-17"
+  }
+}

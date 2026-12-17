@@ -1,0 +1,79 @@
+{
+  "id": "toyoko-inn-nagoya-kanayama",
+  "type": "hotel",
+  "country": "JP",
+  "status": "verified",
+  "sources": [
+    {
+      "url": "https://www.agoda.com/toyoko-inn-nagoya-kaneyama/hotel/nagoya-jp.html",
+      "supports": "Agoda: photos/rating/times/rules | Maps: address/category/location/open status | property site: pet/children rules | Booking.com: policy cross-check | property site dog page: pet conditions",
+      "accessed": "2026-12-17"
+    },
+    {
+      "url": "https://www.google.com/maps/place/Toyoko+Inn+Nagoya+Kanayama/@35.1465052,136.8976605,17z/data=!3m1!4b1!4m6!3m5!1s0x600377051acc48d3:0xa3de02ddeace49b2!8m2!3d35.1465052!4d136.8976605!16s%2Fg%2F11ft463433?hl=en",
+      "supports": "Agoda: photos/rating/times/rules | Maps: address/category/location/open status | property site: pet/children rules | Booking.com: policy cross-check | property site dog page: pet conditions",
+      "accessed": "2026-12-17"
+    },
+    {
+      "url": "https://www.toyoko-inn.com/eng/search/detail/00328/",
+      "supports": "Agoda: photos/rating/times/rules | Maps: address/category/location/open status | property site: pet/children rules | Booking.com: policy cross-check | property site dog page: pet conditions",
+      "accessed": "2026-12-17"
+    },
+    {
+      "url": "https://www.booking.com/hotel/jp/tokoyo-inn-nagoya-kanayama.html",
+      "supports": "Agoda: photos/rating/times/rules | Maps: address/category/location/open status | property site: pet/children rules | Booking.com: policy cross-check | property site dog page: pet conditions",
+      "accessed": "2026-12-17"
+    },
+    {
+      "url": "https://www.toyoko-inn.com/eng/campaign/dog/",
+      "supports": "Agoda: photos/rating/times/rules | Maps: address/category/location/open status | property site: pet/children rules | Booking.com: policy cross-check | property site dog page: pet conditions",
+      "accessed": "2026-12-17"
+    }
+  ],
+  "verified_by": "Samin",
+  "verified_on": "2026-12-17",
+  "updated": "2026-12-17",
+  "notes": "Check-in from 15:00 / check-out until 10:00 (Agoda). 4.83 km from centre. The property site lists this hotel as offering pet-friendly rooms: up to three small dogs of 10 kg or less each may stay in the same room; the pet fee is JPY 2,500 per night for the first dog and JPY 2,000 per night for each additional dog; a signed pet-stay consent form is required at check-in; bowls, sheets and an air purifier are provided. Agoda lists pets as not allowed; the property-site rule is used. Agoda plan: Double Room - Non-Smoking (Max 2 adults); children allowed; extra bed required. Extra point: ordinary hotel",
+  "name_en": "Toyoko Inn Nagoya Kanayama",
+  "categories": [
+    "anime-pilgrimage",
+    "general"
+  ],
+  "prefecture": "Aichi",
+  "city": "Nagoya",
+  "lat": 35.1465052,
+  "lng": 136.8976605,
+  "coord_source": "maps-link",
+  "agoda_hotel_id": 16149018,
+  "booking": {
+    "booking_url": null,
+    "agoda_url": "https://www.agoda.com/toyoko-inn-nagoya-kaneyama/hotel/nagoya-jp.html",
+    "trip_url": null,
+    "hotels_url": null
+  },
+  "anime_ids": [
+    "princess-mononoke"
+  ],
+  "listed_on_stay": false,
+  "pet_friendly": true,
+  "allows_children": true,
+  "is_capsule": false,
+  "children_note": "Agoda lists children of any age as welcome. Agoda adds: infants under 1 year stay free when sharing existing bedding; a cot or crib may be requested subject to availability; children aged 1 and older stay free when sharing existing bedding; an extra bed carries an additional charge. Booking.com: Booking.com lists children of all ages as welcome. children aged 13 and above are charged as adults.",
+  "gender_policy": "mixed",
+  "cluster_scores": [
+    {
+      "cluster_id": "c027",
+      "extra_direct": false,
+      "extra_points": 0
+    }
+  ],
+  "base_score": {
+    "D": 15.8,
+    "C": 3.1,
+    "A": 9.7,
+    "F": 0,
+    "R": 0,
+    "total": 28.6,
+    "computed_on": "2026-12-17"
+  }
+}

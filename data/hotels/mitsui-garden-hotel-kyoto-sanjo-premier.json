@@ -1,0 +1,70 @@
+{
+  "id": "mitsui-garden-hotel-kyoto-sanjo-premier",
+  "type": "hotel",
+  "country": "JP",
+  "status": "verified",
+  "sources": [
+    {
+      "url": "https://www.agoda.com/kyoto-sanjo-hotel-tentative-name/hotel/kyoto-jp.html",
+      "supports": "Agoda: rooms/photos/house rules | Maps: address/category/location | hotel website: house rules",
+      "accessed": "2026-12-17"
+    },
+    {
+      "url": "https://www.google.com/maps/place/Mitsui+Garden+Hotel+Kyoto+Sanjo+Premier/@35.0084746,135.7619686,17z/data=!3m1!4b1!4m6!3m5!1s0x6001090041ac4f0d:0xd91dcdd716e10a41!8m2!3d35.0084746!4d135.7619686!16s%2Fg%2F11vslbbgxy?hl=en",
+      "supports": "Agoda: rooms/photos/house rules | Maps: address/category/location | hotel website: house rules",
+      "accessed": "2026-12-17"
+    },
+    {
+      "url": "https://www.gardenhotels.co.jp/kyoto-sanjo-premier/",
+      "supports": "Agoda: rooms/photos/house rules | Maps: address/category/location | hotel website: house rules",
+      "accessed": "2026-12-17"
+    }
+  ],
+  "verified_by": "Samin",
+  "verified_on": "2026-12-17",
+  "updated": "2026-12-17",
+  "notes": "Check-in from 15:00 / check-out until 12:00 (Agoda). 0.49 km from centre. Second source: hotel website checked. Agoda lists a smoke-free property. Extra point: ordinary hotel",
+  "name_en": "Mitsui Garden Hotel Kyoto Sanjo Premier",
+  "categories": [
+    "anime-pilgrimage",
+    "general"
+  ],
+  "prefecture": "Kyoto",
+  "city": "Kyoto",
+  "lat": 35.0084746,
+  "lng": 135.7619686,
+  "coord_source": "maps-link",
+  "agoda_hotel_id": 48925486,
+  "booking": {
+    "booking_url": null,
+    "agoda_url": "https://www.agoda.com/kyoto-sanjo-hotel-tentative-name/hotel/kyoto-jp.html",
+    "trip_url": null,
+    "hotels_url": null
+  },
+  "anime_ids": [
+    "demon-slayer",
+    "k-on"
+  ],
+  "listed_on_stay": false,
+  "pet_friendly": false,
+  "allows_children": true,
+  "is_capsule": false,
+  "children_note": "Agoda lists children of any age as welcome.",
+  "gender_policy": "mixed",
+  "cluster_scores": [
+    {
+      "cluster_id": "c014",
+      "extra_direct": false,
+      "extra_points": 0
+    }
+  ],
+  "base_score": {
+    "D": 32.8,
+    "C": 17.1,
+    "A": 14.5,
+    "F": 0,
+    "R": 0,
+    "total": 64.5,
+    "computed_on": "2026-12-17"
+  }
+}

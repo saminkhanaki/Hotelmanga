@@ -1,0 +1,64 @@
+{
+  "id": "kamakura-hotel",
+  "type": "hotel",
+  "country": "JP",
+  "status": "verified",
+  "sources": [
+    {
+      "url": "https://go-shonanlabel.reservation.jp/ja/hotels/kamakurahotel",
+      "supports": "official booking page | Google Maps place page: address, category, check-in and check-out times",
+      "accessed": "2026-12-17"
+    },
+    {
+      "url": "https://www.google.com/maps/place/Kamakura+Hotel/@35.3196105,139.5497895,17z/data=!3m1!4b1!4m9!3m8!1s0x60184508da65dcb7:0x14a5b2c82064fad!5m2!4m1!1i2!8m2!3d35.3196105!4d139.5497895!16s%2Fg%2F11l9y1z7dn?hl=en&entry=ttu&g_ep=EgoyMDI2MTIwNy4wIKXMDSoASAFQAw%3D%3D",
+      "supports": "official booking page | Google Maps place page: address, category, check-in and check-out times",
+      "accessed": "2026-12-17"
+    }
+  ],
+  "verified_by": "Samin",
+  "verified_on": "2026-12-17",
+  "updated": "2026-12-17",
+  "notes": "Check-in 15:00–00:00. Check-out 10:00–11:00. Extra point: design hotel",
+  "name_en": "KAMAKURA HOTEL",
+  "categories": [
+    "anime-pilgrimage",
+    "general"
+  ],
+  "prefecture": "Kanagawa",
+  "city": "Kamakura",
+  "lat": 35.3196105,
+  "lng": 139.5497895,
+  "coord_source": "maps-link",
+  "agoda_hotel_id": 61191262,
+  "booking": {
+    "booking_url": null,
+    "agoda_url": "https://www.agoda.com/partners/partnersearch.aspx?hid=61191262",
+    "trip_url": null,
+    "hotels_url": null
+  },
+  "anime_ids": [
+    "slam-dunk"
+  ],
+  "listed_on_stay": false,
+  "pet_friendly": false,
+  "allows_children": true,
+  "is_capsule": false,
+  "children_note": "Children of all ages are welcome; extra bed ¥5,000 per person per night; no cribs",
+  "gender_policy": "mixed",
+  "cluster_scores": [
+    {
+      "cluster_id": "c008",
+      "extra_direct": false,
+      "extra_points": 1
+    }
+  ],
+  "base_score": {
+    "D": 26.6,
+    "C": 9,
+    "A": 16.7,
+    "F": 0,
+    "R": 0,
+    "total": 52.3,
+    "computed_on": "2026-12-17"
+  }
+}

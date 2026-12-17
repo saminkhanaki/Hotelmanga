@@ -1,0 +1,69 @@
+{
+  "id": "hotel-centmain-nagoya",
+  "type": "hotel",
+  "country": "JP",
+  "status": "verified",
+  "sources": [
+    {
+      "url": "https://www.agoda.com/hotel-cent-main-nagoya/hotel/nagoya-jp.html",
+      "supports": "Agoda: photos/rating/times/rules | Maps: address/category/location/open status | property site: pet/children rules",
+      "accessed": "2026-12-17"
+    },
+    {
+      "url": "https://www.google.com/maps/place/Hotel+Centmain+Nagoya/@35.165956099999995,136.9138808,17z/data=!3m1!4b1!4m6!3m5!1s0x600370c50adeb1bb:0xc49dba59cd445f96!8m2!3d35.165956099999995!4d136.9138808!16s%2Fg%2F1tlndcd_?hl=en",
+      "supports": "Agoda: photos/rating/times/rules | Maps: address/category/location/open status | property site: pet/children rules",
+      "accessed": "2026-12-17"
+    },
+    {
+      "url": "https://www.centmain.co.jp/",
+      "supports": "Agoda: photos/rating/times/rules | Maps: address/category/location/open status | property site: pet/children rules",
+      "accessed": "2026-12-17"
+    }
+  ],
+  "verified_by": "Samin",
+  "verified_on": "2026-12-17",
+  "updated": "2026-12-17",
+  "notes": "Check-in from 15:00 / check-out until 11:00 (Agoda). 2.69 km from centre. Agoda lists pets as not allowed. Agoda plan: Compact Twin Room - Non-Smoking (Max 2 adults); children allowed; extra bed required. Extra point: ordinary hotel",
+  "name_en": "HOTEL CENTMAIN NAGOYA",
+  "categories": [
+    "anime-pilgrimage",
+    "general"
+  ],
+  "prefecture": "Aichi",
+  "city": "Nagoya",
+  "lat": 35.165956099999995,
+  "lng": 136.9138808,
+  "coord_source": "maps-link",
+  "agoda_hotel_id": 393903,
+  "booking": {
+    "booking_url": null,
+    "agoda_url": "https://www.agoda.com/hotel-cent-main-nagoya/hotel/nagoya-jp.html",
+    "trip_url": null,
+    "hotels_url": null
+  },
+  "anime_ids": [
+    "princess-mononoke"
+  ],
+  "listed_on_stay": false,
+  "pet_friendly": false,
+  "allows_children": true,
+  "is_capsule": false,
+  "children_note": "Agoda states children older than 3 years are welcome. The property site adds that co-sleeping rules are mentioned; free child-stay conditions are mentioned; elementary-school-age conditions are mentioned; crib or baby-bed information is mentioned.",
+  "gender_policy": "mixed",
+  "cluster_scores": [
+    {
+      "cluster_id": "c027",
+      "extra_direct": false,
+      "extra_points": 0
+    }
+  ],
+  "base_score": {
+    "D": 26.6,
+    "C": 3.2,
+    "A": 9.7,
+    "F": 0,
+    "R": 0,
+    "total": 39.5,
+    "computed_on": "2026-12-17"
+  }
+}

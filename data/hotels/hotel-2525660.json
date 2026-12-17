@@ -1,0 +1,71 @@
+{
+  "id": "hotel-2525660",
+  "type": "hotel",
+  "country": "JP",
+  "status": "verified",
+  "sources": [
+    {
+      "url": "https://www.agoda.com/ayameya-ryokan_2/hotel/gunma-jp.html",
+      "supports": "Agoda: photos/rating/times/rules | Maps: address/category/location/status | official site: pet/children rules",
+      "accessed": "2026-12-17"
+    },
+    {
+      "url": "https://www.google.com/maps/place/Ayameya+Ryokan/@36.6835765,138.7760988,17z/data=!3m1!4b1!4m6!3m5!1s0x601e0b13882a79e9:0x41982a2c3427296f!8m2!3d36.6835765!4d138.7760988!16s%2Fg%2F1vgw8q6d?hl=en",
+      "supports": "Agoda: photos/rating/times/rules | Maps: address/category/location/status | official site: pet/children rules",
+      "accessed": "2026-12-17"
+    },
+    {
+      "url": "https://shima-ayameya.com/",
+      "supports": "Agoda: photos/rating/times/rules | Maps: address/category/location/status | official site: pet/children rules",
+      "accessed": "2026-12-17"
+    }
+  ],
+  "verified_by": "Samin",
+  "verified_on": "2026-12-17",
+  "updated": "2026-12-17",
+  "notes": "Check-in from 14:00 / check-out until 10:00 (Agoda). 15.61 km from centre. The property site states that pets are not accepted for stays. Agoda plan: Japanese-Style Room (Max 2 adults); children allowed on plan; extra bed required for children. Booking.com blocked access; Trip.com property page not matched without a browser. Extra point: ryokan",
+  "name_en": "四万温泉あやめや旅館Ayameya Ryokan",
+  "name_jp": "四万温泉あやめや旅館",
+  "categories": [
+    "anime-pilgrimage",
+    "ryokan"
+  ],
+  "prefecture": "Gunma",
+  "city": "Nakanojō",
+  "lat": 36.6835765,
+  "lng": 138.7760988,
+  "coord_source": "maps-link",
+  "agoda_hotel_id": 2525660,
+  "booking": {
+    "booking_url": null,
+    "agoda_url": "https://www.agoda.com/ayameya-ryokan_2/hotel/gunma-jp.html",
+    "trip_url": null,
+    "hotels_url": null
+  },
+  "anime_ids": [
+    "demon-slayer",
+    "spirited-away"
+  ],
+  "listed_on_stay": false,
+  "pet_friendly": false,
+  "allows_children": true,
+  "is_capsule": false,
+  "children_note": "Agoda lists children of any age as welcome.",
+  "gender_policy": "mixed",
+  "cluster_scores": [
+    {
+      "cluster_id": "c036",
+      "extra_direct": false,
+      "extra_points": 2
+    }
+  ],
+  "base_score": {
+    "D": 27.2,
+    "C": 0,
+    "A": 0,
+    "F": 0,
+    "R": 0,
+    "total": 27.2,
+    "computed_on": "2026-12-17"
+  }
+}

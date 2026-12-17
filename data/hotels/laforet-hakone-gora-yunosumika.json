@@ -1,0 +1,79 @@
+{
+  "id": "laforet-hakone-gora-yunosumika",
+  "type": "hotel",
+  "country": "JP",
+  "status": "verified",
+  "sources": [
+    {
+      "url": "https://www.agoda.com/laforet-club-hakone-gora-yunosumika_6/hotel/hakone-jp.html",
+      "supports": "Agoda: rooms/photos/rules | Maps: address/category/location | property site: pet/children rules | property site pages: pet/children rules | Booking.com: house rules",
+      "accessed": "2026-12-17"
+    },
+    {
+      "url": "https://www.google.com/maps/place/Laforet+Hakone+Gora+Yunosumika/@35.2511072,139.0398172,17z/data=!3m1!4b1!4m6!3m5!1s0x60199f5646d1c1d5:0x549c917715e1b0d4!8m2!3d35.2511072!4d139.0398172!16s%2Fg%2F11b5pjdmmj?hl=en",
+      "supports": "Agoda: rooms/photos/rules | Maps: address/category/location | property site: pet/children rules | property site pages: pet/children rules | Booking.com: house rules",
+      "accessed": "2026-12-17"
+    },
+    {
+      "url": "https://www.laforet.co.jp/gora/",
+      "supports": "Agoda: rooms/photos/rules | Maps: address/category/location | property site: pet/children rules | property site pages: pet/children rules | Booking.com: house rules",
+      "accessed": "2026-12-17"
+    },
+    {
+      "url": "https://www.laforet.co.jp/gora/room/",
+      "supports": "Agoda: rooms/photos/rules | Maps: address/category/location | property site: pet/children rules | property site pages: pet/children rules | Booking.com: house rules",
+      "accessed": "2026-12-17"
+    },
+    {
+      "url": "https://www.booking.com/hotel/jp/laforet-club-gora-hakone-yunosumika.html",
+      "supports": "Agoda: rooms/photos/rules | Maps: address/category/location | property site: pet/children rules | property site pages: pet/children rules | Booking.com: house rules",
+      "accessed": "2026-12-17"
+    }
+  ],
+  "verified_by": "Samin",
+  "verified_on": "2026-12-17",
+  "updated": "2026-12-17",
+  "notes": "Check-in from 15:00 / check-out until 11:00 (Agoda). 3.77 km from centre. Property site offers four designated dog-friendly rooms for one small dog generally 10 kg or less; dog fee 3,300 yen tax included; dog-friendly rooms require a dog; dogs are not allowed in the lobby or main-building restaurant and certain breeds are excluded; Agoda and Booking.com say pets not allowed but property site used. Agoda plan (2027-02-01): Main Building Standard Japanese-Western Style Room - Non-Smoking (Max 2 adults); children allowed; extra bed required for children. Extra point: ordinary hotel",
+  "name_en": "Laforet Hakone Gora Yunosumika",
+  "categories": [
+    "anime-pilgrimage",
+    "general"
+  ],
+  "prefecture": "Kanagawa",
+  "city": "Hakone",
+  "lat": 35.2511072,
+  "lng": 139.0398172,
+  "coord_source": "maps-link",
+  "agoda_hotel_id": 5028127,
+  "booking": {
+    "booking_url": null,
+    "agoda_url": "https://www.agoda.com/laforet-club-hakone-gora-yunosumika_6/hotel/hakone-jp.html",
+    "trip_url": null,
+    "hotels_url": null
+  },
+  "anime_ids": [
+    "neon-genesis-evangelion"
+  ],
+  "listed_on_stay": false,
+  "pet_friendly": true,
+  "allows_children": true,
+  "is_capsule": false,
+  "children_note": "Agoda lists children of any age as welcome. Agoda adds: infants under 1 yr stay free with existing bedding; cot/crib on request subject to availability; children aged 1+ need an extra bed; extra beds may cost more.",
+  "gender_policy": "mixed",
+  "cluster_scores": [
+    {
+      "cluster_id": "c018",
+      "extra_direct": false,
+      "extra_points": 0
+    }
+  ],
+  "base_score": {
+    "D": 33.1,
+    "C": 5.6,
+    "A": 13.5,
+    "F": 0,
+    "R": 0,
+    "total": 52.2,
+    "computed_on": "2026-12-17"
+  }
+}

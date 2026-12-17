@@ -1,0 +1,64 @@
+{
+  "id": "hotel-livemax-kyoto-nijojo-nishi",
+  "type": "hotel",
+  "country": "JP",
+  "status": "verified",
+  "sources": [
+    {
+      "url": "https://www.agoda.com/hotel-livemax-kyouto-nijojonishi/hotel/kyoto-jp.html",
+      "supports": "Agoda: rooms/photos/rules | Maps: address/category/location",
+      "accessed": "2026-12-17"
+    },
+    {
+      "url": "https://www.google.com/maps/place/Hotel+Livemax+Kyoto+Nijojonishi/@35.0161777,135.7424623,17z/data=!3m1!4b1!4m6!3m5!1s0x600107da78f165b7:0x5aeef0138508c859!8m2!3d35.0161777!4d135.7424623!16s%2Fg%2F11lkc__cf_?hl=en",
+      "supports": "Agoda: rooms/photos/rules | Maps: address/category/location",
+      "accessed": "2026-12-17"
+    }
+  ],
+  "verified_by": "Samin",
+  "verified_on": "2026-12-17",
+  "updated": "2026-12-17",
+  "notes": "Check-in from 15:00 / check-out until 10:00 (Agoda). 3.60 km from centre. Agoda lists pets as not allowed. Agoda plan (2027-02-01): Twin Room - Smoking (Max 2 adults); no children on this plan; extra bed required for children. Extra point: ordinary hotel",
+  "name_en": "Hotel LiVEMAX Kyoto Nijojo-Nishi",
+  "categories": [
+    "anime-pilgrimage",
+    "general"
+  ],
+  "prefecture": "Kyoto",
+  "city": "Kyoto",
+  "lat": 35.0161777,
+  "lng": 135.7424623,
+  "coord_source": "maps-link",
+  "agoda_hotel_id": 22568799,
+  "booking": {
+    "booking_url": null,
+    "agoda_url": "https://www.agoda.com/hotel-livemax-kyouto-nijojonishi/hotel/kyoto-jp.html",
+    "trip_url": null,
+    "hotels_url": null
+  },
+  "anime_ids": [
+    "demon-slayer"
+  ],
+  "listed_on_stay": false,
+  "pet_friendly": false,
+  "allows_children": true,
+  "is_capsule": false,
+  "children_note": "Agoda lists children of any age as welcome. Agoda adds: infants under 1 yr stay free with existing bedding; cot/crib on request subject to availability; children aged 1+ need an extra bed; extra beds may cost more.",
+  "gender_policy": "mixed",
+  "cluster_scores": [
+    {
+      "cluster_id": "c019",
+      "extra_direct": false,
+      "extra_points": 0
+    }
+  ],
+  "base_score": {
+    "D": 26.8,
+    "C": 14.4,
+    "A": 17.5,
+    "F": 0,
+    "R": 0,
+    "total": 58.7,
+    "computed_on": "2026-12-17"
+  }
+}

@@ -1,0 +1,74 @@
+{
+  "id": "hotel-chinzanso-tokyo",
+  "type": "hotel",
+  "country": "JP",
+  "status": "verified",
+  "sources": [
+    {
+      "url": "https://www.agoda.com/hotel-chinzanso-tokyo/hotel/tokyo-jp.html",
+      "supports": "Agoda: rooms/photos/rules | Maps: address/category/location | property site: pet/children rules | property site pages: pet/children rules",
+      "accessed": "2026-12-17"
+    },
+    {
+      "url": "https://www.google.com/maps/place/Hotel+Chinzanso+Tokyo/@35.7117779,139.7257143,17z/data=!3m1!4b1!4m6!3m5!1s0x60188d04113c1c37:0x8073375b569bc14f!8m2!3d35.7117779!4d139.7257143!16s%2Fm%2F0r3r87h?hl=en",
+      "supports": "Agoda: rooms/photos/rules | Maps: address/category/location | property site: pet/children rules | property site pages: pet/children rules",
+      "accessed": "2026-12-17"
+    },
+    {
+      "url": "https://hotel-chinzanso-tokyo.jp/",
+      "supports": "Agoda: rooms/photos/rules | Maps: address/category/location | property site: pet/children rules | property site pages: pet/children rules",
+      "accessed": "2026-12-17"
+    },
+    {
+      "url": "https://hotel-chinzanso-tokyo.jp/stay/pet_friendly/",
+      "supports": "Agoda: rooms/photos/rules | Maps: address/category/location | property site: pet/children rules | property site pages: pet/children rules",
+      "accessed": "2026-12-17"
+    }
+  ],
+  "verified_by": "Samin",
+  "verified_on": "2026-12-17",
+  "updated": "2026-12-17",
+  "notes": "Check-in from 15:00 / check-out until 12:00 (Agoda). 2.26 km from centre. Property site offers pet-friendly rooms for small dogs or cats that meet legally required vaccination and checklist conditions, with pet amenities and a roughly 40 sq m private dog park; guests must contact the hotel before booking; at the suite-lounge reception and terrace pets must be caged; assistance dogs are exempt; fee not stated on the opened page; Agoda also lists pets allowed; property site used. Agoda plan (2027-02-01): Prime Superior Twin City View (Max 2 adults); children allowed; extra bed required for children. Extra point: ordinary hotel",
+  "name_en": "Hotel Chinzanso Tokyo",
+  "categories": [
+    "anime-pilgrimage",
+    "general"
+  ],
+  "prefecture": "Tokyo",
+  "city": "Bunkyō",
+  "lat": 35.7117779,
+  "lng": 139.7257143,
+  "coord_source": "maps-link",
+  "agoda_hotel_id": 393639,
+  "booking": {
+    "booking_url": null,
+    "agoda_url": "https://www.agoda.com/hotel-chinzanso-tokyo/hotel/tokyo-jp.html",
+    "trip_url": null,
+    "hotels_url": null
+  },
+  "anime_ids": [
+    "weathering-with-you"
+  ],
+  "listed_on_stay": false,
+  "pet_friendly": true,
+  "allows_children": true,
+  "is_capsule": false,
+  "children_note": "Agoda lists children of any age as welcome. Agoda adds: infants under 1 yr stay free with existing bedding; cot/crib on request subject to availability; children aged 1+ stay free with existing bedding; extra beds may cost more.",
+  "gender_policy": "mixed",
+  "cluster_scores": [
+    {
+      "cluster_id": "c017",
+      "extra_direct": false,
+      "extra_points": 0
+    }
+  ],
+  "base_score": {
+    "D": 32.3,
+    "C": 21,
+    "A": 13.3,
+    "F": 0,
+    "R": 0,
+    "total": 66.6,
+    "computed_on": "2026-12-17"
+  }
+}

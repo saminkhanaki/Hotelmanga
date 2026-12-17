@@ -1,0 +1,75 @@
+{
+  "id": "super-hotel-sano-fujioka",
+  "type": "hotel",
+  "country": "JP",
+  "status": "verified",
+  "sources": [
+    {
+      "url": "https://www.agoda.com/h22731624/hotel/sano-jp.html",
+      "supports": "Agoda property page: photos/rating/times/house rules | Maps place page: address/category/location/open status | property site: checked for pet/children rules and facilities | Trip.com: property policies cross-check",
+      "accessed": "2026-12-17"
+    },
+    {
+      "url": "https://www.google.com/maps/place/Super+Hotel+Sano+Fujioka/@36.313145,139.5828329,17z/data=!3m1!4b1!4m6!3m5!1s0x601f3bcc07b49a61:0x90f386a9646a93ab!8m2!3d36.313145!4d139.5828329!16s%2Fg%2F11n5ktqp62?hl=en",
+      "supports": "Agoda property page: photos/rating/times/house rules | Maps place page: address/category/location/open status | property site: checked for pet/children rules and facilities | Trip.com: property policies cross-check",
+      "accessed": "2026-12-17"
+    },
+    {
+      "url": "https://www.superhotel.co.jp/s_hotels/sano/",
+      "supports": "Agoda property page: photos/rating/times/house rules | Maps place page: address/category/location/open status | property site: checked for pet/children rules and facilities | Trip.com: property policies cross-check",
+      "accessed": "2026-12-17"
+    },
+    {
+      "url": "https://www.trip.com/hotels/sano-hotel-detail-70514651/super-hotel-sano-fujioka/",
+      "supports": "Agoda property page: photos/rating/times/house rules | Maps place page: address/category/location/open status | property site: checked for pet/children rules and facilities | Trip.com: property policies cross-check",
+      "accessed": "2026-12-17"
+    }
+  ],
+  "verified_by": "Samin",
+  "verified_on": "2026-12-17",
+  "updated": "2026-12-17",
+  "notes": "Check-in from 15:00 / check-out until 10:00 (Agoda). 20.37 km from centre. Agoda lists pets as not allowed. Trip.com lists pets as not allowed. Agoda plan check: Hotel-selected room, Non-smoking (The room will be a surprise until the day of a (Max 2 adults); children allowed on plan; extra bed required for children; plan terms mention Extra beds are dependent on the room you choose. Please check the individual room capacity for more details. Extra point: ordinary hotel",
+  "name_en": "Super Hotel Sano Fujioka",
+  "categories": [
+    "anime-pilgrimage",
+    "general"
+  ],
+  "prefecture": "Tochigi",
+  "city": "Sano",
+  "lat": 36.313145,
+  "lng": 139.5828329,
+  "coord_source": "maps-link",
+  "agoda_hotel_id": 22731624,
+  "booking": {
+    "booking_url": null,
+    "agoda_url": "https://www.agoda.com/h22731624/hotel/sano-jp.html",
+    "trip_url": null,
+    "hotels_url": null
+  },
+  "anime_ids": [
+    "demon-slayer",
+    "lucky-star"
+  ],
+  "listed_on_stay": false,
+  "pet_friendly": false,
+  "allows_children": true,
+  "is_capsule": false,
+  "children_note": "Agoda lists children of any age as welcome. Agoda adds: children aged 0-5 stay free when sharing existing bedding; an extra bed carries an additional charge. The property site adds that co-sleeping rules are mentioned; free child-stay conditions are mentioned. Trip.com lists children of all ages as welcome.",
+  "gender_policy": "mixed",
+  "cluster_scores": [
+    {
+      "cluster_id": "c030",
+      "extra_direct": false,
+      "extra_points": 0
+    }
+  ],
+  "base_score": {
+    "D": 24.8,
+    "C": 0.8,
+    "A": 10,
+    "F": 0,
+    "R": 0,
+    "total": 35.6,
+    "computed_on": "2026-12-17"
+  }
+}

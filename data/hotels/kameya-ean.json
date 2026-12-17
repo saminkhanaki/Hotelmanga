@@ -1,0 +1,64 @@
+{
+  "id": "kameya-ean",
+  "type": "hotel",
+  "country": "JP",
+  "status": "verified",
+  "sources": [
+    {
+      "url": "http://www.kameyaean.com/",
+      "supports": "hotel page: room and bath photos plus facilities | Maps place page: address and category plus check-in and check-out times",
+      "accessed": "2026-12-17"
+    },
+    {
+      "url": "https://www.google.com/maps/place/Kameya+Ean/@35.026477299999996,138.9311708,17z/data=!4m2!3m1!1s0x601993bab30abf3b:0x2048a3297c345380",
+      "supports": "hotel page: room and bath photos plus facilities | Maps place page: address and category plus check-in and check-out times",
+      "accessed": "2026-12-17"
+    }
+  ],
+  "verified_by": "Samin",
+  "verified_on": "2026-12-17",
+  "updated": "2026-12-17",
+  "notes": "Check-in 15:00 / check-out 10:00. 3.69 km from centre. Extra point: ryokan",
+  "name_en": "Kameya Ean",
+  "categories": [
+    "anime-pilgrimage",
+    "ryokan"
+  ],
+  "prefecture": "Shizuoka",
+  "city": "Izunokuni",
+  "lat": 35.026477299999996,
+  "lng": 138.9311708,
+  "coord_source": "maps-link",
+  "agoda_hotel_id": 297281,
+  "booking": {
+    "booking_url": null,
+    "agoda_url": "https://www.agoda.com/partners/partnersearch.aspx?hid=297281",
+    "trip_url": null,
+    "hotels_url": null
+  },
+  "anime_ids": [
+    "love-live-sunshine"
+  ],
+  "listed_on_stay": false,
+  "pet_friendly": false,
+  "allows_children": true,
+  "is_capsule": false,
+  "children_note": "Maps lists the hotel as kid-friendly; no age or bed-sharing rule stated.",
+  "gender_policy": "mixed",
+  "cluster_scores": [
+    {
+      "cluster_id": "c003",
+      "extra_direct": false,
+      "extra_points": 2
+    }
+  ],
+  "base_score": {
+    "D": 18.9,
+    "C": 4.2,
+    "A": 8,
+    "F": 0,
+    "R": 0,
+    "total": 31.1,
+    "computed_on": "2026-12-17"
+  }
+}

@@ -1,0 +1,79 @@
+{
+  "id": "ryokan-konomama",
+  "type": "hotel",
+  "country": "JP",
+  "status": "verified",
+  "sources": [
+    {
+      "url": "https://www.agoda.com/ryokan-konomama/hotel/aso-jp.html",
+      "supports": "Agoda: photos/rating/times/rules | Maps: address/category/location/open status | property site: pet/children rules | Booking.com: policy cross-check",
+      "accessed": "2026-12-17"
+    },
+    {
+      "url": "https://www.google.com/maps/place/RYOKAN+KONOMAMA/@32.8469768,130.9944193,17z/data=!3m1!4b1!4m6!3m5!1s0x3540dc72e719cfbf:0xbd073daaeb14d105!8m2!3d32.8469768!4d130.9944193!16s%2Fg%2F12hr4x5jd?hl=en",
+      "supports": "Agoda: photos/rating/times/rules | Maps: address/category/location/open status | property site: pet/children rules | Booking.com: policy cross-check",
+      "accessed": "2026-12-17"
+    },
+    {
+      "url": "https://konomama.jp/",
+      "supports": "Agoda: photos/rating/times/rules | Maps: address/category/location/open status | property site: pet/children rules | Booking.com: policy cross-check",
+      "accessed": "2026-12-17"
+    },
+    {
+      "url": "https://www.booking.com/hotel/jp/ryokan-konomama.html",
+      "supports": "Agoda: photos/rating/times/rules | Maps: address/category/location/open status | property site: pet/children rules | Booking.com: policy cross-check",
+      "accessed": "2026-12-17"
+    }
+  ],
+  "verified_by": "Samin",
+  "verified_on": "2026-12-17",
+  "updated": "2026-12-17",
+  "notes": "Check-in from 15:00 / check-out until 10:00 (Agoda). 26.12 km from centre. Agoda lists pets as not allowed. Booking.com: Booking.com lists pets as not allowed. Agoda plan: none returned. Check-in from 15:00 / check-out until 10:00 (Agoda). 6.72 km from centre. Agoda lists pets as not allowed. Booking.com: Booking.com lists pets as not allowed. Agoda plan: none returned. Extra point: strong ryokan",
+  "name_en": "Ryokan Konomama",
+  "categories": [
+    "anime-pilgrimage",
+    "ryokan"
+  ],
+  "prefecture": "Kumamoto",
+  "city": "Minamiaso",
+  "lat": 32.8469768,
+  "lng": 130.9944193,
+  "coord_source": "maps-link",
+  "agoda_hotel_id": 862900,
+  "booking": {
+    "booking_url": null,
+    "agoda_url": "https://www.agoda.com/ryokan-konomama/hotel/aso-jp.html",
+    "trip_url": null,
+    "hotels_url": null
+  },
+  "anime_ids": [
+    "one-piece"
+  ],
+  "listed_on_stay": false,
+  "pet_friendly": false,
+  "allows_children": false,
+  "is_capsule": false,
+  "children_note": "Agoda states that children are not allowed at this property. Booking.com: Booking.com lists children as not allowed.",
+  "gender_policy": "mixed",
+  "cluster_scores": [
+    {
+      "cluster_id": "c026",
+      "extra_direct": false,
+      "extra_points": 3
+    },
+    {
+      "cluster_id": "c028",
+      "extra_direct": false,
+      "extra_points": 3
+    }
+  ],
+  "base_score": {
+    "D": 31.6,
+    "C": 1,
+    "A": 8,
+    "F": 0,
+    "R": 0,
+    "total": 40.6,
+    "computed_on": "2026-12-17"
+  }
+}

@@ -1,0 +1,75 @@
+{
+  "id": "hotel-route-inn-sanofujioka-inter",
+  "type": "hotel",
+  "country": "JP",
+  "status": "verified",
+  "sources": [
+    {
+      "url": "https://www.agoda.com/hotel-route-inn-sanofujioka-inter/hotel/sano-jp.html",
+      "supports": "Agoda property page: photos/rating/times/house rules | Maps place page: address/category/location/open status | property site: checked for pet/children rules and facilities | Trip.com: property policies cross-check",
+      "accessed": "2026-12-17"
+    },
+    {
+      "url": "https://www.google.com/maps/place/Hotel+Route-Inn+Sanofujioka+Inter/@36.2954406,139.5951843,17z/data=!3m1!4b1!4m6!3m5!1s0x601f3a3dc94e11a1:0x43258151bfb44630!8m2!3d36.2954406!4d139.5951843!16s%2Fg%2F1tk4r7k_?hl=en",
+      "supports": "Agoda property page: photos/rating/times/house rules | Maps place page: address/category/location/open status | property site: checked for pet/children rules and facilities | Trip.com: property policies cross-check",
+      "accessed": "2026-12-17"
+    },
+    {
+      "url": "https://www.route-inn.co.jp/hotel_list/tochigi/index_hotel_id_513/",
+      "supports": "Agoda property page: photos/rating/times/house rules | Maps place page: address/category/location/open status | property site: checked for pet/children rules and facilities | Trip.com: property policies cross-check",
+      "accessed": "2026-12-17"
+    },
+    {
+      "url": "https://www.trip.com/hotels/sano-hotel-detail-704076/hotel-route-inn-sanofujioka-inter/",
+      "supports": "Agoda property page: photos/rating/times/house rules | Maps place page: address/category/location/open status | property site: checked for pet/children rules and facilities | Trip.com: property policies cross-check",
+      "accessed": "2026-12-17"
+    }
+  ],
+  "verified_by": "Samin",
+  "verified_on": "2026-12-17",
+  "updated": "2026-12-17",
+  "notes": "Check-in from 15:00 / check-out until 10:00 (Agoda). 18.20 km from centre. The property site states that pets are not accepted for stays. Trip.com lists pets as not allowed. Agoda plan check: Twin Room Smoking (Max 2 adults); some room options exclude children; extra bed required for children; plan terms mention Extra beds are dependent on the room you choose. Please check the individual room capacity for more details. Extra point: ordinary hotel",
+  "name_en": "Hotel Route Inn Sanofujioka Inter",
+  "categories": [
+    "anime-pilgrimage",
+    "general"
+  ],
+  "prefecture": "Tochigi",
+  "city": "Sano",
+  "lat": 36.2954406,
+  "lng": 139.5951843,
+  "coord_source": "maps-link",
+  "agoda_hotel_id": 285090,
+  "booking": {
+    "booking_url": null,
+    "agoda_url": "https://www.agoda.com/hotel-route-inn-sanofujioka-inter/hotel/sano-jp.html",
+    "trip_url": null,
+    "hotels_url": null
+  },
+  "anime_ids": [
+    "demon-slayer",
+    "lucky-star"
+  ],
+  "listed_on_stay": false,
+  "pet_friendly": false,
+  "allows_children": true,
+  "is_capsule": false,
+  "children_note": "Agoda lists children of any age as welcome. Agoda adds: infants under 1 year stay free when sharing existing bedding; a cot or crib may be requested subject to availability; children aged 1 and older require an extra bed; an extra bed carries an additional charge; the plan check shows children are not accepted on Single Room - Smoking. The property site adds that co-sleeping rules are mentioned; free child-stay conditions are mentioned; elementary-school-age conditions are mentioned. Trip.com lists children of all ages as welcome.",
+  "gender_policy": "mixed",
+  "cluster_scores": [
+    {
+      "cluster_id": "c030",
+      "extra_direct": false,
+      "extra_points": 0
+    }
+  ],
+  "base_score": {
+    "D": 25.9,
+    "C": 0.6,
+    "A": 10,
+    "F": 0,
+    "R": 0,
+    "total": 36.5,
+    "computed_on": "2026-12-17"
+  }
+}

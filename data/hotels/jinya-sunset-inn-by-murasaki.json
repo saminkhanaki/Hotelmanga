@@ -1,0 +1,64 @@
+{
+  "id": "jinya-sunset-inn-by-murasaki",
+  "type": "hotel",
+  "country": "JP",
+  "status": "verified",
+  "sources": [
+    {
+      "url": "https://hida-murasaki.com/",
+      "supports": "hotel page: room and bath photos plus facilities | Maps place page: address and category plus check-in and check-out times",
+      "accessed": "2026-12-17"
+    },
+    {
+      "url": "https://www.google.com/maps/place/JINYA+Sunset+Inn+by+Murasaki/@36.1395274,137.2584851,17z/data=!4m2!3m1!1s0x6002bb002ce62227:0xe2d8ebf7a7e1cf29",
+      "supports": "hotel page: room and bath photos plus facilities | Maps place page: address and category plus check-in and check-out times",
+      "accessed": "2026-12-17"
+    }
+  ],
+  "verified_by": "Samin",
+  "verified_on": "2026-12-17",
+  "updated": "2026-12-17",
+  "notes": "Check-in 15:00-22:00 / check-out 08:00-11:00 (Booking.com). Check-in 15:00. 0.50 km from centre. Extra point: ryokan",
+  "name_en": "JINYA Sunset Inn by Murasaki",
+  "categories": [
+    "anime-pilgrimage",
+    "ryokan"
+  ],
+  "prefecture": "Gifu",
+  "city": "Takayama",
+  "lat": 36.1395274,
+  "lng": 137.2584851,
+  "coord_source": "maps-link",
+  "agoda_hotel_id": 59107807,
+  "booking": {
+    "booking_url": null,
+    "agoda_url": "https://www.agoda.com/partners/partnersearch.aspx?hid=59107807",
+    "trip_url": null,
+    "hotels_url": null
+  },
+  "anime_ids": [
+    "hyouka"
+  ],
+  "listed_on_stay": false,
+  "pet_friendly": false,
+  "allows_children": true,
+  "is_capsule": false,
+  "children_note": "Booking.com lists children of any age as welcome.",
+  "gender_policy": "mixed",
+  "cluster_scores": [
+    {
+      "cluster_id": "c002",
+      "extra_direct": false,
+      "extra_points": 2
+    }
+  ],
+  "base_score": {
+    "D": 32.8,
+    "C": 15,
+    "A": 16,
+    "F": 0,
+    "R": 0,
+    "total": 63.8,
+    "computed_on": "2026-12-17"
+  }
+}

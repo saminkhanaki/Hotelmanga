@@ -1,0 +1,74 @@
+{
+  "id": "apa-hotel-komagome-ekimae",
+  "type": "hotel",
+  "country": "JP",
+  "status": "verified",
+  "sources": [
+    {
+      "url": "https://www.agoda.com/apa-hotel-komagome-ekimae/hotel/tokyo-jp.html",
+      "supports": "Agoda: rooms/photos/rules | Maps: address/category/location | property site: pet/children rules | Booking.com: house rules",
+      "accessed": "2026-12-17"
+    },
+    {
+      "url": "https://www.google.com/maps/place/APA+Hotel+Komagome+Ekimae/@35.7384359,139.7457435,17z/data=!3m1!4b1!4m6!3m5!1s0x60188d9138b7f7c7:0x34e1531626dd093f!8m2!3d35.7384359!4d139.7457435!16s%2Fg%2F11gdrd7b49?hl=en",
+      "supports": "Agoda: rooms/photos/rules | Maps: address/category/location | property site: pet/children rules | Booking.com: house rules",
+      "accessed": "2026-12-17"
+    },
+    {
+      "url": "https://www.apahotel.com/hotel/syutoken/tokyo/komagome-ekimae/",
+      "supports": "Agoda: rooms/photos/rules | Maps: address/category/location | property site: pet/children rules | Booking.com: house rules",
+      "accessed": "2026-12-17"
+    },
+    {
+      "url": "https://www.booking.com/hotel/jp/apahoteru-ju-ip-yi-qian.html",
+      "supports": "Agoda: rooms/photos/rules | Maps: address/category/location | property site: pet/children rules | Booking.com: house rules",
+      "accessed": "2026-12-17"
+    }
+  ],
+  "verified_by": "Samin",
+  "verified_on": "2026-12-17",
+  "updated": "2026-12-17",
+  "notes": "Check-in from 15:00 / check-out until 10:00 (Agoda). 1.25 km from centre. Agoda lists pets as not allowed. Service animals welcome (Agoda); ordinary pets not allowed. Agoda plan (2027-02-01): Standard Room for 2 People - Non-Smoking (Max 2 adults); children allowed; extra bed required for children. Extra point: ordinary hotel",
+  "name_en": "APA Hotel Komagome Ekimae",
+  "categories": [
+    "anime-pilgrimage",
+    "general"
+  ],
+  "prefecture": "Tokyo",
+  "city": "Toshima",
+  "lat": 35.7384359,
+  "lng": 139.7457435,
+  "coord_source": "maps-link",
+  "agoda_hotel_id": 6577471,
+  "booking": {
+    "booking_url": null,
+    "agoda_url": "https://www.agoda.com/apa-hotel-komagome-ekimae/hotel/tokyo-jp.html",
+    "trip_url": null,
+    "hotels_url": null
+  },
+  "anime_ids": [
+    "weathering-with-you"
+  ],
+  "listed_on_stay": false,
+  "pet_friendly": false,
+  "allows_children": true,
+  "is_capsule": false,
+  "children_note": "Agoda lists children of any age as welcome. Agoda adds: infants under 1 yr stay free with existing bedding; cot/crib on request subject to availability; children aged 1+ need an extra bed; extra beds may cost more. Property site adds free bed-sharing for preschool children.",
+  "gender_policy": "mixed",
+  "cluster_scores": [
+    {
+      "cluster_id": "c017",
+      "extra_direct": false,
+      "extra_points": 0
+    }
+  ],
+  "base_score": {
+    "D": 37.9,
+    "C": 11.9,
+    "A": 14.5,
+    "F": 0,
+    "R": 0,
+    "total": 64.3,
+    "computed_on": "2026-12-17"
+  }
+}

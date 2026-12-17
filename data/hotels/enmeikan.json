@@ -1,0 +1,69 @@
+{
+  "id": "enmeikan",
+  "type": "hotel",
+  "country": "JP",
+  "status": "verified",
+  "sources": [
+    {
+      "url": "https://www.agoda.com/enmeikan/hotel/asakura-jp.html",
+      "supports": "Agoda: rooms/photos/rules | Maps: address/category/location | Booking.com: house rules",
+      "accessed": "2026-12-17"
+    },
+    {
+      "url": "https://www.google.com/maps/place/Enmeikan/@33.352719,130.77880299999998,17z/data=!3m1!4b1!4m6!3m5!1s0x3541728af12bd535:0x64baf96666093914!8m2!3d33.352719!4d130.77880299999998!16s%2Fg%2F1tdgs51v?hl=en",
+      "supports": "Agoda: rooms/photos/rules | Maps: address/category/location | Booking.com: house rules",
+      "accessed": "2026-12-17"
+    },
+    {
+      "url": "https://www.booking.com/hotel/jp/yan-ming-guan.html",
+      "supports": "Agoda: rooms/photos/rules | Maps: address/category/location | Booking.com: house rules",
+      "accessed": "2026-12-17"
+    }
+  ],
+  "verified_by": "Samin",
+  "verified_on": "2026-12-17",
+  "updated": "2026-12-17",
+  "notes": "Check-in from 15:00 / check-out until 10:00 (Agoda). 17.84 km from centre. Agoda lists pets as not allowed. Agoda plan grid (2027-02-01): no bookable room plan. Extra point: ryokan",
+  "name_en": "Enmeikan",
+  "categories": [
+    "anime-pilgrimage",
+    "ryokan"
+  ],
+  "prefecture": "Fukuoka",
+  "city": "Asakura",
+  "lat": 33.352719,
+  "lng": 130.77880299999998,
+  "coord_source": "maps-link",
+  "agoda_hotel_id": 94308497,
+  "booking": {
+    "booking_url": null,
+    "agoda_url": "https://www.agoda.com/enmeikan/hotel/asakura-jp.html",
+    "trip_url": null,
+    "hotels_url": null
+  },
+  "anime_ids": [
+    "attack-on-titan"
+  ],
+  "listed_on_stay": false,
+  "pet_friendly": false,
+  "allows_children": true,
+  "is_capsule": false,
+  "children_note": "Agoda lists children of any age as welcome.",
+  "gender_policy": "mixed",
+  "cluster_scores": [
+    {
+      "cluster_id": "c020",
+      "extra_direct": false,
+      "extra_points": 2
+    }
+  ],
+  "base_score": {
+    "D": 26.1,
+    "C": 0,
+    "A": 0,
+    "F": 0,
+    "R": 0,
+    "total": 26.1,
+    "computed_on": "2026-12-17"
+  }
+}

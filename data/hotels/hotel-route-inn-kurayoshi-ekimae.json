@@ -1,0 +1,85 @@
+{
+  "id": "hotel-route-inn-kurayoshi-ekimae",
+  "type": "hotel",
+  "country": "JP",
+  "status": "verified",
+  "sources": [
+    {
+      "url": "https://www.agoda.com/hotel-route-inn-kurayoshi-ekimae/hotel/yurihama-jp.html",
+      "supports": "Agoda property page: photos/rating/times/house rules | Maps place page: address/category/location/open status | property site: checked for pet/children rules and facilities | Booking.com: house rules/pet and child policy cross-check | Trip.com: property policies cross-check",
+      "accessed": "2026-12-17"
+    },
+    {
+      "url": "https://www.google.com/maps/place/Route+Inn/@35.4546491,133.84770799999998,17z/data=!3m1!4b1!4m6!3m5!1s0x3555df24045724eb:0x8a41a9026cc0508c!8m2!3d35.4546491!4d133.84770799999998!16s%2Fg%2F11xg7830bk?hl=en",
+      "supports": "Agoda property page: photos/rating/times/house rules | Maps place page: address/category/location/open status | property site: checked for pet/children rules and facilities | Booking.com: house rules/pet and child policy cross-check | Trip.com: property policies cross-check",
+      "accessed": "2026-12-17"
+    },
+    {
+      "url": "https://www.route-inn.co.jp/hotel_list/tottori/index_hotel_id_740/",
+      "supports": "Agoda property page: photos/rating/times/house rules | Maps place page: address/category/location/open status | property site: checked for pet/children rules and facilities | Booking.com: house rules/pet and child policy cross-check | Trip.com: property policies cross-check",
+      "accessed": "2026-12-17"
+    },
+    {
+      "url": "https://www.booking.com/hotel/jp/route-inn-kurayoshi-ekimae.html",
+      "supports": "Agoda property page: photos/rating/times/house rules | Maps place page: address/category/location/open status | property site: checked for pet/children rules and facilities | Booking.com: house rules/pet and child policy cross-check | Trip.com: property policies cross-check",
+      "accessed": "2026-12-17"
+    },
+    {
+      "url": "https://www.trip.com/hotels/kurayoshi-hotel-detail-128505468/hotel-route-inn-kurayoshi-ekimae/",
+      "supports": "Agoda property page: photos/rating/times/house rules | Maps place page: address/category/location/open status | property site: checked for pet/children rules and facilities | Booking.com: house rules/pet and child policy cross-check | Trip.com: property policies cross-check",
+      "accessed": "2026-12-17"
+    }
+  ],
+  "verified_by": "Samin",
+  "verified_on": "2026-12-17",
+  "updated": "2026-12-17",
+  "notes": "Check-in from 15:00 / check-out until 10:00 (Agoda). 8.48 km from centre. The property site states that pets are not accepted for stays. Booking.com lists pets as not allowed. Trip.com lists pets as not allowed. Agoda plan check: Semi Double Room - Non-Smoking (Max 2 adults); no children on this plan; extra bed required for children. Check-in from 15:00 / check-out until 10:00 (Agoda). 34.18 km from centre. The property site states that pets are not accepted for stays. Agoda plan: Semi Double Room - Non-Smoking (Max 2 adults); no children on this plan; extra bed required for children. Extra point: ordinary hotel",
+  "name_en": "Hotel Route Inn Kurayoshi Ekimae",
+  "categories": [
+    "anime-pilgrimage",
+    "general"
+  ],
+  "prefecture": "Tottori",
+  "city": "Kurayoshi",
+  "lat": 35.4546491,
+  "lng": 133.84770799999998,
+  "coord_source": "maps-link",
+  "agoda_hotel_id": 72312582,
+  "booking": {
+    "booking_url": null,
+    "agoda_url": "https://www.agoda.com/hotel-route-inn-kurayoshi-ekimae/hotel/yurihama-jp.html",
+    "trip_url": null,
+    "hotels_url": null
+  },
+  "anime_ids": [
+    "detective-conan",
+    "spirited-away"
+  ],
+  "listed_on_stay": false,
+  "pet_friendly": false,
+  "allows_children": true,
+  "is_capsule": false,
+  "children_note": "Agoda lists children of any age as welcome. Agoda adds: infants under 1 year stay free when sharing existing bedding; a cot or crib may be requested subject to availability; children aged 1 and older require an extra bed; an extra bed carries an additional charge; the plan check shows children are not accepted on Semi Double Room - Non-Smoking. The property site also includes family or child information.",
+  "gender_policy": "mixed",
+  "cluster_scores": [
+    {
+      "cluster_id": "c029",
+      "extra_direct": false,
+      "extra_points": 0
+    },
+    {
+      "cluster_id": "c023",
+      "extra_direct": false,
+      "extra_points": 0
+    }
+  ],
+  "base_score": {
+    "D": 30.8,
+    "C": 1.9,
+    "A": 20,
+    "F": 0,
+    "R": 0,
+    "total": 52.6,
+    "computed_on": "2026-12-17"
+  }
+}

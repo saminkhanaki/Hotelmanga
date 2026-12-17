@@ -1,0 +1,60 @@
+{
+  "id": "andon-ryokan",
+  "type": "hotel",
+  "country": "JP",
+  "status": "verified",
+  "sources": [
+    {
+      "url": "https://www.google.com/maps/place/Andon+Ryokan/data=!4m10!3m9!1s0x60188ef30f3b6aeb:0xc0cf099d40a44523!5m2!4m1!1i2!8m2!3d35.7282869!4d139.795528!16s%2Fg%2F1tdcrjp9!19sChIJ62o7D_OOGGARI0WkQJ0Jz8A?authuser=0",
+      "supports": "Google Maps place page: address, category, check-in and check-out times",
+      "accessed": "2026-12-17"
+    }
+  ],
+  "verified_by": "Samin",
+  "verified_on": "2026-12-17",
+  "updated": "2026-12-17",
+  "notes": "Check-in 15:00–22:00. Check-out 07:00–10:00. Extra point: ryokan and design",
+  "name_en": "Andon Ryokan",
+  "categories": [
+    "anime-pilgrimage",
+    "ryokan"
+  ],
+  "prefecture": "Tokyo",
+  "city": "Taito",
+  "lat": 35.7282869,
+  "lng": 139.795528,
+  "coord_source": "maps-link",
+  "agoda_hotel_id": 3086162,
+  "booking": {
+    "booking_url": null,
+    "agoda_url": "https://www.agoda.com/partners/partnersearch.aspx?hid=3086162",
+    "trip_url": null,
+    "hotels_url": null
+  },
+  "anime_ids": [
+    "death-note",
+    "suzume"
+  ],
+  "listed_on_stay": false,
+  "pet_friendly": false,
+  "allows_children": false,
+  "is_capsule": false,
+  "children_note": "Children not allowed\"; extra bed ¥8,500 for adults only",
+  "gender_policy": "mixed",
+  "cluster_scores": [
+    {
+      "cluster_id": "c005",
+      "extra_direct": false,
+      "extra_points": 3
+    }
+  ],
+  "base_score": {
+    "D": 34.5,
+    "C": 13.3,
+    "A": 12.2,
+    "F": 0,
+    "R": 0,
+    "total": 60,
+    "computed_on": "2026-12-17"
+  }
+}

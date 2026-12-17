@@ -1,0 +1,71 @@
+{
+  "id": "yudanaka-onsen-shimaya",
+  "type": "hotel",
+  "country": "JP",
+  "status": "verified",
+  "sources": [
+    {
+      "url": "https://www.agoda.com/yudanaka-onsen-shimaya/hotel/nagano-jp.html",
+      "supports": "Agoda: photos/rating/times/rules | Maps: address/category/location/status | official site: pet/children rules",
+      "accessed": "2026-12-17"
+    },
+    {
+      "url": "https://www.google.com/maps/place/Shimaya/@36.7392839,138.4198597,17z/data=!3m1!4b1!4m6!3m5!1s0x601df495fc195555:0xceb594b43c199273!8m2!3d36.7392839!4d138.4198597!16s%2Fg%2F1tdvdnsr?hl=en",
+      "supports": "Agoda: photos/rating/times/rules | Maps: address/category/location/status | official site: pet/children rules",
+      "accessed": "2026-12-17"
+    },
+    {
+      "url": "http://www2s.biglobe.ne.jp/~simaya/",
+      "supports": "Agoda: photos/rating/times/rules | Maps: address/category/location/status | official site: pet/children rules",
+      "accessed": "2026-12-17"
+    }
+  ],
+  "verified_by": "Samin",
+  "verified_on": "2026-12-17",
+  "updated": "2026-12-17",
+  "notes": "Check-in from 15:00 / check-out until 10:00 (Agoda). 17.39 km from centre. Agoda lists pets as not allowed. Agoda plan check: no bookable plan returned. Booking.com blocked access; Trip.com property page not matched without a browser. Extra point: ryokan|manga",
+  "name_en": "Yudanaka Onsen Shimaya",
+  "categories": [
+    "anime-pilgrimage",
+    "ryokan",
+    "manga-sleepover"
+  ],
+  "prefecture": "Nagano",
+  "city": "Yamanouchi",
+  "lat": 36.7392839,
+  "lng": 138.4198597,
+  "coord_source": "maps-link",
+  "agoda_hotel_id": 315720,
+  "booking": {
+    "booking_url": null,
+    "agoda_url": "https://www.agoda.com/yudanaka-onsen-shimaya/hotel/nagano-jp.html",
+    "trip_url": null,
+    "hotels_url": null
+  },
+  "anime_ids": [
+    "demon-slayer",
+    "spirited-away"
+  ],
+  "listed_on_stay": false,
+  "pet_friendly": false,
+  "allows_children": true,
+  "is_capsule": false,
+  "children_note": "Agoda lists children of any age as welcome.",
+  "gender_policy": "mixed",
+  "cluster_scores": [
+    {
+      "cluster_id": "c036",
+      "extra_direct": false,
+      "extra_points": 5
+    }
+  ],
+  "base_score": {
+    "D": 26.3,
+    "C": 1.4,
+    "A": 18,
+    "F": 0,
+    "R": 0,
+    "total": 45.7,
+    "computed_on": "2026-12-17"
+  }
+}

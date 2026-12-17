@@ -1,0 +1,80 @@
+{
+  "id": "toyoko-inn-kasukabe-eki-nishi-guchi",
+  "type": "hotel",
+  "country": "JP",
+  "status": "verified",
+  "sources": [
+    {
+      "url": "https://www.agoda.com/toyoko-inn-kasukabe-eki-nishi-guchi/hotel/koshigaya-jp.html",
+      "supports": "Agoda property page: photos/rating/times/house rules | Maps place page: address/category/location/open status | property site: checked for pet/children rules and facilities | Booking.com: house rules/pet and child policy cross-check | Trip.com: property policies cross-check",
+      "accessed": "2026-12-17"
+    },
+    {
+      "url": "https://www.google.com/maps/place/Toyoko+Inn+Kasukabe-eki+Nishi-guchi/@35.9765411,139.7531246,17z/data=!3m1!4b1!4m6!3m5!1s0x6018b9e4740b5cab:0xbe53f968eeced55f!8m2!3d35.9765411!4d139.7531246!16s%2Fg%2F11s4ss2n5_?hl=en",
+      "supports": "Agoda property page: photos/rating/times/house rules | Maps place page: address/category/location/open status | property site: checked for pet/children rules and facilities | Booking.com: house rules/pet and child policy cross-check | Trip.com: property policies cross-check",
+      "accessed": "2026-12-17"
+    },
+    {
+      "url": "https://www.toyoko-inn.com/eng/search/detail/00348/",
+      "supports": "Agoda property page: photos/rating/times/house rules | Maps place page: address/category/location/open status | property site: checked for pet/children rules and facilities | Booking.com: house rules/pet and child policy cross-check | Trip.com: property policies cross-check",
+      "accessed": "2026-12-17"
+    },
+    {
+      "url": "https://www.booking.com/hotel/jp/toyoko-inn-kasukabe-eki-nishi-guchi.html",
+      "supports": "Agoda property page: photos/rating/times/house rules | Maps place page: address/category/location/open status | property site: checked for pet/children rules and facilities | Booking.com: house rules/pet and child policy cross-check | Trip.com: property policies cross-check",
+      "accessed": "2026-12-17"
+    },
+    {
+      "url": "https://www.trip.com/hotels/kasukabe-hotel-detail-95804989/toyoko-inn-kasukabe-nishiguchi/",
+      "supports": "Agoda property page: photos/rating/times/house rules | Maps place page: address/category/location/open status | property site: checked for pet/children rules and facilities | Booking.com: house rules/pet and child policy cross-check | Trip.com: property policies cross-check",
+      "accessed": "2026-12-17"
+    }
+  ],
+  "verified_by": "Samin",
+  "verified_on": "2026-12-17",
+  "updated": "2026-12-17",
+  "notes": "Check-in from 15:00 / check-out until 10:00 (Agoda). 20.53 km from centre. The property site states that pets are not accepted for stays. Booking.com lists pets as not allowed. Trip.com lists pets as not allowed. Agoda plan check: Economy Double Smoking (Max 2 adults); children allowed on plan; extra bed required for children; plan terms mention Extra beds are dependent on the room you choose. Please check the individual room capacity for more details. Extra point: ordinary hotel",
+  "name_en": "Toyoko Inn Kasukabe-eki Nishi-guchi",
+  "categories": [
+    "anime-pilgrimage",
+    "general"
+  ],
+  "prefecture": "Saitama",
+  "city": "Kuki",
+  "lat": 35.9765411,
+  "lng": 139.7531246,
+  "coord_source": "maps-link",
+  "agoda_hotel_id": 47984689,
+  "booking": {
+    "booking_url": null,
+    "agoda_url": "https://www.agoda.com/toyoko-inn-kasukabe-eki-nishi-guchi/hotel/koshigaya-jp.html",
+    "trip_url": null,
+    "hotels_url": null
+  },
+  "anime_ids": [
+    "demon-slayer",
+    "lucky-star"
+  ],
+  "listed_on_stay": false,
+  "pet_friendly": false,
+  "allows_children": true,
+  "is_capsule": false,
+  "children_note": "Agoda lists children of any age as welcome. Agoda adds: infant aged 0-2 stay free when sharing existing bedding; a cot or crib may be requested subject to availability; children aged 3-12 require an extra bed; an extra bed carries an additional charge. Booking.com lists children of all ages as welcome. children aged 13 and above are charged as adults. extra-bed/crib availability is mentioned. no age restriction for check-in. Trip.com lists children of all ages as welcome.",
+  "gender_policy": "mixed",
+  "cluster_scores": [
+    {
+      "cluster_id": "c030",
+      "extra_direct": false,
+      "extra_points": 0
+    }
+  ],
+  "base_score": {
+    "D": 24.7,
+    "C": 0,
+    "A": 0,
+    "F": 0,
+    "R": 0,
+    "total": 24.7,
+    "computed_on": "2026-12-17"
+  }
+}

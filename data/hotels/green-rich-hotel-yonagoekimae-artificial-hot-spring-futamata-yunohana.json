@@ -1,0 +1,75 @@
+{
+  "id": "green-rich-hotel-yonagoekimae-artificial-hot-spring-futamata-yunohana",
+  "type": "hotel",
+  "country": "JP",
+  "status": "verified",
+  "sources": [
+    {
+      "url": "https://www.agoda.com/green-rich-hotel-yonagoekimae/hotel/yonago-jp.html",
+      "supports": "Agoda property page: photos/rating/times/house rules | Maps place page: address/category/location/open status | property site: checked for pet/children rules and facilities | Booking.com: house rules/pet and child policy cross-check",
+      "accessed": "2026-12-17"
+    },
+    {
+      "url": "https://www.google.com/maps/place/Green+Rich+Hotel+Yonago+Ekimae/@35.424778499999995,133.3338793,17z/data=!3m1!4b1!4m6!3m5!1s0x3556f7d33e45e39f:0x4843386d5934d456!8m2!3d35.424778499999995!4d133.3338793!16s%2Fg%2F11j86j3tdc?hl=en",
+      "supports": "Agoda property page: photos/rating/times/house rules | Maps place page: address/category/location/open status | property site: checked for pet/children rules and facilities | Booking.com: house rules/pet and child policy cross-check",
+      "accessed": "2026-12-17"
+    },
+    {
+      "url": "https://greenrichhotels.jp/yonago/",
+      "supports": "Agoda property page: photos/rating/times/house rules | Maps place page: address/category/location/open status | property site: checked for pet/children rules and facilities | Booking.com: house rules/pet and child policy cross-check",
+      "accessed": "2026-12-17"
+    },
+    {
+      "url": "https://www.booking.com/hotel/jp/green-rich-hotel-yonago-ekimae.html",
+      "supports": "Agoda property page: photos/rating/times/house rules | Maps place page: address/category/location/open status | property site: checked for pet/children rules and facilities | Booking.com: house rules/pet and child policy cross-check",
+      "accessed": "2026-12-17"
+    }
+  ],
+  "verified_by": "Samin",
+  "verified_on": "2026-12-17",
+  "updated": "2026-12-17",
+  "notes": "Check-in from 15:00 / check-out until 11:00 (Agoda). 38.21 km from centre. The property site states that pets are not accepted for stays. Booking.com lists pets as not allowed. Agoda plan check: Single Room Smoking (Max 2 adults); children allowed on plan; extra bed required for children; plan terms mention Extra beds are dependent on the room you choose. Please check the individual room capacity for more details. Extra point: ordinary hotel",
+  "name_en": "Green Rich Hotel Yonagoekimae Artificial hot spring Futamata Yunohana",
+  "categories": [
+    "anime-pilgrimage",
+    "general"
+  ],
+  "prefecture": "Tottori",
+  "city": "Yonago",
+  "lat": 35.424778499999995,
+  "lng": 133.3338793,
+  "coord_source": "maps-link",
+  "agoda_hotel_id": 10946648,
+  "booking": {
+    "booking_url": null,
+    "agoda_url": "https://www.agoda.com/green-rich-hotel-yonagoekimae/hotel/yonago-jp.html",
+    "trip_url": null,
+    "hotels_url": null
+  },
+  "anime_ids": [
+    "detective-conan",
+    "spirited-away"
+  ],
+  "listed_on_stay": false,
+  "pet_friendly": false,
+  "allows_children": true,
+  "is_capsule": false,
+  "children_note": "Agoda lists children of any age as welcome. Agoda adds: infants under 1 year stay free when sharing existing bedding; a cot or crib may be requested subject to availability; children aged 1 and older require an extra bed; an extra bed carries an additional charge. The property site adds that co-sleeping rules are mentioned; free child-stay conditions are mentioned; elementary-school-age conditions are mentioned; infant or pre-school conditions are mentioned. Booking.com lists children of all ages as welcome. children aged 6 and above are charged as adults. extra-bed/crib availability is mentioned. no age restriction for check-in.",
+  "gender_policy": "mixed",
+  "cluster_scores": [
+    {
+      "cluster_id": "c029",
+      "extra_direct": false,
+      "extra_points": 0
+    }
+  ],
+  "base_score": {
+    "D": 15.9,
+    "C": 0,
+    "A": 0,
+    "F": 0,
+    "R": 0,
+    "total": 15.9,
+    "computed_on": "2026-12-17"
+  }
+}

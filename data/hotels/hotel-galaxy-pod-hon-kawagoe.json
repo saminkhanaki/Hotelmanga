@@ -1,0 +1,70 @@
+{
+  "id": "hotel-galaxy-pod-hon-kawagoe",
+  "type": "hotel",
+  "country": "JP",
+  "status": "verified",
+  "sources": [
+    {
+      "url": "https://www.agoda.com/hotel-galaxy-pod/hotel/kawagoe-jp.html",
+      "supports": "Agoda: photos/rating/times/rules | Maps: address/category/location/status | official site: pet/children rules",
+      "accessed": "2026-12-17"
+    },
+    {
+      "url": "https://www.google.com/maps/place/HOTEL+GALAXY+POD+Honkawagoe/@35.9156182,139.4834505,17z/data=!3m1!4b1!4m6!3m5!1s0x6018db10b3e66a23:0xde16ba3e48edf9fe!8m2!3d35.9156182!4d139.4834505!16s%2Fg%2F11y0ss23xp?hl=en",
+      "supports": "Agoda: photos/rating/times/rules | Maps: address/category/location/status | official site: pet/children rules",
+      "accessed": "2026-12-17"
+    },
+    {
+      "url": "https://galaxy-pod.com/honkawagoe",
+      "supports": "Agoda: photos/rating/times/rules | Maps: address/category/location/status | official site: pet/children rules",
+      "accessed": "2026-12-17"
+    }
+  ],
+  "verified_by": "Samin",
+  "verified_on": "2026-12-17",
+  "updated": "2026-12-17",
+  "notes": "Check-in from 16:00 / check-out until 10:00 (Agoda). 20.55 km from centre. Agoda lists pets as not allowed. Agoda plan: Double Capsule (Max 2 adults); the property rule bars children, so plan-level child flags are not used. Booking.com blocked access; Trip.com property page not matched without a browser. Extra point: capsule hotel|cyberpunk",
+  "name_en": "HOTEL GALAXY POD Hon Kawagoe",
+  "categories": [
+    "anime-pilgrimage",
+    "capsule-cyberpunk"
+  ],
+  "prefecture": "Saitama",
+  "city": "Shiki",
+  "lat": 35.9156182,
+  "lng": 139.4834505,
+  "coord_source": "maps-link",
+  "agoda_hotel_id": 80227458,
+  "booking": {
+    "booking_url": null,
+    "agoda_url": "https://www.agoda.com/hotel-galaxy-pod/hotel/kawagoe-jp.html",
+    "trip_url": null,
+    "hotels_url": null
+  },
+  "anime_ids": [
+    "demon-slayer",
+    "my-neighbor-totoro"
+  ],
+  "listed_on_stay": false,
+  "pet_friendly": false,
+  "allows_children": false,
+  "is_capsule": true,
+  "children_note": "Agoda states a minimum guest age of 18 years for this capsule hotel, so children are not accepted under that rule; no separate child policy was found on the property site or Maps.",
+  "gender_policy": "mixed",
+  "cluster_scores": [
+    {
+      "cluster_id": "c035",
+      "extra_direct": false,
+      "extra_points": 4
+    }
+  ],
+  "base_score": {
+    "D": 24.7,
+    "C": 0,
+    "A": 0,
+    "F": 0,
+    "R": 0,
+    "total": 24.7,
+    "computed_on": "2026-12-17"
+  }
+}

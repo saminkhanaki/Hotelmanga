@@ -1,0 +1,70 @@
+{
+  "id": "mitsui-garden-hotel-kyoto-shinmachi-bettei",
+  "type": "hotel",
+  "country": "JP",
+  "status": "verified",
+  "sources": [
+    {
+      "url": "https://www.agoda.com/mitsui-garden-hotel-kyoto-shinmachi-bettei/hotel/kyoto-jp.html",
+      "supports": "Agoda: rooms/photos/house rules | Maps: address/category/location | hotel website: house rules",
+      "accessed": "2026-12-17"
+    },
+    {
+      "url": "https://www.google.com/maps/place/Mitsui+Garden+Hotel+Kyoto+Shinmachi+Bettei/@35.006624099999996,135.7570223,17z/data=!3m1!4b1!4m6!3m5!1s0x60010884a0b6aaab:0xe0ab467e4a1998fd!8m2!3d35.006624099999996!4d135.7570223!16s%2Fg%2F11b5vsrjs2?hl=en",
+      "supports": "Agoda: rooms/photos/house rules | Maps: address/category/location | hotel website: house rules",
+      "accessed": "2026-12-17"
+    },
+    {
+      "url": "https://www.gardenhotels.co.jp/kyoto-shinmachi/",
+      "supports": "Agoda: rooms/photos/house rules | Maps: address/category/location | hotel website: house rules",
+      "accessed": "2026-12-17"
+    }
+  ],
+  "verified_by": "Samin",
+  "verified_on": "2026-12-17",
+  "updated": "2026-12-17",
+  "notes": "Check-in from 15:00 / check-out until 12:00 (Agoda). 0.18 km from centre. Second source: hotel website checked. Agoda lists a smoke-free property. Extra point: ordinary hotel",
+  "name_en": "Mitsui Garden Hotel Kyoto Shinmachi Bettei",
+  "categories": [
+    "anime-pilgrimage",
+    "general"
+  ],
+  "prefecture": "Kyoto",
+  "city": "Kyoto",
+  "lat": 35.006624099999996,
+  "lng": 135.7570223,
+  "coord_source": "maps-link",
+  "agoda_hotel_id": 542510,
+  "booking": {
+    "booking_url": null,
+    "agoda_url": "https://www.agoda.com/mitsui-garden-hotel-kyoto-shinmachi-bettei/hotel/kyoto-jp.html",
+    "trip_url": null,
+    "hotels_url": null
+  },
+  "anime_ids": [
+    "demon-slayer",
+    "k-on"
+  ],
+  "listed_on_stay": false,
+  "pet_friendly": false,
+  "allows_children": true,
+  "is_capsule": false,
+  "children_note": "Agoda lists children of any age as welcome.",
+  "gender_policy": "mixed",
+  "cluster_scores": [
+    {
+      "cluster_id": "c014",
+      "extra_direct": false,
+      "extra_points": 0
+    }
+  ],
+  "base_score": {
+    "D": 34.2,
+    "C": 16.6,
+    "A": 17.3,
+    "F": 0,
+    "R": 0,
+    "total": 68.1,
+    "computed_on": "2026-12-17"
+  }
+}

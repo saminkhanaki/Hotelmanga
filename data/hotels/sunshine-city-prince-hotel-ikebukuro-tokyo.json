@@ -1,0 +1,74 @@
+{
+  "id": "sunshine-city-prince-hotel-ikebukuro-tokyo",
+  "type": "hotel",
+  "country": "JP",
+  "status": "verified",
+  "sources": [
+    {
+      "url": "https://www.agoda.com/sunshine-city-prince-hotel-ikebukuro-tokyo/hotel/tokyo-jp.html",
+      "supports": "Agoda: rooms/photos/rules | Maps: address/category/location | property site: pet/children rules | Booking.com: house rules",
+      "accessed": "2026-12-17"
+    },
+    {
+      "url": "https://www.google.com/maps/place/Sunshine+City+Prince+Hotel/@35.7295337,139.7195456,17z/data=!3m1!4b1!4m6!3m5!1s0x60188d6fa9b7dcab:0x7e05fd42f00eac0c!8m2!3d35.7295337!4d139.7195456!16s%2Fg%2F11bvcvkz9w?hl=en",
+      "supports": "Agoda: rooms/photos/rules | Maps: address/category/location | property site: pet/children rules | Booking.com: house rules",
+      "accessed": "2026-12-17"
+    },
+    {
+      "url": "https://www.princehotels.co.jp/sunshine/",
+      "supports": "Agoda: rooms/photos/rules | Maps: address/category/location | property site: pet/children rules | Booking.com: house rules",
+      "accessed": "2026-12-17"
+    },
+    {
+      "url": "https://www.booking.com/hotel/jp/sunshine-city-prince.html",
+      "supports": "Agoda: rooms/photos/rules | Maps: address/category/location | property site: pet/children rules | Booking.com: house rules",
+      "accessed": "2026-12-17"
+    }
+  ],
+  "verified_by": "Samin",
+  "verified_on": "2026-12-17",
+  "updated": "2026-12-17",
+  "notes": "Check-in from 15:00 / check-out until 11:00 (Agoda). 1.97 km from centre. Agoda lists pets as not allowed. Agoda plan (2027-02-01): 26th-32nd Floor Semi-Double Room - Non-Smoking (Max 2 adults); children allowed; free band 0-5 yrs; extra bed required for children. Extra point: ordinary hotel",
+  "name_en": "Sunshine City Prince Hotel Ikebukuro Tokyo",
+  "categories": [
+    "anime-pilgrimage",
+    "general"
+  ],
+  "prefecture": "Tokyo",
+  "city": "Toshima",
+  "lat": 35.7295337,
+  "lng": 139.7195456,
+  "coord_source": "maps-link",
+  "agoda_hotel_id": 43303,
+  "booking": {
+    "booking_url": null,
+    "agoda_url": "https://www.agoda.com/sunshine-city-prince-hotel-ikebukuro-tokyo/hotel/tokyo-jp.html",
+    "trip_url": null,
+    "hotels_url": null
+  },
+  "anime_ids": [
+    "weathering-with-you"
+  ],
+  "listed_on_stay": false,
+  "pet_friendly": false,
+  "allows_children": true,
+  "is_capsule": false,
+  "children_note": "Agoda lists children of any age as welcome. Agoda adds: infants under 1 yr stay free with existing bedding; cot/crib on request subject to availability; children aged 1-5 yrs stay free with existing bedding; extra beds may cost more.",
+  "gender_policy": "mixed",
+  "cluster_scores": [
+    {
+      "cluster_id": "c017",
+      "extra_direct": false,
+      "extra_points": 0
+    }
+  ],
+  "base_score": {
+    "D": 33.9,
+    "C": 12.4,
+    "A": 14.5,
+    "F": 0,
+    "R": 0,
+    "total": 60.8,
+    "computed_on": "2026-12-17"
+  }
+}

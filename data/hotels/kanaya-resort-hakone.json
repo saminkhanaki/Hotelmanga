@@ -1,0 +1,64 @@
+{
+  "id": "kanaya-resort-hakone",
+  "type": "hotel",
+  "country": "JP",
+  "status": "verified",
+  "sources": [
+    {
+      "url": "https://www.agoda.com/kanaya-resort-hakone_2/hotel/hakone-jp.html",
+      "supports": "Agoda: rooms/photos/rules | Maps: address/category/location",
+      "accessed": "2026-12-17"
+    },
+    {
+      "url": "https://www.google.com/maps/place/KANAYA+RESORT+HAKONE/@35.2511805,139.02678899999998,17z/data=!3m1!4b1!4m6!3m5!1s0x60199f45d9c4d0b1:0x240ef6be860f82ec!8m2!3d35.2511805!4d139.02678899999998!16s%2Fg%2F11f105rtwq?hl=en",
+      "supports": "Agoda: rooms/photos/rules | Maps: address/category/location",
+      "accessed": "2026-12-17"
+    }
+  ],
+  "verified_by": "Samin",
+  "verified_on": "2026-12-17",
+  "updated": "2026-12-17",
+  "notes": "Check-in from 15:00 / check-out until 11:00 (Agoda). 2.93 km from centre. Agoda lists pets as not allowed. Service animals welcome (Agoda); ordinary pets not allowed. Agoda plan (2027-02-01): Corner Superior Japanese Style Room (Max 2 adults); children allowed; extra bed required for children. Extra point: ordinary hotel",
+  "name_en": "KANAYA RESORT HAKONE",
+  "categories": [
+    "anime-pilgrimage",
+    "general"
+  ],
+  "prefecture": "Kanagawa",
+  "city": "Hakone",
+  "lat": 35.2511805,
+  "lng": 139.02678899999998,
+  "coord_source": "maps-link",
+  "agoda_hotel_id": 43452957,
+  "booking": {
+    "booking_url": null,
+    "agoda_url": "https://www.agoda.com/kanaya-resort-hakone_2/hotel/hakone-jp.html",
+    "trip_url": null,
+    "hotels_url": null
+  },
+  "anime_ids": [
+    "neon-genesis-evangelion"
+  ],
+  "listed_on_stay": false,
+  "pet_friendly": false,
+  "allows_children": true,
+  "is_capsule": false,
+  "children_note": "Agoda states children older than 13 years are welcome.",
+  "gender_policy": "mixed",
+  "cluster_scores": [
+    {
+      "cluster_id": "c018",
+      "extra_direct": false,
+      "extra_points": 0
+    }
+  ],
+  "base_score": {
+    "D": 33.5,
+    "C": 5.7,
+    "A": 16.7,
+    "F": 0,
+    "R": 0,
+    "total": 55.9,
+    "computed_on": "2026-12-17"
+  }
+}

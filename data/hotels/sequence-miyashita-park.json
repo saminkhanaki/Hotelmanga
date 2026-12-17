@@ -1,0 +1,67 @@
+{
+  "id": "sequence-miyashita-park",
+  "type": "hotel",
+  "country": "JP",
+  "status": "verified",
+  "sources": [
+    {
+      "url": "https://www.sequencehotels.com/miyashita-park/",
+      "supports": "official site | Google Maps place page: address, category, check-in and check-out times",
+      "accessed": "2026-12-17"
+    },
+    {
+      "url": "https://www.google.com/maps/place/Sequence+Miyashita+Park/@35.6633113,139.7018839,17z/data=!3m1!4b1!4m9!3m8!1s0x60188df9cd3488a3:0x83fd530f337dd52a!5m2!4m1!1i2!8m2!3d35.6633113!4d139.7018839!16s%2Fg%2F11j7jppk6v?hl=en&entry=ttu&g_ep=EgoyMDI2MTIwNy4wIKXMDSoASAFQAw%3D%3D",
+      "supports": "official site | Google Maps place page: address, category, check-in and check-out times",
+      "accessed": "2026-12-17"
+    }
+  ],
+  "verified_by": "Samin",
+  "verified_on": "2026-12-17",
+  "updated": "2026-12-17",
+  "notes": "Check-in 17:00. Check-out 14:00. Extra point: art hotel",
+  "name_en": "sequence MIYASHITA PARK",
+  "categories": [
+    "anime-pilgrimage",
+    "general"
+  ],
+  "prefecture": "Tokyo",
+  "city": "Shibuya",
+  "lat": 35.6633113,
+  "lng": 139.7018839,
+  "coord_source": "maps-link",
+  "agoda_hotel_id": 12506368,
+  "booking": {
+    "booking_url": null,
+    "agoda_url": "https://www.agoda.com/partners/partnersearch.aspx?hid=12506368",
+    "trip_url": null,
+    "hotels_url": null
+  },
+  "anime_ids": [
+    "death-note",
+    "jujutsu-kaisen",
+    "weathering-with-you",
+    "your-name"
+  ],
+  "listed_on_stay": false,
+  "pet_friendly": false,
+  "allows_children": true,
+  "is_capsule": false,
+  "children_note": "Children of any age are welcome. Cots and extra beds are not available at this property.",
+  "gender_policy": "mixed",
+  "cluster_scores": [
+    {
+      "cluster_id": "c006",
+      "extra_direct": false,
+      "extra_points": 1
+    }
+  ],
+  "base_score": {
+    "D": 38.5,
+    "C": 25.4,
+    "A": 16.9,
+    "F": 0,
+    "R": 0,
+    "total": 80.8,
+    "computed_on": "2026-12-17"
+  }
+}

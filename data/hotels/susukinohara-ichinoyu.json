@@ -1,0 +1,74 @@
+{
+  "id": "susukinohara-ichinoyu",
+  "type": "hotel",
+  "country": "JP",
+  "status": "verified",
+  "sources": [
+    {
+      "url": "https://www.agoda.com/susukinohara-ichinoyu_2/hotel/hakone-jp.html",
+      "supports": "Agoda: rooms/photos/rules | Maps: address/category/location | property site: pet/children rules | Booking.com: house rules",
+      "accessed": "2026-12-17"
+    },
+    {
+      "url": "https://www.google.com/maps/place/Susukinohara+Ichinoyu/@35.2631249,139.0089898,17z/data=!3m1!4b1!4m6!3m5!1s0x60199f05b9d7cbd7:0x97784a53f77e416b!8m2!3d35.2631249!4d139.0089898!16s%2Fg%2F11c6cqt11j?hl=en",
+      "supports": "Agoda: rooms/photos/rules | Maps: address/category/location | property site: pet/children rules | Booking.com: house rules",
+      "accessed": "2026-12-17"
+    },
+    {
+      "url": "https://www.ichinoyu.co.jp/facilities/susuki/",
+      "supports": "Agoda: rooms/photos/rules | Maps: address/category/location | property site: pet/children rules | Booking.com: house rules",
+      "accessed": "2026-12-17"
+    },
+    {
+      "url": "https://www.booking.com/hotel/jp/xian-shi-yuan-s-shen-nai-chuan-xian-zu-bing-xia-jun-xiang-gen-ting-xian-shi-yua1.html",
+      "supports": "Agoda: rooms/photos/rules | Maps: address/category/location | property site: pet/children rules | Booking.com: house rules",
+      "accessed": "2026-12-17"
+    }
+  ],
+  "verified_by": "Samin",
+  "verified_on": "2026-12-17",
+  "updated": "2026-12-17",
+  "notes": "Check-in from 15:00 / check-out until 10:00 (Agoda). 3.64 km from centre. Agoda lists pets as not allowed; property site agrees. Agoda plan (2027-02-01): Annex Wetland Side Japanese Western Style Room for 3 People with Open-Air Bath (Max 2 adults); children allowed; extra bed required for children. Extra point: strong ryokan",
+  "name_en": "Susukinohara Ichinoyu",
+  "categories": [
+    "anime-pilgrimage",
+    "ryokan"
+  ],
+  "prefecture": "Kanagawa",
+  "city": "Hakone",
+  "lat": 35.2631249,
+  "lng": 139.0089898,
+  "coord_source": "maps-link",
+  "agoda_hotel_id": 2314990,
+  "booking": {
+    "booking_url": null,
+    "agoda_url": "https://www.agoda.com/susukinohara-ichinoyu_2/hotel/hakone-jp.html",
+    "trip_url": null,
+    "hotels_url": null
+  },
+  "anime_ids": [
+    "neon-genesis-evangelion"
+  ],
+  "listed_on_stay": false,
+  "pet_friendly": false,
+  "allows_children": true,
+  "is_capsule": false,
+  "children_note": "Agoda lists children of any age as welcome. Property site says mixed-gender bathing is allowed only up to preschool age.",
+  "gender_policy": "mixed",
+  "cluster_scores": [
+    {
+      "cluster_id": "c018",
+      "extra_direct": false,
+      "extra_points": 3
+    }
+  ],
+  "base_score": {
+    "D": 33.2,
+    "C": 4.9,
+    "A": 14.7,
+    "F": 0,
+    "R": 0,
+    "total": 52.8,
+    "computed_on": "2026-12-17"
+  }
+}

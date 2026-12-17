@@ -1,0 +1,80 @@
+{
+  "id": "bay-side-square-kaike-hotel",
+  "type": "hotel",
+  "country": "JP",
+  "status": "verified",
+  "sources": [
+    {
+      "url": "https://www.agoda.com/bay-side-square-kaike-hotel/hotel/yonago-jp.html",
+      "supports": "Agoda property page: photos/rating/times/house rules | Maps place page: address/category/location/open status | property site: checked for pet/children rules and facilities | Booking.com: house rules/pet and child policy cross-check | Trip.com: property policies cross-check",
+      "accessed": "2026-12-17"
+    },
+    {
+      "url": "https://www.google.com/maps/place/Bayside+Square+Kaike+Hotel/@35.458408999999996,133.35957299999998,17z/data=!3m1!4b1!4m6!3m5!1s0x3556587ab60c7375:0x96d66492cb6023b5!8m2!3d35.458408999999996!4d133.35957299999998!16s%2Fg%2F1tdx6k1r?hl=en",
+      "supports": "Agoda property page: photos/rating/times/house rules | Maps place page: address/category/location/open status | property site: checked for pet/children rules and facilities | Booking.com: house rules/pet and child policy cross-check | Trip.com: property policies cross-check",
+      "accessed": "2026-12-17"
+    },
+    {
+      "url": "https://kaikehotel.com/",
+      "supports": "Agoda property page: photos/rating/times/house rules | Maps place page: address/category/location/open status | property site: checked for pet/children rules and facilities | Booking.com: house rules/pet and child policy cross-check | Trip.com: property policies cross-check",
+      "accessed": "2026-12-17"
+    },
+    {
+      "url": "https://www.booking.com/hotel/jp/bayside-square-kaike.html",
+      "supports": "Agoda property page: photos/rating/times/house rules | Maps place page: address/category/location/open status | property site: checked for pet/children rules and facilities | Booking.com: house rules/pet and child policy cross-check | Trip.com: property policies cross-check",
+      "accessed": "2026-12-17"
+    },
+    {
+      "url": "https://www.trip.com/hotels/yonago-hotel-detail-1498091/bayside-square-kaike-hotel/",
+      "supports": "Agoda property page: photos/rating/times/house rules | Maps place page: address/category/location/open status | property site: checked for pet/children rules and facilities | Booking.com: house rules/pet and child policy cross-check | Trip.com: property policies cross-check",
+      "accessed": "2026-12-17"
+    }
+  ],
+  "verified_by": "Samin",
+  "verified_on": "2026-12-17",
+  "updated": "2026-12-17",
+  "notes": "Check-in from 15:00 / check-out until 10:00 (Agoda). 35.84 km from centre. Agoda lists pets as not allowed. Booking.com lists pets as not allowed. Trip.com lists pets as not allowed. Agoda plan check: no bookable plan returned. Extra point: ordinary hotel",
+  "name_en": "Bay Side Square Kaike Hotel",
+  "categories": [
+    "anime-pilgrimage",
+    "general"
+  ],
+  "prefecture": "Tottori",
+  "city": "Yonago",
+  "lat": 35.458408999999996,
+  "lng": 133.35957299999998,
+  "coord_source": "maps-link",
+  "agoda_hotel_id": 910373,
+  "booking": {
+    "booking_url": null,
+    "agoda_url": "https://www.agoda.com/bay-side-square-kaike-hotel/hotel/yonago-jp.html",
+    "trip_url": null,
+    "hotels_url": null
+  },
+  "anime_ids": [
+    "detective-conan",
+    "spirited-away"
+  ],
+  "listed_on_stay": false,
+  "pet_friendly": false,
+  "allows_children": true,
+  "is_capsule": false,
+  "children_note": "Agoda lists children of any age as welcome. Booking.com lists children of all ages as welcome. children aged 6 and above are charged as adults. extra beds or cribs are not available. no age restriction for check-in. Trip.com lists children of all ages as welcome.",
+  "gender_policy": "mixed",
+  "cluster_scores": [
+    {
+      "cluster_id": "c029",
+      "extra_direct": false,
+      "extra_points": 0
+    }
+  ],
+  "base_score": {
+    "D": 17.1,
+    "C": 0,
+    "A": 0,
+    "F": 0,
+    "R": 0,
+    "total": 17.1,
+    "computed_on": "2026-12-17"
+  }
+}

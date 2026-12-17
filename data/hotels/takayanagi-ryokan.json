@@ -1,0 +1,69 @@
+{
+  "id": "takayanagi-ryokan",
+  "type": "hotel",
+  "country": "JP",
+  "status": "verified",
+  "sources": [
+    {
+      "url": "https://www.agoda.com/takayanagi-ryokan/hotel/takamatsu-jp.html",
+      "supports": "Agoda: rooms/photos/rules | Maps: address/open status | property site: pet/children",
+      "accessed": "2026-12-17"
+    },
+    {
+      "url": "https://www.google.com/maps/place/Onyado+Takayanagi/@34.353065199999996,134.1307252,17z/data=!3m1!4b1!4m6!3m5!1s0x3553937416c1035f:0x6d5a7bf4ce76cdc6!8m2!3d34.353065199999996!4d134.1307252!16s%2Fg%2F11rjssmzbv?hl=en",
+      "supports": "Agoda: rooms/photos/rules | Maps: address/open status | property site: pet/children",
+      "accessed": "2026-12-17"
+    },
+    {
+      "url": "https://onyadotakayanagi.com/",
+      "supports": "Agoda: rooms/photos/rules | Maps: address/open status | property site: pet/children",
+      "accessed": "2026-12-17"
+    }
+  ],
+  "verified_by": "Samin",
+  "verified_on": "2026-12-17",
+  "updated": "2026-12-17",
+  "notes": "Check-in from 15:00 / check-out until 10:00 (Agoda). 48.35 km from centre. Agoda lists pets as not allowed. Agoda plan: Basic Twin Room (Max 2 adults); children allowed on plan; extra bed required for children. Extra point: ordinary hotel",
+  "name_en": "Takayanagi-Ryokan",
+  "categories": [
+    "anime-pilgrimage",
+    "general"
+  ],
+  "prefecture": "Kagawa",
+  "city": "Takamatsu",
+  "lat": 34.353065199999996,
+  "lng": 134.1307252,
+  "coord_source": "maps-link",
+  "agoda_hotel_id": 50777367,
+  "booking": {
+    "booking_url": null,
+    "agoda_url": "https://www.agoda.com/takayanagi-ryokan/hotel/takamatsu-jp.html",
+    "trip_url": null,
+    "hotels_url": null
+  },
+  "anime_ids": [
+    "naruto"
+  ],
+  "listed_on_stay": false,
+  "pet_friendly": false,
+  "allows_children": true,
+  "is_capsule": false,
+  "children_note": "The property site does not accept guests under 13 years old; teenagers aged 13 and older can stay.",
+  "gender_policy": "mixed",
+  "cluster_scores": [
+    {
+      "cluster_id": "c024",
+      "extra_direct": false,
+      "extra_points": 0
+    }
+  ],
+  "base_score": {
+    "D": 16.4,
+    "C": 0,
+    "A": 0,
+    "F": 0,
+    "R": 0,
+    "total": 16.4,
+    "computed_on": "2026-12-17"
+  }
+}

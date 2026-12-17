@@ -1,0 +1,64 @@
+{
+  "id": "urban-hotel-kyoto-nijo-premium",
+  "type": "hotel",
+  "country": "JP",
+  "status": "verified",
+  "sources": [
+    {
+      "url": "https://www.agoda.com/urban-hotel-kyoto-nijo-premium/hotel/kyoto-jp.html",
+      "supports": "Agoda: rooms/photos/rules | Maps: address/category/location",
+      "accessed": "2026-12-17"
+    },
+    {
+      "url": "https://www.google.com/maps/place/Urban+Hotel+Kyoto+Nijo+Premium/@35.015166199999996,135.7421578,17z/data=!3m1!4b1!4m6!3m5!1s0x600107cfd1bec1c5:0xeee29102fbfec2e2!8m2!3d35.015166199999996!4d135.7421578!16s%2Fg%2F11bwfjyw5s?hl=en",
+      "supports": "Agoda: rooms/photos/rules | Maps: address/category/location",
+      "accessed": "2026-12-17"
+    }
+  ],
+  "verified_by": "Samin",
+  "verified_on": "2026-12-17",
+  "updated": "2026-12-17",
+  "notes": "Check-in from 15:00 / check-out until 11:00 (Agoda). 3.62 km from centre. Agoda lists pets as not allowed. Agoda plan (2027-02-01): Economy Twin (Max 2 adults); children allowed; extra bed required for children. Extra point: ordinary hotel",
+  "name_en": "Urban Hotel Kyoto-Nijo Premium",
+  "categories": [
+    "anime-pilgrimage",
+    "general"
+  ],
+  "prefecture": "Kyoto",
+  "city": "Kyoto",
+  "lat": 35.015166199999996,
+  "lng": 135.7421578,
+  "coord_source": "maps-link",
+  "agoda_hotel_id": 870960,
+  "booking": {
+    "booking_url": null,
+    "agoda_url": "https://www.agoda.com/urban-hotel-kyoto-nijo-premium/hotel/kyoto-jp.html",
+    "trip_url": null,
+    "hotels_url": null
+  },
+  "anime_ids": [
+    "demon-slayer"
+  ],
+  "listed_on_stay": false,
+  "pet_friendly": false,
+  "allows_children": true,
+  "is_capsule": false,
+  "children_note": "Agoda lists children of any age as welcome. Agoda adds: infants under 1 yr stay free with existing bedding; cot/crib on request subject to availability; children aged 1+ need an extra bed; extra beds may cost more.",
+  "gender_policy": "mixed",
+  "cluster_scores": [
+    {
+      "cluster_id": "c019",
+      "extra_direct": false,
+      "extra_points": 0
+    }
+  ],
+  "base_score": {
+    "D": 27,
+    "C": 14.4,
+    "A": 17.5,
+    "F": 0,
+    "R": 0,
+    "total": 58.9,
+    "computed_on": "2026-12-17"
+  }
+}

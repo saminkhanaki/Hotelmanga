@@ -1,0 +1,60 @@
+{
+  "id": "tokyo-w-inn-asakusa",
+  "type": "hotel",
+  "country": "JP",
+  "status": "verified",
+  "sources": [
+    {
+      "url": "https://www.google.com/maps/place/TOKYO-W-inn+Asakusa/data=!4m10!3m9!1s0x60188eb88c141fb5:0xc23bfeb6f0447757!5m2!4m1!1i2!8m2!3d35.7083161!4d139.7923088!16s%2Fg%2F11f08n8y70!19sChIJtR8UjLiOGGARV3dE8Lb-O8I?authuser=0",
+      "supports": "Google Maps place page: address, category, check-in and check-out times",
+      "accessed": "2026-12-17"
+    }
+  ],
+  "verified_by": "Samin",
+  "verified_on": "2026-12-17",
+  "updated": "2026-12-17",
+  "notes": "Check-in 16:00. Check-out 11:00. Extra point: capsule hostel (also offers capsule stay)",
+  "name_en": "TOKYO-W-inn Asakusa",
+  "categories": [
+    "anime-pilgrimage",
+    "capsule-cyberpunk"
+  ],
+  "prefecture": "Tokyo",
+  "city": "Taito",
+  "lat": 35.7083161,
+  "lng": 139.7923088,
+  "coord_source": "maps-link",
+  "agoda_hotel_id": 2562822,
+  "booking": {
+    "booking_url": null,
+    "agoda_url": "https://www.agoda.com/partners/partnersearch.aspx?hid=2562822",
+    "trip_url": null,
+    "hotels_url": null
+  },
+  "anime_ids": [
+    "death-note",
+    "suzume"
+  ],
+  "listed_on_stay": false,
+  "pet_friendly": false,
+  "allows_children": false,
+  "is_capsule": true,
+  "children_note": "Children not allowed; check-in only 18-60 yrs",
+  "gender_policy": "mixed",
+  "cluster_scores": [
+    {
+      "cluster_id": "c005",
+      "extra_direct": false,
+      "extra_points": 2
+    }
+  ],
+  "base_score": {
+    "D": 41.8,
+    "C": 17.7,
+    "A": 8.1,
+    "F": 0,
+    "R": 0,
+    "total": 67.6,
+    "computed_on": "2026-12-17"
+  }
+}

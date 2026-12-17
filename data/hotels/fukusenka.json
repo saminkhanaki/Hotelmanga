@@ -1,0 +1,69 @@
+{
+  "id": "fukusenka",
+  "type": "hotel",
+  "country": "JP",
+  "status": "verified",
+  "sources": [
+    {
+      "url": "https://www.agoda.com/fukusenka_2/hotel/fukuoka-jp.html",
+      "supports": "Agoda: rooms/photos/rules | Maps: address/category/location | Booking.com: house rules",
+      "accessed": "2026-12-17"
+    },
+    {
+      "url": "https://www.google.com/maps/place/Fukusenka/@33.3584478,130.80684259999998,17z/data=!3m1!4b1!4m6!3m5!1s0x35416d8d8e438505:0xc1dd1009797561c0!8m2!3d33.3584478!4d130.80684259999998!16s%2Fg%2F1tdqlf7n?hl=en",
+      "supports": "Agoda: rooms/photos/rules | Maps: address/category/location | Booking.com: house rules",
+      "accessed": "2026-12-17"
+    },
+    {
+      "url": "https://www.booking.com/hotel/jp/fukusenka.html",
+      "supports": "Agoda: rooms/photos/rules | Maps: address/category/location | Booking.com: house rules",
+      "accessed": "2026-12-17"
+    }
+  ],
+  "verified_by": "Samin",
+  "verified_on": "2026-12-17",
+  "updated": "2026-12-17",
+  "notes": "Check-in from 15:00 / check-out until 10:00 (Agoda). 15.88 km from centre. Booking.com lists pets allowed on request and charges may apply; Agoda lists pets allowed; no usable official property site was opened; species, size, number and fee not stated. Agoda plan grid (2027-02-01): no bookable room plan. Extra point: ryokan",
+  "name_en": "Fukusenka",
+  "categories": [
+    "anime-pilgrimage",
+    "ryokan"
+  ],
+  "prefecture": "Fukuoka",
+  "city": "Ukiha",
+  "lat": 33.3584478,
+  "lng": 130.80684259999998,
+  "coord_source": "maps-link",
+  "agoda_hotel_id": 68833860,
+  "booking": {
+    "booking_url": null,
+    "agoda_url": "https://www.agoda.com/fukusenka_2/hotel/fukuoka-jp.html",
+    "trip_url": null,
+    "hotels_url": null
+  },
+  "anime_ids": [
+    "attack-on-titan"
+  ],
+  "listed_on_stay": false,
+  "pet_friendly": true,
+  "allows_children": true,
+  "is_capsule": false,
+  "children_note": "Agoda lists children of any age as welcome.",
+  "gender_policy": "mixed",
+  "cluster_scores": [
+    {
+      "cluster_id": "c020",
+      "extra_direct": false,
+      "extra_points": 2
+    }
+  ],
+  "base_score": {
+    "D": 27.1,
+    "C": 0,
+    "A": 0,
+    "F": 0,
+    "R": 0,
+    "total": 27.1,
+    "computed_on": "2026-12-17"
+  }
+}

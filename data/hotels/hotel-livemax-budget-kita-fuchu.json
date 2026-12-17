@@ -1,0 +1,65 @@
+{
+  "id": "hotel-livemax-budget-kita-fuchu",
+  "type": "hotel",
+  "country": "JP",
+  "status": "verified",
+  "sources": [
+    {
+      "url": "https://www.agoda.com/hotel-livemax-kita-fuchu/hotel/chofu-jp.html",
+      "supports": "Agoda: rooms/photos/rules | Maps: address/open status",
+      "accessed": "2026-12-17"
+    },
+    {
+      "url": "https://www.google.com/maps/place/Live+Max+Budget+-+KitaFuch%C5%AB/@35.687669,139.47072,17z/data=!3m1!4b1!4m6!3m5!1s0x6018e443133dcc3d:0xffe67cd3d41f6899!8m2!3d35.687669!4d139.47072!16s%2Fg%2F11cjk3d27c?hl=en",
+      "supports": "Agoda: rooms/photos/rules | Maps: address/open status",
+      "accessed": "2026-12-17"
+    }
+  ],
+  "verified_by": "Samin",
+  "verified_on": "2026-12-17",
+  "updated": "2026-12-17",
+  "notes": "Check-in from 15:00 / check-out until 10:00 (Agoda). 5.67 km from centre. Agoda lists pets as not allowed. Agoda plan: Twin Room - Smoking (Max 2 adults); children allowed on plan; extra bed required for children. Extra point: ordinary hotel",
+  "name_en": "Hotel Livemax BUDGET Kita Fuchu",
+  "categories": [
+    "anime-pilgrimage",
+    "general"
+  ],
+  "prefecture": "Tokyo",
+  "city": "Fuchu",
+  "lat": 35.687669,
+  "lng": 139.47072,
+  "coord_source": "maps-link",
+  "agoda_hotel_id": 1060167,
+  "booking": {
+    "booking_url": null,
+    "agoda_url": "https://www.agoda.com/hotel-livemax-kita-fuchu/hotel/chofu-jp.html",
+    "trip_url": null,
+    "hotels_url": null
+  },
+  "anime_ids": [
+    "my-neighbor-totoro",
+    "spirited-away"
+  ],
+  "listed_on_stay": false,
+  "pet_friendly": false,
+  "allows_children": true,
+  "is_capsule": false,
+  "children_note": "Agoda lists children of any age as welcome. Agoda adds: infants under 1 year stay free when sharing existing bedding; a cot or crib may be requested subject to availability; children aged 1 and older stay free when sharing existing bedding; an extra bed carries an additional charge.",
+  "gender_policy": "mixed",
+  "cluster_scores": [
+    {
+      "cluster_id": "c021",
+      "extra_direct": false,
+      "extra_points": 0
+    }
+  ],
+  "base_score": {
+    "D": 13.1,
+    "C": 1.2,
+    "A": 14.1,
+    "F": 0,
+    "R": 0,
+    "total": 28.4,
+    "computed_on": "2026-12-17"
+  }
+}

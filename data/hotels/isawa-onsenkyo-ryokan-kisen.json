@@ -1,0 +1,71 @@
+{
+  "id": "isawa-onsenkyo-ryokan-kisen",
+  "type": "hotel",
+  "country": "JP",
+  "status": "verified",
+  "sources": [
+    {
+      "url": "https://www.agoda.com/isawa-onsenkyo-ryokan-kisen-h15438686/hotel/yamanashi-jp.html",
+      "supports": "Agoda property page: photos/rating/times/house rules | Maps place page: address/category/location/open status | property site: checked for pet/children rules and facilities",
+      "accessed": "2026-12-17"
+    },
+    {
+      "url": "https://www.google.com/maps/place/Isawa+Onsenkyo+Ryokan+Kisen/@35.6562111,138.6464586,17z/data=!3m1!4b1!4m6!3m5!1s0x601bfc0f0819056f:0x5c8e257035215eea!8m2!3d35.6562111!4d138.6464586!16s%2Fg%2F1tfbsz6_?hl=en",
+      "supports": "Agoda property page: photos/rating/times/house rules | Maps place page: address/category/location/open status | property site: checked for pet/children rules and facilities",
+      "accessed": "2026-12-17"
+    },
+    {
+      "url": "https://www.kisen.gr.jp/",
+      "supports": "Agoda property page: photos/rating/times/house rules | Maps place page: address/category/location/open status | property site: checked for pet/children rules and facilities",
+      "accessed": "2026-12-17"
+    }
+  ],
+  "verified_by": "Samin",
+  "verified_on": "2026-12-17",
+  "updated": "2026-12-17",
+  "notes": "Check-in from 15:00 / check-out until 10:00 (Agoda). 18.76 km from centre. Agoda lists pets as not allowed. Agoda plan check: Japanese-Western mixed,East wing,Low floor (Max 2 adults); children allowed on plan; extra bed required for children. Extra point: strong ryokan",
+  "name_en": "Isawa Onsenkyo Ryokan Kisen",
+  "categories": [
+    "anime-pilgrimage",
+    "ryokan"
+  ],
+  "prefecture": "Yamanashi",
+  "city": "Fuefuki",
+  "lat": 35.6562111,
+  "lng": 138.6464586,
+  "coord_source": "maps-link",
+  "agoda_hotel_id": 28817298,
+  "booking": {
+    "booking_url": null,
+    "agoda_url": "https://www.agoda.com/isawa-onsenkyo-ryokan-kisen-h15438686/hotel/yamanashi-jp.html",
+    "trip_url": null,
+    "hotels_url": null
+  },
+  "anime_ids": [
+    "attack-on-titan",
+    "laid-back-camp",
+    "naruto"
+  ],
+  "listed_on_stay": false,
+  "pet_friendly": false,
+  "allows_children": true,
+  "is_capsule": false,
+  "children_note": "Agoda lists children of any age as welcome.",
+  "gender_policy": "mixed",
+  "cluster_scores": [
+    {
+      "cluster_id": "c031",
+      "extra_direct": false,
+      "extra_points": 3
+    }
+  ],
+  "base_score": {
+    "D": 25.6,
+    "C": 1.5,
+    "A": 20,
+    "F": 0,
+    "R": 0,
+    "total": 47.1,
+    "computed_on": "2026-12-17"
+  }
+}

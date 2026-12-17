@@ -1,0 +1,64 @@
+{
+  "id": "kona-stay-izu-nagaoka",
+  "type": "hotel",
+  "country": "JP",
+  "status": "verified",
+  "sources": [
+    {
+      "url": "https://www.konastay.jp/",
+      "supports": "hotel page: room and bath photos plus facilities | Maps place page: address and category plus check-in and check-out times",
+      "accessed": "2026-12-17"
+    },
+    {
+      "url": "https://www.google.com/maps/place/Kona+Stay+Izu+Nagaoka/@35.0353528,138.9374287,17z/data=!4m2!3m1!1s0x6019933f064c9c7d:0x4f22539300076ac3",
+      "supports": "hotel page: room and bath photos plus facilities | Maps place page: address and category plus check-in and check-out times",
+      "accessed": "2026-12-17"
+    }
+  ],
+  "verified_by": "Samin",
+  "verified_on": "2026-12-17",
+  "updated": "2026-12-17",
+  "notes": "Check-in 15:00 / check-out 10:00. 4.46 km from centre. Extra point: strong ryokan",
+  "name_en": "Kona Stay Izu Nagaoka",
+  "categories": [
+    "anime-pilgrimage",
+    "ryokan"
+  ],
+  "prefecture": "Shizuoka",
+  "city": "Izunokuni",
+  "lat": 35.0353528,
+  "lng": 138.9374287,
+  "coord_source": "maps-link",
+  "agoda_hotel_id": 93285286,
+  "booking": {
+    "booking_url": null,
+    "agoda_url": "https://www.agoda.com/partners/partnersearch.aspx?hid=93285286",
+    "trip_url": null,
+    "hotels_url": null
+  },
+  "anime_ids": [
+    "love-live-sunshine"
+  ],
+  "listed_on_stay": false,
+  "pet_friendly": false,
+  "allows_children": false,
+  "is_capsule": false,
+  "children_note": "Guests must be 18 or older.",
+  "gender_policy": "mixed",
+  "cluster_scores": [
+    {
+      "cluster_id": "c003",
+      "extra_direct": false,
+      "extra_points": 2
+    }
+  ],
+  "base_score": {
+    "D": 15.5,
+    "C": 3.5,
+    "A": 8,
+    "F": 0,
+    "R": 0,
+    "total": 27,
+    "computed_on": "2026-12-17"
+  }
+}

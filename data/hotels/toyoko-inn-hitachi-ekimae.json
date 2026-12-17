@@ -1,0 +1,69 @@
+{
+  "id": "toyoko-inn-hitachi-ekimae",
+  "type": "hotel",
+  "country": "JP",
+  "status": "verified",
+  "sources": [
+    {
+      "url": "https://www.agoda.com/toyoko-inn-hitachi-ekimae/hotel/hitachi-jp.html",
+      "supports": "Agoda: rooms/photos/house rules | Maps: address/category/location | hotel website: house rules",
+      "accessed": "2026-12-17"
+    },
+    {
+      "url": "https://www.google.com/maps/place/Toyoko+Inn+Hitachi+Ekimae/@36.591696,140.6602807,17z/data=!3m1!4b1!4m6!3m5!1s0x602181cac6c9e3f9:0xa1a8f26bf615fdea!8m2!3d36.591696!4d140.6602807!16s%2Fg%2F1vpq6_9s?hl=en",
+      "supports": "Agoda: rooms/photos/house rules | Maps: address/category/location | hotel website: house rules",
+      "accessed": "2026-12-17"
+    },
+    {
+      "url": "https://www.toyoko-inn.com/eng/search/detail/00082/",
+      "supports": "Agoda: rooms/photos/house rules | Maps: address/category/location | hotel website: house rules",
+      "accessed": "2026-12-17"
+    }
+  ],
+  "verified_by": "Samin",
+  "verified_on": "2026-12-17",
+  "updated": "2026-12-17",
+  "notes": "Check-in from 15:00 / check-out until 10:00 (Agoda). 31.62 km from centre. Second source: hotel website checked. Agoda lists a smoke-free property. Extra point: ordinary hotel",
+  "name_en": "Toyoko Inn Hitachi Ekimae",
+  "categories": [
+    "anime-pilgrimage",
+    "general"
+  ],
+  "prefecture": "Ibaraki",
+  "city": "Hitachi",
+  "lat": 36.591696,
+  "lng": 140.6602807,
+  "coord_source": "maps-link",
+  "agoda_hotel_id": 444357,
+  "booking": {
+    "booking_url": null,
+    "agoda_url": "https://www.agoda.com/toyoko-inn-hitachi-ekimae/hotel/hitachi-jp.html",
+    "trip_url": null,
+    "hotels_url": null
+  },
+  "anime_ids": [
+    "girls-und-panzer"
+  ],
+  "listed_on_stay": false,
+  "pet_friendly": false,
+  "allows_children": true,
+  "is_capsule": false,
+  "children_note": "Agoda lists children of any age as welcome.",
+  "gender_policy": "mixed",
+  "cluster_scores": [
+    {
+      "cluster_id": "c013",
+      "extra_direct": false,
+      "extra_points": 0
+    }
+  ],
+  "base_score": {
+    "D": 19.2,
+    "C": 0,
+    "A": 0,
+    "F": 0,
+    "R": 0,
+    "total": 19.2,
+    "computed_on": "2026-12-17"
+  }
+}

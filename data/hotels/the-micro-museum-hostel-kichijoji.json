@@ -1,0 +1,66 @@
+{
+  "id": "the-micro-museum-hostel-kichijoji",
+  "type": "hotel",
+  "country": "JP",
+  "status": "verified",
+  "sources": [
+    {
+      "url": "https://www.agoda.com/the-micro-museum-hostel-kichijoji/hotel/musashino-jp.html",
+      "supports": "Agoda: rooms/photos/rules | Maps: address/open status",
+      "accessed": "2026-12-17"
+    },
+    {
+      "url": "https://www.google.com/maps/place/%EF%BC%B4%EF%BD%88%EF%BD%85%EF%BC%AD%EF%BD%89%EF%BD%83%EF%BD%92%EF%BD%8F%EF%BC%AD%EF%BD%95%EF%BD%93%EF%BD%85%EF%BD%95%EF%BD%8D%EF%BC%A8%EF%BD%8F%EF%BD%93%EF%BD%94%EF%BD%85%EF%BD%8C/@35.702123,139.580629,17z/data=!3m1!4b1!4m6!3m5!1s0x6018ee386909c057:0x359f94fb5156c895!8m2!3d35.702123!4d139.580629!16s%2Fg%2F11fnmlv12s?hl=en",
+      "supports": "Agoda: rooms/photos/rules | Maps: address/open status",
+      "accessed": "2026-12-17"
+    }
+  ],
+  "verified_by": "Samin",
+  "verified_on": "2026-12-17",
+  "updated": "2026-12-17",
+  "notes": "Check-in from 15:00 / check-out until 10:00 (Agoda). 4.58 km from centre. Agoda lists pets as not allowed. Agoda plan check: no bookable plan. Extra point: capsule hotel|design theme",
+  "name_en": "The Micro Museum Hostel Kichijoji",
+  "categories": [
+    "anime-pilgrimage",
+    "capsule-cyberpunk",
+    "character-themed"
+  ],
+  "prefecture": "Tokyo",
+  "city": "Musashino",
+  "lat": 35.702123,
+  "lng": 139.580629,
+  "coord_source": "maps-link",
+  "agoda_hotel_id": 7031251,
+  "booking": {
+    "booking_url": null,
+    "agoda_url": "https://www.agoda.com/the-micro-museum-hostel-kichijoji/hotel/musashino-jp.html",
+    "trip_url": null,
+    "hotels_url": null
+  },
+  "anime_ids": [
+    "my-neighbor-totoro",
+    "spirited-away"
+  ],
+  "listed_on_stay": false,
+  "pet_friendly": false,
+  "allows_children": false,
+  "is_capsule": true,
+  "children_note": "Agoda states that children are not allowed at this property.",
+  "gender_policy": "mixed",
+  "cluster_scores": [
+    {
+      "cluster_id": "c021",
+      "extra_direct": false,
+      "extra_points": 3
+    }
+  ],
+  "base_score": {
+    "D": 19.2,
+    "C": 2,
+    "A": 11.9,
+    "F": 0,
+    "R": 0,
+    "total": 33.1,
+    "computed_on": "2026-12-17"
+  }
+}

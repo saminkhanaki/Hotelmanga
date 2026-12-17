@@ -1,0 +1,69 @@
+{
+  "id": "shionome-house",
+  "type": "hotel",
+  "country": "JP",
+  "status": "verified",
+  "sources": [
+    {
+      "url": "https://www.agoda.com/shinonome-house/hotel/ikoma-jp.html",
+      "supports": "Agoda: photos/rating/times/rules | Maps: address/category/location/status | official site: pet/children rules",
+      "accessed": "2026-12-17"
+    },
+    {
+      "url": "https://www.google.com/maps/place/%E3%81%97%E3%81%8A%E3%81%AE%E3%82%81%E3%83%8F%E3%82%A6%E3%82%B9/@34.6942772,135.6957707,17z/data=!3m1!4b1!4m6!3m5!1s0x6001235f3ff854ab:0x6e6a430bd21c72b3!8m2!3d34.6942772!4d135.6957707!16s%2Fg%2F11l71fcm9r?hl=en",
+      "supports": "Agoda: photos/rating/times/rules | Maps: address/category/location/status | official site: pet/children rules",
+      "accessed": "2026-12-17"
+    },
+    {
+      "url": "https://nikogusa510.com/lp/shionome/",
+      "supports": "Agoda: photos/rating/times/rules | Maps: address/category/location/status | official site: pet/children rules",
+      "accessed": "2026-12-17"
+    }
+  ],
+  "verified_by": "Samin",
+  "verified_on": "2026-12-17",
+  "updated": "2026-12-17",
+  "notes": "Check-in from 16:00 / check-out until 10:00 (Agoda). 1.94 km from centre. Agoda lists pets as not allowed. Agoda plan: Standard Twin Room (Max 2 adults); children allowed on plan; extra bed required for children. Booking.com blocked access; Trip.com property page not matched without a browser. Extra point: ryokan",
+  "name_en": "Shionome house",
+  "categories": [
+    "anime-pilgrimage",
+    "ryokan"
+  ],
+  "prefecture": "Nara",
+  "city": "Ikoma",
+  "lat": 34.6942772,
+  "lng": 135.6957707,
+  "coord_source": "maps-link",
+  "agoda_hotel_id": 54512540,
+  "booking": {
+    "booking_url": null,
+    "agoda_url": "https://www.agoda.com/shinonome-house/hotel/ikoma-jp.html",
+    "trip_url": null,
+    "hotels_url": null
+  },
+  "anime_ids": [
+    "naruto"
+  ],
+  "listed_on_stay": false,
+  "pet_friendly": false,
+  "allows_children": true,
+  "is_capsule": false,
+  "children_note": "Agoda lists children of any age as welcome. Agoda adds: children aged 0-2 stay free when sharing existing bedding; an extra bed carries an additional charge. The property site adds that co-sleeping rules are mentioned; free child-stay conditions are mentioned; infant or pre-school conditions are mentioned.",
+  "gender_policy": "mixed",
+  "cluster_scores": [
+    {
+      "cluster_id": "c034",
+      "extra_direct": false,
+      "extra_points": 2
+    }
+  ],
+  "base_score": {
+    "D": 26.5,
+    "C": 0,
+    "A": 0,
+    "F": 0,
+    "R": 0,
+    "total": 26.5,
+    "computed_on": "2026-12-17"
+  }
+}

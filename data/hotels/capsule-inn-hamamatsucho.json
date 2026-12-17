@@ -1,0 +1,74 @@
+{
+  "id": "capsule-inn-hamamatsucho",
+  "type": "hotel",
+  "country": "JP",
+  "status": "verified",
+  "sources": [
+    {
+      "url": "https://www.agoda.com/capsule-inn-hamamatsucho-h15788561/hotel/tokyo-jp.html",
+      "supports": "Agoda: rooms/photos/house rules | Maps: address/category/location | hotel website: house rules",
+      "accessed": "2026-12-17"
+    },
+    {
+      "url": "https://www.google.com/maps/place/Capsule+Inn+Hamamatsucho/@35.6570743,139.7544369,17z/data=!3m1!4b1!4m6!3m5!1s0x60188bc71849a617:0xd948720e546b1bf8!8m2!3d35.6570743!4d139.7544369!16s%2Fg%2F1txy2b5y?hl=en",
+      "supports": "Agoda: rooms/photos/house rules | Maps: address/category/location | hotel website: house rules",
+      "accessed": "2026-12-17"
+    },
+    {
+      "url": "http://gry.jp/",
+      "supports": "Agoda: rooms/photos/house rules | Maps: address/category/location | hotel website: house rules",
+      "accessed": "2026-12-17"
+    }
+  ],
+  "verified_by": "Samin",
+  "verified_on": "2026-12-17",
+  "updated": "2026-12-17",
+  "notes": "Check-in from 17:00 / check-out until 10:00 (Agoda). 1.63 km from centre. Second source: hotel website checked. Agoda lists a smoke-free property. Extra point: capsule hotel",
+  "name_en": "Capsule Inn Hamamatsucho",
+  "categories": [
+    "anime-pilgrimage",
+    "capsule-cyberpunk"
+  ],
+  "prefecture": "Tokyo",
+  "city": "Minato",
+  "lat": 35.6570743,
+  "lng": 139.7544369,
+  "coord_source": "maps-link",
+  "agoda_hotel_id": 87181426,
+  "booking": {
+    "booking_url": null,
+    "agoda_url": "https://www.agoda.com/capsule-inn-hamamatsucho-h15788561/hotel/tokyo-jp.html",
+    "trip_url": null,
+    "hotels_url": null
+  },
+  "anime_ids": [
+    "death-note",
+    "jujutsu-kaisen",
+    "sailor-moon",
+    "spirited-away",
+    "weathering-with-you",
+    "your-name"
+  ],
+  "listed_on_stay": false,
+  "pet_friendly": false,
+  "allows_children": false,
+  "is_capsule": true,
+  "children_note": "Agoda states that children are not allowed at this property. Minimum guest age is 18.",
+  "gender_policy": "mixed",
+  "cluster_scores": [
+    {
+      "cluster_id": "c015",
+      "extra_direct": false,
+      "extra_points": 2
+    }
+  ],
+  "base_score": {
+    "D": 35.8,
+    "C": 22.2,
+    "A": 11.3,
+    "F": 0,
+    "R": 0,
+    "total": 69.3,
+    "computed_on": "2026-12-17"
+  }
+}

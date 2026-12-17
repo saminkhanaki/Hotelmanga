@@ -1,0 +1,75 @@
+{
+  "id": "super-hotel-saitama-kasukabe-ekimae",
+  "type": "hotel",
+  "country": "JP",
+  "status": "verified",
+  "sources": [
+    {
+      "url": "https://www.agoda.com/super-hotel-saitama-kasukabe-ekimae-natural-hot-spring/hotel/koshigaya-jp.html",
+      "supports": "Agoda property page: photos/rating/times/house rules | Maps place page: address/category/location/open status | property site: checked for pet/children rules and facilities | Trip.com: property policies cross-check",
+      "accessed": "2026-12-17"
+    },
+    {
+      "url": "https://www.google.com/maps/place/Supahoterusaitama+Kasukabe+Ekimae+Tennenonsen/@35.981200099999995,139.75302059999999,17z/data=!3m1!4b1!4m6!3m5!1s0x6018b91533c2af7b:0x4f997eaea955048d!8m2!3d35.981200099999995!4d139.75302059999999!16s%2Fg%2F11pw0czzfr?hl=en",
+      "supports": "Agoda property page: photos/rating/times/house rules | Maps place page: address/category/location/open status | property site: checked for pet/children rules and facilities | Trip.com: property policies cross-check",
+      "accessed": "2026-12-17"
+    },
+    {
+      "url": "https://www.superhotel.co.jp/s_hotels/kasukabe/",
+      "supports": "Agoda property page: photos/rating/times/house rules | Maps place page: address/category/location/open status | property site: checked for pet/children rules and facilities | Trip.com: property policies cross-check",
+      "accessed": "2026-12-17"
+    },
+    {
+      "url": "https://www.trip.com/hotels/kasukabe-hotel-detail-109497670/super-hotel-saitama-kasukabe-ekimae-natural-hot-spring/",
+      "supports": "Agoda property page: photos/rating/times/house rules | Maps place page: address/category/location/open status | property site: checked for pet/children rules and facilities | Trip.com: property policies cross-check",
+      "accessed": "2026-12-17"
+    }
+  ],
+  "verified_by": "Samin",
+  "verified_on": "2026-12-17",
+  "updated": "2026-12-17",
+  "notes": "Check-in from 15:00 / check-out until 10:00 (Maps). 20.08 km from centre. Agoda lists pets as not allowed. Agoda plan check: Standard,Double (Max 2 adults); children allowed on plan; extra bed required for children. Extra point: ordinary hotel",
+  "name_en": "Super Hotel Saitama Kasukabe Ekimae",
+  "categories": [
+    "anime-pilgrimage",
+    "general"
+  ],
+  "prefecture": "Saitama",
+  "city": "Kasukabe",
+  "lat": 35.981200099999995,
+  "lng": 139.75302059999999,
+  "coord_source": "maps-link",
+  "agoda_hotel_id": 59731515,
+  "booking": {
+    "booking_url": null,
+    "agoda_url": "https://www.agoda.com/super-hotel-saitama-kasukabe-ekimae-natural-hot-spring/hotel/koshigaya-jp.html",
+    "trip_url": null,
+    "hotels_url": null
+  },
+  "anime_ids": [
+    "demon-slayer",
+    "lucky-star"
+  ],
+  "listed_on_stay": false,
+  "pet_friendly": false,
+  "allows_children": true,
+  "is_capsule": false,
+  "children_note": "Agoda lists children of any age as welcome. The property site adds that co-sleeping rules are mentioned; free child-stay conditions are mentioned. Trip.com lists children of all ages as welcome.",
+  "gender_policy": "mixed",
+  "cluster_scores": [
+    {
+      "cluster_id": "c030",
+      "extra_direct": false,
+      "extra_points": 0
+    }
+  ],
+  "base_score": {
+    "D": 25,
+    "C": 0,
+    "A": 0,
+    "F": 0,
+    "R": 0,
+    "total": 25,
+    "computed_on": "2026-12-17"
+  }
+}

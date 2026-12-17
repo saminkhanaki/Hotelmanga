@@ -1,0 +1,70 @@
+{
+  "id": "tokorozawa-park-hotel",
+  "type": "hotel",
+  "country": "JP",
+  "status": "verified",
+  "sources": [
+    {
+      "url": "https://www.agoda.com/tokorozawa-park-hotel/hotel/tokorozawa-jp.html",
+      "supports": "Agoda: photos/rating/times/rules | Maps: address/category/location/status | official site: pet/children rules",
+      "accessed": "2026-12-17"
+    },
+    {
+      "url": "https://www.google.com/maps/place/Tokorozawa+Park+Hotel/@35.783823999999996,139.47251799999998,17z/data=!3m1!4b1!4m6!3m5!1s0x6018e763e67cff7d:0x43aab3229ff926de!8m2!3d35.783823999999996!4d139.47251799999998!16s%2Fg%2F1tj1s300?hl=en",
+      "supports": "Agoda: photos/rating/times/rules | Maps: address/category/location/status | official site: pet/children rules",
+      "accessed": "2026-12-17"
+    },
+    {
+      "url": "https://www.tokorozawa-parkhotel.co.jp/",
+      "supports": "Agoda: photos/rating/times/rules | Maps: address/category/location/status | official site: pet/children rules",
+      "accessed": "2026-12-17"
+    }
+  ],
+  "verified_by": "Samin",
+  "verified_on": "2026-12-17",
+  "updated": "2026-12-17",
+  "notes": "Check-in from 15:00 / check-out until 11:00 (Agoda). 9.05 km from centre. The property site states that pets are not accepted for stays. Agoda plan: Double Smoking (Max 2 adults); children allowed on plan; extra bed required for children. Booking.com blocked access; Trip.com property page not matched without a browser. Extra point: ordinary hotel",
+  "name_en": "Tokorozawa Park Hotel",
+  "categories": [
+    "anime-pilgrimage",
+    "general"
+  ],
+  "prefecture": "Saitama",
+  "city": "Tokorozawa",
+  "lat": 35.783823999999996,
+  "lng": 139.47251799999998,
+  "coord_source": "maps-link",
+  "agoda_hotel_id": 1094277,
+  "booking": {
+    "booking_url": null,
+    "agoda_url": "https://www.agoda.com/tokorozawa-park-hotel/hotel/tokorozawa-jp.html",
+    "trip_url": null,
+    "hotels_url": null
+  },
+  "anime_ids": [
+    "demon-slayer",
+    "my-neighbor-totoro"
+  ],
+  "listed_on_stay": false,
+  "pet_friendly": false,
+  "allows_children": true,
+  "is_capsule": false,
+  "children_note": "Agoda lists children of any age as welcome. The property site adds that co-sleeping rules are mentioned; free child-stay conditions are mentioned; elementary-school-age conditions are mentioned.",
+  "gender_policy": "mixed",
+  "cluster_scores": [
+    {
+      "cluster_id": "c035",
+      "extra_direct": false,
+      "extra_points": 0
+    }
+  ],
+  "base_score": {
+    "D": 30.5,
+    "C": 3.6,
+    "A": 16.7,
+    "F": 0,
+    "R": 0,
+    "total": 50.8,
+    "computed_on": "2026-12-17"
+  }
+}

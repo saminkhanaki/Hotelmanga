@@ -1,0 +1,69 @@
+{
+  "id": "omo5-tokyo-otsuka-by-hoshino-resorts",
+  "type": "hotel",
+  "country": "JP",
+  "status": "verified",
+  "sources": [
+    {
+      "url": "https://www.agoda.com/hoshino-resorts-omo5-tokyo-otsuka_3/hotel/tokyo-jp.html",
+      "supports": "Agoda: rooms/photos/rules | Maps: address/category/location | property site: pet/children rules",
+      "accessed": "2026-12-17"
+    },
+    {
+      "url": "https://www.google.com/maps/place/OMO5+Tokyo+Otsuka+by+Hoshino+Resorts/@35.7329647,139.7292201,17z/data=!3m1!4b1!4m6!3m5!1s0x60188d76fc6b74f7:0xea65478e0423732f!8m2!3d35.7329647!4d139.7292201!16s%2Fg%2F11f_c0crzw?hl=en",
+      "supports": "Agoda: rooms/photos/rules | Maps: address/category/location | property site: pet/children rules",
+      "accessed": "2026-12-17"
+    },
+    {
+      "url": "https://hoshinoresorts.com/ja/hotels/omo5tokyootsuka/",
+      "supports": "Agoda: rooms/photos/rules | Maps: address/category/location | property site: pet/children rules",
+      "accessed": "2026-12-17"
+    }
+  ],
+  "verified_by": "Samin",
+  "verified_on": "2026-12-17",
+  "updated": "2026-12-17",
+  "notes": "Check-in from 15:00 / check-out until 11:00 (Agoda). 1.23 km from centre. Agoda lists pets as not allowed. Agoda plan (2027-02-01): YAGURA Room (Max 2 adults); children allowed; extra bed required for children. Extra point: art hotel",
+  "name_en": "OMO5 Tokyo Otsuka by Hoshino Resorts",
+  "categories": [
+    "anime-pilgrimage",
+    "general"
+  ],
+  "prefecture": "Tokyo",
+  "city": "Toshima",
+  "lat": 35.7329647,
+  "lng": 139.7292201,
+  "coord_source": "maps-link",
+  "agoda_hotel_id": 80064403,
+  "booking": {
+    "booking_url": null,
+    "agoda_url": "https://www.agoda.com/hoshino-resorts-omo5-tokyo-otsuka_3/hotel/tokyo-jp.html",
+    "trip_url": null,
+    "hotels_url": null
+  },
+  "anime_ids": [
+    "weathering-with-you"
+  ],
+  "listed_on_stay": false,
+  "pet_friendly": false,
+  "allows_children": true,
+  "is_capsule": false,
+  "children_note": "Agoda lists children of any age as welcome. Agoda adds: infants under 1 yr stay free with existing bedding; cot/crib on request subject to availability; children aged 1+ need an extra bed; extra beds may cost more.",
+  "gender_policy": "mixed",
+  "cluster_scores": [
+    {
+      "cluster_id": "c017",
+      "extra_direct": false,
+      "extra_points": 1
+    }
+  ],
+  "base_score": {
+    "D": 38.1,
+    "C": 12.4,
+    "A": 7.9,
+    "F": 0,
+    "R": 0,
+    "total": 58.3,
+    "computed_on": "2026-12-17"
+  }
+}

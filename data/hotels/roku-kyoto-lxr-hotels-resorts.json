@@ -1,0 +1,69 @@
+{
+  "id": "roku-kyoto-lxr-hotels-resorts",
+  "type": "hotel",
+  "country": "JP",
+  "status": "verified",
+  "sources": [
+    {
+      "url": "https://www.agoda.com/roku-kyoto-lxr-hotels-resorts/hotel/kyoto-jp.html",
+      "supports": "Agoda: rooms/photos/rules | Maps: address/category/location | Booking.com: house rules",
+      "accessed": "2026-12-17"
+    },
+    {
+      "url": "https://www.google.com/maps/place/ROKU+KYOTO%2C+LXR+Hotels+%26+Resorts/@35.0476127,135.7346805,17z/data=!3m1!4b1!4m6!3m5!1s0x6001a9019504987b:0xc21ffaeb3b0839bd!8m2!3d35.0476127!4d135.7346805!16s%2Fg%2F11p9sq6ql8?hl=en",
+      "supports": "Agoda: rooms/photos/rules | Maps: address/category/location | Booking.com: house rules",
+      "accessed": "2026-12-17"
+    },
+    {
+      "url": "https://www.booking.com/hotel/jp/roku-kyoto-lxr-hotels-resorts.html",
+      "supports": "Agoda: rooms/photos/rules | Maps: address/category/location | Booking.com: house rules",
+      "accessed": "2026-12-17"
+    }
+  ],
+  "verified_by": "Samin",
+  "verified_on": "2026-12-17",
+  "updated": "2026-12-17",
+  "notes": "Check-in from 15:00 / check-out until 12:00 (Agoda). 3.18 km from centre. Agoda lists pets as not allowed. Agoda plan (2027-02-01): Deluxe Room Twin (Max 2 adults); children allowed; free band 0-17 yrs; extra bed required for children. Extra point: ordinary hotel",
+  "name_en": "ROKU KYOTO, LXR Hotels & Resorts",
+  "categories": [
+    "anime-pilgrimage",
+    "general"
+  ],
+  "prefecture": "Kyoto",
+  "city": "Kyoto",
+  "lat": 35.0476127,
+  "lng": 135.7346805,
+  "coord_source": "maps-link",
+  "agoda_hotel_id": 26862568,
+  "booking": {
+    "booking_url": null,
+    "agoda_url": "https://www.agoda.com/roku-kyoto-lxr-hotels-resorts/hotel/kyoto-jp.html",
+    "trip_url": null,
+    "hotels_url": null
+  },
+  "anime_ids": [
+    "demon-slayer"
+  ],
+  "listed_on_stay": false,
+  "pet_friendly": false,
+  "allows_children": true,
+  "is_capsule": false,
+  "children_note": "Agoda lists children of any age as welcome. Agoda adds: infants aged 0-5 yrs stay free with existing bedding; cot/crib on request subject to availability; children aged 6-17 yrs stay free with existing bedding; extra beds may cost more.",
+  "gender_policy": "mixed",
+  "cluster_scores": [
+    {
+      "cluster_id": "c019",
+      "extra_direct": false,
+      "extra_points": 0
+    }
+  ],
+  "base_score": {
+    "D": 21.1,
+    "C": 8.1,
+    "A": 12.6,
+    "F": 0,
+    "R": 0,
+    "total": 41.8,
+    "computed_on": "2026-12-17"
+  }
+}

@@ -1,0 +1,69 @@
+{
+  "id": "grand-mercure-awaji-island-resort-spa",
+  "type": "hotel",
+  "country": "JP",
+  "status": "verified",
+  "sources": [
+    {
+      "url": "https://www.agoda.com/hotel-resorts-minamiawaji-h34910027/hotel/naruto-jp.html",
+      "supports": "Agoda: rooms/photos/rules | Maps: address/open status | property site: pet/children",
+      "accessed": "2026-12-17"
+    },
+    {
+      "url": "https://www.google.com/maps/place/Grand+Mercure+Awaji+Island+Resort+%26+Spa/@34.2474905,134.6990194,17z/data=!3m1!4b1!4m6!3m5!1s0x3553607650273ab7:0xd66324fce11f2469!8m2!3d34.2474905!4d134.6990194!16s%2Fg%2F1tdg10jx?hl=en",
+      "supports": "Agoda: rooms/photos/rules | Maps: address/open status | property site: pet/children",
+      "accessed": "2026-12-17"
+    },
+    {
+      "url": "https://all.accor.com/hotel/C1R3/index.en.shtml",
+      "supports": "Agoda: rooms/photos/rules | Maps: address/open status | property site: pet/children",
+      "accessed": "2026-12-17"
+    }
+  ],
+  "verified_by": "Samin",
+  "verified_on": "2026-12-17",
+  "updated": "2026-12-17",
+  "notes": "Check-in from 15:00 / check-out until 11:00 (Agoda). 7.12 km from centre. Agoda lists pets as not allowed. Service animals are welcome; ordinary pets are not. Agoda plan: Classic Room, Japanese style, 4 Futon beds, Mountain view (Max 2 adults); children allowed on plan; extra bed required for children. Extra point: ordinary hotel",
+  "name_en": "Grand Mercure Awaji Island Resort & Spa",
+  "categories": [
+    "anime-pilgrimage",
+    "general"
+  ],
+  "prefecture": "Hyogo",
+  "city": "Minamiawaji",
+  "lat": 34.2474905,
+  "lng": 134.6990194,
+  "coord_source": "maps-link",
+  "agoda_hotel_id": 48067114,
+  "booking": {
+    "booking_url": null,
+    "agoda_url": "https://www.agoda.com/hotel-resorts-minamiawaji-h34910027/hotel/naruto-jp.html",
+    "trip_url": null,
+    "hotels_url": null
+  },
+  "anime_ids": [
+    "naruto"
+  ],
+  "listed_on_stay": false,
+  "pet_friendly": false,
+  "allows_children": true,
+  "is_capsule": false,
+  "children_note": "Agoda lists children of any age as welcome. Agoda adds: infant aged 0-2 stay free when sharing existing bedding; a cot or crib may be requested subject to availability; children aged 3-6 stay free when sharing existing bedding; an extra bed carries an additional charge. The property site also includes family or child information.",
+  "gender_policy": "mixed",
+  "cluster_scores": [
+    {
+      "cluster_id": "c024",
+      "extra_direct": false,
+      "extra_points": 0
+    }
+  ],
+  "base_score": {
+    "D": 31.4,
+    "C": 1.8,
+    "A": 13.3,
+    "F": 0,
+    "R": 0,
+    "total": 46.6,
+    "computed_on": "2026-12-17"
+  }
+}

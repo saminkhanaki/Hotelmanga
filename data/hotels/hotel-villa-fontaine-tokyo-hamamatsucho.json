@@ -1,0 +1,74 @@
+{
+  "id": "hotel-villa-fontaine-tokyo-hamamatsucho",
+  "type": "hotel",
+  "country": "JP",
+  "status": "verified",
+  "sources": [
+    {
+      "url": "https://www.agoda.com/hotel-villa-fontaine-tokyo-hamamatsucho/hotel/tokyo-jp.html",
+      "supports": "Agoda: rooms/photos/house rules | Maps: address/category/location | hotel website: house rules",
+      "accessed": "2026-12-17"
+    },
+    {
+      "url": "https://www.google.com/maps/place/Villa+Fontaine+Tokyo+Hamamatsucho/@35.6520492,139.7549823,17z/data=!3m1!4b1!4m6!3m5!1s0x60188bbf5fd71cbb:0x1527a9870ba07efc!8m2!3d35.6520492!4d139.7549823!16s%2Fg%2F1tmxwl4c?hl=en",
+      "supports": "Agoda: rooms/photos/house rules | Maps: address/category/location | hotel website: house rules",
+      "accessed": "2026-12-17"
+    },
+    {
+      "url": "https://www.hvf.jp/hamamatsucho/",
+      "supports": "Agoda: rooms/photos/house rules | Maps: address/category/location | hotel website: house rules",
+      "accessed": "2026-12-17"
+    }
+  ],
+  "verified_by": "Samin",
+  "verified_on": "2026-12-17",
+  "updated": "2026-12-17",
+  "notes": "Check-in from 15:00 / check-out until 11:00 (Agoda). 1.48 km from centre. Second source: hotel website checked. Agoda lists a smoke-free property. Extra point: ordinary hotel",
+  "name_en": "Hotel Villa Fontaine Tokyo-Hamamatsucho",
+  "categories": [
+    "anime-pilgrimage",
+    "general"
+  ],
+  "prefecture": "Tokyo",
+  "city": "Minato",
+  "lat": 35.6520492,
+  "lng": 139.7549823,
+  "coord_source": "maps-link",
+  "agoda_hotel_id": 109852,
+  "booking": {
+    "booking_url": null,
+    "agoda_url": "https://www.agoda.com/hotel-villa-fontaine-tokyo-hamamatsucho/hotel/tokyo-jp.html",
+    "trip_url": null,
+    "hotels_url": null
+  },
+  "anime_ids": [
+    "death-note",
+    "jujutsu-kaisen",
+    "sailor-moon",
+    "spirited-away",
+    "weathering-with-you",
+    "your-name"
+  ],
+  "listed_on_stay": false,
+  "pet_friendly": false,
+  "allows_children": true,
+  "is_capsule": false,
+  "children_note": "Agoda lists children of any age as welcome.",
+  "gender_policy": "mixed",
+  "cluster_scores": [
+    {
+      "cluster_id": "c015",
+      "extra_direct": false,
+      "extra_points": 0
+    }
+  ],
+  "base_score": {
+    "D": 36.7,
+    "C": 20.2,
+    "A": 16.9,
+    "F": 0,
+    "R": 0,
+    "total": 73.8,
+    "computed_on": "2026-12-17"
+  }
+}

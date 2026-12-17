@@ -1,0 +1,71 @@
+{
+  "id": "shigakogen-iyashino-yado-sachi-no-yu",
+  "type": "hotel",
+  "country": "JP",
+  "status": "verified",
+  "sources": [
+    {
+      "url": "https://www.agoda.com/sachinoyu/hotel/nagano-jp.html",
+      "supports": "Agoda: photos/rating/times/rules | Maps: address/category/location/status | official site: pet/children rules",
+      "accessed": "2026-12-17"
+    },
+    {
+      "url": "https://www.google.com/maps/place/Iyashinoyado+Sachinoyu/@36.6958352,138.4888052,17z/data=!3m1!4b1!4m6!3m5!1s0x601df1f1dff13b81:0xaa45a6c3ac3b42f!8m2!3d36.6958352!4d138.4888052!16s%2Fg%2F1tdzg22p?hl=en",
+      "supports": "Agoda: photos/rating/times/rules | Maps: address/category/location/status | official site: pet/children rules",
+      "accessed": "2026-12-17"
+    },
+    {
+      "url": "https://www.sachinoyu.com/",
+      "supports": "Agoda: photos/rating/times/rules | Maps: address/category/location/status | official site: pet/children rules",
+      "accessed": "2026-12-17"
+    }
+  ],
+  "verified_by": "Samin",
+  "verified_on": "2026-12-17",
+  "updated": "2026-12-17",
+  "notes": "Check-in from 15:00 / check-out until 10:00 (Agoda). 10.14 km from centre. The property site FAQ says pets (dogs and other animals) can stay in designated Japanese-style rooms; guests are asked to contact the hotel before booking because pet rooms are limited, and pet towels/adhesive rollers are provided at the entrance. A pet fee is mentioned on the site. Agoda lists pets as not allowed; the property-site rule is used. Agoda plan check: no bookable plan returned. Booking.com blocked access; Trip.com property page not matched without a browser. Extra point: ryokan|manga",
+  "name_en": "Shigakogen Iyashino yado Sachi no Yu",
+  "categories": [
+    "anime-pilgrimage",
+    "ryokan",
+    "manga-sleepover"
+  ],
+  "prefecture": "Nagano",
+  "city": "Yamanouchi",
+  "lat": 36.6958352,
+  "lng": 138.4888052,
+  "coord_source": "maps-link",
+  "agoda_hotel_id": 811612,
+  "booking": {
+    "booking_url": null,
+    "agoda_url": "https://www.agoda.com/sachinoyu/hotel/nagano-jp.html",
+    "trip_url": null,
+    "hotels_url": null
+  },
+  "anime_ids": [
+    "demon-slayer",
+    "spirited-away"
+  ],
+  "listed_on_stay": false,
+  "pet_friendly": true,
+  "allows_children": true,
+  "is_capsule": false,
+  "children_note": "Agoda lists children of any age as welcome. Agoda adds: infants under 1 year stay free when sharing existing bedding; a cot or crib may be requested subject to availability; children aged 1 and older require an extra bed; an extra bed carries an additional charge. The property site adds that free child-stay conditions are mentioned; elementary-school-age conditions are mentioned.",
+  "gender_policy": "mixed",
+  "cluster_scores": [
+    {
+      "cluster_id": "c036",
+      "extra_direct": false,
+      "extra_points": 5
+    }
+  ],
+  "base_score": {
+    "D": 29.9,
+    "C": 0.7,
+    "A": 18,
+    "F": 0,
+    "R": 0,
+    "total": 48.6,
+    "computed_on": "2026-12-17"
+  }
+}

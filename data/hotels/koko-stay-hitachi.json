@@ -1,0 +1,69 @@
+{
+  "id": "koko-stay-hitachi",
+  "type": "hotel",
+  "country": "JP",
+  "status": "verified",
+  "sources": [
+    {
+      "url": "https://www.agoda.com/hotel-wing-international-hitachi/hotel/hitachi-jp.html",
+      "supports": "Agoda: rooms/photos/house rules | Maps: address/category/location | Booking.com: house rules",
+      "accessed": "2026-12-17"
+    },
+    {
+      "url": "https://www.google.com/maps/place/KOKO+STAY+Hitachi/@36.5925814,140.659235,17z/data=!3m1!4b1!4m6!3m5!1s0x602181ca863e9b39:0xe53ad5894650573e!8m2!3d36.5925814!4d140.659235!16s%2Fg%2F1v5k33hd?hl=en",
+      "supports": "Agoda: rooms/photos/house rules | Maps: address/category/location | Booking.com: house rules",
+      "accessed": "2026-12-17"
+    },
+    {
+      "url": "https://www.booking.com/hotel/jp/hotelwinginternationalhitachi.html",
+      "supports": "Agoda: rooms/photos/house rules | Maps: address/category/location | Booking.com: house rules",
+      "accessed": "2026-12-17"
+    }
+  ],
+  "verified_by": "Samin",
+  "verified_on": "2026-12-17",
+  "updated": "2026-12-17",
+  "notes": "Check-in from 15:00 / check-out until 11:00 (Agoda). 31.69 km from centre. Second source: Booking.com states children are not allowed and pets are not allowed; non-smoking; this differs from the Agoda children policy, so Agoda wording is kept in the children note. Booking.com states children are not allowed; Agoda wording is recorded above as the main source. Agoda lists a smoke-free property. Extra point: ordinary hotel",
+  "name_en": "KOKO STAY Hitachi",
+  "categories": [
+    "anime-pilgrimage",
+    "general"
+  ],
+  "prefecture": "Ibaraki",
+  "city": "Oarai",
+  "lat": 36.5925814,
+  "lng": 140.659235,
+  "coord_source": "maps-link",
+  "agoda_hotel_id": 9391025,
+  "booking": {
+    "booking_url": null,
+    "agoda_url": "https://www.agoda.com/hotel-wing-international-hitachi/hotel/hitachi-jp.html",
+    "trip_url": null,
+    "hotels_url": null
+  },
+  "anime_ids": [
+    "girls-und-panzer"
+  ],
+  "listed_on_stay": false,
+  "pet_friendly": false,
+  "allows_children": true,
+  "is_capsule": false,
+  "children_note": "Agoda lists children of any age as welcome.",
+  "gender_policy": "mixed",
+  "cluster_scores": [
+    {
+      "cluster_id": "c013",
+      "extra_direct": false,
+      "extra_points": 0
+    }
+  ],
+  "base_score": {
+    "D": 19.2,
+    "C": 0,
+    "A": 0,
+    "F": 0,
+    "R": 0,
+    "total": 19.2,
+    "computed_on": "2026-12-17"
+  }
+}

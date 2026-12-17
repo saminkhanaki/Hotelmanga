@@ -1,0 +1,70 @@
+{
+  "id": "hotel-2484310",
+  "type": "hotel",
+  "country": "JP",
+  "status": "verified",
+  "sources": [
+    {
+      "url": "https://www.agoda.com/oogi-onsen-oogiso/hotel/kumamoto-jp.html",
+      "supports": "Agoda: rooms/photos/rules | Maps: address/category/location | property site: pet/children rules",
+      "accessed": "2026-12-17"
+    },
+    {
+      "url": "https://www.google.com/maps/place/Aso+Oogi+So/@33.0747964,131.1137081,17z/data=!3m1!4b1!4m6!3m5!1s0x35413a7c407f09a3:0xfa3f50436b2f7c16!8m2!3d33.0747964!4d131.1137081!16s%2Fg%2F1tczbntd?hl=en",
+      "supports": "Agoda: rooms/photos/rules | Maps: address/category/location | property site: pet/children rules",
+      "accessed": "2026-12-17"
+    },
+    {
+      "url": "https://aso-oogiso.com/",
+      "supports": "Agoda: rooms/photos/rules | Maps: address/category/location | property site: pet/children rules",
+      "accessed": "2026-12-17"
+    }
+  ],
+  "verified_by": "Samin",
+  "verified_on": "2026-12-17",
+  "updated": "2026-12-17",
+  "notes": "Check-in from 15:00 / check-out until 10:00 (Agoda). 27.55 km from centre. Agoda lists pets as not allowed. Agoda plan grid (2027-02-01): no bookable room plan. Extra point: strong ryokan",
+  "name_en": "阿蘇扇温泉 おおぎ荘",
+  "name_jp": "阿蘇扇温泉 おおぎ荘",
+  "categories": [
+    "anime-pilgrimage",
+    "ryokan"
+  ],
+  "prefecture": "Kumamoto",
+  "city": "Minamioguni",
+  "lat": 33.0747964,
+  "lng": 131.1137081,
+  "coord_source": "maps-link",
+  "agoda_hotel_id": 2484310,
+  "booking": {
+    "booking_url": null,
+    "agoda_url": "https://www.agoda.com/oogi-onsen-oogiso/hotel/kumamoto-jp.html",
+    "trip_url": null,
+    "hotels_url": null
+  },
+  "anime_ids": [
+    "attack-on-titan"
+  ],
+  "listed_on_stay": false,
+  "pet_friendly": false,
+  "allows_children": true,
+  "is_capsule": false,
+  "children_note": "Agoda lists children of any age as welcome.",
+  "gender_policy": "mixed",
+  "cluster_scores": [
+    {
+      "cluster_id": "c020",
+      "extra_direct": false,
+      "extra_points": 3
+    }
+  ],
+  "base_score": {
+    "D": 25.5,
+    "C": 1.2,
+    "A": 20,
+    "F": 0,
+    "R": 0,
+    "total": 46.8,
+    "computed_on": "2026-12-17"
+  }
+}

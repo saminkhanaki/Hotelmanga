@@ -1,0 +1,66 @@
+{
+  "id": "kyoto-tabisou-kasumi",
+  "type": "hotel",
+  "country": "JP",
+  "status": "verified",
+  "sources": [
+    {
+      "url": "https://www.agoda.com/rakumachi-hotel-kyoto-h25045165/hotel/kyoto-jp.html",
+      "supports": "Agoda: rooms/photos/rules | Maps: address/open status",
+      "accessed": "2026-12-17"
+    },
+    {
+      "url": "https://www.google.com/maps/place/Kyototabisou+Kasumi/@34.9836392,135.7702244,17z/data=!3m1!4b1!4m6!3m5!1s0x60010f4a8fcc8e91:0xc7e1c1ce70893fcd!8m2!3d34.9836392!4d135.7702244!16s%2Fg%2F11kpky0k81?hl=en",
+      "supports": "Agoda: rooms/photos/rules | Maps: address/open status",
+      "accessed": "2026-12-17"
+    }
+  ],
+  "verified_by": "Samin",
+  "verified_on": "2026-12-17",
+  "updated": "2026-12-17",
+  "notes": "Check-in from 15:00 / check-out until 10:00 (Agoda). 5.58 km from centre. Agoda lists pets as not allowed. Service animals are welcome; ordinary pets are not. Agoda plan: Superior Twin Room (Max 2 adults); some room options exclude children; extra bed required for children. Extra point: ordinary hotel",
+  "name_en": "Kyoto tabisou Kasumi",
+  "categories": [
+    "anime-pilgrimage",
+    "general"
+  ],
+  "prefecture": "Kyoto",
+  "city": "Kyoto",
+  "lat": 34.9836392,
+  "lng": 135.7702244,
+  "coord_source": "maps-link",
+  "agoda_hotel_id": 38643654,
+  "booking": {
+    "booking_url": null,
+    "agoda_url": "https://www.agoda.com/rakumachi-hotel-kyoto-h25045165/hotel/kyoto-jp.html",
+    "trip_url": null,
+    "hotels_url": null
+  },
+  "anime_ids": [
+    "demon-slayer",
+    "k-on",
+    "sound-euphonium"
+  ],
+  "listed_on_stay": false,
+  "pet_friendly": false,
+  "allows_children": true,
+  "is_capsule": false,
+  "children_note": "Agoda lists children of any age as welcome. Agoda adds: infants under 1 year stay free when sharing existing bedding; a cot or crib may be requested subject to availability; children aged 1 and older require an extra bed; an extra bed carries an additional charge; the plan check shows children are not accepted on Standard Twin Room.",
+  "gender_policy": "mixed",
+  "cluster_scores": [
+    {
+      "cluster_id": "c022",
+      "extra_direct": false,
+      "extra_points": 0
+    }
+  ],
+  "base_score": {
+    "D": 23.4,
+    "C": 13.8,
+    "A": 15.9,
+    "F": 0,
+    "R": 0,
+    "total": 53.1,
+    "computed_on": "2026-12-17"
+  }
+}

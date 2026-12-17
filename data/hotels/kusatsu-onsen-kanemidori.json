@@ -1,0 +1,70 @@
+{
+  "id": "kusatsu-onsen-kanemidori",
+  "type": "hotel",
+  "country": "JP",
+  "status": "verified",
+  "sources": [
+    {
+      "url": "https://www.agoda.com/kusatsu-onsen-kanemidori/hotel/kusatsu-jp.html",
+      "supports": "Agoda: photos/rating/times/rules | Maps: address/category/location/status | official site: pet/children rules",
+      "accessed": "2026-12-17"
+    },
+    {
+      "url": "https://www.google.com/maps/place/Kane+Midori/@36.6216316,138.5982592,17z/data=!3m1!4b1!4m6!3m5!1s0x601de7aaafd0859d:0x8407f841bd2159d6!8m2!3d36.6216316!4d138.5982592!16s%2Fg%2F1tdyl8vw?hl=en",
+      "supports": "Agoda: photos/rating/times/rules | Maps: address/category/location/status | official site: pet/children rules",
+      "accessed": "2026-12-17"
+    },
+    {
+      "url": "https://www.kanemidori.co.jp/",
+      "supports": "Agoda: photos/rating/times/rules | Maps: address/category/location/status | official site: pet/children rules",
+      "accessed": "2026-12-17"
+    }
+  ],
+  "verified_by": "Samin",
+  "verified_on": "2026-12-17",
+  "updated": "2026-12-17",
+  "notes": "Check-in from 15:00 / check-out until 10:00 (Agoda). 6.64 km from centre. Agoda lists pets as not allowed. Agoda plan: Tokiwa Japanese Style Room with 10 Tatami (Max 2 adults); children allowed on plan; extra bed required for children. Booking.com blocked access; Trip.com property page not matched without a browser. Extra point: strong ryokan",
+  "name_en": "Kusatsu Onsen Kanemidori",
+  "categories": [
+    "anime-pilgrimage",
+    "ryokan"
+  ],
+  "prefecture": "Gunma",
+  "city": "Kusatsu",
+  "lat": 36.6216316,
+  "lng": 138.5982592,
+  "coord_source": "maps-link",
+  "agoda_hotel_id": 474394,
+  "booking": {
+    "booking_url": null,
+    "agoda_url": "https://www.agoda.com/kusatsu-onsen-kanemidori/hotel/kusatsu-jp.html",
+    "trip_url": null,
+    "hotels_url": null
+  },
+  "anime_ids": [
+    "demon-slayer",
+    "spirited-away"
+  ],
+  "listed_on_stay": false,
+  "pet_friendly": false,
+  "allows_children": true,
+  "is_capsule": false,
+  "children_note": "Agoda lists children of any age as welcome.",
+  "gender_policy": "mixed",
+  "cluster_scores": [
+    {
+      "cluster_id": "c036",
+      "extra_direct": false,
+      "extra_points": 3
+    }
+  ],
+  "base_score": {
+    "D": 31.7,
+    "C": 1.5,
+    "A": 20,
+    "F": 0,
+    "R": 0,
+    "total": 53.2,
+    "computed_on": "2026-12-17"
+  }
+}

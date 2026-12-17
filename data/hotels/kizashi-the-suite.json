@@ -1,0 +1,69 @@
+{
+  "id": "kizashi-the-suite",
+  "type": "hotel",
+  "country": "JP",
+  "status": "verified",
+  "sources": [
+    {
+      "url": "https://www.agoda.com/kizashi-the-suite-h15280209/hotel/kyoto-jp.html",
+      "supports": "Agoda: rooms/photos/house rules | Maps: address/category/location | hotel website: house rules",
+      "accessed": "2026-12-17"
+    },
+    {
+      "url": "https://www.google.com/maps/place/Kizashi+The+Suite/@35.0040808,135.7758234,17z/data=!3m1!4b1!4m6!3m5!1s0x600108c1881d895b:0x84b84e970d811fc9!8m2!3d35.0040808!4d135.7758234!16s%2Fg%2F1tj330hk?hl=en",
+      "supports": "Agoda: rooms/photos/house rules | Maps: address/category/location | hotel website: house rules",
+      "accessed": "2026-12-17"
+    },
+    {
+      "url": "https://www.kizashi-gion.jp/",
+      "supports": "Agoda: rooms/photos/house rules | Maps: address/category/location | hotel website: house rules",
+      "accessed": "2026-12-17"
+    }
+  ],
+  "verified_by": "Samin",
+  "verified_on": "2026-12-17",
+  "updated": "2026-12-17",
+  "notes": "Check-in from 14:00 / check-out until 11:00 (Agoda). 0.87 km from centre. Second source: hotel website checked. Extra point: ordinary hotel",
+  "name_en": "Kizashi The Suite",
+  "categories": [
+    "anime-pilgrimage",
+    "general"
+  ],
+  "prefecture": "Kyoto",
+  "city": "Kyoto",
+  "lat": 35.0040808,
+  "lng": 135.7758234,
+  "coord_source": "maps-link",
+  "agoda_hotel_id": 15280209,
+  "booking": {
+    "booking_url": null,
+    "agoda_url": "https://www.agoda.com/kizashi-the-suite-h15280209/hotel/kyoto-jp.html",
+    "trip_url": null,
+    "hotels_url": null
+  },
+  "anime_ids": [
+    "k-on"
+  ],
+  "listed_on_stay": false,
+  "pet_friendly": false,
+  "allows_children": true,
+  "is_capsule": false,
+  "children_note": "Agoda lists children of any age as welcome.",
+  "gender_policy": "mixed",
+  "cluster_scores": [
+    {
+      "cluster_id": "c016",
+      "extra_direct": false,
+      "extra_points": 0
+    }
+  ],
+  "base_score": {
+    "D": 31.2,
+    "C": 17.2,
+    "A": 14.2,
+    "F": 0,
+    "R": 0,
+    "total": 62.6,
+    "computed_on": "2026-12-17"
+  }
+}

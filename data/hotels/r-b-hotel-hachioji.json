@@ -1,0 +1,70 @@
+{
+  "id": "r-b-hotel-hachioji",
+  "type": "hotel",
+  "country": "JP",
+  "status": "verified",
+  "sources": [
+    {
+      "url": "https://www.agoda.com/r-b-hotel-hachioji/hotel/hachioji-jp.html",
+      "supports": "Agoda: photos/rating/times/rules | Maps: address/category/location/status | official site: pet/children rules",
+      "accessed": "2026-12-17"
+    },
+    {
+      "url": "https://www.google.com/maps/place/R%26B+Hotel+Hachi%C5%8Dji/@35.6582644,139.3438732,17z/data=!3m1!4b1!4m6!3m5!1s0x60191dde12fdb9c9:0x746869ef5690b803!8m2!3d35.6582644!4d139.3438732!16s%2Fg%2F1v4k6khx?hl=en",
+      "supports": "Agoda: photos/rating/times/rules | Maps: address/category/location/status | official site: pet/children rules",
+      "accessed": "2026-12-17"
+    },
+    {
+      "url": "https://www.washingtonhotel.co.jp/rb/hachioji/",
+      "supports": "Agoda: photos/rating/times/rules | Maps: address/category/location/status | official site: pet/children rules",
+      "accessed": "2026-12-17"
+    }
+  ],
+  "verified_by": "Samin",
+  "verified_on": "2026-12-17",
+  "updated": "2026-12-17",
+  "notes": "Check-in from 15:00 / check-out until 10:00 (Agoda). 10.79 km from centre. Agoda lists pets as not allowed. Agoda plan: Semi Double Room - Non-Smoking (Max 2 adults); children allowed on plan; extra bed required for children. Booking.com blocked access; Trip.com property page not matched without a browser. Extra point: ordinary hotel",
+  "name_en": "R&B Hotel Hachioji",
+  "categories": [
+    "anime-pilgrimage",
+    "general"
+  ],
+  "prefecture": "Tokyo",
+  "city": "Hachioji",
+  "lat": 35.6582644,
+  "lng": 139.3438732,
+  "coord_source": "maps-link",
+  "agoda_hotel_id": 255680,
+  "booking": {
+    "booking_url": null,
+    "agoda_url": "https://www.agoda.com/r-b-hotel-hachioji/hotel/hachioji-jp.html",
+    "trip_url": null,
+    "hotels_url": null
+  },
+  "anime_ids": [
+    "demon-slayer",
+    "my-neighbor-totoro"
+  ],
+  "listed_on_stay": false,
+  "pet_friendly": false,
+  "allows_children": true,
+  "is_capsule": false,
+  "children_note": "Agoda lists children of any age as welcome. Agoda adds: infants under 1 year stay free when sharing existing bedding; a cot or crib may be requested subject to availability; children aged 1 and older require an extra bed; an extra bed carries an additional charge. The property site adds that co-sleeping rules are mentioned; free child-stay conditions are mentioned; elementary-school-age conditions are mentioned.",
+  "gender_policy": "mixed",
+  "cluster_scores": [
+    {
+      "cluster_id": "c035",
+      "extra_direct": false,
+      "extra_points": 0
+    }
+  ],
+  "base_score": {
+    "D": 38.1,
+    "C": 0.4,
+    "A": 8.5,
+    "F": 0,
+    "R": 0,
+    "total": 46.9,
+    "computed_on": "2026-12-17"
+  }
+}

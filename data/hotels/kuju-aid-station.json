@@ -1,0 +1,70 @@
+{
+  "id": "kuju-aid-station",
+  "type": "hotel",
+  "country": "JP",
+  "status": "verified",
+  "sources": [
+    {
+      "url": "https://www.agoda.com/kuju-aid-station/hotel/kokonoe-jp.html",
+      "supports": "Agoda: photos/rating/times/rules | Maps: address/category/location/status | official site: pet/children rules",
+      "accessed": "2026-12-17"
+    },
+    {
+      "url": "https://www.google.com/maps/place/Kuju+Aid+Station/@33.149452,131.245584,17z/data=!3m1!4b1!4m6!3m5!1s0x35414a8cad69c833:0xa35f5138305214e1!8m2!3d33.149452!4d131.245584!16s%2Fg%2F1tdvs2f4?hl=en",
+      "supports": "Agoda: photos/rating/times/rules | Maps: address/category/location/status | official site: pet/children rules",
+      "accessed": "2026-12-17"
+    },
+    {
+      "url": "https://www.kujuaid.net/",
+      "supports": "Agoda: photos/rating/times/rules | Maps: address/category/location/status | official site: pet/children rules",
+      "accessed": "2026-12-17"
+    }
+  ],
+  "verified_by": "Samin",
+  "verified_on": "2026-12-17",
+  "updated": "2026-12-17",
+  "notes": "Check-in from 14:00 / check-out until 12:00 (Agoda). 6.09 km from centre. Agoda lists pets as not allowed. The property site states that from 2026-10-01 pets are no longer permitted in the train-car guest rooms; pets are accepted only at the tent campsite, which is not part of the lodging stay. Agoda plan: Semi Western-Style Room (Max 2 adults); children allowed on plan; extra bed required for children. Booking.com blocked access; Trip.com property page not matched without a browser. Extra point: ordinary hotel",
+  "name_en": "Kuju Aid Station",
+  "categories": [
+    "anime-pilgrimage",
+    "general"
+  ],
+  "prefecture": "Oita",
+  "city": "Kokonoe",
+  "lat": 33.149452,
+  "lng": 131.245584,
+  "coord_source": "maps-link",
+  "agoda_hotel_id": 15395540,
+  "booking": {
+    "booking_url": null,
+    "agoda_url": "https://www.agoda.com/kuju-aid-station/hotel/kokonoe-jp.html",
+    "trip_url": null,
+    "hotels_url": null
+  },
+  "anime_ids": [
+    "demon-slayer",
+    "suzume"
+  ],
+  "listed_on_stay": false,
+  "pet_friendly": false,
+  "allows_children": true,
+  "is_capsule": false,
+  "children_note": "Agoda lists children of any age as welcome. The property site welcomes children and sets child rates for ages 3 through elementary school grade 6, with under-3s free; separate children's meals are not provided and children eat the same adult meals.",
+  "gender_policy": "mixed",
+  "cluster_scores": [
+    {
+      "cluster_id": "c033",
+      "extra_direct": false,
+      "extra_points": 0
+    }
+  ],
+  "base_score": {
+    "D": 32,
+    "C": 0.4,
+    "A": 8,
+    "F": 0,
+    "R": 0,
+    "total": 40.3,
+    "computed_on": "2026-12-17"
+  }
+}

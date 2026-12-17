@@ -1,0 +1,69 @@
+{
+  "id": "wan-wan-paradise-nara-ikoma",
+  "type": "hotel",
+  "country": "JP",
+  "status": "verified",
+  "sources": [
+    {
+      "url": "https://www.agoda.com/wan-wan-paradise-nara-ikoma-h2106429/hotel/ikoma-jp.html",
+      "supports": "Agoda: photos/rating/times/rules | Maps: address/category/location/status | official site: pet/children rules",
+      "accessed": "2026-12-17"
+    },
+    {
+      "url": "https://www.google.com/maps/place/Wan+Wan+Paradise+Nara+Ikoma/@34.6415657,135.7045027,17z/data=!3m1!4b1!4m6!3m5!1s0x60012451d6a08673:0xa5499ca1f89353ab!8m2!3d34.6415657!4d135.7045027!16s%2Fg%2F1tg5tz4z?hl=en",
+      "supports": "Agoda: photos/rating/times/rules | Maps: address/category/location/status | official site: pet/children rules",
+      "accessed": "2026-12-17"
+    },
+    {
+      "url": "https://iconia.co.jp/hotel-wan-wan-paradise-nara-ikoma-nara",
+      "supports": "Agoda: photos/rating/times/rules | Maps: address/category/location/status | official site: pet/children rules",
+      "accessed": "2026-12-17"
+    }
+  ],
+  "verified_by": "Samin",
+  "verified_on": "2026-12-17",
+  "updated": "2026-12-17",
+  "notes": "Check-in from 15:00 / check-out until 10:00 (Agoda). 4.97 km from centre. The property site describes a dog-first onsen resort where guests stay together with their dogs in the guest rooms, dining areas and shared facilities, with a dog run and dog amenities. Agoda did not state a pet rule; species/size limits, number, fee and vaccination terms were not stated on the opened pages. Agoda plan: Standard Twin Room (Max 2 adults); children allowed on plan; extra bed required for children. Booking.com blocked access; Trip.com property page not matched without a browser. Extra point: ryokan",
+  "name_en": "Wan Wan Paradise Nara Ikoma",
+  "categories": [
+    "anime-pilgrimage",
+    "ryokan"
+  ],
+  "prefecture": "Nara",
+  "city": "Heguri",
+  "lat": 34.6415657,
+  "lng": 135.7045027,
+  "coord_source": "maps-link",
+  "agoda_hotel_id": 2106429,
+  "booking": {
+    "booking_url": null,
+    "agoda_url": "https://www.agoda.com/wan-wan-paradise-nara-ikoma-h2106429/hotel/ikoma-jp.html",
+    "trip_url": null,
+    "hotels_url": null
+  },
+  "anime_ids": [
+    "naruto"
+  ],
+  "listed_on_stay": false,
+  "pet_friendly": true,
+  "allows_children": true,
+  "is_capsule": false,
+  "children_note": "Agoda lists children of any age as welcome.",
+  "gender_policy": "mixed",
+  "cluster_scores": [
+    {
+      "cluster_id": "c034",
+      "extra_direct": false,
+      "extra_points": 2
+    }
+  ],
+  "base_score": {
+    "D": 13.3,
+    "C": 0,
+    "A": 0,
+    "F": 0,
+    "R": 0,
+    "total": 13.3,
+    "computed_on": "2026-12-17"
+  }
+}

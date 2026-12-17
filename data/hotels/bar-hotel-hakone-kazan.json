@@ -1,0 +1,69 @@
+{
+  "id": "bar-hotel-hakone-kazan",
+  "type": "hotel",
+  "country": "JP",
+  "status": "verified",
+  "sources": [
+    {
+      "url": "https://www.agoda.com/bar-hotel-hakone-kazan/hotel/hakone-jp.html",
+      "supports": "Agoda: rooms/photos/rules | Maps: address/category/location | property site: pet/children rules",
+      "accessed": "2026-12-17"
+    },
+    {
+      "url": "https://www.google.com/maps/place/bar+hotel+Hakone+Kazan/@35.234887799999996,139.0485793,17z/data=!3m1!4b1!4m6!3m5!1s0x6019a20e821aaaab:0x79c41ae9764e3515!8m2!3d35.234887799999996!4d139.0485793!16s%2Fg%2F11f6ng4q7f?hl=en",
+      "supports": "Agoda: rooms/photos/rules | Maps: address/category/location | property site: pet/children rules",
+      "accessed": "2026-12-17"
+    },
+    {
+      "url": "https://www.barhotel.com/",
+      "supports": "Agoda: rooms/photos/rules | Maps: address/category/location | property site: pet/children rules",
+      "accessed": "2026-12-17"
+    }
+  ],
+  "verified_by": "Samin",
+  "verified_on": "2026-12-17",
+  "updated": "2026-12-17",
+  "notes": "Check-in from 18:00 / check-out until 14:00 (Agoda). 3.82 km from centre. Agoda lists pets as not allowed. Agoda plan (2027-02-01): Hotel - Deluxe Double (Max 2 adults). Extra point: ordinary hotel",
+  "name_en": "Bar Hotel Hakone Kazan",
+  "categories": [
+    "anime-pilgrimage",
+    "general"
+  ],
+  "prefecture": "Kanagawa",
+  "city": "Hakone",
+  "lat": 35.234887799999996,
+  "lng": 139.0485793,
+  "coord_source": "maps-link",
+  "agoda_hotel_id": 6851831,
+  "booking": {
+    "booking_url": null,
+    "agoda_url": "https://www.agoda.com/bar-hotel-hakone-kazan/hotel/hakone-jp.html",
+    "trip_url": null,
+    "hotels_url": null
+  },
+  "anime_ids": [
+    "neon-genesis-evangelion"
+  ],
+  "listed_on_stay": false,
+  "pet_friendly": false,
+  "allows_children": false,
+  "is_capsule": false,
+  "children_note": "Agoda states that children are not allowed at this property. Minimum guest age is 20.",
+  "gender_policy": "mixed",
+  "cluster_scores": [
+    {
+      "cluster_id": "c018",
+      "extra_direct": false,
+      "extra_points": 0
+    }
+  ],
+  "base_score": {
+    "D": 33.1,
+    "C": 5.8,
+    "A": 13.5,
+    "F": 0,
+    "R": 0,
+    "total": 52.4,
+    "computed_on": "2026-12-17"
+  }
+}

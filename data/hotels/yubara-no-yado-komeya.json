@@ -1,0 +1,80 @@
+{
+  "id": "yubara-no-yado-komeya",
+  "type": "hotel",
+  "country": "JP",
+  "status": "verified",
+  "sources": [
+    {
+      "url": "https://www.agoda.com/yubara-no-yado-komeya/hotel/maniwa-jp.html",
+      "supports": "Agoda property page: photos/rating/times/house rules | Maps place page: address/category/location/open status | property site/pet page: pet-friendly rooms | Booking.com: house rules/pet and child policy cross-check",
+      "accessed": "2026-12-17"
+    },
+    {
+      "url": "https://www.google.com/maps/place/Yubaranoyado+Komeya/@35.201641099999996,133.7355957,17z/data=!3m1!4b1!4m6!3m5!1s0x355683dd26c68671:0x9636454e4178bc0f!8m2!3d35.201641099999996!4d133.7355957!16s%2Fg%2F11z_c5lsgt?hl=en",
+      "supports": "Agoda property page: photos/rating/times/house rules | Maps place page: address/category/location/open status | property site/pet page: pet-friendly rooms | Booking.com: house rules/pet and child policy cross-check",
+      "accessed": "2026-12-17"
+    },
+    {
+      "url": "https://www.komeya.co.jp/",
+      "supports": "Agoda property page: photos/rating/times/house rules | Maps place page: address/category/location/open status | property site/pet page: pet-friendly rooms | Booking.com: house rules/pet and child policy cross-check",
+      "accessed": "2026-12-17"
+    },
+    {
+      "url": "https://www.komeya.co.jp/pet/",
+      "supports": "Agoda property page: photos/rating/times/house rules | Maps place page: address/category/location/open status | property site/pet page: pet-friendly rooms | Booking.com: house rules/pet and child policy cross-check",
+      "accessed": "2026-12-17"
+    },
+    {
+      "url": "https://www.booking.com/hotel/jp/yubaranoyado-komeya.html",
+      "supports": "Agoda property page: photos/rating/times/house rules | Maps place page: address/category/location/open status | property site/pet page: pet-friendly rooms | Booking.com: house rules/pet and child policy cross-check",
+      "accessed": "2026-12-17"
+    }
+  ],
+  "verified_by": "Samin",
+  "verified_on": "2026-12-17",
+  "updated": "2026-12-17",
+  "notes": "Check-in from 15:30 / check-out until 10:00 (Agoda). 27.14 km from centre. The property site has a pet-stay page allowing pets in SUITE KONOKA and Economy rooms; pet stay is limited to those room types. Species, weight limit, number of pets, fee, vaccination and leaving-alone rules were not stated on the opened property pages. Agoda lists pets as not allowed; the property site pet page is used. Agoda plan check: no bookable plan returned. Extra point: strong ryokan",
+  "name_en": "Yubara no yado Komeya",
+  "categories": [
+    "anime-pilgrimage",
+    "ryokan"
+  ],
+  "prefecture": "Okayama",
+  "city": "Maniwa",
+  "lat": 35.201641099999996,
+  "lng": 133.7355957,
+  "coord_source": "maps-link",
+  "agoda_hotel_id": 908582,
+  "booking": {
+    "booking_url": null,
+    "agoda_url": "https://www.agoda.com/yubara-no-yado-komeya/hotel/maniwa-jp.html",
+    "trip_url": null,
+    "hotels_url": null
+  },
+  "anime_ids": [
+    "detective-conan",
+    "spirited-away"
+  ],
+  "listed_on_stay": false,
+  "pet_friendly": true,
+  "allows_children": true,
+  "is_capsule": false,
+  "children_note": "Agoda lists children of any age as welcome. Booking.com lists children of all ages as welcome, with children aged 13 and above charged as adults and extra beds/cribs mentioned.",
+  "gender_policy": "mixed",
+  "cluster_scores": [
+    {
+      "cluster_id": "c029",
+      "extra_direct": false,
+      "extra_points": 3
+    }
+  ],
+  "base_score": {
+    "D": 21.4,
+    "C": 0,
+    "A": 0,
+    "F": 0,
+    "R": 0,
+    "total": 21.4,
+    "computed_on": "2026-12-17"
+  }
+}

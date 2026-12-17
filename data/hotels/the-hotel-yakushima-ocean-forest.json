@@ -1,0 +1,69 @@
+{
+  "id": "the-hotel-yakushima-ocean-forest",
+  "type": "hotel",
+  "country": "JP",
+  "status": "verified",
+  "sources": [
+    {
+      "url": "https://www.agoda.com/seaside-hotel-yakushima_3/hotel/yakushima-jp.html",
+      "supports": "Agoda: photos/rating/times/rules | Maps: address/category/location/open status | property site: pet/children rules",
+      "accessed": "2026-12-17"
+    },
+    {
+      "url": "https://www.google.com/maps/place/The+Hotel+Yakushima+Ocean+%26+Forest/@30.432882,130.56832599999998,17z/data=!3m1!4b1!4m6!3m5!1s0x353d1ea47386da5d:0xd999b425576c86c8!8m2!3d30.432882!4d130.56832599999998!16s%2Fg%2F1tdf8w8y?hl=en",
+      "supports": "Agoda: photos/rating/times/rules | Maps: address/category/location/open status | property site: pet/children rules",
+      "accessed": "2026-12-17"
+    },
+    {
+      "url": "https://www.hotel-yakushima.com/",
+      "supports": "Agoda: photos/rating/times/rules | Maps: address/category/location/open status | property site: pet/children rules",
+      "accessed": "2026-12-17"
+    }
+  ],
+  "verified_by": "Samin",
+  "verified_on": "2026-12-17",
+  "updated": "2026-12-17",
+  "notes": "Check-in from 15:00 / check-out until 10:00 (Agoda). 9.25 km from centre. Agoda lists pets as not allowed. Agoda plan: Japanese-Style Room (Max 2 adults); children allowed; extra bed required. Extra point: ordinary hotel",
+  "name_en": "THE HOTEL YAKUSHIMA ocean & forest",
+  "categories": [
+    "anime-pilgrimage",
+    "general"
+  ],
+  "prefecture": "Kagoshima",
+  "city": "Yakushima",
+  "lat": 30.432882,
+  "lng": 130.56832599999998,
+  "coord_source": "maps-link",
+  "agoda_hotel_id": 25972876,
+  "booking": {
+    "booking_url": null,
+    "agoda_url": "https://www.agoda.com/seaside-hotel-yakushima_3/hotel/yakushima-jp.html",
+    "trip_url": null,
+    "hotels_url": null
+  },
+  "anime_ids": [
+    "princess-mononoke"
+  ],
+  "listed_on_stay": false,
+  "pet_friendly": false,
+  "allows_children": true,
+  "is_capsule": false,
+  "children_note": "Agoda lists children of any age as welcome and adds that infants under 1 year stay free when sharing existing bedding while children aged 1 and older require an extra bed at an additional charge. The property site says single/twin/double rooms and one terrace room do not accept children, with that terrace room requiring junior-high-school age or older; Japanese-style and family rooms are suitable for families.",
+  "gender_policy": "mixed",
+  "cluster_scores": [
+    {
+      "cluster_id": "c025",
+      "extra_direct": false,
+      "extra_points": 0
+    }
+  ],
+  "base_score": {
+    "D": 30.4,
+    "C": 1.2,
+    "A": 10,
+    "F": 0,
+    "R": 0,
+    "total": 41.6,
+    "computed_on": "2026-12-17"
+  }
+}

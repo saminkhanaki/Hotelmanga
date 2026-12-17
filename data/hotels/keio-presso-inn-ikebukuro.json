@@ -1,0 +1,69 @@
+{
+  "id": "keio-presso-inn-ikebukuro",
+  "type": "hotel",
+  "country": "JP",
+  "status": "verified",
+  "sources": [
+    {
+      "url": "https://www.agoda.com/keio-presso-inn-ikebukuro/hotel/tokyo-jp.html",
+      "supports": "Agoda: rooms/photos/rules | Maps: address/category/location | property site: pet/children rules",
+      "accessed": "2026-12-17"
+    },
+    {
+      "url": "https://www.google.com/maps/place/Keio+Presso+Inn+Ikebukuro/@35.7278392,139.71566629999998,17z/data=!3m1!4b1!4m6!3m5!1s0x60188d68de55e797:0x94461485702abb99!8m2!3d35.7278392!4d139.71566629999998!16s%2Fg%2F1trsx_dp?hl=en",
+      "supports": "Agoda: rooms/photos/rules | Maps: address/category/location | property site: pet/children rules",
+      "accessed": "2026-12-17"
+    },
+    {
+      "url": "https://www.presso-inn.com/ikebukuro/",
+      "supports": "Agoda: rooms/photos/rules | Maps: address/category/location | property site: pet/children rules",
+      "accessed": "2026-12-17"
+    }
+  ],
+  "verified_by": "Samin",
+  "verified_on": "2026-12-17",
+  "updated": "2026-12-17",
+  "notes": "Check-in from 15:00 / check-out until 10:00 (Agoda). 2.31 km from centre. Agoda lists pets as not allowed; property site agrees. Agoda plan (2027-02-01): Semi-Double Non-Smoking (Max 2 adults); no children on this plan; extra bed required for children. Extra point: ordinary hotel",
+  "name_en": "Keio Presso Inn Ikebukuro",
+  "categories": [
+    "anime-pilgrimage",
+    "general"
+  ],
+  "prefecture": "Tokyo",
+  "city": "Toshima",
+  "lat": 35.7278392,
+  "lng": 139.71566629999998,
+  "coord_source": "maps-link",
+  "agoda_hotel_id": 477822,
+  "booking": {
+    "booking_url": null,
+    "agoda_url": "https://www.agoda.com/keio-presso-inn-ikebukuro/hotel/tokyo-jp.html",
+    "trip_url": null,
+    "hotels_url": null
+  },
+  "anime_ids": [
+    "weathering-with-you"
+  ],
+  "listed_on_stay": false,
+  "pet_friendly": false,
+  "allows_children": true,
+  "is_capsule": false,
+  "children_note": "Agoda lists children of any age as welcome.",
+  "gender_policy": "mixed",
+  "cluster_scores": [
+    {
+      "cluster_id": "c017",
+      "extra_direct": false,
+      "extra_points": 0
+    }
+  ],
+  "base_score": {
+    "D": 32,
+    "C": 12.4,
+    "A": 14.5,
+    "F": 0,
+    "R": 0,
+    "total": 59,
+    "computed_on": "2026-12-17"
+  }
+}

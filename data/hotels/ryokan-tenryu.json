@@ -1,0 +1,69 @@
+{
+  "id": "ryokan-tenryu",
+  "type": "hotel",
+  "country": "JP",
+  "status": "verified",
+  "sources": [
+    {
+      "url": "https://www.agoda.com/tenryuso/hotel/hita-jp.html",
+      "supports": "Agoda: rooms/photos/rules | Maps: address/category/location | property site: pet/children rules",
+      "accessed": "2026-12-17"
+    },
+    {
+      "url": "https://www.google.com/maps/place/Ryokan+Tenryu/@33.2555177,131.0286329,17z/data=!3m1!4b1!4m6!3m5!1s0x35414127f069fa83:0x7ce8320dee2f6f05!8m2!3d33.2555177!4d131.0286329!16s%2Fg%2F1tf7vhh6?hl=en",
+      "supports": "Agoda: rooms/photos/rules | Maps: address/category/location | property site: pet/children rules",
+      "accessed": "2026-12-17"
+    },
+    {
+      "url": "https://r-tenryu.com/",
+      "supports": "Agoda: rooms/photos/rules | Maps: address/category/location | property site: pet/children rules",
+      "accessed": "2026-12-17"
+    }
+  ],
+  "verified_by": "Samin",
+  "verified_on": "2026-12-17",
+  "updated": "2026-12-17",
+  "notes": "Check-in from 15:00 / check-out until 10:00 (Agoda). 7.78 km from centre. Agoda lists pets as not allowed. Agoda plan (2027-02-01): Standard Family Room (Max 2 adults); children allowed; extra bed required for children. Extra point: ryokan",
+  "name_en": "Ryokan Tenryu",
+  "categories": [
+    "anime-pilgrimage",
+    "ryokan"
+  ],
+  "prefecture": "Oita",
+  "city": "Hita",
+  "lat": 33.2555177,
+  "lng": 131.0286329,
+  "coord_source": "maps-link",
+  "agoda_hotel_id": 1303482,
+  "booking": {
+    "booking_url": null,
+    "agoda_url": "https://www.agoda.com/tenryuso/hotel/hita-jp.html",
+    "trip_url": null,
+    "hotels_url": null
+  },
+  "anime_ids": [
+    "attack-on-titan"
+  ],
+  "listed_on_stay": false,
+  "pet_friendly": false,
+  "allows_children": true,
+  "is_capsule": false,
+  "children_note": "Agoda lists children of any age as welcome. Property site provides a baby bed in the women's changing room.",
+  "gender_policy": "mixed",
+  "cluster_scores": [
+    {
+      "cluster_id": "c020",
+      "extra_direct": false,
+      "extra_points": 2
+    }
+  ],
+  "base_score": {
+    "D": 31.1,
+    "C": 1.8,
+    "A": 8,
+    "F": 0,
+    "R": 0,
+    "total": 40.9,
+    "computed_on": "2026-12-17"
+  }
+}
