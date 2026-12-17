@@ -136,7 +136,7 @@ export function lintPlan(plan) {
 // ---- the two calls
 /** One forced tool call writes the whole plan. `call` can be replaced in tests. */
 export async function writePlan(env, pack, { call = callTool, locale = 'en' } = {}) {
-  const r = await call(env, { role: 'write', system: SYSTEM_PROMPT, tool: PLAN_TOOL, user: planUserMessage(pack, { locale }), maxTokens: 8000, timeoutMs: 90000 });
+  const r = await call(env, { role: 'write', system: SYSTEM_PROMPT, tool: PLAN_TOOL, user: planUserMessage(pack, { locale }), maxTokens: Number(env.WRITER_MAX_TOKENS) || 8000, timeoutMs: 150000 });
   const plan = normalizePlan(r?.input);
   return { plan, usage: r?.usage ?? null, model: r?.model ?? null, stop: r?.stop ?? null };
 }

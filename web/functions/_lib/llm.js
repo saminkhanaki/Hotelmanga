@@ -34,12 +34,14 @@ export async function callTool(env, { role = 'read', system, tool, user, maxToke
     let input = null; try { input = JSON.parse(msg.tool_calls?.[0]?.function?.arguments ?? 'null'); } catch {}
     return { input, text: String(msg.content ?? '').trim(), usage: j?.usage ? { in: j.usage.prompt_tokens, out: j.usage.completion_tokens } : null, stop: j?.choices?.[0]?.finish_reason ?? null, model };
   }
-  const j = await fetchJson('anthropic', 'https://api.anthropic.com/v1/messages', {
+  const send = (forced) => fetchJson('anthropic', 'https://api.anthropic.com/v1/messages', {
     method: 'POST', headers: { 'x-api-key': env.ANTHROPIC_API_KEY, 'anthropic-version': '2023-06-01', 'content-type': 'application/json' },
-    body: JSON.stringify({ model, max_tokens: maxTokens, system: [{ type: 'text', text: system, cache_control: { type: 'ephemeral' } }],
+    body: JSON.stringify({ model, max_tokens: maxTokens, system: [{ type: 'text', text: forced ? system : `${system}\n\nAnswer ONLY by calling the tool ${tool.name}.`, cache_control: { type: 'ephemeral' } }],
       tools: [{ name: tool.name, description: tool.description, input_schema: tool.schema }, ...(webSearch ? [{ type: 'web_search_20250305', name: 'web_search', max_uses: Math.max(1, Math.min(5, webSearch.maxUses ?? 3)) }] : [])],
-      ...(optionalText || webSearch ? {} : { tool_choice: { type: 'tool', name: tool.name } }), messages: [{ role: 'user', content: user }] }),
+      ...(optionalText || webSearch || !forced ? {} : { tool_choice: { type: 'tool', name: tool.name } }), messages: [{ role: 'user', content: user }] }),
   }, timeoutMs);
+  // Some newer models refuse a forced tool_choice (400). Then ask in the prompt instead; the answer is still only the tool's JSON.
+  let j; try { j = await send(true); } catch (e) { if (/tool_choice/.test(String(e.message))) j = await send(false); else throw e; }
   const blocks = j?.content ?? [];
   return { input: blocks.find((b) => b.type === 'tool_use')?.input ?? null, text: blocks.filter((b) => b.type === 'text').map((b) => b.text).join(' ').trim(), usage: j?.usage ? { in: j.usage.input_tokens, out: j.usage.output_tokens } : null, searches: j?.usage?.server_tool_use?.web_search_requests ?? 0, stop: j?.stop_reason ?? null, blocks: blocks.map((b) => b.type), model: j?.model ?? model };
 }
