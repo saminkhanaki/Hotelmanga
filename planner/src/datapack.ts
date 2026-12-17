@@ -78,13 +78,16 @@ export function buildDataPack(inp: PackInput): DataPack {
     for (const style of styles) {
       hotels[style] = [];
       if (!live) continue;
-      const stay = { stay_id: `pack-${r.key}-${style}`, base_id: r.key, category: style, nights: 3, check_in: dateOf(w.arrive_at), check_out: addDays(dateOf(w.arrive_at), 3), status: 'planned' as const, hotel_id: null };
-      const rk = rankStay(idx.hotels, { brief, stay, clusterIds: r.clusterIds, live, animeDays, clusterAnime }, []);
+      const rankFor = (category: string) => rankStay(idx.hotels, { brief, stay: { stay_id: `pack-${r.key}-${category}`, base_id: r.key, category, nights: 3, check_in: dateOf(w.arrive_at), check_out: addDays(dateOf(w.arrive_at), 3), status: 'planned' as const, hotel_id: null }, clusterIds: r.clusterIds, live, animeDays, clusterAnime }, []);
+      let rk = rankFor(style);
+      let fellBack = false;
+      // No hotel of the asked style in this region (e.g. Numazu has ordinary hotels but no capsule): offer the ordinary ones instead, marked with style 'general'.
+      if (!rk.ranked.length && style !== 'general') { rk = rankFor('general'); fellBack = rk.ranked.length > 0; }
       for (const s of rk.ranked.slice(0, L.hotels_per_style)) {
         const h = s.hotel;
         const home = h.clusters.find((c) => cset.has(c.cluster_id));
         hotels[style].push({
-          id: h.id, name: (h as any).name_en ?? h.id, style, cluster_id: home?.cluster_id ?? null, nightly_jpy: s.price_jpy!, over_cap_pct: Math.round(s.over_cap * 1000) / 10,
+          id: h.id, name: (h as any).name_en ?? h.id, style: fellBack ? 'general' : style, cluster_id: home?.cluster_id ?? null, nightly_jpy: s.price_jpy!, over_cap_pct: Math.round(s.over_cap * 1000) / 10,
           score: Math.round(s.total * 10) / 10, guest_score: h.guest_rating?.score ?? null, quality_class: (h.quality_class as string) || null, slot: `hotel:${h.id}`,
         });
         slots.push({ slot: `hotel:${h.id}`, for_id: h.id, kind: 'hotel', label: (h as any).name_en ?? h.id });
