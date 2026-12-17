@@ -10,7 +10,7 @@ export function buildDB(index) {
   const hid = new Map(index.hotels.map((h) => [h.id, h]));
   const C = {};
   for (const c of index.clusters) {
-    const hs = (c.home_hotels || []).map((x) => { const h = hid.get(x.hotel_id ?? x); return h && !h.closed ? [h.name_en, h.categories || [], h.price_band, h.guest_rating ? h.guest_rating.score : null, Math.round((x.distance_km ?? 1) * 10) / 10, h.id] : null; }).filter(Boolean);
+    const hs = (c.home_hotels || []).map((x) => { const h = hid.get(x.hotel_id ?? x); return h && !h.closed ? [h.name_en, h.categories || [], h.quality_class || null, h.guest_rating ? h.guest_rating.score : null, Math.round((x.distance_km ?? 1) * 10) / 10, h.id] : null; }).filter(Boolean);
     const r = (c.reachable_hotels || [])[0]; const rh = r && hid.get(r.hotel_id ?? r);
     C[c.id] = { n: c.name.split(' - ')[0], u: c.area === 'urban' ? 1 : 0, la: c.centre.lat, lo: c.centre.lng, h: hs, nr: rh ? [rh.name_en, r.distance_km] : null };
   }

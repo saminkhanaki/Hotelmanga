@@ -147,14 +147,6 @@
     "address": {
       "type": "string"
     },
-    "price_band": {
-      "enum": [
-        "budget",
-        "mid",
-        "premium",
-        "luxury"
-      ]
-    },
     "price_note": {
       "type": "string"
     },
@@ -396,6 +388,25 @@
     },
     "planner_hidden_reason": {
       "type": "string"
+    },
+    "quality_class": {
+      "enum": [
+        "budget",
+        "mid",
+        "prime",
+        "luxury"
+      ],
+      "description": "Quality and facilities of the property, NOT its price or star rating. Optional: a missing value means not audited yet (set only from the photo audit or a human review, never guessed)."
+    },
+    "quality_class_note": {
+      "type": "string",
+      "description": "One line saying why the class was chosen (what the photos show)."
+    },
+    "quality_class_source": {
+      "enum": [
+        "photo-audit",
+        "human"
+      ]
     },
     "is_capsule": {
       "type": [

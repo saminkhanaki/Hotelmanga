@@ -26,7 +26,7 @@ Checks: required columns, lists and yes/no cells, a source for every row ("no so
 Yes/no cells (pet_friendly, allows_children, is_capsule...) may also say `unknown` (or stay empty). Unknown is stored as null and is never changed to `no`, so a real no and a not-yet-known stay different.
 
 ## 3. Review and verify
-1. Claude reads the drafts and the report, fixes the sheet (sets `status` to `checked`; may add `price_band`, `mood_claude` or `prefecture`/`city` columns to the hotels table).
+1. Claude reads the drafts and the report, fixes the sheet (sets `status` to `checked`; may add `mood_claude` or `prefecture`/`city` columns to the hotels table).
 2. Samin opens a few Maps links per batch and sets `status` to `verified` for the approved rows.
 3. Put the verified rows into the repo:
 ```
@@ -34,10 +34,10 @@ node scripts/import-bank.mjs venue venue.csv --into-repo --verified-by Samin --v
 node scripts/build-index.mjs --write
 node scripts/validate-data.mjs
 ```
-A new hotel that still lacks `price_band` (or prefecture/city) is never written into the repo; the importer says so.
+A new hotel that still lacks prefecture/city is never written into the repo; the importer says so.
 
 ## 4. New hotels need one more step
-A new hotel from job 1 is a draft with what the table knows (name, Maps coordinates, flags, sources, anime from the cluster's places, `cluster_scores`). Still needed before `verified`: `price_band`, a check of `prefecture`/`city` (taken from the cluster name), the Agoda/Booking page for sources and a price range, and the cluster links (`m6-cluster-links.mjs`, in the project folder) so the hotel appears in `cluster-links.json`.
+A new hotel from job 1 is a draft with what the table knows (name, Maps coordinates, flags, sources, anime from the cluster's places, `cluster_scores`). Still needed before `verified`: a check of `prefecture`/`city` (taken from the cluster name), the Agoda/Booking page for sources and a price range, and the cluster links (`m6-cluster-links.mjs`, in the project folder) so the hotel appears in `cluster-links.json`.
 
 ## Samples
 `docs/bank-samples/*.sample.csv` show the exact columns; `node scripts/test-import-bank.mjs` runs the importer on them (CI runs it).

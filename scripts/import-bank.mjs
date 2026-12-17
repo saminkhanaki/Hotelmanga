@@ -158,6 +158,7 @@ function toTransport(r) {
 
 // hotel-fields: a PATCH for an existing hotel (never a whole new record)
 const STYLES = schemaOf('hotel').properties.styles_confirmed.items.enum;
+const QUALITY_CLASSES = schemaOf('hotel').properties.quality_class.enum;
 function toHotelPatch(r) {
   const status = statusOf(r);
   const id = r.hotel_id;
@@ -167,6 +168,7 @@ function toHotelPatch(r) {
   const pid = r.google_place_id; if (pid && !/^ChIJ[A-Za-z0-9_-]+$/.test(pid)) add('ERROR', r._row, 'google_place_id', 'must look like ChIJ... (copy it, never invent it)');
   const aid = r.agoda_hotel_id ? int(r, 'agoda_hotel_id') : null;
   const mn = num(r, 'nightly_usd_min'), mx = num(r, 'nightly_usd_max'); if (mn !== null && mx !== null && mx < mn) add('ERROR', r._row, 'nightly_usd_max', 'below nightly_usd_min');
+  const qc = (r.quality_class || '').toLowerCase(); if (qc && !QUALITY_CLASSES.includes(qc)) add('ERROR', r._row, 'quality_class', `"${r.quality_class}" is not one of ${QUALITY_CLASSES.join(', ')} (leave it empty when unknown)`);
   const cap = yn(r, 'is_capsule'), kids = yn(r, 'allows_children');
   if (cap === true && kids === true) add('WARN', r._row, 'allows_children', 'capsule hotel with children allowed: check the source');
   if (cap === true && !styles.includes('capsule-cyberpunk') && styles.length) add('WARN', r._row, 'styles_confirmed', 'is_capsule yes but no capsule-cyberpunk style');
@@ -177,6 +179,7 @@ function toHotelPatch(r) {
     ...(r.children_note ? { children_note: r.children_note } : {}), ...(cap !== null ? { is_capsule: cap } : {}), ...(gp ? { gender_policy: gp } : {}),
     ...(r.nearest_station ? { nearest_station: r.nearest_station } : {}), ...(r.station_walk_min !== '' && r.station_walk_min != null ? { station_walk_min: int(r, 'station_walk_min') } : {}),
     ...(r.checkin_note ? { checkin_note: r.checkin_note } : {}), ...(r.luggage_note ? { luggage_note: r.luggage_note } : {}),
+    ...(qc && QUALITY_CLASSES.includes(qc) ? { quality_class: qc, ...(r.quality_class_note ? { quality_class_note: r.quality_class_note } : {}), quality_class_source: 'human' } : {}),
   };
   if (!Object.keys(patch).length) add('WARN', r._row, '-', 'no new field filled for this hotel');
   return { id, status, patch, newSources: sources(r, TODAY), kindOf: 'hotel-patch' };
@@ -224,7 +227,7 @@ function hotelCandidates(rows) {
     for (const col of ['pet_friendly', 'allows_children', 'is_capsule']) { const v = yn(r, col); if (v !== null) g.flags[col] = v; }
     if (r.children_note) g.flags.children_note = r.children_note;
     const gp = (r.gender_policy || '').toLowerCase(); if (gp) { if (!['mixed', 'women-only', 'men-only'].includes(gp)) add('ERROR', r._row, 'gender_policy', 'mixed, women-only or men-only'); else g.flags.gender_policy = gp; }
-    for (const col of ['price_band', 'prefecture', 'city', 'name_en', 'name_jp', 'categories', 'styles_confirmed', 'agoda_link']) if (r[col]) g.overrides[col] = r[col];
+    for (const col of ['prefecture', 'city', 'name_en', 'name_jp', 'categories', 'styles_confirmed', 'agoda_link']) if (r[col]) g.overrides[col] = r[col];
     if (r.agoda_rating) { const sc = +r.agoda_rating, rv = +r.agoda_reviews; if (!(sc >= 0 && sc <= 10) || !Number.isInteger(rv) || rv < 0) add('ERROR', r._row, 'agoda_rating', 'score 0-10 and a whole number of reviews'); else g.overrides.guest_rating = { platform: 'Agoda', score: sc, reviews: rv, ...(r.agoda_link ? { source_url: r.agoda_link } : {}) }; }
     if (g.overrides.guest_rating) { const gr = g.overrides.guest_rating, min = minReviewsFor('Agoda'); if (gr.score < RULES.gate.min_guest_score || gr.reviews < min) add('ERROR', r._row, 'agoda_rating', `below the hotel gate: Agoda needs score >= ${RULES.gate.min_guest_score} and >= ${min} reviews (hotel-rules.json)`); }
     if (r.agoda_id) { const a = +r.agoda_id; if (!Number.isInteger(a) || a < 1) add('ERROR', r._row, 'agoda_id', 'must be a whole number'); else g.overrides.agoda_id = a; }
@@ -247,8 +250,6 @@ function toNewHotel(g) {
   if (cats.size === 1) cats.add('general');
   const anime = new Set(); for (const cid2 of g.scores.keys()) clusterAnime(cid2).forEach((a) => anime.add(a));
   const missing = [], review = [];
-  const priceBand = g.overrides.price_band;
-  // price_band is optional and rough: hotel prices move a lot, so the planner uses live prices. Never a blocker.
   if (!g.overrides.prefecture) review.push(`prefecture/city taken from the name of cluster ${cid}: check them`);
   const rec = {
     id: g.id, type: 'hotel', country: 'JP', status: g.status === 'verified' ? 'draft' : g.status, // a new hotel is verified only after the enrichment is reviewed
@@ -258,7 +259,6 @@ function toNewHotel(g) {
     categories: g.overrides.categories ? list(g.overrides.categories) : [...cats], ...(g.overrides.styles_confirmed ? { styles_confirmed: list(g.overrides.styles_confirmed) } : {}),
     prefecture: g.overrides.prefecture || place.prefecture, city: g.overrides.city || place.city,
     lat: g.maps ? g.maps.lat : null, lng: g.maps ? g.maps.lng : null, coord_source: g.maps ? 'maps-link' : 'none',
-    ...(priceBand ? { price_band: priceBand } : {}),
     ...(g.overrides.agoda_id ? { agoda_hotel_id: g.overrides.agoda_id } : {}), ...(g.overrides.guest_rating ? { guest_rating: g.overrides.guest_rating } : {}), ...(g.overrides.agoda_link ? { booking: { booking_url: null, agoda_url: g.overrides.agoda_link, trip_url: null, hotels_url: null } } : {}),
     anime_ids: [...anime].sort(), listed_on_stay: false,
     ...g.flags, cluster_scores: [...g.scores.values()],
@@ -327,8 +327,8 @@ for (const res of results) {
     }
   } else check(schemaOf(res.schema), res.rec, '$', out);
   const missing = res.missing || [];
-  // a new hotel with missing price_band is expected to fail the schema: it is listed under "needs", not as an error
-  const real = out.filter((m) => !(missing.includes('price_band') && /price_band/.test(m)) && !(missing.includes('prefecture') && /\.prefecture/.test(m)) && !(missing.includes('city') && /\.city/.test(m)));
+  // a new hotel with a missing prefecture or city is expected to fail the schema: it is listed under "needs", not as an error
+  const real = out.filter((m) => !(missing.includes('prefecture') && /\.prefecture/.test(m)) && !(missing.includes('city') && /\.city/.test(m)));
   if (real.length) { real.forEach((m) => add('ERROR', '-', res.id, m)); res.bad = true; } else finalRecords.push(res);
 }
 

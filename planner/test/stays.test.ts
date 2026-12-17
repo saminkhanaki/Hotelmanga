@@ -1,12 +1,12 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import { idx, matrix, brief, windowOf } from './helpers.ts';
-import { allocateStays, passesTravellerRules, filterByBudget, candidatesFor, proposeHotel, alternatives, nextAlternative, confirmStay, allConfirmed, buildSketches, buildSkeleton } from '../src/index.ts';
+import { allocateStays, passesTravellerRules, filterByBudget, nightlyJpy, qualityClassOf, candidatesFor, proposeHotel, alternatives, nextAlternative, confirmStay, allConfirmed, buildSketches, buildSkeleton } from '../src/index.ts';
 import type { StayHotel } from '../src/index.ts';
 
 const hotels = idx.hotels as unknown as StayHotel[];
 const mkBase = (id: string, nights: number, ci: string) => ({ base_id: id, city_key: 'X', nights, check_in: ci, check_out: '', cluster_ids: ['c005'] });
-const H = (id: string, extra: Partial<StayHotel> = {}): StayHotel => ({ id, categories: ['general'], price_band: 'mid', base_score: { total: 50 }, clusters: [{ cluster_id: 'c005', role: 'home', distance_km: 1 }], ...extra });
+const H = (id: string, extra: Partial<StayHotel> = {}): StayHotel => ({ id, categories: ['general'], nightly_usd_min: 16000 / 150, base_score: { total: 50 }, clusters: [{ cluster_id: 'c005', role: 'home', distance_km: 1 }], ...extra });
 const adults = { ...brief('01-two-adults-tokyo') };
 
 test('allocateStays: one style over two bases gives two stays and one change', () => {
@@ -58,13 +58,26 @@ test('gender policy: women-only only for all-women groups, mixed groups see mixe
   assert.equal(passesTravellerRules(H('c', { closed: true }), mixed).ok, false);
 });
 
-test('budget filter: hidden dropped, slightly_over kept with flag', () => {
-  const hs = [H('cheap', { price_band: 'budget' }), H('mid', { price_band: 'mid' }), H('lux', { price_band: 'luxury' })];
+test('budget filter: hidden dropped, slightly_over kept with flag, no price kept as unknown', () => {
+  const hs = [H('cheap', { nightly_usd_min: 50 }), H('mid', { nightly_usd_min: 100 }), H('lux', { nightly_usd_min: 400 }), H('noprice', { nightly_usd_min: undefined })];
   const r = filterByBudget(hs, 16000);
-  assert.deepEqual(r.map((x) => [x.hotel.id, x.fit]), [['cheap', 'ok'], ['mid', 'ok']]);
+  assert.deepEqual(r.map((x) => [x.hotel.id, x.fit]), [['cheap', 'ok'], ['mid', 'ok'], ['noprice', 'ok']]);
   const r2 = filterByBudget([H('x', { nightly_usd_min: 120, nightly_usd_max: 120 })], 16000);
   assert.equal(r2[0].fit, 'slightly_over'); // 18000 yen is within +20%
-  assert.equal(filterByBudget(hs, null).length, 3);
+  assert.equal(filterByBudget(hs, null).length, 4);
+});
+
+test('nightlyJpy: only the stored USD range prices a hotel; there is no price band any more', () => {
+  assert.deepEqual(nightlyJpy(H('a', { nightly_usd_min: 100, nightly_usd_max: 120 })), { jpy: 16500, kind: 'estimate' });
+  assert.deepEqual(nightlyJpy(H('b', { nightly_usd_min: undefined })), { jpy: null, kind: 'unknown' });
+  assert.deepEqual(nightlyJpy({ ...H('c', { nightly_usd_min: undefined }), price_band: 'luxury' } as any), { jpy: null, kind: 'unknown' });
+});
+
+test('quality_class: empty, null, missing or unknown text all read as null; valid values pass', () => {
+  for (const q of [undefined, null, '', '  ', 'premium', 'unknown']) assert.equal(qualityClassOf(H('q', { quality_class: q as any })), null);
+  for (const q of ['budget', 'mid', 'prime', 'luxury'] as const) assert.equal(qualityClassOf(H('q', { quality_class: q })), q);
+  // a hotel with no quality_class is still offered and ranked
+  assert.deepEqual(candidatesFor(stay, ['c005'], [H('plain'), H('rated', { quality_class: 'prime' })], adults).map((x) => x.hotel.id).sort(), ['plain', 'rated']);
 });
 
 const stay = { stay_id: 's1', base_id: 'b1', category: 'general' as const, nights: 3, check_in: '2027-04-02', check_out: '2027-04-05', status: 'planned' as const, hotel_id: null };

@@ -254,53 +254,6 @@ const CITY_OVERRIDES = {
   'highland-resort-hotel': { city: 'Fujiyoshida', neighbourhood: '' },
   'anshin-oyado-nagoya': { city: 'Nagoya', neighbourhood: 'Sakae' },
 };
-// Price band for pages without a price line (estimated from the hotel type on the page).
-const PRICE_BAND_OVERRIDES = {
-  'anshin-oyado-nagoya': 'budget',
-  'chaharu-dogo-onsen': 'budget',
-  'grand-chariot-135': 'premium',
-  'hotel-amanogawa-shirabiso': 'premium',
-  'hotel-cultia-dazaifu': 'mid',
-  'hotel-fusui-shikaribetsu': 'mid',
-  'hotel-tavinos-kyoto': 'mid',
-  'kosekiya-annex-ginzan': 'mid',
-  'nara-hotel': 'premium',
-  'niigata-daiichi-hotel': 'mid',
-  'nohga-hotel-akihabara': 'premium',
-  'notoya-ryokan-ginzan': 'premium',
-  'quintessa-osaka-shinsaibashi': 'mid',
-  'shiroyamakan-shirakawa-go': 'premium',
-  'teriha-spa-resort': 'mid',
-  'webase-takamatsu': 'mid',
-  'yado-popeye-futami': 'budget',
-  'magokoro-guesthouse-iida': 'premium',
-  'oshioso-ryokan': 'premium',
-  'book-and-bed-tokyo': 'mid',
-  'tavinos-hamamatsucho': 'mid',
-};
-
-const USD_TO_JPY = 150;
-
-// Entry price rule: the first price the page quotes decides the band,
-// because that is what a traveller actually pays to stay there.
-function priceBand(text) {
-  const jpy = String(text).match(/[¥￥]\s*([\d,]{3,9})\s*(?:[–—\-~〜]\s*[¥￥]?\s*([\d,]{3,9}))?/);
-  if (jpy) {
-    const nums = [jpy[1], jpy[2]].filter(Boolean).map((v) => Number(v.replace(/,/g, '')));
-    return bandFromLow(Math.min(...nums));
-  }
-  const usd = String(text).match(/\$\s*([\d,]{2,9})/);
-  if (usd) return bandFromLow(Number(usd[1].replace(/,/g, '')) * USD_TO_JPY);
-  return null;
-}
-
-function bandFromLow(low) {
-  if (low < 8000) return 'budget';
-  if (low <= 15000) return 'mid';
-  if (low <= 30000) return 'premium';
-  return 'luxury';
-}
-
 function cleanListedName(name) {
   let en = name.split(' · ')[0].trim();
   let jp = '';
@@ -383,18 +336,8 @@ function main() {
     if (!prefecture) warnings.push(`${p.slug}: prefecture not found`);
     if (!city) warnings.push(`${p.slug}: city not found`);
 
-    // ---- price ----
-    const computed = priceBand(p.priceText);
-    let band = computed;
-    let priceNote = p.priceText.slice(0, 240);
-    if (!band) {
-      band = PRICE_BAND_OVERRIDES[p.slug] || 'mid';
-      priceNote = 'Price not stated on the page; band estimated from the hotel type.';
-      notes.push('No price line on the page: price band estimated from the hotel type on the page - check in 2-m4.');
-    } else if (PRICE_BAND_OVERRIDES[p.slug] && PRICE_BAND_OVERRIDES[p.slug] !== band) {
-      notes.push(`Price band set to ${PRICE_BAND_OVERRIDES[p.slug]} by hand (page price would give ${band}) - check in 2-m4.`);
-      band = PRICE_BAND_OVERRIDES[p.slug];
-    }
+    // ---- price ---- (price_band was retired: the planner uses live prices; only the page's own price line is kept as a note)
+    const priceNote = p.priceText ? p.priceText.slice(0, 240) : 'Price not stated on the page.';
 
     // ---- links ----
     const booking = {
@@ -455,7 +398,6 @@ function main() {
       lat: null,
       lng: null,
       address: p.address || '',
-      price_band: band,
       price_note: priceNote,
       amenities: p.amenities,
       anime_ids: [],
@@ -476,7 +418,7 @@ function main() {
     }
     const summary = records.map((r) => ({
       id: r.id, name_en: r.name_en, name_jp: r.name_jp, prefecture: r.prefecture, city: r.city,
-      neighbourhood: r.neighbourhood, categories: r.categories, price_band: r.price_band,
+      neighbourhood: r.neighbourhood, categories: r.categories,
       price_note: r.price_note.slice(0, 80), listed: r.listed_on_stay, address: r.address.slice(0, 70),
       amenities: r.amenities, anime_ids: r.anime_ids,
     }));
