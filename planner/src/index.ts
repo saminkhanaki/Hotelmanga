@@ -16,4 +16,5 @@ export * from './stays.ts';
 export * from './calendar.ts';
 export * from './datapack.ts';
 export * from './inspector.ts';
+export * from './links.ts';
 export { CONSTANTS, CREDIT_COSTS } from './constants.ts';

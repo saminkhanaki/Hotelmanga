@@ -208,9 +208,11 @@ test('notes before you go: ordered by importance, capped, with the rest counted'
 
 test('every code the inspector can emit is listed in inspection-codes.json, and every listed code is exercised in these tests', () => {
   const src = readFileSync(new URL('../src/inspector.ts', import.meta.url), 'utf8');
-  const emitted = new Set([...src.matchAll(/(?:err|warn)\('([A-Z_]+)'/g)].map((m) => m[1]).concat(['ROUNDS_EXHAUSTED']));
+  const links = readFileSync(new URL('../src/links.ts', import.meta.url), 'utf8');
+  const emitted = new Set([...(src + links).matchAll(/(?:err|warn|warning)\('([A-Z_]+)'/g)].map((m) => m[1]).concat(['ROUNDS_EXHAUSTED']));
   const listed = new Set([...Object.keys(codes.errors), ...Object.keys(codes.warnings)]);
   for (const c of emitted) assert.ok(listed.has(c), `${c} is emitted but not listed`);
-  const here = readFileSync(new URL(import.meta.url), 'utf8');
+  const dir = new URL('./', import.meta.url);
+  const here = ['inspector.test.ts', 'links.test.ts'].map((f) => readFileSync(new URL(f, dir), 'utf8')).join('\n');
   for (const c of [...listed].filter((x) => x !== 'TEXT_RULE')) assert.ok(here.includes(c), `${c} has no test`);
 });

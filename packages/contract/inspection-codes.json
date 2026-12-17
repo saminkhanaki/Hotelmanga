@@ -29,6 +29,8 @@
     "NOT_PEER_REVIEWED": "items from unverified bank rows",
     "HOLIDAY_IN_TRIP": "a public holiday or busy period inside the trip",
     "EVENT_IN_TRIP": "an event inside the trip",
-    "ROUNDS_EXHAUSTED": "errors the writer could not fix in three rounds"
+    "ROUNDS_EXHAUSTED": "errors the writer could not fix in three rounds",
+    "CAR_RENTAL_OPTION": "days outside the city where a rental car could help (an optional suggestion with an affiliate link)",
+    "LINK_SLOT_UNKNOWN": "a link slot has no link in the data bank: shown as plain text"
   }
 }
