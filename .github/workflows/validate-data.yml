@@ -15,3 +15,4 @@ jobs:
       - run: node scripts/build-contract-schemas.mjs --check
       - run: node scripts/validate-contract.mjs
       - run: node scripts/test-import-bank.mjs
+      - run: node scripts/check-hotel-gate.mjs

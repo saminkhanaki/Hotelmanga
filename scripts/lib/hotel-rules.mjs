@@ -28,7 +28,9 @@ export const rawRating = (score) => Math.max(0, Math.min(1, (score - R.R.zero_sc
 export const rScore = (gr, w) => (gr ? w.R * confFactor(gr.reviews) * rawRating(gr.score) : R.R.unrated);
 /** gate exceptions waived by Samin (hotel-rules.json) */
 export const gateExceptions = (id) => (R.gate.exceptions || []).filter((e) => e.id === id).map((e) => e.waived);
-export const passesGate = (h) => { const g = h.guest_rating; if (!g) return false; const w = gateExceptions(h.id); return g.score >= R.gate.min_guest_score && (g.reviews >= R.gate.min_reviews || w.includes('min_reviews')); };
+/** minimum number of reviews for the platform the rating comes from (Google 30, Agoda 15, other platforms: _default) */
+export const minReviewsFor = (platform) => { const m = R.gate.min_reviews_by_source; return Object.prototype.hasOwnProperty.call(m, platform) && platform !== '_note' ? m[platform] : m._default; };
+export const passesGate = (h) => { const g = h.guest_rating; if (!g) return false; const w = gateExceptions(h.id); return g.score >= R.gate.min_guest_score && (g.reviews >= minReviewsFor(g.platform) || w.includes('min_reviews')); };
 /** 'urban' or 'non-urban' from the explicit city list in hotel-rules.json; key = 'Prefecture / City' */
 export const areaOfCity = (pref, city) => (R.area.urban_cities.includes(`${pref} / ${city}`) ? 'urban' : 'non-urban');
 export const limitOfArea = (area) => (area === 'urban' ? LIM.urban : LIM.rural);

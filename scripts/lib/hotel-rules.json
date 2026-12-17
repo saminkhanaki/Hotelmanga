@@ -75,14 +75,19 @@
   },
   "gate": {
     "min_guest_score": 7,
-    "min_reviews": 30,
+    "min_reviews_by_source": {
+      "Google": 30,
+      "Agoda": 15,
+      "_default": 30,
+      "_note": "Samin 2026-12-17: the minimum number of reviews depends on the platform the rating comes from: Google 30, Agoda 15. Any other platform (Booking.com, Rakuten...) uses _default (30) until Samin decides otherwise. The minimum score 7 is the same for every source."
+    },
     "exceptions": [
       {
         "id": "rikka-baba",
         "waived": "min_reviews",
         "by": "Samin",
         "on": "2026-12-05",
-        "note": "score 10 from 11 Google reviews; the 30-review admission floor was waived by Samin and the hotel stays and is verified"
+        "note": "score 10 from 11 Google reviews; the 30-review Google floor was waived by Samin and the hotel stays and is verified"
       }
     ]
   },
