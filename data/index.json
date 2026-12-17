@@ -298,28 +298,6 @@
     "count": 1
    }
   ],
-  "price_bands": [
-   {
-    "id": "budget",
-    "count": 27
-   },
-   {
-    "id": "luxury",
-    "count": 10
-   },
-   {
-    "id": "mid",
-    "count": 42
-   },
-   {
-    "id": "premium",
-    "count": 39
-   },
-   {
-    "id": "unspecified",
-    "count": 980
-   }
-  ],
   "prefectures": [
    {
     "id": "Tokyo",
@@ -50498,7 +50476,6 @@
      "categories": [
       "otaku-districts"
      ],
-     "price_band": "premium",
      "guest_rating": null,
      "minutes_walk": 3,
      "distance_km": 0.09,
@@ -50511,7 +50488,6 @@
      "categories": [
       "general"
      ],
-     "price_band": "budget",
      "guest_rating": {
       "score": 8.4,
       "reviews": 3461,
@@ -50531,7 +50507,6 @@
       "manga-sleepover",
       "manga-kissa"
      ],
-     "price_band": "budget",
      "guest_rating": null,
      "minutes_walk": 7,
      "distance_km": 0.33,
@@ -50544,7 +50519,6 @@
      "categories": [
       "general"
      ],
-     "price_band": "premium",
      "guest_rating": {
       "score": 8.8,
       "reviews": 13488,
@@ -50561,7 +50535,6 @@
      "categories": [
       "general"
      ],
-     "price_band": "premium",
      "guest_rating": {
       "score": 8.5,
       "reviews": 6948,
@@ -50667,7 +50640,6 @@
      "categories": [
       "anime-pilgrimage"
      ],
-     "price_band": "luxury",
      "guest_rating": null,
      "minutes_walk": 11,
      "distance_km": 0.74,
@@ -50680,7 +50652,6 @@
      "categories": [
       "anime-pilgrimage"
      ],
-     "price_band": "luxury",
      "guest_rating": null,
      "minutes_walk": 18,
      "distance_km": 1.11,
@@ -50724,7 +50695,6 @@
       "ryokan",
       "general"
      ],
-     "price_band": "premium",
      "guest_rating": {
       "score": 9.4,
       "reviews": 3395,
@@ -50742,7 +50712,6 @@
       "anime-pilgrimage",
       "general"
      ],
-     "price_band": "premium",
      "guest_rating": {
       "score": 8.9,
       "reviews": 8338,
@@ -50761,7 +50730,6 @@
       "ryokan",
       "general"
      ],
-     "price_band": "luxury",
      "guest_rating": {
       "score": 9.3,
       "reviews": 4781,
@@ -50779,7 +50747,6 @@
       "anime-pilgrimage",
       "general"
      ],
-     "price_band": "mid",
      "guest_rating": {
       "score": 8.3,
       "reviews": 3835,
@@ -50797,7 +50764,6 @@
       "anime-pilgrimage",
       "general"
      ],
-     "price_band": "mid",
      "guest_rating": {
       "score": 8.7,
       "reviews": 1784,
@@ -50872,7 +50838,6 @@
       "ryokan",
       "anime-pilgrimage"
      ],
-     "price_band": "budget",
      "guest_rating": {
       "score": 8.6,
       "reviews": 273,
@@ -50890,7 +50855,6 @@
       "anime-pilgrimage",
       "ryokan"
      ],
-     "price_band": "mid",
      "guest_rating": null,
      "minutes_walk": 26,
      "distance_km": 1.62,
@@ -50940,7 +50904,6 @@
       "anime-pilgrimage",
       "general"
      ],
-     "price_band": "premium",
      "guest_rating": {
       "score": 8.7,
       "reviews": 23441,
@@ -50957,7 +50920,6 @@
      "categories": [
       "capsule-cyberpunk"
      ],
-     "price_band": "mid",
      "guest_rating": null,
      "minutes_walk": 29,
      "distance_km": 1.82,
@@ -51085,7 +51047,6 @@
       "anime-pilgrimage",
       "general"
      ],
-     "price_band": "premium",
      "guest_rating": {
       "score": 8.7,
       "reviews": 23441,
@@ -51103,7 +51064,6 @@
       "capsule-cyberpunk",
       "otaku-districts"
      ],
-     "price_band": "budget",
      "guest_rating": null,
      "minutes_walk": 24,
      "distance_km": 1.49,
@@ -51261,7 +51221,6 @@
       "anime-pilgrimage",
       "general"
      ],
-     "price_band": "premium",
      "guest_rating": {
       "score": 8.2,
       "reviews": 1810,
@@ -51279,7 +51238,6 @@
       "anime-pilgrimage",
       "general"
      ],
-     "price_band": "budget",
      "guest_rating": {
       "score": 8.2,
       "reviews": 2599,
@@ -51297,7 +51255,6 @@
       "manga-sleepover",
       "otaku-districts"
      ],
-     "price_band": "mid",
      "guest_rating": null,
      "minutes_walk": 24,
      "distance_km": 1.54,
@@ -51310,7 +51267,6 @@
      "categories": [
       "capsule-cyberpunk"
      ],
-     "price_band": "mid",
      "guest_rating": null,
      "minutes_walk": 29,
      "distance_km": 1.55,
@@ -51323,7 +51279,6 @@
      "categories": [
       "general"
      ],
-     "price_band": "premium",
      "guest_rating": {
       "score": 8.5,
       "reviews": 5712,
@@ -51757,7 +51712,6 @@
       "anime-pilgrimage",
       "ryokan"
      ],
-     "price_band": "budget",
      "guest_rating": null,
      "minutes_walk": 2,
      "distance_km": 0.08,
@@ -51771,7 +51725,6 @@
       "anime-pilgrimage",
       "ryokan"
      ],
-     "price_band": "premium",
      "guest_rating": null,
      "minutes_walk": 4,
      "distance_km": 0.17,
@@ -51812,7 +51765,6 @@
       "anime-pilgrimage",
       "ryokan"
      ],
-     "price_band": "premium",
      "guest_rating": null,
      "minutes_walk": 3,
      "distance_km": 0.19,
@@ -51826,7 +51778,6 @@
       "anime-pilgrimage",
       "ryokan"
      ],
-     "price_band": "budget",
      "guest_rating": null,
      "minutes_walk": 4,
      "distance_km": 0.25,
@@ -51868,7 +51819,6 @@
       "anime-pilgrimage",
       "general"
      ],
-     "price_band": "premium",
      "guest_rating": {
       "score": 8.7,
       "reviews": 4607,
@@ -51886,7 +51836,6 @@
       "anime-pilgrimage",
       "general"
      ],
-     "price_band": "mid",
      "guest_rating": {
       "score": 7.6,
       "reviews": 45,
@@ -51904,7 +51853,6 @@
       "anime-pilgrimage",
       "general"
      ],
-     "price_band": "luxury",
      "guest_rating": {
       "score": 8.6,
       "reviews": 954,
@@ -51921,7 +51869,6 @@
      "categories": [
       "general"
      ],
-     "price_band": "budget",
      "guest_rating": {
       "score": 8,
       "reviews": 4924,
@@ -51968,7 +51915,6 @@
       "manga-sleepover",
       "otaku-districts"
      ],
-     "price_band": "mid",
      "guest_rating": null,
      "minutes_walk": 9,
      "distance_km": 0.6,
@@ -52012,7 +51958,6 @@
       "anime-pilgrimage",
       "ryokan"
      ],
-     "price_band": "budget",
      "guest_rating": null,
      "minutes_walk": 27,
      "distance_km": 1.62,
@@ -52139,7 +52084,6 @@
       "character-themed",
       "anime-pilgrimage"
      ],
-     "price_band": "premium",
      "guest_rating": null,
      "minutes_walk": 7,
      "distance_km": 0.43,
@@ -52213,7 +52157,6 @@
       "anime-pilgrimage",
       "general"
      ],
-     "price_band": "premium",
      "guest_rating": {
       "score": 9.1,
       "reviews": 538,
@@ -52231,7 +52174,6 @@
       "capsule-cyberpunk",
       "general"
      ],
-     "price_band": "mid",
      "guest_rating": {
       "score": 8.3,
       "reviews": 9960,
@@ -52249,7 +52191,6 @@
       "anime-pilgrimage",
       "general"
      ],
-     "price_band": "premium",
      "guest_rating": {
       "score": 8.2,
       "reviews": 1810,
@@ -52266,7 +52207,6 @@
      "categories": [
       "general"
      ],
-     "price_band": "premium",
      "guest_rating": {
       "score": 8.2,
       "reviews": 3098,
@@ -52284,7 +52224,6 @@
       "manga-sleepover",
       "otaku-districts"
      ],
-     "price_band": "mid",
      "guest_rating": null,
      "minutes_walk": 15,
      "distance_km": 1.09,
@@ -52518,7 +52457,6 @@
      "categories": [
       "general"
      ],
-     "price_band": "mid",
      "guest_rating": {
       "score": 7.2,
       "reviews": 76,
@@ -52536,7 +52474,6 @@
       "anime-pilgrimage",
       "general"
      ],
-     "price_band": "mid",
      "guest_rating": {
       "score": 7.6,
       "reviews": 45,
@@ -52718,7 +52655,6 @@
      "categories": [
       "general"
      ],
-     "price_band": "mid",
      "guest_rating": {
       "score": 9.2,
       "reviews": 658,
@@ -52735,7 +52671,6 @@
      "categories": [
       "general"
      ],
-     "price_band": "mid",
      "guest_rating": {
       "score": 9.2,
       "reviews": 357,
@@ -52752,7 +52687,6 @@
      "categories": [
       "general"
      ],
-     "price_band": "mid",
      "guest_rating": {
       "score": 9,
       "reviews": 167,
@@ -52769,7 +52703,6 @@
      "categories": [
       "general"
      ],
-     "price_band": "budget",
      "guest_rating": {
       "score": 8.1,
       "reviews": 686,
@@ -52786,7 +52719,6 @@
      "categories": [
       "general"
      ],
-     "price_band": "mid",
      "guest_rating": {
       "score": 9.28,
       "reviews": 126,
@@ -52980,7 +52912,6 @@
       "anime-pilgrimage",
       "general"
      ],
-     "price_band": "mid",
      "guest_rating": {
       "score": 7.8,
       "reviews": 144,
@@ -52998,7 +52929,6 @@
       "anime-pilgrimage",
       "ryokan"
      ],
-     "price_band": "premium",
      "guest_rating": {
       "score": 8.9,
       "reviews": 494,
@@ -53016,7 +52946,6 @@
       "anime-pilgrimage",
       "general"
      ],
-     "price_band": "premium",
      "guest_rating": {
       "score": 10,
       "reviews": 11,
@@ -53034,7 +52963,6 @@
       "anime-pilgrimage",
       "ryokan"
      ],
-     "price_band": "premium",
      "guest_rating": {
       "score": 8.4,
       "reviews": 1296,
@@ -53052,7 +52980,6 @@
       "anime-pilgrimage",
       "general"
      ],
-     "price_band": "budget",
      "guest_rating": {
       "score": 8.5,
       "reviews": 406,
@@ -53129,7 +53056,6 @@
       "anime-pilgrimage",
       "general"
      ],
-     "price_band": "budget",
      "guest_rating": {
       "score": 9.1,
       "reviews": 2668,
@@ -53147,7 +53073,6 @@
       "anime-pilgrimage",
       "ryokan"
      ],
-     "price_band": "mid",
      "guest_rating": {
       "score": 9.4,
       "reviews": 1714,
@@ -53165,7 +53090,6 @@
       "anime-pilgrimage",
       "general"
      ],
-     "price_band": "premium",
      "guest_rating": {
       "score": 8.6,
       "reviews": 1159,
@@ -53183,7 +53107,6 @@
       "anime-pilgrimage",
       "general"
      ],
-     "price_band": "premium",
      "guest_rating": {
       "score": 10,
       "reviews": 11,
@@ -53201,7 +53124,6 @@
       "anime-pilgrimage",
       "general"
      ],
-     "price_band": "premium",
      "guest_rating": {
       "score": 9.1,
       "reviews": 41,
@@ -53278,7 +53200,6 @@
       "anime-pilgrimage",
       "ryokan"
      ],
-     "price_band": "premium",
      "guest_rating": {
       "score": 8.4,
       "reviews": 1296,
@@ -53296,7 +53217,6 @@
       "anime-pilgrimage",
       "general"
      ],
-     "price_band": "mid",
      "guest_rating": {
       "score": 9.2,
       "reviews": 37,
@@ -53314,7 +53234,6 @@
       "anime-pilgrimage",
       "general"
      ],
-     "price_band": "budget",
      "guest_rating": {
       "score": 8.5,
       "reviews": 406,
@@ -53332,7 +53251,6 @@
       "anime-pilgrimage",
       "general"
      ],
-     "price_band": "mid",
      "guest_rating": {
       "score": 8.3,
       "reviews": 508,
@@ -53350,7 +53268,6 @@
       "anime-pilgrimage",
       "general"
      ],
-     "price_band": "mid",
      "guest_rating": {
       "score": 8.6,
       "reviews": 754,
@@ -53425,7 +53342,6 @@
       "anime-pilgrimage",
       "general"
      ],
-     "price_band": "premium",
      "guest_rating": {
       "score": 10,
       "reviews": 11,
@@ -53443,7 +53359,6 @@
       "anime-pilgrimage",
       "general"
      ],
-     "price_band": "mid",
      "guest_rating": {
       "score": 7.8,
       "reviews": 144,
@@ -53461,7 +53376,6 @@
       "anime-pilgrimage",
       "ryokan"
      ],
-     "price_band": "premium",
      "guest_rating": {
       "score": 8.9,
       "reviews": 494,
@@ -53479,7 +53393,6 @@
       "anime-pilgrimage",
       "ryokan"
      ],
-     "price_band": "premium",
      "guest_rating": {
       "score": 8.4,
       "reviews": 1296,
@@ -53497,7 +53410,6 @@
       "anime-pilgrimage",
       "general"
      ],
-     "price_band": "premium",
      "guest_rating": {
       "score": 9.1,
       "reviews": 41,
@@ -53572,7 +53484,6 @@
       "anime-pilgrimage",
       "general"
      ],
-     "price_band": "premium",
      "guest_rating": {
       "score": 8.9,
       "reviews": 136,
@@ -53590,7 +53501,6 @@
       "anime-pilgrimage",
       "ryokan"
      ],
-     "price_band": "premium",
      "guest_rating": {
       "score": 7.4,
       "reviews": 54,
@@ -53607,7 +53517,6 @@
      "categories": [
       "general"
      ],
-     "price_band": "mid",
      "guest_rating": {
       "score": 9.2,
       "reviews": 357,
@@ -53624,7 +53533,6 @@
      "categories": [
       "general"
      ],
-     "price_band": "budget",
      "guest_rating": {
       "score": 8.1,
       "reviews": 686,
@@ -53641,7 +53549,6 @@
      "categories": [
       "general"
      ],
-     "price_band": "mid",
      "guest_rating": {
       "score": 9.28,
       "reviews": 126,
@@ -53742,7 +53649,6 @@
       "anime-pilgrimage",
       "manga-sleepover"
      ],
-     "price_band": "mid",
      "guest_rating": null,
      "minutes_walk": 19,
      "distance_km": 1.33,
@@ -53789,7 +53695,6 @@
       "manga-sleepover",
       "otaku-districts"
      ],
-     "price_band": "mid",
      "guest_rating": null,
      "minutes_walk": 4,
      "distance_km": 0.06,
@@ -53803,7 +53708,6 @@
       "anime-pilgrimage",
       "general"
      ],
-     "price_band": "budget",
      "guest_rating": {
       "score": 8.2,
       "reviews": 2599,
@@ -53820,7 +53724,6 @@
      "categories": [
       "general"
      ],
-     "price_band": "premium",
      "guest_rating": {
       "score": 8.5,
       "reviews": 5712,
@@ -53837,7 +53740,6 @@
      "categories": [
       "general"
      ],
-     "price_band": "premium",
      "guest_rating": {
       "score": 8.2,
       "reviews": 5926,
@@ -53855,7 +53757,6 @@
       "anime-pilgrimage",
       "general"
      ],
-     "price_band": "premium",
      "guest_rating": {
       "score": 8.2,
       "reviews": 1810,
@@ -53985,7 +53886,6 @@
      "categories": [
       "general"
      ],
-     "price_band": "premium",
      "guest_rating": {
       "score": 8.2,
       "reviews": 3098,
@@ -54003,7 +53903,6 @@
       "capsule-cyberpunk",
       "general"
      ],
-     "price_band": "mid",
      "guest_rating": {
       "score": 8.3,
       "reviews": 9960,
@@ -54021,7 +53920,6 @@
       "anime-pilgrimage",
       "general"
      ],
-     "price_band": "premium",
      "guest_rating": {
       "score": 9.1,
       "reviews": 538,
@@ -54039,7 +53937,6 @@
       "anime-pilgrimage",
       "general"
      ],
-     "price_band": "premium",
      "guest_rating": {
       "score": 8.2,
       "reviews": 1810,
@@ -54057,7 +53954,6 @@
       "manga-sleepover",
       "otaku-districts"
      ],
-     "price_band": "mid",
      "guest_rating": null,
      "minutes_walk": 21,
      "distance_km": 1.51,
@@ -54128,7 +54024,6 @@
      "categories": [
       "general"
      ],
-     "price_band": "mid",
      "guest_rating": {
       "score": 9,
       "reviews": 167,
@@ -54145,7 +54040,6 @@
      "categories": [
       "general"
      ],
-     "price_band": "mid",
      "guest_rating": {
       "score": 9.2,
       "reviews": 658,
@@ -54162,7 +54056,6 @@
      "categories": [
       "general"
      ],
-     "price_band": "budget",
      "guest_rating": {
       "score": 8.1,
       "reviews": 245,
@@ -54179,7 +54072,6 @@
      "categories": [
       "general"
      ],
-     "price_band": "mid",
      "guest_rating": {
       "score": 9.2,
       "reviews": 357,
@@ -54196,7 +54088,6 @@
      "categories": [
       "general"
      ],
-     "price_band": "budget",
      "guest_rating": {
       "score": 8.1,
       "reviews": 686,
@@ -54272,7 +54163,6 @@
      "categories": [
       "general"
      ],
-     "price_band": "budget",
      "guest_rating": {
       "score": 8.7,
       "reviews": 4524,
@@ -54289,7 +54179,6 @@
      "categories": [
       "general"
      ],
-     "price_band": "budget",
      "guest_rating": {
       "score": 7.7,
       "reviews": 1366,
@@ -54306,7 +54195,6 @@
      "categories": [
       "general"
      ],
-     "price_band": "budget",
      "guest_rating": {
       "score": 8.1,
       "reviews": 245,
@@ -54323,7 +54211,6 @@
      "categories": [
       "general"
      ],
-     "price_band": "budget",
      "guest_rating": {
       "score": 9.1,
       "reviews": 608,
@@ -54340,7 +54227,6 @@
      "categories": [
       "general"
      ],
-     "price_band": "mid",
      "guest_rating": {
       "score": 9,
       "reviews": 167,
@@ -54389,7 +54275,6 @@
       "ryokan",
       "general"
      ],
-     "price_band": "premium",
      "guest_rating": {
       "score": 9.4,
       "reviews": 3395,
@@ -54407,7 +54292,6 @@
       "anime-pilgrimage",
       "general"
      ],
-     "price_band": "premium",
      "guest_rating": {
       "score": 8.9,
       "reviews": 8338,
@@ -54426,7 +54310,6 @@
       "ryokan",
       "general"
      ],
-     "price_band": "luxury",
      "guest_rating": {
       "score": 9.3,
       "reviews": 4781,
@@ -54444,7 +54327,6 @@
       "anime-pilgrimage",
       "general"
      ],
-     "price_band": "mid",
      "guest_rating": {
       "score": 8.3,
       "reviews": 3835,
@@ -54462,7 +54344,6 @@
       "anime-pilgrimage",
       "general"
      ],
-     "price_band": "mid",
      "guest_rating": {
       "score": 8.7,
       "reviews": 1784,
@@ -54509,7 +54390,6 @@
       "anime-pilgrimage",
       "general"
      ],
-     "price_band": "mid",
      "guest_rating": {
       "score": 8.7,
       "reviews": 1784,
@@ -54527,7 +54407,6 @@
       "anime-pilgrimage",
       "general"
      ],
-     "price_band": "mid",
      "guest_rating": {
       "score": 8.3,
       "reviews": 3835,
@@ -54546,7 +54425,6 @@
       "ryokan",
       "general"
      ],
-     "price_band": "luxury",
      "guest_rating": {
       "score": 9.3,
       "reviews": 4781,
@@ -54564,7 +54442,6 @@
       "anime-pilgrimage",
       "general"
      ],
-     "price_band": "premium",
      "guest_rating": {
       "score": 8.9,
       "reviews": 8338,
@@ -54583,7 +54460,6 @@
       "ryokan",
       "general"
      ],
-     "price_band": "premium",
      "guest_rating": {
       "score": 9.4,
       "reviews": 3395,
@@ -54713,7 +54589,6 @@
       "manga-sleepover",
       "otaku-districts"
      ],
-     "price_band": "mid",
      "guest_rating": null,
      "minutes_walk": 27,
      "distance_km": 1.65,
@@ -54753,7 +54628,6 @@
       "anime-pilgrimage",
       "manga-sleepover"
      ],
-     "price_band": "mid",
      "guest_rating": null,
      "minutes_walk": 18,
      "distance_km": 0.87,
@@ -54860,7 +54734,6 @@
       "capsule-cyberpunk",
       "general"
      ],
-     "price_band": "budget",
      "guest_rating": {
       "score": 7.5,
       "reviews": 20499,
@@ -54877,7 +54750,6 @@
      "categories": [
       "character-themed"
      ],
-     "price_band": "mid",
      "guest_rating": null,
      "minutes_walk": 7,
      "distance_km": 0.38,
@@ -54891,7 +54763,6 @@
       "anime-pilgrimage",
       "general"
      ],
-     "price_band": "mid",
      "guest_rating": {
       "score": 8.5,
       "reviews": 386,
@@ -54909,7 +54780,6 @@
       "manga-sleepover",
       "manga-kissa"
      ],
-     "price_band": "mid",
      "guest_rating": null,
      "minutes_walk": 7,
      "distance_km": 0.4,
@@ -54923,7 +54793,6 @@
       "anime-pilgrimage",
       "general"
      ],
-     "price_band": "mid",
      "guest_rating": {
       "score": 8.3,
       "reviews": 3774,
@@ -54999,7 +54868,6 @@
       "anime-pilgrimage",
       "manga-sleepover"
      ],
-     "price_band": "mid",
      "guest_rating": null,
      "minutes_walk": 24,
      "distance_km": 1.67,
@@ -55317,7 +55185,6 @@
       "anime-pilgrimage",
       "manga-sleepover"
      ],
-     "price_band": "mid",
      "guest_rating": null,
      "minutes_walk": 29,
      "distance_km": 1.82,
@@ -55389,7 +55256,6 @@
       "anime-pilgrimage",
       "ryokan"
      ],
-     "price_band": "mid",
      "guest_rating": null,
      "minutes_walk": 29,
      "distance_km": 1.28,
@@ -55460,7 +55326,6 @@
       "anime-pilgrimage",
       "ryokan"
      ],
-     "price_band": "mid",
      "guest_rating": null,
      "minutes_walk": 8,
      "distance_km": 0.46,
@@ -55474,7 +55339,6 @@
       "ryokan",
       "anime-pilgrimage"
      ],
-     "price_band": "budget",
      "guest_rating": {
       "score": 8.6,
       "reviews": 273,
@@ -55524,7 +55388,6 @@
       "anime-pilgrimage",
       "ryokan"
      ],
-     "price_band": "mid",
      "guest_rating": null,
      "minutes_walk": 21,
      "distance_km": 1.27,
@@ -55538,7 +55401,6 @@
       "ryokan",
       "anime-pilgrimage"
      ],
-     "price_band": "budget",
      "guest_rating": {
       "score": 8.6,
       "reviews": 273,
@@ -55676,7 +55538,6 @@
      "categories": [
       "anime-pilgrimage"
      ],
-     "price_band": "luxury",
      "guest_rating": null,
      "minutes_walk": 1,
      "distance_km": 0,
@@ -55722,7 +55583,6 @@
       "capsule-cyberpunk",
       "otaku-districts"
      ],
-     "price_band": "budget",
      "guest_rating": null,
      "minutes_walk": 23,
      "distance_km": 1.4,
@@ -55737,7 +55597,6 @@
       "otaku-districts",
       "anime-pilgrimage"
      ],
-     "price_band": "mid",
      "guest_rating": null,
      "minutes_walk": 28,
      "distance_km": 1.71,
@@ -55751,7 +55610,6 @@
       "anime-pilgrimage",
       "general"
      ],
-     "price_band": "mid",
      "guest_rating": {
       "score": 8.5,
       "reviews": 386,
@@ -55875,7 +55733,6 @@
       "anime-pilgrimage",
       "ryokan"
      ],
-     "price_band": "mid",
      "guest_rating": null,
      "minutes_walk": 2,
      "distance_km": 0.14,
@@ -55889,7 +55746,6 @@
       "ryokan",
       "anime-pilgrimage"
      ],
-     "price_band": "budget",
      "guest_rating": {
       "score": 8.6,
       "reviews": 273,
@@ -55939,7 +55795,6 @@
       "anime-pilgrimage",
       "ryokan"
      ],
-     "price_band": "budget",
      "guest_rating": null,
      "minutes_walk": 7,
      "distance_km": 0.4,
@@ -55981,7 +55836,6 @@
       "anime-pilgrimage",
       "ryokan"
      ],
-     "price_band": "mid",
      "guest_rating": null,
      "minutes_walk": 20,
      "distance_km": 1.21,
@@ -55995,7 +55849,6 @@
       "ryokan",
       "anime-pilgrimage"
      ],
-     "price_band": "budget",
      "guest_rating": {
       "score": 8.6,
       "reviews": 273,
@@ -56156,7 +56009,6 @@
       "character-themed",
       "anime-pilgrimage"
      ],
-     "price_band": "premium",
      "guest_rating": null,
      "minutes_walk": 8,
      "distance_km": 0.5,
@@ -56224,7 +56076,6 @@
      "categories": [
       "anime-pilgrimage"
      ],
-     "price_band": "mid",
      "guest_rating": null,
      "minutes_walk": 30,
      "distance_km": 1.97,
@@ -56292,7 +56143,6 @@
      "categories": [
       "anime-pilgrimage"
      ],
-     "price_band": "mid",
      "guest_rating": null,
      "minutes_walk": 30,
      "distance_km": 1.97,
@@ -56337,7 +56187,6 @@
       "anime-pilgrimage",
       "general"
      ],
-     "price_band": "premium",
      "guest_rating": {
       "score": 8.7,
       "reviews": 23441,
@@ -56382,7 +56231,6 @@
      "categories": [
       "anime-pilgrimage"
      ],
-     "price_band": "luxury",
      "guest_rating": null,
      "minutes_walk": 17,
      "distance_km": 0.8,
@@ -56395,7 +56243,6 @@
      "categories": [
       "capsule-cyberpunk"
      ],
-     "price_band": "mid",
      "guest_rating": null,
      "minutes_walk": 21,
      "distance_km": 1.17,
@@ -56408,7 +56255,6 @@
      "categories": [
       "anime-pilgrimage"
      ],
-     "price_band": "luxury",
      "guest_rating": null,
      "minutes_walk": 25,
      "distance_km": 1.56,
@@ -56450,7 +56296,6 @@
       "character-themed",
       "anime-pilgrimage"
      ],
-     "price_band": "premium",
      "guest_rating": null,
      "minutes_walk": 14,
      "distance_km": 0.64,
@@ -56520,7 +56365,6 @@
       "anime-pilgrimage",
       "manga-sleepover"
      ],
-     "price_band": "mid",
      "guest_rating": null,
      "minutes_walk": 25,
      "distance_km": 1.34,
@@ -56564,7 +56408,6 @@
       "anime-pilgrimage",
       "manga-sleepover"
      ],
-     "price_band": "mid",
      "guest_rating": null,
      "minutes_walk": 15,
      "distance_km": 0.97,
@@ -56636,7 +56479,6 @@
       "anime-pilgrimage",
       "ryokan"
      ],
-     "price_band": "premium",
      "guest_rating": null,
      "minutes_walk": 1,
      "distance_km": 0,
@@ -56678,7 +56520,6 @@
       "anime-pilgrimage",
       "ryokan"
      ],
-     "price_band": "mid",
      "guest_rating": null,
      "minutes_walk": 2,
      "distance_km": 0.13,
@@ -56692,7 +56533,6 @@
       "anime-pilgrimage",
       "ryokan"
      ],
-     "price_band": "premium",
      "guest_rating": null,
      "minutes_walk": 2,
      "distance_km": 0.17,
@@ -56944,7 +56784,6 @@
       "anime-pilgrimage",
       "general"
      ],
-     "price_band": "premium",
      "guest_rating": {
       "score": 8.1,
       "reviews": 6237,
@@ -56961,7 +56800,6 @@
      "categories": [
       "otaku-districts"
      ],
-     "price_band": "premium",
      "guest_rating": null,
      "minutes_walk": 13,
      "distance_km": 0.53,
@@ -56977,7 +56815,6 @@
       "manga-sleepover",
       "manga-kissa"
      ],
-     "price_band": "budget",
      "guest_rating": null,
      "minutes_walk": 8,
      "distance_km": 0.56,
@@ -56990,7 +56827,6 @@
      "categories": [
       "general"
      ],
-     "price_band": "premium",
      "guest_rating": {
       "score": 8.2,
       "reviews": 5926,
@@ -57007,7 +56843,6 @@
      "categories": [
       "general"
      ],
-     "price_band": "premium",
      "guest_rating": {
       "score": 8.5,
       "reviews": 5712,
@@ -57222,7 +57057,6 @@
       "anime-pilgrimage",
       "capsule-cyberpunk"
      ],
-     "price_band": "budget",
      "guest_rating": null,
      "minutes_walk": 18,
      "distance_km": 1.09,
@@ -57265,7 +57099,6 @@
       "anime-pilgrimage",
       "capsule-cyberpunk"
      ],
-     "price_band": "budget",
      "guest_rating": null,
      "minutes_walk": 18,
      "distance_km": 1.21,
@@ -57417,7 +57250,6 @@
       "ryokan",
       "general"
      ],
-     "price_band": "premium",
      "guest_rating": {
       "score": 9.4,
       "reviews": 3395,
@@ -57493,7 +57325,6 @@
       "anime-pilgrimage",
       "general"
      ],
-     "price_band": "premium",
      "guest_rating": {
       "score": 10,
       "reviews": 11,
@@ -57511,7 +57342,6 @@
       "anime-pilgrimage",
       "general"
      ],
-     "price_band": "mid",
      "guest_rating": {
       "score": 7.8,
       "reviews": 144,
@@ -57529,7 +57359,6 @@
       "anime-pilgrimage",
       "general"
      ],
-     "price_band": "premium",
      "guest_rating": {
       "score": 9.1,
       "reviews": 41,
@@ -57547,7 +57376,6 @@
       "anime-pilgrimage",
       "ryokan"
      ],
-     "price_band": "mid",
      "guest_rating": {
       "score": 9.4,
       "reviews": 1714,
@@ -57565,7 +57393,6 @@
       "anime-pilgrimage",
       "general"
      ],
-     "price_band": "budget",
      "guest_rating": {
       "score": 8.8,
       "reviews": 815,
@@ -57642,7 +57469,6 @@
       "ryokan",
       "general"
      ],
-     "price_band": "premium",
      "guest_rating": {
       "score": 9.4,
       "reviews": 3395,
@@ -57660,7 +57486,6 @@
       "anime-pilgrimage",
       "general"
      ],
-     "price_band": "premium",
      "guest_rating": {
       "score": 8.9,
       "reviews": 8338,
@@ -57679,7 +57504,6 @@
       "ryokan",
       "general"
      ],
-     "price_band": "luxury",
      "guest_rating": {
       "score": 9.3,
       "reviews": 4781,
@@ -57697,7 +57521,6 @@
       "anime-pilgrimage",
       "general"
      ],
-     "price_band": "mid",
      "guest_rating": {
       "score": 8.3,
       "reviews": 3835,
@@ -57715,7 +57538,6 @@
       "anime-pilgrimage",
       "general"
      ],
-     "price_band": "mid",
      "guest_rating": {
       "score": 8.7,
       "reviews": 1784,
@@ -57793,7 +57615,6 @@
       "manga-sleepover",
       "otaku-districts"
      ],
-     "price_band": "mid",
      "guest_rating": null,
      "minutes_walk": 21,
      "distance_km": 1.26,
@@ -57806,7 +57627,6 @@
      "categories": [
       "anime-pilgrimage"
      ],
-     "price_band": "luxury",
      "guest_rating": null,
      "minutes_walk": 26,
      "distance_km": 1.52,
@@ -57819,7 +57639,6 @@
      "categories": [
       "capsule-cyberpunk"
      ],
-     "price_band": "mid",
      "guest_rating": null,
      "minutes_walk": 29,
      "distance_km": 1.69,
@@ -57833,7 +57652,6 @@
       "anime-pilgrimage",
       "general"
      ],
-     "price_band": "premium",
      "guest_rating": {
       "score": 8.7,
       "reviews": 23441,
@@ -57883,7 +57701,6 @@
       "anime-pilgrimage",
       "general"
      ],
-     "price_band": "premium",
      "guest_rating": {
       "score": 8.7,
       "reviews": 23441,
@@ -57901,7 +57718,6 @@
       "manga-sleepover",
       "otaku-districts"
      ],
-     "price_band": "mid",
      "guest_rating": null,
      "minutes_walk": 27,
      "distance_km": 1.65,
@@ -57943,7 +57759,6 @@
       "capsule-cyberpunk",
       "otaku-districts"
      ],
-     "price_band": "budget",
      "guest_rating": null,
      "minutes_walk": 6,
      "distance_km": 0.4,
@@ -57958,7 +57773,6 @@
       "otaku-districts",
       "anime-pilgrimage"
      ],
-     "price_band": "mid",
      "guest_rating": null,
      "minutes_walk": 7,
      "distance_km": 0.41,
@@ -57972,7 +57786,6 @@
       "anime-pilgrimage",
       "manga-sleepover"
      ],
-     "price_band": "mid",
      "guest_rating": null,
      "minutes_walk": 25,
      "distance_km": 1.26,
@@ -58014,7 +57827,6 @@
       "capsule-cyberpunk",
       "otaku-districts"
      ],
-     "price_band": "budget",
      "guest_rating": null,
      "minutes_walk": 8,
      "distance_km": 0.49,
@@ -58029,7 +57841,6 @@
       "otaku-districts",
       "anime-pilgrimage"
      ],
-     "price_band": "mid",
      "guest_rating": null,
      "minutes_walk": 12,
      "distance_km": 0.75,
@@ -58043,7 +57854,6 @@
       "anime-pilgrimage",
       "manga-sleepover"
      ],
-     "price_band": "mid",
      "guest_rating": null,
      "minutes_walk": 26,
      "distance_km": 1.52,
@@ -58087,7 +57897,6 @@
       "capsule-cyberpunk",
       "otaku-districts"
      ],
-     "price_band": "budget",
      "guest_rating": null,
      "minutes_walk": 5,
      "distance_km": 0.31,
@@ -58102,7 +57911,6 @@
       "otaku-districts",
       "anime-pilgrimage"
      ],
-     "price_band": "mid",
      "guest_rating": null,
      "minutes_walk": 7,
      "distance_km": 0.46,
@@ -58116,7 +57924,6 @@
       "anime-pilgrimage",
       "manga-sleepover"
      ],
-     "price_band": "mid",
      "guest_rating": null,
      "minutes_walk": 26,
      "distance_km": 1.37,
@@ -58159,7 +57966,6 @@
       "otaku-districts",
       "anime-pilgrimage"
      ],
-     "price_band": "mid",
      "guest_rating": null,
      "minutes_walk": 5,
      "distance_km": 0.29,
@@ -58173,7 +57979,6 @@
       "capsule-cyberpunk",
       "otaku-districts"
      ],
-     "price_band": "budget",
      "guest_rating": null,
      "minutes_walk": 5,
      "distance_km": 0.31,
@@ -58187,7 +57992,6 @@
       "anime-pilgrimage",
       "manga-sleepover"
      ],
-     "price_band": "mid",
      "guest_rating": null,
      "minutes_walk": 24,
      "distance_km": 1.3,
@@ -58229,7 +58033,6 @@
       "anime-pilgrimage",
       "general"
      ],
-     "price_band": "premium",
      "guest_rating": {
       "score": 8.9,
       "reviews": 136,
@@ -58247,7 +58050,6 @@
       "anime-pilgrimage",
       "ryokan"
      ],
-     "price_band": "premium",
      "guest_rating": {
       "score": 7.4,
       "reviews": 54,
@@ -58264,7 +58066,6 @@
      "categories": [
       "general"
      ],
-     "price_band": "budget",
      "guest_rating": {
       "score": 8.1,
       "reviews": 686,
@@ -58368,7 +58169,6 @@
       "anime-pilgrimage",
       "general"
      ],
-     "price_band": "mid",
      "guest_rating": {
       "score": 7.6,
       "reviews": 45,
@@ -58386,7 +58186,6 @@
       "anime-pilgrimage",
       "general"
      ],
-     "price_band": "premium",
      "guest_rating": {
       "score": 8.7,
       "reviews": 4607,
@@ -58404,7 +58203,6 @@
       "anime-pilgrimage",
       "general"
      ],
-     "price_band": "luxury",
      "guest_rating": {
       "score": 8.6,
       "reviews": 954,
@@ -58421,7 +58219,6 @@
      "categories": [
       "general"
      ],
-     "price_band": "budget",
      "guest_rating": {
       "score": 8,
       "reviews": 4924,
@@ -58469,7 +58266,6 @@
       "anime-pilgrimage",
       "general"
      ],
-     "price_band": "mid",
      "guest_rating": {
       "score": 7.6,
       "reviews": 45,
@@ -58487,7 +58283,6 @@
       "anime-pilgrimage",
       "general"
      ],
-     "price_band": "premium",
      "guest_rating": {
       "score": 8.7,
       "reviews": 4607,
@@ -58505,7 +58300,6 @@
       "anime-pilgrimage",
       "general"
      ],
-     "price_band": "luxury",
      "guest_rating": {
       "score": 8.6,
       "reviews": 954,
@@ -58522,7 +58316,6 @@
      "categories": [
       "general"
      ],
-     "price_band": "budget",
      "guest_rating": {
       "score": 8,
       "reviews": 4924,
@@ -58570,7 +58363,6 @@
       "anime-pilgrimage",
       "general"
      ],
-     "price_band": "mid",
      "guest_rating": {
       "score": 7.6,
       "reviews": 45,
@@ -58588,7 +58380,6 @@
       "anime-pilgrimage",
       "general"
      ],
-     "price_band": "premium",
      "guest_rating": {
       "score": 8.7,
       "reviews": 4607,
@@ -58606,7 +58397,6 @@
       "anime-pilgrimage",
       "general"
      ],
-     "price_band": "luxury",
      "guest_rating": {
       "score": 8.6,
       "reviews": 954,
@@ -58623,7 +58413,6 @@
      "categories": [
       "general"
      ],
-     "price_band": "budget",
      "guest_rating": {
       "score": 8,
       "reviews": 4924,
@@ -58672,7 +58461,6 @@
       "anime-pilgrimage",
       "general"
      ],
-     "price_band": "mid",
      "guest_rating": {
       "score": 7.6,
       "reviews": 45,
@@ -58690,7 +58478,6 @@
       "anime-pilgrimage",
       "general"
      ],
-     "price_band": "premium",
      "guest_rating": {
       "score": 8.7,
       "reviews": 4607,
@@ -58708,7 +58495,6 @@
       "anime-pilgrimage",
       "general"
      ],
-     "price_band": "luxury",
      "guest_rating": {
       "score": 8.6,
       "reviews": 954,
@@ -58786,7 +58572,6 @@
       "capsule-cyberpunk",
       "otaku-districts"
      ],
-     "price_band": "budget",
      "guest_rating": null,
      "minutes_walk": 28,
      "distance_km": 1.58,
@@ -58800,7 +58585,6 @@
       "anime-pilgrimage",
       "general"
      ],
-     "price_band": "mid",
      "guest_rating": {
       "score": 8.5,
       "reviews": 386,
@@ -58880,7 +58664,6 @@
       "anime-pilgrimage",
       "general"
      ],
-     "price_band": "mid",
      "guest_rating": {
       "score": 8.5,
       "reviews": 386,
@@ -58899,7 +58682,6 @@
       "capsule-cyberpunk",
       "general"
      ],
-     "price_band": "budget",
      "guest_rating": {
       "score": 7.5,
       "reviews": 20499,
@@ -58917,7 +58699,6 @@
       "manga-sleepover",
       "manga-kissa"
      ],
-     "price_band": "mid",
      "guest_rating": null,
      "minutes_walk": 11,
      "distance_km": 0.68,
@@ -58931,7 +58712,6 @@
       "capsule-cyberpunk",
       "otaku-districts"
      ],
-     "price_band": "budget",
      "guest_rating": null,
      "minutes_walk": 12,
      "distance_km": 0.73,
@@ -58944,7 +58724,6 @@
      "categories": [
       "character-themed"
      ],
-     "price_band": "mid",
      "guest_rating": null,
      "minutes_walk": 12,
      "distance_km": 0.73,
@@ -58991,7 +58770,6 @@
       "manga-sleepover",
       "manga-kissa"
      ],
-     "price_band": "mid",
      "guest_rating": null,
      "minutes_walk": 15,
      "distance_km": 0.88,
@@ -59004,7 +58782,6 @@
      "categories": [
       "character-themed"
      ],
-     "price_band": "mid",
      "guest_rating": null,
      "minutes_walk": 17,
      "distance_km": 1.01,
@@ -59019,7 +58796,6 @@
       "capsule-cyberpunk",
       "general"
      ],
-     "price_band": "budget",
      "guest_rating": {
       "score": 7.5,
       "reviews": 20499,
@@ -59037,7 +58813,6 @@
       "anime-pilgrimage",
       "general"
      ],
-     "price_band": "mid",
      "guest_rating": {
       "score": 8.5,
       "reviews": 386,
@@ -59055,7 +58830,6 @@
       "anime-pilgrimage",
       "general"
      ],
-     "price_band": "mid",
      "guest_rating": {
       "score": 8.3,
       "reviews": 3774,
@@ -59129,7 +58903,6 @@
       "anime-pilgrimage",
       "ryokan"
      ],
-     "price_band": "premium",
      "guest_rating": null,
      "minutes_walk": 9,
      "distance_km": 0.54,
@@ -59338,7 +59111,6 @@
       "anime-pilgrimage",
       "ryokan"
      ],
-     "price_band": "premium",
      "guest_rating": {
       "score": 7.4,
       "reviews": 54,
@@ -59355,7 +59127,6 @@
      "categories": [
       "general"
      ],
-     "price_band": "budget",
      "guest_rating": {
       "score": 8.1,
       "reviews": 686,
@@ -59372,7 +59143,6 @@
      "categories": [
       "general"
      ],
-     "price_band": "mid",
      "guest_rating": {
       "score": 9.2,
       "reviews": 357,
@@ -59390,7 +59160,6 @@
       "anime-pilgrimage",
       "general"
      ],
-     "price_band": "premium",
      "guest_rating": {
       "score": 8.9,
       "reviews": 136,
@@ -59407,7 +59176,6 @@
      "categories": [
       "general"
      ],
-     "price_band": "mid",
      "guest_rating": {
       "score": 9.28,
       "reviews": 126,
@@ -59659,7 +59427,6 @@
       "anime-pilgrimage",
       "ryokan"
      ],
-     "price_band": "premium",
      "guest_rating": null,
      "minutes_walk": 1,
      "distance_km": 0.01,
@@ -59704,7 +59471,6 @@
       "capsule-cyberpunk",
       "otaku-districts"
      ],
-     "price_band": "budget",
      "guest_rating": null,
      "minutes_walk": 25,
      "distance_km": 1.4,
@@ -59718,7 +59484,6 @@
       "anime-pilgrimage",
       "general"
      ],
-     "price_band": "mid",
      "guest_rating": {
       "score": 8.5,
       "reviews": 386,
@@ -59736,7 +59501,6 @@
       "anime-pilgrimage",
       "general"
      ],
-     "price_band": "mid",
      "guest_rating": {
       "score": 8.3,
       "reviews": 3774,
@@ -59784,7 +59548,6 @@
       "anime-pilgrimage",
       "general"
      ],
-     "price_band": "mid",
      "guest_rating": {
       "score": 8.7,
       "reviews": 1377,
@@ -59803,7 +59566,6 @@
       "ryokan",
       "general"
      ],
-     "price_band": "premium",
      "guest_rating": {
       "score": 9.4,
       "reviews": 3395,
@@ -59822,7 +59584,6 @@
       "ryokan",
       "general"
      ],
-     "price_band": "luxury",
      "guest_rating": {
       "score": 9.3,
       "reviews": 4781,
@@ -59840,7 +59601,6 @@
       "anime-pilgrimage",
       "general"
      ],
-     "price_band": "mid",
      "guest_rating": {
       "score": 8.3,
       "reviews": 3835,
@@ -59858,7 +59618,6 @@
       "anime-pilgrimage",
       "general"
      ],
-     "price_band": "mid",
      "guest_rating": {
       "score": 8.7,
       "reviews": 1784,
@@ -60122,7 +59881,6 @@
       "anime-pilgrimage",
       "general"
      ],
-     "price_band": "premium",
      "guest_rating": {
       "score": 10,
       "reviews": 11,
@@ -60140,7 +59898,6 @@
       "anime-pilgrimage",
       "ryokan"
      ],
-     "price_band": "premium",
      "guest_rating": {
       "score": 8.4,
       "reviews": 1296,
@@ -60158,7 +59915,6 @@
       "anime-pilgrimage",
       "general"
      ],
-     "price_band": "mid",
      "guest_rating": {
       "score": 7.8,
       "reviews": 144,
@@ -60176,7 +59932,6 @@
       "anime-pilgrimage",
       "ryokan"
      ],
-     "price_band": "premium",
      "guest_rating": {
       "score": 8.9,
       "reviews": 494,
@@ -60194,7 +59949,6 @@
       "anime-pilgrimage",
       "general"
      ],
-     "price_band": "premium",
      "guest_rating": {
       "score": 9.1,
       "reviews": 41,
@@ -60242,7 +59996,6 @@
       "anime-pilgrimage",
       "general"
      ],
-     "price_band": "premium",
      "guest_rating": {
       "score": 10,
       "reviews": 11,
@@ -60260,7 +60013,6 @@
       "anime-pilgrimage",
       "general"
      ],
-     "price_band": "mid",
      "guest_rating": {
       "score": 7.8,
       "reviews": 144,
@@ -60278,7 +60030,6 @@
       "anime-pilgrimage",
       "general"
      ],
-     "price_band": "premium",
      "guest_rating": {
       "score": 9.1,
       "reviews": 41,
@@ -60296,7 +60047,6 @@
       "anime-pilgrimage",
       "ryokan"
      ],
-     "price_band": "mid",
      "guest_rating": {
       "score": 9.4,
       "reviews": 1714,
@@ -60314,7 +60064,6 @@
       "anime-pilgrimage",
       "general"
      ],
-     "price_band": "budget",
      "guest_rating": {
       "score": 8.8,
       "reviews": 815,
@@ -60362,7 +60111,6 @@
       "anime-pilgrimage",
       "general"
      ],
-     "price_band": "mid",
      "guest_rating": {
       "score": 7.8,
       "reviews": 144,
@@ -60380,7 +60128,6 @@
       "anime-pilgrimage",
       "general"
      ],
-     "price_band": "premium",
      "guest_rating": {
       "score": 9.1,
       "reviews": 41,
@@ -60398,7 +60145,6 @@
       "anime-pilgrimage",
       "ryokan"
      ],
-     "price_band": "premium",
      "guest_rating": {
       "score": 8.9,
       "reviews": 494,
@@ -60416,7 +60162,6 @@
       "anime-pilgrimage",
       "general"
      ],
-     "price_band": "premium",
      "guest_rating": {
       "score": 10,
       "reviews": 11,
@@ -60434,7 +60179,6 @@
       "anime-pilgrimage",
       "general"
      ],
-     "price_band": "budget",
      "guest_rating": {
       "score": 8.8,
       "reviews": 815,
@@ -60483,7 +60227,6 @@
       "anime-pilgrimage",
       "ryokan"
      ],
-     "price_band": "premium",
      "guest_rating": {
       "score": 8.4,
       "reviews": 1296,
@@ -60501,7 +60244,6 @@
       "anime-pilgrimage",
       "general"
      ],
-     "price_band": "mid",
      "guest_rating": {
       "score": 7.8,
       "reviews": 144,
@@ -60519,7 +60261,6 @@
       "anime-pilgrimage",
       "general"
      ],
-     "price_band": "premium",
      "guest_rating": {
       "score": 10,
       "reviews": 11,
@@ -60537,7 +60278,6 @@
       "anime-pilgrimage",
       "ryokan"
      ],
-     "price_band": "premium",
      "guest_rating": {
       "score": 8.9,
       "reviews": 494,
@@ -60555,7 +60295,6 @@
       "anime-pilgrimage",
       "general"
      ],
-     "price_band": "budget",
      "guest_rating": {
       "score": 8.5,
       "reviews": 406,
@@ -60603,7 +60342,6 @@
       "anime-pilgrimage",
       "general"
      ],
-     "price_band": "mid",
      "guest_rating": {
       "score": 8.3,
       "reviews": 12066,
@@ -60621,7 +60359,6 @@
       "anime-pilgrimage",
       "general"
      ],
-     "price_band": "premium",
      "guest_rating": {
       "score": 9.3,
       "reviews": 5117,
@@ -60639,7 +60376,6 @@
       "anime-pilgrimage",
       "general"
      ],
-     "price_band": "mid",
      "guest_rating": {
       "score": 8.6,
       "reviews": 754,
@@ -60657,7 +60393,6 @@
       "anime-pilgrimage",
       "general"
      ],
-     "price_band": "mid",
      "guest_rating": {
       "score": 8.3,
       "reviews": 508,
@@ -60675,7 +60410,6 @@
       "anime-pilgrimage",
       "ryokan"
      ],
-     "price_band": "budget",
      "guest_rating": {
       "score": 8.9,
       "reviews": 3107,
@@ -60723,7 +60457,6 @@
       "capsule-cyberpunk",
       "otaku-districts"
      ],
-     "price_band": "budget",
      "guest_rating": null,
      "minutes_walk": 18,
      "distance_km": 1.1,
@@ -60738,7 +60471,6 @@
       "otaku-districts",
       "anime-pilgrimage"
      ],
-     "price_band": "mid",
      "guest_rating": null,
      "minutes_walk": 25,
      "distance_km": 1.53,
@@ -60810,7 +60542,6 @@
       "anime-pilgrimage",
       "manga-sleepover"
      ],
-     "price_band": "mid",
      "guest_rating": null,
      "minutes_walk": 15,
      "distance_km": 1.09,
@@ -60852,7 +60583,6 @@
      "categories": [
       "anime-pilgrimage"
      ],
-     "price_band": "premium",
      "guest_rating": null,
      "minutes_walk": 23,
      "distance_km": 1.1,
@@ -60979,7 +60709,6 @@
       "anime-pilgrimage",
       "general"
      ],
-     "price_band": "premium",
      "guest_rating": {
       "score": 8.7,
       "reviews": 23441,
@@ -60996,7 +60725,6 @@
      "categories": [
       "capsule-cyberpunk"
      ],
-     "price_band": "mid",
      "guest_rating": null,
      "minutes_walk": 26,
      "distance_km": 1.44,
@@ -61062,7 +60790,6 @@
      "categories": [
       "anime-pilgrimage"
      ],
-     "price_band": "luxury",
      "guest_rating": null,
      "minutes_walk": 19,
      "distance_km": 1.27,
@@ -61076,7 +60803,6 @@
       "manga-sleepover",
       "otaku-districts"
      ],
-     "price_band": "mid",
      "guest_rating": null,
      "minutes_walk": 23,
      "distance_km": 1.41,
@@ -61089,7 +60815,6 @@
      "categories": [
       "anime-pilgrimage"
      ],
-     "price_band": "luxury",
      "guest_rating": null,
      "minutes_walk": 29,
      "distance_km": 1.79,
@@ -61246,7 +60971,6 @@
       "anime-pilgrimage",
       "general"
      ],
-     "price_band": "premium",
      "guest_rating": {
       "score": 8.1,
       "reviews": 6237,
@@ -61265,7 +60989,6 @@
       "capsule-cyberpunk",
       "anime-pilgrimage"
      ],
-     "price_band": "budget",
      "guest_rating": null,
      "minutes_walk": 18,
      "distance_km": 1.12,
@@ -61278,7 +61001,6 @@
      "categories": [
       "otaku-districts"
      ],
-     "price_band": "premium",
      "guest_rating": null,
      "minutes_walk": 23,
      "distance_km": 1.34,
@@ -61291,7 +61013,6 @@
      "categories": [
       "general"
      ],
-     "price_band": "budget",
      "guest_rating": {
       "score": 8.4,
       "reviews": 3461,
@@ -61309,7 +61030,6 @@
       "anime-pilgrimage",
       "general"
      ],
-     "price_band": "premium",
      "guest_rating": {
       "score": 9.1,
       "reviews": 538,
@@ -61355,7 +61075,6 @@
       "anime-pilgrimage",
       "general"
      ],
-     "price_band": "mid",
      "guest_rating": {
       "score": 8.7,
       "reviews": 1377,
@@ -61374,7 +61093,6 @@
       "ryokan",
       "general"
      ],
-     "price_band": "premium",
      "guest_rating": {
       "score": 9.4,
       "reviews": 3395,
@@ -61393,7 +61111,6 @@
       "ryokan",
       "general"
      ],
-     "price_band": "luxury",
      "guest_rating": {
       "score": 9.3,
       "reviews": 4781,
@@ -61411,7 +61128,6 @@
       "anime-pilgrimage",
       "general"
      ],
-     "price_band": "mid",
      "guest_rating": {
       "score": 8.3,
       "reviews": 3835,
@@ -61429,7 +61145,6 @@
       "anime-pilgrimage",
       "general"
      ],
-     "price_band": "mid",
      "guest_rating": {
       "score": 8.7,
       "reviews": 1784,
@@ -61502,7 +61217,6 @@
       "anime-pilgrimage",
       "general"
      ],
-     "price_band": "mid",
      "guest_rating": {
       "score": 7.6,
       "reviews": 45,
@@ -61520,7 +61234,6 @@
       "anime-pilgrimage",
       "general"
      ],
-     "price_band": "premium",
      "guest_rating": {
       "score": 8.7,
       "reviews": 4607,
@@ -61538,7 +61251,6 @@
       "anime-pilgrimage",
       "general"
      ],
-     "price_band": "luxury",
      "guest_rating": {
       "score": 8.6,
       "reviews": 954,
@@ -61555,7 +61267,6 @@
      "categories": [
       "general"
      ],
-     "price_band": "budget",
      "guest_rating": {
       "score": 8,
       "reviews": 4924,
@@ -61820,7 +61531,6 @@
       "anime-pilgrimage",
       "manga-sleepover"
      ],
-     "price_band": "mid",
      "guest_rating": null,
      "minutes_walk": 25,
      "distance_km": 1.36,
@@ -61865,7 +61575,6 @@
       "anime-pilgrimage",
       "ryokan"
      ],
-     "price_band": "mid",
      "guest_rating": null,
      "minutes_walk": 1,
      "distance_km": 0,
@@ -61879,7 +61588,6 @@
       "ryokan",
       "anime-pilgrimage"
      ],
-     "price_band": "budget",
      "guest_rating": {
       "score": 8.6,
       "reviews": 273,
@@ -62101,7 +61809,6 @@
    "neighbourhood": null,
    "lat": 35.7017217,
    "lng": 139.7509846,
-   "price_band": "mid",
    "price_note": "The official site of the house shows no nightly rate, so the price is the first offer the Booking.com page shows for the night of 11 January 2027: two capsule beds in one room for two people, 9,428 yen, or 8,486 yen with the member rate the page asks for a login for, the tax and the city tax extra.",
    "amenities": [],
    "guest_rating": {
@@ -62361,7 +62068,6 @@
    "neighbourhood": "Shinjuku",
    "lat": 35.690293,
    "lng": 139.708284,
-   "price_band": "budget",
    "price_note": "From approximately ¥3,000–¥5,000 per night",
    "amenities": [],
    "guest_rating": null,
@@ -63514,7 +63220,6 @@
    "neighbourhood": null,
    "lat": 35.3084376,
    "lng": 139.5335197,
-   "price_band": "premium",
    "price_note": "First price on the operator's room and rate page: one night with dinner and breakfast from 15,200 yen for the general public, while members of the school mutual aid pay 11,500 yen.",
    "amenities": [],
    "guest_rating": {
@@ -64809,7 +64514,6 @@
    "neighbourhood": "Akihabara",
    "lat": 35.697922,
    "lng": 139.770813,
-   "price_band": "budget",
    "price_note": "Approximately ¥3,000–¥5,000 per night — check official website for current rates",
    "amenities": [
     "breakfast"
@@ -65041,7 +64745,6 @@
    "neighbourhood": "Sakae",
    "lat": 35.170003,
    "lng": 136.903769,
-   "price_band": "budget",
    "price_note": "Price not stated on the page; band estimated from the hotel type.",
    "amenities": [
     "onsen",
@@ -65739,7 +65442,6 @@
    "neighbourhood": null,
    "lat": 34.2201658,
    "lng": 134.6329325,
-   "price_band": "mid",
    "price_note": "¥15,000–¥35,000 / person per night (meal plans vary; seasonal pricing)",
    "amenities": [
     "onsen",
@@ -65861,7 +65563,6 @@
    "neighbourhood": null,
    "lat": 35.7017397,
    "lng": 139.7760536,
-   "price_band": "premium",
    "price_note": "First price on the official site: the price list of the hotel gives the normal rate of the single room from 18,000 yen a night, the double from 29,000 yen and the deluxe twin from 44,000 yen, with the service charge and the tax included.",
    "amenities": [],
    "guest_rating": {
@@ -66839,7 +66540,6 @@
    "neighbourhood": null,
    "lat": 35.6945386,
    "lng": 139.7621372,
-   "price_band": "premium",
    "price_note": "First price on the official site: the price list gives the single room from 18,000 yen a night, the double from 29,000 yen and the deluxe twin from 44,000 yen, with the service charge and the tax included.",
    "amenities": [],
    "guest_rating": {
@@ -68244,7 +67944,6 @@
    "neighbourhood": null,
    "lat": 35.7031227,
    "lng": 139.7672108,
-   "price_band": "premium",
    "price_note": "First price on the official site: the price list gives the single room from 18,000 yen a night, the double from 29,000 yen and the deluxe twin from 44,000 yen, with the service charge and the tax included.",
    "amenities": [],
    "guest_rating": {
@@ -72981,7 +72680,6 @@
    "neighbourhood": null,
    "lat": 35.3099785,
    "lng": 139.5369422,
-   "price_band": "mid",
    "price_note": "First price on Rakuten Travel: the lowest rate of the house is 8,182 yen before tax and 9,000 yen with tax, for a room without breakfast. The plan page prices that room for two people at 9,000 to 9,500 yen per person with tax, so a room for two comes to about 18,000 yen with tax. The own site of the house asks 6,500 yen and up per person with breakfast.",
    "amenities": [],
    "guest_rating": {
@@ -73174,7 +72872,6 @@
    "neighbourhood": null,
    "lat": 35.3135045,
    "lng": 139.5399921,
-   "price_band": "budget",
    "price_note": "First price in the lodging list of the Kamakura city tourism association: this house together with the other B&B houses of the same owner, at a reference rate from 4,000 yen per night.",
    "amenities": [],
    "guest_rating": {
@@ -73912,7 +73609,6 @@
    "neighbourhood": "Kabukicho",
    "lat": 35.695305,
    "lng": 139.700797,
-   "price_band": "mid",
    "price_note": "From ¥5,000 per night (Single)",
    "amenities": [
     "breakfast"
@@ -74123,7 +73819,6 @@
    "neighbourhood": "Jimbocho",
    "lat": 35.695709,
    "lng": 139.756622,
-   "price_band": "mid",
    "price_note": "¥15,000–¥18,000 per person (weekdays) — higher on weekends",
    "amenities": [
     "sauna",
@@ -74924,7 +74619,6 @@
    "neighbourhood": null,
    "lat": 35.6484805,
    "lng": 139.6360531,
-   "price_band": "mid",
    "price_note": "First price on the official site: a single room in the main building is 10,890 yen a night, tax and service included, room only, and the twin in the annexe is 17,600 yen.",
    "amenities": [],
    "guest_rating": {
@@ -75230,7 +74924,6 @@
    "neighbourhood": null,
    "lat": 34.13918,
    "lng": 134.59078,
-   "price_band": "budget",
    "price_note": "¥4,400–¥6,050 / person per night (room only); breakfast add-on ¥550/person",
    "amenities": [
     "restaurant",
@@ -76858,7 +76551,6 @@
    "neighbourhood": "Ueno",
    "lat": 35.709404,
    "lng": 139.775803,
-   "price_band": "budget",
    "price_note": "¥2,500–¥4,500 / night (seasonal variation)",
    "amenities": [
     "onsen",
@@ -77107,7 +76799,6 @@
    "neighbourhood": null,
    "lat": 35.312954,
    "lng": 139.5356342,
-   "price_band": "mid",
    "price_note": "First price shown for a room on the Agoda booking page: from 13,182 yen for the night of 12 January 2027. The house is sold out for the night of 11 January 2027, so that night shows no price.",
    "amenities": [],
    "guest_rating": {
@@ -77582,7 +77273,6 @@
    "neighbourhood": "Dogo Onsen",
    "lat": 33.851842,
    "lng": 132.787252,
-   "price_band": "budget",
    "price_note": "Price not stated on the page; band estimated from the hotel type.",
    "amenities": [
     "restaurant"
@@ -79640,7 +79330,6 @@
    "neighbourhood": null,
    "lat": 36.141822,
    "lng": 137.2521647,
-   "price_band": "mid",
    "price_note": "First price on the official Takayama tourism guide: the single room for one person, 8,000 yen; the twin room for two people is 18,000 yen and up.",
    "amenities": [],
    "guest_rating": {
@@ -80681,7 +80370,6 @@
    "neighbourhood": "Futsukaichi Onsen",
    "lat": 33.489822,
    "lng": 130.514067,
-   "price_band": "premium",
    "price_note": "Approx. ¥30,000+ per person per night (meals included); rates vary by wing, season, and plan",
    "amenities": [
     "onsen",
@@ -81894,7 +81582,6 @@
    "neighbourhood": "Dogo Onsen",
    "lat": 33.850609,
    "lng": 132.787125,
-   "price_band": "premium",
    "price_note": "¥20,000–¥50,000 per person per night (dinner + breakfast) / ¥20,000–¥50,000 per person per night (dinner + breakfast included)",
    "amenities": [
     "restaurant",
@@ -82008,7 +81695,6 @@
    "neighbourhood": "Aobadai",
    "lat": 35.649101,
    "lng": 139.692276,
-   "price_band": "mid",
    "price_note": "¥10,000–¥20,000/night depending on season and room type / From approx. ¥10,000–¥20,000/night (breakfast sometimes included; varies by season)",
    "amenities": [
     "sauna",
@@ -86950,7 +86636,6 @@
    "neighbourhood": null,
    "lat": 36.1399758,
    "lng": 137.2625803,
-   "price_band": "premium",
    "price_note": "First price on the official Takayama tourism guide: one night with dinner and breakfast, tax and service included, from 15,500 yen.",
    "amenities": [],
    "guest_rating": {
@@ -88677,7 +88362,6 @@
    "neighbourhood": null,
    "lat": 35.7161502,
    "lng": 139.7946952,
-   "price_band": "mid",
    "price_note": "The official site of the house shows the rooms without a rate, so the price is the first room price the Booking.com page shows for the night of 11 January 2027: 14,040 yen before the discount, 11,934 yen with it, for one room with two adults.",
    "amenities": [],
    "guest_rating": {
@@ -89364,7 +89048,6 @@
    "neighbourhood": "Awaji Island",
    "lat": 34.569258,
    "lng": 135.000649,
-   "price_band": "premium",
    "price_note": "Price not stated on the page; band estimated from the hotel type.",
    "amenities": [
     "breakfast"
@@ -89634,7 +89317,6 @@
    "neighbourhood": "Daiba",
    "lat": 35.625093,
    "lng": 139.771854,
-   "price_band": "premium",
    "price_note": "¥25,000–¥80,000+ per room per night (varies by floor and season)",
    "amenities": [
     "restaurant",
@@ -90239,7 +89921,6 @@
    "neighbourhood": null,
    "lat": 35.3073508,
    "lng": 139.552229,
-   "price_band": "budget",
    "price_note": "First price on the official site: the small bed in the mixed dormitory is 4,100 yen per night, tax included. A four and a half mat room for one or two people is 11,100 yen.",
    "amenities": [],
    "guest_rating": {
@@ -90513,7 +90194,6 @@
    "neighbourhood": null,
    "lat": 36.1469119,
    "lng": 137.2515831,
-   "price_band": "budget",
    "price_note": "First price on the official site: the dormitory bed for one person is 4,200 yen, tax included; the single room is 5,400 yen.",
    "amenities": [],
    "guest_rating": {
@@ -91556,7 +91236,6 @@
    "neighbourhood": null,
    "lat": 35.3136418,
    "lng": 139.5354552,
-   "price_band": "mid",
    "price_note": "First price shown for a room on the Agoda list of hotels in Kamakura for the night of 11 January 2027, one room and two adults: about 12,455 yen per night. The official site shows the room types but no price without a date.",
    "amenities": [],
    "guest_rating": {
@@ -94581,7 +94260,6 @@
    "neighbourhood": "Akasaka",
    "lat": 35.672611,
    "lng": 139.738983,
-   "price_band": "mid",
    "price_note": "¥10,000–¥13,000 per night (~$65–$85 USD)",
    "amenities": [],
    "guest_rating": null,
@@ -94978,7 +94656,6 @@
    "neighbourhood": null,
    "lat": 36.1450406,
    "lng": 137.2523345,
-   "price_band": "premium",
    "price_note": "First price on the official Takayama tourism guide: one night with dinner and breakfast, tax and service included, from 18,480 yen, plus 150 yen bath tax.",
    "amenities": [],
    "guest_rating": {
@@ -95612,7 +95289,6 @@
    "neighbourhood": null,
    "lat": 35.484862,
    "lng": 138.777877,
-   "price_band": "premium",
    "price_note": "From ¥17,500 per person (4 guests) — varies by season",
    "amenities": [
     "restaurant",
@@ -96273,7 +95949,6 @@
    "neighbourhood": null,
    "lat": 36.1433951,
    "lng": 137.2531737,
-   "price_band": "budget",
    "price_note": "First price on the official booking page of the inn: the Japanese-style room with the shared bathroom and toilet for one person, from 6,050 yen per night (tax included).",
    "amenities": [],
    "guest_rating": {
@@ -99392,7 +99067,6 @@
    "neighbourhood": null,
    "lat": 36.1431069,
    "lng": 137.2573813,
-   "price_band": "mid",
    "price_note": "First price shown for a room on the Agoda booking page for the night of 11 January 2027: about 13,636 yen per night; the chain site itself could not be read by machine.",
    "amenities": [],
    "guest_rating": {
@@ -99968,7 +99642,6 @@
    "neighbourhood": null,
    "lat": 35.7181744,
    "lng": 139.8016688,
-   "price_band": "mid",
    "price_note": "First price on the official booking engine of the hotel: the room without meals for two adults is 12,027 yen for members and 12,660 yen with tax and fees; the Booking.com page for the night of 11 January 2027 shows the same room at 13,664 yen, so that figure is the one the band is taken from.",
    "amenities": [],
    "guest_rating": {
@@ -100318,7 +99991,6 @@
    "neighbourhood": "Shirabiso Highlands",
    "lat": 35.433962,
    "lng": 138.028442,
-   "price_band": "premium",
    "price_note": "Price not stated on the page; band estimated from the hotel type.",
    "amenities": [
     "onsen",
@@ -100614,7 +100286,6 @@
    "neighbourhood": null,
    "lat": 35.6598735,
    "lng": 139.6674653,
-   "price_band": "mid",
    "price_note": "The official rate page no longer prints the rates, they sit in a picture, and the archived copy of the same page from October 2026 gives them: 4,500 yen for a three-hour rest and 9,000 yen and up for the night from 22:00 to 10:00, and the price taken is the overnight one.",
    "amenities": [],
    "guest_rating": {
@@ -101098,7 +100769,6 @@
    "neighbourhood": null,
    "lat": 35.0358912,
    "lng": 138.937904,
-   "price_band": "mid",
    "price_note": "First price on the official site price table: 11,000 yen for one night in a semi double room with the set dinner (one person).",
    "amenities": [],
    "guest_rating": {
@@ -103553,7 +103223,6 @@
    "neighbourhood": null,
    "lat": 33.520934,
    "lng": 130.533659,
-   "price_band": "mid",
    "price_note": "Price not stated on the page; band estimated from the hotel type.",
    "amenities": [
     "restaurant",
@@ -104388,7 +104057,6 @@
    "neighbourhood": "Lake Shikaribetsu",
    "lat": 43.2735924,
    "lng": 143.1053729,
-   "price_band": "mid",
    "price_note": "Price not stated on the page; band estimated from the hotel type.",
    "amenities": [
     "onsen",
@@ -104463,7 +104131,6 @@
    "neighbourhood": "Meguro",
    "lat": 35.63207,
    "lng": 139.713644,
-   "price_band": "luxury",
    "price_note": "From approx. $770/night (suites); breakfast available separately or on package / From approx. $770/night for standard suites; larger suites significantly higher",
    "amenities": [
     "sauna",
@@ -105542,7 +105209,6 @@
    "neighbourhood": null,
    "lat": 35.695563,
    "lng": 139.702277,
-   "price_band": "mid",
    "price_note": "¥12,000–¥35,000 / night (Godzilla View rooms at premium)",
    "amenities": [],
    "guest_rating": null,
@@ -112556,7 +112222,6 @@
    "neighbourhood": null,
    "lat": 35.705343,
    "lng": 139.7424465,
-   "price_band": "premium",
    "price_note": "The official site of the group lists the hotel but prints no rate, so the price is the first room the Booking.com page shows for the night of 11 January 2027: the standard double on the ground floor for two people at 20,600 yen, with the tax included and the city tax extra.",
    "amenities": [],
    "guest_rating": {
@@ -115764,7 +115429,6 @@
    "neighbourhood": null,
    "lat": 35.6967393,
    "lng": 139.7739277,
-   "price_band": "mid",
    "price_note": "First price on the official booking engine for the night of 11 January 2027: the modern double room for one adult in one room, tax and the charges included, comes to 14,380 yen for the night.",
    "amenities": [],
    "guest_rating": {
@@ -119942,7 +119606,6 @@
    "neighbourhood": null,
    "lat": 35.0288034,
    "lng": 138.9289211,
-   "price_band": "budget",
    "price_note": "The official site of the group is under maintenance, so the price is the first nightly price the Agoda booking page shows for January 2027 (about 7,898 yen; the night of 11 January is already full).",
    "amenities": [],
    "guest_rating": {
@@ -120061,7 +119724,6 @@
    "neighbourhood": null,
    "lat": 35.03447,
    "lng": 138.9416617,
-   "price_band": "premium",
    "price_note": "The official site of the group is under maintenance, so the price is the first one the Agoda booking page shows for the night of 11 January 2027: about 18,800 yen per night.",
    "amenities": [],
    "guest_rating": {
@@ -120943,7 +120605,6 @@
    "neighbourhood": null,
    "lat": 35.0352579,
    "lng": 138.9292927,
-   "price_band": "luxury",
    "price_note": "The official site of the group is under maintenance, so the price is the first one the Agoda booking page shows for the night of 11 January 2027: about 30,600 yen per night.",
    "amenities": [],
    "guest_rating": {
@@ -121166,7 +120827,6 @@
    "neighbourhood": "Shimogyo",
    "lat": 34.996374,
    "lng": 135.766303,
-   "price_band": "mid",
    "price_note": "Price not stated on the page; band estimated from the hotel type.",
    "amenities": [
     "manga-library"
@@ -124860,7 +124520,6 @@
    "neighbourhood": null,
    "lat": 35.0357262,
    "lng": 138.9389874,
-   "price_band": "luxury",
    "price_note": "First price on the official booking engine of the inn for the night of 11 January 2027: the standard plan with dinner and breakfast, 50,200 yen for the room for two people (49,800 yen for members); the breakfast-only plan starts at 35,200 yen.",
    "amenities": [],
    "guest_rating": {
@@ -124986,7 +124645,6 @@
    "neighbourhood": null,
    "lat": 35.6935557,
    "lng": 139.7077718,
-   "price_band": "mid",
    "price_note": "First price on the official booking system of the hostel: one bed in the dormitory of ten beds for men is 10,890 yen for a night on 6 December 2026, and 10,296 yen in the smaller dormitory; the calendar of the site could not be moved to 11 January 2027, so the rate of that night was not read.",
    "amenities": [],
    "guest_rating": {
@@ -125205,7 +124863,6 @@
    "neighbourhood": "Hibiya",
    "lat": 35.671899,
    "lng": 139.758985,
-   "price_band": "luxury",
    "price_note": "¥50,000–¥120,000+ per room per night · Suites from ¥200,000",
    "amenities": [
     "restaurant",
@@ -126235,7 +125892,6 @@
    "neighbourhood": null,
    "lat": 35.3101042,
    "lng": 139.534748,
-   "price_band": "budget",
    "price_note": "First price on the official site of the guesthouse: a bed in the dormitory from 3,500 yen per night, the price in the title of the page. The live site does not open from this machine, so the price was read on the archived copy of the same page from March 2026.",
    "amenities": [],
    "guest_rating": {
@@ -126658,7 +126314,6 @@
    "neighbourhood": null,
    "lat": 35.0324248,
    "lng": 138.9275993,
-   "price_band": "luxury",
    "price_note": "The booking engine of the hotel shows 18,150 yen per person for the standard one-night-two-meal plan when two people share a room, so about 36,300 yen for the room (bath tax extra).",
    "amenities": [],
    "guest_rating": {
@@ -126784,7 +126439,6 @@
    "neighbourhood": null,
    "lat": 35.0332186,
    "lng": 138.9411012,
-   "price_band": "premium",
    "price_note": "The official site is behind a bot wall, so the price is the first one on the Agoda booking page for the night of 11 January 2027: about 23,108 yen per night.",
    "amenities": [],
    "guest_rating": {
@@ -128827,7 +128481,6 @@
    "neighbourhood": null,
    "lat": 35.3053036,
    "lng": 139.5319086,
-   "price_band": "premium",
    "price_note": "First price in the lodging table of the Kamakura City Tourism Association: one night with breakfast from 20,350 yen. The page of the same guide for this hotel puts the twin room at 14,500 yen per person for two people.",
    "amenities": [],
    "guest_rating": {
@@ -129020,7 +128673,6 @@
    "neighbourhood": null,
    "lat": 35.3102663,
    "lng": 139.5340643,
-   "price_band": "mid",
    "price_note": "First price in the lodging table of the Kamakura City Tourism Association: room only from 9,000 yen per person for the private room plan, and the whole house can also be taken on its own.",
    "amenities": [],
    "guest_rating": {
@@ -130414,7 +130066,6 @@
    "neighbourhood": null,
    "lat": 35.6742673,
    "lng": 139.6677132,
-   "price_band": "luxury",
    "price_note": "First price on the booking system of the hotel itself: the double room for one to three people, 35,200 yen a night with tax included, and 28,160 yen for members. The page kept its own default dates instead of 11 January 2027, so this is the usual rate of that room.",
    "amenities": [],
    "guest_rating": {
@@ -131667,7 +131318,6 @@
    "neighbourhood": null,
    "lat": 35.697005,
    "lng": 139.7518968,
-   "price_band": "premium",
    "price_note": "The official site shows the rooms but no rate, so the price is the first room the Booking.com page shows for the night of 11 January 2027: the non-smoking single room at 20,295 yen, or 16,804 yen with the member rate the page asks for a login for.",
    "amenities": [],
    "guest_rating": {
@@ -133109,7 +132759,6 @@
    "neighbourhood": null,
    "lat": 35.0380205,
    "lng": 138.9358031,
-   "price_band": "mid",
    "price_note": "The official site only lists the day bath fees, so the price is the first one on the Agoda booking page for the night of 11 January 2027: about 13,959 yen per night.",
    "amenities": [],
    "guest_rating": {
@@ -135207,7 +134856,6 @@
    "neighbourhood": null,
    "lat": 36.140569,
    "lng": 137.2549535,
-   "price_band": "budget",
    "price_note": "First price shown for a room on the Trip.com booking page for the night of 11 January 2027: about 4,892 yen per night, the lowest rate the page gives for a bed in the dorm.",
    "amenities": [],
    "guest_rating": {
@@ -135617,7 +135265,6 @@
    "neighbourhood": "Ginzan Onsen",
    "lat": 38.569773,
    "lng": 140.531263,
-   "price_band": "mid",
    "price_note": "Price not stated on the page; band estimated from the hotel type.",
    "amenities": [
     "onsen",
@@ -141255,7 +140902,6 @@
    "neighbourhood": null,
    "lat": 36.1422626,
    "lng": 137.2563997,
-   "price_band": "premium",
    "price_note": "First price on the official booking engine of the inn: the standard room with the half-open-air bath for one person, 22,000 yen per night (tax included). The suites go up to 42,900 yen.",
    "amenities": [],
    "guest_rating": {
@@ -141506,7 +141152,6 @@
    "neighbourhood": "Kamimura",
    "lat": 35.4091161,
    "lng": 137.9760035,
-   "price_band": "premium",
    "price_note": "From ¥39,000/person (dinner + breakfast included)",
    "amenities": [
     "breakfast"
@@ -141601,7 +141246,6 @@
    "neighbourhood": "Kanda",
    "lat": 35.693826,
    "lng": 139.764562,
-   "price_band": "budget",
    "price_note": "Approximately ¥3,500–¥5,500 per night",
    "amenities": [],
    "guest_rating": null,
@@ -143840,7 +143484,6 @@
    "neighbourhood": null,
    "lat": 36.1434472,
    "lng": 137.2544472,
-   "price_band": "budget",
    "price_note": "First price on the official Takayama tourism guide: one night with breakfast, tax included, from 5,430 yen.",
    "amenities": [],
    "guest_rating": {
@@ -146494,7 +146137,6 @@
    "neighbourhood": "Musashi-Koganei",
    "lat": 35.703754,
    "lng": 139.503738,
-   "price_band": "budget",
    "price_note": "From ¥6,000–¥12,000 per person per night / From approximately ¥6,000–¥12,000 per person per night",
    "amenities": [
     "breakfast"
@@ -146773,7 +146415,6 @@
    "neighbourhood": null,
    "lat": 35.6643822,
    "lng": 139.6713409,
-   "price_band": "premium",
    "price_note": "First price on the official booking engine for the night of 11 January 2027: the early-bird plan for a superior double bedroom, room only, tax and fee included, about 22,050 yen for one room for two people.",
    "amenities": [],
    "guest_rating": {
@@ -147126,7 +146767,6 @@
    "neighbourhood": null,
    "lat": 35.178056,
    "lng": 133.092093,
-   "price_band": "budget",
    "price_note": "From ¥5,500 per person/night (breakfast ¥1,100 additional) / From ¥5,500 per person/night; breakfast ¥1,100 additional",
    "amenities": [
     "restaurant",
@@ -147202,7 +146842,6 @@
    "neighbourhood": null,
    "lat": 34.679507,
    "lng": 135.834072,
-   "price_band": "premium",
    "price_note": "Price not stated on the page; band estimated from the hotel type.",
    "amenities": [
     "restaurant"
@@ -147726,7 +147365,6 @@
    "neighbourhood": null,
    "lat": 35.0270152,
    "lng": 138.9317054,
-   "price_band": "premium",
    "price_note": "First price on the official booking page of the hotel: 22,000 yen for one room for one night with breakfast and dinner included (tax included).",
    "amenities": [],
    "guest_rating": {
@@ -147846,7 +147484,6 @@
    "neighbourhood": null,
    "lat": 37.913877,
    "lng": 139.062995,
-   "price_band": "mid",
    "price_note": "Price not stated on the page; band estimated from the hotel type.",
    "amenities": [
     "restaurant",
@@ -148171,7 +147808,6 @@
    "neighbourhood": "Akihabara",
    "lat": 35.701043,
    "lng": 139.770652,
-   "price_band": "premium",
    "price_note": "Price not stated on the page; band estimated from the hotel type.",
    "amenities": [
     "restaurant",
@@ -148406,7 +148042,6 @@
    "neighbourhood": "Ginzan Onsen",
    "lat": 38.569371,
    "lng": 140.531532,
-   "price_band": "premium",
    "price_note": "Price not stated on the page; band estimated from the hotel type.",
    "amenities": [
     "breakfast",
@@ -150820,7 +150455,6 @@
    "neighbourhood": null,
    "lat": 35.714869,
    "lng": 139.7948483,
-   "price_band": "luxury",
    "price_note": "The official site of the hotel shows the plans but no rate for a fixed night, so the price is the first room price the Booking.com page shows for the night of 11 January 2027: 32,235 yen for one room with two adults, taxes and fees included.",
    "amenities": [],
    "guest_rating": {
@@ -151599,7 +151233,6 @@
    "neighbourhood": null,
    "lat": 37.3669586,
    "lng": 139.9137587,
-   "price_band": "premium",
    "price_note": "From ¥15,400 per person per night (dinner + breakfast included)",
    "amenities": [
     "breakfast",
@@ -151779,7 +151412,6 @@
    "neighbourhood": null,
    "lat": 34.257797,
    "lng": 134.675644,
-   "price_band": "premium",
    "price_note": "From ¥35,200 for 2 guests (dinner + breakfast included) / From ¥35,200 for 2 guests (dinner + breakfast included; ~¥17,600/person)",
    "amenities": [
     "restaurant",
@@ -153578,7 +153210,6 @@
    "neighbourhood": "Iwaya",
    "lat": 34.5829532,
    "lng": 135.0196238,
-   "price_band": "mid",
    "price_note": "From ¥12,800 / person per night (dinner & breakfast plan; seasonal variation)",
    "amenities": [
     "breakfast",
@@ -153650,7 +153281,6 @@
    "neighbourhood": null,
    "lat": 35.690552,
    "lng": 139.7066339,
-   "price_band": "mid",
    "price_note": "First price on the official site: the comfort type room for a night starts at 13,800 yen and the same room for a short rest is 7,300 yen, while the petit type is 11,800 yen for a night.",
    "amenities": [],
    "guest_rating": {
@@ -154019,7 +153649,6 @@
    "neighbourhood": null,
    "lat": 35.311016,
    "lng": 139.5457,
-   "price_band": "budget",
    "price_note": "First price shown for a room on the Agoda list of hotels in Kamakura for the night of 11 January 2027, one room and two adults: about 3,813 yen per night. The official site has no price table.",
    "amenities": [],
    "guest_rating": {
@@ -154196,7 +153825,6 @@
    "neighbourhood": null,
    "lat": 35.31575,
    "lng": 139.549667,
-   "price_band": "budget",
    "price_note": "First price on the official site: a bed in the shared dormitory is 3,000 yen to 4,500 yen per night.",
    "amenities": [],
    "guest_rating": {
@@ -155126,7 +154754,6 @@
    "neighbourhood": "Tenjin",
    "lat": 33.592392,
    "lng": 130.396729,
-   "price_band": "mid",
    "price_note": "¥9,000–¥15,000 / room per night; breakfast ¥2,000 / adult",
    "amenities": [
     "restaurant",
@@ -155374,7 +155001,6 @@
    "neighbourhood": "Shinsaibashi",
    "lat": 34.67405,
    "lng": 135.504499,
-   "price_band": "mid",
    "price_note": "Price not stated on the page; band estimated from the hotel type.",
    "amenities": [
     "restaurant"
@@ -155931,7 +155557,6 @@
    "neighbourhood": "Shibu Onsen",
    "lat": 36.73473,
    "lng": 138.432931,
-   "price_band": "premium",
    "price_note": "¥20,000–¥35,000 per person per night (dinner + breakfast included) / From approx. ¥20,000–¥35,000 per person per night (dinner + breakfast included)",
    "amenities": [
     "onsen",
@@ -156115,7 +155740,6 @@
    "neighbourhood": null,
    "lat": 35.6978576,
    "lng": 139.7736719,
-   "price_band": "premium",
    "price_note": "The official site of the hotel shows the rooms but no rate, so the price is the first room the Booking.com page shows for the night of 11 January 2027: the economy double room for two people at 16,970 yen, with the tax and the city tax not included in that offer.",
    "amenities": [],
    "guest_rating": {
@@ -156664,7 +156288,6 @@
    "neighbourhood": null,
    "lat": 35.6638117,
    "lng": 139.7314079,
-   "price_band": "premium",
    "price_note": "First price in the list of the Minato city tourism association: a single room from 22,000 yen, the twin room from 37,000 yen. The guide page has moved since and answers with an error page now, so the price was read there on 5 December 2026; the site of the hotel and its booking pages show the same room types.",
    "amenities": [],
    "guest_rating": {
@@ -156922,7 +156545,6 @@
    "neighbourhood": null,
    "lat": 36.1423117,
    "lng": 137.2515629,
-   "price_band": "premium",
    "price_note": "First price shown for a room on the Agoda booking page for the night of 11 January 2027: about 19,046 yen per night; the official site lists the room types but sends the booking to another site.",
    "amenities": [],
    "guest_rating": {
@@ -157403,7 +157025,6 @@
    "neighbourhood": null,
    "lat": 35.714287,
    "lng": 139.7942957,
-   "price_band": "premium",
    "price_note": "The official site of the hotel sends the bookings to its own system without a readable rate, so the price is the first room price the Booking.com page shows for the night of 11 January 2027: 20,284 yen for one room with two adults.",
    "amenities": [],
    "guest_rating": {
@@ -158405,7 +158026,6 @@
    "neighbourhood": null,
    "lat": 36.1433146,
    "lng": 137.2555066,
-   "price_band": "premium",
    "price_note": "The official site lists the five tatami rooms and the accommodation tax table but keeps the rate inside its booking route, so no first room price could be read there; the Trip.com page for the inn publishes an average price of about 25,086 yen per night, and that figure is what the band is taken from.",
    "amenities": [],
    "guest_rating": {
@@ -159050,7 +158670,6 @@
    "neighbourhood": null,
    "lat": 36.143576,
    "lng": 137.261017,
-   "price_band": "premium",
    "price_note": "Neither Rakuten Travel nor Jalan has a page for the house and its own site only leads to a booking widget, so the figure is the one we already hold from the Trip.com page of the same house at 2-70 Baba-cho: about 26,677 yen for the night as the average of its property table.",
    "amenities": [],
    "guest_rating": {
@@ -159967,7 +159586,6 @@
    "neighbourhood": null,
    "lat": 35.7123917,
    "lng": 139.7960236,
-   "price_band": "premium",
    "price_note": "The official site shows the rooms but no rate, so the price is the first room price the Booking.com page shows for the night of 11 January 2027: 26,315 yen before the member discount, 23,684 yen with it, for one room with two adults.",
    "amenities": [],
    "guest_rating": {
@@ -160333,7 +159951,6 @@
    "neighbourhood": null,
    "lat": 36.144838,
    "lng": 137.2531457,
-   "price_band": "mid",
    "price_note": "First price on the official Takayama tourism guide: one night with dinner and breakfast, tax and service included, from 15,000 yen.",
    "amenities": [],
    "guest_rating": {
@@ -164190,7 +163807,6 @@
    "neighbourhood": null,
    "lat": 35.7160072,
    "lng": 139.7948316,
-   "price_band": "mid",
    "price_note": "The official site of the hostel sends the bookings to its own fastbooking page without a readable rate, so the price is the first room price the Booking.com page shows for the night of 11 January 2027: 9,523 yen for one room with two adults.",
    "amenities": [],
    "guest_rating": {
@@ -164441,7 +164057,6 @@
    "neighbourhood": null,
    "lat": 35.6761505,
    "lng": 139.6766765,
-   "price_band": "budget",
    "price_note": "First price on the official site: the single room, with its own bath and a card-key lock, is 7,000 yen a night, and the double room is 8,000 yen.",
    "amenities": [],
    "guest_rating": {
@@ -164686,7 +164301,6 @@
    "neighbourhood": null,
    "lat": 35.6949879,
    "lng": 139.7564448,
-   "price_band": "budget",
    "price_note": "First price on the official site: the shared dormitory bed with the common toilet and shower is shown from 2,800 yen a night, while the private rooms start at 5,000 yen for a single and 7,600 yen for a double.",
    "amenities": [],
    "guest_rating": {
@@ -166151,7 +165765,6 @@
    "neighbourhood": null,
    "lat": 35.0320028,
    "lng": 138.9321924,
-   "price_band": "premium",
    "price_note": "First price on the official booking page of the inn for the night of 11 January 2027: the cheapest plan, the room without a bath, 27,400 yen for the room for two people (13,700 yen per adult), tax included.",
    "amenities": [],
    "guest_rating": {
@@ -166345,7 +165958,6 @@
    "neighbourhood": "Nukabira Onsen",
    "lat": 43.36602,
    "lng": 143.190887,
-   "price_band": "mid",
    "price_note": "Price not stated on the page; band estimated from the hotel type.",
    "amenities": [
     "onsen",
@@ -166507,7 +166119,6 @@
    "neighbourhood": null,
    "lat": 35.0389935,
    "lng": 138.9342423,
-   "price_band": "luxury",
    "price_note": "The rooms and restaurant pages of the official site are behind a bot wall, so the price is the first one on the Agoda booking page for the night of 11 January 2027: about 79,090 yen per night.",
    "amenities": [],
    "guest_rating": {
@@ -167204,7 +166815,6 @@
    "neighbourhood": "Shima Onsen",
    "lat": 36.6863058,
    "lng": 138.773405,
-   "price_band": "premium",
    "price_note": "¥20,000–¥45,000 per person per night (dinner + breakfast)",
    "amenities": [
     "breakfast"
@@ -167685,7 +167295,6 @@
    "neighbourhood": null,
    "lat": 35.7023446,
    "lng": 139.7525446,
-   "price_band": "premium",
    "price_note": "First price on the official booking engine for the night of 11 January 2027: the cheapest plan for one adult in one room, tax and service charge included, comes to 26,809 yen for the night.",
    "amenities": [],
    "guest_rating": {
@@ -168723,7 +168332,6 @@
    "neighbourhood": "Shibuya",
    "lat": 35.659833,
    "lng": 139.695436,
-   "price_band": "mid",
    "price_note": "¥8,000–¥35,000 per room per night (varies by room type and season)",
    "amenities": [
     "restaurant",
@@ -170349,7 +169957,6 @@
    "neighbourhood": null,
    "lat": 35.6937171,
    "lng": 139.7039662,
-   "price_band": "budget",
    "price_note": "First price on the official booking system of the hotel: the men's capsule on the discount rate is 4,964 yen for a night and the same capsule on the normal rate is 5,505 yen, both for the night of 6 December 2026; the calendar of the site could not be moved to 11 January 2027, so the rate of that night was not read.",
    "amenities": [],
    "guest_rating": {
@@ -171184,7 +170791,6 @@
    "neighbourhood": "Shirakawa-go",
    "lat": 36.2621673,
    "lng": 136.9061357,
-   "price_band": "premium",
    "price_note": "Price not stated on the page; band estimated from the hotel type.",
    "amenities": [
     "breakfast"
@@ -174688,7 +174294,6 @@
    "neighbourhood": null,
    "lat": 35.6952392,
    "lng": 139.760469,
-   "price_band": "premium",
    "price_note": "First price on the official site: the booking widget at the top of the page shows the direct rate of the cheapest room for one adult as 28,900 yen a night, on the dates the page itself keeps, 5 to 6 December 2026.",
    "amenities": [],
    "guest_rating": {
@@ -175461,7 +175066,6 @@
    "neighbourhood": null,
    "lat": 36.1403822,
    "lng": 137.2544523,
-   "price_band": "mid",
    "price_note": "First price on the official Takayama tourism guide: one night with breakfast, tax and service included, from 8,800 yen.",
    "amenities": [],
    "guest_rating": {
@@ -176929,7 +176533,6 @@
    "neighbourhood": null,
    "lat": 36.1403988,
    "lng": 137.2536161,
-   "price_band": "mid",
    "price_note": "First price shown for a room on the Agoda booking page for the night of 11 January 2027: about 11,974 yen per night; the official site lists the room types but shows the price only inside its booking widget.",
    "amenities": [],
    "guest_rating": {
@@ -178715,7 +178318,6 @@
    "neighbourhood": null,
    "lat": 36.1509788,
    "lng": 137.2826711,
-   "price_band": "budget",
    "price_note": "First price shown for a room on the Agoda booking page for the night of 11 January 2027: about 5,650 yen per night. The official site and the official Takayama tourism guide show no price of their own.",
    "amenities": [],
    "guest_rating": {
@@ -180208,7 +179810,6 @@
    "neighbourhood": "Hamamatsucho",
    "lat": 35.654663,
    "lng": 139.76216,
-   "price_band": "mid",
    "price_note": "¥7,000–¥18,000 per room per night (varies by season and room type)",
    "amenities": [
     "manga-library",
@@ -180586,7 +180187,6 @@
    "neighbourhood": "Island City",
    "lat": 33.663704,
    "lng": 130.416656,
-   "price_band": "mid",
    "price_note": "Price not stated on the page; band estimated from the hotel type.",
    "amenities": [
     "sauna",
@@ -182673,7 +182273,6 @@
    "neighbourhood": "Shibuya",
    "lat": 35.662236,
    "lng": 139.699795,
-   "price_band": "budget",
    "price_note": "Approximately ¥5,000–¥10,000 per night — varies by season",
    "amenities": [],
    "guest_rating": null,
@@ -185770,7 +185369,6 @@
    "neighbourhood": "Marunouchi",
    "lat": 35.681252,
    "lng": 139.767242,
-   "price_band": "luxury",
    "price_note": "From approximately ¥65,000 per night (varies by season and room type)",
    "amenities": [
     "onsen",
@@ -186879,7 +186477,6 @@
    "neighbourhood": null,
    "lat": 36.1385248,
    "lng": 137.2531234,
-   "price_band": "mid",
    "price_note": "First price on the official site: on weekdays 15,000 yen for one to five people in one of the four private rooms; on the night before a holiday 20,000 yen.",
    "amenities": [],
    "guest_rating": {
@@ -187279,7 +186876,6 @@
    "neighbourhood": null,
    "lat": 35.0229109,
    "lng": 138.8984242,
-   "price_band": "budget",
    "price_note": "First price on the official site: the room for two to four people without meals, 4,700 yen per adult (tax included); the business plan without meals starts at 4,500 yen.",
    "amenities": [],
    "guest_rating": {
@@ -191145,7 +190741,6 @@
    "neighbourhood": null,
    "lat": 35.7014227,
    "lng": 139.7733503,
-   "price_band": "budget",
    "price_note": "First price on the official site: the stay is shown from 5,633 yen per person per night, and the rooms are sold per person, so that is the figure the site gives for one night.",
    "amenities": [],
    "guest_rating": {
@@ -192979,7 +192574,6 @@
    "neighbourhood": null,
    "lat": 34.272881,
    "lng": 134.669876,
-   "price_band": "luxury",
    "price_note": "¥38,500–¥42,900 per person/night (dinner + breakfast); seasonal plan variations / ¥38,500–¥42,900 / person per night (dinner and breakfast included; seasonal plans vary)",
    "amenities": [
     "onsen",
@@ -193718,7 +193312,6 @@
    "neighbourhood": null,
    "lat": 34.341793,
    "lng": 134.050807,
-   "price_band": "mid",
    "price_note": "Price not stated on the page; band estimated from the hotel type.",
    "amenities": [],
    "guest_rating": null,
@@ -194356,7 +193949,6 @@
    "neighbourhood": "Futami-cho",
    "lat": 33.6838714,
    "lng": 132.6329282,
-   "price_band": "budget",
    "price_note": "Price not stated on the page; band estimated from the hotel type.",
    "amenities": [
     "parking"
@@ -195014,7 +194606,6 @@
    "neighbourhood": null,
    "lat": 35.020342,
    "lng": 138.897412,
-   "price_band": "mid",
    "price_note": "From ¥15,000 per person per night (dinner + breakfast)",
    "amenities": [
     "onsen",
@@ -195479,7 +195070,6 @@
    "neighbourhood": "Minatomirai",
    "lat": 35.456123,
    "lng": 139.638321,
-   "price_band": "mid",
    "price_note": "Price not stated on the page; band estimated from the hotel type.",
    "amenities": [
     "onsen",

@@ -61,7 +61,7 @@ const kmBetween = (a, b) => {
 
 // ---------------------------------------------------------------- hotels
 const HOTEL_BANK_FIELDS = ['styles_confirmed', 'nightly_usd_min', 'nightly_usd_max', 'agoda_hotel_id', 'google_place_id', 'pet_friendly', 'allows_children',
-  'children_note', 'is_capsule', 'gender_policy', 'nearest_station', 'station_walk_min', 'checkin_note', 'luggage_note', 'planner_eligible'];
+  'children_note', 'is_capsule', 'gender_policy', 'nearest_station', 'station_walk_min', 'checkin_note', 'luggage_note', 'planner_eligible', 'quality_class'];
 const hotelsOut = hotels.map((h) => {
   const places = (h.location_ids || []).map((x) => {
     const l = locById.get(x.id);
@@ -107,7 +107,6 @@ const hotelsOut = hotels.map((h) => {
     neighbourhood: h.neighbourhood || null,
     lat: h.lat,
     lng: h.lng,
-    price_band: h.price_band,
     price_note: h.price_note || null,
     amenities: h.amenities || [],
     guest_rating: h.guest_rating || null,
@@ -148,7 +147,6 @@ const locationsOut = locations.map((l) => {
       name_en: h?.name_en || null,
       name_jp: h?.name_jp || null,
       categories: h?.categories || [],
-      price_band: h?.price_band || null,
       guest_rating: h?.guest_rating ? { score: h.guest_rating.score, reviews: h.guest_rating.reviews, platform: h.guest_rating.platform } : null,
       minutes_walk: inHotel ? inHotel.minutes_walk : w ? w.minutes_walk : null,
       distance_km: h && typeof h.lat === 'number' ? +kmBetween(h, l).toFixed(2) : null,
@@ -287,7 +285,6 @@ const index = {
     hotel_categories: [...countBy(hotelsOut, (h) => h.categories)].map(([id, count]) => ({ id, count })).sort((a, b) => b.count - a.count || a.id.localeCompare(b.id)),
     hotel_interests: [...countBy(hotelsOut, (h) => h.interests)].map(([id, count]) => ({ id, count })).sort((a, b) => b.count - a.count || a.id.localeCompare(b.id)),
     location_interests: [...countBy(locationsOut, (l) => l.interests)].map(([id, count]) => ({ id, count })).sort((a, b) => b.count - a.count || a.id.localeCompare(b.id)),
-    price_bands: [...countBy(hotelsOut, (h) => [h.price_band || 'unspecified'])].map(([id, count]) => ({ id, count })).sort((a, b) => a.id.localeCompare(b.id)),
     prefectures: [...countBy([...hotelsOut, ...locationsOut], (x) => [x.prefecture])].map(([id, count]) => ({ id, count })).sort((a, b) => b.count - a.count || a.id.localeCompare(b.id)),
     cities: cityList.map((c) => ({ id: c.id, prefecture: c.prefecture, city: c.city, hotel_count: c.hotel_count, location_count: c.location_count, event_count: c.event_count })),
   },

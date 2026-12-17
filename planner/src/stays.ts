@@ -2,9 +2,18 @@ import type { Base, Brief, BookRef, HotelChoice, Money, Stay, StayPlan, StayStyl
 import { C } from './time.ts';
 import { nightlyCap } from './budget.ts';
 
+/** Quality and facilities, not price. Optional on every hotel: missing or empty means not audited yet. */
+export type QualityClass = 'budget' | 'mid' | 'prime' | 'luxury';
+export const QUALITY_CLASSES: readonly QualityClass[] = ['budget', 'mid', 'prime', 'luxury'];
+/** Safe reader: anything that is not one of the four classes (missing, null, empty, unknown text) is null. */
+export function qualityClassOf(h: Pick<StayHotel, 'quality_class'>): QualityClass | null {
+  const q = typeof h.quality_class === 'string' ? h.quality_class.trim().toLowerCase() : '';
+  return (QUALITY_CLASSES as readonly string[]).includes(q) ? (q as QualityClass) : null;
+}
+
 /** Fields of an index hotel record the stay logic reads. Bank fields are optional: empty means unknown, never guessed. */
 export interface StayHotel {
-  id: string; categories: string[]; price_band?: string | null; base_score?: Record<string, number> | null;
+  id: string; categories: string[]; quality_class?: QualityClass | null; base_score?: Record<string, number> | null;
   clusters: { cluster_id: string; role: string; distance_km: number; mood_user?: number | null; mood_claude?: number | null; extra_points?: number; extra_direct?: boolean }[];
   closed?: boolean; is_capsule?: boolean | null; allows_children?: boolean | null; pet_friendly?: boolean | null;
   gender_policy?: 'mixed' | 'women-only' | 'men-only' | null; nightly_usd_min?: number; nightly_usd_max?: number;
@@ -12,7 +21,6 @@ export interface StayHotel {
 
 export const SCORE_WEIGHTS = { base: 0.5, mood: 0.3, extra: 0.2 } as const;
 export const USD_JPY = 150; // rough conversion, prices are always shown as approximate
-const BAND_JPY: Record<string, number> = { budget: 8000, mid: 16000, premium: 30000, luxury: 60000 };
 const NO_CHILDREN_CATEGORIES = new Set(['capsule-cyberpunk', 'manga-kissa']);
 
 // ------------------------------------------------------------ 1. allocate nights to categories and bases
@@ -85,8 +93,7 @@ export function nightlyJpy(h: StayHotel): { jpy: number | null; kind: HotelChoic
     const mid = h.nightly_usd_max != null ? (h.nightly_usd_min + h.nightly_usd_max) / 2 : h.nightly_usd_min;
     return { jpy: Math.round(mid * USD_JPY), kind: 'estimate' };
   }
-  const band = h.price_band ? BAND_JPY[h.price_band] : undefined;
-  return band ? { jpy: band, kind: 'band' } : { jpy: null, kind: 'unknown' };
+  return { jpy: null, kind: 'unknown' }; // no stored price band any more: the live API price is the only price
 }
 
 /** Hidden hotels are dropped; slightly_over ones stay and carry the flag. */

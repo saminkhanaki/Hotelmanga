@@ -1,5 +1,6 @@
 import { readFileSync } from 'node:fs';
 import { fileURLToPath } from 'node:url';
+import siteLabels from '../data/site-price-labels.json';
 
 // Reads the built planner index (never edited by hand). Only verified records are in it.
 const file = fileURLToPath(new URL('../../../data/index.json', import.meta.url));
@@ -9,6 +10,11 @@ export const index = raw as {
   counts: Record<string, number>;
   clusters: any[]; anime: any[]; locations: any[]; hotels: any[]; events: any[];
 };
+
+// The public site keeps its approved "Budget / Mid-range / ..." price labels for 118 stays. The data bank and the planner no longer
+// have price_band, so the labels live in this frozen, site-only file and are attached in memory here. Never read by the planner.
+const sitePriceLabels = siteLabels as Record<string, string>;
+for (const h of index.hotels) if (sitePriceLabels[h.id]) h.price_band = sitePriceLabels[h.id];
 
 const ids = (list: any[]) => new Set(list.map((x) => x.id));
 

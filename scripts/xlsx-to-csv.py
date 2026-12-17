@@ -12,7 +12,7 @@ and only rows where at least one new column is filled are exported.
 import csv, sys
 import openpyxl
 
-EXISTING_HOTEL_COLS = {'name_en', 'city', 'neighbourhood', 'lat', 'lng', 'categories_now', 'price_band_now', 'home_clusters'}
+EXISTING_HOTEL_COLS = {'name_en', 'city', 'neighbourhood', 'lat', 'lng', 'categories_now', 'home_clusters'}
 
 def main():
     if len(sys.argv) != 4:
