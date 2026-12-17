@@ -76,7 +76,7 @@
         "check_in": "2027-05-08",
         "check_out": "2027-05-12",
         "status": "confirmed",
-        "hotel_id": "shibuya-hotel-en"
+        "hotel_id": "shibuya-excel-hotel-tokyu"
       },
       {
         "stay_id": "s2",
@@ -86,7 +86,7 @@
         "check_in": "2027-05-12",
         "check_out": "2027-05-18",
         "status": "confirmed",
-        "hotel_id": "hotel-tavinos-kyoto"
+        "hotel_id": "ace-hotel-kyoto"
       }
     ],
     "hotel_changes": 1,
@@ -95,17 +95,17 @@
   "hotel_choices": [
     {
       "stay_id": "s2",
-      "hotel_id": "hotel-tavinos-kyoto",
+      "hotel_id": "ace-hotel-kyoto",
       "mode": "manual",
       "total_price": null,
       "nightly_price": null,
       "price_kind": "unknown",
       "fit": "ok",
-      "reason": "A manga-themed hotel with a library, about 2 km from the Kyoto International Manga Museum area.",
+      "reason": "A design hotel in central Kyoto, about 2 km from the Kyoto International Manga Museum area.",
       "book_ref": {
         "ref_id": "b-hotel-s2",
         "kind": "hotel",
-        "target_id": "hotel-tavinos-kyoto",
+        "target_id": "ace-hotel-kyoto",
         "params": {
           "checkin": "2027-05-12",
           "checkout": "2027-05-18",
@@ -114,7 +114,7 @@
         }
       },
       "seen_hotel_ids": [
-        "hotel-tavinos-kyoto"
+        "ace-hotel-kyoto"
       ],
       "exhausted": true,
       "warnings": []
