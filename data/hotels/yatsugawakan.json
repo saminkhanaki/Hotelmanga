@@ -1,0 +1,69 @@
+{
+  "id": "yatsugawakan",
+  "type": "hotel",
+  "country": "JP",
+  "status": "verified",
+  "sources": [
+    {
+      "url": "http://www.yatsugawa-kan.co.jp/",
+      "supports": "hotel site: rooms and policies | Maps: address, category, rating and times",
+      "accessed": "2026-12-17"
+    },
+    {
+      "url": "https://www.google.com/maps/place/Yatsugawakan/@35.951802199999996,138.9935164,17z/data=!4m2!3m1!1s0x601eb4292b9dbe0b:0xb4b30381cdabc8be",
+      "supports": "hotel site: rooms and policies | Maps: address, category, rating and times",
+      "accessed": "2026-12-17"
+    }
+  ],
+  "verified_by": "Samin",
+  "verified_on": "2026-12-17",
+  "updated": "2026-12-17",
+  "notes": "Check-in 18:00 / check-out 10:00 (Maps). 9.86 km from centre. Pet policy not found on Maps, the hotel website or Booking.com. Extra point: strong ryokan",
+  "name_en": "Yatsugawakan",
+  "name_jp": "白久温泉 谷津川館",
+  "categories": [
+    "anime-pilgrimage",
+    "ryokan"
+  ],
+  "prefecture": "Saitama",
+  "city": "Chichibu",
+  "lat": 35.951802199999996,
+  "lng": 138.9935164,
+  "coord_source": "maps-link",
+  "agoda_hotel_id": 9074482,
+  "guest_rating": {
+    "platform": "Agoda",
+    "score": 8.6,
+    "reviews": 86,
+    "source_url": "https://www.agoda.com/yatsugawakan/hotel/hatoyama-machi-jp.html"
+  },
+  "booking": {
+    "booking_url": null,
+    "agoda_url": "https://www.agoda.com/yatsugawakan/hotel/hatoyama-machi-jp.html",
+    "trip_url": null,
+    "hotels_url": null
+  },
+  "anime_ids": [
+    "anohana"
+  ],
+  "listed_on_stay": false,
+  "is_capsule": false,
+  "children_note": "No children policy or age rule found on Maps, the hotel website or Booking.com.",
+  "gender_policy": "mixed",
+  "cluster_scores": [
+    {
+      "cluster_id": "c011",
+      "extra_direct": false,
+      "extra_points": 3
+    }
+  ],
+  "base_score": {
+    "D": 30.1,
+    "C": 1.7,
+    "A": 15.3,
+    "F": 0,
+    "R": 9.3,
+    "total": 56.3,
+    "computed_on": "2026-12-17"
+  }
+}

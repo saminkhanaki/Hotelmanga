@@ -1,0 +1,64 @@
+{
+  "id": "koko-stay-shonan-fujisawa",
+  "type": "hotel",
+  "country": "JP",
+  "status": "verified",
+  "sources": [
+    {
+      "url": "https://www.google.com/maps/place/KOKO+STAY+Shonan+Fujisawa/@35.3398703,139.4891916,17z/data=!4m2!3m1!1s0x60184fcb653530c5:0x487d4fd2d18ee605",
+      "supports": "Maps: address, category, rating and times",
+      "accessed": "2026-12-17"
+    }
+  ],
+  "verified_by": "Samin",
+  "verified_on": "2026-12-17",
+  "updated": "2026-12-17",
+  "notes": "Check-in 15:00 / check-out 10:00 (Maps). 3.81 km from centre. Pet policy not found on Maps or Booking.com. Extra point: ordinary hotel",
+  "name_en": "KOKO STAY Shonan Fujisawa",
+  "name_jp": "湘南藤沢",
+  "categories": [
+    "anime-pilgrimage",
+    "general"
+  ],
+  "prefecture": "Kanagawa",
+  "city": "Fujisawa",
+  "lat": 35.3398703,
+  "lng": 139.4891916,
+  "coord_source": "maps-link",
+  "agoda_hotel_id": 394077,
+  "guest_rating": {
+    "platform": "Agoda",
+    "score": 8.1,
+    "reviews": 3535,
+    "source_url": "https://www.agoda.com/hotel-wing-international-shonan-fujisawa/hotel/kamakura-jp.html"
+  },
+  "booking": {
+    "booking_url": null,
+    "agoda_url": "https://www.agoda.com/hotel-wing-international-shonan-fujisawa/hotel/kamakura-jp.html",
+    "trip_url": null,
+    "hotels_url": null
+  },
+  "anime_ids": [
+    "slam-dunk"
+  ],
+  "listed_on_stay": false,
+  "is_capsule": false,
+  "children_note": "No children policy or age rule found on Maps or Booking.com.",
+  "gender_policy": "mixed",
+  "cluster_scores": [
+    {
+      "cluster_id": "c010",
+      "extra_direct": false,
+      "extra_points": 0
+    }
+  ],
+  "base_score": {
+    "D": 18.3,
+    "C": 6.5,
+    "A": 16.7,
+    "F": 0,
+    "R": 9,
+    "total": 50.4,
+    "computed_on": "2026-12-17"
+  }
+}

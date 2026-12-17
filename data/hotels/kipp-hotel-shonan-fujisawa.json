@@ -8,12 +8,22 @@
       "url": "https://www.google.com/maps/place/Kipp+Hotel+Shonan+Fujisawa/data=!4m10!3m9!1s0x60184f0016417481:0x30a76b8b93a1d1f4!5m2!4m1!1i2!8m2!3d35.3381976!4d139.4865419!16s%2Fg%2F11y5ncsr1s!19sChIJgXRBFgBPGGAR9NGhk4trpzA?authuser=0",
       "supports": "Google Maps place page: address, category, check-in and check-out times",
       "accessed": "2026-12-17"
+    },
+    {
+      "url": "https://kipphotel.com/",
+      "supports": "hotel site: rooms and policies | Maps: address, category, rating and times",
+      "accessed": "2026-12-17"
+    },
+    {
+      "url": "https://www.google.com/maps/place/Kipp+Hotel+Shonan+Fujisawa/@35.3381976,139.4865419,17z/data=!4m2!3m1!1s0x60184f0016417481:0x30a76b8b93a1d1f4",
+      "supports": "hotel site: rooms and policies | Maps: address, category, rating and times",
+      "accessed": "2026-12-17"
     }
   ],
   "verified_by": "Samin",
   "verified_on": "2026-12-17",
   "updated": "2026-12-17",
-  "notes": "Check-in 15:00–00:00. Check-out 10:00. Extra point: ordinary hotel",
+  "notes": "Check-in 15:00–00:00. Check-out 10:00. Check-in 15:00 / check-out 10:00 (Maps). 3.65 km from centre. Pet policy not found on Maps, the hotel website or Booking.com. Extra point: ordinary hotel",
   "name_en": "Kipp Hotel Shonan Fujisawa",
   "categories": [
     "anime-pilgrimage",
@@ -27,13 +37,13 @@
   "agoda_hotel_id": 55160587,
   "guest_rating": {
     "platform": "Agoda",
-    "score": 8.8,
-    "reviews": 3409,
-    "source_url": "https://www.agoda.com/partners/partnersearch.aspx?hid=55160587"
+    "score": 8.6,
+    "reviews": 5306,
+    "source_url": "https://www.agoda.com/h55160587/hotel/kamakura-jp.html"
   },
   "booking": {
     "booking_url": null,
-    "agoda_url": "https://www.agoda.com/partners/partnersearch.aspx?hid=55160587",
+    "agoda_url": "https://www.agoda.com/h55160587/hotel/kamakura-jp.html",
     "trip_url": null,
     "hotels_url": null
   },
@@ -44,11 +54,16 @@
   "pet_friendly": false,
   "allows_children": true,
   "is_capsule": false,
-  "children_note": "Children of all ages are welcome; cots and extra beds not available",
+  "children_note": "No children policy or age rule found on Maps, the hotel website or Booking.com.",
   "gender_policy": "mixed",
   "cluster_scores": [
     {
       "cluster_id": "c008",
+      "extra_direct": false,
+      "extra_points": 0
+    },
+    {
+      "cluster_id": "c010",
       "extra_direct": false,
       "extra_points": 0
     }
@@ -58,8 +73,8 @@
     "C": 6.5,
     "A": 16.7,
     "F": 0,
-    "R": 12,
-    "total": 54.2,
+    "R": 11.1,
+    "total": 53.3,
     "computed_on": "2026-12-17"
   }
 }

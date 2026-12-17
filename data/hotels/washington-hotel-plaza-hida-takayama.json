@@ -1,0 +1,69 @@
+{
+  "id": "washington-hotel-plaza-hida-takayama",
+  "type": "hotel",
+  "country": "JP",
+  "status": "verified",
+  "sources": [
+    {
+      "url": "https://www.washingtonhotel.co.jp/whp/takayama/?utm_source=Google&utm_medium=map&utm_campaign=gbp",
+      "supports": "hotel site: rooms and policies | Maps: address, category, rating and times",
+      "accessed": "2026-12-17"
+    },
+    {
+      "url": "https://www.google.com/maps/place/Washington+Hotel+Plaza+Hida+Takayama/@36.140845,137.25234949999998,17z/data=!4m2!3m1!1s0x6002bb28127c9ab7:0x46d9bf6e26c0265",
+      "supports": "hotel site: rooms and policies | Maps: address, category, rating and times",
+      "accessed": "2026-12-17"
+    }
+  ],
+  "verified_by": "Samin",
+  "verified_on": "2026-12-17",
+  "updated": "2026-12-17",
+  "notes": "Check-in 14:00 / check-out 10:00 (Maps). 12.13 km from centre. Pet policy not found on Maps, the hotel website or Booking.com. Extra point: ordinary hotel",
+  "name_en": "Washington Hotel Plaza Hida Takayama",
+  "name_jp": "飛騨高山ワシントンホテルプラザ",
+  "categories": [
+    "anime-pilgrimage",
+    "general"
+  ],
+  "prefecture": "Gifu",
+  "city": "Takayama",
+  "lat": 36.140845,
+  "lng": 137.25234949999998,
+  "coord_source": "maps-link",
+  "agoda_hotel_id": 267435,
+  "guest_rating": {
+    "platform": "Agoda",
+    "score": 8.3,
+    "reviews": 9006,
+    "source_url": "https://www.agoda.com/hida-takayama-washington-hotel-plaza/hotel/takayama-jp.html"
+  },
+  "booking": {
+    "booking_url": null,
+    "agoda_url": "https://www.agoda.com/hida-takayama-washington-hotel-plaza/hotel/takayama-jp.html",
+    "trip_url": null,
+    "hotels_url": null
+  },
+  "anime_ids": [
+    "your-name"
+  ],
+  "listed_on_stay": false,
+  "is_capsule": false,
+  "children_note": "No children policy or age rule found on Maps, the hotel website or Booking.com.",
+  "gender_policy": "mixed",
+  "cluster_scores": [
+    {
+      "cluster_id": "c009",
+      "extra_direct": false,
+      "extra_points": 0
+    }
+  ],
+  "base_score": {
+    "D": 32,
+    "C": 14.7,
+    "A": 12,
+    "F": 0,
+    "R": 9.9,
+    "total": 68.5,
+    "computed_on": "2026-12-17"
+  }
+}

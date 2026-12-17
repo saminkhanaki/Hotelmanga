@@ -1,0 +1,73 @@
+{
+  "id": "8-hotel-shonan-fujisawa",
+  "type": "hotel",
+  "country": "JP",
+  "status": "verified",
+  "sources": [
+    {
+      "url": "https://fujisawa.8hotel.jp/",
+      "supports": "hotel site: rooms and policies | Maps: address, category, rating and times | Booking.com: house rules",
+      "accessed": "2026-12-17"
+    },
+    {
+      "url": "https://www.google.com/maps/place/8+HOTEL+SHONAN+FUJISAWA/@35.3380474,139.4857159,17z/data=!4m2!3m1!1s0x60184e349236f5b3:0xb4207310f71b9999",
+      "supports": "hotel site: rooms and policies | Maps: address, category, rating and times | Booking.com: house rules",
+      "accessed": "2026-12-17"
+    },
+    {
+      "url": "https://www.booking.com/hotel/jp/eight-hotel.en-gb.html",
+      "supports": "hotel site: rooms and policies | Maps: address, category, rating and times | Booking.com: house rules",
+      "accessed": "2026-12-17"
+    }
+  ],
+  "verified_by": "Samin",
+  "verified_on": "2026-12-17",
+  "updated": "2026-12-17",
+  "notes": "Check-in 15:00 / check-out 11:00 (Booking.com). 3.64 km from centre. Pet policy not found on Maps, the hotel website or Booking.com. Extra point: surf",
+  "name_en": "8 HOTEL SHONAN FUJISAWA",
+  "categories": [
+    "anime-pilgrimage",
+    "general"
+  ],
+  "prefecture": "Kanagawa",
+  "city": "Fujisawa",
+  "lat": 35.3380474,
+  "lng": 139.4857159,
+  "coord_source": "maps-link",
+  "agoda_hotel_id": 291744,
+  "guest_rating": {
+    "platform": "Agoda",
+    "score": 8.2,
+    "reviews": 2388,
+    "source_url": "https://www.agoda.com/8hotel/hotel/kamakura-jp.html"
+  },
+  "booking": {
+    "booking_url": null,
+    "agoda_url": "https://www.agoda.com/8hotel/hotel/kamakura-jp.html",
+    "trip_url": null,
+    "hotels_url": null
+  },
+  "anime_ids": [
+    "slam-dunk"
+  ],
+  "listed_on_stay": false,
+  "is_capsule": false,
+  "children_note": "No children policy or age rule found on Maps, the hotel website or Booking.com.",
+  "gender_policy": "mixed",
+  "cluster_scores": [
+    {
+      "cluster_id": "c010",
+      "extra_direct": false,
+      "extra_points": 2
+    }
+  ],
+  "base_score": {
+    "D": 19.1,
+    "C": 6.4,
+    "A": 16.7,
+    "F": 0,
+    "R": 9.4,
+    "total": 51.6,
+    "computed_on": "2026-12-17"
+  }
+}

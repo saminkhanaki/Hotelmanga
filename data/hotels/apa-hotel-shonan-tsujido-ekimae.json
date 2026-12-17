@@ -1,0 +1,64 @@
+{
+  "id": "apa-hotel-shonan-tsujido-ekimae",
+  "type": "hotel",
+  "country": "JP",
+  "status": "verified",
+  "sources": [
+    {
+      "url": "https://www.google.com/maps/place/APA+Hotel+Shonan+Tsujido+Ekimae/@35.3362275,139.44916229999998,17z/data=!4m2!3m1!1s0x60184fde79fa8d75:0xec8eef60693d390c",
+      "supports": "Maps: address, category, rating and times",
+      "accessed": "2026-12-17"
+    }
+  ],
+  "verified_by": "Samin",
+  "verified_on": "2026-12-17",
+  "updated": "2026-12-17",
+  "notes": "Check-in 15:00 / check-out 10:00 (Maps). 5.13 km from centre. Pet policy not found on Maps or Booking.com. Extra point: ordinary hotel",
+  "name_en": "APA Hotel Shonan Tsujido Ekimae",
+  "name_jp": "アパホテル〈湘南 辻堂駅前〉",
+  "categories": [
+    "anime-pilgrimage",
+    "general"
+  ],
+  "prefecture": "Kanagawa",
+  "city": "Fujisawa",
+  "lat": 35.3362275,
+  "lng": 139.44916229999998,
+  "coord_source": "maps-link",
+  "agoda_hotel_id": 63182603,
+  "guest_rating": {
+    "platform": "Agoda",
+    "score": 8.1,
+    "reviews": 971,
+    "source_url": "https://www.agoda.com/daiichi-inn-shonan/hotel/kanagawa-jp.html"
+  },
+  "booking": {
+    "booking_url": null,
+    "agoda_url": "https://www.agoda.com/daiichi-inn-shonan/hotel/kanagawa-jp.html",
+    "trip_url": null,
+    "hotels_url": null
+  },
+  "anime_ids": [
+    "slam-dunk"
+  ],
+  "listed_on_stay": false,
+  "is_capsule": false,
+  "children_note": "No children policy or age rule found on Maps or Booking.com.",
+  "gender_policy": "mixed",
+  "cluster_scores": [
+    {
+      "cluster_id": "c010",
+      "extra_direct": false,
+      "extra_points": 0
+    }
+  ],
+  "base_score": {
+    "D": 12.5,
+    "C": 2.4,
+    "A": 20,
+    "F": 0,
+    "R": 9,
+    "total": 44,
+    "computed_on": "2026-12-17"
+  }
+}

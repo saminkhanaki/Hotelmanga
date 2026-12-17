@@ -1,0 +1,75 @@
+{
+  "id": "thai-restaurant-guest-house-thanyaporn",
+  "type": "hotel",
+  "country": "JP",
+  "status": "verified",
+  "sources": [
+    {
+      "url": "https://thanyapornjapan.com/",
+      "supports": "hotel site: rooms and policies | Maps: address, category, rating and times | Booking.com: house rules",
+      "accessed": "2026-12-17"
+    },
+    {
+      "url": "https://www.google.com/maps/place/Thai+Restaurant+%26+Guest+House+THANYAPORN/@36.1431463,137.2522277,17z/data=!4m2!3m1!1s0x6002bb29c5faa097:0x7d27100f1ebf212c",
+      "supports": "hotel site: rooms and policies | Maps: address, category, rating and times | Booking.com: house rules",
+      "accessed": "2026-12-17"
+    },
+    {
+      "url": "https://www.booking.com/hotel/jp/guest-house-thanyaporn.en-gb.html",
+      "supports": "hotel site: rooms and policies | Maps: address, category, rating and times | Booking.com: house rules",
+      "accessed": "2026-12-17"
+    }
+  ],
+  "verified_by": "Samin",
+  "verified_on": "2026-12-17",
+  "updated": "2026-12-17",
+  "notes": "Check-in 15:00 / check-out 10:00 (Booking.com). 11.90 km from centre. House rules: non-smoking. Extra point: ryokan",
+  "name_en": "Thai Restaurant & Guest House THANYAPORN",
+  "categories": [
+    "anime-pilgrimage",
+    "ryokan"
+  ],
+  "prefecture": "Gifu",
+  "city": "Takayama",
+  "lat": 36.1431463,
+  "lng": 137.2522277,
+  "coord_source": "maps-link",
+  "agoda_hotel_id": 4924657,
+  "guest_rating": {
+    "platform": "Agoda",
+    "score": 8.1,
+    "reviews": 167,
+    "source_url": "https://www.agoda.com/guest-house-thanyaporn_6/hotel/takayama-jp.html"
+  },
+  "booking": {
+    "booking_url": null,
+    "agoda_url": "https://www.agoda.com/guest-house-thanyaporn_6/hotel/takayama-jp.html",
+    "trip_url": null,
+    "hotels_url": null
+  },
+  "anime_ids": [
+    "your-name"
+  ],
+  "listed_on_stay": false,
+  "pet_friendly": false,
+  "allows_children": true,
+  "is_capsule": false,
+  "children_note": "Booking.com lists children of any age as welcome. Children aged 12 and over are charged as adults; no cots or extra beds.",
+  "gender_policy": "mixed",
+  "cluster_scores": [
+    {
+      "cluster_id": "c009",
+      "extra_direct": false,
+      "extra_points": 2
+    }
+  ],
+  "base_score": {
+    "D": 32.3,
+    "C": 14.6,
+    "A": 16,
+    "F": 0,
+    "R": 8.4,
+    "total": 71.4,
+    "computed_on": "2026-12-17"
+  }
+}

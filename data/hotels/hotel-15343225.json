@@ -1,0 +1,69 @@
+{
+  "id": "hotel-15343225",
+  "type": "hotel",
+  "country": "JP",
+  "status": "verified",
+  "sources": [
+    {
+      "url": "http://www.miyamotosou.co.jp/",
+      "supports": "hotel site: rooms and policies | Maps: address, category, rating and times",
+      "accessed": "2026-12-17"
+    },
+    {
+      "url": "https://www.google.com/maps/place/%E7%A7%A9%E7%88%B6%E8%A5%BF%E8%B0%B7%E6%B4%A5%E6%B8%A9%E6%B3%89%E6%97%85%E9%A4%A8+%E5%AE%AE%E6%9C%AC%E3%81%AE%E6%B9%AF/@36.0095321,139.03935819999998,17z/data=!4m2!3m1!1s0x601eb62ae59f1583:0xe2549d14fed0dc21",
+      "supports": "hotel site: rooms and policies | Maps: address, category, rating and times",
+      "accessed": "2026-12-17"
+    }
+  ],
+  "verified_by": "Samin",
+  "verified_on": "2026-12-17",
+  "updated": "2026-12-17",
+  "notes": "Check-in 15:00 / check-out 10:00 (Maps). 4.25 km from centre. Pet policy not found on Maps, the hotel website or Booking.com. Extra point: ryokan",
+  "name_en": "秩父西谷津温泉旅館 宮本の湯",
+  "name_jp": "秩父西谷津温泉旅館 宮本の湯",
+  "categories": [
+    "anime-pilgrimage",
+    "ryokan"
+  ],
+  "prefecture": "Saitama",
+  "city": "Ogano",
+  "lat": 36.0095321,
+  "lng": 139.03935819999998,
+  "coord_source": "maps-link",
+  "agoda_hotel_id": 15343225,
+  "guest_rating": {
+    "platform": "Agoda",
+    "score": 9.1,
+    "reviews": 64,
+    "source_url": "https://www.agoda.com/nishiyatsu-onsen-ryokan-miyamotono-yu-h15343225/hotel/ogano-jp.html"
+  },
+  "booking": {
+    "booking_url": null,
+    "agoda_url": "https://www.agoda.com/nishiyatsu-onsen-ryokan-miyamotono-yu-h15343225/hotel/ogano-jp.html",
+    "trip_url": null,
+    "hotels_url": null
+  },
+  "anime_ids": [
+    "anohana"
+  ],
+  "listed_on_stay": false,
+  "is_capsule": false,
+  "children_note": "No children policy or age rule found on Maps, the hotel website or Booking.com.",
+  "gender_policy": "mixed",
+  "cluster_scores": [
+    {
+      "cluster_id": "c011",
+      "extra_direct": false,
+      "extra_points": 2
+    }
+  ],
+  "base_score": {
+    "D": 32.9,
+    "C": 6,
+    "A": 12,
+    "F": 0,
+    "R": 10.4,
+    "total": 61.3,
+    "computed_on": "2026-12-17"
+  }
+}

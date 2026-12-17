@@ -1,0 +1,69 @@
+{
+  "id": "antique-inn-sumiyoshi",
+  "type": "hotel",
+  "country": "JP",
+  "status": "verified",
+  "sources": [
+    {
+      "url": "http://www.sumiyoshi-ryokan.com/",
+      "supports": "hotel site: rooms and policies | Maps: address, category, rating and times",
+      "accessed": "2026-12-17"
+    },
+    {
+      "url": "https://www.google.com/maps/place/Antique+Inn+Sumiyoshi/@36.146023299999996,137.25703009999998,17z/data=!4m2!3m1!1s0x6002bad6bde7ad33:0x8aa9ac55f98932e2",
+      "supports": "hotel site: rooms and policies | Maps: address, category, rating and times",
+      "accessed": "2026-12-17"
+    }
+  ],
+  "verified_by": "Samin",
+  "verified_on": "2026-12-17",
+  "updated": "2026-12-17",
+  "notes": "Check-in 15:00 / check-out 10:00 (Maps). 11.83 km from centre. Pet policy not found on Maps, the hotel website or Booking.com. Extra point: strong ryokan",
+  "name_en": "Antique Inn Sumiyoshi",
+  "name_jp": "寿美吉旅館",
+  "categories": [
+    "anime-pilgrimage",
+    "ryokan"
+  ],
+  "prefecture": "Gifu",
+  "city": "Takayama",
+  "lat": 36.146023299999996,
+  "lng": 137.25703009999998,
+  "coord_source": "maps-link",
+  "agoda_hotel_id": 47619138,
+  "guest_rating": {
+    "platform": "Agoda",
+    "score": 9.5,
+    "reviews": 1632,
+    "source_url": "https://www.agoda.com/sumiyoshi-ryokan-h47619138/hotel/takayama-jp.html"
+  },
+  "booking": {
+    "booking_url": null,
+    "agoda_url": "https://www.agoda.com/sumiyoshi-ryokan-h47619138/hotel/takayama-jp.html",
+    "trip_url": null,
+    "hotels_url": null
+  },
+  "anime_ids": [
+    "your-name"
+  ],
+  "listed_on_stay": false,
+  "is_capsule": false,
+  "children_note": "No children policy or age rule found on Maps, the hotel website or Booking.com.",
+  "gender_policy": "mixed",
+  "cluster_scores": [
+    {
+      "cluster_id": "c009",
+      "extra_direct": false,
+      "extra_points": 3
+    }
+  ],
+  "base_score": {
+    "D": 33.8,
+    "C": 14.9,
+    "A": 12,
+    "F": 0,
+    "R": 15,
+    "total": 75.6,
+    "computed_on": "2026-12-17"
+  }
+}

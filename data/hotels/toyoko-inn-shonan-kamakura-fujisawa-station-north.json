@@ -1,0 +1,69 @@
+{
+  "id": "toyoko-inn-shonan-kamakura-fujisawa-station-north",
+  "type": "hotel",
+  "country": "JP",
+  "status": "verified",
+  "sources": [
+    {
+      "url": "https://www.toyoko-inn.com/search/detail/00115?utm_source=google&utm_medium=mybusiness&utm_campaign=gt_web115",
+      "supports": "hotel site: rooms and policies | Maps: address, category, rating and times",
+      "accessed": "2026-12-17"
+    },
+    {
+      "url": "https://www.google.com/maps/place/Toyoko+INN+Shonan+Kamakura+Fujisawa+Station+North/@35.3390258,139.4833335,17z/data=!4m2!3m1!1s0x60184e33ea45d377:0x8c724607fcdcdc91",
+      "supports": "hotel site: rooms and policies | Maps: address, category, rating and times",
+      "accessed": "2026-12-17"
+    }
+  ],
+  "verified_by": "Samin",
+  "verified_on": "2026-12-17",
+  "updated": "2026-12-17",
+  "notes": "Check-in 15:00 / check-out 10:00 (Maps). 3.79 km from centre. Pet policy not found on Maps, the hotel website or Booking.com. Extra point: ordinary hotel",
+  "name_en": "Toyoko INN Shonan Kamakura Fujisawa Station North",
+  "name_jp": "東横",
+  "categories": [
+    "anime-pilgrimage",
+    "general"
+  ],
+  "prefecture": "Kanagawa",
+  "city": "Fujisawa",
+  "lat": 35.3390258,
+  "lng": 139.4833335,
+  "coord_source": "maps-link",
+  "agoda_hotel_id": 443416,
+  "guest_rating": {
+    "platform": "Agoda",
+    "score": 8.2,
+    "reviews": 1097,
+    "source_url": "https://www.agoda.com/toyoko-inn-shonan-kamakura-fujisawa-eki-kita-guchi/hotel/kamakura-jp.html"
+  },
+  "booking": {
+    "booking_url": null,
+    "agoda_url": "https://www.agoda.com/toyoko-inn-shonan-kamakura-fujisawa-eki-kita-guchi/hotel/kamakura-jp.html",
+    "trip_url": null,
+    "hotels_url": null
+  },
+  "anime_ids": [
+    "slam-dunk"
+  ],
+  "listed_on_stay": false,
+  "is_capsule": false,
+  "children_note": "No children policy or age rule found on Maps, the hotel website or Booking.com.",
+  "gender_policy": "mixed",
+  "cluster_scores": [
+    {
+      "cluster_id": "c010",
+      "extra_direct": false,
+      "extra_points": 0
+    }
+  ],
+  "base_score": {
+    "D": 18.4,
+    "C": 6.1,
+    "A": 16.7,
+    "F": 0,
+    "R": 9.4,
+    "total": 50.6,
+    "computed_on": "2026-12-17"
+  }
+}

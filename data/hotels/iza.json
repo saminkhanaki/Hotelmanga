@@ -1,0 +1,64 @@
+{
+  "id": "iza",
+  "type": "hotel",
+  "country": "JP",
+  "status": "verified",
+  "sources": [
+    {
+      "url": "https://www.google.com/maps/place/IZA%E6%B1%9F%E3%83%8E%E5%B3%B6%E3%82%B2%E3%82%B9%E3%83%88%E3%83%8F%E3%82%A6%E3%82%B9/@35.3092374,139.4864038,17z/data=!4m2!3m1!1s0x60184efd76669fed:0xff6af61b9d528d55",
+      "supports": "Maps: address, category, rating and times",
+      "accessed": "2026-12-17"
+    }
+  ],
+  "verified_by": "Samin",
+  "verified_on": "2026-12-17",
+  "updated": "2026-12-17",
+  "notes": "Check-in 15:00 / check-out 10:00 (Maps). 0.61 km from centre. Pet policy not found on Maps or Booking.com. Extra point: ordinary hotel",
+  "name_en": "IZA",
+  "name_jp": "江ノ島ゲストハウス",
+  "categories": [
+    "anime-pilgrimage",
+    "general"
+  ],
+  "prefecture": "Kanagawa",
+  "city": "Fujisawa",
+  "lat": 35.3092374,
+  "lng": 139.4864038,
+  "coord_source": "maps-link",
+  "agoda_hotel_id": 2232261,
+  "guest_rating": {
+    "platform": "Agoda",
+    "score": 8.7,
+    "reviews": 1605,
+    "source_url": "https://www.agoda.com/iza-enoshima-guest-house-bar/hotel/kamakura-jp.html"
+  },
+  "booking": {
+    "booking_url": null,
+    "agoda_url": "https://www.agoda.com/iza-enoshima-guest-house-bar/hotel/kamakura-jp.html",
+    "trip_url": null,
+    "hotels_url": null
+  },
+  "anime_ids": [
+    "slam-dunk"
+  ],
+  "listed_on_stay": false,
+  "is_capsule": false,
+  "children_note": "No children policy or age rule found on Maps or Booking.com.",
+  "gender_policy": "mixed",
+  "cluster_scores": [
+    {
+      "cluster_id": "c010",
+      "extra_direct": false,
+      "extra_points": 0
+    }
+  ],
+  "base_score": {
+    "D": 32.3,
+    "C": 9.9,
+    "A": 20,
+    "F": 0,
+    "R": 11.6,
+    "total": 73.8,
+    "computed_on": "2026-12-17"
+  }
+}

@@ -1,0 +1,71 @@
+{
+  "id": "ginza-bellevue-hotel",
+  "type": "hotel",
+  "country": "JP",
+  "status": "verified",
+  "sources": [
+    {
+      "url": "http://www.ginza-bellevue.com/",
+      "supports": "hotel site: rooms and policies | Maps: address, category, rating and times",
+      "accessed": "2026-12-17"
+    },
+    {
+      "url": "https://www.google.com/maps/place/Ginza+Bellevue+Hotel/@35.671157799999996,139.7612447,17z/data=!4m2!3m1!1s0x60188bef3ee7890f:0x76ad88a5a372bfba",
+      "supports": "hotel site: rooms and policies | Maps: address, category, rating and times",
+      "accessed": "2026-12-17"
+    }
+  ],
+  "verified_by": "Samin",
+  "verified_on": "2026-12-17",
+  "updated": "2026-12-17",
+  "notes": "Check-in 14:00 / check-out 11:00 (Maps). 0.45 km from centre. Pet policy not found on Maps, the hotel website or Booking.com. Extra point: ordinary hotel",
+  "name_en": "Ginza Bellevue Hotel",
+  "name_jp": "銀座ベルビューホテル",
+  "categories": [
+    "anime-pilgrimage",
+    "general"
+  ],
+  "prefecture": "Tokyo",
+  "city": "Chuo",
+  "lat": 35.671157799999996,
+  "lng": 139.7612447,
+  "coord_source": "maps-link",
+  "agoda_hotel_id": 33157938,
+  "guest_rating": {
+    "platform": "Agoda",
+    "score": 7.7,
+    "reviews": 225,
+    "source_url": "https://www.agoda.com/ginza-bellevue-hotel/hotel/tokyo-jp.html"
+  },
+  "booking": {
+    "booking_url": null,
+    "agoda_url": "https://www.agoda.com/ginza-bellevue-hotel/hotel/tokyo-jp.html",
+    "trip_url": null,
+    "hotels_url": null
+  },
+  "anime_ids": [
+    "death-note",
+    "suzume",
+    "weathering-with-you"
+  ],
+  "listed_on_stay": false,
+  "is_capsule": false,
+  "children_note": "No children policy or age rule found on Maps, the hotel website or Booking.com.",
+  "gender_policy": "mixed",
+  "cluster_scores": [
+    {
+      "cluster_id": "c012",
+      "extra_direct": false,
+      "extra_points": 0
+    }
+  ],
+  "base_score": {
+    "D": 42.5,
+    "C": 24.6,
+    "A": 13.5,
+    "F": 0,
+    "R": 6,
+    "total": 86.6,
+    "computed_on": "2026-12-17"
+  }
+}

@@ -1,0 +1,69 @@
+{
+  "id": "hotel-38114383",
+  "type": "hotel",
+  "country": "JP",
+  "status": "verified",
+  "sources": [
+    {
+      "url": "https://basichotel.jp/",
+      "supports": "hotel site: rooms and policies | Maps: address, category, rating and times",
+      "accessed": "2026-12-17"
+    },
+    {
+      "url": "https://www.google.com/maps/place/%E3%83%99%E3%83%BC%E3%82%B7%E3%83%83%E3%82%AF%E3%83%9B%E3%83%86%E3%83%AB%E7%A7%A9%E7%88%B6/@35.9973142,139.0858696,17z/data=!4m2!3m1!1s0x601ec9acb8846a0d:0x4ef185fd93220abc",
+      "supports": "hotel site: rooms and policies | Maps: address, category, rating and times",
+      "accessed": "2026-12-17"
+    }
+  ],
+  "verified_by": "Samin",
+  "verified_on": "2026-12-17",
+  "updated": "2026-12-17",
+  "notes": "Check-in 15:00 / check-out 10:00 (Maps). 0.35 km from centre. Pet policy not found on Maps, the hotel website or Booking.com. Extra point: ordinary hotel",
+  "name_en": "ベーシックホテル秩父",
+  "name_jp": "ベーシックホテル秩父",
+  "categories": [
+    "anime-pilgrimage",
+    "general"
+  ],
+  "prefecture": "Saitama",
+  "city": "Chichibu",
+  "lat": 35.9973142,
+  "lng": 139.0858696,
+  "coord_source": "maps-link",
+  "agoda_hotel_id": 38114383,
+  "guest_rating": {
+    "platform": "Agoda",
+    "score": 8.5,
+    "reviews": 262,
+    "source_url": "https://www.agoda.com/basic-hotel-chichibu/hotel/chichibu-jp.html"
+  },
+  "booking": {
+    "booking_url": null,
+    "agoda_url": "https://www.agoda.com/basic-hotel-chichibu/hotel/chichibu-jp.html",
+    "trip_url": null,
+    "hotels_url": null
+  },
+  "anime_ids": [
+    "anohana"
+  ],
+  "listed_on_stay": false,
+  "is_capsule": false,
+  "children_note": "No children policy or age rule found on Maps, the hotel website or Booking.com.",
+  "gender_policy": "mixed",
+  "cluster_scores": [
+    {
+      "cluster_id": "c011",
+      "extra_direct": false,
+      "extra_points": 0
+    }
+  ],
+  "base_score": {
+    "D": 34.8,
+    "C": 8.6,
+    "A": 12,
+    "F": 0,
+    "R": 10.7,
+    "total": 66.1,
+    "computed_on": "2026-12-17"
+  }
+}

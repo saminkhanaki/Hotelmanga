@@ -1,0 +1,66 @@
+{
+  "id": "ac-hotel-tokyo-ginza",
+  "type": "hotel",
+  "country": "JP",
+  "status": "verified",
+  "sources": [
+    {
+      "url": "https://www.google.com/maps/place/AC+Hotel+Tokyo+Ginza/@35.6686116,139.7654469,17z/data=!4m2!3m1!1s0x60188b858dc123f3:0xdeb0e30f3a2b1396",
+      "supports": "Maps: address, category, rating and times",
+      "accessed": "2026-12-17"
+    }
+  ],
+  "verified_by": "Samin",
+  "verified_on": "2026-12-17",
+  "updated": "2026-12-17",
+  "notes": "Check-in 15:00 / check-out 12:00 (Maps). 0.91 km from centre. Pet policy not found on Maps or Booking.com. Extra point: ordinary hotel",
+  "name_en": "AC Hotel Tokyo Ginza",
+  "name_jp": "ホテル・バイ・マリオット東京銀座",
+  "categories": [
+    "anime-pilgrimage",
+    "general"
+  ],
+  "prefecture": "Tokyo",
+  "city": "Chuo",
+  "lat": 35.6686116,
+  "lng": 139.7654469,
+  "coord_source": "maps-link",
+  "agoda_hotel_id": 16897660,
+  "guest_rating": {
+    "platform": "Agoda",
+    "score": 8.7,
+    "reviews": 865,
+    "source_url": "https://www.agoda.com/ac-hotel-tokyo-ginza/hotel/tokyo-jp.html"
+  },
+  "booking": {
+    "booking_url": null,
+    "agoda_url": "https://www.agoda.com/ac-hotel-tokyo-ginza/hotel/tokyo-jp.html",
+    "trip_url": null,
+    "hotels_url": null
+  },
+  "anime_ids": [
+    "death-note",
+    "suzume",
+    "weathering-with-you"
+  ],
+  "listed_on_stay": false,
+  "is_capsule": false,
+  "children_note": "No children policy or age rule found on Maps or Booking.com.",
+  "gender_policy": "mixed",
+  "cluster_scores": [
+    {
+      "cluster_id": "c012",
+      "extra_direct": false,
+      "extra_points": 0
+    }
+  ],
+  "base_score": {
+    "D": 39.9,
+    "C": 23.1,
+    "A": 16.9,
+    "F": 0,
+    "R": 9.8,
+    "total": 89.7,
+    "computed_on": "2026-12-17"
+  }
+}
