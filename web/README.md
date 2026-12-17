@@ -27,3 +27,8 @@ Deploy: Cloudflare Pages project "hotelmanga-preview", root directory `web`, bui
 - `functions/_lib/providers/serpapi.js`, key `SERPAPI_KEY`. First enabled `flights_live` provider wins (SerpApi, then Sky Scrapper); `?provider=skyscrapper` picks the other one. Shared result shape: see `providers/live-common.js`.
 - One check = at most 2 searches (the search, then the return flights of the cheapest outbound, to get the return departure time). Cap `SERPAPI_CAP` (default 250 a month), counted in `web/.cache/skyscrapper.json`. Raw finished answers are saved there too.
 - Tests: `scripts/test-serpapi-parse.mjs` (offline), `scripts/test-serpapi.bat` (1 real search).
+
+## Writer routes (4-m17..m22) with live data
+- `POST /api/plan/build` `{brief, window | flight_offer}`: prices the hotels the pack would show on Agoda (JPY, `functions/_lib/live-pack.js`), builds the data pack, writes with the model (`LLM_MODEL` / `WRITER_MODEL`, `WRITER_MAX_TOKENS`), inspects and repairs (max 3 rounds). `flight_offer` is one offer of `/api/flights-live` (arrival and departure times become the trip window).
+- `plan/edit` (classify; one-day edit, or the credit estimate for a re-layout), `plan/relayout` (needs `approved_credits` equal to the estimate), `plan/undo`, `plan/search` (web search, only with recorded consent). The client keeps plan, pack and history; the credit ledger is a fresh anonymous balance until accounts exist (4-m7).
+- Real run: `node web/scripts/run-real-trip.mjs <.env> <out-dir>` (flight + prices + both models); route check: `node web/scripts/test-plan-routes.mjs <.env> [model]`.

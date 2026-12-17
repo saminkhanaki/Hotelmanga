@@ -4,7 +4,11 @@
 import * as P from '../../../planner/src/index.ts';
 import { providerFor, enabled, PROVIDERS } from './registry.js';
 import { ProviderError, turnstileOk } from './util.js';
-import { callTool } from './llm.js';
+import { callTool, llmEnabled } from './llm.js';
+import { priceHotels, windowFromLiveOffer } from './live-pack.js';
+import { buildPlan } from './plan-build.js';
+import { classifyEdit, editOneDay, estimateRelayout, applyRelayout, undoLastEdit } from './plan-edit.js';
+import { searchWebForGaps } from './web-search.js';
 
 const MAX_BODY = 300000;
 const json = (data, status = 200) => new Response(JSON.stringify(data), { status, headers: { 'content-type': 'application/json', 'cache-control': 'no-store', 'x-robots-tag': 'noindex' } });
@@ -47,7 +51,7 @@ async function writeDays(env, facts) {
   } catch (e) { console.log('[plan/write] writer failed:', String(e.message || e).slice(0, 120)); return {}; }
 }
 
-export const PLAN_ROUTES = ['flights/offers', 'plan/write', 'plan/sketches', 'plan/skeleton', 'plan/validate', 'flights/lock', 'flights/shortlist', 'stays/allocate', 'stays/propose', 'stays/alternatives', 'credits/estimate'];
+export const PLAN_ROUTES = ['flights/offers', 'plan/write', 'plan/sketches', 'plan/skeleton', 'plan/validate', 'flights/lock', 'flights/shortlist', 'stays/allocate', 'stays/propose', 'stays/alternatives', 'credits/estimate', 'plan/build', 'plan/edit', 'plan/relayout', 'plan/undo', 'plan/search'];
 
 export async function handlePlan(route, request, env) {
   if (request.method !== 'POST') return json({ error: 'use_post' }, 405);
@@ -105,6 +109,7 @@ export async function handlePlan(route, request, env) {
         for (const [day, text] of Object.entries(notes)) if (out[day] !== undefined && safeText(text)) { out[day] = text; used++; }
         return json({ notes: out, source: used ? 'ai' : 'template' });
       }
+      case 'plan/build': case 'plan/edit': case 'plan/relayout': case 'plan/undo': case 'plan/search': return await handleWriter(route, b, request, env);
       case 'credits/estimate': {
         if (!Array.isArray(b.lines) || b.lines.length > 20) return bad('lines must be a short list');
         const today = new Date().toISOString().slice(0, 10);
@@ -157,6 +162,67 @@ export async function handlePlan(route, request, env) {
   } catch (e) {
     console.log('[plan] ' + route + ' crashed:', e && e.stack ? e.stack.split('\n').slice(0, 4).join(' | ') : e);
     return json({ error: 'server_error', message: String((e && e.message) || e).slice(0, 160) }, 500);
+  }
+  return json({ error: 'not_found' }, 404);
+}
+
+// ---- Writer routes (4-m17..m22): live prices and live flight go into the data pack, Haiku/Sonnet writes, the code inspects.
+// Every call here costs money, so each one needs the language-model key and passes Turnstile. The client keeps the plan, the pack and the edit history (no server state yet).
+// TODO(accounts, 4-m7): the credit ledger is a fresh anonymous daily balance until real accounts exist.
+const okPlan = (p) => isObj(p) && Array.isArray(p.days) && Array.isArray(p.bases);
+const okPack = (p) => isObj(p) && Array.isArray(p.regions) && isObj(p.trip);
+
+async function packFor(env, idx, matrix, brief, b) {
+  const window = isObj(b.flight_offer) ? windowFromLiveOffer(b.flight_offer, isObj(b.window) ? b.window : {}) : b.window;
+  if (!okWindow(window)) return { error: 'send window (from flights/lock) or flight_offer (from flights-live)' };
+  const { live, stats } = await priceHotels(env, idx, matrix, brief, window);
+  return { pack: P.buildDataPack({ idx, matrix, brief, window, live }), window, stats };
+}
+
+async function handleWriter(route, b, request, env) {
+  if (!llmEnabled(env)) return json({ error: 'not_configured', hint: 'The plan writer needs the language-model key.' }, 503);
+  if (!(await turnstileOk(env, b.turnstile, request.headers.get('cf-connecting-ip')))) return json({ error: 'turnstile_failed' }, 403);
+  const { idx, matrix } = await load(env, request.url);
+  const logger = (...a) => console.log(...a);
+  const ledger = () => P.newLedger('anon', 'guest', new Date().toISOString().slice(0, 10), new Date().toISOString());
+  switch (route) {
+    case 'plan/build': {
+      if (!okBrief(b.brief)) return bad('brief missing or malformed');
+      const r = await packFor(env, idx, matrix, b.brief, b);
+      if (r.error) return bad(r.error);
+      const out = await buildPlan(env, r.pack, { bank: idx });
+      return json({ plan: out.plan, pack: r.pack, window: r.window, notes: out.notes, links: out.links, rounds: out.rounds, errors: out.errors, usage: out.usage, model: out.model, prices: r.stats });
+    }
+    case 'plan/edit': {
+      if (!okPlan(b.plan) || !okPack(b.pack) || typeof b.text !== 'string' || !b.text.trim()) return bad('send plan, pack and text');
+      const history = Array.isArray(b.history) ? b.history.slice(-10) : [];
+      const c = await classifyEdit(env, b.text, b.plan);
+      if (c.scope === 'one_day' && c.day) {
+        const r = await editOneDay(env, b.plan, b.pack, { day: c.day, text: b.text }, { history, ledger: ledger(), logger });
+        return json({ classification: c, plan: r.plan, edit: r.edit, history: r.history, usage: r.usage });
+      }
+      if (c.scope === 'relayout' && c.from_day) return json({ classification: c, relayout: estimateRelayout(ledger(), b.plan, { fromDay: c.from_day, kind: c.kind }) });
+      return json({ classification: c, question: 'Please say which day or hotel you want to change.' });
+    }
+    case 'plan/relayout': {
+      // the traveller saw the credit estimate (plan/edit) and approved it; brief/window carry the change (new hotel choice, dates)
+      if (!okPlan(b.plan) || !okBrief(b.brief) || !Number.isInteger(b.from_day) || typeof b.text !== 'string') return bad('send plan, brief, window, from_day, text, approved_credits');
+      const r = await packFor(env, idx, matrix, b.brief, b);
+      if (r.error) return bad(r.error);
+      try {
+        const out = await applyRelayout(env, b.plan, r.pack, { fromDay: b.from_day, kind: b.kind === 'change_dates' ? 'change_dates' : 'change_hotel', text: b.text, ledger: ledger(), approvedCredits: Number(b.approved_credits) }, { history: Array.isArray(b.history) ? b.history.slice(-10) : [], logger });
+        return json({ plan: out.plan, pack: r.pack, edit: out.edit, history: out.history, usage: out.usage });
+      } catch (e) { return json({ error: 'relayout_refused', message: String(e.message || e).slice(0, 160) }, 409); }
+    }
+    case 'plan/undo': {
+      const r = Array.isArray(b.history) ? undoLastEdit(b.history) : null;
+      return r ? json(r) : bad('nothing to undo');
+    }
+    case 'plan/search': {
+      if (!okPack(b.pack) || !isObj(b.consent)) return bad('send pack and consent');
+      try { const r = await searchWebForGaps(env, b.pack, b.consent, { logger }); return json({ pack: r.pack, found: r.found, usage: r.usage, label: r.label }); }
+      catch (e) { return json({ error: 'search_refused', message: String(e.message || e).slice(0, 160) }, 403); }
+    }
   }
   return json({ error: 'not_found' }, 404);
 }
