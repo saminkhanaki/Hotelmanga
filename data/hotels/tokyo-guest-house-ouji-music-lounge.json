@@ -1,0 +1,76 @@
+{
+  "id": "tokyo-guest-house-ouji-music-lounge",
+  "type": "hotel",
+  "country": "JP",
+  "status": "verified",
+  "sources": [
+    {
+      "url": "https://www.agoda.com/tokyo-guest-house-ouji-music-lounge_2/hotel/tokyo-jp.html",
+      "supports": "Agoda: rooms/photos/rules | Maps: address/category/location | property site: pet/children rules",
+      "accessed": "2026-12-17"
+    },
+    {
+      "url": "https://www.google.com/maps/place/Tokyo+Guest+House+Ouji+Music+Lounge/@35.751878999999995,139.736125,17z/data=!3m1!4b1!4m6!3m5!1s0x6018927ea4629f13:0x54331258d720cb57!8m2!3d35.751878999999995!4d139.736125!16s%2Fg%2F11f4wssz2q?hl=en",
+      "supports": "Agoda: rooms/photos/rules | Maps: address/category/location | property site: pet/children rules",
+      "accessed": "2026-12-17"
+    },
+    {
+      "url": "http://oji-music-lounge.tokyo/",
+      "supports": "Agoda: rooms/photos/rules | Maps: address/category/location | property site: pet/children rules",
+      "accessed": "2026-12-17"
+    }
+  ],
+  "verified_by": "Samin",
+  "verified_on": "2026-12-17",
+  "updated": "2026-12-17",
+  "notes": "Check-in from 14:00 / check-out until 10:00 (Agoda). 2.72 km from centre. Agoda lists pets as not allowed. Agoda plan grid (2027-02-01): no bookable room plan. Extra point: ryokan|themed hotel",
+  "name_en": "Tokyo Guest House Ouji Music Lounge",
+  "categories": [
+    "anime-pilgrimage",
+    "ryokan",
+    "character-themed"
+  ],
+  "prefecture": "Tokyo",
+  "city": "Kita",
+  "lat": 35.751878999999995,
+  "lng": 139.736125,
+  "coord_source": "maps-link",
+  "agoda_hotel_id": 2837376,
+  "guest_rating": {
+    "platform": "Agoda",
+    "score": 8.3,
+    "reviews": 1062,
+    "source_url": "https://www.agoda.com/tokyo-guest-house-ouji-music-lounge_2/hotel/tokyo-jp.html"
+  },
+  "booking": {
+    "booking_url": null,
+    "agoda_url": "https://www.agoda.com/tokyo-guest-house-ouji-music-lounge_2/hotel/tokyo-jp.html",
+    "trip_url": null,
+    "hotels_url": null
+  },
+  "anime_ids": [
+    "weathering-with-you"
+  ],
+  "listed_on_stay": false,
+  "pet_friendly": false,
+  "allows_children": true,
+  "is_capsule": false,
+  "children_note": "Agoda lists children of any age as welcome. Agoda adds: infants under 1 yr stay free with existing bedding; cot/crib on request subject to availability; children aged 1+ need an extra bed; extra beds may cost more.",
+  "gender_policy": "mixed",
+  "cluster_scores": [
+    {
+      "cluster_id": "c017",
+      "extra_direct": false,
+      "extra_points": 4
+    }
+  ],
+  "base_score": {
+    "D": 29.7,
+    "C": 6.5,
+    "A": 12,
+    "F": 0,
+    "R": 8.3,
+    "total": 56.5,
+    "computed_on": "2026-12-17"
+  }
+}

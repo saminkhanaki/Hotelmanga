@@ -1,0 +1,82 @@
+{
+  "id": "toyoko-inn-fuji-kawaguchiko-ohashi",
+  "type": "hotel",
+  "country": "JP",
+  "status": "verified",
+  "sources": [
+    {
+      "url": "https://www.agoda.com/toyoko-inn-fuji-kawaguchiko-ohashi/hotel/fujikawaguchiko-jp.html",
+      "supports": "Agoda property page: photos/rating/times/house rules | Maps place page: address/category/location/open status | property site: checked for pet/children rules and facilities | Booking.com: house rules/pet and child policy cross-check",
+      "accessed": "2026-12-17"
+    },
+    {
+      "url": "https://www.google.com/maps/place/Toyoko+Inn+Fuji+Kawaguchiko+Ohashi/@35.505061999999995,138.7600463,17z/data=!3m1!4b1!4m6!3m5!1s0x60195fed84bde7cf:0xbc58f1a363f01dbf!8m2!3d35.505061999999995!4d138.7600463!16s%2Fg%2F11fj9jhx7s?hl=en",
+      "supports": "Agoda property page: photos/rating/times/house rules | Maps place page: address/category/location/open status | property site: checked for pet/children rules and facilities | Booking.com: house rules/pet and child policy cross-check",
+      "accessed": "2026-12-17"
+    },
+    {
+      "url": "https://www.toyoko-inn.com/eng/search/detail/00299/",
+      "supports": "Agoda property page: photos/rating/times/house rules | Maps place page: address/category/location/open status | property site: checked for pet/children rules and facilities | Booking.com: house rules/pet and child policy cross-check",
+      "accessed": "2026-12-17"
+    },
+    {
+      "url": "https://www.booking.com/hotel/jp/toyoko-inn-fuji-kawaguchiko-ohashi.html",
+      "supports": "Agoda property page: photos/rating/times/house rules | Maps place page: address/category/location/open status | property site: checked for pet/children rules and facilities | Booking.com: house rules/pet and child policy cross-check",
+      "accessed": "2026-12-17"
+    }
+  ],
+  "verified_by": "Samin",
+  "verified_on": "2026-12-17",
+  "updated": "2026-12-17",
+  "notes": "Check-in from 15:00 / check-out until 10:00 (Agoda). 12.36 km from centre. The property site states that pets are not accepted for stays. Booking.com lists pets as not allowed. Agoda plan check: Economy Double Non-Smoking (Max 2 adults); children allowed on plan; extra bed required for children; plan terms mention Extra beds are dependent on the room you choose. Please check the individual room capacity for more details. Extra point: ordinary hotel",
+  "name_en": "Toyoko Inn Fuji Kawaguchiko Ohashi",
+  "categories": [
+    "anime-pilgrimage",
+    "general"
+  ],
+  "prefecture": "Yamanashi",
+  "city": "Fujikawaguchiko",
+  "lat": 35.505061999999995,
+  "lng": 138.7600463,
+  "coord_source": "maps-link",
+  "agoda_hotel_id": 6430449,
+  "guest_rating": {
+    "platform": "Agoda",
+    "score": 9.1,
+    "reviews": 8819,
+    "source_url": "https://www.agoda.com/toyoko-inn-fuji-kawaguchiko-ohashi/hotel/fujikawaguchiko-jp.html"
+  },
+  "booking": {
+    "booking_url": null,
+    "agoda_url": "https://www.agoda.com/toyoko-inn-fuji-kawaguchiko-ohashi/hotel/fujikawaguchiko-jp.html",
+    "trip_url": null,
+    "hotels_url": null
+  },
+  "anime_ids": [
+    "attack-on-titan",
+    "laid-back-camp",
+    "naruto"
+  ],
+  "listed_on_stay": false,
+  "pet_friendly": false,
+  "allows_children": true,
+  "is_capsule": false,
+  "children_note": "Agoda lists children of any age as welcome. Agoda adds: infants under 1 year stay free when sharing existing bedding; a cot or crib may be requested subject to availability; children aged 1 and older stay free when sharing existing bedding; an extra bed carries an additional charge. Booking.com lists children of all ages as welcome. children aged 13 and above are charged as adults. extra-bed/crib availability is mentioned. no age restriction for check-in.",
+  "gender_policy": "mixed",
+  "cluster_scores": [
+    {
+      "cluster_id": "c031",
+      "extra_direct": false,
+      "extra_points": 0
+    }
+  ],
+  "base_score": {
+    "D": 28.8,
+    "C": 2.4,
+    "A": 20,
+    "F": 0,
+    "R": 13.3,
+    "total": 64.5,
+    "computed_on": "2026-12-17"
+  }
+}

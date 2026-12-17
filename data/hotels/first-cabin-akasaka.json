@@ -1,0 +1,74 @@
+{
+  "id": "first-cabin-akasaka",
+  "type": "hotel",
+  "country": "JP",
+  "status": "verified",
+  "sources": [
+    {
+      "url": "https://www.google.com/maps/place/First+Cabin+Akasaka/data=!4m10!3m9!1s0x60188b8733ffbdaf:0xc5bd7f8d5d283c81!5m2!4m1!1i2!8m2!3d35.6730268!4d139.7374354!16s%2Fg%2F11ckgcqczl!19sChIJr73_M4eLGGARgTwoXY1_vcU?authuser=0",
+      "supports": "Google Maps place page: address, category, check-in and check-out times",
+      "accessed": "2026-12-17"
+    }
+  ],
+  "verified_by": "Samin",
+  "verified_on": "2026-12-17",
+  "updated": "2026-12-17",
+  "notes": "Check-in 17:00. Check-out 10:00. Check-in 17:00. Check-out 10:00. Extra point: capsule hotel",
+  "name_en": "First Cabin Akasaka",
+  "categories": [
+    "anime-pilgrimage",
+    "capsule-cyberpunk"
+  ],
+  "prefecture": "Tokyo",
+  "city": "Minato",
+  "lat": 35.6730268,
+  "lng": 139.7374354,
+  "coord_source": "maps-link",
+  "agoda_hotel_id": 1162051,
+  "guest_rating": {
+    "platform": "Agoda",
+    "score": 8.7,
+    "reviews": 2647,
+    "source_url": "https://www.agoda.com/partners/partnersearch.aspx?hid=1162051"
+  },
+  "booking": {
+    "booking_url": null,
+    "agoda_url": "https://www.agoda.com/partners/partnersearch.aspx?hid=1162051",
+    "trip_url": null,
+    "hotels_url": null
+  },
+  "anime_ids": [
+    "bocchi-the-rock",
+    "death-note",
+    "jujutsu-kaisen",
+    "weathering-with-you",
+    "your-name"
+  ],
+  "listed_on_stay": false,
+  "pet_friendly": false,
+  "allows_children": false,
+  "is_capsule": true,
+  "children_note": "Children are not allowed",
+  "gender_policy": "mixed",
+  "cluster_scores": [
+    {
+      "cluster_id": "c006",
+      "extra_direct": false,
+      "extra_points": 2
+    },
+    {
+      "cluster_id": "c007",
+      "extra_direct": false,
+      "extra_points": 2
+    }
+  ],
+  "base_score": {
+    "D": 34.3,
+    "C": 25.4,
+    "A": 11,
+    "F": 0,
+    "R": 9.8,
+    "total": 80.5,
+    "computed_on": "2026-12-17"
+  }
+}

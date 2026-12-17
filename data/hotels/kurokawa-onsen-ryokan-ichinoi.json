@@ -1,0 +1,86 @@
+{
+  "id": "kurokawa-onsen-ryokan-ichinoi",
+  "type": "hotel",
+  "country": "JP",
+  "status": "verified",
+  "sources": [
+    {
+      "url": "https://www.agoda.com/kurokawa-onsen-ryokan-ichinoi/hotel/kumamoto-jp.html",
+      "supports": "Agoda: rooms/photos/rules | Maps: address/category/location | property site: pet/children rules",
+      "accessed": "2026-12-17"
+    },
+    {
+      "url": "https://www.google.com/maps/place/Kurokawaonsen+Ryokan+Ichinoi/@33.0795157,131.1440912,17z/data=!3m1!4b1!4m6!3m5!1s0x354130c196757815:0x2705fd1573333237!8m2!3d33.0795157!4d131.1440912!16s%2Fg%2F1tfybbr4?hl=en",
+      "supports": "Agoda: rooms/photos/rules | Maps: address/category/location | property site: pet/children rules",
+      "accessed": "2026-12-17"
+    },
+    {
+      "url": "https://www.ichinoi.jp/",
+      "supports": "Agoda: rooms/photos/rules | Maps: address/category/location | property site: pet/children rules",
+      "accessed": "2026-12-17"
+    },
+    {
+      "url": "https://www.booking.com/hotel/jp/ryokan-ichinoi.html",
+      "supports": "Agoda: photos/rating/times/rules | Maps: address/category/location/open status | property site: pet/children rules | Booking.com: policy cross-check",
+      "accessed": "2026-12-17"
+    }
+  ],
+  "verified_by": "Samin",
+  "verified_on": "2026-12-17",
+  "updated": "2026-12-17",
+  "notes": "Check-in from 15:00 / check-out until 10:00 (Agoda). 28.78 km from centre. Agoda lists pets as not allowed. Agoda plan (2027-02-01): Japanese-Style Room with Shared Bathroom - Non-Smoking - (Max 2 adults). Check-in from 15:00 / check-out until 10:00 (Agoda). 23.87 km from centre. The property site states that pets are not accepted for stays. Booking.com: Booking.com lists pets as not allowed. Agoda plan: Japanese-Style Room with Shared Bathroom - Non-Smoking - (Max 2 adults); property bars children. Extra point: strong ryokan",
+  "name_en": "Kurokawa Onsen Ryokan Ichinoi",
+  "categories": [
+    "anime-pilgrimage",
+    "ryokan"
+  ],
+  "prefecture": "Kumamoto",
+  "city": "Minamioguni",
+  "lat": 33.0795157,
+  "lng": 131.1440912,
+  "coord_source": "maps-link",
+  "agoda_hotel_id": 3088993,
+  "guest_rating": {
+    "platform": "Agoda",
+    "score": 9.3,
+    "reviews": 124,
+    "source_url": "https://www.agoda.com/kurokawa-onsen-ryokan-ichinoi/hotel/kumamoto-jp.html"
+  },
+  "booking": {
+    "booking_url": null,
+    "agoda_url": "https://www.agoda.com/kurokawa-onsen-ryokan-ichinoi/hotel/kumamoto-jp.html",
+    "trip_url": null,
+    "hotels_url": null
+  },
+  "anime_ids": [
+    "attack-on-titan",
+    "one-piece"
+  ],
+  "listed_on_stay": false,
+  "pet_friendly": false,
+  "allows_children": false,
+  "is_capsule": false,
+  "children_note": "Agoda states that children are not allowed at this property. The property site adds that co-sleeping rules are mentioned. Booking.com: Booking.com lists children as not allowed.",
+  "gender_policy": "mixed",
+  "cluster_scores": [
+    {
+      "cluster_id": "c020",
+      "extra_direct": false,
+      "extra_points": 3
+    },
+    {
+      "cluster_id": "c028",
+      "extra_direct": false,
+      "extra_points": 3
+    }
+  ],
+  "base_score": {
+    "D": 26.6,
+    "C": 1.5,
+    "A": 20,
+    "F": 0,
+    "R": 12.5,
+    "total": 60.6,
+    "computed_on": "2026-12-17"
+  }
+}

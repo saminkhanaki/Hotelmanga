@@ -1,0 +1,75 @@
+{
+  "id": "jr-east-hotel-mets-komagome",
+  "type": "hotel",
+  "country": "JP",
+  "status": "verified",
+  "sources": [
+    {
+      "url": "https://www.agoda.com/jr-east-hotel-mets-komagome/hotel/tokyo-jp.html",
+      "supports": "Agoda: rooms/photos/rules | Maps: address/category/location | property site: pet/children rules",
+      "accessed": "2026-12-17"
+    },
+    {
+      "url": "https://www.google.com/maps/place/JR-EAST+HOTEL+METS+Komagome/@35.736244899999996,139.7472151,17z/data=!3m1!4b1!4m6!3m5!1s0x60188d9682f1bafd:0x8eef862f50348a56!8m2!3d35.736244899999996!4d139.7472151!16s%2Fg%2F1thsfx_q?hl=en",
+      "supports": "Agoda: rooms/photos/rules | Maps: address/category/location | property site: pet/children rules",
+      "accessed": "2026-12-17"
+    },
+    {
+      "url": "https://www.hotelmets.jp/komagome/",
+      "supports": "Agoda: rooms/photos/rules | Maps: address/category/location | property site: pet/children rules",
+      "accessed": "2026-12-17"
+    }
+  ],
+  "verified_by": "Samin",
+  "verified_on": "2026-12-17",
+  "updated": "2026-12-17",
+  "notes": "Check-in from 15:00 / check-out until 11:00 (Agoda). 1.09 km from centre. Agoda lists pets as not allowed; property site agrees. Agoda plan (2027-02-01): Single for 2 people - Non-Smoking (Max 2 adults); children allowed; extra bed required for children. Extra point: ordinary hotel",
+  "name_en": "JR-EAST HOTEL METS KOMAGOME",
+  "categories": [
+    "anime-pilgrimage",
+    "general"
+  ],
+  "prefecture": "Tokyo",
+  "city": "Toshima",
+  "lat": 35.736244899999996,
+  "lng": 139.7472151,
+  "coord_source": "maps-link",
+  "agoda_hotel_id": 6260255,
+  "guest_rating": {
+    "platform": "Agoda",
+    "score": 9,
+    "reviews": 2058,
+    "source_url": "https://www.agoda.com/jr-east-hotel-mets-komagome/hotel/tokyo-jp.html"
+  },
+  "booking": {
+    "booking_url": null,
+    "agoda_url": "https://www.agoda.com/jr-east-hotel-mets-komagome/hotel/tokyo-jp.html",
+    "trip_url": null,
+    "hotels_url": null
+  },
+  "anime_ids": [
+    "weathering-with-you"
+  ],
+  "listed_on_stay": false,
+  "pet_friendly": false,
+  "allows_children": true,
+  "is_capsule": false,
+  "children_note": "Agoda lists children of any age as welcome. Agoda adds: infants under 1 yr stay free with existing bedding; cot/crib on request subject to availability; children aged 1+ need an extra bed; extra beds may cost more. Property site adds free bed-sharing for one preschooler per bed (no meal or bedding), adult rate from elementary school age, crib loan subject to availability, and guardian permission for guests under 18.",
+  "gender_policy": "mixed",
+  "cluster_scores": [
+    {
+      "cluster_id": "c017",
+      "extra_direct": false,
+      "extra_points": 0
+    }
+  ],
+  "base_score": {
+    "D": 38.9,
+    "C": 12.7,
+    "A": 14.5,
+    "F": 0,
+    "R": 10.9,
+    "total": 77,
+    "computed_on": "2026-12-17"
+  }
+}

@@ -1,0 +1,75 @@
+{
+  "id": "ryokan-sakanaya-honten",
+  "type": "hotel",
+  "country": "JP",
+  "status": "verified",
+  "sources": [
+    {
+      "url": "https://www.agoda.com/ryokan-sakanaya-honten/hotel/mito-jp.html",
+      "supports": "Agoda: rooms/photos/house rules | Maps: address/category/location | hotel website: house rules",
+      "accessed": "2026-12-17"
+    },
+    {
+      "url": "https://www.google.com/maps/place/Sakanaya+Honten/@36.3149772,140.5741103,17z/data=!3m1!4b1!4m6!3m5!1s0x6022313f3eb6c299:0x5e5e149d4bc8b201!8m2!3d36.3149772!4d140.5741103!16s%2Fg%2F1tj9c33j?hl=en",
+      "supports": "Agoda: rooms/photos/house rules | Maps: address/category/location | hotel website: house rules",
+      "accessed": "2026-12-17"
+    },
+    {
+      "url": "https://sakanaya-honten.com/",
+      "supports": "Agoda: rooms/photos/house rules | Maps: address/category/location | hotel website: house rules",
+      "accessed": "2026-12-17"
+    }
+  ],
+  "verified_by": "Samin",
+  "verified_on": "2026-12-17",
+  "updated": "2026-12-17",
+  "notes": "Check-in from 15:00 / check-out until 10:00 (Agoda and hotel website). 0.15 km from centre. Second source: hotel website checked. Extra point: ryokan",
+  "name_en": "Ryokan Sakanaya Honten",
+  "categories": [
+    "anime-pilgrimage",
+    "ryokan"
+  ],
+  "prefecture": "Ibaraki",
+  "city": "Oarai",
+  "lat": 36.3149772,
+  "lng": 140.5741103,
+  "coord_source": "maps-link",
+  "agoda_hotel_id": 1192831,
+  "guest_rating": {
+    "platform": "Agoda",
+    "score": 8.6,
+    "reviews": 24,
+    "source_url": "https://www.agoda.com/ryokan-sakanaya-honten/hotel/mito-jp.html"
+  },
+  "booking": {
+    "booking_url": null,
+    "agoda_url": "https://www.agoda.com/ryokan-sakanaya-honten/hotel/mito-jp.html",
+    "trip_url": null,
+    "hotels_url": null
+  },
+  "anime_ids": [
+    "girls-und-panzer"
+  ],
+  "listed_on_stay": false,
+  "pet_friendly": false,
+  "allows_children": true,
+  "is_capsule": false,
+  "children_note": "Agoda lists children of any age as welcome.",
+  "gender_policy": "mixed",
+  "cluster_scores": [
+    {
+      "cluster_id": "c013",
+      "extra_direct": false,
+      "extra_points": 2
+    }
+  ],
+  "base_score": {
+    "D": 34.9,
+    "C": 10,
+    "A": 8,
+    "F": 0,
+    "R": 7.1,
+    "total": 60,
+    "computed_on": "2026-12-17"
+  }
+}

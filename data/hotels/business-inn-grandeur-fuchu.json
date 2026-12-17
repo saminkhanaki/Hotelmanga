@@ -1,0 +1,76 @@
+{
+  "id": "business-inn-grandeur-fuchu",
+  "type": "hotel",
+  "country": "JP",
+  "status": "verified",
+  "sources": [
+    {
+      "url": "https://www.agoda.com/business-inn-grandeur-fuchu/hotel/tokyo-jp.html",
+      "supports": "Agoda: rooms/photos/rules | Maps: address/open status | property site: pet/children",
+      "accessed": "2026-12-17"
+    },
+    {
+      "url": "https://www.google.com/maps/place/Business+Inn+Grandeur+Fuchu%CC%84/@35.6777758,139.5170264,17z/data=!3m1!4b1!4m6!3m5!1s0x6018e55d381e50eb:0x643dd5dea94394cd!8m2!3d35.6777758!4d139.5170264!16s%2Fg%2F1w15zgd2?hl=en",
+      "supports": "Agoda: rooms/photos/rules | Maps: address/open status | property site: pet/children",
+      "accessed": "2026-12-17"
+    },
+    {
+      "url": "https://grandeur-fuchu.com/top2.php",
+      "supports": "Agoda: rooms/photos/rules | Maps: address/open status | property site: pet/children",
+      "accessed": "2026-12-17"
+    }
+  ],
+  "verified_by": "Samin",
+  "verified_on": "2026-12-17",
+  "updated": "2026-12-17",
+  "notes": "Check-in from 15:00 / check-out until 10:00 (Agoda). 3.20 km from centre. Agoda lists pets as not allowed. Service animals are welcome; ordinary pets are not. Agoda plan: Twin - Non-Smoking (Max 2 adults); children allowed on plan; extra bed required for children. Extra point: ordinary hotel",
+  "name_en": "Business Inn Grandeur Fuchu",
+  "categories": [
+    "anime-pilgrimage",
+    "general"
+  ],
+  "prefecture": "Tokyo",
+  "city": "Fuchu",
+  "lat": 35.6777758,
+  "lng": 139.5170264,
+  "coord_source": "maps-link",
+  "agoda_hotel_id": 55907038,
+  "guest_rating": {
+    "platform": "Agoda",
+    "score": 8.1,
+    "reviews": 101,
+    "source_url": "https://www.agoda.com/business-inn-grandeur-fuchu/hotel/tokyo-jp.html"
+  },
+  "booking": {
+    "booking_url": null,
+    "agoda_url": "https://www.agoda.com/business-inn-grandeur-fuchu/hotel/tokyo-jp.html",
+    "trip_url": null,
+    "hotels_url": null
+  },
+  "anime_ids": [
+    "my-neighbor-totoro",
+    "spirited-away"
+  ],
+  "listed_on_stay": false,
+  "pet_friendly": false,
+  "allows_children": true,
+  "is_capsule": false,
+  "children_note": "Agoda lists children of any age as welcome.",
+  "gender_policy": "mixed",
+  "cluster_scores": [
+    {
+      "cluster_id": "c021",
+      "extra_direct": false,
+      "extra_points": 0
+    }
+  ],
+  "base_score": {
+    "D": 27,
+    "C": 1.9,
+    "A": 16.9,
+    "F": 0,
+    "R": 6.5,
+    "total": 52.4,
+    "computed_on": "2026-12-17"
+  }
+}

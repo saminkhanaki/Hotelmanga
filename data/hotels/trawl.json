@@ -1,0 +1,69 @@
+{
+  "id": "trawl",
+  "type": "hotel",
+  "country": "JP",
+  "status": "verified",
+  "sources": [
+    {
+      "url": "https://trawl-koshigoe.com/",
+      "supports": "hotel site: rooms and policies | Maps: address, category, rating and times",
+      "accessed": "2026-12-17"
+    },
+    {
+      "url": "https://www.google.com/maps/place/Trawl+%E3%83%88%E3%83%AD%E3%83%BC%E3%83%AB/@35.310062099999996,139.4927511,17z/data=!4m2!3m1!1s0x60184fafcc40c2e5:0xb654704d61b29826",
+      "supports": "hotel site: rooms and policies | Maps: address, category, rating and times",
+      "accessed": "2026-12-17"
+    }
+  ],
+  "verified_by": "Samin",
+  "verified_on": "2026-12-17",
+  "updated": "2026-12-17",
+  "notes": "Check-in 16:00 / check-out 10:00 (Maps). 0.51 km from centre. Pet policy not found on Maps, the hotel website or Booking.com. Extra point: ordinary hotel",
+  "name_en": "Trawl",
+  "name_jp": "トロール",
+  "categories": [
+    "anime-pilgrimage",
+    "general"
+  ],
+  "prefecture": "Kanagawa",
+  "city": "Kamakura",
+  "lat": 35.310062099999996,
+  "lng": 139.4927511,
+  "coord_source": "maps-link",
+  "agoda_hotel_id": 16424126,
+  "guest_rating": {
+    "platform": "Agoda",
+    "score": 9.4,
+    "reviews": 625,
+    "source_url": "https://www.agoda.com/trawl-koshigoe/hotel/yokohama-jp.html"
+  },
+  "booking": {
+    "booking_url": null,
+    "agoda_url": "https://www.agoda.com/trawl-koshigoe/hotel/yokohama-jp.html",
+    "trip_url": null,
+    "hotels_url": null
+  },
+  "anime_ids": [
+    "slam-dunk"
+  ],
+  "listed_on_stay": false,
+  "is_capsule": false,
+  "children_note": "No children policy or age rule found on Maps, the hotel website or Booking.com.",
+  "gender_policy": "mixed",
+  "cluster_scores": [
+    {
+      "cluster_id": "c010",
+      "extra_direct": false,
+      "extra_points": 0
+    }
+  ],
+  "base_score": {
+    "D": 32.8,
+    "C": 10.6,
+    "A": 16.7,
+    "F": 0,
+    "R": 14.6,
+    "total": 74.6,
+    "computed_on": "2026-12-17"
+  }
+}

@@ -1,0 +1,70 @@
+{
+  "id": "hotel-alpha-one-tottori",
+  "type": "hotel",
+  "country": "JP",
+  "status": "verified",
+  "sources": [
+    {
+      "url": "https://www.agoda.com/hotel-alpha-one-tottori/hotel/tottori-jp.html",
+      "supports": "Agoda: rooms/photos/rules | Maps: address/open status",
+      "accessed": "2026-12-17"
+    },
+    {
+      "url": "https://www.google.com/maps/place/Hotel+Alpha-One+Tottori/@35.494972499999996,134.2293431,17z/data=!3m1!4b1!4m6!3m5!1s0x35558fe9fb3c3969:0xdedd33bb8f476e5a!8m2!3d35.494972499999996!4d134.2293431!16s%2Fg%2F1tfc4g42?hl=en",
+      "supports": "Agoda: rooms/photos/rules | Maps: address/open status",
+      "accessed": "2026-12-17"
+    }
+  ],
+  "verified_by": "Samin",
+  "verified_on": "2026-12-17",
+  "updated": "2026-12-17",
+  "notes": "Check-in from 15:00 / check-out until 10:00 (Agoda). 4.94 km from centre. Agoda lists pets as not allowed. Agoda plan: Double Room - Smoking (Max 2 adults); children allowed on plan; extra bed required for children. Extra point: ordinary hotel",
+  "name_en": "Hotel Alpha-One Tottori",
+  "categories": [
+    "anime-pilgrimage",
+    "general"
+  ],
+  "prefecture": "Tottori",
+  "city": "Tottori",
+  "lat": 35.494972499999996,
+  "lng": 134.2293431,
+  "coord_source": "maps-link",
+  "agoda_hotel_id": 50620795,
+  "guest_rating": {
+    "platform": "Agoda",
+    "score": 7.9,
+    "reviews": 379,
+    "source_url": "https://www.agoda.com/hotel-alpha-one-tottori/hotel/tottori-jp.html"
+  },
+  "booking": {
+    "booking_url": null,
+    "agoda_url": "https://www.agoda.com/hotel-alpha-one-tottori/hotel/tottori-jp.html",
+    "trip_url": null,
+    "hotels_url": null
+  },
+  "anime_ids": [
+    "detective-conan"
+  ],
+  "listed_on_stay": false,
+  "pet_friendly": false,
+  "allows_children": true,
+  "is_capsule": false,
+  "children_note": "Agoda lists children of any age as welcome.",
+  "gender_policy": "mixed",
+  "cluster_scores": [
+    {
+      "cluster_id": "c023",
+      "extra_direct": false,
+      "extra_points": 0
+    }
+  ],
+  "base_score": {
+    "D": 32.5,
+    "C": 2.5,
+    "A": 16.7,
+    "F": 0,
+    "R": 8.1,
+    "total": 59.8,
+    "computed_on": "2026-12-17"
+  }
+}

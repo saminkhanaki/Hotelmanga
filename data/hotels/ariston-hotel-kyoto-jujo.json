@@ -1,0 +1,77 @@
+{
+  "id": "ariston-hotel-kyoto-jujo",
+  "type": "hotel",
+  "country": "JP",
+  "status": "verified",
+  "sources": [
+    {
+      "url": "https://www.agoda.com/ariston-hotel-kyoto-jujo/hotel/kyoto-jp.html",
+      "supports": "Agoda: rooms/photos/rules | Maps: address/open status | property site: pet/children",
+      "accessed": "2026-12-17"
+    },
+    {
+      "url": "https://www.google.com/maps/place/Ariston+Hotel+Kyoto+Jujo/@34.9704901,135.76070819999998,17z/data=!3m1!4b1!4m6!3m5!1s0x60010f5ac4d42177:0x5beb6e7acf5453fe!8m2!3d34.9704901!4d135.76070819999998!16s%2Fg%2F11gdrd4vz1?hl=en",
+      "supports": "Agoda: rooms/photos/rules | Maps: address/open status | property site: pet/children",
+      "accessed": "2026-12-17"
+    },
+    {
+      "url": "https://www.ariston.jp/kyoto/",
+      "supports": "Agoda: rooms/photos/rules | Maps: address/open status | property site: pet/children",
+      "accessed": "2026-12-17"
+    }
+  ],
+  "verified_by": "Samin",
+  "verified_on": "2026-12-17",
+  "updated": "2026-12-17",
+  "notes": "Check-in from 15:00 / check-out until 10:00 (Agoda). 4.68 km from centre. Agoda lists pets as not allowed. Agoda plan: Standard Twin Room (Max 2 adults); children allowed on plan; extra bed required for children. Extra point: ordinary hotel",
+  "name_en": "Ariston Hotel Kyoto Jujo",
+  "categories": [
+    "anime-pilgrimage",
+    "general"
+  ],
+  "prefecture": "Kyoto",
+  "city": "Kyoto",
+  "lat": 34.9704901,
+  "lng": 135.76070819999998,
+  "coord_source": "maps-link",
+  "agoda_hotel_id": 3276203,
+  "guest_rating": {
+    "platform": "Agoda",
+    "score": 8.1,
+    "reviews": 740,
+    "source_url": "https://www.agoda.com/ariston-hotel-kyoto-jujo/hotel/kyoto-jp.html"
+  },
+  "booking": {
+    "booking_url": null,
+    "agoda_url": "https://www.agoda.com/ariston-hotel-kyoto-jujo/hotel/kyoto-jp.html",
+    "trip_url": null,
+    "hotels_url": null
+  },
+  "anime_ids": [
+    "demon-slayer",
+    "k-on",
+    "sound-euphonium"
+  ],
+  "listed_on_stay": false,
+  "pet_friendly": false,
+  "allows_children": true,
+  "is_capsule": false,
+  "children_note": "Agoda lists children of any age as welcome.",
+  "gender_policy": "mixed",
+  "cluster_scores": [
+    {
+      "cluster_id": "c022",
+      "extra_direct": false,
+      "extra_points": 0
+    }
+  ],
+  "base_score": {
+    "D": 18,
+    "C": 10.6,
+    "A": 15.9,
+    "F": 0,
+    "R": 9,
+    "total": 53.5,
+    "computed_on": "2026-12-17"
+  }
+}

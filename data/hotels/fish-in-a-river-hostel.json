@@ -1,0 +1,75 @@
+{
+  "id": "fish-in-a-river-hostel",
+  "type": "hotel",
+  "country": "JP",
+  "status": "verified",
+  "sources": [
+    {
+      "url": "https://fishinariver.com/",
+      "supports": "hotel site: rooms and policies | Maps: address, category, rating and times | Booking.com: house rules",
+      "accessed": "2026-12-17"
+    },
+    {
+      "url": "https://www.google.com/maps/place/Fish+in+a+River+Hostel/@36.1453517,137.25029949999998,17z/data=!4m2!3m1!1s0x6002bb2bb08ee5fd:0x982fb4e35029f6e",
+      "supports": "hotel site: rooms and policies | Maps: address, category, rating and times | Booking.com: house rules",
+      "accessed": "2026-12-17"
+    },
+    {
+      "url": "https://www.booking.com/hotel/jp/hostel-fish-in-a-river.en-gb.html",
+      "supports": "hotel site: rooms and policies | Maps: address, category, rating and times | Booking.com: house rules",
+      "accessed": "2026-12-17"
+    }
+  ],
+  "verified_by": "Samin",
+  "verified_on": "2026-12-17",
+  "updated": "2026-12-17",
+  "notes": "Check-in 16:00 / check-out 11:00 (Booking.com). 11.60 km from centre. House rules: non-smoking. Extra point: ordinary hotel",
+  "name_en": "Fish in a River Hostel",
+  "categories": [
+    "anime-pilgrimage",
+    "general"
+  ],
+  "prefecture": "Gifu",
+  "city": "Takayama",
+  "lat": 36.1453517,
+  "lng": 137.25029949999998,
+  "coord_source": "maps-link",
+  "agoda_hotel_id": 2574240,
+  "guest_rating": {
+    "platform": "Agoda",
+    "score": 9.7,
+    "reviews": 492,
+    "source_url": "https://www.agoda.com/hostel-fish-in-a-river_2/hotel/takayama-jp.html"
+  },
+  "booking": {
+    "booking_url": null,
+    "agoda_url": "https://www.agoda.com/hostel-fish-in-a-river_2/hotel/takayama-jp.html",
+    "trip_url": null,
+    "hotels_url": null
+  },
+  "anime_ids": [
+    "your-name"
+  ],
+  "listed_on_stay": false,
+  "pet_friendly": false,
+  "allows_children": true,
+  "is_capsule": false,
+  "children_note": "Booking.com states children older than 6 years are welcome. Children aged 13 and over are charged as adults; no cots or extra beds.",
+  "gender_policy": "mixed",
+  "cluster_scores": [
+    {
+      "cluster_id": "c009",
+      "extra_direct": false,
+      "extra_points": 0
+    }
+  ],
+  "base_score": {
+    "D": 31.5,
+    "C": 14.3,
+    "A": 12,
+    "F": 0,
+    "R": 15,
+    "total": 72.8,
+    "computed_on": "2026-12-17"
+  }
+}

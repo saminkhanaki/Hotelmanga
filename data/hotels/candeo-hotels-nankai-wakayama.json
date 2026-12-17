@@ -1,0 +1,70 @@
+{
+  "id": "candeo-hotels-nankai-wakayama",
+  "type": "hotel",
+  "country": "JP",
+  "status": "verified",
+  "sources": [
+    {
+      "url": "https://www.agoda.com/candeo-hotels-nankai-wakayama/hotel/wakayama-jp.html",
+      "supports": "Agoda: rooms/photos/rules | Maps: address/open status",
+      "accessed": "2026-12-17"
+    },
+    {
+      "url": "https://www.google.com/maps/place/CANDEO+HOTELS+Nankai+Wakayama/@34.236473,135.1669158,17z/data=!3m1!4b1!4m6!3m5!1s0x6000b335c9d7fa31:0xf90b7ba9692fb327!8m2!3d34.236473!4d135.1669158!16s%2Fg%2F11h8hz5_yf?hl=en",
+      "supports": "Agoda: rooms/photos/rules | Maps: address/open status",
+      "accessed": "2026-12-17"
+    }
+  ],
+  "verified_by": "Samin",
+  "verified_on": "2026-12-17",
+  "updated": "2026-12-17",
+  "notes": "Check-in from 15:00 / check-out until 11:00 (Agoda). 49.34 km from centre. Agoda lists pets as not allowed. Agoda plan: Queen Room Non-Smoking (Max 2 adults); children allowed on plan; extra bed required for children. Extra point: ordinary hotel",
+  "name_en": "CANDEO HOTELS Nankai Wakayama",
+  "categories": [
+    "anime-pilgrimage",
+    "general"
+  ],
+  "prefecture": "Wakayama",
+  "city": "Wakayama",
+  "lat": 34.236473,
+  "lng": 135.1669158,
+  "coord_source": "maps-link",
+  "agoda_hotel_id": 10670748,
+  "guest_rating": {
+    "platform": "Agoda",
+    "score": 9.2,
+    "reviews": 5130,
+    "source_url": "https://www.agoda.com/candeo-hotels-nankai-wakayama/hotel/wakayama-jp.html"
+  },
+  "booking": {
+    "booking_url": null,
+    "agoda_url": "https://www.agoda.com/candeo-hotels-nankai-wakayama/hotel/wakayama-jp.html",
+    "trip_url": null,
+    "hotels_url": null
+  },
+  "anime_ids": [
+    "naruto"
+  ],
+  "listed_on_stay": false,
+  "pet_friendly": false,
+  "allows_children": true,
+  "is_capsule": false,
+  "children_note": "Agoda lists children of any age as welcome. Agoda adds: infants under 1 year stay free when sharing existing bedding; a cot or crib may be requested subject to availability; children aged 1 and older stay free when sharing existing bedding; an extra bed carries an additional charge.",
+  "gender_policy": "mixed",
+  "cluster_scores": [
+    {
+      "cluster_id": "c024",
+      "extra_direct": false,
+      "extra_points": 0
+    }
+  ],
+  "base_score": {
+    "D": 15.8,
+    "C": 0,
+    "A": 0,
+    "F": 0,
+    "R": 13.7,
+    "total": 29.5,
+    "computed_on": "2026-12-17"
+  }
+}

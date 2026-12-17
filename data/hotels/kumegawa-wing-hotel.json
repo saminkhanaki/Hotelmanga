@@ -1,0 +1,76 @@
+{
+  "id": "kumegawa-wing-hotel",
+  "type": "hotel",
+  "country": "JP",
+  "status": "verified",
+  "sources": [
+    {
+      "url": "https://www.agoda.com/kumegawa-wing-hotel_3/hotel/musashino-jp.html",
+      "supports": "Agoda: rooms/photos/rules | Maps: address/open status | property site: pet/children",
+      "accessed": "2026-12-17"
+    },
+    {
+      "url": "https://www.google.com/maps/place/Kumegawa+Wing+Hotel/@35.7492745,139.47690889999998,17z/data=!3m1!4b1!4m6!3m5!1s0x6018e6e34a35fa3d:0x81576e1bd8817f90!8m2!3d35.7492745!4d139.47690889999998!16s%2Fg%2F1th5ztz1?hl=en",
+      "supports": "Agoda: rooms/photos/rules | Maps: address/open status | property site: pet/children",
+      "accessed": "2026-12-17"
+    },
+    {
+      "url": "https://www.winghotel.jp/",
+      "supports": "Agoda: rooms/photos/rules | Maps: address/open status | property site: pet/children",
+      "accessed": "2026-12-17"
+    }
+  ],
+  "verified_by": "Samin",
+  "verified_on": "2026-12-17",
+  "updated": "2026-12-17",
+  "notes": "Check-in from 15:00 / check-out until 10:00 (Agoda). 6.90 km from centre. Agoda lists pets as not allowed. Agoda plan: Double Room Non Smoking (Max 2 adults); no children on this plan; extra bed required for children. Extra point: ordinary hotel",
+  "name_en": "Kumegawa Wing Hotel",
+  "categories": [
+    "anime-pilgrimage",
+    "general"
+  ],
+  "prefecture": "Tokyo",
+  "city": "Higashimurayama",
+  "lat": 35.7492745,
+  "lng": 139.47690889999998,
+  "coord_source": "maps-link",
+  "agoda_hotel_id": 33035525,
+  "guest_rating": {
+    "platform": "Agoda",
+    "score": 7.7,
+    "reviews": 502,
+    "source_url": "https://www.agoda.com/kumegawa-wing-hotel_3/hotel/musashino-jp.html"
+  },
+  "booking": {
+    "booking_url": null,
+    "agoda_url": "https://www.agoda.com/kumegawa-wing-hotel_3/hotel/musashino-jp.html",
+    "trip_url": null,
+    "hotels_url": null
+  },
+  "anime_ids": [
+    "my-neighbor-totoro",
+    "spirited-away"
+  ],
+  "listed_on_stay": false,
+  "pet_friendly": false,
+  "allows_children": true,
+  "is_capsule": false,
+  "children_note": "Agoda lists children of any age as welcome. Agoda adds: infants under 1 year stay free when sharing existing bedding; a cot or crib may be requested subject to availability; children aged 1 and older require an extra bed; an extra bed carries an additional charge; the plan check shows children are not accepted on Double Room Non Smoking.",
+  "gender_policy": "mixed",
+  "cluster_scores": [
+    {
+      "cluster_id": "c021",
+      "extra_direct": false,
+      "extra_points": 0
+    }
+  ],
+  "base_score": {
+    "D": 39.4,
+    "C": 3.4,
+    "A": 16.9,
+    "F": 0,
+    "R": 6.2,
+    "total": 65.9,
+    "computed_on": "2026-12-17"
+  }
+}

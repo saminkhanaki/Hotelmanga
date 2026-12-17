@@ -1,0 +1,70 @@
+{
+  "id": "suiran-a-luxury-collection-hotel-kyoto",
+  "type": "hotel",
+  "country": "JP",
+  "status": "verified",
+  "sources": [
+    {
+      "url": "https://www.agoda.com/suiran-a-luxury-collection-hotel-kyoto/hotel/kyoto-jp.html",
+      "supports": "Agoda: rooms/photos/rules | Maps: address/category/location",
+      "accessed": "2026-12-17"
+    },
+    {
+      "url": "https://www.google.com/maps/place/Suiran%2C+a+Luxury+Collection+Hotel%2C+Kyoto/@35.0137742,135.6732767,17z/data=!3m1!4b1!4m6!3m5!1s0x6001aa00f287eabf:0x3c803c520e1113d5!8m2!3d35.0137742!4d135.6732767!16s%2Fg%2F11b6_r7wpp?hl=en",
+      "supports": "Agoda: rooms/photos/rules | Maps: address/category/location",
+      "accessed": "2026-12-17"
+    }
+  ],
+  "verified_by": "Samin",
+  "verified_on": "2026-12-17",
+  "updated": "2026-12-17",
+  "notes": "Check-in from 15:00 / check-out until 12:00 (Agoda). 3.57 km from centre. Agoda lists pets as not allowed. Agoda plan (2027-02-01): TSUKINONE, Guest room, 1 King, Arashiyama view, Balcony (Max 2 adults); children allowed; free band 0-11 yrs; extra bed required for children. Extra point: ryokan",
+  "name_en": "Suiran, a Luxury Collection Hotel, Kyoto",
+  "categories": [
+    "anime-pilgrimage",
+    "ryokan"
+  ],
+  "prefecture": "Kyoto",
+  "city": "Kyoto",
+  "lat": 35.0137742,
+  "lng": 135.6732767,
+  "coord_source": "maps-link",
+  "agoda_hotel_id": 876909,
+  "guest_rating": {
+    "platform": "Agoda",
+    "score": 9,
+    "reviews": 192,
+    "source_url": "https://www.agoda.com/suiran-a-luxury-collection-hotel-kyoto/hotel/kyoto-jp.html"
+  },
+  "booking": {
+    "booking_url": null,
+    "agoda_url": "https://www.agoda.com/suiran-a-luxury-collection-hotel-kyoto/hotel/kyoto-jp.html",
+    "trip_url": null,
+    "hotels_url": null
+  },
+  "anime_ids": [
+    "demon-slayer"
+  ],
+  "listed_on_stay": false,
+  "pet_friendly": false,
+  "allows_children": true,
+  "is_capsule": false,
+  "children_note": "Agoda lists children of any age as welcome. Agoda adds: infants under 1 yr stay free with existing bedding; cot/crib on request subject to availability; children aged 1-11 yrs stay free with existing bedding; extra beds may cost more.",
+  "gender_policy": "mixed",
+  "cluster_scores": [
+    {
+      "cluster_id": "c019",
+      "extra_direct": false,
+      "extra_points": 2
+    }
+  ],
+  "base_score": {
+    "D": 19.4,
+    "C": 3,
+    "A": 11.4,
+    "F": 0,
+    "R": 12.3,
+    "total": 46.1,
+    "computed_on": "2026-12-17"
+  }
+}

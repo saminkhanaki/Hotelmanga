@@ -1,0 +1,75 @@
+{
+  "id": "oki-s-inn",
+  "type": "hotel",
+  "country": "JP",
+  "status": "verified",
+  "sources": [
+    {
+      "url": "https://www.agoda.com/oki-s-inn-h2601189/hotel/kyoto-jp.html",
+      "supports": "Agoda: rooms/photos/house rules | Maps: address/category/location | hotel website: house rules",
+      "accessed": "2026-12-17"
+    },
+    {
+      "url": "https://www.google.com/maps/place/OKI%27s+Inn+%E6%B2%96%E3%81%AE%E3%81%BE%E3%81%A1%E3%82%84%E3%81%A9/@35.008745,135.7788876,17z/data=!3m1!4b1!4m6!3m5!1s0x600108e84438bfa5:0x647ef79c9818a9e9!8m2!3d35.008745!4d135.7788876!16s%2Fg%2F1hd_8wjw3?hl=en",
+      "supports": "Agoda: rooms/photos/house rules | Maps: address/category/location | hotel website: house rules",
+      "accessed": "2026-12-17"
+    },
+    {
+      "url": "https://www.okimachi.com/",
+      "supports": "Agoda: rooms/photos/house rules | Maps: address/category/location | hotel website: house rules",
+      "accessed": "2026-12-17"
+    }
+  ],
+  "verified_by": "Samin",
+  "verified_on": "2026-12-17",
+  "updated": "2026-12-17",
+  "notes": "Check-in from 16:00 / check-out until 11:00 (Agoda). 0.66 km from centre. Second source: hotel website checked. Agoda lists a smoke-free property. Extra point: ryokan",
+  "name_en": "OKI's Inn",
+  "categories": [
+    "anime-pilgrimage",
+    "ryokan"
+  ],
+  "prefecture": "Kyoto",
+  "city": "Kyoto",
+  "lat": 35.008745,
+  "lng": 135.7788876,
+  "coord_source": "maps-link",
+  "agoda_hotel_id": 2601189,
+  "guest_rating": {
+    "platform": "Agoda",
+    "score": 9.7,
+    "reviews": 19,
+    "source_url": "https://www.agoda.com/oki-s-inn-h2601189/hotel/kyoto-jp.html"
+  },
+  "booking": {
+    "booking_url": null,
+    "agoda_url": "https://www.agoda.com/oki-s-inn-h2601189/hotel/kyoto-jp.html",
+    "trip_url": null,
+    "hotels_url": null
+  },
+  "anime_ids": [
+    "k-on"
+  ],
+  "listed_on_stay": false,
+  "pet_friendly": false,
+  "allows_children": false,
+  "is_capsule": false,
+  "children_note": "Agoda states that children are not allowed at this property. Minimum guest age is 18.",
+  "gender_policy": "mixed",
+  "cluster_scores": [
+    {
+      "cluster_id": "c016",
+      "extra_direct": false,
+      "extra_points": 2
+    }
+  ],
+  "base_score": {
+    "D": 32.1,
+    "C": 16.8,
+    "A": 8,
+    "F": 0,
+    "R": 9,
+    "total": 65.9,
+    "computed_on": "2026-12-17"
+  }
+}

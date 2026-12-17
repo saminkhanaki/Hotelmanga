@@ -1,0 +1,70 @@
+{
+  "id": "miro-kyoto-nijo-castle-hotel",
+  "type": "hotel",
+  "country": "JP",
+  "status": "verified",
+  "sources": [
+    {
+      "url": "https://www.agoda.com/calm-castle-hotel-nijo/hotel/kyoto-jp.html",
+      "supports": "Agoda: rooms/photos/rules | Maps: address/category/location",
+      "accessed": "2026-12-17"
+    },
+    {
+      "url": "https://www.google.com/maps/place/Calm+Castle+Hotel+Nijo/@35.008998999999996,135.7444649,17z/data=!3m1!4b1!4m6!3m5!1s0x6001062d2d964e0f:0x498d917a228f9d96!8m2!3d35.008998999999996!4d135.7444649!16s%2Fg%2F11jfqj_y24?hl=en",
+      "supports": "Agoda: rooms/photos/rules | Maps: address/category/location",
+      "accessed": "2026-12-17"
+    }
+  ],
+  "verified_by": "Samin",
+  "verified_on": "2026-12-17",
+  "updated": "2026-12-17",
+  "notes": "Check-in from 16:00 / check-out until 10:00 (Agoda). 4.16 km from centre. Agoda lists pets as not allowed. Agoda plan (2027-02-01): Semi-Double Non-Smoking (Max 2 adults); no children on this plan; extra bed required for children. Extra point: ordinary hotel",
+  "name_en": "Miro Kyoto Nijo Castle Hotel",
+  "categories": [
+    "anime-pilgrimage",
+    "general"
+  ],
+  "prefecture": "Kyoto",
+  "city": "Kyoto",
+  "lat": 35.008998999999996,
+  "lng": 135.7444649,
+  "coord_source": "maps-link",
+  "agoda_hotel_id": 55140332,
+  "guest_rating": {
+    "platform": "Agoda",
+    "score": 8.4,
+    "reviews": 402,
+    "source_url": "https://www.agoda.com/calm-castle-hotel-nijo/hotel/kyoto-jp.html"
+  },
+  "booking": {
+    "booking_url": null,
+    "agoda_url": "https://www.agoda.com/calm-castle-hotel-nijo/hotel/kyoto-jp.html",
+    "trip_url": null,
+    "hotels_url": null
+  },
+  "anime_ids": [
+    "demon-slayer"
+  ],
+  "listed_on_stay": false,
+  "pet_friendly": false,
+  "allows_children": true,
+  "is_capsule": false,
+  "children_note": "Agoda lists children of any age as welcome. Agoda adds: infants under 1 yr stay free with existing bedding; cot/crib on request subject to availability; children aged 1+ need an extra bed; extra beds may cost more.",
+  "gender_policy": "mixed",
+  "cluster_scores": [
+    {
+      "cluster_id": "c019",
+      "extra_direct": false,
+      "extra_points": 0
+    }
+  ],
+  "base_score": {
+    "D": 29.2,
+    "C": 14.9,
+    "A": 17.5,
+    "F": 0,
+    "R": 10.3,
+    "total": 72,
+    "computed_on": "2026-12-17"
+  }
+}

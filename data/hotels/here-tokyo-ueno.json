@@ -1,0 +1,66 @@
+{
+  "id": "here-tokyo-ueno",
+  "type": "hotel",
+  "country": "JP",
+  "status": "verified",
+  "sources": [
+    {
+      "url": "https://www.google.com/maps/place/%26Here+TOKYO+UENO/data=!4m10!3m9!1s0x60188d4df017177f:0x894bb587889d30c2!5m2!4m1!1i2!8m2!3d35.7093248!4d139.7709395!16s%2Fg%2F11kb7tj81d!19sChIJfxcX8E2NGGARwjCdiIe1S4k?authuser=0",
+      "supports": "Google Maps place page: address, category, check-in and check-out times",
+      "accessed": "2026-12-17"
+    }
+  ],
+  "verified_by": "Samin",
+  "verified_on": "2026-12-17",
+  "updated": "2026-12-17",
+  "notes": "Check-in 15:00. Check-out 11:00. Extra point: design hotel",
+  "name_en": "&Here TOKYO UENO",
+  "categories": [
+    "anime-pilgrimage",
+    "general"
+  ],
+  "prefecture": "Tokyo",
+  "city": "Taito",
+  "lat": 35.7093248,
+  "lng": 139.7709395,
+  "coord_source": "maps-link",
+  "agoda_hotel_id": 38685743,
+  "guest_rating": {
+    "platform": "Agoda",
+    "score": 9.1,
+    "reviews": 2401,
+    "source_url": "https://www.agoda.com/partners/partnersearch.aspx?hid=38685743"
+  },
+  "booking": {
+    "booking_url": null,
+    "agoda_url": "https://www.agoda.com/partners/partnersearch.aspx?hid=38685743",
+    "trip_url": null,
+    "hotels_url": null
+  },
+  "anime_ids": [
+    "death-note",
+    "suzume"
+  ],
+  "listed_on_stay": false,
+  "pet_friendly": false,
+  "allows_children": true,
+  "is_capsule": false,
+  "children_note": "All ages welcome; 6+ charged as adults; cribs/extra beds not available",
+  "gender_policy": "mixed",
+  "cluster_scores": [
+    {
+      "cluster_id": "c005",
+      "extra_direct": false,
+      "extra_points": 1
+    }
+  ],
+  "base_score": {
+    "D": 37.3,
+    "C": 21.5,
+    "A": 16.9,
+    "F": 0,
+    "R": 11.2,
+    "total": 87,
+    "computed_on": "2026-12-17"
+  }
+}

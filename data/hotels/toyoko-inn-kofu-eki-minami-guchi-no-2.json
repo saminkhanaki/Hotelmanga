@@ -1,0 +1,82 @@
+{
+  "id": "toyoko-inn-kofu-eki-minami-guchi-no-2",
+  "type": "hotel",
+  "country": "JP",
+  "status": "verified",
+  "sources": [
+    {
+      "url": "https://www.agoda.com/toyoko-inn-kofu-eki-minami-guchi-no-2/hotel/kofu-jp.html",
+      "supports": "Agoda property page: photos/rating/times/house rules | Maps place page: address/category/location/open status | property site: checked for pet/children rules and facilities | Booking.com: house rules/pet and child policy cross-check",
+      "accessed": "2026-12-17"
+    },
+    {
+      "url": "https://www.google.com/maps/place/Toyoko+Inn+Kofu+Station+South+Exit+2/@35.66558,138.5678543,17z/data=!3m1!4b1!4m6!3m5!1s0x601bf9d1f5f460ad:0x6e4cc38771b72d4b!8m2!3d35.66558!4d138.5678543!16s%2Fg%2F1td7t7wc?hl=en",
+      "supports": "Agoda property page: photos/rating/times/house rules | Maps place page: address/category/location/open status | property site: checked for pet/children rules and facilities | Booking.com: house rules/pet and child policy cross-check",
+      "accessed": "2026-12-17"
+    },
+    {
+      "url": "https://www.toyoko-inn.com/eng/search/detail/00132/",
+      "supports": "Agoda property page: photos/rating/times/house rules | Maps place page: address/category/location/open status | property site: checked for pet/children rules and facilities | Booking.com: house rules/pet and child policy cross-check",
+      "accessed": "2026-12-17"
+    },
+    {
+      "url": "https://www.booking.com/hotel/jp/toyoko-inn-kofu-eki-minami-guchi-no-2.html",
+      "supports": "Agoda property page: photos/rating/times/house rules | Maps place page: address/category/location/open status | property site: checked for pet/children rules and facilities | Booking.com: house rules/pet and child policy cross-check",
+      "accessed": "2026-12-17"
+    }
+  ],
+  "verified_by": "Samin",
+  "verified_on": "2026-12-17",
+  "updated": "2026-12-17",
+  "notes": "Check-in from 15:00 / check-out until 10:00 (Agoda). 20.37 km from centre. The property site states that pets are not accepted for stays. Service animals are welcome; ordinary pets are not. Booking.com lists pets as not allowed. Agoda plan check: Twin Room - Non-Smoking (Max 2 adults); children allowed on plan; extra bed required for children; plan terms mention Extra beds are dependent on the room you choose. Please check the individual room capacity for more details. Extra point: ordinary hotel",
+  "name_en": "Toyoko Inn Kofu-eki Minami-guchi No.2",
+  "categories": [
+    "anime-pilgrimage",
+    "general"
+  ],
+  "prefecture": "Yamanashi",
+  "city": "Kōfu",
+  "lat": 35.66558,
+  "lng": 138.5678543,
+  "coord_source": "maps-link",
+  "agoda_hotel_id": 444266,
+  "guest_rating": {
+    "platform": "Agoda",
+    "score": 8.3,
+    "reviews": 649,
+    "source_url": "https://www.agoda.com/toyoko-inn-kofu-eki-minami-guchi-no-2/hotel/kofu-jp.html"
+  },
+  "booking": {
+    "booking_url": null,
+    "agoda_url": "https://www.agoda.com/toyoko-inn-kofu-eki-minami-guchi-no-2/hotel/kofu-jp.html",
+    "trip_url": null,
+    "hotels_url": null
+  },
+  "anime_ids": [
+    "attack-on-titan",
+    "laid-back-camp",
+    "naruto"
+  ],
+  "listed_on_stay": false,
+  "pet_friendly": false,
+  "allows_children": true,
+  "is_capsule": false,
+  "children_note": "Agoda lists children of any age as welcome. Agoda adds: infants under 1 year stay free when sharing existing bedding; a cot or crib may be requested subject to availability; children aged 1 and older require an extra bed; an extra bed carries an additional charge. Booking.com lists children of all ages as welcome. children aged 13 and above are charged as adults. extra-bed/crib availability is mentioned. no age restriction for check-in.",
+  "gender_policy": "mixed",
+  "cluster_scores": [
+    {
+      "cluster_id": "c031",
+      "extra_direct": false,
+      "extra_points": 0
+    }
+  ],
+  "base_score": {
+    "D": 24.8,
+    "C": 0.6,
+    "A": 8,
+    "F": 0,
+    "R": 9.9,
+    "total": 43.3,
+    "computed_on": "2026-12-17"
+  }
+}

@@ -1,0 +1,70 @@
+{
+  "id": "ryokan-tori",
+  "type": "hotel",
+  "country": "JP",
+  "status": "verified",
+  "sources": [
+    {
+      "url": "https://www.agoda.com/ryokan-tori/hotel/kyoto-jp.html",
+      "supports": "Agoda: rooms/photos/rules | Maps: address/category/location",
+      "accessed": "2026-12-17"
+    },
+    {
+      "url": "https://www.google.com/maps/place/Ryokan+Tori/@35.0281484,135.7426779,17z/data=!3m1!4b1!4m6!3m5!1s0x600107e7d575464b:0x49fdc63652676f83!8m2!3d35.0281484!4d135.7426779!16s%2Fg%2F11cs0p_cr3?hl=en",
+      "supports": "Agoda: rooms/photos/rules | Maps: address/category/location",
+      "accessed": "2026-12-17"
+    }
+  ],
+  "verified_by": "Samin",
+  "verified_on": "2026-12-17",
+  "updated": "2026-12-17",
+  "notes": "Check-in from 16:00 / check-out until 10:30 (Agoda). 3.27 km from centre. Agoda lists pets as not allowed. Agoda plan (2027-02-01): Economy Japanese Style Room (Max 2 adults). Extra point: ryokan",
+  "name_en": "Ryokan Tori",
+  "categories": [
+    "anime-pilgrimage",
+    "ryokan"
+  ],
+  "prefecture": "Kyoto",
+  "city": "Kyoto",
+  "lat": 35.0281484,
+  "lng": 135.7426779,
+  "coord_source": "maps-link",
+  "agoda_hotel_id": 1398127,
+  "guest_rating": {
+    "platform": "Agoda",
+    "score": 9.6,
+    "reviews": 69,
+    "source_url": "https://www.agoda.com/ryokan-tori/hotel/kyoto-jp.html"
+  },
+  "booking": {
+    "booking_url": null,
+    "agoda_url": "https://www.agoda.com/ryokan-tori/hotel/kyoto-jp.html",
+    "trip_url": null,
+    "hotels_url": null
+  },
+  "anime_ids": [
+    "demon-slayer"
+  ],
+  "listed_on_stay": false,
+  "pet_friendly": false,
+  "allows_children": false,
+  "is_capsule": false,
+  "children_note": "Agoda states that children are not allowed at this property. Minimum guest age is 18.",
+  "gender_policy": "mixed",
+  "cluster_scores": [
+    {
+      "cluster_id": "c019",
+      "extra_direct": false,
+      "extra_points": 2
+    }
+  ],
+  "base_score": {
+    "D": 22.3,
+    "C": 12.9,
+    "A": 10.5,
+    "F": 0,
+    "R": 11.9,
+    "total": 57.6,
+    "computed_on": "2026-12-17"
+  }
+}

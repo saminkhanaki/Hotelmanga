@@ -1,0 +1,72 @@
+{
+  "id": "the-blossom-hibiya",
+  "type": "hotel",
+  "country": "JP",
+  "status": "verified",
+  "sources": [
+    {
+      "url": "https://www.google.com/maps/place/The+Blossom+Hibiya/@35.6690374,139.7565155,17z/data=!4m2!3m1!1s0x60188b800edcc155:0x59ad7847f2cf34e1",
+      "supports": "Maps: address, category, rating and times | Booking.com: house rules",
+      "accessed": "2026-12-17"
+    },
+    {
+      "url": "https://www.booking.com/hotel/jp/the-blossom-hibiya.en-gb.html",
+      "supports": "Maps: address, category, rating and times | Booking.com: house rules",
+      "accessed": "2026-12-17"
+    }
+  ],
+  "verified_by": "Samin",
+  "verified_on": "2026-12-17",
+  "updated": "2026-12-17",
+  "notes": "Check-in 15:00 / check-out 11:00 (Booking.com). 0.63 km from centre. Extra point: ordinary hotel",
+  "name_en": "The Blossom Hibiya",
+  "categories": [
+    "anime-pilgrimage",
+    "general"
+  ],
+  "prefecture": "Tokyo",
+  "city": "Minato",
+  "lat": 35.6690374,
+  "lng": 139.7565155,
+  "coord_source": "maps-link",
+  "agoda_hotel_id": 11087967,
+  "guest_rating": {
+    "platform": "Agoda",
+    "score": 9,
+    "reviews": 8759,
+    "source_url": "https://www.agoda.com/the-blossom-hibiya/hotel/tokyo-jp.html"
+  },
+  "booking": {
+    "booking_url": null,
+    "agoda_url": "https://www.agoda.com/the-blossom-hibiya/hotel/tokyo-jp.html",
+    "trip_url": null,
+    "hotels_url": null
+  },
+  "anime_ids": [
+    "death-note",
+    "suzume",
+    "weathering-with-you"
+  ],
+  "listed_on_stay": false,
+  "pet_friendly": false,
+  "allows_children": true,
+  "is_capsule": false,
+  "children_note": "Booking.com lists children of any age as welcome. Children aged 7 and over are charged as adults; no cots or extra beds.",
+  "gender_policy": "mixed",
+  "cluster_scores": [
+    {
+      "cluster_id": "c012",
+      "extra_direct": false,
+      "extra_points": 0
+    }
+  ],
+  "base_score": {
+    "D": 41.4,
+    "C": 25.1,
+    "A": 13.3,
+    "F": 0,
+    "R": 10.9,
+    "total": 90.7,
+    "computed_on": "2026-12-17"
+  }
+}

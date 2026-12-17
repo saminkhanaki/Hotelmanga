@@ -1,0 +1,70 @@
+{
+  "id": "fairfield-by-marriott-fukuoka-ukiha",
+  "type": "hotel",
+  "country": "JP",
+  "status": "verified",
+  "sources": [
+    {
+      "url": "https://www.agoda.com/fairfield-by-marriott-fukuoka-ukiha/hotel/asakura-jp.html",
+      "supports": "Agoda: rooms/photos/rules | Maps: address/category/location",
+      "accessed": "2026-12-17"
+    },
+    {
+      "url": "https://www.google.com/maps/place/Fairfield+by+Marriott+Fukuoka+Ukiha/@33.3342497,130.8192708,17z/data=!3m1!4b1!4m6!3m5!1s0x35416d99edf62f79:0x846d36d9ab854f85!8m2!3d33.3342497!4d130.8192708!16s%2Fg%2F11v0x_75sr?hl=en",
+      "supports": "Agoda: rooms/photos/rules | Maps: address/category/location",
+      "accessed": "2026-12-17"
+    }
+  ],
+  "verified_by": "Samin",
+  "verified_on": "2026-12-17",
+  "updated": "2026-12-17",
+  "notes": "Check-in from 15:00 / check-out until 11:00 (Agoda). 13.56 km from centre. Agoda lists pets as not allowed. Agoda plan (2027-02-01): Standard, Guest room, 2 Twin (Max 2 adults); children allowed; free band 0-12 yrs; extra bed required for children. Extra point: ordinary hotel",
+  "name_en": "Fairfield by Marriott Fukuoka Ukiha",
+  "categories": [
+    "anime-pilgrimage",
+    "general"
+  ],
+  "prefecture": "Fukuoka",
+  "city": "Ukiha",
+  "lat": 33.3342497,
+  "lng": 130.8192708,
+  "coord_source": "maps-link",
+  "agoda_hotel_id": 42939963,
+  "guest_rating": {
+    "platform": "Agoda",
+    "score": 9.3,
+    "reviews": 294,
+    "source_url": "https://www.agoda.com/fairfield-by-marriott-fukuoka-ukiha/hotel/asakura-jp.html"
+  },
+  "booking": {
+    "booking_url": null,
+    "agoda_url": "https://www.agoda.com/fairfield-by-marriott-fukuoka-ukiha/hotel/asakura-jp.html",
+    "trip_url": null,
+    "hotels_url": null
+  },
+  "anime_ids": [
+    "attack-on-titan"
+  ],
+  "listed_on_stay": false,
+  "pet_friendly": false,
+  "allows_children": true,
+  "is_capsule": false,
+  "children_note": "Agoda lists children of any age as welcome. Agoda adds: infants aged 0-2 yrs stay free with existing bedding; cot/crib on request subject to availability; children aged 3-12 yrs stay free with existing bedding; extra beds may cost more.",
+  "gender_policy": "mixed",
+  "cluster_scores": [
+    {
+      "cluster_id": "c020",
+      "extra_direct": false,
+      "extra_points": 0
+    }
+  ],
+  "base_score": {
+    "D": 28.2,
+    "C": 0.2,
+    "A": 20,
+    "F": 0,
+    "R": 14.1,
+    "total": 62.6,
+    "computed_on": "2026-12-17"
+  }
+}

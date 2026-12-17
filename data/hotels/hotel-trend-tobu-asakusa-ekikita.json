@@ -1,0 +1,70 @@
+{
+  "id": "hotel-trend-tobu-asakusa-ekikita",
+  "type": "hotel",
+  "country": "JP",
+  "status": "verified",
+  "sources": [
+    {
+      "url": "https://hotel-trend.jp/tobu-asakusa/",
+      "supports": "hotel page: room and bath photos plus facilities | Maps place page: address and category plus check-in and check-out times",
+      "accessed": "2026-12-17"
+    },
+    {
+      "url": "https://www.google.com/maps/place/Hotel+Trend+Tobu+Asakusa+Ekikita/@35.7136134,139.7982271,17z/data=!4m2!3m1!1s0x60188ec15e14501d:0xb1c478238dff840b",
+      "supports": "hotel page: room and bath photos plus facilities | Maps place page: address and category plus check-in and check-out times",
+      "accessed": "2026-12-17"
+    }
+  ],
+  "verified_by": "Samin",
+  "verified_on": "2026-12-17",
+  "updated": "2026-12-17",
+  "notes": "Check-in 15:00 / check-out 10:00. 0.24 km from centre. Extra point: ordinary hotel",
+  "name_en": "Hotel Trend Tobu Asakusa Ekikita",
+  "categories": [
+    "anime-pilgrimage",
+    "general"
+  ],
+  "prefecture": "Tokyo",
+  "city": "Taito",
+  "lat": 35.7136134,
+  "lng": 139.7982271,
+  "coord_source": "maps-link",
+  "agoda_hotel_id": 6566432,
+  "guest_rating": {
+    "platform": "Agoda",
+    "score": 8.8,
+    "reviews": 1104,
+    "source_url": "https://www.agoda.com/partners/partnersearch.aspx?hid=6566432"
+  },
+  "booking": {
+    "booking_url": null,
+    "agoda_url": "https://www.agoda.com/partners/partnersearch.aspx?hid=6566432",
+    "trip_url": null,
+    "hotels_url": null
+  },
+  "anime_ids": [
+    "demon-slayer"
+  ],
+  "listed_on_stay": false,
+  "pet_friendly": false,
+  "allows_children": true,
+  "is_capsule": false,
+  "children_note": "Children under primary school age can share a bed free.",
+  "gender_policy": "mixed",
+  "cluster_scores": [
+    {
+      "cluster_id": "c004",
+      "extra_direct": false,
+      "extra_points": 0
+    }
+  ],
+  "base_score": {
+    "D": 43.6,
+    "C": 16,
+    "A": 10.7,
+    "F": 0,
+    "R": 10.2,
+    "total": 80.5,
+    "computed_on": "2026-12-17"
+  }
+}

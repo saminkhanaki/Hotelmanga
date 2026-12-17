@@ -1,0 +1,66 @@
+{
+  "id": "smart-stay-shizuku-ueno",
+  "type": "hotel",
+  "country": "JP",
+  "status": "verified",
+  "sources": [
+    {
+      "url": "https://www.google.com/maps/place/Smart+Stay+Shizuku+Ueno/data=!4m10!3m9!1s0x60188f27240d960b:0x2ccf2dcf09939324!5m2!4m1!1i2!8m2!3d35.7101484!4d139.7731753!16s%2Fg%2F11j1lzwghn!19sChIJC5YNJCePGGARJJOTCc8tzyw?authuser=0",
+      "supports": "Google Maps place page: address, category, check-in and check-out times",
+      "accessed": "2026-12-17"
+    }
+  ],
+  "verified_by": "Samin",
+  "verified_on": "2026-12-17",
+  "updated": "2026-12-17",
+  "notes": "Check-in 16:00–24:00. Check-out 05:00–10:00. Extra point: capsule hotel",
+  "name_en": "Smart Stay Shizuku Ueno",
+  "categories": [
+    "anime-pilgrimage",
+    "capsule-cyberpunk"
+  ],
+  "prefecture": "Tokyo",
+  "city": "Taito",
+  "lat": 35.7101484,
+  "lng": 139.7731753,
+  "coord_source": "maps-link",
+  "agoda_hotel_id": 12474320,
+  "guest_rating": {
+    "platform": "Agoda",
+    "score": 8.9,
+    "reviews": 2031,
+    "source_url": "https://www.agoda.com/partners/partnersearch.aspx?hid=12474320"
+  },
+  "booking": {
+    "booking_url": null,
+    "agoda_url": "https://www.agoda.com/partners/partnersearch.aspx?hid=12474320",
+    "trip_url": null,
+    "hotels_url": null
+  },
+  "anime_ids": [
+    "death-note",
+    "suzume"
+  ],
+  "listed_on_stay": false,
+  "pet_friendly": false,
+  "allows_children": false,
+  "is_capsule": true,
+  "children_note": "Children not allowed\"; min check-in age 18",
+  "gender_policy": "mixed",
+  "cluster_scores": [
+    {
+      "cluster_id": "c005",
+      "extra_direct": false,
+      "extra_points": 2
+    }
+  ],
+  "base_score": {
+    "D": 36.1,
+    "C": 20.9,
+    "A": 12.7,
+    "F": 0,
+    "R": 10.5,
+    "total": 80.2,
+    "computed_on": "2026-12-17"
+  }
+}

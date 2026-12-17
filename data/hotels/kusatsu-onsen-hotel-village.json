@@ -1,0 +1,76 @@
+{
+  "id": "kusatsu-onsen-hotel-village",
+  "type": "hotel",
+  "country": "JP",
+  "status": "verified",
+  "sources": [
+    {
+      "url": "https://www.agoda.com/kusatsu-onsen-hotel-village/hotel/kusatsu-jp.html",
+      "supports": "Agoda: photos/rating/times/rules | Maps: address/category/location/status | official site: pet/children rules",
+      "accessed": "2026-12-17"
+    },
+    {
+      "url": "https://www.google.com/maps/place/Kusatsu+Onsen+Hotel+Village/@36.6272337,138.6050249,17z/data=!3m1!4b1!4m6!3m5!1s0x601de6fdd283519b:0x6a1102bbaf72b9d1!8m2!3d36.6272337!4d138.6050249!16s%2Fg%2F1tfzxkxb?hl=en",
+      "supports": "Agoda: photos/rating/times/rules | Maps: address/category/location/status | official site: pet/children rules",
+      "accessed": "2026-12-17"
+    },
+    {
+      "url": "https://www.hotelvillage.co.jp/",
+      "supports": "Agoda: photos/rating/times/rules | Maps: address/category/location/status | official site: pet/children rules",
+      "accessed": "2026-12-17"
+    }
+  ],
+  "verified_by": "Samin",
+  "verified_on": "2026-12-17",
+  "updated": "2026-12-17",
+  "notes": "Check-in from 15:00 / check-out until 11:00 (Agoda). 6.03 km from centre. The property site describes a pet-friendly stay. It notes area references: レストラン|館内. Agoda listed pets as not allowed; the property-site rule is used. Service animals are also welcome. Agoda plan: Tower Building Room - Non-Smoking (Max 2 adults); children allowed on plan; extra bed required for children. Booking.com blocked access; Trip.com property page not matched without a browser. Extra point: ordinary hotel",
+  "name_en": "Kusatsu Onsen Hotel Village",
+  "categories": [
+    "anime-pilgrimage",
+    "general"
+  ],
+  "prefecture": "Gunma",
+  "city": "Kusatsu",
+  "lat": 36.6272337,
+  "lng": 138.6050249,
+  "coord_source": "maps-link",
+  "agoda_hotel_id": 486835,
+  "guest_rating": {
+    "platform": "Agoda",
+    "score": 8.3,
+    "reviews": 1247,
+    "source_url": "https://www.agoda.com/kusatsu-onsen-hotel-village/hotel/kusatsu-jp.html"
+  },
+  "booking": {
+    "booking_url": null,
+    "agoda_url": "https://www.agoda.com/kusatsu-onsen-hotel-village/hotel/kusatsu-jp.html",
+    "trip_url": null,
+    "hotels_url": null
+  },
+  "anime_ids": [
+    "demon-slayer",
+    "spirited-away"
+  ],
+  "listed_on_stay": false,
+  "pet_friendly": true,
+  "allows_children": true,
+  "is_capsule": false,
+  "children_note": "Agoda lists children of any age as welcome. Agoda adds: infants under 1 year stay free when sharing existing bedding; a cot or crib may be requested subject to availability; children aged 1 and older require an extra bed; an extra bed carries an additional charge.",
+  "gender_policy": "mixed",
+  "cluster_scores": [
+    {
+      "cluster_id": "c036",
+      "extra_direct": false,
+      "extra_points": 0
+    }
+  ],
+  "base_score": {
+    "D": 32,
+    "C": 1.5,
+    "A": 15,
+    "F": 0,
+    "R": 9.9,
+    "total": 58.3,
+    "computed_on": "2026-12-17"
+  }
+}

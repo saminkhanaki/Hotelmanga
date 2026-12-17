@@ -1,0 +1,69 @@
+{
+  "id": "hotel-route-inn",
+  "type": "hotel",
+  "country": "JP",
+  "status": "verified",
+  "sources": [
+    {
+      "url": "https://www.route-inn.co.jp/hotel_list/saitama/index_hotel_id_60/?utm_source=google&utm_medium=gbp&utm_campaign=web",
+      "supports": "hotel site: rooms and policies | Maps: address, category, rating and times",
+      "accessed": "2026-12-17"
+    },
+    {
+      "url": "https://www.google.com/maps/place/Hotel+Route+Inn/@35.98834,139.0848899,17z/data=!4m2!3m1!1s0x601ecbd397b799f5:0xea3ba4f453403ca9",
+      "supports": "hotel site: rooms and policies | Maps: address, category, rating and times",
+      "accessed": "2026-12-17"
+    }
+  ],
+  "verified_by": "Samin",
+  "verified_on": "2026-12-17",
+  "updated": "2026-12-17",
+  "notes": "Check-in 15:00 / check-out 10:00 (Maps). 1.34 km from centre. Pet policy not found on Maps, the hotel website or Booking.com. Extra point: ordinary hotel",
+  "name_en": "Hotel Route Inn",
+  "name_jp": "ホテルルートイン秩父",
+  "categories": [
+    "anime-pilgrimage",
+    "general"
+  ],
+  "prefecture": "Saitama",
+  "city": "Chichibu",
+  "lat": 35.98834,
+  "lng": 139.0848899,
+  "coord_source": "maps-link",
+  "agoda_hotel_id": 285119,
+  "guest_rating": {
+    "platform": "Agoda",
+    "score": 8,
+    "reviews": 959,
+    "source_url": "https://www.agoda.com/hotel-route-inn-chichibu/hotel/chichibu-jp.html"
+  },
+  "booking": {
+    "booking_url": null,
+    "agoda_url": "https://www.agoda.com/hotel-route-inn-chichibu/hotel/chichibu-jp.html",
+    "trip_url": null,
+    "hotels_url": null
+  },
+  "anime_ids": [
+    "anohana"
+  ],
+  "listed_on_stay": false,
+  "is_capsule": false,
+  "children_note": "No children policy or age rule found on Maps, the hotel website or Booking.com.",
+  "gender_policy": "mixed",
+  "cluster_scores": [
+    {
+      "cluster_id": "c011",
+      "extra_direct": false,
+      "extra_points": 0
+    }
+  ],
+  "base_score": {
+    "D": 34.3,
+    "C": 8.2,
+    "A": 12.7,
+    "F": 0,
+    "R": 8.6,
+    "total": 63.8,
+    "computed_on": "2026-12-17"
+  }
+}

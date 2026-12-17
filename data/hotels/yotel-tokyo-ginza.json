@@ -1,0 +1,70 @@
+{
+  "id": "yotel-tokyo-ginza",
+  "type": "hotel",
+  "country": "JP",
+  "status": "verified",
+  "sources": [
+    {
+      "url": "https://www.yotel.com/en/hotels/yotel-tokyo-ginza?utm_source=Google&utm_medium=Yext_YOTOK",
+      "supports": "hotel site: rooms and policies | Maps: address, category, rating and times",
+      "accessed": "2026-12-17"
+    },
+    {
+      "url": "https://www.google.com/maps/place/YOTEL+Tokyo+Ginza/@35.6668527,139.76136689999998,17z/data=!4m2!3m1!1s0x60188bed624ed957:0xdf84f9cf7a48ec9b",
+      "supports": "hotel site: rooms and policies | Maps: address, category, rating and times",
+      "accessed": "2026-12-17"
+    }
+  ],
+  "verified_by": "Samin",
+  "verified_on": "2026-12-17",
+  "updated": "2026-12-17",
+  "notes": "Check-in 17:00 / check-out 11:00 (Maps). 0.89 km from centre. Pet policy not found on Maps, the hotel website or Booking.com. Extra point: ordinary hotel",
+  "name_en": "YOTEL Tokyo Ginza",
+  "categories": [
+    "anime-pilgrimage",
+    "general"
+  ],
+  "prefecture": "Tokyo",
+  "city": "Minato",
+  "lat": 35.6668527,
+  "lng": 139.76136689999998,
+  "coord_source": "maps-link",
+  "agoda_hotel_id": 66810365,
+  "guest_rating": {
+    "platform": "Agoda",
+    "score": 8.9,
+    "reviews": 606,
+    "source_url": "https://www.agoda.com/yotel-tokyo-ginza/hotel/tokyo-jp.html"
+  },
+  "booking": {
+    "booking_url": null,
+    "agoda_url": "https://www.agoda.com/yotel-tokyo-ginza/hotel/tokyo-jp.html",
+    "trip_url": null,
+    "hotels_url": null
+  },
+  "anime_ids": [
+    "death-note",
+    "suzume",
+    "weathering-with-you"
+  ],
+  "listed_on_stay": false,
+  "is_capsule": false,
+  "children_note": "No children policy or age rule found on Maps, the hotel website or Booking.com.",
+  "gender_policy": "mixed",
+  "cluster_scores": [
+    {
+      "cluster_id": "c012",
+      "extra_direct": false,
+      "extra_points": 0
+    }
+  ],
+  "base_score": {
+    "D": 40,
+    "C": 23.6,
+    "A": 16.9,
+    "F": 0,
+    "R": 10.5,
+    "total": 91,
+    "computed_on": "2026-12-17"
+  }
+}

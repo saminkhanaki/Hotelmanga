@@ -1,0 +1,80 @@
+{
+  "id": "almont-inn-shonan-fujisawa",
+  "type": "hotel",
+  "country": "JP",
+  "status": "verified",
+  "sources": [
+    {
+      "url": "https://www.google.com/maps/place/Almont+Inn+Shonan+Fujisawa/data=!4m10!3m9!1s0x60184fcb666f0579:0x92053edfdea0cf04!5m2!4m1!1i2!8m2!3d35.3397342!4d139.4887647!16s%2Fg%2F11f2wdp8_j!19sChIJeQVvZstPGGARBM-g3t8-BZI?authuser=0",
+      "supports": "Google Maps place page: address, category, check-in and check-out times",
+      "accessed": "2026-12-17"
+    },
+    {
+      "url": "https://www.almont.jp/shonan/",
+      "supports": "hotel site: rooms and policies | Maps: address, category, rating and times",
+      "accessed": "2026-12-17"
+    },
+    {
+      "url": "https://www.google.com/maps/place/Almont+Inn+Shonan+Fujisawa/@35.339734199999995,139.4887647,17z/data=!4m2!3m1!1s0x60184fcb666f0579:0x92053edfdea0cf04",
+      "supports": "hotel site: rooms and policies | Maps: address, category, rating and times",
+      "accessed": "2026-12-17"
+    }
+  ],
+  "verified_by": "Samin",
+  "verified_on": "2026-12-17",
+  "updated": "2026-12-17",
+  "notes": "Check-in 15:00–00:00. Check-out 11:00. Check-in 15:00 / check-out 11:00 (Maps). 3.80 km from centre. Pet policy not found on Maps, the hotel website or Booking.com. Extra point: ordinary hotel",
+  "name_en": "Almont Inn Shonan Fujisawa",
+  "categories": [
+    "anime-pilgrimage",
+    "general"
+  ],
+  "prefecture": "Kanagawa",
+  "city": "Fujisawa",
+  "lat": 35.3397342,
+  "lng": 139.4887647,
+  "coord_source": "maps-link",
+  "agoda_hotel_id": 3659726,
+  "guest_rating": {
+    "platform": "Agoda",
+    "score": 8.9,
+    "reviews": 4763,
+    "source_url": "https://www.agoda.com/almont-inn-shonan-fujisawa/hotel/kamakura-jp.html"
+  },
+  "booking": {
+    "booking_url": null,
+    "agoda_url": "https://www.agoda.com/almont-inn-shonan-fujisawa/hotel/kamakura-jp.html",
+    "trip_url": null,
+    "hotels_url": null
+  },
+  "anime_ids": [
+    "slam-dunk"
+  ],
+  "listed_on_stay": false,
+  "pet_friendly": false,
+  "allows_children": true,
+  "is_capsule": false,
+  "children_note": "No children policy or age rule found on Maps, the hotel website or Booking.com.",
+  "gender_policy": "mixed",
+  "cluster_scores": [
+    {
+      "cluster_id": "c008",
+      "extra_direct": false,
+      "extra_points": 0
+    },
+    {
+      "cluster_id": "c010",
+      "extra_direct": false,
+      "extra_points": 0
+    }
+  ],
+  "base_score": {
+    "D": 18.4,
+    "C": 6.4,
+    "A": 16.7,
+    "F": 0,
+    "R": 12.4,
+    "total": 53.9,
+    "computed_on": "2026-12-17"
+  }
+}

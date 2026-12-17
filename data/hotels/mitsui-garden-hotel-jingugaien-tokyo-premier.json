@@ -1,0 +1,68 @@
+{
+  "id": "mitsui-garden-hotel-jingugaien-tokyo-premier",
+  "type": "hotel",
+  "country": "JP",
+  "status": "verified",
+  "sources": [
+    {
+      "url": "https://www.google.com/maps/place/Mitsui+Garden+Hotel+Jingugaien+Tokyo+PREMIER/data=!4m10!3m9!1s0x60188d04b1b3464b:0x54e0dec3a20eb827!5m2!4m1!1i2!8m2!3d35.6799475!4d139.7155115!16s%2Fg%2F11h113f177!19sChIJS0azsQSNGGARJ7gOosPe4FQ?authuser=0",
+      "supports": "Google Maps place page: address, category, check-in and check-out times",
+      "accessed": "2026-12-17"
+    }
+  ],
+  "verified_by": "Samin",
+  "verified_on": "2026-12-17",
+  "updated": "2026-12-17",
+  "notes": "Check-in 15:00. Check-out 11:00. Extra point: ordinary hotel",
+  "name_en": "Mitsui Garden Hotel Jingugaien Tokyo PREMIER",
+  "categories": [
+    "anime-pilgrimage",
+    "general"
+  ],
+  "prefecture": "Tokyo",
+  "city": "Shinjuku",
+  "lat": 35.6799475,
+  "lng": 139.7155115,
+  "coord_source": "maps-link",
+  "agoda_hotel_id": 7028111,
+  "guest_rating": {
+    "platform": "Agoda",
+    "score": 9,
+    "reviews": 8538,
+    "source_url": "https://www.agoda.com/partners/partnersearch.aspx?hid=7028111"
+  },
+  "booking": {
+    "booking_url": null,
+    "agoda_url": "https://www.agoda.com/partners/partnersearch.aspx?hid=7028111",
+    "trip_url": null,
+    "hotels_url": null
+  },
+  "anime_ids": [
+    "death-note",
+    "jujutsu-kaisen",
+    "weathering-with-you",
+    "your-name"
+  ],
+  "listed_on_stay": false,
+  "pet_friendly": false,
+  "allows_children": true,
+  "is_capsule": false,
+  "children_note": "Children of any age welcome; 6+ charged as adults; no cots/extra beds",
+  "gender_policy": "mixed",
+  "cluster_scores": [
+    {
+      "cluster_id": "c006",
+      "extra_direct": false,
+      "extra_points": 0
+    }
+  ],
+  "base_score": {
+    "D": 38.7,
+    "C": 25.4,
+    "A": 13.4,
+    "F": 0,
+    "R": 10.9,
+    "total": 88.4,
+    "computed_on": "2026-12-17"
+  }
+}

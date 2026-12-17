@@ -1,0 +1,81 @@
+{
+  "id": "onsenryokan-marumo",
+  "type": "hotel",
+  "country": "JP",
+  "status": "verified",
+  "sources": [
+    {
+      "url": "https://www.agoda.com/onsenryokan-marumo/hotel/tottori-jp.html",
+      "supports": "Agoda property page: photos/rating/times/house rules | Maps place page: address/category/location/open status | property site: checked for pet/children rules and facilities",
+      "accessed": "2026-12-17"
+    },
+    {
+      "url": "https://www.google.com/maps/place/Onsen+Ryokan+Marumo/@35.4934271,134.2304877,17z/data=!3m1!4b1!4m6!3m5!1s0x35558fe910b1e683:0x91881167212792eb!8m2!3d35.4934271!4d134.2304877!16s%2Fg%2F1td0w9dt?hl=en",
+      "supports": "Agoda property page: photos/rating/times/house rules | Maps place page: address/category/location/open status | property site: checked for pet/children rules and facilities",
+      "accessed": "2026-12-17"
+    },
+    {
+      "url": "https://onsen-marumo.com/",
+      "supports": "Agoda property page: photos/rating/times/house rules | Maps place page: address/category/location/open status | property site: checked for pet/children rules and facilities",
+      "accessed": "2026-12-17"
+    }
+  ],
+  "verified_by": "Samin",
+  "verified_on": "2026-12-17",
+  "updated": "2026-12-17",
+  "notes": "Check-in from 16:00 / check-out until 10:00 (Agoda). 43.41 km from centre. Agoda lists pets as not allowed. Agoda plan check: no bookable plan returned. Check-in from 16:00 / check-out until 10:00 (Agoda). 5.14 km from centre. Agoda lists pets as not allowed. Agoda plan check: no bookable plan. Extra point: strong ryokan; ryokan",
+  "name_en": "Onsenryokan Marumo",
+  "categories": [
+    "anime-pilgrimage",
+    "ryokan"
+  ],
+  "prefecture": "Tottori",
+  "city": "Tottori",
+  "lat": 35.4934271,
+  "lng": 134.2304877,
+  "coord_source": "maps-link",
+  "agoda_hotel_id": 860878,
+  "guest_rating": {
+    "platform": "Agoda",
+    "score": 9,
+    "reviews": 187,
+    "source_url": "https://www.agoda.com/onsenryokan-marumo/hotel/tottori-jp.html"
+  },
+  "booking": {
+    "booking_url": null,
+    "agoda_url": "https://www.agoda.com/onsenryokan-marumo/hotel/tottori-jp.html",
+    "trip_url": null,
+    "hotels_url": null
+  },
+  "anime_ids": [
+    "detective-conan",
+    "spirited-away"
+  ],
+  "listed_on_stay": false,
+  "pet_friendly": false,
+  "allows_children": true,
+  "is_capsule": false,
+  "children_note": "Agoda lists children of any age as welcome. The property site also includes family or child information.",
+  "gender_policy": "mixed",
+  "cluster_scores": [
+    {
+      "cluster_id": "c029",
+      "extra_direct": false,
+      "extra_points": 3
+    },
+    {
+      "cluster_id": "c023",
+      "extra_direct": false,
+      "extra_points": 2
+    }
+  ],
+  "base_score": {
+    "D": 32.4,
+    "C": 2.4,
+    "A": 11.3,
+    "F": 0,
+    "R": 12.2,
+    "total": 58.4,
+    "computed_on": "2026-12-17"
+  }
+}

@@ -1,0 +1,75 @@
+{
+  "id": "hotel-sealuck-pal-mito",
+  "type": "hotel",
+  "country": "JP",
+  "status": "verified",
+  "sources": [
+    {
+      "url": "https://www.agoda.com/hotel-sealuck-pal-mito/hotel/mito-jp.html",
+      "supports": "Agoda: rooms/photos/house rules | Maps: address/category/location | hotel website: house rules",
+      "accessed": "2026-12-17"
+    },
+    {
+      "url": "https://www.google.com/maps/place/Hotel+Sealuck+Pal+Mito/@36.3425637,140.4497442,17z/data=!3m1!4b1!4m6!3m5!1s0x602224bfc4df18cb:0x4d2cabe3d8dfa383!8m2!3d36.3425637!4d140.4497442!16s%2Fg%2F1tg4lhfk?hl=en",
+      "supports": "Agoda: rooms/photos/house rules | Maps: address/category/location | hotel website: house rules",
+      "accessed": "2026-12-17"
+    },
+    {
+      "url": "https://www.sealuckpal.co.jp/mito/",
+      "supports": "Agoda: rooms/photos/house rules | Maps: address/category/location | hotel website: house rules",
+      "accessed": "2026-12-17"
+    }
+  ],
+  "verified_by": "Samin",
+  "verified_on": "2026-12-17",
+  "updated": "2026-12-17",
+  "notes": "Check-in from 15:00 / check-out until 10:00 (Agoda). 11.67 km from centre. Second source: hotel website checked. Agoda lists non-smoking rooms. Extra point: ordinary hotel",
+  "name_en": "Hotel Sealuck Pal Mito",
+  "categories": [
+    "anime-pilgrimage",
+    "general"
+  ],
+  "prefecture": "Ibaraki",
+  "city": "Mito",
+  "lat": 36.3425637,
+  "lng": 140.4497442,
+  "coord_source": "maps-link",
+  "agoda_hotel_id": 237337,
+  "guest_rating": {
+    "platform": "Agoda",
+    "score": 8.5,
+    "reviews": 177,
+    "source_url": "https://www.agoda.com/hotel-sealuck-pal-mito/hotel/mito-jp.html"
+  },
+  "booking": {
+    "booking_url": null,
+    "agoda_url": "https://www.agoda.com/hotel-sealuck-pal-mito/hotel/mito-jp.html",
+    "trip_url": null,
+    "hotels_url": null
+  },
+  "anime_ids": [
+    "girls-und-panzer"
+  ],
+  "listed_on_stay": false,
+  "pet_friendly": false,
+  "allows_children": true,
+  "is_capsule": false,
+  "children_note": "Agoda states children older than 10 years are welcome.",
+  "gender_policy": "mixed",
+  "cluster_scores": [
+    {
+      "cluster_id": "c013",
+      "extra_direct": false,
+      "extra_points": 0
+    }
+  ],
+  "base_score": {
+    "D": 29.2,
+    "C": 0.5,
+    "A": 20,
+    "F": 0,
+    "R": 10.1,
+    "total": 59.7,
+    "computed_on": "2026-12-17"
+  }
+}

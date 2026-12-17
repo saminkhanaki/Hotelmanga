@@ -1,0 +1,77 @@
+{
+  "id": "shingen-no-yu-yumura-onsen-ryokan-meiji",
+  "type": "hotel",
+  "country": "JP",
+  "status": "verified",
+  "sources": [
+    {
+      "url": "https://www.agoda.com/ryokan-meiji-h75240586/hotel/kofu-jp.html",
+      "supports": "Agoda property page: photos/rating/times/house rules | Maps place page: address/category/location/open status | property site: checked for pet/children rules and facilities",
+      "accessed": "2026-12-17"
+    },
+    {
+      "url": "https://www.google.com/maps/place/%E6%97%85%E9%A4%A8+%E6%98%8E%E6%B2%BB/@35.6833813,138.5483974,17z/data=!3m1!4b1!4m6!3m5!1s0x601bf7ed8965e20d:0x81b8ac91d2599e02!8m2!3d35.6833813!4d138.5483974!16s%2Fg%2F1tfdyy30?hl=en",
+      "supports": "Agoda property page: photos/rating/times/house rules | Maps place page: address/category/location/open status | property site: checked for pet/children rules and facilities",
+      "accessed": "2026-12-17"
+    },
+    {
+      "url": "https://ryokan-meiji.co.jp/",
+      "supports": "Agoda property page: photos/rating/times/house rules | Maps place page: address/category/location/open status | property site: checked for pet/children rules and facilities",
+      "accessed": "2026-12-17"
+    }
+  ],
+  "verified_by": "Samin",
+  "verified_on": "2026-12-17",
+  "updated": "2026-12-17",
+  "notes": "Check-in from 15:00 / check-out until 11:00 (Agoda). 22.77 km from centre. The property site states that pets are not accepted for stays. Agoda plan check: no bookable plan returned. Extra point: design theme",
+  "name_en": "Shingen no yu Yumura Onsen Ryokan Meiji",
+  "categories": [
+    "anime-pilgrimage",
+    "character-themed"
+  ],
+  "prefecture": "Yamanashi",
+  "city": "Kōfu",
+  "lat": 35.6833813,
+  "lng": 138.5483974,
+  "coord_source": "maps-link",
+  "agoda_hotel_id": 75240586,
+  "guest_rating": {
+    "platform": "Agoda",
+    "score": 8.7,
+    "reviews": 29,
+    "source_url": "https://www.agoda.com/ryokan-meiji-h75240586/hotel/kofu-jp.html"
+  },
+  "booking": {
+    "booking_url": null,
+    "agoda_url": "https://www.agoda.com/ryokan-meiji-h75240586/hotel/kofu-jp.html",
+    "trip_url": null,
+    "hotels_url": null
+  },
+  "anime_ids": [
+    "attack-on-titan",
+    "laid-back-camp",
+    "naruto"
+  ],
+  "listed_on_stay": false,
+  "pet_friendly": false,
+  "allows_children": true,
+  "is_capsule": false,
+  "children_note": "The property site indicates that children are welcome. The property site adds that free child-stay conditions are mentioned; elementary-school-age conditions are mentioned; infant or pre-school conditions are mentioned.",
+  "gender_policy": "mixed",
+  "cluster_scores": [
+    {
+      "cluster_id": "c031",
+      "extra_direct": false,
+      "extra_points": 1
+    }
+  ],
+  "base_score": {
+    "D": 25,
+    "C": 0.3,
+    "A": 4,
+    "F": 0,
+    "R": 7.7,
+    "total": 37,
+    "computed_on": "2026-12-17"
+  }
+}

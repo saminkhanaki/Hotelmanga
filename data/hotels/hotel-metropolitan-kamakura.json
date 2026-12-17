@@ -1,0 +1,75 @@
+{
+  "id": "hotel-metropolitan-kamakura",
+  "type": "hotel",
+  "country": "JP",
+  "status": "verified",
+  "sources": [
+    {
+      "url": "https://kamakura.metropolitan.jp/",
+      "supports": "official site and FAQ | Google Maps place page: address, category, check-in and check-out times",
+      "accessed": "2026-12-17"
+    },
+    {
+      "url": "https://kamakura.metropolitan.jp/faq/",
+      "supports": "official site and FAQ | Google Maps place page: address, category, check-in and check-out times",
+      "accessed": "2026-12-17"
+    },
+    {
+      "url": "https://www.google.com/maps/place/Hotel+Metropolitan+Kamakura/data=!4m10!3m9!1s0x601845ef6df2a545:0x3524e98fa3548cd0!5m2!4m1!1i2!8m2!3d35.3190807!4d139.5523283!16s%2Fg%2F11f5vfqjgn!19sChIJRaXybe9FGGAR0IxUo4_pJDU?authuser=0",
+      "supports": "official site and FAQ | Google Maps place page: address, category, check-in and check-out times",
+      "accessed": "2026-12-17"
+    }
+  ],
+  "verified_by": "Samin",
+  "verified_on": "2026-12-17",
+  "updated": "2026-12-17",
+  "notes": "Check-in 15:00. Check-out 11:00. Extra point: art hotel",
+  "name_en": "Hotel Metropolitan Kamakura",
+  "categories": [
+    "anime-pilgrimage",
+    "general"
+  ],
+  "prefecture": "Kanagawa",
+  "city": "Kamakura",
+  "lat": 35.3190807,
+  "lng": 139.5523283,
+  "coord_source": "maps-link",
+  "agoda_hotel_id": 36790414,
+  "guest_rating": {
+    "platform": "Agoda",
+    "score": 9.4,
+    "reviews": 2356,
+    "source_url": "https://www.agoda.com/partners/partnersearch.aspx?hid=36790414"
+  },
+  "booking": {
+    "booking_url": null,
+    "agoda_url": "https://www.agoda.com/partners/partnersearch.aspx?hid=36790414",
+    "trip_url": null,
+    "hotels_url": null
+  },
+  "anime_ids": [
+    "slam-dunk"
+  ],
+  "listed_on_stay": false,
+  "pet_friendly": false,
+  "allows_children": true,
+  "is_capsule": false,
+  "children_note": "Children of all ages are welcome; children 6+ charged as adults; free crib 0-1 yrs on request; no extra beds",
+  "gender_policy": "mixed",
+  "cluster_scores": [
+    {
+      "cluster_id": "c008",
+      "extra_direct": false,
+      "extra_points": 1
+    }
+  ],
+  "base_score": {
+    "D": 25.9,
+    "C": 8.7,
+    "A": 13.3,
+    "F": 0,
+    "R": 14.6,
+    "total": 62.4,
+    "computed_on": "2026-12-17"
+  }
+}

@@ -1,0 +1,70 @@
+{
+  "id": "ryokan-matsuya-bekkan",
+  "type": "hotel",
+  "country": "JP",
+  "status": "verified",
+  "sources": [
+    {
+      "url": "https://www.agoda.com/ryokan-matsuya-bekkan/hotel/kumamoto-jp.html",
+      "supports": "Agoda: photos/rating/times/rules | Maps: address/category/location/open status",
+      "accessed": "2026-12-17"
+    },
+    {
+      "url": "https://www.google.com/maps/place/Matsuya+Bekkan/@32.792849,130.73704279999998,17z/data=!3m1!4b1!4m6!3m5!1s0x3540f3c1eef38347:0xf5a420fba8998e32!8m2!3d32.792849!4d130.73704279999998!16s%2Fg%2F1tdyt42h?hl=en",
+      "supports": "Agoda: photos/rating/times/rules | Maps: address/category/location/open status",
+      "accessed": "2026-12-17"
+    }
+  ],
+  "verified_by": "Samin",
+  "verified_on": "2026-12-17",
+  "updated": "2026-12-17",
+  "notes": "Check-in from 16:00 / check-out until 11:00 (Agoda). 31.28 km from centre. Agoda lists pets as not allowed. Agoda plan: none returned. Extra point: ordinary hotel",
+  "name_en": "Ryokan Matsuya Bekkan",
+  "categories": [
+    "anime-pilgrimage",
+    "general"
+  ],
+  "prefecture": "Kumamoto",
+  "city": "Kumamoto",
+  "lat": 32.792849,
+  "lng": 130.73704279999998,
+  "coord_source": "maps-link",
+  "agoda_hotel_id": 1031049,
+  "guest_rating": {
+    "platform": "Agoda",
+    "score": 8.2,
+    "reviews": 621,
+    "source_url": "https://www.agoda.com/ryokan-matsuya-bekkan/hotel/kumamoto-jp.html"
+  },
+  "booking": {
+    "booking_url": null,
+    "agoda_url": "https://www.agoda.com/ryokan-matsuya-bekkan/hotel/kumamoto-jp.html",
+    "trip_url": null,
+    "hotels_url": null
+  },
+  "anime_ids": [
+    "one-piece"
+  ],
+  "listed_on_stay": false,
+  "pet_friendly": false,
+  "allows_children": true,
+  "is_capsule": false,
+  "children_note": "Agoda states children older than 13 years are welcome.",
+  "gender_policy": "mixed",
+  "cluster_scores": [
+    {
+      "cluster_id": "c028",
+      "extra_direct": false,
+      "extra_points": 0
+    }
+  ],
+  "base_score": {
+    "D": 33.3,
+    "C": 4.6,
+    "A": 8,
+    "F": 0,
+    "R": 9.4,
+    "total": 55.3,
+    "computed_on": "2026-12-17"
+  }
+}

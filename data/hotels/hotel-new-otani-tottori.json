@@ -1,0 +1,91 @@
+{
+  "id": "hotel-new-otani-tottori",
+  "type": "hotel",
+  "country": "JP",
+  "status": "verified",
+  "sources": [
+    {
+      "url": "https://www.agoda.com/hotel-new-otani-tottori-h51466/hotel/tottori-jp.html",
+      "supports": "Agoda property page: photos/rating/times/house rules | Maps place page: address/category/location/open status | property site: checked for pet/children rules and facilities | Booking.com: house rules/pet and child policy cross-check | Trip.com: property policies cross-check",
+      "accessed": "2026-12-17"
+    },
+    {
+      "url": "https://www.google.com/maps/place/Hotel+New+Otani+Tottori/@35.4952928,134.2253891,17z/data=!3m1!4b1!4m6!3m5!1s0x35558fc3a20b416f:0x4e073552188ed61d!8m2!3d35.4952928!4d134.2253891!16s%2Fg%2F1tmxnvsm?hl=en",
+      "supports": "Agoda property page: photos/rating/times/house rules | Maps place page: address/category/location/open status | property site: checked for pet/children rules and facilities | Booking.com: house rules/pet and child policy cross-check | Trip.com: property policies cross-check",
+      "accessed": "2026-12-17"
+    },
+    {
+      "url": "https://www.newotani-tottori.jp/",
+      "supports": "Agoda property page: photos/rating/times/house rules | Maps place page: address/category/location/open status | property site: checked for pet/children rules and facilities | Booking.com: house rules/pet and child policy cross-check | Trip.com: property policies cross-check",
+      "accessed": "2026-12-17"
+    },
+    {
+      "url": "https://www.booking.com/hotel/jp/new-otani-tottori.html",
+      "supports": "Agoda property page: photos/rating/times/house rules | Maps place page: address/category/location/open status | property site: checked for pet/children rules and facilities | Booking.com: house rules/pet and child policy cross-check | Trip.com: property policies cross-check",
+      "accessed": "2026-12-17"
+    },
+    {
+      "url": "https://www.trip.com/hotels/tottori-hotel-detail-704496/hotel-new-otani-tottori/",
+      "supports": "Agoda property page: photos/rating/times/house rules | Maps place page: address/category/location/open status | property site: checked for pet/children rules and facilities | Booking.com: house rules/pet and child policy cross-check | Trip.com: property policies cross-check",
+      "accessed": "2026-12-17"
+    }
+  ],
+  "verified_by": "Samin",
+  "verified_on": "2026-12-17",
+  "updated": "2026-12-17",
+  "notes": "Check-in from 15:00 / check-out until 11:00 (Agoda). 42.97 km from centre. Agoda lists pets as not allowed. Booking.com lists pets as not allowed. Trip.com lists pets as not allowed. Agoda plan check: Standard Twin Room, Non Smoking (Triple Occupancy) (Max 2 adults); children allowed on plan; extra bed required for children; plan terms mention Extra beds are dependent on the room you choose. Please check the individual room capacity for more details. Check-in from 15:00 / check-out until 11:00 (Agoda). 4.80 km from centre. Agoda lists pets as not allowed. Agoda plan: Standard Twin Room, Non Smoking (Triple Occupancy) (Max 2 adults); children allowed on plan; extra bed required for children. Extra point: ordinary hotel",
+  "name_en": "Hotel New Otani Tottori",
+  "categories": [
+    "anime-pilgrimage",
+    "general"
+  ],
+  "prefecture": "Tottori",
+  "city": "Tottori",
+  "lat": 35.4952928,
+  "lng": 134.2253891,
+  "coord_source": "maps-link",
+  "agoda_hotel_id": 51466,
+  "guest_rating": {
+    "platform": "Agoda",
+    "score": 8.2,
+    "reviews": 388,
+    "source_url": "https://www.agoda.com/hotel-new-otani-tottori-h51466/hotel/tottori-jp.html"
+  },
+  "booking": {
+    "booking_url": null,
+    "agoda_url": "https://www.agoda.com/hotel-new-otani-tottori-h51466/hotel/tottori-jp.html",
+    "trip_url": null,
+    "hotels_url": null
+  },
+  "anime_ids": [
+    "detective-conan",
+    "spirited-away"
+  ],
+  "listed_on_stay": false,
+  "pet_friendly": false,
+  "allows_children": true,
+  "is_capsule": false,
+  "children_note": "Agoda lists children of any age as welcome. Agoda adds: children aged 0-3 stay free when sharing existing bedding; an extra bed carries an additional charge.",
+  "gender_policy": "mixed",
+  "cluster_scores": [
+    {
+      "cluster_id": "c029",
+      "extra_direct": false,
+      "extra_points": 0
+    },
+    {
+      "cluster_id": "c023",
+      "extra_direct": false,
+      "extra_points": 0
+    }
+  ],
+  "base_score": {
+    "D": 32.6,
+    "C": 2.5,
+    "A": 16.7,
+    "F": 0,
+    "R": 9.4,
+    "total": 61.2,
+    "computed_on": "2026-12-17"
+  }
+}

@@ -1,0 +1,75 @@
+{
+  "id": "kurokawa-so",
+  "type": "hotel",
+  "country": "JP",
+  "status": "verified",
+  "sources": [
+    {
+      "url": "https://www.agoda.com/kurokawa-so/hotel/minamioguni-jp.html",
+      "supports": "Agoda: rooms/photos/rules | Maps: address/category/location | property site: pet/children rules",
+      "accessed": "2026-12-17"
+    },
+    {
+      "url": "https://www.google.com/maps/place/Kurokawaso/@33.0791657,131.13635969999999,17z/data=!3m1!4b1!4m6!3m5!1s0x35413095b628dc11:0xe6d57052977cf497!8m2!3d33.0791657!4d131.13635969999999!16s%2Fg%2F1tfjhxg9?hl=en",
+      "supports": "Agoda: rooms/photos/rules | Maps: address/category/location | property site: pet/children rules",
+      "accessed": "2026-12-17"
+    },
+    {
+      "url": "http://www.kurokawaso.com/",
+      "supports": "Agoda: rooms/photos/rules | Maps: address/category/location | property site: pet/children rules",
+      "accessed": "2026-12-17"
+    }
+  ],
+  "verified_by": "Samin",
+  "verified_on": "2026-12-17",
+  "updated": "2026-12-17",
+  "notes": "Check-in from 15:00 / check-out until 11:00 (Agoda). 28.37 km from centre. Agoda lists pets as not allowed. Agoda plan (2027-02-01): Japanese room, Smoking/non-smoking not specified (Main building standard guest room, 10 tatami) (Max 2 adults). Extra point: strong ryokan",
+  "name_en": "Kurokawa-So",
+  "categories": [
+    "anime-pilgrimage",
+    "ryokan"
+  ],
+  "prefecture": "Kumamoto",
+  "city": "Minamioguni",
+  "lat": 33.0791657,
+  "lng": 131.13635969999999,
+  "coord_source": "maps-link",
+  "agoda_hotel_id": 853642,
+  "guest_rating": {
+    "platform": "Agoda",
+    "score": 9.2,
+    "reviews": 363,
+    "source_url": "https://www.agoda.com/kurokawa-so/hotel/minamioguni-jp.html"
+  },
+  "booking": {
+    "booking_url": null,
+    "agoda_url": "https://www.agoda.com/kurokawa-so/hotel/minamioguni-jp.html",
+    "trip_url": null,
+    "hotels_url": null
+  },
+  "anime_ids": [
+    "attack-on-titan"
+  ],
+  "listed_on_stay": false,
+  "pet_friendly": false,
+  "allows_children": false,
+  "is_capsule": false,
+  "children_note": "Agoda states that children are not allowed at this property. Minimum guest age is 18.",
+  "gender_policy": "mixed",
+  "cluster_scores": [
+    {
+      "cluster_id": "c020",
+      "extra_direct": false,
+      "extra_points": 3
+    }
+  ],
+  "base_score": {
+    "D": 26.4,
+    "C": 1.5,
+    "A": 20,
+    "F": 0,
+    "R": 13.7,
+    "total": 61.6,
+    "computed_on": "2026-12-17"
+  }
+}

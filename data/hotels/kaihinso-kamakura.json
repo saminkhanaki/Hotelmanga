@@ -1,0 +1,80 @@
+{
+  "id": "kaihinso-kamakura",
+  "type": "hotel",
+  "country": "JP",
+  "status": "verified",
+  "sources": [
+    {
+      "url": "https://www.google.com/maps/place/Kaihinso+Kamakura/data=!4m10!3m9!1s0x601845ef6cdba9cd:0x28695a15dc2e41f7!5m2!4m1!1i2!8m2!3d35.3119022!4d139.5415725!16s%2Fg%2F1tkn_rr5!19sChIJzanbbO9FGGAR90Eu3BVaaSg?authuser=0",
+      "supports": "Google Maps place page: address, category, check-in and check-out times",
+      "accessed": "2026-12-17"
+    },
+    {
+      "url": "http://www.kaihinso.jp/",
+      "supports": "hotel site: rooms and policies | Maps: address, category, rating and times",
+      "accessed": "2026-12-17"
+    },
+    {
+      "url": "https://www.google.com/maps/place/Kaihinso+Kamakura/@35.3119022,139.5415725,17z/data=!4m2!3m1!1s0x601845ef6cdba9cd:0x28695a15dc2e41f7",
+      "supports": "hotel site: rooms and policies | Maps: address, category, rating and times",
+      "accessed": "2026-12-17"
+    }
+  ],
+  "verified_by": "Samin",
+  "verified_on": "2026-12-17",
+  "updated": "2026-12-17",
+  "notes": "Check-in 15:00. Check-out 10:00. Check-in 15:00 / check-out 10:00 (Maps). 4.59 km from centre. Pet policy not found on Maps, the hotel website or Booking.com. Extra point: ryokan; ordinary hotel",
+  "name_en": "Kaihinso Kamakura",
+  "categories": [
+    "anime-pilgrimage",
+    "ryokan"
+  ],
+  "prefecture": "Kanagawa",
+  "city": "Kamakura",
+  "lat": 35.3119022,
+  "lng": 139.5415725,
+  "coord_source": "maps-link",
+  "agoda_hotel_id": 76071951,
+  "guest_rating": {
+    "platform": "Agoda",
+    "score": 8.9,
+    "reviews": 257,
+    "source_url": "https://www.agoda.com/kaihinsou-kamakura/hotel/kamakura-jp.html"
+  },
+  "booking": {
+    "booking_url": null,
+    "agoda_url": "https://www.agoda.com/kaihinsou-kamakura/hotel/kamakura-jp.html",
+    "trip_url": null,
+    "hotels_url": null
+  },
+  "anime_ids": [
+    "slam-dunk"
+  ],
+  "listed_on_stay": false,
+  "pet_friendly": false,
+  "allows_children": true,
+  "is_capsule": false,
+  "children_note": "No children policy or age rule found on Maps, the hotel website or Booking.com.",
+  "gender_policy": "mixed",
+  "cluster_scores": [
+    {
+      "cluster_id": "c008",
+      "extra_direct": false,
+      "extra_points": 2
+    },
+    {
+      "cluster_id": "c010",
+      "extra_direct": false,
+      "extra_points": 0
+    }
+  ],
+  "base_score": {
+    "D": 31.1,
+    "C": 10.5,
+    "A": 19.1,
+    "F": 0,
+    "R": 12.4,
+    "total": 73.2,
+    "computed_on": "2026-12-17"
+  }
+}

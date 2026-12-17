@@ -1,0 +1,126 @@
+{
+  "version": "2026-12-05",
+  "approved_by": "Samin, 2026-12-05",
+  "_note": "The ONE place for the numbers of the hotel extraction and the base score. Scripts import hotel-rules.mjs; never copy these numbers into a script, a brief or a report by hand (the check script m4f-check-rules.mjs compares them).",
+  "distance": {
+    "road_factor": {
+      "urban": 1.5,
+      "rural": 1.0,
+      "_note": "urban clusters: straight x 1.5 (calibrated on Samin's car distances: Kyoto 11.1-11.4 km straight = 17-18 km, Numazu 9.5 km = 14-15 km). Rural / mountain clusters: factor 1.0, no multiplier (Samin 2026-12-05: roads and expressways there are direct)."
+    },
+    "limit_road_km": {
+      "urban": 12,
+      "rural": 70
+    },
+    "_note": "road km = straight km x road_factor of the area type of the cluster (urban 12 km limit, rural 70 km limit). A hotel farther than the limit from the cluster centre is excluded (stored in drafts/hotels-too-far). The rural limit 70 km is the old search radius, now with factor 1.0 = 70 km straight line; Samin gave no number, so it is not confirmed."
+  },
+  "cluster_links": {
+    "_note": "Samin 2026-12-05: a hotel is also linked to the CENTRE of other clusters within a larger limit. Urban: the tourist reaches that centre in at most ~1 hour by public transport and then sees the nearby points on foot / short transit. Non-urban: the same rule, but by private car or taxi. Distances use the road factor of the TARGET cluster's area (distance.road_factor), so urban 24 km road = 16 km straight; non-urban 100 km = 100 km straight.",
+    "reach_limit_road_km": {
+      "urban": 24,
+      "non-urban": 100,
+      "_note": "urban 24 (Samin offered 20 or 24; 24 chosen as default, change here to 20 if wanted); non-urban 100 km given by Samin 2026-12-05"
+    },
+    "mode": {
+      "urban": "walk_transit",
+      "non-urban": "car_taxi"
+    },
+    "walk_max_minutes": 30,
+    "walk_note": "walking minutes are kept only for hotel-place links of at most this many minutes; longer links are replaced by the cluster links (role + distance + mode)"
+  },
+  "weights": {
+    "_note": "D by city tier; C, A, R are scaled down in proportion so that D+C+A+R = 100. F is a bonus on top (up to 10).",
+    "D": {
+      "tokyo": 45,
+      "big4": 40,
+      "other": 35
+    },
+    "base_other": {
+      "C": 30,
+      "A": 20,
+      "R": 15
+    },
+    "F_max": 10,
+    "tokyo_prefecture": "Tokyo",
+    "big4_city_regex": "yokohama|横浜|osaka|大阪|nagoya|名古屋|sapporo|札幌"
+  },
+  "D": {
+    "formula": "weightD x (1 - road_km / limit), 0 at the limit, measured from the centre of the hotel's cluster (nearest centre)"
+  },
+  "C": {
+    "full_road_km": 0.5,
+    "zero_road_km": 12,
+    "reference_sum": 20,
+    "formula": "per target: 1 up to full_road_km, then linear to 0 at zero_road_km; C = weightC x min(1, sum / reference_sum); absolute"
+  },
+  "R": {
+    "full_score": 9.5,
+    "zero_score": 6,
+    "confidence": {
+      "min_reviews": 10,
+      "min_factor": 0.5,
+      "full_reviews": 260,
+      "formula": "0.5 + 0.5 x ln(n/10) / ln(26)"
+    },
+    "unrated": 0,
+    "formula": "weightR x confidence(n) x clamp((score - zero_score) / (full_score - zero_score), 0, 1); unrated hotel = 0 and rating_missing"
+  },
+  "A": {
+    "_note": "unchanged since 2026-12-04 (no image review); style match of the hotel with the 3 best targets",
+    "near_km": 2.5,
+    "far_km": 12,
+    "soft_m": 150,
+    "full_cap_m": 5000,
+    "lodging_self_m": 200
+  },
+  "gate": {
+    "min_guest_score": 7,
+    "min_reviews": 30,
+    "exceptions": [
+      {
+        "id": "rikka-baba",
+        "waived": "min_reviews",
+        "by": "Samin",
+        "on": "2026-12-05",
+        "note": "score 10 from 11 Google reviews; the 30-review admission floor was waived by Samin and the hotel stays and is verified"
+      }
+    ]
+  },
+  "area": {
+    "_note": "Samin 2026-12-05: every cluster is URBAN (12 km by road limit, road factor 1.5) or NON-URBAN (70 km limit, factor 1.0), decided by an explicit list of cities, not by the radius or the cluster's span. Key = 'Prefecture / City' as written in clusters.json (the most common prefecture and city of the cluster's targets). Everything not listed is non-urban. The eight wave-1 clusters are all urban (Samin's calibration: Kyoto/Uji, Takayama, Numazu, Tokyo wards, Kamakura).",
+    "urban_cities": [
+      "Tokyo / Taito",
+      "Tokyo / Bunkyo",
+      "Tokyo / Shibuya",
+      "Tokyo / Setagaya",
+      "Tokyo / Chuo",
+      "Tokyo / Minato",
+      "Tokyo / Toshima",
+      "Tokyo / Suginami",
+      "Tokyo / Koganei",
+      "Kanagawa / Yokohama",
+      "Kanagawa / Kawasaki",
+      "Kanagawa / Kamakura",
+      "Kanagawa / Fujisawa",
+      "Kanagawa / Hiratsuka",
+      "Osaka / Osaka",
+      "Aichi / Nagoya",
+      "Hokkaido / Sapporo",
+      "Fukuoka / Fukuoka",
+      "Fukuoka / Dazaifu",
+      "Kyoto / Kyoto",
+      "Kyoto / Uji",
+      "Gifu / Takayama",
+      "Shizuoka / Numazu"
+    ],
+    "borderline_non_urban": [
+      "Ehime / Matsuyama",
+      "Hokkaido / Hakodate",
+      "Kumamoto / Kumamoto",
+      "Hiroshima / Hatsukaichi",
+      "Hiroshima / Onomichi",
+      "Okayama / Kurashiki",
+      "Nagano / Nagano"
+    ]
+  }
+}

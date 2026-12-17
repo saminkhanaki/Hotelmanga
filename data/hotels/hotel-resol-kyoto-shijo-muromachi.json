@@ -1,0 +1,76 @@
+{
+  "id": "hotel-resol-kyoto-shijo-muromachi",
+  "type": "hotel",
+  "country": "JP",
+  "status": "verified",
+  "sources": [
+    {
+      "url": "https://www.agoda.com/hotel-resol-kyoto-shijo-muromachi/hotel/kyoto-jp.html",
+      "supports": "Agoda: rooms/photos/house rules | Maps: address/category/location | hotel website: house rules",
+      "accessed": "2026-12-17"
+    },
+    {
+      "url": "https://www.google.com/maps/place/Hotel+Resol+Kyoto+Shijo+Muromachi/@35.000629499999995,135.7578639,17z/data=!3m1!4b1!4m6!3m5!1s0x600108993ee95da3:0xac7e58fea99c02f4!8m2!3d35.000629499999995!4d135.7578639!16s%2Fg%2F1tdg7pv1?hl=en",
+      "supports": "Agoda: rooms/photos/house rules | Maps: address/category/location | hotel website: house rules",
+      "accessed": "2026-12-17"
+    },
+    {
+      "url": "https://www.resol-hotel.jp/kyoto-s/",
+      "supports": "Agoda: rooms/photos/house rules | Maps: address/category/location | hotel website: house rules",
+      "accessed": "2026-12-17"
+    }
+  ],
+  "verified_by": "Samin",
+  "verified_on": "2026-12-17",
+  "updated": "2026-12-17",
+  "notes": "Check-in from 15:00 / check-out until 11:00 (Agoda). 0.52 km from centre. Second source: hotel website checked. Agoda lists a smoke-free property. Extra point: art hotel",
+  "name_en": "Hotel Resol Kyoto Shijo Muromachi",
+  "categories": [
+    "anime-pilgrimage",
+    "general"
+  ],
+  "prefecture": "Kyoto",
+  "city": "Kyoto",
+  "lat": 35.000629499999995,
+  "lng": 135.7578639,
+  "coord_source": "maps-link",
+  "agoda_hotel_id": 4415552,
+  "guest_rating": {
+    "platform": "Agoda",
+    "score": 9.1,
+    "reviews": 5791,
+    "source_url": "https://www.agoda.com/hotel-resol-kyoto-shijo-muromachi/hotel/kyoto-jp.html"
+  },
+  "booking": {
+    "booking_url": null,
+    "agoda_url": "https://www.agoda.com/hotel-resol-kyoto-shijo-muromachi/hotel/kyoto-jp.html",
+    "trip_url": null,
+    "hotels_url": null
+  },
+  "anime_ids": [
+    "demon-slayer",
+    "k-on"
+  ],
+  "listed_on_stay": false,
+  "pet_friendly": false,
+  "allows_children": true,
+  "is_capsule": false,
+  "children_note": "Agoda lists children of any age as welcome.",
+  "gender_policy": "mixed",
+  "cluster_scores": [
+    {
+      "cluster_id": "c014",
+      "extra_direct": false,
+      "extra_points": 1
+    }
+  ],
+  "base_score": {
+    "D": 32.7,
+    "C": 16.2,
+    "A": 17.3,
+    "F": 0,
+    "R": 13.3,
+    "total": 79.5,
+    "computed_on": "2026-12-17"
+  }
+}

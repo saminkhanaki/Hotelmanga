@@ -1,0 +1,72 @@
+{
+  "id": "doubletree-by-hilton-kyoto-station",
+  "type": "hotel",
+  "country": "JP",
+  "status": "verified",
+  "sources": [
+    {
+      "url": "https://www.agoda.com/doubletree-by-hilton-kyoto-station/hotel/kyoto-jp.html",
+      "supports": "Agoda: rooms/photos/rules | Maps: address/open status",
+      "accessed": "2026-12-17"
+    },
+    {
+      "url": "https://www.google.com/maps/place/DoubleTree+by+Hilton+Kyoto+Station/@34.9840546,135.7628326,17z/data=!3m1!4b1!4m6!3m5!1s0x600109006f5a6133:0xba89f902748a3c0b!8m2!3d34.9840546!4d135.7628326!16s%2Fg%2F11vjxsxz7b?hl=en",
+      "supports": "Agoda: rooms/photos/rules | Maps: address/open status",
+      "accessed": "2026-12-17"
+    }
+  ],
+  "verified_by": "Samin",
+  "verified_on": "2026-12-17",
+  "updated": "2026-12-17",
+  "notes": "Check-in from 15:00 / check-out until 12:00 (Agoda). 5.88 km from centre. Agoda lists pets as not allowed. Agoda plan: Twin Deluxe Room (Max 2 adults); children allowed on plan; extra bed required for children. Extra point: ordinary hotel",
+  "name_en": "DoubleTree by Hilton Kyoto Station",
+  "categories": [
+    "anime-pilgrimage",
+    "general"
+  ],
+  "prefecture": "Kyoto",
+  "city": "Kyoto",
+  "lat": 34.9840546,
+  "lng": 135.7628326,
+  "coord_source": "maps-link",
+  "agoda_hotel_id": 3624790,
+  "guest_rating": {
+    "platform": "Agoda",
+    "score": 8.9,
+    "reviews": 497,
+    "source_url": "https://www.agoda.com/doubletree-by-hilton-kyoto-station/hotel/kyoto-jp.html"
+  },
+  "booking": {
+    "booking_url": null,
+    "agoda_url": "https://www.agoda.com/doubletree-by-hilton-kyoto-station/hotel/kyoto-jp.html",
+    "trip_url": null,
+    "hotels_url": null
+  },
+  "anime_ids": [
+    "demon-slayer",
+    "k-on",
+    "sound-euphonium"
+  ],
+  "listed_on_stay": false,
+  "pet_friendly": false,
+  "allows_children": true,
+  "is_capsule": false,
+  "children_note": "Agoda lists children of any age as welcome. Agoda adds: infant aged 0-1 stay free when sharing existing bedding; a cot or crib may be requested subject to availability; children aged 2-17 stay free when sharing existing bedding; an extra bed carries an additional charge.",
+  "gender_policy": "mixed",
+  "cluster_scores": [
+    {
+      "cluster_id": "c022",
+      "extra_direct": false,
+      "extra_points": 0
+    }
+  ],
+  "base_score": {
+    "D": 24.5,
+    "C": 13.6,
+    "A": 15.9,
+    "F": 0,
+    "R": 12.4,
+    "total": 66.4,
+    "computed_on": "2026-12-17"
+  }
+}

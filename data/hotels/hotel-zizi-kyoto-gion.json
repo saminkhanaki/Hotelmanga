@@ -1,0 +1,75 @@
+{
+  "id": "hotel-zizi-kyoto-gion",
+  "type": "hotel",
+  "country": "JP",
+  "status": "verified",
+  "sources": [
+    {
+      "url": "https://www.agoda.com/zizi_3/hotel/kyoto-jp.html",
+      "supports": "Agoda: rooms/photos/house rules | Maps: address/category/location | hotel website: house rules",
+      "accessed": "2026-12-17"
+    },
+    {
+      "url": "https://www.google.com/maps/place/Hotel+ZIZI+Kyoto+Gion/@35.0070895,135.7764192,17z/data=!3m1!4b1!4m6!3m5!1s0x60010985deb84ebf:0xbbad6c3044bab89c!8m2!3d35.0070895!4d135.7764192!16s%2Fg%2F11h79k0hyh?hl=en",
+      "supports": "Agoda: rooms/photos/house rules | Maps: address/category/location | hotel website: house rules",
+      "accessed": "2026-12-17"
+    },
+    {
+      "url": "https://zizi-hotel.com/",
+      "supports": "Agoda: rooms/photos/house rules | Maps: address/category/location | hotel website: house rules",
+      "accessed": "2026-12-17"
+    }
+  ],
+  "verified_by": "Samin",
+  "verified_on": "2026-12-17",
+  "updated": "2026-12-17",
+  "notes": "Check-in from 15:00 / check-out until 11:00 (Agoda). 0.81 km from centre. Second source: hotel website checked. Agoda lists a smoke-free property. Extra point: art hotel",
+  "name_en": "Hotel ZIZI Kyoto Gion",
+  "categories": [
+    "anime-pilgrimage",
+    "general"
+  ],
+  "prefecture": "Kyoto",
+  "city": "Kyoto",
+  "lat": 35.0070895,
+  "lng": 135.7764192,
+  "coord_source": "maps-link",
+  "agoda_hotel_id": 60766218,
+  "guest_rating": {
+    "platform": "Agoda",
+    "score": 7.8,
+    "reviews": 81,
+    "source_url": "https://www.agoda.com/zizi_3/hotel/kyoto-jp.html"
+  },
+  "booking": {
+    "booking_url": null,
+    "agoda_url": "https://www.agoda.com/zizi_3/hotel/kyoto-jp.html",
+    "trip_url": null,
+    "hotels_url": null
+  },
+  "anime_ids": [
+    "k-on"
+  ],
+  "listed_on_stay": false,
+  "pet_friendly": false,
+  "allows_children": true,
+  "is_capsule": false,
+  "children_note": "Agoda lists children of any age as welcome.",
+  "gender_policy": "mixed",
+  "cluster_scores": [
+    {
+      "cluster_id": "c016",
+      "extra_direct": false,
+      "extra_points": 1
+    }
+  ],
+  "base_score": {
+    "D": 31.5,
+    "C": 17.1,
+    "A": 17.2,
+    "F": 0,
+    "R": 6.3,
+    "total": 72.1,
+    "computed_on": "2026-12-17"
+  }
+}

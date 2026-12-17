@@ -1,0 +1,65 @@
+{
+  "id": "four-points-flex-by-sheraton-tokyo-shibuya-west",
+  "type": "hotel",
+  "country": "JP",
+  "status": "verified",
+  "sources": [
+    {
+      "url": "https://www.google.com/maps/place/Four+Points+Flex+by+Sheraton+Tokyo+Shibuya+West/data=!4m10!3m9!1s0x6018f5f46b6c92cb:0x56c9523522462d94!5m2!4m1!1i2!8m2!3d35.6518357!4d139.6861842!16s%2Fg%2F11gslvrt30!19sChIJy5Jsa_T1GGARlC1GIjVSyVY?authuser=0",
+      "supports": "Google Maps place page: address, category, check-in and check-out times",
+      "accessed": "2026-12-17"
+    }
+  ],
+  "verified_by": "Samin",
+  "verified_on": "2026-12-17",
+  "updated": "2026-12-17",
+  "notes": "Check-in 15:00. Check-out 11:00. Extra point: ordinary hotel",
+  "name_en": "Four Points Flex by Sheraton Tokyo Shibuya West",
+  "categories": [
+    "anime-pilgrimage",
+    "general"
+  ],
+  "prefecture": "Tokyo",
+  "city": "Meguro",
+  "lat": 35.6518357,
+  "lng": 139.6861842,
+  "coord_source": "maps-link",
+  "agoda_hotel_id": 10696830,
+  "guest_rating": {
+    "platform": "Agoda",
+    "score": 8.8,
+    "reviews": 215,
+    "source_url": "https://www.agoda.com/partners/partnersearch.aspx?hid=10696830"
+  },
+  "booking": {
+    "booking_url": null,
+    "agoda_url": "https://www.agoda.com/partners/partnersearch.aspx?hid=10696830",
+    "trip_url": null,
+    "hotels_url": null
+  },
+  "anime_ids": [
+    "bocchi-the-rock"
+  ],
+  "listed_on_stay": false,
+  "pet_friendly": false,
+  "allows_children": true,
+  "is_capsule": false,
+  "children_note": "Children of all ages welcome; no cribs/extra beds",
+  "gender_policy": "mixed",
+  "cluster_scores": [
+    {
+      "cluster_id": "c007",
+      "extra_direct": false,
+      "extra_points": 0
+    }
+  ],
+  "base_score": {
+    "D": 32.8,
+    "C": 21.2,
+    "A": 14.6,
+    "F": 0,
+    "R": 9.9,
+    "total": 78.5,
+    "computed_on": "2026-12-17"
+  }
+}

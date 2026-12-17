@@ -1,0 +1,81 @@
+{
+  "id": "hostel-murasaki",
+  "type": "hotel",
+  "country": "JP",
+  "status": "verified",
+  "sources": [
+    {
+      "url": "https://hida-murasaki.com/",
+      "supports": "hotel page: room and bath photos plus facilities | Maps place page: address and category plus check-in and check-out times",
+      "accessed": "2026-12-17"
+    },
+    {
+      "url": "https://www.google.com/maps/place/Hostel+Murasaki/@36.1471498,137.256162,17z/data=!4m2!3m1!1s0x6002bad433840001:0xda385245571ad3af",
+      "supports": "hotel page: room and bath photos plus facilities | Maps place page: address and category plus check-in and check-out times",
+      "accessed": "2026-12-17"
+    },
+    {
+      "url": "https://www.booking.com/hotel/jp/zi-lu-guan.en-gb.html",
+      "supports": "hotel site: rooms and policies | Maps: address, category, rating and times | Booking.com: house rules",
+      "accessed": "2026-12-17"
+    }
+  ],
+  "verified_by": "Samin",
+  "verified_on": "2026-12-17",
+  "updated": "2026-12-17",
+  "notes": "Check-in 15:00 / check-out 11:00. 0.43 km from centre. Check-in 15:00 / check-out 11:00 (Booking.com). 11.68 km from centre. House rules: non-smoking. Extra point: strong ryokan; ryokan",
+  "name_en": "Hostel Murasaki",
+  "categories": [
+    "anime-pilgrimage",
+    "ryokan"
+  ],
+  "prefecture": "Gifu",
+  "city": "Takayama",
+  "lat": 36.1471498,
+  "lng": 137.256162,
+  "coord_source": "maps-link",
+  "agoda_hotel_id": 34307417,
+  "guest_rating": {
+    "platform": "Agoda",
+    "score": 8.7,
+    "reviews": 436,
+    "source_url": "https://www.agoda.com/h34307417/hotel/takayama-jp.html"
+  },
+  "booking": {
+    "booking_url": null,
+    "agoda_url": "https://www.agoda.com/h34307417/hotel/takayama-jp.html",
+    "trip_url": null,
+    "hotels_url": null
+  },
+  "anime_ids": [
+    "hyouka",
+    "your-name"
+  ],
+  "listed_on_stay": false,
+  "pet_friendly": false,
+  "allows_children": true,
+  "is_capsule": false,
+  "children_note": "Booking.com lists children of any age as welcome. No cots or extra beds.",
+  "gender_policy": "mixed",
+  "cluster_scores": [
+    {
+      "cluster_id": "c002",
+      "extra_direct": false,
+      "extra_points": 3
+    },
+    {
+      "cluster_id": "c009",
+      "extra_direct": false,
+      "extra_points": 2
+    }
+  ],
+  "base_score": {
+    "D": 33.1,
+    "C": 14.7,
+    "A": 16,
+    "F": 0,
+    "R": 11.6,
+    "total": 75.4,
+    "computed_on": "2026-12-17"
+  }
+}

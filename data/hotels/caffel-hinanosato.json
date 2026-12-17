@@ -1,0 +1,75 @@
+{
+  "id": "caffel-hinanosato",
+  "type": "hotel",
+  "country": "JP",
+  "status": "verified",
+  "sources": [
+    {
+      "url": "https://www.agoda.com/hida-onsen-hotel-hinanosato-sanyokan/hotel/hita-jp.html",
+      "supports": "Agoda: rooms/photos/rules | Maps: address/category/location | property site: pet/children rules",
+      "accessed": "2026-12-17"
+    },
+    {
+      "url": "https://www.google.com/maps/place/caffel+Hinano+Sato/@33.3130064,130.93077689999998,17z/data=!3m1!4b1!4m6!3m5!1s0x35416a387eb9274b:0x4d636ff181662876!8m2!3d33.3130064!4d130.93077689999998!16s%2Fg%2F1v44br3g?hl=en",
+      "supports": "Agoda: rooms/photos/rules | Maps: address/category/location | property site: pet/children rules",
+      "accessed": "2026-12-17"
+    },
+    {
+      "url": "https://hinanosato-hita.jp/",
+      "supports": "Agoda: rooms/photos/rules | Maps: address/category/location | property site: pet/children rules",
+      "accessed": "2026-12-17"
+    }
+  ],
+  "verified_by": "Samin",
+  "verified_on": "2026-12-17",
+  "updated": "2026-12-17",
+  "notes": "Check-in from 15:00 / check-out until 10:00 (Agoda). 3.95 km from centre. Agoda lists pets as not allowed. Agoda plan (2027-02-01): City View Twin Guest Room (Max 2 adults); children allowed; free band 0-2 yrs; extra bed required for children. Extra point: strong ryokan",
+  "name_en": "Caffel Hinanosato",
+  "categories": [
+    "anime-pilgrimage",
+    "ryokan"
+  ],
+  "prefecture": "Oita",
+  "city": "Hita",
+  "lat": 33.3130064,
+  "lng": 130.93077689999998,
+  "coord_source": "maps-link",
+  "agoda_hotel_id": 3519055,
+  "guest_rating": {
+    "platform": "Agoda",
+    "score": 8.8,
+    "reviews": 957,
+    "source_url": "https://www.agoda.com/hida-onsen-hotel-hinanosato-sanyokan/hotel/hita-jp.html"
+  },
+  "booking": {
+    "booking_url": null,
+    "agoda_url": "https://www.agoda.com/hida-onsen-hotel-hinanosato-sanyokan/hotel/hita-jp.html",
+    "trip_url": null,
+    "hotels_url": null
+  },
+  "anime_ids": [
+    "attack-on-titan"
+  ],
+  "listed_on_stay": false,
+  "pet_friendly": false,
+  "allows_children": true,
+  "is_capsule": false,
+  "children_note": "Agoda lists children of any age as welcome. Agoda adds: infants aged 0-2 yrs stay free with existing bedding; cot/crib on request subject to availability; children aged 3-12 yrs need an extra bed; extra beds may cost more.",
+  "gender_policy": "mixed",
+  "cluster_scores": [
+    {
+      "cluster_id": "c020",
+      "extra_direct": false,
+      "extra_points": 3
+    }
+  ],
+  "base_score": {
+    "D": 33,
+    "C": 3.9,
+    "A": 8,
+    "F": 0,
+    "R": 12,
+    "total": 56.9,
+    "computed_on": "2026-12-17"
+  }
+}

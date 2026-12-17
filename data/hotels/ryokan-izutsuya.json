@@ -1,0 +1,75 @@
+{
+  "id": "ryokan-izutsuya",
+  "type": "hotel",
+  "country": "JP",
+  "status": "verified",
+  "sources": [
+    {
+      "url": "https://www.agoda.com/ryokan-izutsuya/hotel/shin-onsen-jp.html",
+      "supports": "Agoda: rooms/photos/rules | Maps: address/open status | property site: pet/children",
+      "accessed": "2026-12-17"
+    },
+    {
+      "url": "https://www.google.com/maps/place/Kasenkyo+Izutsuya/@35.556014499999996,134.4894318,17z/data=!3m1!4b1!4m6!3m5!1s0x5fffd4f4c0cf52c7:0x3abf13577b5d005f!8m2!3d35.556014499999996!4d134.4894318!16s%2Fg%2F1tf6x6c1?hl=en",
+      "supports": "Agoda: rooms/photos/rules | Maps: address/open status | property site: pet/children",
+      "accessed": "2026-12-17"
+    },
+    {
+      "url": "https://www.izutuya.com/",
+      "supports": "Agoda: rooms/photos/rules | Maps: address/open status | property site: pet/children",
+      "accessed": "2026-12-17"
+    }
+  ],
+  "verified_by": "Samin",
+  "verified_on": "2026-12-17",
+  "updated": "2026-12-17",
+  "notes": "Check-in from 15:00 / check-out until 10:00 (Agoda). 25.24 km from centre. Agoda lists pets as allowed; the property-site pages opened do not mention a pet policy, so species, size, number and fee remain unstated. Agoda plan check: no bookable plan. Extra point: strong ryokan",
+  "name_en": "Ryokan Izutsuya",
+  "categories": [
+    "anime-pilgrimage",
+    "ryokan"
+  ],
+  "prefecture": "Hyogo",
+  "city": "Shin-onsen",
+  "lat": 35.556014499999996,
+  "lng": 134.4894318,
+  "coord_source": "maps-link",
+  "agoda_hotel_id": 1070208,
+  "guest_rating": {
+    "platform": "Agoda",
+    "score": 8.9,
+    "reviews": 180,
+    "source_url": "https://www.agoda.com/ryokan-izutsuya/hotel/shin-onsen-jp.html"
+  },
+  "booking": {
+    "booking_url": null,
+    "agoda_url": "https://www.agoda.com/ryokan-izutsuya/hotel/shin-onsen-jp.html",
+    "trip_url": null,
+    "hotels_url": null
+  },
+  "anime_ids": [
+    "detective-conan"
+  ],
+  "listed_on_stay": false,
+  "pet_friendly": true,
+  "allows_children": true,
+  "is_capsule": false,
+  "children_note": "Agoda lists children of any age as welcome.",
+  "gender_policy": "mixed",
+  "cluster_scores": [
+    {
+      "cluster_id": "c023",
+      "extra_direct": false,
+      "extra_points": 3
+    }
+  ],
+  "base_score": {
+    "D": 22.4,
+    "C": 0,
+    "A": 0,
+    "F": 0,
+    "R": 11.7,
+    "total": 34.1,
+    "computed_on": "2026-12-17"
+  }
+}

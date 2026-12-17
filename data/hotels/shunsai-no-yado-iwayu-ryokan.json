@@ -1,0 +1,75 @@
+{
+  "id": "shunsai-no-yado-iwayu-ryokan",
+  "type": "hotel",
+  "country": "JP",
+  "status": "verified",
+  "sources": [
+    {
+      "url": "https://www.agoda.com/shunsai-no-yado-iwayu-ryokan/hotel/misasa-jp.html",
+      "supports": "Agoda: rooms/photos/rules | Maps: address/open status | property site: pet/children",
+      "accessed": "2026-12-17"
+    },
+    {
+      "url": "https://www.google.com/maps/place/Iwayu/@35.4097672,133.8942531,17z/data=!3m1!4b1!4m6!3m5!1s0x3555db90ce348337:0xb47a8d29f6ec0f9d!8m2!3d35.4097672!4d133.8942531!16s%2Fg%2F1tz93l8k?hl=en",
+      "supports": "Agoda: rooms/photos/rules | Maps: address/open status | property site: pet/children",
+      "accessed": "2026-12-17"
+    },
+    {
+      "url": "https://www.iwayu.jp/",
+      "supports": "Agoda: rooms/photos/rules | Maps: address/open status | property site: pet/children",
+      "accessed": "2026-12-17"
+    }
+  ],
+  "verified_by": "Samin",
+  "verified_on": "2026-12-17",
+  "updated": "2026-12-17",
+  "notes": "Check-in from 15:00 / check-out until 10:00 (Agoda). 32.01 km from centre. Agoda lists pets as not allowed. Agoda plan check: no bookable plan. Extra point: strong ryokan",
+  "name_en": "Shunsai No Yado Iwayu Ryokan",
+  "categories": [
+    "anime-pilgrimage",
+    "ryokan"
+  ],
+  "prefecture": "Tottori",
+  "city": "Misasa",
+  "lat": 35.4097672,
+  "lng": 133.8942531,
+  "coord_source": "maps-link",
+  "agoda_hotel_id": 900938,
+  "guest_rating": {
+    "platform": "Agoda",
+    "score": 8,
+    "reviews": 56,
+    "source_url": "https://www.agoda.com/shunsai-no-yado-iwayu-ryokan/hotel/misasa-jp.html"
+  },
+  "booking": {
+    "booking_url": null,
+    "agoda_url": "https://www.agoda.com/shunsai-no-yado-iwayu-ryokan/hotel/misasa-jp.html",
+    "trip_url": null,
+    "hotels_url": null
+  },
+  "anime_ids": [
+    "detective-conan"
+  ],
+  "listed_on_stay": false,
+  "pet_friendly": false,
+  "allows_children": true,
+  "is_capsule": false,
+  "children_note": "Agoda states children older than 1 years are welcome.",
+  "gender_policy": "mixed",
+  "cluster_scores": [
+    {
+      "cluster_id": "c023",
+      "extra_direct": false,
+      "extra_points": 3
+    }
+  ],
+  "base_score": {
+    "D": 28.4,
+    "C": 0,
+    "A": 0,
+    "F": 0,
+    "R": 6.6,
+    "total": 34.9,
+    "computed_on": "2026-12-17"
+  }
+}

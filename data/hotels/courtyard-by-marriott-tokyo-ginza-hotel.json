@@ -1,0 +1,73 @@
+{
+  "id": "courtyard-by-marriott-tokyo-ginza-hotel",
+  "type": "hotel",
+  "country": "JP",
+  "status": "verified",
+  "sources": [
+    {
+      "url": "https://www.google.com/maps/place/Courtyard+by+Marriott+Tokyo+Ginza+Hotel/@35.668321,139.764925,17z/data=!4m2!3m1!1s0x60188be79f650ccf:0xb99138dbfc02f2aa",
+      "supports": "Maps: address, category, rating and times | Booking.com: house rules",
+      "accessed": "2026-12-17"
+    },
+    {
+      "url": "https://www.booking.com/hotel/jp/courtyard-by-marriott-tokyo-ginza.en-gb.html",
+      "supports": "Maps: address, category, rating and times | Booking.com: house rules",
+      "accessed": "2026-12-17"
+    }
+  ],
+  "verified_by": "Samin",
+  "verified_on": "2026-12-17",
+  "updated": "2026-12-17",
+  "notes": "Check-in 15:00 / check-out 12:00 (Booking.com). 0.90 km from centre. Extra point: ordinary hotel",
+  "name_en": "Courtyard by Marriott Tokyo Ginza Hotel",
+  "name_jp": "コートヤード・マリオット銀座東武ホテル",
+  "categories": [
+    "anime-pilgrimage",
+    "general"
+  ],
+  "prefecture": "Tokyo",
+  "city": "Chuo",
+  "lat": 35.668321,
+  "lng": 139.764925,
+  "coord_source": "maps-link",
+  "agoda_hotel_id": 1092,
+  "guest_rating": {
+    "platform": "Agoda",
+    "score": 8.4,
+    "reviews": 753,
+    "source_url": "https://www.agoda.com/courtyard-by-marriott-tokyo-ginza-hotel/hotel/tokyo-jp.html"
+  },
+  "booking": {
+    "booking_url": null,
+    "agoda_url": "https://www.agoda.com/courtyard-by-marriott-tokyo-ginza-hotel/hotel/tokyo-jp.html",
+    "trip_url": null,
+    "hotels_url": null
+  },
+  "anime_ids": [
+    "death-note",
+    "suzume",
+    "weathering-with-you"
+  ],
+  "listed_on_stay": false,
+  "pet_friendly": false,
+  "allows_children": true,
+  "is_capsule": false,
+  "children_note": "Booking.com lists children of any age as welcome. Children aged 13 and over are charged as adults; no cots or extra beds.",
+  "gender_policy": "mixed",
+  "cluster_scores": [
+    {
+      "cluster_id": "c012",
+      "extra_direct": false,
+      "extra_points": 0
+    }
+  ],
+  "base_score": {
+    "D": 39.9,
+    "C": 23.2,
+    "A": 16.9,
+    "F": 0,
+    "R": 8.7,
+    "total": 88.7,
+    "computed_on": "2026-12-17"
+  }
+}

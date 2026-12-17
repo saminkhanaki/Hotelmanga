@@ -86,5 +86,14 @@
       "source_and_licence": "Existing image of our own site; licence to be confirmed in Part 5."
     }
   ],
-  "notes": "No price line on the page: price band estimated from the hotel type on the page - check in 2-m4. Access (from page): Kiyomizu-gojo Station (Keihan Main Line) — 3-min walk Listing tagline from stay.html: Demon Slayer · Mugen Train Base · Manga Rooms Page tags: Demon Slayer anime_ids and location_ids are filled in 2-m3 and 2-m6. [coords] Coordinates from OpenStreetMap; Google Maps agrees within 17 m (2-m4 check). ADDRESS CONFLICT: OSM and Google both place the hotel on Kawaramachi-dori, Shimogyo Ward; the address above (Higashikujo, Minami Ward) is 1.6 km away and needs a human check against the hotel's official site."
+  "notes": "No price line on the page: price band estimated from the hotel type on the page - check in 2-m4. Access (from page): Kiyomizu-gojo Station (Keihan Main Line) — 3-min walk Listing tagline from stay.html: Demon Slayer · Mugen Train Base · Manga Rooms Page tags: Demon Slayer anime_ids and location_ids are filled in 2-m3 and 2-m6. [coords] Coordinates from OpenStreetMap; Google Maps agrees within 17 m (2-m4 check). ADDRESS CONFLICT: OSM and Google both place the hotel on Kawaramachi-dori, Shimogyo Ward; the address above (Higashikujo, Minami Ward) is 1.6 km away and needs a human check against the hotel's official site.",
+  "base_score": {
+    "D": 29.6,
+    "C": 16.3,
+    "A": 18.7,
+    "F": 0,
+    "R": 0,
+    "total": 64.6,
+    "computed_on": "2026-12-17"
+  }
 }

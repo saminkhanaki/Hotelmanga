@@ -1,0 +1,77 @@
+{
+  "id": "west-inn-fuji-yoshida",
+  "type": "hotel",
+  "country": "JP",
+  "status": "verified",
+  "sources": [
+    {
+      "url": "https://www.agoda.com/west-inn-fuji-yoshida/hotel/fujikawaguchiko-jp.html",
+      "supports": "Agoda property page: photos/rating/times/house rules | Maps place page: address/category/location/open status | property site: checked for pet/children rules and facilities",
+      "accessed": "2026-12-17"
+    },
+    {
+      "url": "https://www.google.com/maps/place/West+Inn+Fuji-Yoshida/@35.481412299999995,138.781411,17z/data=!3m1!4b1!4m6!3m5!1s0x601960c228f7411b:0x4e21fd9f9778fef1!8m2!3d35.481412299999995!4d138.781411!16s%2Fg%2F1tf9n9bk?hl=en",
+      "supports": "Agoda property page: photos/rating/times/house rules | Maps place page: address/category/location/open status | property site: checked for pet/children rules and facilities",
+      "accessed": "2026-12-17"
+    },
+    {
+      "url": "https://www.westinn.jp/",
+      "supports": "Agoda property page: photos/rating/times/house rules | Maps place page: address/category/location/open status | property site: checked for pet/children rules and facilities",
+      "accessed": "2026-12-17"
+    }
+  ],
+  "verified_by": "Samin",
+  "verified_on": "2026-12-17",
+  "updated": "2026-12-17",
+  "notes": "Check-in from 15:00 / check-out until 10:00 (Agoda). 14.18 km from centre. The property site states that pets are not accepted for stays. Agoda plan check: Double Room - Non-Smoking (Max 2 adults); children allowed on plan; extra bed required for children; plan terms mention Extra beds are dependent on the room you choose. Please check the individual room capacity for more details. Extra point: ordinary hotel",
+  "name_en": "West Inn Fuji-Yoshida",
+  "categories": [
+    "anime-pilgrimage",
+    "general"
+  ],
+  "prefecture": "Yamanashi",
+  "city": "Fujiyoshida",
+  "lat": 35.481412299999995,
+  "lng": 138.781411,
+  "coord_source": "maps-link",
+  "agoda_hotel_id": 812930,
+  "guest_rating": {
+    "platform": "Agoda",
+    "score": 8.5,
+    "reviews": 719,
+    "source_url": "https://www.agoda.com/west-inn-fuji-yoshida/hotel/fujikawaguchiko-jp.html"
+  },
+  "booking": {
+    "booking_url": null,
+    "agoda_url": "https://www.agoda.com/west-inn-fuji-yoshida/hotel/fujikawaguchiko-jp.html",
+    "trip_url": null,
+    "hotels_url": null
+  },
+  "anime_ids": [
+    "attack-on-titan",
+    "laid-back-camp",
+    "naruto"
+  ],
+  "listed_on_stay": false,
+  "pet_friendly": false,
+  "allows_children": true,
+  "is_capsule": false,
+  "children_note": "Agoda lists children of any age as welcome. Agoda adds: infants under 1 year stay free when sharing existing bedding; a cot or crib may be requested subject to availability; children aged 1 and older require an extra bed; an extra bed carries an additional charge. The property site adds that co-sleeping rules are mentioned; free child-stay conditions are mentioned.",
+  "gender_policy": "mixed",
+  "cluster_scores": [
+    {
+      "cluster_id": "c031",
+      "extra_direct": false,
+      "extra_points": 0
+    }
+  ],
+  "base_score": {
+    "D": 27.9,
+    "C": 3,
+    "A": 20,
+    "F": 0,
+    "R": 10.7,
+    "total": 61.6,
+    "computed_on": "2026-12-17"
+  }
+}

@@ -1,0 +1,75 @@
+{
+  "id": "homm-stay-nagi-arashiyama-kyoto-by-banyan-group",
+  "type": "hotel",
+  "country": "JP",
+  "status": "verified",
+  "sources": [
+    {
+      "url": "https://www.agoda.com/nagi-kyoto-arashiyama/hotel/kyoto-jp.html",
+      "supports": "Agoda: rooms/photos/rules | Maps: address/category/location | Booking.com: house rules",
+      "accessed": "2026-12-17"
+    },
+    {
+      "url": "https://www.google.com/maps/place/Homm+Stay+Nagi+Arashiyama+Kyoto/@35.0203795,135.6811271,17z/data=!3m1!4b1!4m6!3m5!1s0x6001a931b5f698df:0xddf3b03493eeb66c!8m2!3d35.0203795!4d135.6811271!16s%2Fg%2F11f6l0t2wv?hl=en",
+      "supports": "Agoda: rooms/photos/rules | Maps: address/category/location | Booking.com: house rules",
+      "accessed": "2026-12-17"
+    },
+    {
+      "url": "https://www.booking.com/hotel/jp/nagi-kyoto-arashiyama-japan.html",
+      "supports": "Agoda: rooms/photos/rules | Maps: address/category/location | Booking.com: house rules",
+      "accessed": "2026-12-17"
+    }
+  ],
+  "verified_by": "Samin",
+  "verified_on": "2026-12-17",
+  "updated": "2026-12-17",
+  "notes": "Check-in from 15:00 / check-out until 11:00 (Agoda). 2.59 km from centre. Agoda lists pets as not allowed. Service animals welcome (Agoda); ordinary pets not allowed. Agoda plan (2027-02-01): Standard King A (Max 2 adults); children allowed; extra bed required for children. Extra point: ordinary hotel",
+  "name_en": "Homm Stay Nagi Arashiyama Kyoto By Banyan Group",
+  "categories": [
+    "anime-pilgrimage",
+    "general"
+  ],
+  "prefecture": "Kyoto",
+  "city": "Kyoto",
+  "lat": 35.0203795,
+  "lng": 135.6811271,
+  "coord_source": "maps-link",
+  "agoda_hotel_id": 5021526,
+  "guest_rating": {
+    "platform": "Agoda",
+    "score": 9.3,
+    "reviews": 528,
+    "source_url": "https://www.agoda.com/nagi-kyoto-arashiyama/hotel/kyoto-jp.html"
+  },
+  "booking": {
+    "booking_url": null,
+    "agoda_url": "https://www.agoda.com/nagi-kyoto-arashiyama/hotel/kyoto-jp.html",
+    "trip_url": null,
+    "hotels_url": null
+  },
+  "anime_ids": [
+    "demon-slayer"
+  ],
+  "listed_on_stay": false,
+  "pet_friendly": false,
+  "allows_children": true,
+  "is_capsule": false,
+  "children_note": "Agoda lists children of any age as welcome.",
+  "gender_policy": "mixed",
+  "cluster_scores": [
+    {
+      "cluster_id": "c019",
+      "extra_direct": false,
+      "extra_points": 0
+    }
+  ],
+  "base_score": {
+    "D": 23.7,
+    "C": 3.7,
+    "A": 13.4,
+    "F": 0,
+    "R": 14.1,
+    "total": 54.9,
+    "computed_on": "2026-12-17"
+  }
+}

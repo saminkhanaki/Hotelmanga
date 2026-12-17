@@ -1,0 +1,76 @@
+{
+  "id": "marroad-inn-hachioji",
+  "type": "hotel",
+  "country": "JP",
+  "status": "verified",
+  "sources": [
+    {
+      "url": "https://www.agoda.com/marroad-inn-hachioji/hotel/hachioji-jp.html",
+      "supports": "Agoda: photos/rating/times/rules | Maps: address/category/location/status | official site: pet/children rules",
+      "accessed": "2026-12-17"
+    },
+    {
+      "url": "https://www.google.com/maps/place/MaRRoad+Inn+Hachioji/@35.6567039,139.33586119999998,17z/data=!3m1!4b1!4m6!3m5!1s0x60191dd83468bb35:0xbc9d16ad25162ad!8m2!3d35.6567039!4d139.33586119999998!16s%2Fg%2F1tj6twg2?hl=en",
+      "supports": "Agoda: photos/rating/times/rules | Maps: address/category/location/status | official site: pet/children rules",
+      "accessed": "2026-12-17"
+    },
+    {
+      "url": "https://www.marroad.jp/hachioji/",
+      "supports": "Agoda: photos/rating/times/rules | Maps: address/category/location/status | official site: pet/children rules",
+      "accessed": "2026-12-17"
+    }
+  ],
+  "verified_by": "Samin",
+  "verified_on": "2026-12-17",
+  "updated": "2026-12-17",
+  "notes": "Check-in from 16:00 / check-out until 10:00 (Agoda). 11.20 km from centre. Agoda lists pets as not allowed. Service animals are welcome; ordinary pets are not. Agoda plan check: no bookable plan returned. Booking.com blocked access; Trip.com property page not matched without a browser. Extra point: ordinary hotel",
+  "name_en": "Marroad Inn Hachioji",
+  "categories": [
+    "anime-pilgrimage",
+    "general"
+  ],
+  "prefecture": "Tokyo",
+  "city": "Hachioji",
+  "lat": 35.6567039,
+  "lng": 139.33586119999998,
+  "coord_source": "maps-link",
+  "agoda_hotel_id": 856443,
+  "guest_rating": {
+    "platform": "Agoda",
+    "score": 7.2,
+    "reviews": 1400,
+    "source_url": "https://www.agoda.com/marroad-inn-hachioji/hotel/hachioji-jp.html"
+  },
+  "booking": {
+    "booking_url": null,
+    "agoda_url": "https://www.agoda.com/marroad-inn-hachioji/hotel/hachioji-jp.html",
+    "trip_url": null,
+    "hotels_url": null
+  },
+  "anime_ids": [
+    "demon-slayer",
+    "my-neighbor-totoro"
+  ],
+  "listed_on_stay": false,
+  "pet_friendly": false,
+  "allows_children": true,
+  "is_capsule": false,
+  "children_note": "Agoda lists children of any age as welcome. Agoda adds: infants under 1 year stay free when sharing existing bedding; a cot or crib may be requested subject to availability; children aged 1 and older require an extra bed; an extra bed carries an additional charge.",
+  "gender_policy": "mixed",
+  "cluster_scores": [
+    {
+      "cluster_id": "c035",
+      "extra_direct": false,
+      "extra_points": 0
+    }
+  ],
+  "base_score": {
+    "D": 37.8,
+    "C": 0.5,
+    "A": 8.5,
+    "F": 0,
+    "R": 4.4,
+    "total": 51.1,
+    "computed_on": "2026-12-17"
+  }
+}

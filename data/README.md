@@ -65,3 +65,8 @@ node scripts/build-index.mjs --write && node scripts/validate-data.mjs
 - New hotel fields (all optional): `styles_confirmed`, `nightly_usd_min/max`, `agoda_hotel_id`, `google_place_id`, `pet_friendly`, `allows_children`, `children_note`, `is_capsule`, `gender_policy`, `nearest_station`, `station_walk_min`, `checkin_note`, `luggage_note`, `coord_source`, and `cluster_scores[{cluster_id, mood_user, mood_claude, extra_points, extra_direct}]` (the per-cluster mood of `Part-4-hotel-bank-scoring.md`). `build-index.mjs` copies them into `index.json` (cluster scores go into each `hotels[].clusters[]` entry).
 - `index.json` now also holds `venues`, `tickets` and `transport_routes` (verified records only; empty until the first batch is verified).
 - Unknown stays empty (`null`), never guessed. `google_place_id` is copied from Google or left empty.
+
+## Importing the confirmed hotel rows (2026-12-17)
+- `scripts/import-bank.mjs hotels <csv>` now also reads `hotel_id`, `name_en`, `agoda_id`, `agoda_link`, `prefecture`, `city` columns (`agoda_hotel_id` and `booking.agoda_url` are written into the record).
+- `node scripts/score-hotels.mjs --write` fills `base_score` for hotels that have none (rules: `scripts/lib/hotel-rules.json`; R is 0 and `rating_missing` until a guest score is stored; F is 0). It never changes an existing `base_score`.
+- `node scripts/cluster-links.mjs --write` rebuilds `data/cluster-links.json` (home and reachable clusters of every hotel). Then `node scripts/build-index.mjs --write`.

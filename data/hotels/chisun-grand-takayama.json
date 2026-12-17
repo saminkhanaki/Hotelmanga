@@ -1,0 +1,65 @@
+{
+  "id": "chisun-grand-takayama",
+  "type": "hotel",
+  "country": "JP",
+  "status": "verified",
+  "sources": [
+    {
+      "url": "https://www.google.com/maps/place/Chisun+Grand+Takayama/@36.1417243,137.2528063,17z/data=!4m2!3m1!1s0x6002bb197e00a927:0x1449fbd11812fdcf",
+      "supports": "Maps place page: address and category plus check-in and check-out times",
+      "accessed": "2026-12-17"
+    }
+  ],
+  "verified_by": "Samin",
+  "verified_on": "2026-12-17",
+  "updated": "2026-12-17",
+  "notes": "Check-in 15:00 / check-out 11:00. 0.60 km from centre. Extra point: ordinary hotel",
+  "name_en": "Chisun Grand Takayama",
+  "categories": [
+    "anime-pilgrimage",
+    "general"
+  ],
+  "prefecture": "Gifu",
+  "city": "Takayama",
+  "lat": 36.1417243,
+  "lng": 137.2528063,
+  "coord_source": "maps-link",
+  "agoda_hotel_id": 28339748,
+  "guest_rating": {
+    "platform": "Agoda",
+    "score": 9.1,
+    "reviews": 1910,
+    "source_url": "https://www.agoda.com/partners/partnersearch.aspx?hid=28339748"
+  },
+  "booking": {
+    "booking_url": null,
+    "agoda_url": "https://www.agoda.com/partners/partnersearch.aspx?hid=28339748",
+    "trip_url": null,
+    "hotels_url": null
+  },
+  "anime_ids": [
+    "hyouka"
+  ],
+  "listed_on_stay": false,
+  "pet_friendly": false,
+  "allows_children": true,
+  "is_capsule": false,
+  "children_note": "Booking.com lists children of any age as welcome.",
+  "gender_policy": "mixed",
+  "cluster_scores": [
+    {
+      "cluster_id": "c002",
+      "extra_direct": false,
+      "extra_points": 0
+    }
+  ],
+  "base_score": {
+    "D": 32.4,
+    "C": 14.7,
+    "A": 12,
+    "F": 0,
+    "R": 13.3,
+    "total": 72.4,
+    "computed_on": "2026-12-17"
+  }
+}

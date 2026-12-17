@@ -1,0 +1,76 @@
+{
+  "id": "manza-kogen-hotel",
+  "type": "hotel",
+  "country": "JP",
+  "status": "verified",
+  "sources": [
+    {
+      "url": "https://www.agoda.com/manza-kogen-hotel/hotel/tsumagoi-jp.html",
+      "supports": "Agoda: photos/rating/times/rules | Maps: address/category/location/status | official site: pet/children rules",
+      "accessed": "2026-12-17"
+    },
+    {
+      "url": "https://www.google.com/maps/place/Manza+Kogen+Hotel/@36.6357339,138.5088174,17z/data=!3m1!4b1!4m6!3m5!1s0x601deedcd3619ded:0xf1bab3af5fef4d56!8m2!3d36.6357339!4d138.5088174!16s%2Fg%2F11btrs7v1t?hl=en",
+      "supports": "Agoda: photos/rating/times/rules | Maps: address/category/location/status | official site: pet/children rules",
+      "accessed": "2026-12-17"
+    },
+    {
+      "url": "https://www.princehotels.co.jp/manza-kogen/",
+      "supports": "Agoda: photos/rating/times/rules | Maps: address/category/location/status | official site: pet/children rules",
+      "accessed": "2026-12-17"
+    }
+  ],
+  "verified_by": "Samin",
+  "verified_on": "2026-12-17",
+  "updated": "2026-12-17",
+  "notes": "Check-in from 15:00 / check-out until 11:00 (Agoda). 9.67 km from centre. The property site states that pets are not accepted for stays. Service animals are welcome; ordinary pets are not. Agoda plan: Standard Triple Room for 3 Adults (Max 2 adults); children allowed on plan; extra bed required for children. Booking.com blocked access; Trip.com property page not matched without a browser. Extra point: ordinary hotel",
+  "name_en": "Manza Kogen Hotel",
+  "categories": [
+    "anime-pilgrimage",
+    "general"
+  ],
+  "prefecture": "Gunma",
+  "city": "Tsumagoi",
+  "lat": 36.6357339,
+  "lng": 138.5088174,
+  "coord_source": "maps-link",
+  "agoda_hotel_id": 680738,
+  "guest_rating": {
+    "platform": "Agoda",
+    "score": 7.8,
+    "reviews": 794,
+    "source_url": "https://www.agoda.com/manza-kogen-hotel/hotel/tsumagoi-jp.html"
+  },
+  "booking": {
+    "booking_url": null,
+    "agoda_url": "https://www.agoda.com/manza-kogen-hotel/hotel/tsumagoi-jp.html",
+    "trip_url": null,
+    "hotels_url": null
+  },
+  "anime_ids": [
+    "demon-slayer",
+    "spirited-away"
+  ],
+  "listed_on_stay": false,
+  "pet_friendly": false,
+  "allows_children": true,
+  "is_capsule": false,
+  "children_note": "Agoda lists children of any age as welcome. Agoda adds: infants under 1 year stay free when sharing existing bedding; a cot or crib may be requested subject to availability; children aged 1-5 require an extra bed; an extra bed carries an additional charge. The property site adds that co-sleeping rules are mentioned; free child-stay conditions are mentioned; crib or baby-bed information is mentioned.",
+  "gender_policy": "mixed",
+  "cluster_scores": [
+    {
+      "cluster_id": "c036",
+      "extra_direct": false,
+      "extra_points": 0
+    }
+  ],
+  "base_score": {
+    "D": 30.2,
+    "C": 0.5,
+    "A": 8,
+    "F": 0,
+    "R": 7.7,
+    "total": 46.4,
+    "computed_on": "2026-12-17"
+  }
+}

@@ -1,0 +1,68 @@
+{
+  "id": "shinjuku-washington-hotel",
+  "type": "hotel",
+  "country": "JP",
+  "status": "verified",
+  "sources": [
+    {
+      "url": "https://www.google.com/maps/place/Shinjuku+Washington+Hotel/data=!4m10!3m9!1s0x60188cd3045b98f3:0x5f5f6283b8da0b62!5m2!4m1!1i2!8m2!3d35.6869153!4d139.6932758!16s%2Fg%2F1hf_clb_q!19sChIJ85hbBNOMGGARYgvauINiX18?authuser=0",
+      "supports": "Google Maps place page: address, category, check-in and check-out times",
+      "accessed": "2026-12-17"
+    }
+  ],
+  "verified_by": "Samin",
+  "verified_on": "2026-12-17",
+  "updated": "2026-12-17",
+  "notes": "Check-in 14:00. Check-out 11:00. Extra point: ordinary hotel",
+  "name_en": "Shinjuku Washington Hotel",
+  "categories": [
+    "anime-pilgrimage",
+    "general"
+  ],
+  "prefecture": "Tokyo",
+  "city": "Shinjuku",
+  "lat": 35.6869153,
+  "lng": 139.6932758,
+  "coord_source": "maps-link",
+  "agoda_hotel_id": 45606,
+  "guest_rating": {
+    "platform": "Agoda",
+    "score": 8.1,
+    "reviews": 36338,
+    "source_url": "https://www.agoda.com/partners/partnersearch.aspx?hid=45606"
+  },
+  "booking": {
+    "booking_url": null,
+    "agoda_url": "https://www.agoda.com/partners/partnersearch.aspx?hid=45606",
+    "trip_url": null,
+    "hotels_url": null
+  },
+  "anime_ids": [
+    "death-note",
+    "jujutsu-kaisen",
+    "weathering-with-you",
+    "your-name"
+  ],
+  "listed_on_stay": false,
+  "pet_friendly": false,
+  "allows_children": true,
+  "is_capsule": false,
+  "children_note": "Children of any age welcome; 6+ charged as adults; no cots/extra beds",
+  "gender_policy": "mixed",
+  "cluster_scores": [
+    {
+      "cluster_id": "c006",
+      "extra_direct": false,
+      "extra_points": 0
+    }
+  ],
+  "base_score": {
+    "D": 33.8,
+    "C": 24.3,
+    "A": 11.4,
+    "F": 0,
+    "R": 7.6,
+    "total": 77.2,
+    "computed_on": "2026-12-17"
+  }
+}

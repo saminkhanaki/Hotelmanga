@@ -1,0 +1,75 @@
+{
+  "id": "toyoko-inn-kumamoto-ekimae",
+  "type": "hotel",
+  "country": "JP",
+  "status": "verified",
+  "sources": [
+    {
+      "url": "https://www.agoda.com/toyoko-inn-kumamoto-ekimae/hotel/kumamoto-jp.html",
+      "supports": "Agoda: photos/rating/times/rules | Maps: address/category/location/open status | property site: pet/children rules",
+      "accessed": "2026-12-17"
+    },
+    {
+      "url": "https://www.google.com/maps/place/Toyoko+Inn+Kumamoto-Ekimae/@32.788319699999995,130.68896949999998,17z/data=!3m1!4b1!4m6!3m5!1s0x3540f4f622d52c93:0x75e0adde8c59d5fe!8m2!3d32.788319699999995!4d130.68896949999998!16s%2Fg%2F1231rn99?hl=en",
+      "supports": "Agoda: photos/rating/times/rules | Maps: address/category/location/open status | property site: pet/children rules",
+      "accessed": "2026-12-17"
+    },
+    {
+      "url": "https://www.toyoko-inn.com/eng/search/detail/00168/",
+      "supports": "Agoda: photos/rating/times/rules | Maps: address/category/location/open status | property site: pet/children rules",
+      "accessed": "2026-12-17"
+    }
+  ],
+  "verified_by": "Samin",
+  "verified_on": "2026-12-17",
+  "updated": "2026-12-17",
+  "notes": "Check-in from 15:00 / check-out until 10:00 (Agoda). 5.08 km from centre. The property site states that pets are not accepted for stays. Agoda plan: Economy Double Room Smoking (Max 2 adults); no children on this plan; extra bed required. Extra point: ordinary hotel",
+  "name_en": "Toyoko Inn Kumamoto Ekimae",
+  "categories": [
+    "anime-pilgrimage",
+    "general"
+  ],
+  "prefecture": "Kumamoto",
+  "city": "Kumamoto",
+  "lat": 32.788319699999995,
+  "lng": 130.68896949999998,
+  "coord_source": "maps-link",
+  "agoda_hotel_id": 443627,
+  "guest_rating": {
+    "platform": "Agoda",
+    "score": 8.7,
+    "reviews": 2996,
+    "source_url": "https://www.agoda.com/toyoko-inn-kumamoto-ekimae/hotel/kumamoto-jp.html"
+  },
+  "booking": {
+    "booking_url": null,
+    "agoda_url": "https://www.agoda.com/toyoko-inn-kumamoto-ekimae/hotel/kumamoto-jp.html",
+    "trip_url": null,
+    "hotels_url": null
+  },
+  "anime_ids": [
+    "one-piece"
+  ],
+  "listed_on_stay": false,
+  "pet_friendly": false,
+  "allows_children": true,
+  "is_capsule": false,
+  "children_note": "Agoda lists children of any age as welcome. Agoda adds: infants under 1 year stay free when sharing existing bedding; a cot or crib may be requested subject to availability; children aged 1-12 stay free when sharing existing bedding; an extra bed carries an additional charge; the plan check shows children are not accepted on Economy Double Room Smoking.",
+  "gender_policy": "mixed",
+  "cluster_scores": [
+    {
+      "cluster_id": "c026",
+      "extra_direct": false,
+      "extra_points": 0
+    }
+  ],
+  "base_score": {
+    "D": 32.5,
+    "C": 3,
+    "A": 17.9,
+    "F": 0,
+    "R": 11.6,
+    "total": 64.9,
+    "computed_on": "2026-12-17"
+  }
+}

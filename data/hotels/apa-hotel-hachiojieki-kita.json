@@ -1,0 +1,76 @@
+{
+  "id": "apa-hotel-hachiojieki-kita",
+  "type": "hotel",
+  "country": "JP",
+  "status": "verified",
+  "sources": [
+    {
+      "url": "https://www.agoda.com/h12182173/hotel/hachioji-jp.html",
+      "supports": "Agoda: photos/rating/times/rules | Maps: address/category/location/status | official site: pet/children rules",
+      "accessed": "2026-12-17"
+    },
+    {
+      "url": "https://www.google.com/maps/place/Apa+Hotel+Hachioji+Station+North/@35.6569505,139.33379979999998,17z/data=!3m1!4b1!4m6!3m5!1s0x60191dc8ff18a395:0xe64af35ca7de0666!8m2!3d35.6569505!4d139.33379979999998!16s%2Fg%2F11fr4lv0g1?hl=en",
+      "supports": "Agoda: photos/rating/times/rules | Maps: address/category/location/status | official site: pet/children rules",
+      "accessed": "2026-12-17"
+    },
+    {
+      "url": "https://www.apahotel.com/hotel/syutoken/tokyo/hachiojieki_kita/",
+      "supports": "Agoda: photos/rating/times/rules | Maps: address/category/location/status | official site: pet/children rules",
+      "accessed": "2026-12-17"
+    }
+  ],
+  "verified_by": "Samin",
+  "verified_on": "2026-12-17",
+  "updated": "2026-12-17",
+  "notes": "Check-in from 15:00 / check-out until 10:00 (Agoda). 11.24 km from centre. Agoda lists pets as not allowed. Agoda plan check: no bookable plan returned. Booking.com blocked access; Trip.com property page not matched without a browser. Extra point: ordinary hotel",
+  "name_en": "APA Hotel Hachiojieki Kita",
+  "categories": [
+    "anime-pilgrimage",
+    "general"
+  ],
+  "prefecture": "Tokyo",
+  "city": "Hachioji",
+  "lat": 35.6569505,
+  "lng": 139.33379979999998,
+  "coord_source": "maps-link",
+  "agoda_hotel_id": 12192735,
+  "guest_rating": {
+    "platform": "Agoda",
+    "score": 7.2,
+    "reviews": 947,
+    "source_url": "https://www.agoda.com/h12182173/hotel/hachioji-jp.html"
+  },
+  "booking": {
+    "booking_url": null,
+    "agoda_url": "https://www.agoda.com/h12182173/hotel/hachioji-jp.html",
+    "trip_url": null,
+    "hotels_url": null
+  },
+  "anime_ids": [
+    "demon-slayer",
+    "my-neighbor-totoro"
+  ],
+  "listed_on_stay": false,
+  "pet_friendly": false,
+  "allows_children": true,
+  "is_capsule": false,
+  "children_note": "Agoda lists children of any age as welcome. The property site adds that co-sleeping rules are mentioned.",
+  "gender_policy": "mixed",
+  "cluster_scores": [
+    {
+      "cluster_id": "c035",
+      "extra_direct": false,
+      "extra_points": 0
+    }
+  ],
+  "base_score": {
+    "D": 37.8,
+    "C": 0.5,
+    "A": 8.5,
+    "F": 0,
+    "R": 4.4,
+    "total": 51.1,
+    "computed_on": "2026-12-17"
+  }
+}

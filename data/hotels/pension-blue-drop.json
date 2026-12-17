@@ -1,0 +1,75 @@
+{
+  "id": "pension-blue-drop",
+  "type": "hotel",
+  "country": "JP",
+  "status": "verified",
+  "sources": [
+    {
+      "url": "https://www.agoda.com/pension-blue-drop/hotel/yakushima-jp.html",
+      "supports": "Agoda: photos/rating/times/rules | Maps: address/category/location/open status | Booking.com: policy cross-check",
+      "accessed": "2026-12-17"
+    },
+    {
+      "url": "https://www.google.com/maps/place/Pension+Blue+Drop/@30.237585199999998,130.51414309999998,17z/data=!3m1!4b1!4m6!3m5!1s0x353d2582bf1796f3:0xb7b0b75b04366ca3!8m2!3d30.237585199999998!4d130.51414309999998!16s%2Fg%2F1vxz7cpf?hl=en",
+      "supports": "Agoda: photos/rating/times/rules | Maps: address/category/location/open status | Booking.com: policy cross-check",
+      "accessed": "2026-12-17"
+    },
+    {
+      "url": "https://www.booking.com/hotel/jp/pension-blue-drop.html",
+      "supports": "Agoda: photos/rating/times/rules | Maps: address/category/location/open status | Booking.com: policy cross-check",
+      "accessed": "2026-12-17"
+    }
+  ],
+  "verified_by": "Samin",
+  "verified_on": "2026-12-17",
+  "updated": "2026-12-17",
+  "notes": "Check-in from 16:00 / check-out until 10:00 (Agoda). 14.03 km from centre. Agoda lists pets as not allowed. Booking.com: Booking.com lists pets as not allowed. Agoda plan: Twin Room (Max 2 adults); property bars children. Extra point: ordinary hotel",
+  "name_en": "Pension Blue Drop",
+  "categories": [
+    "anime-pilgrimage",
+    "general"
+  ],
+  "prefecture": "Kagoshima",
+  "city": "Yakushima",
+  "lat": 30.237585199999998,
+  "lng": 130.51414309999998,
+  "coord_source": "maps-link",
+  "agoda_hotel_id": 878131,
+  "guest_rating": {
+    "platform": "Agoda",
+    "score": 9.3,
+    "reviews": 21,
+    "source_url": "https://www.agoda.com/pension-blue-drop/hotel/yakushima-jp.html"
+  },
+  "booking": {
+    "booking_url": null,
+    "agoda_url": "https://www.agoda.com/pension-blue-drop/hotel/yakushima-jp.html",
+    "trip_url": null,
+    "hotels_url": null
+  },
+  "anime_ids": [
+    "princess-mononoke"
+  ],
+  "listed_on_stay": false,
+  "pet_friendly": false,
+  "allows_children": false,
+  "is_capsule": false,
+  "children_note": "Agoda states that children are not allowed at this property. Booking.com: Booking.com lists children as not allowed.",
+  "gender_policy": "mixed",
+  "cluster_scores": [
+    {
+      "cluster_id": "c025",
+      "extra_direct": false,
+      "extra_points": 0
+    }
+  ],
+  "base_score": {
+    "D": 28,
+    "C": 0,
+    "A": 0,
+    "F": 0,
+    "R": 8.7,
+    "total": 36.7,
+    "computed_on": "2026-12-17"
+  }
+}

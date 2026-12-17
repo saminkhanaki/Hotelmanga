@@ -1,0 +1,69 @@
+{
+  "id": "hotel-47415629",
+  "type": "hotel",
+  "country": "JP",
+  "status": "verified",
+  "sources": [
+    {
+      "url": "https://machijyu-kyakushitsu.com/",
+      "supports": "hotel site: rooms and policies | Maps: address, category, rating and times",
+      "accessed": "2026-12-17"
+    },
+    {
+      "url": "https://www.google.com/maps/place/%E7%94%BA%E4%BD%8F%E5%AE%A2%E5%AE%A4%E7%A7%A9%E7%88%B6%E5%AE%BF%E3%83%95%E3%83%AD%E3%83%B3%E3%83%88%EF%BC%88%E6%A1%90%E3%81%AE%E5%8C%A0+%E5%90%89%EF%BC%89/@35.9945763,139.0854197,17z/data=!4m2!3m1!1s0x601ecbd45ccc3225:0x9d571b60d2d4b3e",
+      "supports": "hotel site: rooms and policies | Maps: address, category, rating and times",
+      "accessed": "2026-12-17"
+    }
+  ],
+  "verified_by": "Samin",
+  "verified_on": "2026-12-17",
+  "updated": "2026-12-17",
+  "notes": "Check-in 15:00 / check-out 10:00 (Maps). 0.65 km from centre. Pet policy not found on Maps, the hotel website or Booking.com. Extra point: ryokan",
+  "name_en": "町住客室秩父宿フロント（桐の匠 吉）",
+  "name_jp": "町住客室秩父宿フロント",
+  "categories": [
+    "anime-pilgrimage",
+    "ryokan"
+  ],
+  "prefecture": "Saitama",
+  "city": "Chichibu",
+  "lat": 35.9945763,
+  "lng": 139.0854197,
+  "coord_source": "maps-link",
+  "agoda_hotel_id": 47415629,
+  "guest_rating": {
+    "platform": "Agoda",
+    "score": 9.4,
+    "reviews": 276,
+    "source_url": "https://www.agoda.com/h47415629/hotel/chichibu-jp.html"
+  },
+  "booking": {
+    "booking_url": null,
+    "agoda_url": "https://www.agoda.com/h47415629/hotel/chichibu-jp.html",
+    "trip_url": null,
+    "hotels_url": null
+  },
+  "anime_ids": [
+    "anohana"
+  ],
+  "listed_on_stay": false,
+  "is_capsule": false,
+  "children_note": "No children policy or age rule found on Maps, the hotel website or Booking.com.",
+  "gender_policy": "mixed",
+  "cluster_scores": [
+    {
+      "cluster_id": "c011",
+      "extra_direct": false,
+      "extra_points": 2
+    }
+  ],
+  "base_score": {
+    "D": 34.7,
+    "C": 8.5,
+    "A": 12,
+    "F": 0,
+    "R": 14.6,
+    "total": 69.8,
+    "computed_on": "2026-12-17"
+  }
+}

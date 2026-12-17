@@ -1,0 +1,65 @@
+{
+  "id": "sotetsu-fresa-inn-kamakura-ofuna-higashiguchi",
+  "type": "hotel",
+  "country": "JP",
+  "status": "verified",
+  "sources": [
+    {
+      "url": "https://www.google.com/maps/place/Sotetsu+Fresa+Inn+Kamakura-Ofuna+Higashiguchi/data=!4m10!3m9!1s0x6018455c923d8c83:0xd37cc5b739a8da38!5m2!4m1!1i2!8m2!3d35.3524407!4d139.5327269!16s%2Fg%2F11h5mk9h10!19sChIJg4w9klxFGGARONqoObfFfNM?authuser=0",
+      "supports": "Google Maps place page: address, category, check-in and check-out times",
+      "accessed": "2026-12-17"
+    }
+  ],
+  "verified_by": "Samin",
+  "verified_on": "2026-12-17",
+  "updated": "2026-12-17",
+  "notes": "Check-in 15:00. Check-out 11:00. Extra point: ordinary hotel",
+  "name_en": "Sotetsu Fresa Inn Kamakura-Ofuna Higashiguchi",
+  "categories": [
+    "anime-pilgrimage",
+    "general"
+  ],
+  "prefecture": "Kanagawa",
+  "city": "Kamakura",
+  "lat": 35.3524407,
+  "lng": 139.5327269,
+  "coord_source": "maps-link",
+  "agoda_hotel_id": 8168647,
+  "guest_rating": {
+    "platform": "Agoda",
+    "score": 8.6,
+    "reviews": 4042,
+    "source_url": "https://www.agoda.com/partners/partnersearch.aspx?hid=8168647"
+  },
+  "booking": {
+    "booking_url": null,
+    "agoda_url": "https://www.agoda.com/partners/partnersearch.aspx?hid=8168647",
+    "trip_url": null,
+    "hotels_url": null
+  },
+  "anime_ids": [
+    "slam-dunk"
+  ],
+  "listed_on_stay": false,
+  "pet_friendly": false,
+  "allows_children": true,
+  "is_capsule": false,
+  "children_note": "Children of all ages are welcome; children 6+ charged as adults; cribs and extra beds not available",
+  "gender_policy": "mixed",
+  "cluster_scores": [
+    {
+      "cluster_id": "c008",
+      "extra_direct": false,
+      "extra_points": 0
+    }
+  ],
+  "base_score": {
+    "D": 14.5,
+    "C": 5,
+    "A": 13.3,
+    "F": 0,
+    "R": 11.1,
+    "total": 43.8,
+    "computed_on": "2026-12-17"
+  }
+}

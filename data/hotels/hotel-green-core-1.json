@@ -1,0 +1,76 @@
+{
+  "id": "hotel-green-core-1",
+  "type": "hotel",
+  "country": "JP",
+  "status": "verified",
+  "sources": [
+    {
+      "url": "https://www.agoda.com/hotel-green-core-plus-1/hotel/satte-jp.html",
+      "supports": "Agoda property page: photos/rating/times/house rules | Maps place page: address/category/location/open status | property site: checked for pet/children rules and facilities",
+      "accessed": "2026-12-17"
+    },
+    {
+      "url": "https://www.google.com/maps/place/Hotel+Green+Core+%2B1/@36.076603299999995,139.7242331,17z/data=!3m1!4b1!4m6!3m5!1s0x6018b6522b2f41c3:0x17d4ad4b6296428b!8m2!3d36.076603299999995!4d139.7242331!16s%2Fg%2F1tdrfckl?hl=en",
+      "supports": "Agoda property page: photos/rating/times/house rules | Maps place page: address/category/location/open status | property site: checked for pet/children rules and facilities",
+      "accessed": "2026-12-17"
+    },
+    {
+      "url": "https://www.green-core.com/plus1/",
+      "supports": "Agoda property page: photos/rating/times/house rules | Maps place page: address/category/location/open status | property site: checked for pet/children rules and facilities",
+      "accessed": "2026-12-17"
+    }
+  ],
+  "verified_by": "Samin",
+  "verified_on": "2026-12-17",
+  "updated": "2026-12-17",
+  "notes": "Check-in from 12:00 / check-out until 10:00 (Agoda). 10.24 km from centre. Agoda lists pets as not allowed. Agoda plan check: Single (123cm Bed, E-cigarette Only) - Non-smoking (Max 2 adults); children allowed on plan; extra bed required for children. Extra point: ordinary hotel",
+  "name_en": "Hotel Green Core +1",
+  "categories": [
+    "anime-pilgrimage",
+    "general"
+  ],
+  "prefecture": "Saitama",
+  "city": "Satte",
+  "lat": 36.076603299999995,
+  "lng": 139.7242331,
+  "coord_source": "maps-link",
+  "agoda_hotel_id": 28790132,
+  "guest_rating": {
+    "platform": "Agoda",
+    "score": 7.9,
+    "reviews": 48,
+    "source_url": "https://www.agoda.com/hotel-green-core-plus-1/hotel/satte-jp.html"
+  },
+  "booking": {
+    "booking_url": null,
+    "agoda_url": "https://www.agoda.com/hotel-green-core-plus-1/hotel/satte-jp.html",
+    "trip_url": null,
+    "hotels_url": null
+  },
+  "anime_ids": [
+    "demon-slayer",
+    "lucky-star"
+  ],
+  "listed_on_stay": false,
+  "pet_friendly": false,
+  "allows_children": true,
+  "is_capsule": false,
+  "children_note": "Agoda lists children of any age as welcome.",
+  "gender_policy": "mixed",
+  "cluster_scores": [
+    {
+      "cluster_id": "c030",
+      "extra_direct": false,
+      "extra_points": 0
+    }
+  ],
+  "base_score": {
+    "D": 29.9,
+    "C": 3.7,
+    "A": 20,
+    "F": 0,
+    "R": 6,
+    "total": 59.6,
+    "computed_on": "2026-12-17"
+  }
+}

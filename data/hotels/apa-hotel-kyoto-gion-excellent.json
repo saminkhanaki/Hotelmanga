@@ -1,0 +1,75 @@
+{
+  "id": "apa-hotel-kyoto-gion-excellent",
+  "type": "hotel",
+  "country": "JP",
+  "status": "verified",
+  "sources": [
+    {
+      "url": "https://www.agoda.com/apa-hotel-kyoto-gion-excellent/hotel/kyoto-jp.html",
+      "supports": "Agoda: rooms/photos/house rules | Maps: address/category/location | Booking.com: house rules",
+      "accessed": "2026-12-17"
+    },
+    {
+      "url": "https://www.google.com/maps/place/APA+Hotel+Kyoto+Gion+EXCELLENT/@35.0036693,135.77618429999998,17z/data=!3m1!4b1!4m6!3m5!1s0x600108c3d3a4dae5:0x1ecdc83e0d62ea03!8m2!3d35.0036693!4d135.77618429999998!16s%2Fg%2F1hm3vw11s?hl=en",
+      "supports": "Agoda: rooms/photos/house rules | Maps: address/category/location | Booking.com: house rules",
+      "accessed": "2026-12-17"
+    },
+    {
+      "url": "https://www.booking.com/hotel/jp/kyoto-gion.html",
+      "supports": "Agoda: rooms/photos/house rules | Maps: address/category/location | Booking.com: house rules",
+      "accessed": "2026-12-17"
+    }
+  ],
+  "verified_by": "Samin",
+  "verified_on": "2026-12-17",
+  "updated": "2026-12-17",
+  "notes": "Check-in from 15:00 / check-out until 10:00 (Agoda). 0.85 km from centre. Second source: Booking.com lists children of all ages as welcome and guests 6 and above charged as adults; pets not allowed; non-smoking. Agoda lists a smoke-free property. Extra point: ordinary hotel",
+  "name_en": "APA Hotel Kyoto-Gion Excellent",
+  "categories": [
+    "anime-pilgrimage",
+    "general"
+  ],
+  "prefecture": "Kyoto",
+  "city": "Kyoto",
+  "lat": 35.0036693,
+  "lng": 135.77618429999998,
+  "coord_source": "maps-link",
+  "agoda_hotel_id": 59173,
+  "guest_rating": {
+    "platform": "Agoda",
+    "score": 8.3,
+    "reviews": 2709,
+    "source_url": "https://www.agoda.com/apa-hotel-kyoto-gion-excellent/hotel/kyoto-jp.html"
+  },
+  "booking": {
+    "booking_url": null,
+    "agoda_url": "https://www.agoda.com/apa-hotel-kyoto-gion-excellent/hotel/kyoto-jp.html",
+    "trip_url": null,
+    "hotels_url": null
+  },
+  "anime_ids": [
+    "k-on"
+  ],
+  "listed_on_stay": false,
+  "pet_friendly": false,
+  "allows_children": true,
+  "is_capsule": false,
+  "children_note": "Agoda lists children of any age as welcome.",
+  "gender_policy": "mixed",
+  "cluster_scores": [
+    {
+      "cluster_id": "c016",
+      "extra_direct": false,
+      "extra_points": 0
+    }
+  ],
+  "base_score": {
+    "D": 31.3,
+    "C": 17.2,
+    "A": 14.2,
+    "F": 0,
+    "R": 9.9,
+    "total": 72.5,
+    "computed_on": "2026-12-17"
+  }
+}

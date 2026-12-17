@@ -223,7 +223,9 @@ function hotelCandidates(rows) {
     for (const col of ['pet_friendly', 'allows_children', 'is_capsule']) { const v = yn(r, col); if (v !== null) g.flags[col] = v; }
     if (r.children_note) g.flags.children_note = r.children_note;
     const gp = (r.gender_policy || '').toLowerCase(); if (gp) { if (!['mixed', 'women-only', 'men-only'].includes(gp)) add('ERROR', r._row, 'gender_policy', 'mixed, women-only or men-only'); else g.flags.gender_policy = gp; }
-    for (const col of ['price_band', 'prefecture', 'city', 'name_jp', 'categories', 'styles_confirmed']) if (r[col]) g.overrides[col] = r[col];
+    for (const col of ['price_band', 'prefecture', 'city', 'name_en', 'name_jp', 'categories', 'styles_confirmed', 'agoda_link']) if (r[col]) g.overrides[col] = r[col];
+    if (r.agoda_rating) { const sc = +r.agoda_rating, rv = +r.agoda_reviews; if (!(sc >= 0 && sc <= 10) || !Number.isInteger(rv) || rv < 0) add('ERROR', r._row, 'agoda_rating', 'score 0-10 and a whole number of reviews'); else g.overrides.guest_rating = { platform: 'Agoda', score: sc, reviews: rv, ...(r.agoda_link ? { source_url: r.agoda_link } : {}) }; }
+    if (r.agoda_id) { const a = +r.agoda_id; if (!Number.isInteger(a) || a < 1) add('ERROR', r._row, 'agoda_id', 'must be a whole number'); else g.overrides.agoda_id = a; }
     if (c && !g.maps) g.maps = c;
     if (statusOf(r) !== 'verified') g.status = statusOf(r) === 'draft' || g.status === 'draft' ? 'draft' : 'checked'; else if (g.rows.length === 1) g.status = 'verified';
     groups.set(id, g);
@@ -254,7 +256,9 @@ function toNewHotel(g) {
     categories: g.overrides.categories ? list(g.overrides.categories) : [...cats], ...(g.overrides.styles_confirmed ? { styles_confirmed: list(g.overrides.styles_confirmed) } : {}),
     prefecture: g.overrides.prefecture || place.prefecture, city: g.overrides.city || place.city,
     lat: g.maps ? g.maps.lat : null, lng: g.maps ? g.maps.lng : null, coord_source: g.maps ? 'maps-link' : 'none',
-    ...(priceBand ? { price_band: priceBand } : {}), anime_ids: [...anime].sort(), listed_on_stay: false,
+    ...(priceBand ? { price_band: priceBand } : {}),
+    ...(g.overrides.agoda_id ? { agoda_hotel_id: g.overrides.agoda_id } : {}), ...(g.overrides.guest_rating ? { guest_rating: g.overrides.guest_rating } : {}), ...(g.overrides.agoda_link ? { booking: { booking_url: null, agoda_url: g.overrides.agoda_link, trip_url: null, hotels_url: null } } : {}),
+    anime_ids: [...anime].sort(), listed_on_stay: false,
     ...g.flags, cluster_scores: [...g.scores.values()],
   };
   if (!rec.prefecture) missing.push('prefecture');
@@ -288,7 +292,7 @@ if (kind === 'hotels') {
     if (before) continue;
     if (existingHotelIds.has(g.id)) {
       // existing hotel: only cluster_scores and the traveller flags are added, as a patch
-      const p = { id: g.id, patch: { ...g.flags }, newSources: dedupeSources(g.srcs), cluster_scores: [...g.scores.values()] };
+      const p = { id: g.id, patch: { ...g.flags, ...(g.overrides.agoda_id ? { agoda_hotel_id: g.overrides.agoda_id } : {}) }, newSources: dedupeSources(g.srcs), cluster_scores: [...g.scores.values()] };
       results.push({ id: g.id, status: g.status, hotelPatch: p, folder: 'hotel_cluster_patches' });
     } else {
       const { rec, missing, review } = toNewHotel(g);

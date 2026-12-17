@@ -1,0 +1,80 @@
+{
+  "id": "hakone-kowakien-hotel",
+  "type": "hotel",
+  "country": "JP",
+  "status": "verified",
+  "sources": [
+    {
+      "url": "https://www.agoda.com/hakone-kowakien-yunessun-inn/hotel/hakone-jp.html",
+      "supports": "Agoda: rooms/photos/rules | Maps: address/category/location | property site: pet/children rules | Booking.com: house rules",
+      "accessed": "2026-12-17"
+    },
+    {
+      "url": "https://www.google.com/maps/place/Hakone+Kowakien+Hotel/@35.2388669,139.0474502,17z/data=!3m1!4b1!4m6!3m5!1s0x6019a20f5fa1dcd5:0xd2950f0bd26dd27f!8m2!3d35.2388669!4d139.0474502!16s%2Fg%2F120rxzw3?hl=en",
+      "supports": "Agoda: rooms/photos/rules | Maps: address/category/location | property site: pet/children rules | Booking.com: house rules",
+      "accessed": "2026-12-17"
+    },
+    {
+      "url": "https://www.hakone-hotelkowakien.jp/",
+      "supports": "Agoda: rooms/photos/rules | Maps: address/category/location | property site: pet/children rules | Booking.com: house rules",
+      "accessed": "2026-12-17"
+    },
+    {
+      "url": "https://www.booking.com/hotel/jp/xiang-gen-hoteruxiao-yong-yuan.html",
+      "supports": "Agoda: rooms/photos/rules | Maps: address/category/location | property site: pet/children rules | Booking.com: house rules",
+      "accessed": "2026-12-17"
+    }
+  ],
+  "verified_by": "Samin",
+  "verified_on": "2026-12-17",
+  "updated": "2026-12-17",
+  "notes": "Check-in from 15:00 / check-out until 10:00 (Agoda). 3.80 km from centre. Agoda lists pets as not allowed; property site agrees. Agoda plan (2027-02-01): Casual Twin Room - 18 sqm, Breakfast and Yunessun Pass Included (Max 2 adults); children allowed; extra bed required for children. Extra point: ordinary hotel",
+  "name_en": "Hakone Kowakien Hotel",
+  "categories": [
+    "anime-pilgrimage",
+    "general"
+  ],
+  "prefecture": "Kanagawa",
+  "city": "Hakone",
+  "lat": 35.2388669,
+  "lng": 139.0474502,
+  "coord_source": "maps-link",
+  "agoda_hotel_id": 50169341,
+  "guest_rating": {
+    "platform": "Agoda",
+    "score": 8.9,
+    "reviews": 971,
+    "source_url": "https://www.agoda.com/hakone-kowakien-yunessun-inn/hotel/hakone-jp.html"
+  },
+  "booking": {
+    "booking_url": null,
+    "agoda_url": "https://www.agoda.com/hakone-kowakien-yunessun-inn/hotel/hakone-jp.html",
+    "trip_url": null,
+    "hotels_url": null
+  },
+  "anime_ids": [
+    "neon-genesis-evangelion"
+  ],
+  "listed_on_stay": false,
+  "pet_friendly": false,
+  "allows_children": true,
+  "is_capsule": false,
+  "children_note": "Agoda lists children of any age as welcome. Agoda adds: infants under 1 yr stay free with existing bedding; cot/crib on request subject to availability; children aged 1+ need an extra bed; extra beds may cost more. Property site lists child rates: elementary 7-12 at 80% of adult, ages 3-6 with meals at 60%, and under 3 at a 2,000 yen facility fee.",
+  "gender_policy": "mixed",
+  "cluster_scores": [
+    {
+      "cluster_id": "c018",
+      "extra_direct": false,
+      "extra_points": 0
+    }
+  ],
+  "base_score": {
+    "D": 33.1,
+    "C": 5.8,
+    "A": 13.5,
+    "F": 0,
+    "R": 12.4,
+    "total": 64.8,
+    "computed_on": "2026-12-17"
+  }
+}

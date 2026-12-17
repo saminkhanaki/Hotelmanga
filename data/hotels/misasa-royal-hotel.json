@@ -1,0 +1,81 @@
+{
+  "id": "misasa-royal-hotel",
+  "type": "hotel",
+  "country": "JP",
+  "status": "verified",
+  "sources": [
+    {
+      "url": "https://www.agoda.com/misasa-royal-hotel_2/hotel/misasa-jp.html",
+      "supports": "Agoda property page: photos/rating/times/house rules | Maps place page: address/category/location/open status | property site: checked for pet/children rules and facilities | Trip.com: property policies cross-check",
+      "accessed": "2026-12-17"
+    },
+    {
+      "url": "https://www.google.com/maps/place/Misasa+Royal+Hotel/@35.4075211,133.8587452,17z/data=!3m1!4b1!4m6!3m5!1s0x3555d979f6e86c3f:0x6e6cb1ceb9827de7!8m2!3d35.4075211!4d133.8587452!16s%2Fg%2F1thlkxmp?hl=en",
+      "supports": "Agoda property page: photos/rating/times/house rules | Maps place page: address/category/location/open status | property site: checked for pet/children rules and facilities | Trip.com: property policies cross-check",
+      "accessed": "2026-12-17"
+    },
+    {
+      "url": "https://hmihotelgroup.com/ryokan-misasaroyal/",
+      "supports": "Agoda property page: photos/rating/times/house rules | Maps place page: address/category/location/open status | property site: checked for pet/children rules and facilities | Trip.com: property policies cross-check",
+      "accessed": "2026-12-17"
+    },
+    {
+      "url": "https://www.trip.com/hotels/misasa-hotel-detail-1489968/misasa-royal-hotel/",
+      "supports": "Agoda property page: photos/rating/times/house rules | Maps place page: address/category/location/open status | property site: checked for pet/children rules and facilities | Trip.com: property policies cross-check",
+      "accessed": "2026-12-17"
+    }
+  ],
+  "verified_by": "Samin",
+  "verified_on": "2026-12-17",
+  "updated": "2026-12-17",
+  "notes": "Check-in from 15:00 / check-out until 10:00 (Agoda). 10.30 km from centre. Agoda lists pets as not allowed. Trip.com lists pets as not allowed. Agoda plan check: Twin Room - Non-Smoking (Max 2 adults); children allowed on plan; extra bed required for children; plan terms mention Extra beds are dependent on the room you choose. Please check the individual room capacity for more details. Extra point: ryokan",
+  "name_en": "Misasa Royal Hotel",
+  "categories": [
+    "anime-pilgrimage",
+    "ryokan"
+  ],
+  "prefecture": "Tottori",
+  "city": "Misasa",
+  "lat": 35.4075211,
+  "lng": 133.8587452,
+  "coord_source": "maps-link",
+  "agoda_hotel_id": 285782,
+  "guest_rating": {
+    "platform": "Agoda",
+    "score": 7.3,
+    "reviews": 248,
+    "source_url": "https://www.agoda.com/misasa-royal-hotel_2/hotel/misasa-jp.html"
+  },
+  "booking": {
+    "booking_url": null,
+    "agoda_url": "https://www.agoda.com/misasa-royal-hotel_2/hotel/misasa-jp.html",
+    "trip_url": null,
+    "hotels_url": null
+  },
+  "anime_ids": [
+    "detective-conan",
+    "spirited-away"
+  ],
+  "listed_on_stay": false,
+  "pet_friendly": false,
+  "allows_children": true,
+  "is_capsule": false,
+  "children_note": "Agoda lists children of any age as welcome. Agoda adds: infants under 1 year stay free when sharing existing bedding; a cot or crib may be requested subject to availability; children aged 1 and older stay free when sharing existing bedding; an extra bed carries an additional charge. Trip.com lists children of all ages as welcome.",
+  "gender_policy": "mixed",
+  "cluster_scores": [
+    {
+      "cluster_id": "c029",
+      "extra_direct": false,
+      "extra_points": 2
+    }
+  ],
+  "base_score": {
+    "D": 29.8,
+    "C": 0,
+    "A": 0,
+    "F": 0,
+    "R": 5.5,
+    "total": 35.4,
+    "computed_on": "2026-12-17"
+  }
+}

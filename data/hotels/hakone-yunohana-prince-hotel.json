@@ -1,0 +1,80 @@
+{
+  "id": "hakone-yunohana-prince-hotel",
+  "type": "hotel",
+  "country": "JP",
+  "status": "verified",
+  "sources": [
+    {
+      "url": "https://www.agoda.com/hakone-yunohana-prince-hotel/hotel/hakone-jp.html",
+      "supports": "Agoda: rooms/photos/rules | Maps: address/category/location | property site: pet/children rules | Booking.com: house rules",
+      "accessed": "2026-12-17"
+    },
+    {
+      "url": "https://www.google.com/maps/place/Hakone+Yunohana+Prince+Hotel/@35.2258609,139.0379707,17z/data=!3m1!4b1!4m6!3m5!1s0x6019989f6420204d:0x146c8c62508f26af!8m2!3d35.2258609!4d139.0379707!16s%2Fg%2F1tczv_9b?hl=en",
+      "supports": "Agoda: rooms/photos/rules | Maps: address/category/location | property site: pet/children rules | Booking.com: house rules",
+      "accessed": "2026-12-17"
+    },
+    {
+      "url": "https://www.princehotels.co.jp/yunohana/",
+      "supports": "Agoda: rooms/photos/rules | Maps: address/category/location | property site: pet/children rules | Booking.com: house rules",
+      "accessed": "2026-12-17"
+    },
+    {
+      "url": "https://www.booking.com/hotel/jp/hakone-yunohana-onsen.html",
+      "supports": "Agoda: rooms/photos/rules | Maps: address/category/location | property site: pet/children rules | Booking.com: house rules",
+      "accessed": "2026-12-17"
+    }
+  ],
+  "verified_by": "Samin",
+  "verified_on": "2026-12-17",
+  "updated": "2026-12-17",
+  "notes": "Check-in from 15:00 / check-out until 11:00 (Agoda). 2.87 km from centre. Agoda lists pets as not allowed; property site agrees. Agoda plan (2027-02-01): Superior Japanese Style Twin Room - Non-Smoking (Max 2 adults); children allowed; extra bed required for children. Extra point: ryokan",
+  "name_en": "Hakone Yunohana Prince Hotel",
+  "categories": [
+    "anime-pilgrimage",
+    "ryokan"
+  ],
+  "prefecture": "Kanagawa",
+  "city": "Hakone",
+  "lat": 35.2258609,
+  "lng": 139.0379707,
+  "coord_source": "maps-link",
+  "agoda_hotel_id": 198028,
+  "guest_rating": {
+    "platform": "Agoda",
+    "score": 8.7,
+    "reviews": 682,
+    "source_url": "https://www.agoda.com/hakone-yunohana-prince-hotel/hotel/hakone-jp.html"
+  },
+  "booking": {
+    "booking_url": null,
+    "agoda_url": "https://www.agoda.com/hakone-yunohana-prince-hotel/hotel/hakone-jp.html",
+    "trip_url": null,
+    "hotels_url": null
+  },
+  "anime_ids": [
+    "neon-genesis-evangelion"
+  ],
+  "listed_on_stay": false,
+  "pet_friendly": false,
+  "allows_children": true,
+  "is_capsule": false,
+  "children_note": "Agoda lists children of any age as welcome while Booking.com says children over 6 are welcome; property site allows ages 3-5 to bed-share for an 800 yen facility fee without meals, does not allow bed-sharing from age 6 (futon 4,800 yen), provides children's meals and no cribs; property site used.",
+  "gender_policy": "mixed",
+  "cluster_scores": [
+    {
+      "cluster_id": "c018",
+      "extra_direct": false,
+      "extra_points": 2
+    }
+  ],
+  "base_score": {
+    "D": 33.6,
+    "C": 6,
+    "A": 14.7,
+    "F": 0,
+    "R": 11.6,
+    "total": 65.8,
+    "computed_on": "2026-12-17"
+  }
+}

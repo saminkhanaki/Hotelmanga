@@ -1,0 +1,75 @@
+{
+  "id": "guesthouse-taiken-inn",
+  "type": "hotel",
+  "country": "JP",
+  "status": "verified",
+  "sources": [
+    {
+      "url": "https://www.agoda.com/guesthouse-taiken-inn/hotel/kyoto-jp.html",
+      "supports": "Agoda: rooms/photos/rules | Maps: address/category/location | property site: pet/children rules",
+      "accessed": "2026-12-17"
+    },
+    {
+      "url": "https://www.google.com/maps/place/Taiken+Inn/@35.017797,135.749663,17z/data=!3m1!4b1!4m6!3m5!1s0x600107d6f902e14d:0xa979fe12902f53ff!8m2!3d35.017797!4d135.749663!16s%2Fg%2F11c1wjvrn2?hl=en",
+      "supports": "Agoda: rooms/photos/rules | Maps: address/category/location | property site: pet/children rules",
+      "accessed": "2026-12-17"
+    },
+    {
+      "url": "https://nijojotaikeninn.jphotel.site/ja/",
+      "supports": "Agoda: rooms/photos/rules | Maps: address/category/location | property site: pet/children rules",
+      "accessed": "2026-12-17"
+    }
+  ],
+  "verified_by": "Samin",
+  "verified_on": "2026-12-17",
+  "updated": "2026-12-17",
+  "notes": "Check-in from 16:00 / check-out until 11:00 (Agoda). 4.13 km from centre. Agoda lists pets as not allowed; property site agrees. Agoda plan (2027-02-01): Japanese-Style Room (Max 5 adults). Extra point: ryokan",
+  "name_en": "Guesthouse Taiken Inn",
+  "categories": [
+    "anime-pilgrimage",
+    "ryokan"
+  ],
+  "prefecture": "Kyoto",
+  "city": "Kyoto",
+  "lat": 35.017797,
+  "lng": 135.749663,
+  "coord_source": "maps-link",
+  "agoda_hotel_id": 1602836,
+  "guest_rating": {
+    "platform": "Agoda",
+    "score": 8.2,
+    "reviews": 19,
+    "source_url": "https://www.agoda.com/guesthouse-taiken-inn/hotel/kyoto-jp.html"
+  },
+  "booking": {
+    "booking_url": null,
+    "agoda_url": "https://www.agoda.com/guesthouse-taiken-inn/hotel/kyoto-jp.html",
+    "trip_url": null,
+    "hotels_url": null
+  },
+  "anime_ids": [
+    "demon-slayer"
+  ],
+  "listed_on_stay": false,
+  "pet_friendly": false,
+  "allows_children": false,
+  "is_capsule": false,
+  "children_note": "Property booking page states children cannot be accommodated and the minimum check-in age is 18; Agoda's generic all-ages line differs, so the property page is used.",
+  "gender_policy": "mixed",
+  "cluster_scores": [
+    {
+      "cluster_id": "c019",
+      "extra_direct": false,
+      "extra_points": 2
+    }
+  ],
+  "base_score": {
+    "D": 28,
+    "C": 15.2,
+    "A": 10.5,
+    "F": 0,
+    "R": 5.6,
+    "total": 59.4,
+    "computed_on": "2026-12-17"
+  }
+}

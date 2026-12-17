@@ -1,0 +1,76 @@
+{
+  "id": "okutsu-hot-spring-komeyaclub-okutsu",
+  "type": "hotel",
+  "country": "JP",
+  "status": "verified",
+  "sources": [
+    {
+      "url": "https://www.agoda.com/okutsu-hot-spring-komeyaclub-okutsu/hotel/tsuyama-jp.html",
+      "supports": "Agoda property page: photos/rating/times/house rules | Maps place page: address/category/location/open status | property site: pet-friendly rooms and dog dining plans",
+      "accessed": "2026-12-17"
+    },
+    {
+      "url": "https://www.google.com/maps/place/Okutsu+Onsen+Komeya+Club/@35.2242088,133.92144779999998,17z/data=!3m1!4b1!4m6!3m5!1s0x3555d2f271cebe43:0x5dd27307ea6e591f!8m2!3d35.2242088!4d133.92144779999998!16s%2Fg%2F11_24nhk3w?hl=en",
+      "supports": "Agoda property page: photos/rating/times/house rules | Maps place page: address/category/location/open status | property site: pet-friendly rooms and dog dining plans",
+      "accessed": "2026-12-17"
+    },
+    {
+      "url": "https://komeya-okutsu.com/",
+      "supports": "Agoda property page: photos/rating/times/house rules | Maps place page: address/category/location/open status | property site: pet-friendly rooms and dog dining plans",
+      "accessed": "2026-12-17"
+    }
+  ],
+  "verified_by": "Samin",
+  "verified_on": "2026-12-17",
+  "updated": "2026-12-17",
+  "notes": "Check-in from 16:00 / check-out until 10:00 (Agoda). 28.84 km from centre. Agoda lists pets as allowed on request. The property site describes the hotel as pet-friendly and offers pet-allowed rooms and kaiseki plans, including a plan with meals in a private dining room with the dog; species, weight limit, fee, vaccination and leaving-alone rules were not stated on the opened property pages. Agoda plan check: Japanese-Style Standard Room (Max 2 adults); children allowed on plan; extra bed required for children; plan terms mention Extra beds are dependent on the room you choose. Please check the individual room capacity for more details. Extra point: strong ryokan",
+  "name_en": "Okutsu Hot Spring Komeyaclub Okutsu",
+  "categories": [
+    "anime-pilgrimage",
+    "ryokan"
+  ],
+  "prefecture": "Okayama",
+  "city": "Kagamino",
+  "lat": 35.2242088,
+  "lng": 133.92144779999998,
+  "coord_source": "maps-link",
+  "agoda_hotel_id": 5823929,
+  "guest_rating": {
+    "platform": "Agoda",
+    "score": 7.4,
+    "reviews": 22,
+    "source_url": "https://www.agoda.com/okutsu-hot-spring-komeyaclub-okutsu/hotel/tsuyama-jp.html"
+  },
+  "booking": {
+    "booking_url": null,
+    "agoda_url": "https://www.agoda.com/okutsu-hot-spring-komeyaclub-okutsu/hotel/tsuyama-jp.html",
+    "trip_url": null,
+    "hotels_url": null
+  },
+  "anime_ids": [
+    "detective-conan",
+    "spirited-away"
+  ],
+  "listed_on_stay": false,
+  "pet_friendly": true,
+  "allows_children": true,
+  "is_capsule": false,
+  "children_note": "Agoda lists children of any age as welcome and adds that children aged 0-9 require an extra bed and extra beds carry an additional charge; no child age-rate or co-sleeping rule was found on the property site.",
+  "gender_policy": "mixed",
+  "cluster_scores": [
+    {
+      "cluster_id": "c029",
+      "extra_direct": false,
+      "extra_points": 3
+    }
+  ],
+  "base_score": {
+    "D": 22.2,
+    "C": 0,
+    "A": 0,
+    "F": 0,
+    "R": 3.7,
+    "total": 25.9,
+    "computed_on": "2026-12-17"
+  }
+}

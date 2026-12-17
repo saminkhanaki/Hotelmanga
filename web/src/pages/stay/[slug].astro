@@ -74,7 +74,7 @@ const gr = hotel.guest_rating;
 
       <aside class="side">
         <div class="card box">
-          <p class="price">{label(PRICE_LABEL, hotel.price_band)} <span>· {PRICE_HINT[hotel.price_band]}</span></p>
+          {hotel.price_band && <p class="price">{label(PRICE_LABEL, hotel.price_band)} <span>· {PRICE_HINT[hotel.price_band]}</span></p>}
           {gr && <p class="score"><b>{gr.score}</b>/10 <span>{gr.platform}{gr.reviews ? ` · ${gr.reviews.toLocaleString('en-US')} reviews` : ''}</span></p>}
           <BookButton links={links} name={hotel.name_en} />
           <a class="btn btn-ghost plan" href={`/planner/?hotel=${hotel.id}`} data-open-planner data-hotel={hotel.id}>Plan a trip with this stay</a>

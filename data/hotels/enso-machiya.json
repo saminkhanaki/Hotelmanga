@@ -1,0 +1,80 @@
+{
+  "id": "enso-machiya",
+  "type": "hotel",
+  "country": "JP",
+  "status": "verified",
+  "sources": [
+    {
+      "url": "https://www.agoda.com/enso-machiya/hotel/kyoto-jp.html",
+      "supports": "Agoda: rooms/photos/rules | Maps: address/category/location | property site: pet/children rules | Booking.com: house rules",
+      "accessed": "2026-12-17"
+    },
+    {
+      "url": "https://www.google.com/maps/place/Enso+Machiya/@35.0281492,135.7489746,17z/data=!3m1!4b1!4m6!3m5!1s0x600107001bd9da15:0x90709ec018a24d17!8m2!3d35.0281492!4d135.7489746!16s%2Fg%2F11lp099d7c?hl=en",
+      "supports": "Agoda: rooms/photos/rules | Maps: address/category/location | property site: pet/children rules | Booking.com: house rules",
+      "accessed": "2026-12-17"
+    },
+    {
+      "url": "https://ensomachiya.com/",
+      "supports": "Agoda: rooms/photos/rules | Maps: address/category/location | property site: pet/children rules | Booking.com: house rules",
+      "accessed": "2026-12-17"
+    },
+    {
+      "url": "https://www.booking.com/hotel/jp/enso-machiya.html",
+      "supports": "Agoda: rooms/photos/rules | Maps: address/category/location | property site: pet/children rules | Booking.com: house rules",
+      "accessed": "2026-12-17"
+    }
+  ],
+  "verified_by": "Samin",
+  "verified_on": "2026-12-17",
+  "updated": "2026-12-17",
+  "notes": "Check-in from 16:00 / check-out until 10:00 (Agoda). 3.84 km from centre. Agoda lists pets as not allowed. Agoda plan (2027-02-01): Double or Twin Room with Private Bathroom (Max 2 adults); children allowed; free band 0-5 yrs; extra bed required for children. Extra point: strong ryokan",
+  "name_en": "Enso Machiya",
+  "categories": [
+    "anime-pilgrimage",
+    "ryokan"
+  ],
+  "prefecture": "Kyoto",
+  "city": "Kyoto",
+  "lat": 35.0281492,
+  "lng": 135.7489746,
+  "coord_source": "maps-link",
+  "agoda_hotel_id": 71908521,
+  "guest_rating": {
+    "platform": "Agoda",
+    "score": 8.6,
+    "reviews": 25,
+    "source_url": "https://www.agoda.com/enso-machiya/hotel/kyoto-jp.html"
+  },
+  "booking": {
+    "booking_url": null,
+    "agoda_url": "https://www.agoda.com/enso-machiya/hotel/kyoto-jp.html",
+    "trip_url": null,
+    "hotels_url": null
+  },
+  "anime_ids": [
+    "demon-slayer"
+  ],
+  "listed_on_stay": false,
+  "pet_friendly": false,
+  "allows_children": true,
+  "is_capsule": false,
+  "children_note": "Agoda lists children of any age as welcome. Agoda adds: children aged 0-5 yrs stay free with existing bedding; extra beds may cost more. Agoda house rules require guests under 18 to check in with a parent or guardian.",
+  "gender_policy": "mixed",
+  "cluster_scores": [
+    {
+      "cluster_id": "c019",
+      "extra_direct": false,
+      "extra_points": 3
+    }
+  ],
+  "base_score": {
+    "D": 23.3,
+    "C": 13.5,
+    "A": 10.5,
+    "F": 0,
+    "R": 7.1,
+    "total": 54.4,
+    "computed_on": "2026-12-17"
+  }
+}

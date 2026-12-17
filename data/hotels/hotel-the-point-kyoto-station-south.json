@@ -1,0 +1,72 @@
+{
+  "id": "hotel-the-point-kyoto-station-south",
+  "type": "hotel",
+  "country": "JP",
+  "status": "verified",
+  "sources": [
+    {
+      "url": "https://www.agoda.com/hotel-the-point-kyoto-station-south-h46568915/hotel/kyoto-jp.html",
+      "supports": "Agoda: rooms/photos/rules | Maps: address/open status",
+      "accessed": "2026-12-17"
+    },
+    {
+      "url": "https://www.google.com/maps/place/Hotel+The+Point+-+Kyoto+Station+South/@34.9824164,135.7625184,17z/data=!3m1!4b1!4m6!3m5!1s0x600108b2b759946d:0x36f4071287c9c3a3!8m2!3d34.9824164!4d135.7625184!16s%2Fg%2F11nnv678kt?hl=en",
+      "supports": "Agoda: rooms/photos/rules | Maps: address/open status",
+      "accessed": "2026-12-17"
+    }
+  ],
+  "verified_by": "Samin",
+  "verified_on": "2026-12-17",
+  "updated": "2026-12-17",
+  "notes": "Check-in from 15:00 / check-out until 11:00 (Agoda). 5.73 km from centre. Agoda lists pets as not allowed. Agoda plan check: no bookable plan. Extra point: ordinary hotel",
+  "name_en": "HOTEL THE POINT Kyoto Station South",
+  "categories": [
+    "anime-pilgrimage",
+    "general"
+  ],
+  "prefecture": "Kyoto",
+  "city": "Kyoto",
+  "lat": 34.9824164,
+  "lng": 135.7625184,
+  "coord_source": "maps-link",
+  "agoda_hotel_id": 46568915,
+  "guest_rating": {
+    "platform": "Agoda",
+    "score": 7.9,
+    "reviews": 21,
+    "source_url": "https://www.agoda.com/hotel-the-point-kyoto-station-south-h46568915/hotel/kyoto-jp.html"
+  },
+  "booking": {
+    "booking_url": null,
+    "agoda_url": "https://www.agoda.com/hotel-the-point-kyoto-station-south-h46568915/hotel/kyoto-jp.html",
+    "trip_url": null,
+    "hotels_url": null
+  },
+  "anime_ids": [
+    "demon-slayer",
+    "k-on",
+    "sound-euphonium"
+  ],
+  "listed_on_stay": false,
+  "pet_friendly": false,
+  "allows_children": true,
+  "is_capsule": false,
+  "children_note": "Agoda lists children of any age as welcome.",
+  "gender_policy": "mixed",
+  "cluster_scores": [
+    {
+      "cluster_id": "c022",
+      "extra_direct": false,
+      "extra_points": 0
+    }
+  ],
+  "base_score": {
+    "D": 23.7,
+    "C": 13.2,
+    "A": 15.9,
+    "F": 0,
+    "R": 5,
+    "total": 57.9,
+    "computed_on": "2026-12-17"
+  }
+}

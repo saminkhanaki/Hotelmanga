@@ -1,0 +1,73 @@
+{
+  "id": "hyatt-centric-ginza-tokyo",
+  "type": "hotel",
+  "country": "JP",
+  "status": "verified",
+  "sources": [
+    {
+      "url": "https://www.google.com/maps/place/Hyatt+Centric+Ginza+Tokyo/@35.6707458,139.762253,17z/data=!4m2!3m1!1s0x60188bef531c7443:0xbb530adfb17d4761",
+      "supports": "Maps: address, category, rating and times | Booking.com: house rules",
+      "accessed": "2026-12-17"
+    },
+    {
+      "url": "https://www.booking.com/hotel/jp/hyatt-centric-ginza-tokyo.en-gb.html",
+      "supports": "Maps: address, category, rating and times | Booking.com: house rules",
+      "accessed": "2026-12-17"
+    }
+  ],
+  "verified_by": "Samin",
+  "verified_on": "2026-12-17",
+  "updated": "2026-12-17",
+  "notes": "Check-in 15:00 / check-out 12:00 (Booking.com). 0.54 km from centre. Extra point: art hotel",
+  "name_en": "Hyatt Centric Ginza Tokyo",
+  "name_jp": "ハイアット セントリック 銀座 東京",
+  "categories": [
+    "anime-pilgrimage",
+    "general"
+  ],
+  "prefecture": "Tokyo",
+  "city": "Chuo",
+  "lat": 35.6707458,
+  "lng": 139.762253,
+  "coord_source": "maps-link",
+  "agoda_hotel_id": 3035825,
+  "guest_rating": {
+    "platform": "Agoda",
+    "score": 9.1,
+    "reviews": 794,
+    "source_url": "https://www.agoda.com/hyatt-centric-ginza-tokyo/hotel/tokyo-jp.html"
+  },
+  "booking": {
+    "booking_url": null,
+    "agoda_url": "https://www.agoda.com/hyatt-centric-ginza-tokyo/hotel/tokyo-jp.html",
+    "trip_url": null,
+    "hotels_url": null
+  },
+  "anime_ids": [
+    "death-note",
+    "suzume",
+    "weathering-with-you"
+  ],
+  "listed_on_stay": false,
+  "pet_friendly": false,
+  "allows_children": true,
+  "is_capsule": false,
+  "children_note": "Booking.com lists children of any age as welcome. Children aged 13 and over are charged as adults; cot on request.",
+  "gender_policy": "mixed",
+  "cluster_scores": [
+    {
+      "cluster_id": "c012",
+      "extra_direct": false,
+      "extra_points": 1
+    }
+  ],
+  "base_score": {
+    "D": 42,
+    "C": 24.3,
+    "A": 13.5,
+    "F": 0,
+    "R": 11.2,
+    "total": 91.1,
+    "computed_on": "2026-12-17"
+  }
+}

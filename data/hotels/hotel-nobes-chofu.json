@@ -1,0 +1,76 @@
+{
+  "id": "hotel-nobes-chofu",
+  "type": "hotel",
+  "country": "JP",
+  "status": "verified",
+  "sources": [
+    {
+      "url": "https://www.agoda.com/hotel-nobes-chofu/hotel/tokyo-jp.html",
+      "supports": "Agoda: rooms/photos/rules | Maps: address/open status | property site: pet/children",
+      "accessed": "2026-12-17"
+    },
+    {
+      "url": "https://www.google.com/maps/place/Hotel+Nobes+Chofu/@35.65126,139.54460899999998,17z/data=!3m1!4b1!4m6!3m5!1s0x6018f06b386b8f0d:0xccef779b6ac43007!8m2!3d35.65126!4d139.54460899999998!16s%2Fg%2F11bbrkq3h1?hl=en",
+      "supports": "Agoda: rooms/photos/rules | Maps: address/open status | property site: pet/children",
+      "accessed": "2026-12-17"
+    },
+    {
+      "url": "http://www.hotel-nobes.jp/",
+      "supports": "Agoda: rooms/photos/rules | Maps: address/open status | property site: pet/children",
+      "accessed": "2026-12-17"
+    }
+  ],
+  "verified_by": "Samin",
+  "verified_on": "2026-12-17",
+  "updated": "2026-12-17",
+  "notes": "Check-in from 15:00 / check-out until 11:00 (Agoda). 6.07 km from centre. Agoda lists pets as not allowed. Agoda plan: Double Room (A), Non Smoking (Max 2 adults); children allowed on plan; extra bed required for children. Extra point: ordinary hotel",
+  "name_en": "Hotel Nobes Chofu",
+  "categories": [
+    "anime-pilgrimage",
+    "general"
+  ],
+  "prefecture": "Tokyo",
+  "city": "Chofu",
+  "lat": 35.65126,
+  "lng": 139.54460899999998,
+  "coord_source": "maps-link",
+  "agoda_hotel_id": 15436591,
+  "guest_rating": {
+    "platform": "Agoda",
+    "score": 8.2,
+    "reviews": 133,
+    "source_url": "https://www.agoda.com/hotel-nobes-chofu/hotel/tokyo-jp.html"
+  },
+  "booking": {
+    "booking_url": null,
+    "agoda_url": "https://www.agoda.com/hotel-nobes-chofu/hotel/tokyo-jp.html",
+    "trip_url": null,
+    "hotels_url": null
+  },
+  "anime_ids": [
+    "my-neighbor-totoro",
+    "spirited-away"
+  ],
+  "listed_on_stay": false,
+  "pet_friendly": false,
+  "allows_children": true,
+  "is_capsule": false,
+  "children_note": "Agoda lists children of any age as welcome.",
+  "gender_policy": "mixed",
+  "cluster_scores": [
+    {
+      "cluster_id": "c021",
+      "extra_direct": false,
+      "extra_points": 0
+    }
+  ],
+  "base_score": {
+    "D": 10.8,
+    "C": 0.7,
+    "A": 13.3,
+    "F": 0,
+    "R": 7.2,
+    "total": 32,
+    "computed_on": "2026-12-17"
+  }
+}

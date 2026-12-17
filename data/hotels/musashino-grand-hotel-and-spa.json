@@ -1,0 +1,81 @@
+{
+  "id": "musashino-grand-hotel-and-spa",
+  "type": "hotel",
+  "country": "JP",
+  "status": "verified",
+  "sources": [
+    {
+      "url": "https://www.agoda.com/musashino-grand-hotel-spa/hotel/saitama-jp.html",
+      "supports": "Agoda property page: photos/rating/times/house rules | Maps place page: address/category/location/open status | property site: checked for pet/children rules and facilities | Trip.com: property policies cross-check",
+      "accessed": "2026-12-17"
+    },
+    {
+      "url": "https://www.google.com/maps/place/Musashino+Grand+Hotel+%26+Spa/@35.958413,139.6249961,17z/data=!3m1!4b1!4m6!3m5!1s0x6018c68a1cd8fb29:0x4d8536f5eaaef0f8!8m2!3d35.958413!4d139.6249961!16s%2Fg%2F1tkq_8kq?hl=en",
+      "supports": "Agoda property page: photos/rating/times/house rules | Maps place page: address/category/location/open status | property site: checked for pet/children rules and facilities | Trip.com: property policies cross-check",
+      "accessed": "2026-12-17"
+    },
+    {
+      "url": "https://www.mghs.jp/",
+      "supports": "Agoda property page: photos/rating/times/house rules | Maps place page: address/category/location/open status | property site: checked for pet/children rules and facilities | Trip.com: property policies cross-check",
+      "accessed": "2026-12-17"
+    },
+    {
+      "url": "https://www.trip.com/hotels/ageo-hotel-detail-8317845/rand-otel-pa-saitama/",
+      "supports": "Agoda property page: photos/rating/times/house rules | Maps place page: address/category/location/open status | property site: checked for pet/children rules and facilities | Trip.com: property policies cross-check",
+      "accessed": "2026-12-17"
+    }
+  ],
+  "verified_by": "Samin",
+  "verified_on": "2026-12-17",
+  "updated": "2026-12-17",
+  "notes": "Check-in from 15:00 / check-out until 11:00 (Agoda). 19.68 km from centre. Agoda lists pets as not allowed. Trip.com lists pets as not allowed. Agoda plan check: Standard Single Room, Non-Smoking ([1 Bed] Single 21 Square Meters With Massage (Max 2 adults); children allowed on plan; extra bed required for children. Extra point: manga",
+  "name_en": "Musashino Grand Hotel and Spa",
+  "categories": [
+    "anime-pilgrimage",
+    "manga-sleepover"
+  ],
+  "prefecture": "Saitama",
+  "city": "Ageo",
+  "lat": 35.958413,
+  "lng": 139.6249961,
+  "coord_source": "maps-link",
+  "agoda_hotel_id": 15437766,
+  "guest_rating": {
+    "platform": "Agoda",
+    "score": 8.6,
+    "reviews": 121,
+    "source_url": "https://www.agoda.com/musashino-grand-hotel-spa/hotel/saitama-jp.html"
+  },
+  "booking": {
+    "booking_url": null,
+    "agoda_url": "https://www.agoda.com/musashino-grand-hotel-spa/hotel/saitama-jp.html",
+    "trip_url": null,
+    "hotels_url": null
+  },
+  "anime_ids": [
+    "demon-slayer",
+    "lucky-star"
+  ],
+  "listed_on_stay": false,
+  "pet_friendly": false,
+  "allows_children": true,
+  "is_capsule": false,
+  "children_note": "Agoda lists children of any age as welcome. The property site adds that co-sleeping rules are mentioned; free child-stay conditions are mentioned; elementary-school-age conditions are mentioned. Trip.com lists children of all ages as welcome.",
+  "gender_policy": "mixed",
+  "cluster_scores": [
+    {
+      "cluster_id": "c030",
+      "extra_direct": false,
+      "extra_points": 3
+    }
+  ],
+  "base_score": {
+    "D": 25.2,
+    "C": 0,
+    "A": 0,
+    "F": 0,
+    "R": 9.8,
+    "total": 35,
+    "computed_on": "2026-12-17"
+  }
+}

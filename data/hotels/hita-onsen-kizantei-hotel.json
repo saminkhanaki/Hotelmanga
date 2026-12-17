@@ -1,0 +1,80 @@
+{
+  "id": "hita-onsen-kizantei-hotel",
+  "type": "hotel",
+  "country": "JP",
+  "status": "verified",
+  "sources": [
+    {
+      "url": "https://www.agoda.com/hita-onsen-kizantei-hotel/hotel/hita-jp.html",
+      "supports": "Agoda: rooms/photos/rules | Maps: address/category/location | property site: pet/children rules | Booking.com: house rules",
+      "accessed": "2026-12-17"
+    },
+    {
+      "url": "https://www.google.com/maps/place/Kizantei+Hotel/@33.3126472,130.93092249999998,17z/data=!3m1!4b1!4m6!3m5!1s0x35416a387fe6edeb:0xe322c41188f213b4!8m2!3d33.3126472!4d130.93092249999998!16s%2Fg%2F120kngf_?hl=en",
+      "supports": "Agoda: rooms/photos/rules | Maps: address/category/location | property site: pet/children rules | Booking.com: house rules",
+      "accessed": "2026-12-17"
+    },
+    {
+      "url": "https://kizantei.com//",
+      "supports": "Agoda: rooms/photos/rules | Maps: address/category/location | property site: pet/children rules | Booking.com: house rules",
+      "accessed": "2026-12-17"
+    },
+    {
+      "url": "https://www.booking.com/hotel/jp/hita-onsen-kizantei.html",
+      "supports": "Agoda: rooms/photos/rules | Maps: address/category/location | property site: pet/children rules | Booking.com: house rules",
+      "accessed": "2026-12-17"
+    }
+  ],
+  "verified_by": "Samin",
+  "verified_on": "2026-12-17",
+  "updated": "2026-12-17",
+  "notes": "Check-in from 15:00 / check-out until 10:00 (Agoda). 3.91 km from centre. Agoda lists pets as not allowed. Agoda plan (2027-02-01): Superior Twin Room with Private Bath (Max 2 adults); children allowed; extra bed required for children. Extra point: strong ryokan",
+  "name_en": "Hita Onsen Kizantei Hotel",
+  "categories": [
+    "anime-pilgrimage",
+    "ryokan"
+  ],
+  "prefecture": "Oita",
+  "city": "Hita",
+  "lat": 33.3126472,
+  "lng": 130.93092249999998,
+  "coord_source": "maps-link",
+  "agoda_hotel_id": 1722257,
+  "guest_rating": {
+    "platform": "Agoda",
+    "score": 8.9,
+    "reviews": 956,
+    "source_url": "https://www.agoda.com/hita-onsen-kizantei-hotel/hotel/hita-jp.html"
+  },
+  "booking": {
+    "booking_url": null,
+    "agoda_url": "https://www.agoda.com/hita-onsen-kizantei-hotel/hotel/hita-jp.html",
+    "trip_url": null,
+    "hotels_url": null
+  },
+  "anime_ids": [
+    "attack-on-titan"
+  ],
+  "listed_on_stay": false,
+  "pet_friendly": false,
+  "allows_children": true,
+  "is_capsule": false,
+  "children_note": "Agoda lists children of any age as welcome.",
+  "gender_policy": "mixed",
+  "cluster_scores": [
+    {
+      "cluster_id": "c020",
+      "extra_direct": false,
+      "extra_points": 3
+    }
+  ],
+  "base_score": {
+    "D": 33,
+    "C": 3.9,
+    "A": 8,
+    "F": 0,
+    "R": 12.4,
+    "total": 57.4,
+    "computed_on": "2026-12-17"
+  }
+}

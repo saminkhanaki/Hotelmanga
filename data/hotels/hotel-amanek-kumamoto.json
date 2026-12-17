@@ -1,0 +1,75 @@
+{
+  "id": "hotel-amanek-kumamoto",
+  "type": "hotel",
+  "country": "JP",
+  "status": "verified",
+  "sources": [
+    {
+      "url": "https://www.agoda.com/hotel-amanek-kumamoto/hotel/kumamoto-jp.html",
+      "supports": "Agoda: photos/rating/times/rules | Maps: address/category/location/open status | property site: pet/children rules",
+      "accessed": "2026-12-17"
+    },
+    {
+      "url": "https://www.google.com/maps/place/HOTEL+AMANEK+Kumamoto/@32.7994652,130.7089249,17z/data=!3m1!4b1!4m6!3m5!1s0x3540f40dadefec45:0x16299c130b313f06!8m2!3d32.7994652!4d130.7089249!16s%2Fg%2F11z49s5087?hl=en",
+      "supports": "Agoda: photos/rating/times/rules | Maps: address/category/location/open status | property site: pet/children rules",
+      "accessed": "2026-12-17"
+    },
+    {
+      "url": "https://amanekhotels.jp/kumamoto/",
+      "supports": "Agoda: photos/rating/times/rules | Maps: address/category/location/open status | property site: pet/children rules",
+      "accessed": "2026-12-17"
+    }
+  ],
+  "verified_by": "Samin",
+  "verified_on": "2026-12-17",
+  "updated": "2026-12-17",
+  "notes": "Check-in from 15:00 / check-out until 11:00 (Agoda). 4.73 km from centre. The property site states that pets are not accepted for stays. Agoda plan: Standard, 1 Queen Bed (Max 2 adults); children allowed; extra bed required. Extra point: ordinary hotel",
+  "name_en": "HOTEL AMANEK Kumamoto",
+  "categories": [
+    "anime-pilgrimage",
+    "general"
+  ],
+  "prefecture": "Kumamoto",
+  "city": "Kumamoto",
+  "lat": 32.7994652,
+  "lng": 130.7089249,
+  "coord_source": "maps-link",
+  "agoda_hotel_id": 85856626,
+  "guest_rating": {
+    "platform": "Agoda",
+    "score": 9.3,
+    "reviews": 187,
+    "source_url": "https://www.agoda.com/hotel-amanek-kumamoto/hotel/kumamoto-jp.html"
+  },
+  "booking": {
+    "booking_url": null,
+    "agoda_url": "https://www.agoda.com/hotel-amanek-kumamoto/hotel/kumamoto-jp.html",
+    "trip_url": null,
+    "hotels_url": null
+  },
+  "anime_ids": [
+    "one-piece"
+  ],
+  "listed_on_stay": false,
+  "pet_friendly": false,
+  "allows_children": true,
+  "is_capsule": false,
+  "children_note": "Agoda lists children of any age as welcome. The property site adds that co-sleeping rules are mentioned; free child-stay conditions are mentioned.",
+  "gender_policy": "mixed",
+  "cluster_scores": [
+    {
+      "cluster_id": "c026",
+      "extra_direct": false,
+      "extra_points": 0
+    }
+  ],
+  "base_score": {
+    "D": 32.6,
+    "C": 3.8,
+    "A": 17.9,
+    "F": 0,
+    "R": 13.4,
+    "total": 67.7,
+    "computed_on": "2026-12-17"
+  }
+}

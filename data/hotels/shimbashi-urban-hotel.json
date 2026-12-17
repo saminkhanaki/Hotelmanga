@@ -1,0 +1,66 @@
+{
+  "id": "shimbashi-urban-hotel",
+  "type": "hotel",
+  "country": "JP",
+  "status": "verified",
+  "sources": [
+    {
+      "url": "https://www.google.com/maps/place/Shimbashi+Urban+Hotel/@35.667287,139.75523819999998,17z/data=!4m2!3m1!1s0x60188b103b316cad:0x21493f9f056c0fde",
+      "supports": "Maps: address, category, rating and times",
+      "accessed": "2026-12-17"
+    }
+  ],
+  "verified_by": "Samin",
+  "verified_on": "2026-12-17",
+  "updated": "2026-12-17",
+  "notes": "Check-in 14:00 / check-out 11:00 (Maps). 0.85 km from centre. Pet policy not found on Maps or Booking.com. Extra point: ordinary hotel",
+  "name_en": "Shimbashi Urban Hotel",
+  "name_jp": "新橋アーバンホテル",
+  "categories": [
+    "anime-pilgrimage",
+    "general"
+  ],
+  "prefecture": "Tokyo",
+  "city": "Minato",
+  "lat": 35.667287,
+  "lng": 139.75523819999998,
+  "coord_source": "maps-link",
+  "agoda_hotel_id": 7303111,
+  "guest_rating": {
+    "platform": "Agoda",
+    "score": 8.2,
+    "reviews": 799,
+    "source_url": "https://www.agoda.com/shinbashi-urban-hotel/hotel/tokyo-jp.html"
+  },
+  "booking": {
+    "booking_url": null,
+    "agoda_url": "https://www.agoda.com/shinbashi-urban-hotel/hotel/tokyo-jp.html",
+    "trip_url": null,
+    "hotels_url": null
+  },
+  "anime_ids": [
+    "death-note",
+    "suzume",
+    "weathering-with-you"
+  ],
+  "listed_on_stay": false,
+  "is_capsule": false,
+  "children_note": "No children policy or age rule found on Maps or Booking.com.",
+  "gender_policy": "mixed",
+  "cluster_scores": [
+    {
+      "cluster_id": "c012",
+      "extra_direct": false,
+      "extra_points": 0
+    }
+  ],
+  "base_score": {
+    "D": 40.2,
+    "C": 25,
+    "A": 14.1,
+    "F": 0,
+    "R": 8,
+    "total": 87.2,
+    "computed_on": "2026-12-17"
+  }
+}

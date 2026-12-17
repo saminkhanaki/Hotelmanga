@@ -1,0 +1,72 @@
+{
+  "id": "yufuin-onsen-8a1-yaeichi",
+  "type": "hotel",
+  "country": "JP",
+  "status": "verified",
+  "sources": [
+    {
+      "url": "https://www.agoda.com/yufuin-onsen-8a1-yaeichi/hotel/yufu-jp.html",
+      "supports": "Agoda: photos/rating/times/rules | Maps: address/category/location/status",
+      "accessed": "2026-12-17"
+    },
+    {
+      "url": "https://www.google.com/maps/place/8A1%28%E3%82%84%E3%81%88%E3%81%84%E3%81%A1%EF%BC%89/@33.2579525,131.35374009999998,17z/data=!3m1!4b1!4m6!3m5!1s0x3546adf0193c1599:0x467ba3e8c2ec87b6!8m2!3d33.2579525!4d131.35374009999998!16s%2Fg%2F11yvjswgmy?hl=en",
+      "supports": "Agoda: photos/rating/times/rules | Maps: address/category/location/status",
+      "accessed": "2026-12-17"
+    }
+  ],
+  "verified_by": "Samin",
+  "verified_on": "2026-12-17",
+  "updated": "2026-12-17",
+  "notes": "Check-in from 16:00 / check-out until 11:00 (Agoda). 11.70 km from centre. Agoda lists pets as not allowed. Agoda plan: Quadruple Room (Max 2 adults); no children on this plan; extra bed required for children. Booking.com blocked access; Trip.com property page not matched without a browser. Extra point: ryokan|design theme",
+  "name_en": "Yufuin Onsen 8A1 Yaeichi",
+  "categories": [
+    "anime-pilgrimage",
+    "ryokan",
+    "character-themed"
+  ],
+  "prefecture": "Oita",
+  "city": "Yufu",
+  "lat": 33.2579525,
+  "lng": 131.35374009999998,
+  "coord_source": "maps-link",
+  "agoda_hotel_id": 79946051,
+  "guest_rating": {
+    "platform": "Agoda",
+    "score": 9.6,
+    "reviews": 241,
+    "source_url": "https://www.agoda.com/yufuin-onsen-8a1-yaeichi/hotel/yufu-jp.html"
+  },
+  "booking": {
+    "booking_url": null,
+    "agoda_url": "https://www.agoda.com/yufuin-onsen-8a1-yaeichi/hotel/yufu-jp.html",
+    "trip_url": null,
+    "hotels_url": null
+  },
+  "anime_ids": [
+    "demon-slayer",
+    "suzume"
+  ],
+  "listed_on_stay": false,
+  "pet_friendly": false,
+  "allows_children": true,
+  "is_capsule": false,
+  "children_note": "Agoda lists children of any age as welcome. Agoda adds: infants under 1 year stay free when sharing existing bedding; a cot or crib may be requested subject to availability; children aged 1 and older require an extra bed; an extra bed carries an additional charge; the plan check shows children are not accepted on Quadruple Room.",
+  "gender_policy": "mixed",
+  "cluster_scores": [
+    {
+      "cluster_id": "c033",
+      "extra_direct": false,
+      "extra_points": 3
+    }
+  ],
+  "base_score": {
+    "D": 29.1,
+    "C": 2.1,
+    "A": 4,
+    "F": 0,
+    "R": 14.8,
+    "total": 50.1,
+    "computed_on": "2026-12-17"
+  }
+}

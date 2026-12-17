@@ -1,0 +1,79 @@
+{
+  "id": "ebisuya",
+  "type": "hotel",
+  "country": "JP",
+  "status": "verified",
+  "sources": [
+    {
+      "url": "https://www.google.com/maps/place/Ebisuya/data=!4m10!3m9!1s0x60184ee46d952895:0xd696b13eb3a31535!5m2!4m1!1i2!8m2!3d35.3017678!4d139.4814284!16s%2Fg%2F1wbf_ccj!19sChIJlSiVbeROGGARNRWjsz6xltY?authuser=0",
+      "supports": "Google Maps place page: address, category, check-in and check-out times",
+      "accessed": "2026-12-17"
+    },
+    {
+      "url": "http://www.ebisuyaryokan.jp/",
+      "supports": "hotel site: rooms and policies | Maps: address, category, rating and times",
+      "accessed": "2026-12-17"
+    },
+    {
+      "url": "https://www.google.com/maps/place/Ebisuya/@35.3017678,139.4814284,17z/data=!4m2!3m1!1s0x60184ee46d952895:0xd696b13eb3a31535",
+      "supports": "hotel site: rooms and policies | Maps: address, category, rating and times",
+      "accessed": "2026-12-17"
+    }
+  ],
+  "verified_by": "Samin",
+  "verified_on": "2026-12-17",
+  "updated": "2026-12-17",
+  "notes": "Check-in 15:00. Check-out 10:00. Check-in 15:00 / check-out 10:00 (Maps). 1.01 km from centre. Pet policy not found on Maps, the hotel website or Booking.com. Extra point: ryokan; ordinary hotel",
+  "name_en": "Ebisuya",
+  "categories": [
+    "anime-pilgrimage",
+    "ryokan"
+  ],
+  "prefecture": "Kanagawa",
+  "city": "Fujisawa",
+  "lat": 35.3017678,
+  "lng": 139.4814284,
+  "coord_source": "maps-link",
+  "agoda_hotel_id": 10565061,
+  "guest_rating": {
+    "platform": "Agoda",
+    "score": 7.9,
+    "reviews": 31,
+    "source_url": "https://www.agoda.com/shonan-enoshima-oryori-ryokan-ebisuya-katase-enoshima-h10565061/hotel/kamakura-jp.html"
+  },
+  "booking": {
+    "booking_url": null,
+    "agoda_url": "https://www.agoda.com/shonan-enoshima-oryori-ryokan-ebisuya-katase-enoshima-h10565061/hotel/kamakura-jp.html",
+    "trip_url": null,
+    "hotels_url": null
+  },
+  "anime_ids": [
+    "slam-dunk"
+  ],
+  "listed_on_stay": false,
+  "is_capsule": false,
+  "children_note": "The hotel website states that children are not allowed.",
+  "gender_policy": "mixed",
+  "allows_children": false,
+  "cluster_scores": [
+    {
+      "cluster_id": "c008",
+      "extra_direct": false,
+      "extra_points": 2
+    },
+    {
+      "cluster_id": "c010",
+      "extra_direct": false,
+      "extra_points": 0
+    }
+  ],
+  "base_score": {
+    "D": 30.6,
+    "C": 9.1,
+    "A": 12,
+    "F": 0,
+    "R": 5.5,
+    "total": 57.2,
+    "computed_on": "2026-12-17"
+  }
+}

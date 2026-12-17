@@ -1,0 +1,75 @@
+{
+  "id": "toyoko-inn-tottori-eki-kita-guchi",
+  "type": "hotel",
+  "country": "JP",
+  "status": "verified",
+  "sources": [
+    {
+      "url": "https://www.agoda.com/toyoko-inn-tottori-eki-kita-guchi/hotel/tottori-jp.html",
+      "supports": "Agoda: rooms/photos/rules | Maps: address/open status | property site: pet/children",
+      "accessed": "2026-12-17"
+    },
+    {
+      "url": "https://www.google.com/maps/place/Toyoko+Inn+Tottori-eki+Kita-guchi/@35.4946894,134.2274516,17z/data=!3m1!4b1!4m6!3m5!1s0x35558f870161415d:0x6534f92b0585e338!8m2!3d35.4946894!4d134.2274516!16s%2Fg%2F11w8fcfvw_?hl=en",
+      "supports": "Agoda: rooms/photos/rules | Maps: address/open status | property site: pet/children",
+      "accessed": "2026-12-17"
+    },
+    {
+      "url": "https://www.toyoko-inn.com/eng/search/detail/00362/",
+      "supports": "Agoda: rooms/photos/rules | Maps: address/open status | property site: pet/children",
+      "accessed": "2026-12-17"
+    }
+  ],
+  "verified_by": "Samin",
+  "verified_on": "2026-12-17",
+  "updated": "2026-12-17",
+  "notes": "Check-in from 15:00 / check-out until 10:00 (Agoda). 4.92 km from centre. The property site states that pets are not accepted for stays. Agoda plan: Economy Double Room - Smoking, Electronic Cigarette Only (Max 2 adults); children allowed on plan; extra bed required for children. Extra point: ordinary hotel",
+  "name_en": "Toyoko Inn Tottori-eki Kita-guchi",
+  "categories": [
+    "anime-pilgrimage",
+    "general"
+  ],
+  "prefecture": "Tottori",
+  "city": "Tottori",
+  "lat": 35.4946894,
+  "lng": 134.2274516,
+  "coord_source": "maps-link",
+  "agoda_hotel_id": 60791539,
+  "guest_rating": {
+    "platform": "Agoda",
+    "score": 9.1,
+    "reviews": 747,
+    "source_url": "https://www.agoda.com/toyoko-inn-tottori-eki-kita-guchi/hotel/tottori-jp.html"
+  },
+  "booking": {
+    "booking_url": null,
+    "agoda_url": "https://www.agoda.com/toyoko-inn-tottori-eki-kita-guchi/hotel/tottori-jp.html",
+    "trip_url": null,
+    "hotels_url": null
+  },
+  "anime_ids": [
+    "detective-conan"
+  ],
+  "listed_on_stay": false,
+  "pet_friendly": false,
+  "allows_children": true,
+  "is_capsule": false,
+  "children_note": "Agoda lists children of any age as welcome. Agoda adds: infants under 1 year stay free when sharing existing bedding; a cot or crib may be requested subject to availability; children aged 1 and older require an extra bed; an extra bed carries an additional charge.",
+  "gender_policy": "mixed",
+  "cluster_scores": [
+    {
+      "cluster_id": "c023",
+      "extra_direct": false,
+      "extra_points": 0
+    }
+  ],
+  "base_score": {
+    "D": 32.5,
+    "C": 2.5,
+    "A": 16.7,
+    "F": 0,
+    "R": 13.3,
+    "total": 65,
+    "computed_on": "2026-12-17"
+  }
+}

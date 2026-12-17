@@ -1,0 +1,76 @@
+{
+  "id": "toyoko-inn-tokyo-seibu-ikebukuro-sen-higashi-kurume-eki-nishi-guchi",
+  "type": "hotel",
+  "country": "JP",
+  "status": "verified",
+  "sources": [
+    {
+      "url": "https://www.agoda.com/toyoko-inn-tokyo-seibu-ikebukuro-sen-higashi-kurume-eki-nishi-guchi/hotel/musashino-jp.html",
+      "supports": "Agoda: rooms/photos/rules | Maps: address/open status | property site: pet/children",
+      "accessed": "2026-12-17"
+    },
+    {
+      "url": "https://www.google.com/maps/place/Toyoko+Inn+Seibu+Ikebukuro-sen+Higashi-kurume-eki+Nishi-guchi/@35.7592964,139.5336079,17z/data=!3m1!4b1!4m6!3m5!1s0x6018e89f28542117:0xc9314395de586ae3!8m2!3d35.7592964!4d139.5336079!16s%2Fg%2F11c1q9wvq5?hl=en",
+      "supports": "Agoda: rooms/photos/rules | Maps: address/open status | property site: pet/children",
+      "accessed": "2026-12-17"
+    },
+    {
+      "url": "https://www.toyoko-inn.com/eng/search/detail/00261/",
+      "supports": "Agoda: rooms/photos/rules | Maps: address/open status | property site: pet/children",
+      "accessed": "2026-12-17"
+    }
+  ],
+  "verified_by": "Samin",
+  "verified_on": "2026-12-17",
+  "updated": "2026-12-17",
+  "notes": "Check-in from 15:00 / check-out until 10:00 (Agoda). 6.09 km from centre. The property site states that pets are not accepted for stays. Agoda plan: King Double Room - Non-Smoking (Max 2 adults); children allowed on plan; extra bed required for children. Extra point: ordinary hotel",
+  "name_en": "Toyoko Inn Tokyo Seibu Ikebukuro-sen Higashi-kurume-eki Nishi-guchi",
+  "categories": [
+    "anime-pilgrimage",
+    "general"
+  ],
+  "prefecture": "Tokyo",
+  "city": "Higashikurume",
+  "lat": 35.7592964,
+  "lng": 139.5336079,
+  "coord_source": "maps-link",
+  "agoda_hotel_id": 1270501,
+  "guest_rating": {
+    "platform": "Agoda",
+    "score": 8.2,
+    "reviews": 917,
+    "source_url": "https://www.agoda.com/toyoko-inn-tokyo-seibu-ikebukuro-sen-higashi-kurume-eki-nishi-guchi/hotel/musashino-jp.html"
+  },
+  "booking": {
+    "booking_url": null,
+    "agoda_url": "https://www.agoda.com/toyoko-inn-tokyo-seibu-ikebukuro-sen-higashi-kurume-eki-nishi-guchi/hotel/musashino-jp.html",
+    "trip_url": null,
+    "hotels_url": null
+  },
+  "anime_ids": [
+    "my-neighbor-totoro",
+    "spirited-away"
+  ],
+  "listed_on_stay": false,
+  "pet_friendly": false,
+  "allows_children": true,
+  "is_capsule": false,
+  "children_note": "Agoda lists children of any age as welcome. Agoda adds: infants under 1 year stay free when sharing existing bedding; a cot or crib may be requested subject to availability; children aged 1 and older require an extra bed; an extra bed carries an additional charge.",
+  "gender_policy": "mixed",
+  "cluster_scores": [
+    {
+      "cluster_id": "c021",
+      "extra_direct": false,
+      "extra_points": 0
+    }
+  ],
+  "base_score": {
+    "D": 10.7,
+    "C": 0.7,
+    "A": 16.9,
+    "F": 0,
+    "R": 8,
+    "total": 36.3,
+    "computed_on": "2026-12-17"
+  }
+}

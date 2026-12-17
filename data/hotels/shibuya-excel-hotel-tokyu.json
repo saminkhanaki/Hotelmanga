@@ -1,0 +1,83 @@
+{
+  "id": "shibuya-excel-hotel-tokyu",
+  "type": "hotel",
+  "country": "JP",
+  "status": "verified",
+  "sources": [
+    {
+      "url": "https://www.tokyuhotels.co.jp/shibuya-e/",
+      "supports": "official site, Tokyu Hotels press release for the Jujutsu Kaisen concept room, Animenture location listing | Google Maps place page: address, category, check-in and check-out times",
+      "accessed": "2026-12-17"
+    },
+    {
+      "url": "https://prtimes.jp/main/html/rd/p/000002843.000005113.html",
+      "supports": "official site, Tokyu Hotels press release for the Jujutsu Kaisen concept room, Animenture location listing | Google Maps place page: address, category, check-in and check-out times",
+      "accessed": "2026-12-17"
+    },
+    {
+      "url": "https://animenture.com/ja/anime/17/1361",
+      "supports": "official site, Tokyu Hotels press release for the Jujutsu Kaisen concept room, Animenture location listing | Google Maps place page: address, category, check-in and check-out times",
+      "accessed": "2026-12-17"
+    },
+    {
+      "url": "https://www.google.com/maps/place/Shibuya+Excel+Hotel+Tokyu/data=!4m10!3m9!1s0x60188b57c35f334f:0xfe988e1056a6006a!5m2!4m1!1i2!8m2!3d35.6585773!4d139.6998213!16s%2Fg%2F12xqwvkr8!19sChIJTzNfw1eLGGARagCmVhCOmP4?authuser=0",
+      "supports": "official site, Tokyu Hotels press release for the Jujutsu Kaisen concept room, Animenture location listing | Google Maps place page: address, category, check-in and check-out times",
+      "accessed": "2026-12-17"
+    }
+  ],
+  "verified_by": "Samin",
+  "verified_on": "2026-12-17",
+  "updated": "2026-12-17",
+  "notes": "Check-in 14:00. Check-out 11:00. Extra point: anime location",
+  "name_en": "Shibuya Excel Hotel Tokyu",
+  "categories": [
+    "anime-pilgrimage",
+    "general"
+  ],
+  "prefecture": "Tokyo",
+  "city": "Shibuya",
+  "lat": 35.6585773,
+  "lng": 139.6998213,
+  "coord_source": "maps-link",
+  "agoda_hotel_id": 7005,
+  "guest_rating": {
+    "platform": "Agoda",
+    "score": 8.8,
+    "reviews": 11765,
+    "source_url": "https://www.agoda.com/partners/partnersearch.aspx?hid=7005"
+  },
+  "booking": {
+    "booking_url": null,
+    "agoda_url": "https://www.agoda.com/partners/partnersearch.aspx?hid=7005",
+    "trip_url": null,
+    "hotels_url": null
+  },
+  "anime_ids": [
+    "death-note",
+    "jujutsu-kaisen",
+    "weathering-with-you",
+    "your-name"
+  ],
+  "listed_on_stay": false,
+  "pet_friendly": false,
+  "allows_children": true,
+  "is_capsule": false,
+  "children_note": "Children of any age welcome; 7+ charged as adults; no cots/extra beds",
+  "gender_policy": "mixed",
+  "cluster_scores": [
+    {
+      "cluster_id": "c006",
+      "extra_direct": true,
+      "extra_points": 9
+    }
+  ],
+  "base_score": {
+    "D": 35.4,
+    "C": 25.4,
+    "A": 16.9,
+    "F": 0,
+    "R": 10.2,
+    "total": 87.9,
+    "computed_on": "2026-12-17"
+  }
+}

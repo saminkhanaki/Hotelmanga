@@ -1,0 +1,70 @@
+{
+  "id": "numazu-rider-house-shinchan",
+  "type": "hotel",
+  "country": "JP",
+  "status": "verified",
+  "sources": [
+    {
+      "url": "https://www.agoda.com/h23141608/hotel/hakone-jp.html",
+      "supports": "Agoda property page: photos/rating/times/house rules | Maps place page: address/category/location/open status",
+      "accessed": "2026-12-17"
+    },
+    {
+      "url": "https://www.google.com/maps/place/%E6%B2%BC%E6%B4%A5%E3%83%A9%E3%82%A4%E3%83%80%E3%83%BC%E3%83%8F%E3%82%A6%E3%82%B9+%E3%81%97%E3%82%93%E3%81%A1%E3%82%83%E3%82%93/@35.0916901,138.8539813,17z/data=!3m1!4b1!4m6!3m5!1s0x60198fb55b982a73:0x798404178e31aa4c!8m2!3d35.0916901!4d138.8539813!16s%2Fg%2F11m9wslv6_?hl=en",
+      "supports": "Agoda property page: photos/rating/times/house rules | Maps place page: address/category/location/open status",
+      "accessed": "2026-12-17"
+    }
+  ],
+  "verified_by": "Samin",
+  "verified_on": "2026-12-17",
+  "updated": "2026-12-17",
+  "notes": "Check-in from 14:00 / check-out until 12:00 (Agoda). 5.97 km from centre. Agoda lists pets as not allowed. Agoda plan check: no bookable plan returned. Extra point: ryokan",
+  "name_en": "Numazu Rider House Shinchan",
+  "categories": [
+    "anime-pilgrimage",
+    "ryokan"
+  ],
+  "prefecture": "Shizuoka",
+  "city": "Numazu",
+  "lat": 35.0916901,
+  "lng": 138.8539813,
+  "coord_source": "maps-link",
+  "agoda_hotel_id": 28281976,
+  "guest_rating": {
+    "platform": "Agoda",
+    "score": 9.2,
+    "reviews": 111,
+    "source_url": "https://www.agoda.com/h23141608/hotel/hakone-jp.html"
+  },
+  "booking": {
+    "booking_url": null,
+    "agoda_url": "https://www.agoda.com/h23141608/hotel/hakone-jp.html",
+    "trip_url": null,
+    "hotels_url": null
+  },
+  "anime_ids": [
+    "love-live-sunshine"
+  ],
+  "listed_on_stay": false,
+  "pet_friendly": false,
+  "allows_children": true,
+  "is_capsule": false,
+  "children_note": "Agoda states children older than 17 years are welcome.",
+  "gender_policy": "mixed",
+  "cluster_scores": [
+    {
+      "cluster_id": "c032",
+      "extra_direct": false,
+      "extra_points": 2
+    }
+  ],
+  "base_score": {
+    "D": 8.9,
+    "C": 5.2,
+    "A": 11.3,
+    "F": 0,
+    "R": 11.9,
+    "total": 37.3,
+    "computed_on": "2026-12-17"
+  }
+}

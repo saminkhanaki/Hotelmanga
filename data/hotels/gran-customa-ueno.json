@@ -1,0 +1,66 @@
+{
+  "id": "gran-customa-ueno",
+  "type": "hotel",
+  "country": "JP",
+  "status": "verified",
+  "sources": [
+    {
+      "url": "https://www.google.com/maps/place/Gran+Customa+Ueno/data=!4m10!3m9!1s0x60188e9f0b583e71:0xe432c181ce89cdd!5m2!4m1!1i2!8m2!3d35.709407!4d139.775746!16s%2Fg%2F11c3k9k53b!19sChIJcT5YC5-OGGAR3ZzoHBgsQw4?authuser=0",
+      "supports": "Google Maps place page: address, category, check-in and check-out times",
+      "accessed": "2026-12-17"
+    }
+  ],
+  "verified_by": "Samin",
+  "verified_on": "2026-12-17",
+  "updated": "2026-12-17",
+  "notes": "Check-in 14:00–23:30. Check-out 11:00. Extra point: capsule sleep-cabin",
+  "name_en": "Gran Customa Ueno",
+  "categories": [
+    "anime-pilgrimage",
+    "capsule-cyberpunk"
+  ],
+  "prefecture": "Tokyo",
+  "city": "Taito",
+  "lat": 35.709407,
+  "lng": 139.775746,
+  "coord_source": "maps-link",
+  "agoda_hotel_id": 3072924,
+  "guest_rating": {
+    "platform": "Agoda",
+    "score": 8.4,
+    "reviews": 333,
+    "source_url": "https://www.agoda.com/partners/partnersearch.aspx?hid=3072924"
+  },
+  "booking": {
+    "booking_url": null,
+    "agoda_url": "https://www.agoda.com/partners/partnersearch.aspx?hid=3072924",
+    "trip_url": null,
+    "hotels_url": null
+  },
+  "anime_ids": [
+    "death-note",
+    "suzume"
+  ],
+  "listed_on_stay": false,
+  "pet_friendly": false,
+  "allows_children": false,
+  "is_capsule": true,
+  "children_note": "Children not allowed",
+  "gender_policy": "mixed",
+  "cluster_scores": [
+    {
+      "cluster_id": "c005",
+      "extra_direct": false,
+      "extra_points": 2
+    }
+  ],
+  "base_score": {
+    "D": 35.2,
+    "C": 20.6,
+    "A": 12.7,
+    "F": 0,
+    "R": 8.7,
+    "total": 77.2,
+    "computed_on": "2026-12-17"
+  }
+}

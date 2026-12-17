@@ -1,0 +1,71 @@
+{
+  "id": "yutoria-resort-hidatakayama",
+  "type": "hotel",
+  "country": "JP",
+  "status": "verified",
+  "sources": [
+    {
+      "url": "https://www.google.com/maps/place/Yutoria+Resort+Hidatakayama/@36.1542501,137.2583551,17z/data=!4m2!3m1!1s0x6002a50039261b45:0xa0ff8ced8e2b5147",
+      "supports": "Maps: address, category, rating and times | Booking.com: house rules",
+      "accessed": "2026-12-17"
+    },
+    {
+      "url": "https://www.booking.com/hotel/jp/yutoriarizoto-fei-tuo-gao-shan.en-gb.html",
+      "supports": "Maps: address, category, rating and times | Booking.com: house rules",
+      "accessed": "2026-12-17"
+    }
+  ],
+  "verified_by": "Samin",
+  "verified_on": "2026-12-17",
+  "updated": "2026-12-17",
+  "notes": "Check-in 15:00 / check-out 11:00 (Booking.com). 11.11 km from centre. Extra point: ordinary hotel",
+  "name_en": "Yutoria Resort Hidatakayama",
+  "name_jp": "ユトリアリゾート飛騨高山",
+  "categories": [
+    "anime-pilgrimage",
+    "general"
+  ],
+  "prefecture": "Gifu",
+  "city": "Takayama",
+  "lat": 36.1542501,
+  "lng": 137.2583551,
+  "coord_source": "maps-link",
+  "agoda_hotel_id": 86396057,
+  "guest_rating": {
+    "platform": "Agoda",
+    "score": 8.9,
+    "reviews": 845,
+    "source_url": "https://www.agoda.com/yutoria-resort-hida-takayama/hotel/takayama-jp.html"
+  },
+  "booking": {
+    "booking_url": null,
+    "agoda_url": "https://www.agoda.com/yutoria-resort-hida-takayama/hotel/takayama-jp.html",
+    "trip_url": null,
+    "hotels_url": null
+  },
+  "anime_ids": [
+    "your-name"
+  ],
+  "listed_on_stay": false,
+  "pet_friendly": false,
+  "allows_children": true,
+  "is_capsule": false,
+  "children_note": "Booking.com lists children of any age as welcome. Children aged 12 and over are charged as adults; no cots or extra beds.",
+  "gender_policy": "mixed",
+  "cluster_scores": [
+    {
+      "cluster_id": "c009",
+      "extra_direct": false,
+      "extra_points": 0
+    }
+  ],
+  "base_score": {
+    "D": 30,
+    "C": 13.4,
+    "A": 11.7,
+    "F": 0,
+    "R": 12.4,
+    "total": 67.5,
+    "computed_on": "2026-12-17"
+  }
+}

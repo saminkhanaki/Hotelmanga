@@ -1,0 +1,76 @@
+{
+  "id": "homm-stay-nagi-sanjo-kyoto-by-banyan-group",
+  "type": "hotel",
+  "country": "JP",
+  "status": "verified",
+  "sources": [
+    {
+      "url": "https://www.agoda.com/nagi-kyoto-sanjo_2/hotel/kyoto-jp.html",
+      "supports": "Agoda: rooms/photos/house rules | Maps: address/category/location | hotel website: house rules",
+      "accessed": "2026-12-17"
+    },
+    {
+      "url": "https://www.google.com/maps/place/Homm+Stay+Nagi+Sanjo+Kyoto/@35.0091503,135.75522229999999,17z/data=!3m1!4b1!4m6!3m5!1s0x60010883db4a3fd1:0xed597e8256d120e4!8m2!3d35.0091503!4d135.75522229999999!16s%2Fg%2F11h1dspm5l?hl=en",
+      "supports": "Agoda: rooms/photos/house rules | Maps: address/category/location | hotel website: house rules",
+      "accessed": "2026-12-17"
+    },
+    {
+      "url": "https://www.withbanyan.com/homm-stay-nagi-sanjo-kyoto",
+      "supports": "Agoda: rooms/photos/house rules | Maps: address/category/location | hotel website: house rules",
+      "accessed": "2026-12-17"
+    }
+  ],
+  "verified_by": "Samin",
+  "verified_on": "2026-12-17",
+  "updated": "2026-12-17",
+  "notes": "Check-in from 15:00 / check-out until 11:00 (Agoda). 0.51 km from centre. Second source: hotel website checked. Agoda lists a smoke-free property. Extra point: ordinary hotel",
+  "name_en": "Homm Stay Nagi Sanjo Kyoto By Banyan Group",
+  "categories": [
+    "anime-pilgrimage",
+    "general"
+  ],
+  "prefecture": "Kyoto",
+  "city": "Kyoto",
+  "lat": 35.0091503,
+  "lng": 135.75522229999999,
+  "coord_source": "maps-link",
+  "agoda_hotel_id": 6912271,
+  "guest_rating": {
+    "platform": "Agoda",
+    "score": 9.1,
+    "reviews": 305,
+    "source_url": "https://www.agoda.com/nagi-kyoto-sanjo_2/hotel/kyoto-jp.html"
+  },
+  "booking": {
+    "booking_url": null,
+    "agoda_url": "https://www.agoda.com/nagi-kyoto-sanjo_2/hotel/kyoto-jp.html",
+    "trip_url": null,
+    "hotels_url": null
+  },
+  "anime_ids": [
+    "demon-slayer",
+    "k-on"
+  ],
+  "listed_on_stay": false,
+  "pet_friendly": false,
+  "allows_children": true,
+  "is_capsule": false,
+  "children_note": "Agoda lists children of any age as welcome.",
+  "gender_policy": "mixed",
+  "cluster_scores": [
+    {
+      "cluster_id": "c014",
+      "extra_direct": false,
+      "extra_points": 0
+    }
+  ],
+  "base_score": {
+    "D": 32.8,
+    "C": 16.5,
+    "A": 17.3,
+    "F": 0,
+    "R": 13.3,
+    "total": 79.8,
+    "computed_on": "2026-12-17"
+  }
+}

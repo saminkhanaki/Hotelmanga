@@ -1,0 +1,80 @@
+{
+  "id": "sanco-inn-nagoya-nishiki",
+  "type": "hotel",
+  "country": "JP",
+  "status": "verified",
+  "sources": [
+    {
+      "url": "https://www.agoda.com/sanco-inn-nagoya-nishiki_3/hotel/nagoya-jp.html",
+      "supports": "Agoda: photos/rating/times/rules | Maps: address/category/location/open status | property site: pet/children rules | Booking.com: policy cross-check",
+      "accessed": "2026-12-17"
+    },
+    {
+      "url": "https://www.google.com/maps/place/Sanco+Inn+Nagoya+Nishiki+Shiki+no+Yu/@35.1717286,136.9056721,17z/data=!3m1!4b1!4m6!3m5!1s0x600370d5a582f301:0x8e2e8aff0d2b80e4!8m2!3d35.1717286!4d136.9056721!16s%2Fg%2F1ptxb59nz?hl=en",
+      "supports": "Agoda: photos/rating/times/rules | Maps: address/category/location/open status | property site: pet/children rules | Booking.com: policy cross-check",
+      "accessed": "2026-12-17"
+    },
+    {
+      "url": "https://www.sanco-inn.co.jp/nishiki/",
+      "supports": "Agoda: photos/rating/times/rules | Maps: address/category/location/open status | property site: pet/children rules | Booking.com: policy cross-check",
+      "accessed": "2026-12-17"
+    },
+    {
+      "url": "https://www.booking.com/hotel/jp/sanco-inn-nagoya-nishiki.html",
+      "supports": "Agoda: photos/rating/times/rules | Maps: address/category/location/open status | property site: pet/children rules | Booking.com: policy cross-check",
+      "accessed": "2026-12-17"
+    }
+  ],
+  "verified_by": "Samin",
+  "verified_on": "2026-12-17",
+  "updated": "2026-12-17",
+  "notes": "Check-in from 15:00 / check-out until 10:00 (Agoda). 3.43 km from centre. Agoda lists pets as not allowed. Service animals are welcome; ordinary pets are not. Booking.com: Booking.com lists pets as not allowed. Agoda plan: Standard Double Room - Smoking (Max 2 adults); children allowed; extra bed required. Extra point: ordinary hotel",
+  "name_en": "Sanco Inn Nagoya Nishiki",
+  "categories": [
+    "anime-pilgrimage",
+    "general"
+  ],
+  "prefecture": "Aichi",
+  "city": "Nagoya",
+  "lat": 35.1717286,
+  "lng": 136.9056721,
+  "coord_source": "maps-link",
+  "agoda_hotel_id": 3601628,
+  "guest_rating": {
+    "platform": "Agoda",
+    "score": 8.6,
+    "reviews": 2673,
+    "source_url": "https://www.agoda.com/sanco-inn-nagoya-nishiki_3/hotel/nagoya-jp.html"
+  },
+  "booking": {
+    "booking_url": null,
+    "agoda_url": "https://www.agoda.com/sanco-inn-nagoya-nishiki_3/hotel/nagoya-jp.html",
+    "trip_url": null,
+    "hotels_url": null
+  },
+  "anime_ids": [
+    "princess-mononoke"
+  ],
+  "listed_on_stay": false,
+  "pet_friendly": false,
+  "allows_children": true,
+  "is_capsule": false,
+  "children_note": "Agoda lists children of any age as welcome. The property site adds that co-sleeping rules are mentioned; free child-stay conditions are mentioned. Booking.com: Booking.com lists children of all ages as welcome. children aged 6 and above are charged as adults.",
+  "gender_policy": "mixed",
+  "cluster_scores": [
+    {
+      "cluster_id": "c027",
+      "extra_direct": false,
+      "extra_points": 0
+    }
+  ],
+  "base_score": {
+    "D": 22.9,
+    "C": 3.4,
+    "A": 9.7,
+    "F": 0,
+    "R": 10.3,
+    "total": 46.2,
+    "computed_on": "2026-12-17"
+  }
+}

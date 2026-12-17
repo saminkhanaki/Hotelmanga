@@ -1,0 +1,74 @@
+{
+  "id": "tokyu-stay-aoyama-premier",
+  "type": "hotel",
+  "country": "JP",
+  "status": "verified",
+  "sources": [
+    {
+      "url": "https://www.google.com/maps/place/Tokyu+Stay+Aoyama+Premier/data=!4m10!3m9!1s0x60188c9c296736c3:0x204102d71b1ac63!5m2!4m1!1i2!8m2!3d35.6688037!4d139.7169495!16s%2Fg%2F1z44bwz1c!19sChIJwzZnKZyMGGARY6yxcS0QBAI?authuser=0",
+      "supports": "Google Maps place page: address, category, check-in and check-out times",
+      "accessed": "2026-12-17"
+    }
+  ],
+  "verified_by": "Samin",
+  "verified_on": "2026-12-17",
+  "updated": "2026-12-17",
+  "notes": "Check-in 15:00. Check-out 10:00. Check-in 15:00. Check-out 10:00. Extra point: ordinary hotel",
+  "name_en": "Tokyu Stay Aoyama Premier",
+  "categories": [
+    "anime-pilgrimage",
+    "general"
+  ],
+  "prefecture": "Tokyo",
+  "city": "Minato",
+  "lat": 35.6688037,
+  "lng": 139.7169495,
+  "coord_source": "maps-link",
+  "agoda_hotel_id": 271708,
+  "guest_rating": {
+    "platform": "Agoda",
+    "score": 8.6,
+    "reviews": 2248,
+    "source_url": "https://www.agoda.com/partners/partnersearch.aspx?hid=271708"
+  },
+  "booking": {
+    "booking_url": null,
+    "agoda_url": "https://www.agoda.com/partners/partnersearch.aspx?hid=271708",
+    "trip_url": null,
+    "hotels_url": null
+  },
+  "anime_ids": [
+    "bocchi-the-rock",
+    "death-note",
+    "jujutsu-kaisen",
+    "weathering-with-you",
+    "your-name"
+  ],
+  "listed_on_stay": false,
+  "pet_friendly": false,
+  "allows_children": true,
+  "is_capsule": false,
+  "children_note": "Children of any age welcome; 7+ charged as adults; no cots/extra beds",
+  "gender_policy": "mixed",
+  "cluster_scores": [
+    {
+      "cluster_id": "c006",
+      "extra_direct": false,
+      "extra_points": 0
+    },
+    {
+      "cluster_id": "c007",
+      "extra_direct": false,
+      "extra_points": 0
+    }
+  ],
+  "base_score": {
+    "D": 39.2,
+    "C": 25.4,
+    "A": 13.3,
+    "F": 0,
+    "R": 9.4,
+    "total": 87.4,
+    "computed_on": "2026-12-17"
+  }
+}

@@ -1,0 +1,65 @@
+{
+  "id": "anshin-oyado-tokyo-man-shinjuku",
+  "type": "hotel",
+  "country": "JP",
+  "status": "verified",
+  "sources": [
+    {
+      "url": "https://www.google.com/maps/place/Anshin+Oyado+Tokyo+Man+Shinjuku/data=!4m10!3m9!1s0x60188cdae9ffc227:0xc037a10e87f026fa!5m2!4m1!1i2!8m2!3d35.6892851!4d139.7028627!16s%2Fg%2F11b6hgdsty!19sChIJJ8L_6dqMGGAR-ibwhw6hN8A?authuser=0",
+      "supports": "Google Maps place page: address, category, check-in and check-out times",
+      "accessed": "2026-12-17"
+    }
+  ],
+  "verified_by": "Samin",
+  "verified_on": "2026-12-17",
+  "updated": "2026-12-17",
+  "notes": "Check-in 15:00. Check-out 12:00. Extra point: capsule hotel men-only",
+  "name_en": "Anshin Oyado Tokyo Man Shinjuku",
+  "categories": [
+    "anime-pilgrimage",
+    "capsule-cyberpunk"
+  ],
+  "prefecture": "Tokyo",
+  "city": "Shinjuku",
+  "lat": 35.6892851,
+  "lng": 139.7028627,
+  "coord_source": "maps-link",
+  "agoda_hotel_id": 762741,
+  "guest_rating": {
+    "platform": "Agoda",
+    "score": 9.1,
+    "reviews": 5002,
+    "source_url": "https://www.agoda.com/partners/partnersearch.aspx?hid=762741"
+  },
+  "booking": {
+    "booking_url": null,
+    "agoda_url": "https://www.agoda.com/partners/partnersearch.aspx?hid=762741",
+    "trip_url": null,
+    "hotels_url": null
+  },
+  "anime_ids": [
+    "bocchi-the-rock"
+  ],
+  "listed_on_stay": false,
+  "pet_friendly": false,
+  "allows_children": false,
+  "is_capsule": true,
+  "children_note": "Children not allowed; minimum age 18 (under 18 cannot stay)",
+  "gender_policy": "men-only",
+  "cluster_scores": [
+    {
+      "cluster_id": "c007",
+      "extra_direct": false,
+      "extra_points": 2
+    }
+  ],
+  "base_score": {
+    "D": 34.5,
+    "C": 25.4,
+    "A": 15.8,
+    "F": 0,
+    "R": 11.2,
+    "total": 87,
+    "computed_on": "2026-12-17"
+  }
+}

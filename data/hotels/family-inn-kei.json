@@ -1,0 +1,77 @@
+{
+  "id": "family-inn-kei",
+  "type": "hotel",
+  "country": "JP",
+  "status": "verified",
+  "sources": [
+    {
+      "url": "https://www.agoda.com/family-inn-kei-h9409852/hotel/kyoto-jp.html",
+      "supports": "Agoda: rooms/photos/rules | Maps: address/open status | property site: pet/children",
+      "accessed": "2026-12-17"
+    },
+    {
+      "url": "https://www.google.com/maps/place/Family+inn+Kei/@34.979599199999996,135.7656857,17z/data=!3m1!4b1!4m6!3m5!1s0x60010f4ad6c62d6f:0x283ec56727ed7e56!8m2!3d34.979599199999996!4d135.7656857!16s%2Fg%2F11h0x9mx7t?hl=en",
+      "supports": "Agoda: rooms/photos/rules | Maps: address/open status | property site: pet/children",
+      "accessed": "2026-12-17"
+    },
+    {
+      "url": "https://keiyama-s.storeinfo.jp/",
+      "supports": "Agoda: rooms/photos/rules | Maps: address/open status | property site: pet/children",
+      "accessed": "2026-12-17"
+    }
+  ],
+  "verified_by": "Samin",
+  "verified_on": "2026-12-17",
+  "updated": "2026-12-17",
+  "notes": "Check-in from 15:00 / check-out until 10:00 (Agoda). 5.32 km from centre. Agoda lists pets as not allowed. Agoda plan: Superior Twin Room 402 (Max 3 adults); no children on this plan; extra bed required for children. Extra point: ordinary hotel",
+  "name_en": "Family inn KEI",
+  "categories": [
+    "anime-pilgrimage",
+    "general"
+  ],
+  "prefecture": "Kyoto",
+  "city": "Kyoto",
+  "lat": 34.979599199999996,
+  "lng": 135.7656857,
+  "coord_source": "maps-link",
+  "agoda_hotel_id": 28934552,
+  "guest_rating": {
+    "platform": "Agoda",
+    "score": 9.2,
+    "reviews": 49,
+    "source_url": "https://www.agoda.com/family-inn-kei-h9409852/hotel/kyoto-jp.html"
+  },
+  "booking": {
+    "booking_url": null,
+    "agoda_url": "https://www.agoda.com/family-inn-kei-h9409852/hotel/kyoto-jp.html",
+    "trip_url": null,
+    "hotels_url": null
+  },
+  "anime_ids": [
+    "demon-slayer",
+    "k-on",
+    "sound-euphonium"
+  ],
+  "listed_on_stay": false,
+  "pet_friendly": false,
+  "allows_children": true,
+  "is_capsule": false,
+  "children_note": "Agoda lists children of any age as welcome. Agoda adds: infants under 1 year stay free when sharing existing bedding; a cot or crib may be requested subject to availability; children aged 1 and older require an extra bed; an extra bed carries an additional charge; the plan check shows children are not accepted on Superior Twin Room 402.",
+  "gender_policy": "mixed",
+  "cluster_scores": [
+    {
+      "cluster_id": "c022",
+      "extra_direct": false,
+      "extra_points": 0
+    }
+  ],
+  "base_score": {
+    "D": 22.1,
+    "C": 12.8,
+    "A": 15.9,
+    "F": 0,
+    "R": 10.2,
+    "total": 61,
+    "computed_on": "2026-12-17"
+  }
+}

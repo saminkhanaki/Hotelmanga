@@ -1,0 +1,75 @@
+{
+  "id": "y-pub-hostel-tottori",
+  "type": "hotel",
+  "country": "JP",
+  "status": "verified",
+  "sources": [
+    {
+      "url": "https://www.agoda.com/y-pub-hostel/hotel/hawai-cho-jp.html",
+      "supports": "Agoda: rooms/photos/rules | Maps: address/open status | property site: pet/children",
+      "accessed": "2026-12-17"
+    },
+    {
+      "url": "https://www.google.com/maps/place/Y+Pub%26Hostel+TOTTORI/@35.496368,134.2252953,17z/data=!3m1!4b1!4m6!3m5!1s0x35558fc3eaf6ab0b:0xb1ea60dcec198c8f!8m2!3d35.496368!4d134.2252953!16s%2Fg%2F11cjhzf3yc?hl=en",
+      "supports": "Agoda: rooms/photos/rules | Maps: address/open status | property site: pet/children",
+      "accessed": "2026-12-17"
+    },
+    {
+      "url": "http://y-tottori.com/",
+      "supports": "Agoda: rooms/photos/rules | Maps: address/open status | property site: pet/children",
+      "accessed": "2026-12-17"
+    }
+  ],
+  "verified_by": "Samin",
+  "verified_on": "2026-12-17",
+  "updated": "2026-12-17",
+  "notes": "Check-in from 17:00 / check-out until 10:00 (Agoda). 4.69 km from centre. Agoda lists pets as not allowed. Agoda plan: Queen Room (Max 2 adults); children allowed on plan; extra bed required for children. Extra point: ordinary hotel",
+  "name_en": "Y Pub & Hostel Tottori",
+  "categories": [
+    "anime-pilgrimage",
+    "general"
+  ],
+  "prefecture": "Tottori",
+  "city": "Tottori",
+  "lat": 35.496368,
+  "lng": 134.2252953,
+  "coord_source": "maps-link",
+  "agoda_hotel_id": 1230600,
+  "guest_rating": {
+    "platform": "Agoda",
+    "score": 8.4,
+    "reviews": 116,
+    "source_url": "https://www.agoda.com/y-pub-hostel/hotel/hawai-cho-jp.html"
+  },
+  "booking": {
+    "booking_url": null,
+    "agoda_url": "https://www.agoda.com/y-pub-hostel/hotel/hawai-cho-jp.html",
+    "trip_url": null,
+    "hotels_url": null
+  },
+  "anime_ids": [
+    "detective-conan"
+  ],
+  "listed_on_stay": false,
+  "pet_friendly": false,
+  "allows_children": true,
+  "is_capsule": false,
+  "children_note": "Agoda states children older than 6 years are welcome.",
+  "gender_policy": "mixed",
+  "cluster_scores": [
+    {
+      "cluster_id": "c023",
+      "extra_direct": false,
+      "extra_points": 0
+    }
+  ],
+  "base_score": {
+    "D": 32.7,
+    "C": 2.6,
+    "A": 16.7,
+    "F": 0,
+    "R": 9,
+    "total": 60.9,
+    "computed_on": "2026-12-17"
+  }
+}

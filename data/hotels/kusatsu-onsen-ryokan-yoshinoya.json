@@ -1,0 +1,76 @@
+{
+  "id": "kusatsu-onsen-ryokan-yoshinoya",
+  "type": "hotel",
+  "country": "JP",
+  "status": "verified",
+  "sources": [
+    {
+      "url": "https://www.agoda.com/kusatsu-onsen-ryokan-yoshinoya/hotel/kusatsu-jp.html",
+      "supports": "Agoda: photos/rating/times/rules | Maps: address/category/location/status | official site: pet/children rules",
+      "accessed": "2026-12-17"
+    },
+    {
+      "url": "https://www.google.com/maps/place/Yoshinoya/@36.622023399999996,138.5971437,17z/data=!3m1!4b1!4m6!3m5!1s0x601de655316b719b:0xba1fec13588878a5!8m2!3d36.622023399999996!4d138.5971437!16s%2Fg%2F1tlw94jx?hl=en",
+      "supports": "Agoda: photos/rating/times/rules | Maps: address/category/location/status | official site: pet/children rules",
+      "accessed": "2026-12-17"
+    },
+    {
+      "url": "https://yoshinoya932.com/",
+      "supports": "Agoda: photos/rating/times/rules | Maps: address/category/location/status | official site: pet/children rules",
+      "accessed": "2026-12-17"
+    }
+  ],
+  "verified_by": "Samin",
+  "verified_on": "2026-12-17",
+  "updated": "2026-12-17",
+  "notes": "Check-in from 15:00 / check-out until 10:00 (Agoda). 6.60 km from centre. The property site states that pets are not accepted for stays. Service animals are welcome; ordinary pets are not. Agoda plan: Standard Twin room, No view, Non-smoking (Small double bed) (Max 2 adults); the property rule bars children, so plan-level child flags are not used. Booking.com blocked access; Trip.com property page not matched without a browser. Extra point: strong ryokan",
+  "name_en": "Kusatsu Onsen Ryokan Yoshinoya",
+  "categories": [
+    "anime-pilgrimage",
+    "ryokan"
+  ],
+  "prefecture": "Gunma",
+  "city": "Kusatsu",
+  "lat": 36.622023399999996,
+  "lng": 138.5971437,
+  "coord_source": "maps-link",
+  "agoda_hotel_id": 813290,
+  "guest_rating": {
+    "platform": "Agoda",
+    "score": 8.5,
+    "reviews": 770,
+    "source_url": "https://www.agoda.com/kusatsu-onsen-ryokan-yoshinoya/hotel/kusatsu-jp.html"
+  },
+  "booking": {
+    "booking_url": null,
+    "agoda_url": "https://www.agoda.com/kusatsu-onsen-ryokan-yoshinoya/hotel/kusatsu-jp.html",
+    "trip_url": null,
+    "hotels_url": null
+  },
+  "anime_ids": [
+    "demon-slayer",
+    "spirited-away"
+  ],
+  "listed_on_stay": false,
+  "pet_friendly": false,
+  "allows_children": false,
+  "is_capsule": false,
+  "children_note": "Agoda states a minimum guest age of 18 years, so children are not accepted under that rule. The property site FAQ addresses room types and pets but states no child exemption; the Agoda minimum-age rule is used.",
+  "gender_policy": "mixed",
+  "cluster_scores": [
+    {
+      "cluster_id": "c036",
+      "extra_direct": false,
+      "extra_points": 3
+    }
+  ],
+  "base_score": {
+    "D": 31.7,
+    "C": 1.5,
+    "A": 20,
+    "F": 0,
+    "R": 10.7,
+    "total": 63.9,
+    "computed_on": "2026-12-17"
+  }
+}

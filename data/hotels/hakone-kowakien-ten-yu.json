@@ -1,0 +1,75 @@
+{
+  "id": "hakone-kowakien-ten-yu",
+  "type": "hotel",
+  "country": "JP",
+  "status": "verified",
+  "sources": [
+    {
+      "url": "https://www.agoda.com/hakone-kowakien-ten-yu/hotel/hakone-jp.html",
+      "supports": "Agoda: rooms/photos/rules | Maps: address/category/location | property site: pet/children rules",
+      "accessed": "2026-12-17"
+    },
+    {
+      "url": "https://www.google.com/maps/place/Hakone+Kowakien+Ten-yu/@35.238667,139.04422,17z/data=!3m1!4b1!4m6!3m5!1s0x6019a20630b0f085:0x958d4d0a9819625b!8m2!3d35.238667!4d139.04422!16s%2Fg%2F11cmylhj3h?hl=en",
+      "supports": "Agoda: rooms/photos/rules | Maps: address/category/location | property site: pet/children rules",
+      "accessed": "2026-12-17"
+    },
+    {
+      "url": "https://www.ten-yu.com/",
+      "supports": "Agoda: rooms/photos/rules | Maps: address/category/location | property site: pet/children rules",
+      "accessed": "2026-12-17"
+    }
+  ],
+  "verified_by": "Samin",
+  "verified_on": "2026-12-17",
+  "updated": "2026-12-17",
+  "notes": "Check-in from 15:00 / check-out until 11:00 (Agoda). 3.51 km from centre. Agoda lists pets as not allowed. Service animals welcome (Agoda); ordinary pets not allowed. Agoda plan (2027-02-01): Superior Room with Open-Air Bath - Buffet Dinner Entry from 05:00 PM to 05:30 PM (Max 2 adults); children allowed; extra bed required for children. Extra point: ordinary hotel",
+  "name_en": "Hakone Kowakien TEN-YU",
+  "categories": [
+    "anime-pilgrimage",
+    "general"
+  ],
+  "prefecture": "Kanagawa",
+  "city": "Hakone",
+  "lat": 35.238667,
+  "lng": 139.04422,
+  "coord_source": "maps-link",
+  "agoda_hotel_id": 1410571,
+  "guest_rating": {
+    "platform": "Agoda",
+    "score": 9.1,
+    "reviews": 4083,
+    "source_url": "https://www.agoda.com/hakone-kowakien-ten-yu/hotel/hakone-jp.html"
+  },
+  "booking": {
+    "booking_url": null,
+    "agoda_url": "https://www.agoda.com/hakone-kowakien-ten-yu/hotel/hakone-jp.html",
+    "trip_url": null,
+    "hotels_url": null
+  },
+  "anime_ids": [
+    "neon-genesis-evangelion"
+  ],
+  "listed_on_stay": false,
+  "pet_friendly": false,
+  "allows_children": true,
+  "is_capsule": false,
+  "children_note": "Agoda lists children of any age as welcome. Agoda adds: infants under 1 yr stay free with existing bedding; cot/crib on request subject to availability; children aged 1+ need an extra bed; extra beds may cost more. Property site lists child rates: elementary 7-12 at 80% of adult, ages 3-6 with meals at 60%, preschool bed-sharing without meals at a 3,000 yen facility fee, and under 3 free.",
+  "gender_policy": "mixed",
+  "cluster_scores": [
+    {
+      "cluster_id": "c018",
+      "extra_direct": false,
+      "extra_points": 0
+    }
+  ],
+  "base_score": {
+    "D": 33.2,
+    "C": 5.9,
+    "A": 13.5,
+    "F": 0,
+    "R": 13.3,
+    "total": 65.9,
+    "computed_on": "2026-12-17"
+  }
+}

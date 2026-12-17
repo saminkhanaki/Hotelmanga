@@ -1,0 +1,70 @@
+{
+  "id": "hyatt-regency-hakone-resort-and-spa",
+  "type": "hotel",
+  "country": "JP",
+  "status": "verified",
+  "sources": [
+    {
+      "url": "https://www.agoda.com/hyatt-regency-hakone-resort-spa/hotel/hakone-jp.html",
+      "supports": "Agoda: rooms/photos/rules | Maps: address/category/location",
+      "accessed": "2026-12-17"
+    },
+    {
+      "url": "https://www.google.com/maps/place/Hyatt+Regency+Hakone+Resort+and+Spa/@35.2501045,139.03735849999998,17z/data=!3m1!4b1!4m6!3m5!1s0x60199f5628b33b6f:0xa98f29fc4c3161c7!8m2!3d35.2501045!4d139.03735849999998!16s%2Fg%2F1z3t25tcf?hl=en",
+      "supports": "Agoda: rooms/photos/rules | Maps: address/category/location",
+      "accessed": "2026-12-17"
+    }
+  ],
+  "verified_by": "Samin",
+  "verified_on": "2026-12-17",
+  "updated": "2026-12-17",
+  "notes": "Check-in from 15:00 / check-out until 12:00 (Agoda). 3.53 km from centre. Agoda room listings include a 2 Twin Beds Dog Friendly Deluxe room; the official site could not be opened and Booking.com had no usable listing, so fee, size limit and vaccination rules were not found; confirm pet conditions with the hotel. Agoda plan (2027-02-01): 2 Twin Beds (Max 2 adults); children allowed; free band 0-12 yrs; extra bed required for children. Extra point: ordinary hotel",
+  "name_en": "Hyatt Regency Hakone Resort And Spa",
+  "categories": [
+    "anime-pilgrimage",
+    "general"
+  ],
+  "prefecture": "Kanagawa",
+  "city": "Hakone",
+  "lat": 35.2501045,
+  "lng": 139.03735849999998,
+  "coord_source": "maps-link",
+  "agoda_hotel_id": 89429,
+  "guest_rating": {
+    "platform": "Agoda",
+    "score": 8.8,
+    "reviews": 240,
+    "source_url": "https://www.agoda.com/hyatt-regency-hakone-resort-spa/hotel/hakone-jp.html"
+  },
+  "booking": {
+    "booking_url": null,
+    "agoda_url": "https://www.agoda.com/hyatt-regency-hakone-resort-spa/hotel/hakone-jp.html",
+    "trip_url": null,
+    "hotels_url": null
+  },
+  "anime_ids": [
+    "neon-genesis-evangelion"
+  ],
+  "listed_on_stay": false,
+  "pet_friendly": true,
+  "allows_children": true,
+  "is_capsule": false,
+  "children_note": "Agoda lists children of any age as welcome. Agoda adds: infants aged 0-5 yrs stay free with existing bedding; cot/crib on request subject to availability; children aged 6-12 yrs stay free with existing bedding; extra beds may cost more.",
+  "gender_policy": "mixed",
+  "cluster_scores": [
+    {
+      "cluster_id": "c018",
+      "extra_direct": false,
+      "extra_points": 0
+    }
+  ],
+  "base_score": {
+    "D": 33.2,
+    "C": 5.7,
+    "A": 16.7,
+    "F": 0,
+    "R": 11.9,
+    "total": 67.4,
+    "computed_on": "2026-12-17"
+  }
+}

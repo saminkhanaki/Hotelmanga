@@ -1,0 +1,80 @@
+{
+  "id": "syukubo-aso",
+  "type": "hotel",
+  "country": "JP",
+  "status": "verified",
+  "sources": [
+    {
+      "url": "https://www.agoda.com/shukubo-aso/hotel/kumamoto-jp.html",
+      "supports": "Agoda: photos/rating/times/rules | Maps: address/category/location/open status | Booking.com: policy cross-check",
+      "accessed": "2026-12-17"
+    },
+    {
+      "url": "https://www.google.com/maps/place/Syukubo+Aso/@32.932674999999996,131.07698059999998,17z/data=!3m1!4b1!4m6!3m5!1s0x354127012107c01f:0x19e537000e32d0cf!8m2!3d32.932674999999996!4d131.07698059999998!16s%2Fg%2F1tgxr9dz?hl=en",
+      "supports": "Agoda: photos/rating/times/rules | Maps: address/category/location/open status | Booking.com: policy cross-check",
+      "accessed": "2026-12-17"
+    },
+    {
+      "url": "https://www.booking.com/hotel/jp/shukubo-aso.html",
+      "supports": "Agoda: photos/rating/times/rules | Maps: address/category/location/open status | Booking.com: policy cross-check",
+      "accessed": "2026-12-17"
+    }
+  ],
+  "verified_by": "Samin",
+  "verified_on": "2026-12-17",
+  "updated": "2026-12-17",
+  "notes": "Check-in from 16:00 / check-out until 10:00 (Agoda). 37.24 km from centre. Agoda lists pets as not allowed. Booking.com: Booking.com lists pets as not allowed. Agoda plan: none returned. Check-in from 16:00 / check-out until 10:00 (Agoda). 6.39 km from centre. Agoda lists pets as not allowed. Booking.com: Booking.com lists pets as not allowed. Agoda plan: none returned. Extra point: strong ryokan",
+  "name_en": "Syukubo Aso",
+  "categories": [
+    "anime-pilgrimage",
+    "ryokan"
+  ],
+  "prefecture": "Kumamoto",
+  "city": "Aso",
+  "lat": 32.932674999999996,
+  "lng": 131.07698059999998,
+  "coord_source": "maps-link",
+  "agoda_hotel_id": 2392183,
+  "guest_rating": {
+    "platform": "Agoda",
+    "score": 9,
+    "reviews": 276,
+    "source_url": "https://www.agoda.com/shukubo-aso/hotel/kumamoto-jp.html"
+  },
+  "booking": {
+    "booking_url": null,
+    "agoda_url": "https://www.agoda.com/shukubo-aso/hotel/kumamoto-jp.html",
+    "trip_url": null,
+    "hotels_url": null
+  },
+  "anime_ids": [
+    "one-piece"
+  ],
+  "listed_on_stay": false,
+  "pet_friendly": false,
+  "allows_children": false,
+  "is_capsule": false,
+  "children_note": "Agoda states that children are not allowed at this property. Booking.com: Booking.com lists children as not allowed.",
+  "gender_policy": "mixed",
+  "cluster_scores": [
+    {
+      "cluster_id": "c026",
+      "extra_direct": false,
+      "extra_points": 3
+    },
+    {
+      "cluster_id": "c028",
+      "extra_direct": false,
+      "extra_points": 3
+    }
+  ],
+  "base_score": {
+    "D": 31.8,
+    "C": 1.5,
+    "A": 8,
+    "F": 0,
+    "R": 12.9,
+    "total": 54.2,
+    "computed_on": "2026-12-17"
+  }
+}

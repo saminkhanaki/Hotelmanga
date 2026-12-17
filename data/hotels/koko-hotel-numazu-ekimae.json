@@ -1,0 +1,80 @@
+{
+  "id": "koko-hotel-numazu-ekimae",
+  "type": "hotel",
+  "country": "JP",
+  "status": "verified",
+  "sources": [
+    {
+      "url": "https://www.agoda.com/hotel-miwa-numazu/hotel/gotenba-jp.html",
+      "supports": "Agoda property page: photos/rating/times/house rules | Maps place page: address/category/location/open status | Booking.com: house rules/pet and child policy cross-check | Trip.com: property policies cross-check",
+      "accessed": "2026-12-17"
+    },
+    {
+      "url": "https://www.google.com/maps/place/KOKO+HOTEL+NUMAZU+EKIMAE/@35.1051126,138.8597472,17z/data=!3m1!4b1!4m6!3m5!1s0x6019856786d112ef:0xe82ecadfff7bd730!8m2!3d35.1051126!4d138.8597472!16s%2Fg%2F1vd954bk?hl=en",
+      "supports": "Agoda property page: photos/rating/times/house rules | Maps place page: address/category/location/open status | Booking.com: house rules/pet and child policy cross-check | Trip.com: property policies cross-check",
+      "accessed": "2026-12-17"
+    },
+    {
+      "url": "https://www.booking.com/hotel/jp/miwa-numazu.html",
+      "supports": "Agoda property page: photos/rating/times/house rules | Maps place page: address/category/location/open status | Booking.com: house rules/pet and child policy cross-check | Trip.com: property policies cross-check",
+      "accessed": "2026-12-17"
+    },
+    {
+      "url": "https://www.trip.com/hotels/numazu-hotel-detail-5674726/koko-hotel-numazu-ekimae/",
+      "supports": "Agoda property page: photos/rating/times/house rules | Maps place page: address/category/location/open status | Booking.com: house rules/pet and child policy cross-check | Trip.com: property policies cross-check",
+      "accessed": "2026-12-17"
+    }
+  ],
+  "verified_by": "Samin",
+  "verified_on": "2026-12-17",
+  "updated": "2026-12-17",
+  "notes": "Check-in from 15:00 / check-out until 11:00 (Agoda). 7.13 km from centre. Agoda lists pets as not allowed. Booking.com lists pets as not allowed. Trip.com lists pets as not allowed. Agoda plan check: Semi-Double Smoking (Max 2 adults); children allowed on plan; extra bed required for children; plan terms mention Extra beds are dependent on the room you choose. Please check the individual room capacity for more details. Extra point: ordinary hotel",
+  "name_en": "KOKO Hotel Numazu Ekimae",
+  "categories": [
+    "anime-pilgrimage",
+    "general"
+  ],
+  "prefecture": "Shizuoka",
+  "city": "Numazu",
+  "lat": 35.1051126,
+  "lng": 138.8597472,
+  "coord_source": "maps-link",
+  "agoda_hotel_id": 80556230,
+  "guest_rating": {
+    "platform": "Agoda",
+    "score": 7.7,
+    "reviews": 112,
+    "source_url": "https://www.agoda.com/hotel-miwa-numazu/hotel/gotenba-jp.html"
+  },
+  "booking": {
+    "booking_url": null,
+    "agoda_url": "https://www.agoda.com/hotel-miwa-numazu/hotel/gotenba-jp.html",
+    "trip_url": null,
+    "hotels_url": null
+  },
+  "anime_ids": [
+    "love-live-sunshine"
+  ],
+  "listed_on_stay": false,
+  "pet_friendly": false,
+  "allows_children": true,
+  "is_capsule": false,
+  "children_note": "Agoda lists children of any age as welcome. Agoda adds: infants under 1 year stay free when sharing existing bedding; a cot or crib may be requested subject to availability; children aged 1 and older require an extra bed; an extra bed carries an additional charge. Booking.com lists children of all ages as welcome. extra-bed/crib availability is mentioned. no age restriction for check-in. Trip.com lists children of all ages as welcome.",
+  "gender_policy": "mixed",
+  "cluster_scores": [
+    {
+      "cluster_id": "c032",
+      "extra_direct": false,
+      "extra_points": 0
+    }
+  ],
+  "base_score": {
+    "D": 3.8,
+    "C": 4.8,
+    "A": 16.7,
+    "F": 0,
+    "R": 6.3,
+    "total": 31.6,
+    "computed_on": "2026-12-17"
+  }
+}
