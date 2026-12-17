@@ -59,7 +59,11 @@
   "visit_minutes": 25,
   "free_entry": true,
   "photo_rules": "Public bridge - keep the middle free for bikes and pedestrians.",
-  "nearest_hotel_ids": [],
+  "nearest_hotel_ids": [
+    "hotel-tavinos-kyoto",
+    "nara-hotel",
+    "quintessa-osaka-shinsaibashi"
+  ],
   "images": [],
   "notes": "scene reference: the walk to school (AniTabi anime pilgrimage map, Uji City collaboration page)"
 }

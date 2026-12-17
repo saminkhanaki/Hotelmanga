@@ -61,7 +61,7 @@ const kmBetween = (a, b) => {
 
 // ---------------------------------------------------------------- hotels
 const HOTEL_BANK_FIELDS = ['styles_confirmed', 'nightly_usd_min', 'nightly_usd_max', 'agoda_hotel_id', 'google_place_id', 'pet_friendly', 'allows_children',
-  'children_note', 'is_capsule', 'gender_policy', 'nearest_station', 'station_walk_min', 'checkin_note', 'luggage_note'];
+  'children_note', 'is_capsule', 'gender_policy', 'nearest_station', 'station_walk_min', 'checkin_note', 'luggage_note', 'planner_eligible'];
 const hotelsOut = hotels.map((h) => {
   const places = (h.location_ids || []).map((x) => {
     const l = locById.get(x.id);

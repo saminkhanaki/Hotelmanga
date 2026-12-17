@@ -1,0 +1,85 @@
+{
+  "id": "dogo-onsen-funaya",
+  "type": "hotel",
+  "country": "JP",
+  "status": "verified",
+  "sources": [
+    {
+      "url": "https://hotelmanga.com/stay/dogo-onsen-funaya.html",
+      "supports": "Our own stay page: name, address, price, categories, amenities, nearby places.",
+      "accessed": "2026-12-02"
+    },
+    {
+      "url": "https://msearch.gsi.go.jp/address-search/AddressSearch?q=%E6%84%9B%E5%AA%9B%E7%9C%8C%E6%9D%BE%E5%B1%B1%E5%B8%82%E9%81%93%E5%BE%8C%E6%B9%AF%E4%B9%8B%E7%94%BA1-33",
+      "supports": "Coordinates: GSI address search (出典：国土地理院), matched \"愛媛県松山市道後湯之町１番３３号\" (building (go)).",
+      "accessed": "2026-12-03"
+    },
+    {
+      "url": "https://www.openstreetmap.org/?mlat=33.850609&mlon=132.787125#map=18/33.850609/132.787125",
+      "supports": "OpenStreetMap map at the stored coordinates (hotel not mapped by name in OSM).",
+      "accessed": "2026-12-03"
+    }
+  ],
+  "verified_by": "Samin",
+  "verified_on": "2026-12-03",
+  "updated": "2026-12-05",
+  "name_en": "Dogo Onsen Funaya",
+  "name_jp": "",
+  "categories": [
+    "anime-pilgrimage",
+    "ryokan"
+  ],
+  "interests": [
+    "traditional-culture"
+  ],
+  "prefecture": "Ehime",
+  "city": "Matsuyama",
+  "neighbourhood": "Dogo Onsen",
+  "lat": 33.850609,
+  "lng": 132.787125,
+  "address": "Dogo Onsen, Matsuyama, Ehime Prefecture, Shikoku",
+  "price_band": "premium",
+  "price_note": "¥20,000–¥50,000 per person per night (dinner + breakfast) / ¥20,000–¥50,000 per person per night (dinner + breakfast included)",
+  "amenities": [
+    "restaurant",
+    "breakfast"
+  ],
+  "anime_ids": [],
+  "location_ids": [
+    {
+      "id": "dogo-onsen-honkan",
+      "minutes_walk": 4
+    },
+    {
+      "id": "dogo-onsen",
+      "minutes_walk": 3
+    }
+  ],
+  "page": "stay/dogo-onsen-funaya.html",
+  "listed_on_stay": true,
+  "booking": {
+    "booking_url": null,
+    "agoda_url": null,
+    "trip_url": null,
+    "hotels_url": null
+  },
+  "own_photos": [
+    {
+      "file": "assets/stay/dogo-onsen-funaya-hero.webp",
+      "alt": "Dogo Onsen Funaya ryokan exterior, Matsuyama Ehime — entrance and garden at dusk",
+      "source_and_licence": "Existing image of our own site; licence to be confirmed in Part 5."
+    }
+  ],
+  "notes": "Access (from page): Dogo Onsen Station (Iyotetsu tram) — 3 min on foot Listing tagline from stay.html: Spirited Away · Four Centuries at the Original Bathhouse Page tags: Spirited Away anime_ids and location_ids are filled in 2-m3 and 2-m6. [coords] Coordinates from the GSI address search (building (go)); 23 m from the Google Maps position.",
+  "base_score": {
+    "D": 34.9,
+    "C": 3,
+    "A": 20,
+    "F": 0,
+    "R": 0,
+    "total": 57.9,
+    "computed_on": "2026-12-17"
+  },
+  "planner_eligible": false,
+  "planner_hidden_reason": "No guest rating or review count (Samin 2026-12-17): hidden from the planner, still shown on the public site."
+}

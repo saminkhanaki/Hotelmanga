@@ -1,16 +1,16 @@
 {
   "stay_id": "s2",
-  "hotel_id": "ace-hotel-kyoto",
+  "hotel_id": "hotel-tavinos-kyoto",
   "mode": "manual",
   "total_price": null,
   "nightly_price": null,
   "price_kind": "unknown",
   "fit": "ok",
-  "reason": "A design hotel in central Kyoto, about 2 km from the Kyoto International Manga Museum area.",
+  "reason": "A manga-themed hotel with a library, about 2 km from the Kyoto International Manga Museum area.",
   "book_ref": {
     "ref_id": "b-hotel-s2",
     "kind": "hotel",
-    "target_id": "ace-hotel-kyoto",
+    "target_id": "hotel-tavinos-kyoto",
     "params": {
       "checkin": "2027-05-12",
       "checkout": "2027-05-18",
@@ -19,7 +19,7 @@
     }
   },
   "seen_hotel_ids": [
-    "ace-hotel-kyoto"
+    "hotel-tavinos-kyoto"
   ],
   "exhausted": true,
   "warnings": []

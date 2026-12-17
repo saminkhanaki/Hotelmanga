@@ -390,6 +390,13 @@
     "children_note": {
       "type": "string"
     },
+    "planner_eligible": {
+      "type": "boolean",
+      "description": "false = the planner never offers this hotel (the public site still lists it). Missing means eligible."
+    },
+    "planner_hidden_reason": {
+      "type": "string"
+    },
     "is_capsule": {
       "type": [
         "boolean",

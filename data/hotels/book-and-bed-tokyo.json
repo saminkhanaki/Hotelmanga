@@ -1,0 +1,81 @@
+{
+  "id": "book-and-bed-tokyo",
+  "type": "hotel",
+  "country": "JP",
+  "status": "verified",
+  "sources": [
+    {
+      "url": "https://hotelmanga.com/stay/book-and-bed-tokyo.html",
+      "supports": "Our own stay page: name, address, price, categories, amenities, nearby places.",
+      "accessed": "2026-12-02"
+    },
+    {
+      "url": "https://www.openstreetmap.org/node/6466401219",
+      "supports": "Coordinates: OpenStreetMap object \"Book and Bed Shinjuku\" (© OpenStreetMap contributors, ODbL).",
+      "accessed": "2026-12-02"
+    }
+  ],
+  "verified_by": "Samin",
+  "verified_on": "2026-12-03",
+  "updated": "2026-12-05",
+  "name_en": "Book and Bed Tokyo Shinjuku",
+  "name_jp": "",
+  "categories": [
+    "manga-sleepover",
+    "manga-kissa"
+  ],
+  "interests": [],
+  "prefecture": "Tokyo",
+  "city": "Shinjuku",
+  "neighbourhood": "Kabukicho",
+  "lat": 35.695305,
+  "lng": 139.700797,
+  "address": "1-27-5 Kabukicho APM Building 8F, Shinjuku-ku, Tokyo 160-0021",
+  "price_band": "mid",
+  "price_note": "From ¥5,000 per night (Single)",
+  "amenities": [
+    "breakfast"
+  ],
+  "anime_ids": [],
+  "location_ids": [
+    {
+      "id": "kinokuniya-shinjuku",
+      "minutes_walk": 7
+    },
+    {
+      "id": "shinjuku-station-south",
+      "minutes_walk": 11
+    },
+    {
+      "id": "shinjuku-sumitomo-building",
+      "minutes_walk": 15
+    }
+  ],
+  "page": "stay/book-and-bed-tokyo.html",
+  "listed_on_stay": true,
+  "booking": {
+    "booking_url": null,
+    "agoda_url": null,
+    "trip_url": null,
+    "hotels_url": null
+  },
+  "own_photos": [
+    {
+      "file": "assets/stay/book-and-bed-hero.webp",
+      "alt": "Book and Bed Tokyo Shinjuku — beds tucked inside floor-to-ceiling bookshelves",
+      "source_and_licence": "Existing image of our own site; licence to be confirmed in Part 5."
+    }
+  ],
+  "notes": "Price band set to mid by hand (page price would give budget) - check in 2-m4. Access (from page): Seibu Shinjuku Station — steps away Listing tagline from stay.html: 泊まれる本屋 · The Bookstore You Sleep In Page tags: Shinjuku · Books anime_ids and location_ids are filled in 2-m3 and 2-m6. [coords] Coordinates from OpenStreetMap; Google Maps agrees within 13 m (2-m4 check).",
+  "base_score": {
+    "D": 30.6,
+    "C": 23.7,
+    "A": 12.1,
+    "F": 0,
+    "R": 0,
+    "total": 66.4,
+    "computed_on": "2026-12-17"
+  },
+  "planner_eligible": false,
+  "planner_hidden_reason": "No guest rating or review count (Samin 2026-12-17): hidden from the planner, still shown on the public site."
+}

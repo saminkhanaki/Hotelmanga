@@ -37,7 +37,9 @@
   "visit_minutes": 90,
   "free_entry": true,
   "photo_rules": "The park is free; the Noritake Museum is ticketed.",
-  "nearest_hotel_ids": [],
+  "nearest_hotel_ids": [
+    "anshin-oyado-nagoya"
+  ],
   "images": [],
   "notes": "Traditional culture / otaku-area location (no anime link). OSM name: ノリタケの森 ウェルカムセンター."
 }
