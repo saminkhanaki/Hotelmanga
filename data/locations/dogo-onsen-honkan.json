@@ -44,7 +44,10 @@
   "visit_minutes": 60,
   "free_entry": false,
   "photo_rules": "The building is ticketed. No photography inside the bath, and never photograph other bathers.",
-  "nearest_hotel_ids": [],
+  "nearest_hotel_ids": [
+    "chaharu-dogo-onsen",
+    "dogo-onsen-funaya"
+  ],
   "images": [],
   "notes": ""
 }

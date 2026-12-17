@@ -19,6 +19,7 @@ async function load(env, url) {
     return res.json();
   };
   const [idx, matrix] = await Promise.all([get('/data/index.json'), get('/data/travel-matrix.json')]);
+  idx.hotels = idx.hotels.filter((h) => h.planner_eligible !== false); // hidden from the planner only
   cache = { idx, matrix };
   return cache;
 }

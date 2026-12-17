@@ -38,7 +38,10 @@
   "visit_minutes": 120,
   "free_entry": false,
   "photo_rules": "The inner shrine is ticketed. The crowd is enormous at sunset in autumn - keep moving.",
-  "nearest_hotel_ids": [],
+  "nearest_hotel_ids": [
+    "chaharu-dogo-onsen",
+    "dogo-onsen-funaya"
+  ],
   "images": [],
   "notes": "Traditional culture / otaku-area location (no anime link). OSM name: Itsukushima Shrine."
 }

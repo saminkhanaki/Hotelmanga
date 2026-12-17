@@ -37,7 +37,11 @@
   "visit_minutes": 40,
   "free_entry": false,
   "photo_rules": "Paid entry; the garden is viewed from a covered balcony, so stay behind the rail.",
-  "nearest_hotel_ids": [],
+  "nearest_hotel_ids": [
+    "hotel-tavinos-kyoto",
+    "nara-hotel",
+    "quintessa-osaka-shinsaibashi"
+  ],
   "images": [],
   "notes": "Traditional culture / otaku-area location (no anime link). OSM name: 龍安寺."
 }

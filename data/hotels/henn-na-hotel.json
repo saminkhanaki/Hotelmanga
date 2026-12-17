@@ -1,0 +1,103 @@
+{
+  "id": "henn-na-hotel",
+  "type": "hotel",
+  "country": "JP",
+  "status": "verified",
+  "sources": [
+    {
+      "url": "https://hotelmanga.com/stay/henn-na-hotel.html",
+      "supports": "Our own stay page: name, address, price, categories, amenities, nearby places.",
+      "accessed": "2026-12-02"
+    },
+    {
+      "url": "https://msearch.gsi.go.jp/address-search/AddressSearch?q=%E6%9D%B1%E4%BA%AC%E9%83%BD%E6%B8%AF%E5%8C%BA%E8%B5%A4%E5%9D%822-6-14",
+      "supports": "Coordinates: GSI address search (出典：国土地理院), matched \"東京都港区赤坂二丁目６番\" (block (ban)).",
+      "accessed": "2026-12-03"
+    },
+    {
+      "url": "https://www.openstreetmap.org/?mlat=35.672611&mlon=139.738983#map=18/35.672611/139.738983",
+      "supports": "OpenStreetMap map at the stored coordinates (hotel not mapped by name in OSM).",
+      "accessed": "2026-12-03"
+    }
+  ],
+  "verified_by": "Samin",
+  "verified_on": "2026-12-03",
+  "updated": "2026-12-05",
+  "name_en": "Henn na Hotel Akasaka",
+  "name_jp": "",
+  "categories": [
+    "capsule-cyberpunk"
+  ],
+  "interests": [],
+  "prefecture": "Tokyo",
+  "city": "Tokyo",
+  "neighbourhood": "Akasaka",
+  "lat": 35.672611,
+  "lng": 139.738983,
+  "address": "2-6-14 Akasaka, Minato-ku, Tokyo 107-0052",
+  "price_band": "mid",
+  "price_note": "¥10,000–¥13,000 per night (~$65–$85 USD)",
+  "amenities": [],
+  "anime_ids": [],
+  "location_ids": [
+    {
+      "id": "national-police-agency",
+      "minutes_walk": 21
+    },
+    {
+      "id": "national-art-center-tokyo",
+      "minutes_walk": 32
+    },
+    {
+      "id": "toyo-eiwa-jogakuin",
+      "minutes_walk": 26
+    },
+    {
+      "id": "shiba-waterworks-park",
+      "minutes_walk": 31
+    },
+    {
+      "id": "chidorigafuchi-police-box",
+      "minutes_walk": 29
+    },
+    {
+      "id": "shiba-park",
+      "minutes_walk": 29
+    },
+    {
+      "id": "azabu-juban-manhole",
+      "minutes_walk": 29
+    },
+    {
+      "id": "shinanocho-footbridge",
+      "minutes_walk": 33
+    }
+  ],
+  "page": "stay/henn-na-hotel.html",
+  "listed_on_stay": true,
+  "booking": {
+    "booking_url": null,
+    "agoda_url": null,
+    "trip_url": null,
+    "hotels_url": null
+  },
+  "own_photos": [
+    {
+      "file": "assets/stay/henn-na-hero.webp",
+      "alt": "Henn na Hotel Tokyo Akasaka — the world's first robot-staffed hotel",
+      "source_and_licence": "Existing image of our own site; licence to be confirmed in Part 5."
+    }
+  ],
+  "notes": "Access (from page): Tameike-Sanno Station — 4-minute walk (Exit 11) Listing tagline from stay.html: Sci-Fi · World's First Robot-Staffed Hotel Page tags: Sci-Fi · Robot Hotel anime_ids and location_ids are filled in 2-m3 and 2-m6. [coords] Coordinates from the GSI address search (block (ban)); 52 m from the Google Maps position.",
+  "base_score": {
+    "D": 35,
+    "C": 25.4,
+    "A": 11,
+    "F": 0,
+    "R": 0,
+    "total": 71.5,
+    "computed_on": "2026-12-17"
+  },
+  "planner_eligible": false,
+  "planner_hidden_reason": "No guest rating or review count (Samin 2026-12-17): hidden from the planner, still shown on the public site."
+}

@@ -67,6 +67,62 @@
    "source": "brouter-trekking"
   },
   {
+   "hotel_id": "9h-nine-hours-woman-shinjuku",
+   "location_id": "kinokuniya-shinjuku",
+   "minutes_walk": 8,
+   "walk_m": 672,
+   "straight_m": 522,
+   "source": "brouter-trekking"
+  },
+  {
+   "hotel_id": "9h-nine-hours-woman-shinjuku",
+   "location_id": "meiji-jingu",
+   "minutes_walk": 33,
+   "walk_m": 2651,
+   "straight_m": 1888,
+   "source": "brouter-trekking"
+  },
+  {
+   "hotel_id": "9h-nine-hours-woman-shinjuku",
+   "location_id": "shinanocho-footbridge",
+   "minutes_walk": 28,
+   "walk_m": 2262,
+   "straight_m": 1583,
+   "source": "brouter-trekking"
+  },
+  {
+   "hotel_id": "9h-nine-hours-woman-shinjuku",
+   "location_id": "shinjuku-station-south",
+   "minutes_walk": 12,
+   "walk_m": 990,
+   "straight_m": 728,
+   "source": "brouter-trekking"
+  },
+  {
+   "hotel_id": "9h-nine-hours-woman-shinjuku",
+   "location_id": "shinjuku-sumitomo-building",
+   "minutes_walk": 24,
+   "walk_m": 1913,
+   "straight_m": 1435,
+   "source": "brouter-trekking"
+  },
+  {
+   "hotel_id": "9h-nine-hours-woman-shinjuku",
+   "location_id": "suga-shrine-otokozaka",
+   "minutes_walk": 25,
+   "walk_m": 2018,
+   "straight_m": 1399,
+   "source": "brouter-trekking"
+  },
+  {
+   "hotel_id": "9h-nine-hours-woman-shinjuku",
+   "location_id": "takeshita-dori",
+   "minutes_walk": 35,
+   "walk_m": 2793,
+   "straight_m": 2148,
+   "source": "estimate"
+  },
+  {
    "hotel_id": "ajisai-so",
    "location_id": "eno-shima",
    "minutes_walk": 80,
@@ -153,6 +209,110 @@
    "walk_m": 218,
    "straight_m": 85,
    "source": "brouter-trekking"
+  },
+  {
+   "hotel_id": "anshin-oyado-akihabara",
+   "location_id": "akihabara-electric-town",
+   "minutes_walk": 7,
+   "walk_m": 523,
+   "straight_m": 327,
+   "source": "brouter-trekking"
+  },
+  {
+   "hotel_id": "anshin-oyado-akihabara",
+   "location_id": "gallery-aamo-tokyo-dome-city",
+   "minutes_walk": 26,
+   "walk_m": 2068,
+   "straight_m": 1825,
+   "source": "osrm-foot"
+  },
+  {
+   "hotel_id": "anshin-oyado-akihabara",
+   "location_id": "jimbocho-booktown",
+   "minutes_walk": 24,
+   "walk_m": 1913,
+   "straight_m": 1249,
+   "source": "brouter-trekking"
+  },
+  {
+   "hotel_id": "anshin-oyado-akihabara",
+   "location_id": "ochanomizu-station",
+   "minutes_walk": 8,
+   "walk_m": 657,
+   "straight_m": 556,
+   "source": "brouter-trekking"
+  },
+  {
+   "hotel_id": "anshin-oyado-akihabara",
+   "location_id": "university-of-tokyo-hongo",
+   "minutes_walk": 29,
+   "walk_m": 2284,
+   "straight_m": 1661,
+   "source": "brouter-trekking"
+  },
+  {
+   "hotel_id": "anshin-oyado-nagoya",
+   "location_id": "ghibli-park-mononoke",
+   "minutes_walk": 281,
+   "walk_m": 22486,
+   "straight_m": 17297,
+   "source": "estimate"
+  },
+  {
+   "hotel_id": "anshin-oyado-nagoya",
+   "location_id": "noritake-gardens",
+   "minutes_walk": 38,
+   "walk_m": 3065,
+   "straight_m": 2358,
+   "source": "estimate"
+  },
+  {
+   "hotel_id": "anshin-oyado-nagoya",
+   "location_id": "osu-kannon",
+   "minutes_walk": 18,
+   "walk_m": 1469,
+   "straight_m": 1088,
+   "source": "osrm-foot"
+  },
+  {
+   "hotel_id": "anshin-oyado-nagoya",
+   "location_id": "osu-shopping-street",
+   "minutes_walk": 18,
+   "walk_m": 1409,
+   "straight_m": 1208,
+   "source": "osrm-foot"
+  },
+  {
+   "hotel_id": "anshin-oyado-nagoya",
+   "location_id": "toyosato-old-school",
+   "minutes_walk": 993,
+   "walk_m": 79444,
+   "straight_m": 61111,
+   "source": "estimate"
+  },
+  {
+   "hotel_id": "aoawo-naruto-resort",
+   "location_id": "naruto-park-senzen-dai",
+   "minutes_walk": 30,
+   "walk_m": 2413,
+   "straight_m": 1966,
+   "source": "osrm-foot"
+  },
+  {
+   "hotel_id": "aoawo-naruto-resort",
+   "location_id": "naruto-station",
+   "minutes_walk": 82,
+   "walk_m": 6558,
+   "straight_m": 5044,
+   "source": "estimate"
+  },
+  {
+   "hotel_id": "aoawo-naruto-resort",
+   "location_id": "naruto-whirlpool-walk",
+   "minutes_walk": 30,
+   "walk_m": 2416,
+   "straight_m": 1970,
+   "source": "osrm-foot"
   },
   {
    "hotel_id": "apa-hotel-akihabara-ekikita",
@@ -387,6 +547,118 @@
    "source": "brouter-trekking"
   },
   {
+   "hotel_id": "book-and-bed-tokyo",
+   "location_id": "kinokuniya-shinjuku",
+   "minutes_walk": 7,
+   "walk_m": 562,
+   "straight_m": 396,
+   "source": "osrm-foot"
+  },
+  {
+   "hotel_id": "book-and-bed-tokyo",
+   "location_id": "kisho-jinja-koenji",
+   "minutes_walk": 75,
+   "walk_m": 6001,
+   "straight_m": 4616,
+   "source": "estimate"
+  },
+  {
+   "hotel_id": "book-and-bed-tokyo",
+   "location_id": "nakano-broadway",
+   "minutes_walk": 57,
+   "walk_m": 4588,
+   "straight_m": 3529,
+   "source": "estimate"
+  },
+  {
+   "hotel_id": "book-and-bed-tokyo",
+   "location_id": "nozoki-zaka",
+   "minutes_walk": 46,
+   "walk_m": 3718,
+   "straight_m": 2860,
+   "source": "estimate"
+  },
+  {
+   "hotel_id": "book-and-bed-tokyo",
+   "location_id": "shinjuku-station-south",
+   "minutes_walk": 11,
+   "walk_m": 874,
+   "straight_m": 682,
+   "source": "osrm-foot"
+  },
+  {
+   "hotel_id": "book-and-bed-tokyo",
+   "location_id": "shinjuku-sumitomo-building",
+   "minutes_walk": 15,
+   "walk_m": 1218,
+   "straight_m": 879,
+   "source": "osrm-foot"
+  },
+  {
+   "hotel_id": "book-and-bed-tokyo",
+   "location_id": "sunshine-60-observation-deck",
+   "minutes_walk": 65,
+   "walk_m": 5210,
+   "straight_m": 4008,
+   "source": "estimate"
+  },
+  {
+   "hotel_id": "book-hotel-jimbocho",
+   "location_id": "akihabara-electric-town",
+   "minutes_walk": 24,
+   "walk_m": 1906,
+   "straight_m": 1465,
+   "source": "osrm-foot"
+  },
+  {
+   "hotel_id": "book-hotel-jimbocho",
+   "location_id": "chidorigafuchi-police-box",
+   "minutes_walk": 24,
+   "walk_m": 1915,
+   "straight_m": 1536,
+   "source": "osrm-foot"
+  },
+  {
+   "hotel_id": "book-hotel-jimbocho",
+   "location_id": "gallery-aamo-tokyo-dome-city",
+   "minutes_walk": 15,
+   "walk_m": 1194,
+   "straight_m": 1092,
+   "source": "osrm-foot"
+  },
+  {
+   "hotel_id": "book-hotel-jimbocho",
+   "location_id": "jimbocho-booktown",
+   "minutes_walk": 4,
+   "walk_m": 282,
+   "straight_m": 58,
+   "source": "osrm-foot"
+  },
+  {
+   "hotel_id": "book-hotel-jimbocho",
+   "location_id": "kagurazaka",
+   "minutes_walk": 21,
+   "walk_m": 1670,
+   "straight_m": 1513,
+   "source": "osrm-foot"
+  },
+  {
+   "hotel_id": "book-hotel-jimbocho",
+   "location_id": "ochanomizu-station",
+   "minutes_walk": 13,
+   "walk_m": 1061,
+   "straight_m": 873,
+   "source": "osrm-foot"
+  },
+  {
+   "hotel_id": "book-hotel-jimbocho",
+   "location_id": "university-of-tokyo-hongo",
+   "minutes_walk": 30,
+   "walk_m": 2385,
+   "straight_m": 1893,
+   "source": "osrm-foot"
+  },
+  {
    "hotel_id": "business-hotel-kyodo",
    "location_id": "banba-dori",
    "minutes_walk": 1024,
@@ -499,6 +771,86 @@
    "source": "estimate"
   },
   {
+   "hotel_id": "business-hotel-pocket",
+   "location_id": "naruto-station",
+   "minutes_walk": 78,
+   "walk_m": 6202,
+   "straight_m": 4771,
+   "source": "estimate"
+  },
+  {
+   "hotel_id": "capsule-net-gran-ueno",
+   "location_id": "akihabara-electric-town",
+   "minutes_walk": 15,
+   "walk_m": 1235,
+   "straight_m": 1031,
+   "source": "osrm-foot"
+  },
+  {
+   "hotel_id": "capsule-net-gran-ueno",
+   "location_id": "asakusa-nakamise",
+   "minutes_walk": 30,
+   "walk_m": 2426,
+   "straight_m": 1902,
+   "source": "osrm-foot"
+  },
+  {
+   "hotel_id": "capsule-net-gran-ueno",
+   "location_id": "kaminarimon",
+   "minutes_walk": 29,
+   "walk_m": 2280,
+   "straight_m": 1867,
+   "source": "osrm-foot"
+  },
+  {
+   "hotel_id": "capsule-net-gran-ueno",
+   "location_id": "kappabashi-dogu",
+   "minutes_walk": 25,
+   "walk_m": 2030,
+   "straight_m": 1578,
+   "source": "osrm-foot"
+  },
+  {
+   "hotel_id": "capsule-net-gran-ueno",
+   "location_id": "ochanomizu-station",
+   "minutes_walk": 27,
+   "walk_m": 2175,
+   "straight_m": 1462,
+   "source": "osrm-foot"
+  },
+  {
+   "hotel_id": "capsule-net-gran-ueno",
+   "location_id": "sensoji-temple",
+   "minutes_walk": 32,
+   "walk_m": 2581,
+   "straight_m": 1835,
+   "source": "brouter-trekking"
+  },
+  {
+   "hotel_id": "capsule-net-gran-ueno",
+   "location_id": "tabata-station-north",
+   "minutes_walk": 57,
+   "walk_m": 4541,
+   "straight_m": 3493,
+   "source": "estimate"
+  },
+  {
+   "hotel_id": "capsule-net-gran-ueno",
+   "location_id": "university-of-tokyo-hongo",
+   "minutes_walk": 18,
+   "walk_m": 1410,
+   "straight_m": 1119,
+   "source": "osrm-foot"
+  },
+  {
+   "hotel_id": "capsule-net-gran-ueno",
+   "location_id": "yanaka-ginza",
+   "minutes_walk": 35,
+   "walk_m": 2835,
+   "straight_m": 2181,
+   "source": "estimate"
+  },
+  {
    "hotel_id": "casa-kamakura-espressobed",
    "location_id": "hase-dera",
    "minutes_walk": 4,
@@ -553,6 +905,62 @@
    "walk_m": 782,
    "straight_m": 611,
    "source": "osrm-foot"
+  },
+  {
+   "hotel_id": "chaharu-dogo-onsen",
+   "location_id": "dogo-onsen",
+   "minutes_walk": 4,
+   "walk_m": 348,
+   "straight_m": 255,
+   "source": "brouter-trekking"
+  },
+  {
+   "hotel_id": "chaharu-dogo-onsen",
+   "location_id": "dogo-onsen-honkan",
+   "minutes_walk": 2,
+   "walk_m": 137,
+   "straight_m": 82,
+   "source": "brouter-trekking"
+  },
+  {
+   "hotel_id": "chaharu-dogo-onsen",
+   "location_id": "miyajima-itsukushima-shrine",
+   "minutes_walk": 1066,
+   "walk_m": 85296,
+   "straight_m": 65612,
+   "source": "estimate"
+  },
+  {
+   "hotel_id": "chaharu-dogo-onsen",
+   "location_id": "ozu-city",
+   "minutes_walk": 719,
+   "walk_m": 57522,
+   "straight_m": 44248,
+   "source": "estimate"
+  },
+  {
+   "hotel_id": "chaharu-dogo-onsen",
+   "location_id": "shimonada-station",
+   "minutes_walk": 463,
+   "walk_m": 37035,
+   "straight_m": 28488,
+   "source": "estimate"
+  },
+  {
+   "hotel_id": "chaharu-dogo-onsen",
+   "location_id": "slam-dunk-ootake-city-gymnasium",
+   "minutes_walk": 1082,
+   "walk_m": 86593,
+   "straight_m": 66610,
+   "source": "estimate"
+  },
+  {
+   "hotel_id": "chaharu-dogo-onsen",
+   "location_id": "yawatahama-port",
+   "minutes_walk": 905,
+   "walk_m": 72416,
+   "straight_m": 55705,
+   "source": "estimate"
   },
   {
    "hotel_id": "country-hotel-takayama",
@@ -632,6 +1040,166 @@
    "minutes_walk": 2,
    "walk_m": 132,
    "straight_m": 111,
+   "source": "brouter-trekking"
+  },
+  {
+   "hotel_id": "daimaru-besso",
+   "location_id": "attack-on-titan-hita-museum",
+   "minutes_walk": 817,
+   "walk_m": 65385,
+   "straight_m": 50296,
+   "source": "estimate"
+  },
+  {
+   "hotel_id": "daimaru-besso",
+   "location_id": "bungo-mori-roundhouse",
+   "minutes_walk": 1041,
+   "walk_m": 83305,
+   "straight_m": 64081,
+   "source": "estimate"
+  },
+  {
+   "hotel_id": "daimaru-besso",
+   "location_id": "demon-slayer-mizoguchi-kamado-shrine",
+   "minutes_walk": 551,
+   "walk_m": 44096,
+   "straight_m": 33920,
+   "source": "estimate"
+  },
+  {
+   "hotel_id": "daimaru-besso",
+   "location_id": "levi-statue-hita-station",
+   "minutes_walk": 713,
+   "walk_m": 57003,
+   "straight_m": 43848,
+   "source": "estimate"
+  },
+  {
+   "hotel_id": "daimaru-besso",
+   "location_id": "ooyama-dam-statues",
+   "minutes_walk": 803,
+   "walk_m": 64247,
+   "straight_m": 49421,
+   "source": "estimate"
+  },
+  {
+   "hotel_id": "daimaru-besso",
+   "location_id": "shingeki-no-hita-cafe",
+   "minutes_walk": 709,
+   "walk_m": 56688,
+   "straight_m": 43606,
+   "source": "estimate"
+  },
+  {
+   "hotel_id": "daimaru-besso",
+   "location_id": "yanagawa",
+   "minutes_walk": 602,
+   "walk_m": 48144,
+   "straight_m": 37034,
+   "source": "estimate"
+  },
+  {
+   "hotel_id": "dogo-onsen-funaya",
+   "location_id": "dogo-onsen",
+   "minutes_walk": 3,
+   "walk_m": 202,
+   "straight_m": 190,
+   "source": "brouter-trekking"
+  },
+  {
+   "hotel_id": "dogo-onsen-funaya",
+   "location_id": "dogo-onsen-honkan",
+   "minutes_walk": 4,
+   "walk_m": 282,
+   "straight_m": 175,
+   "source": "brouter-trekking"
+  },
+  {
+   "hotel_id": "dogo-onsen-funaya",
+   "location_id": "miyajima-itsukushima-shrine",
+   "minutes_walk": 1068,
+   "walk_m": 85420,
+   "straight_m": 65708,
+   "source": "estimate"
+  },
+  {
+   "hotel_id": "dogo-onsen-funaya",
+   "location_id": "ozu-city",
+   "minutes_walk": 717,
+   "walk_m": 57360,
+   "straight_m": 44123,
+   "source": "estimate"
+  },
+  {
+   "hotel_id": "dogo-onsen-funaya",
+   "location_id": "shimonada-station",
+   "minutes_walk": 461,
+   "walk_m": 36889,
+   "straight_m": 28376,
+   "source": "estimate"
+  },
+  {
+   "hotel_id": "dogo-onsen-funaya",
+   "location_id": "slam-dunk-ootake-city-gymnasium",
+   "minutes_walk": 1084,
+   "walk_m": 86691,
+   "straight_m": 66686,
+   "source": "estimate"
+  },
+  {
+   "hotel_id": "dogo-onsen-funaya",
+   "location_id": "yawatahama-port",
+   "minutes_walk": 903,
+   "walk_m": 72267,
+   "straight_m": 55590,
+   "source": "estimate"
+  },
+  {
+   "hotel_id": "dormy-inn-express-meguro-aobadai",
+   "location_id": "blue-note-tokyo",
+   "minutes_walk": 41,
+   "walk_m": 3310,
+   "straight_m": 2546,
+   "source": "estimate"
+  },
+  {
+   "hotel_id": "dormy-inn-express-meguro-aobadai",
+   "location_id": "meguro-gajoen",
+   "minutes_walk": 44,
+   "walk_m": 3516,
+   "straight_m": 2705,
+   "source": "estimate"
+  },
+  {
+   "hotel_id": "dormy-inn-express-meguro-aobadai",
+   "location_id": "shibuya-excel-hotel-tokyu",
+   "minutes_walk": 25,
+   "walk_m": 1975,
+   "straight_m": 1259,
+   "source": "brouter-trekking"
+  },
+  {
+   "hotel_id": "dormy-inn-express-meguro-aobadai",
+   "location_id": "shibuya-hikarie",
+   "minutes_walk": 26,
+   "walk_m": 2065,
+   "straight_m": 1523,
+   "source": "osrm-foot"
+  },
+  {
+   "hotel_id": "dormy-inn-express-meguro-aobadai",
+   "location_id": "shibuya-scramble-crossing",
+   "minutes_walk": 26,
+   "walk_m": 2069,
+   "straight_m": 1374,
+   "source": "brouter-trekking"
+  },
+  {
+   "hotel_id": "dormy-inn-express-meguro-aobadai",
+   "location_id": "shibuya109-shibuya",
+   "minutes_walk": 24,
+   "walk_m": 1951,
+   "straight_m": 1303,
    "source": "brouter-trekking"
   },
   {
@@ -835,6 +1403,30 @@
    "source": "estimate"
   },
   {
+   "hotel_id": "grand-chariot-135",
+   "location_id": "nijigen-no-mori-naruto",
+   "minutes_walk": 14,
+   "walk_m": 1088,
+   "straight_m": 635,
+   "source": "brouter-trekking"
+  },
+  {
+   "hotel_id": "grand-nikko-tokyo-daiba",
+   "location_id": "kawasaki-daishi",
+   "minutes_walk": 175,
+   "walk_m": 13985,
+   "straight_m": 10758,
+   "source": "estimate"
+  },
+  {
+   "hotel_id": "grand-nikko-tokyo-daiba",
+   "location_id": "takanawa-gateway-manhole",
+   "minutes_walk": 49,
+   "walk_m": 3957,
+   "straight_m": 3044,
+   "source": "estimate"
+  },
+  {
    "hotel_id": "guest-house-kamejikan",
    "location_id": "hase-dera",
    "minutes_walk": 28,
@@ -1027,6 +1619,126 @@
    "source": "brouter-trekking"
   },
   {
+   "hotel_id": "henn-na-hotel",
+   "location_id": "asahi-inari-shrine-ginza",
+   "minutes_walk": 41,
+   "walk_m": 3308,
+   "straight_m": 2545,
+   "source": "estimate"
+  },
+  {
+   "hotel_id": "henn-na-hotel",
+   "location_id": "azabu-juban-manhole",
+   "minutes_walk": 29,
+   "walk_m": 2327,
+   "straight_m": 1815,
+   "source": "brouter-trekking"
+  },
+  {
+   "hotel_id": "henn-na-hotel",
+   "location_id": "blue-note-tokyo",
+   "minutes_walk": 39,
+   "walk_m": 3143,
+   "straight_m": 2417,
+   "source": "estimate"
+  },
+  {
+   "hotel_id": "henn-na-hotel",
+   "location_id": "chidorigafuchi-police-box",
+   "minutes_walk": 29,
+   "walk_m": 2291,
+   "straight_m": 1551,
+   "source": "brouter-trekking"
+  },
+  {
+   "hotel_id": "henn-na-hotel",
+   "location_id": "keio-nakadori",
+   "minutes_walk": 46,
+   "walk_m": 3681,
+   "straight_m": 2831,
+   "source": "estimate"
+  },
+  {
+   "hotel_id": "henn-na-hotel",
+   "location_id": "minato-tourist-info-center",
+   "minutes_walk": 50,
+   "walk_m": 4030,
+   "straight_m": 3100,
+   "source": "estimate"
+  },
+  {
+   "hotel_id": "henn-na-hotel",
+   "location_id": "national-art-center-tokyo",
+   "minutes_walk": 32,
+   "walk_m": 2525,
+   "straight_m": 1392,
+   "source": "brouter-trekking"
+  },
+  {
+   "hotel_id": "henn-na-hotel",
+   "location_id": "national-police-agency",
+   "minutes_walk": 21,
+   "walk_m": 1685,
+   "straight_m": 1173,
+   "source": "brouter-trekking"
+  },
+  {
+   "hotel_id": "henn-na-hotel",
+   "location_id": "shiba-park",
+   "minutes_walk": 29,
+   "walk_m": 2344,
+   "straight_m": 1694,
+   "source": "brouter-trekking"
+  },
+  {
+   "hotel_id": "henn-na-hotel",
+   "location_id": "shiba-waterworks-park",
+   "minutes_walk": 31,
+   "walk_m": 2457,
+   "straight_m": 1453,
+   "source": "brouter-trekking"
+  },
+  {
+   "hotel_id": "henn-na-hotel",
+   "location_id": "shinanocho-footbridge",
+   "minutes_walk": 33,
+   "walk_m": 2604,
+   "straight_m": 1900,
+   "source": "osrm-foot"
+  },
+  {
+   "hotel_id": "henn-na-hotel",
+   "location_id": "suga-shrine-otokozaka",
+   "minutes_walk": 33,
+   "walk_m": 2668,
+   "straight_m": 2052,
+   "source": "estimate"
+  },
+  {
+   "hotel_id": "henn-na-hotel",
+   "location_id": "takanawa-gateway-manhole",
+   "minutes_walk": 68,
+   "walk_m": 5406,
+   "straight_m": 4158,
+   "source": "estimate"
+  },
+  {
+   "hotel_id": "henn-na-hotel",
+   "location_id": "toyo-eiwa-jogakuin",
+   "minutes_walk": 26,
+   "walk_m": 2065,
+   "straight_m": 1437,
+   "source": "brouter-trekking"
+  },
+  {
+   "hotel_id": "henn-na-hotel",
+   "location_id": "tsukiji-outer-market",
+   "minutes_walk": 48,
+   "walk_m": 3843,
+   "straight_m": 2956,
+   "source": "estimate"
+  },
+  {
    "hotel_id": "hida-hotel-plaza",
    "location_id": "hida-city-library",
    "minutes_walk": 194,
@@ -1137,6 +1849,110 @@
    "walk_m": 590,
    "straight_m": 445,
    "source": "osrm-foot"
+  },
+  {
+   "hotel_id": "highland-resort-hotel",
+   "location_id": "banba-dori",
+   "minutes_walk": 1027,
+   "walk_m": 82199,
+   "straight_m": 63230,
+   "source": "estimate"
+  },
+  {
+   "hotel_id": "highland-resort-hotel",
+   "location_id": "chichibu-shrine",
+   "minutes_walk": 1030,
+   "walk_m": 82372,
+   "straight_m": 63363,
+   "source": "estimate"
+  },
+  {
+   "hotel_id": "highland-resort-hotel",
+   "location_id": "demon-slayer-mount-kumotori",
+   "minutes_walk": 713,
+   "walk_m": 57020,
+   "straight_m": 43862,
+   "source": "estimate"
+  },
+  {
+   "hotel_id": "highland-resort-hotel",
+   "location_id": "eishodo-minobu-manju",
+   "minutes_walk": 532,
+   "walk_m": 42567,
+   "straight_m": 32744,
+   "source": "estimate"
+  },
+  {
+   "hotel_id": "highland-resort-hotel",
+   "location_id": "fuji-q-aot-ride",
+   "minutes_walk": 7,
+   "walk_m": 576,
+   "straight_m": 428,
+   "source": "osrm-foot"
+  },
+  {
+   "hotel_id": "highland-resort-hotel",
+   "location_id": "hitsuyama-park",
+   "minutes_walk": 1012,
+   "walk_m": 80996,
+   "straight_m": 62304,
+   "source": "estimate"
+  },
+  {
+   "hotel_id": "highland-resort-hotel",
+   "location_id": "hotsuppotto-chichibukan",
+   "minutes_walk": 1031,
+   "walk_m": 82486,
+   "straight_m": 63450,
+   "source": "estimate"
+  },
+  {
+   "hotel_id": "highland-resort-hotel",
+   "location_id": "isawa-foot-bath",
+   "minutes_walk": 367,
+   "walk_m": 29365,
+   "straight_m": 22588,
+   "source": "estimate"
+  },
+  {
+   "hotel_id": "highland-resort-hotel",
+   "location_id": "naruto-fuji-q-konoha-village",
+   "minutes_walk": 8,
+   "walk_m": 645,
+   "straight_m": 497,
+   "source": "osrm-foot"
+  },
+  {
+   "hotel_id": "highland-resort-hotel",
+   "location_id": "shimo-bu-school",
+   "minutes_walk": 441,
+   "walk_m": 35297,
+   "straight_m": 27152,
+   "source": "estimate"
+  },
+  {
+   "hotel_id": "highland-resort-hotel",
+   "location_id": "shiokawa-dam-lookout",
+   "minutes_walk": 791,
+   "walk_m": 63254,
+   "straight_m": 48657,
+   "source": "estimate"
+  },
+  {
+   "hotel_id": "highland-resort-hotel",
+   "location_id": "shoji-lake-campground",
+   "minutes_walk": 252,
+   "walk_m": 20164,
+   "straight_m": 15511,
+   "source": "estimate"
+  },
+  {
+   "hotel_id": "highland-resort-hotel",
+   "location_id": "teirinji",
+   "minutes_walk": 1043,
+   "walk_m": 83443,
+   "straight_m": 64187,
+   "source": "estimate"
   },
   {
    "hotel_id": "hodakaso-yamano-iori",
@@ -1387,6 +2203,62 @@
    "source": "estimate"
   },
   {
+   "hotel_id": "hotel-amanogawa-shirabiso",
+   "location_id": "eishodo-minobu-manju",
+   "minutes_walk": 637,
+   "walk_m": 50938,
+   "straight_m": 39183,
+   "source": "estimate"
+  },
+  {
+   "hotel_id": "hotel-amanogawa-shirabiso",
+   "location_id": "hyouka-kamoso-katei",
+   "minutes_walk": 1102,
+   "walk_m": 88191,
+   "straight_m": 67839,
+   "source": "estimate"
+  },
+  {
+   "hotel_id": "hotel-amanogawa-shirabiso",
+   "location_id": "isawa-foot-bath",
+   "minutes_walk": 997,
+   "walk_m": 79761,
+   "straight_m": 61355,
+   "source": "estimate"
+  },
+  {
+   "hotel_id": "hotel-amanogawa-shirabiso",
+   "location_id": "shimo-bu-school",
+   "minutes_walk": 667,
+   "walk_m": 53388,
+   "straight_m": 41067,
+   "source": "estimate"
+  },
+  {
+   "hotel_id": "hotel-amanogawa-shirabiso",
+   "location_id": "shiokawa-dam-lookout",
+   "minutes_walk": 1031,
+   "walk_m": 82484,
+   "straight_m": 63449,
+   "source": "estimate"
+  },
+  {
+   "hotel_id": "hotel-amanogawa-shirabiso",
+   "location_id": "shoji-lake-campground",
+   "minutes_walk": 857,
+   "walk_m": 68535,
+   "straight_m": 52719,
+   "source": "estimate"
+  },
+  {
+   "hotel_id": "hotel-amanogawa-shirabiso",
+   "location_id": "tsumago-juku",
+   "minutes_walk": 687,
+   "walk_m": 54990,
+   "straight_m": 42300,
+   "source": "estimate"
+  },
+  {
    "hotel_id": "hotel-andree",
    "location_id": "donguri-hiroba-park",
    "minutes_walk": 7,
@@ -1456,6 +2328,174 @@
    "minutes_walk": 166,
    "walk_m": 13252,
    "straight_m": 10194,
+   "source": "estimate"
+  },
+  {
+   "hotel_id": "hotel-cultia-dazaifu",
+   "location_id": "attack-on-titan-hita-museum",
+   "minutes_walk": 825,
+   "walk_m": 65975,
+   "straight_m": 50750,
+   "source": "estimate"
+  },
+  {
+   "hotel_id": "hotel-cultia-dazaifu",
+   "location_id": "bungo-mori-roundhouse",
+   "minutes_walk": 1036,
+   "walk_m": 82868,
+   "straight_m": 63744,
+   "source": "estimate"
+  },
+  {
+   "hotel_id": "hotel-cultia-dazaifu",
+   "location_id": "demon-slayer-mizoguchi-kamado-shrine",
+   "minutes_walk": 607,
+   "walk_m": 48537,
+   "straight_m": 37336,
+   "source": "estimate"
+  },
+  {
+   "hotel_id": "hotel-cultia-dazaifu",
+   "location_id": "kamado-shrine-dazaifu",
+   "minutes_walk": 38,
+   "walk_m": 3013,
+   "straight_m": 1950,
+   "source": "osrm-foot"
+  },
+  {
+   "hotel_id": "hotel-cultia-dazaifu",
+   "location_id": "levi-statue-hita-station",
+   "minutes_walk": 713,
+   "walk_m": 57066,
+   "straight_m": 43897,
+   "source": "estimate"
+  },
+  {
+   "hotel_id": "hotel-cultia-dazaifu",
+   "location_id": "ooyama-dam-statues",
+   "minutes_walk": 812,
+   "walk_m": 64967,
+   "straight_m": 49975,
+   "source": "estimate"
+  },
+  {
+   "hotel_id": "hotel-cultia-dazaifu",
+   "location_id": "shingeki-no-hita-cafe",
+   "minutes_walk": 709,
+   "walk_m": 56746,
+   "straight_m": 43651,
+   "source": "estimate"
+  },
+  {
+   "hotel_id": "hotel-cultia-dazaifu",
+   "location_id": "yanagawa",
+   "minutes_walk": 664,
+   "walk_m": 53097,
+   "straight_m": 40843,
+   "source": "estimate"
+  },
+  {
+   "hotel_id": "hotel-fusui-shikaribetsu",
+   "location_id": "lake-shikaribetsu",
+   "minutes_walk": 29,
+   "walk_m": 2287,
+   "straight_m": 1276,
+   "source": "osrm-foot"
+  },
+  {
+   "hotel_id": "hotel-gajoen-tokyo",
+   "location_id": "kawasaki-daishi",
+   "minutes_walk": 175,
+   "walk_m": 13994,
+   "straight_m": 10764,
+   "source": "estimate"
+  },
+  {
+   "hotel_id": "hotel-gajoen-tokyo",
+   "location_id": "keio-nakadori",
+   "minutes_walk": 55,
+   "walk_m": 4432,
+   "straight_m": 3410,
+   "source": "estimate"
+  },
+  {
+   "hotel_id": "hotel-gajoen-tokyo",
+   "location_id": "meguro-gajoen",
+   "minutes_walk": 1,
+   "walk_m": 0,
+   "straight_m": 0,
+   "source": "osrm-foot"
+  },
+  {
+   "hotel_id": "hotel-gajoen-tokyo",
+   "location_id": "minato-tourist-info-center",
+   "minutes_walk": 51,
+   "walk_m": 4119,
+   "straight_m": 3168,
+   "source": "estimate"
+  },
+  {
+   "hotel_id": "hotel-gajoen-tokyo",
+   "location_id": "takanawa-gateway-manhole",
+   "minutes_walk": 40,
+   "walk_m": 3197,
+   "straight_m": 2459,
+   "source": "estimate"
+  },
+  {
+   "hotel_id": "hotel-gracery-shinjuku",
+   "location_id": "kinokuniya-shinjuku",
+   "minutes_walk": 7,
+   "walk_m": 542,
+   "straight_m": 376,
+   "source": "osrm-foot"
+  },
+  {
+   "hotel_id": "hotel-gracery-shinjuku",
+   "location_id": "kisho-jinja-koenji",
+   "minutes_walk": 77,
+   "walk_m": 6162,
+   "straight_m": 4740,
+   "source": "estimate"
+  },
+  {
+   "hotel_id": "hotel-gracery-shinjuku",
+   "location_id": "nakano-broadway",
+   "minutes_walk": 59,
+   "walk_m": 4729,
+   "straight_m": 3637,
+   "source": "estimate"
+  },
+  {
+   "hotel_id": "hotel-gracery-shinjuku",
+   "location_id": "nozoki-zaka",
+   "minutes_walk": 45,
+   "walk_m": 3599,
+   "straight_m": 2769,
+   "source": "estimate"
+  },
+  {
+   "hotel_id": "hotel-gracery-shinjuku",
+   "location_id": "shinjuku-station-south",
+   "minutes_walk": 12,
+   "walk_m": 922,
+   "straight_m": 731,
+   "source": "osrm-foot"
+  },
+  {
+   "hotel_id": "hotel-gracery-shinjuku",
+   "location_id": "shinjuku-sumitomo-building",
+   "minutes_walk": 17,
+   "walk_m": 1384,
+   "straight_m": 1010,
+   "source": "osrm-foot"
+  },
+  {
+   "hotel_id": "hotel-gracery-shinjuku",
+   "location_id": "sunshine-60-observation-deck",
+   "minutes_walk": 64,
+   "walk_m": 5102,
+   "straight_m": 3925,
    "source": "estimate"
   },
   {
@@ -1667,6 +2707,246 @@
    "source": "estimate"
   },
   {
+   "hotel_id": "hotel-tavinos-kyoto",
+   "location_id": "arashiyama-bamboo-grove",
+   "minutes_walk": 143,
+   "walk_m": 11458,
+   "straight_m": 8814,
+   "source": "estimate"
+  },
+  {
+   "hotel_id": "hotel-tavinos-kyoto",
+   "location_id": "byodoin",
+   "minutes_walk": 203,
+   "walk_m": 16200,
+   "straight_m": 12462,
+   "source": "estimate"
+  },
+  {
+   "hotel_id": "hotel-tavinos-kyoto",
+   "location_id": "daikichiyama-observation-deck",
+   "minutes_walk": 199,
+   "walk_m": 15940,
+   "straight_m": 12262,
+   "source": "estimate"
+  },
+  {
+   "hotel_id": "hotel-tavinos-kyoto",
+   "location_id": "demon-slayer-kyoto-railway-museum",
+   "minutes_walk": 40,
+   "walk_m": 3183,
+   "straight_m": 2449,
+   "source": "estimate"
+  },
+  {
+   "hotel_id": "hotel-tavinos-kyoto",
+   "location_id": "fushimi-inari-taisha",
+   "minutes_walk": 56,
+   "walk_m": 4463,
+   "straight_m": 3433,
+   "source": "estimate"
+  },
+  {
+   "hotel_id": "hotel-tavinos-kyoto",
+   "location_id": "ginkakuji",
+   "minutes_walk": 73,
+   "walk_m": 5827,
+   "straight_m": 4482,
+   "source": "estimate"
+  },
+  {
+   "hotel_id": "hotel-tavinos-kyoto",
+   "location_id": "jeugia-sanjo",
+   "minutes_walk": 19,
+   "walk_m": 1484,
+   "straight_m": 1333,
+   "source": "brouter-trekking"
+  },
+  {
+   "hotel_id": "hotel-tavinos-kyoto",
+   "location_id": "jr-uji-station",
+   "minutes_walk": 199,
+   "walk_m": 15899,
+   "straight_m": 12230,
+   "source": "estimate"
+  },
+  {
+   "hotel_id": "hotel-tavinos-kyoto",
+   "location_id": "keihan-uji-station",
+   "minutes_walk": 193,
+   "walk_m": 15460,
+   "straight_m": 11892,
+   "source": "estimate"
+  },
+  {
+   "hotel_id": "hotel-tavinos-kyoto",
+   "location_id": "kennin-ji",
+   "minutes_walk": 18,
+   "walk_m": 1426,
+   "straight_m": 866,
+   "source": "brouter-trekking"
+  },
+  {
+   "hotel_id": "hotel-tavinos-kyoto",
+   "location_id": "kinkakuji",
+   "minutes_walk": 95,
+   "walk_m": 7615,
+   "straight_m": 5858,
+   "source": "estimate"
+  },
+  {
+   "hotel_id": "hotel-tavinos-kyoto",
+   "location_id": "kiyomizu-dera",
+   "minutes_walk": 24,
+   "walk_m": 1885,
+   "straight_m": 1670,
+   "source": "brouter-trekking"
+  },
+  {
+   "hotel_id": "hotel-tavinos-kyoto",
+   "location_id": "kyoto-animation-hq",
+   "minutes_walk": 138,
+   "walk_m": 11039,
+   "straight_m": 8491,
+   "source": "estimate"
+  },
+  {
+   "hotel_id": "hotel-tavinos-kyoto",
+   "location_id": "kyoto-international-manga-museum",
+   "minutes_walk": 29,
+   "walk_m": 2339,
+   "straight_m": 1823,
+   "source": "brouter-trekking"
+  },
+  {
+   "hotel_id": "hotel-tavinos-kyoto",
+   "location_id": "nanzenji-aqueduct",
+   "minutes_walk": 48,
+   "walk_m": 3878,
+   "straight_m": 2983,
+   "source": "estimate"
+  },
+  {
+   "hotel_id": "hotel-tavinos-kyoto",
+   "location_id": "nijo-castle",
+   "minutes_walk": 41,
+   "walk_m": 3302,
+   "straight_m": 2540,
+   "source": "estimate"
+  },
+  {
+   "hotel_id": "hotel-tavinos-kyoto",
+   "location_id": "ninen-zaka-sannen-zaka",
+   "minutes_walk": 25,
+   "walk_m": 1960,
+   "straight_m": 1344,
+   "source": "brouter-trekking"
+  },
+  {
+   "hotel_id": "hotel-tavinos-kyoto",
+   "location_id": "nishiki-market",
+   "minutes_walk": 15,
+   "walk_m": 1175,
+   "straight_m": 973,
+   "source": "brouter-trekking"
+  },
+  {
+   "hotel_id": "hotel-tavinos-kyoto",
+   "location_id": "ryoan-ji",
+   "minutes_walk": 98,
+   "walk_m": 7837,
+   "straight_m": 6028,
+   "source": "estimate"
+  },
+  {
+   "hotel_id": "hotel-tavinos-kyoto",
+   "location_id": "shugakuin-station",
+   "minutes_walk": 104,
+   "walk_m": 8294,
+   "straight_m": 6380,
+   "source": "estimate"
+  },
+  {
+   "hotel_id": "hotel-tavinos-kyoto",
+   "location_id": "sound-euphonium-ikawa-waterworks",
+   "minutes_walk": 190,
+   "walk_m": 15175,
+   "straight_m": 11673,
+   "source": "estimate"
+  },
+  {
+   "hotel_id": "hotel-tavinos-kyoto",
+   "location_id": "sound-euphonium-kehada-shrine",
+   "minutes_walk": 149,
+   "walk_m": 11958,
+   "straight_m": 9198,
+   "source": "estimate"
+  },
+  {
+   "hotel_id": "hotel-tavinos-kyoto",
+   "location_id": "sound-euphonium-keta-shrine",
+   "minutes_walk": 203,
+   "walk_m": 16274,
+   "straight_m": 12518,
+   "source": "estimate"
+  },
+  {
+   "hotel_id": "hotel-tavinos-kyoto",
+   "location_id": "sound-euphonium-uji-culture-center",
+   "minutes_walk": 218,
+   "walk_m": 17458,
+   "straight_m": 13429,
+   "source": "estimate"
+  },
+  {
+   "hotel_id": "hotel-tavinos-kyoto",
+   "location_id": "sound-euphonium-uji-riverbed",
+   "minutes_walk": 181,
+   "walk_m": 14484,
+   "straight_m": 11141,
+   "source": "estimate"
+  },
+  {
+   "hotel_id": "hotel-tavinos-kyoto",
+   "location_id": "teramachi-street",
+   "minutes_walk": 15,
+   "walk_m": 1205,
+   "straight_m": 1090,
+   "source": "brouter-trekking"
+  },
+  {
+   "hotel_id": "hotel-tavinos-kyoto",
+   "location_id": "toyosato-old-school",
+   "minutes_walk": 784,
+   "walk_m": 62755,
+   "straight_m": 48273,
+   "source": "estimate"
+  },
+  {
+   "hotel_id": "hotel-tavinos-kyoto",
+   "location_id": "uji-bridge",
+   "minutes_walk": 196,
+   "walk_m": 15693,
+   "straight_m": 12072,
+   "source": "estimate"
+  },
+  {
+   "hotel_id": "hotel-tavinos-kyoto",
+   "location_id": "uji-shrine",
+   "minutes_walk": 202,
+   "walk_m": 16125,
+   "straight_m": 12403,
+   "source": "estimate"
+  },
+  {
+   "hotel_id": "hotel-tavinos-kyoto",
+   "location_id": "yasaka-shrine",
+   "minutes_walk": 25,
+   "walk_m": 1986,
+   "straight_m": 1355,
+   "source": "brouter-trekking"
+  },
+  {
    "hotel_id": "ikona-so",
    "location_id": "hakone-shrine",
    "minutes_walk": 330,
@@ -1769,6 +3049,94 @@
    "walk_m": 3254,
    "straight_m": 2503,
    "source": "estimate"
+  },
+  {
+   "hotel_id": "imperial-hotel-tokyo",
+   "location_id": "asahi-inari-shrine-ginza",
+   "minutes_walk": 11,
+   "walk_m": 916,
+   "straight_m": 737,
+   "source": "brouter-trekking"
+  },
+  {
+   "hotel_id": "imperial-hotel-tokyo",
+   "location_id": "azabu-juban-manhole",
+   "minutes_walk": 44,
+   "walk_m": 3492,
+   "straight_m": 2686,
+   "source": "estimate"
+  },
+  {
+   "hotel_id": "imperial-hotel-tokyo",
+   "location_id": "chidorigafuchi-police-box",
+   "minutes_walk": 35,
+   "walk_m": 2784,
+   "straight_m": 1995,
+   "source": "brouter-trekking"
+  },
+  {
+   "hotel_id": "imperial-hotel-tokyo",
+   "location_id": "keio-nakadori",
+   "minutes_walk": 48,
+   "walk_m": 3801,
+   "straight_m": 2924,
+   "source": "estimate"
+  },
+  {
+   "hotel_id": "imperial-hotel-tokyo",
+   "location_id": "minato-tourist-info-center",
+   "minutes_walk": 53,
+   "walk_m": 4212,
+   "straight_m": 3240,
+   "source": "estimate"
+  },
+  {
+   "hotel_id": "imperial-hotel-tokyo",
+   "location_id": "national-art-center-tokyo",
+   "minutes_walk": 49,
+   "walk_m": 3938,
+   "straight_m": 3029,
+   "source": "estimate"
+  },
+  {
+   "hotel_id": "imperial-hotel-tokyo",
+   "location_id": "national-police-agency",
+   "minutes_walk": 17,
+   "walk_m": 1356,
+   "straight_m": 795,
+   "source": "brouter-trekking"
+  },
+  {
+   "hotel_id": "imperial-hotel-tokyo",
+   "location_id": "shiba-park",
+   "minutes_walk": 26,
+   "walk_m": 2050,
+   "straight_m": 1521,
+   "source": "brouter-trekking"
+  },
+  {
+   "hotel_id": "imperial-hotel-tokyo",
+   "location_id": "shiba-waterworks-park",
+   "minutes_walk": 34,
+   "walk_m": 2683,
+   "straight_m": 1754,
+   "source": "brouter-trekking"
+  },
+  {
+   "hotel_id": "imperial-hotel-tokyo",
+   "location_id": "toyo-eiwa-jogakuin",
+   "minutes_walk": 42,
+   "walk_m": 3382,
+   "straight_m": 2602,
+   "source": "estimate"
+  },
+  {
+   "hotel_id": "imperial-hotel-tokyo",
+   "location_id": "tsukiji-outer-market",
+   "minutes_walk": 19,
+   "walk_m": 1533,
+   "straight_m": 1265,
+   "source": "brouter-trekking"
   },
   {
    "hotel_id": "iza-kamakura-guest-house-and-bar",
@@ -2379,6 +3747,22 @@
    "source": "brouter-trekking"
   },
   {
+   "hotel_id": "kosekiya-annex-ginzan",
+   "location_id": "notoya-ryokan-ginzan",
+   "minutes_walk": 2,
+   "walk_m": 146,
+   "straight_m": 126,
+   "source": "osrm-foot"
+  },
+  {
+   "hotel_id": "kosekiya-annex-ginzan",
+   "location_id": "yamadera",
+   "minutes_walk": 490,
+   "walk_m": 39166,
+   "straight_m": 30127,
+   "source": "estimate"
+  },
+  {
    "hotel_id": "machiyado-ichiryu",
    "location_id": "hyouka-bagpipe",
    "minutes_walk": 5,
@@ -2456,6 +3840,134 @@
    "minutes_walk": 7,
    "walk_m": 550,
    "straight_m": 476,
+   "source": "osrm-foot"
+  },
+  {
+   "hotel_id": "magokoro-guesthouse-iida",
+   "location_id": "eishodo-minobu-manju",
+   "minutes_walk": 705,
+   "walk_m": 56432,
+   "straight_m": 43409,
+   "source": "estimate"
+  },
+  {
+   "hotel_id": "magokoro-guesthouse-iida",
+   "location_id": "hyouka-kamoso-katei",
+   "minutes_walk": 1054,
+   "walk_m": 84296,
+   "straight_m": 64843,
+   "source": "estimate"
+  },
+  {
+   "hotel_id": "magokoro-guesthouse-iida",
+   "location_id": "isawa-foot-bath",
+   "minutes_walk": 1086,
+   "walk_m": 86871,
+   "straight_m": 66824,
+   "source": "estimate"
+  },
+  {
+   "hotel_id": "magokoro-guesthouse-iida",
+   "location_id": "shimo-bu-school",
+   "minutes_walk": 748,
+   "walk_m": 59802,
+   "straight_m": 46002,
+   "source": "estimate"
+  },
+  {
+   "hotel_id": "magokoro-guesthouse-iida",
+   "location_id": "shimoguri-no-sato",
+   "minutes_walk": 65,
+   "walk_m": 5191,
+   "straight_m": 3993,
+   "source": "estimate"
+  },
+  {
+   "hotel_id": "magokoro-guesthouse-iida",
+   "location_id": "shiokawa-dam-lookout",
+   "minutes_walk": 1116,
+   "walk_m": 89305,
+   "straight_m": 68696,
+   "source": "estimate"
+  },
+  {
+   "hotel_id": "magokoro-guesthouse-iida",
+   "location_id": "shoji-lake-campground",
+   "minutes_walk": 939,
+   "walk_m": 75148,
+   "straight_m": 57806,
+   "source": "estimate"
+  },
+  {
+   "hotel_id": "magokoro-guesthouse-iida",
+   "location_id": "tsumago-juku",
+   "minutes_walk": 637,
+   "walk_m": 50943,
+   "straight_m": 39187,
+   "source": "estimate"
+  },
+  {
+   "hotel_id": "manga-art-hotel-tokyo",
+   "location_id": "akihabara-electric-town",
+   "minutes_walk": 15,
+   "walk_m": 1189,
+   "straight_m": 1001,
+   "source": "osrm-foot"
+  },
+  {
+   "hotel_id": "manga-art-hotel-tokyo",
+   "location_id": "asahi-inari-shrine-ginza",
+   "minutes_walk": 41,
+   "walk_m": 3268,
+   "straight_m": 2514,
+   "source": "estimate"
+  },
+  {
+   "hotel_id": "manga-art-hotel-tokyo",
+   "location_id": "chidorigafuchi-police-box",
+   "minutes_walk": 31,
+   "walk_m": 2505,
+   "straight_m": 1993,
+   "source": "osrm-foot"
+  },
+  {
+   "hotel_id": "manga-art-hotel-tokyo",
+   "location_id": "gallery-aamo-tokyo-dome-city",
+   "minutes_walk": 24,
+   "walk_m": 1920,
+   "straight_m": 1646,
+   "source": "osrm-foot"
+  },
+  {
+   "hotel_id": "manga-art-hotel-tokyo",
+   "location_id": "jimbocho-booktown",
+   "minutes_walk": 11,
+   "walk_m": 865,
+   "straight_m": 704,
+   "source": "osrm-foot"
+  },
+  {
+   "hotel_id": "manga-art-hotel-tokyo",
+   "location_id": "ochanomizu-station",
+   "minutes_walk": 12,
+   "walk_m": 963,
+   "straight_m": 643,
+   "source": "osrm-foot"
+  },
+  {
+   "hotel_id": "manga-art-hotel-tokyo",
+   "location_id": "tsukiji-outer-market",
+   "minutes_walk": 52,
+   "walk_m": 4169,
+   "straight_m": 3207,
+   "source": "estimate"
+  },
+  {
+   "hotel_id": "manga-art-hotel-tokyo",
+   "location_id": "university-of-tokyo-hongo",
+   "minutes_walk": 29,
+   "walk_m": 2307,
+   "straight_m": 1991,
    "source": "osrm-foot"
   },
   {
@@ -2537,6 +4049,126 @@
    "walk_m": 521,
    "straight_m": 384,
    "source": "osrm-foot"
+  },
+  {
+   "hotel_id": "musashi-koganei-ryokan",
+   "location_id": "banba-dori",
+   "minutes_walk": 810,
+   "walk_m": 64808,
+   "straight_m": 49852,
+   "source": "estimate"
+  },
+  {
+   "hotel_id": "musashi-koganei-ryokan",
+   "location_id": "chichibu-shrine",
+   "minutes_walk": 812,
+   "walk_m": 64960,
+   "straight_m": 49969,
+   "source": "estimate"
+  },
+  {
+   "hotel_id": "musashi-koganei-ryokan",
+   "location_id": "demon-slayer-ashikaga-flower-park",
+   "minutes_walk": 1105,
+   "walk_m": 88390,
+   "straight_m": 67992,
+   "source": "estimate"
+  },
+  {
+   "hotel_id": "musashi-koganei-ryokan",
+   "location_id": "demon-slayer-mount-kumotori",
+   "minutes_walk": 865,
+   "walk_m": 69219,
+   "straight_m": 53245,
+   "source": "estimate"
+  },
+  {
+   "hotel_id": "musashi-koganei-ryokan",
+   "location_id": "edo-tokyo-open-air-museum",
+   "minutes_walk": 27,
+   "walk_m": 2124,
+   "straight_m": 1622,
+   "source": "osrm-foot"
+  },
+  {
+   "hotel_id": "musashi-koganei-ryokan",
+   "location_id": "ghibli-museum-mitaka",
+   "minutes_walk": 99,
+   "walk_m": 7906,
+   "straight_m": 6082,
+   "source": "estimate"
+  },
+  {
+   "hotel_id": "musashi-koganei-ryokan",
+   "location_id": "hitsuyama-park",
+   "minutes_walk": 793,
+   "walk_m": 63452,
+   "straight_m": 48809,
+   "source": "estimate"
+  },
+  {
+   "hotel_id": "musashi-koganei-ryokan",
+   "location_id": "hotsuppotto-chichibukan",
+   "minutes_walk": 814,
+   "walk_m": 65137,
+   "straight_m": 50105,
+   "source": "estimate"
+  },
+  {
+   "hotel_id": "musashi-koganei-ryokan",
+   "location_id": "kodogaya-station",
+   "minutes_walk": 200,
+   "walk_m": 15997,
+   "straight_m": 12306,
+   "source": "estimate"
+  },
+  {
+   "hotel_id": "musashi-koganei-ryokan",
+   "location_id": "kurosukes-house",
+   "minutes_walk": 212,
+   "walk_m": 16981,
+   "straight_m": 13063,
+   "source": "estimate"
+  },
+  {
+   "hotel_id": "musashi-koganei-ryokan",
+   "location_id": "musashi-koganei-station",
+   "minutes_walk": 7,
+   "walk_m": 561,
+   "straight_m": 403,
+   "source": "osrm-foot"
+  },
+  {
+   "hotel_id": "musashi-koganei-ryokan",
+   "location_id": "old-chichibu-bridge",
+   "minutes_walk": 835,
+   "walk_m": 66801,
+   "straight_m": 51385,
+   "source": "estimate"
+  },
+  {
+   "hotel_id": "musashi-koganei-ryokan",
+   "location_id": "takao-mountain",
+   "minutes_walk": 387,
+   "walk_m": 30921,
+   "straight_m": 23786,
+   "source": "estimate"
+  },
+  {
+   "hotel_id": "musashi-koganei-ryokan",
+   "location_id": "teirinji",
+   "minutes_walk": 822,
+   "walk_m": 65732,
+   "straight_m": 50563,
+   "source": "estimate"
+  },
+  {
+   "hotel_id": "musashi-koganei-ryokan",
+   "location_id": "totoro-no-mori-no1",
+   "minutes_walk": 181,
+   "walk_m": 14468,
+   "straight_m": 11129,
+   "source": "estimate"
   },
   {
    "hotel_id": "mustard-hotel-shimokitazawa",
@@ -2635,6 +4267,206 @@
    "source": "osrm-foot"
   },
   {
+   "hotel_id": "naniwa-ryokan-okuizumo",
+   "location_id": "beika-shopping-street",
+   "minutes_walk": 1136,
+   "walk_m": 90873,
+   "straight_m": 69902,
+   "source": "estimate"
+  },
+  {
+   "hotel_id": "naniwa-ryokan-okuizumo",
+   "location_id": "conan-bridge",
+   "minutes_walk": 1135,
+   "walk_m": 90831,
+   "straight_m": 69870,
+   "source": "estimate"
+  },
+  {
+   "hotel_id": "naniwa-ryokan-okuizumo",
+   "location_id": "conan-station",
+   "minutes_walk": 1131,
+   "walk_m": 90446,
+   "straight_m": 69574,
+   "source": "estimate"
+  },
+  {
+   "hotel_id": "naniwa-ryokan-okuizumo",
+   "location_id": "detective-conan-conan-dori-yura",
+   "minutes_walk": 1136,
+   "walk_m": 90845,
+   "straight_m": 69881,
+   "source": "estimate"
+  },
+  {
+   "hotel_id": "naniwa-ryokan-okuizumo",
+   "location_id": "spirited-away-genroku-ryokan-aburaya",
+   "minutes_walk": 949,
+   "walk_m": 75903,
+   "straight_m": 58387,
+   "source": "estimate"
+  },
+  {
+   "hotel_id": "nara-hotel",
+   "location_id": "arashiyama-bamboo-grove",
+   "minutes_walk": 656,
+   "walk_m": 52478,
+   "straight_m": 40368,
+   "source": "estimate"
+  },
+  {
+   "hotel_id": "nara-hotel",
+   "location_id": "byodoin",
+   "minutes_walk": 381,
+   "walk_m": 30519,
+   "straight_m": 23476,
+   "source": "estimate"
+  },
+  {
+   "hotel_id": "nara-hotel",
+   "location_id": "daikichiyama-observation-deck",
+   "minutes_walk": 387,
+   "walk_m": 30954,
+   "straight_m": 23811,
+   "source": "estimate"
+  },
+  {
+   "hotel_id": "nara-hotel",
+   "location_id": "jr-uji-station",
+   "minutes_walk": 384,
+   "walk_m": 30693,
+   "straight_m": 23610,
+   "source": "estimate"
+  },
+  {
+   "hotel_id": "nara-hotel",
+   "location_id": "keihan-uji-station",
+   "minutes_walk": 391,
+   "walk_m": 31264,
+   "straight_m": 24049,
+   "source": "estimate"
+  },
+  {
+   "hotel_id": "nara-hotel",
+   "location_id": "kinkakuji",
+   "minutes_walk": 669,
+   "walk_m": 53508,
+   "straight_m": 41160,
+   "source": "estimate"
+  },
+  {
+   "hotel_id": "nara-hotel",
+   "location_id": "koyasan",
+   "minutes_walk": 920,
+   "walk_m": 73629,
+   "straight_m": 56637,
+   "source": "estimate"
+  },
+  {
+   "hotel_id": "nara-hotel",
+   "location_id": "kyoto-animation-hq",
+   "minutes_walk": 446,
+   "walk_m": 35699,
+   "straight_m": 27461,
+   "source": "estimate"
+  },
+  {
+   "hotel_id": "nara-hotel",
+   "location_id": "nara-park",
+   "minutes_walk": 38,
+   "walk_m": 3015,
+   "straight_m": 1914,
+   "source": "osrm-foot"
+  },
+  {
+   "hotel_id": "nara-hotel",
+   "location_id": "ryoan-ji",
+   "minutes_walk": 662,
+   "walk_m": 52988,
+   "straight_m": 40760,
+   "source": "estimate"
+  },
+  {
+   "hotel_id": "nara-hotel",
+   "location_id": "shugakuin-station",
+   "minutes_walk": 673,
+   "walk_m": 53841,
+   "straight_m": 41416,
+   "source": "estimate"
+  },
+  {
+   "hotel_id": "nara-hotel",
+   "location_id": "sound-euphonium-ikawa-waterworks",
+   "minutes_walk": 393,
+   "walk_m": 31462,
+   "straight_m": 24201,
+   "source": "estimate"
+  },
+  {
+   "hotel_id": "nara-hotel",
+   "location_id": "sound-euphonium-kehada-shrine",
+   "minutes_walk": 433,
+   "walk_m": 34633,
+   "straight_m": 26641,
+   "source": "estimate"
+  },
+  {
+   "hotel_id": "nara-hotel",
+   "location_id": "sound-euphonium-keta-shrine",
+   "minutes_walk": 380,
+   "walk_m": 30403,
+   "straight_m": 23387,
+   "source": "estimate"
+  },
+  {
+   "hotel_id": "nara-hotel",
+   "location_id": "sound-euphonium-uji-culture-center",
+   "minutes_walk": 364,
+   "walk_m": 29156,
+   "straight_m": 22428,
+   "source": "estimate"
+  },
+  {
+   "hotel_id": "nara-hotel",
+   "location_id": "sound-euphonium-uji-riverbed",
+   "minutes_walk": 402,
+   "walk_m": 32154,
+   "straight_m": 24734,
+   "source": "estimate"
+  },
+  {
+   "hotel_id": "nara-hotel",
+   "location_id": "todaiji",
+   "minutes_walk": 23,
+   "walk_m": 1858,
+   "straight_m": 1102,
+   "source": "osrm-foot"
+  },
+  {
+   "hotel_id": "nara-hotel",
+   "location_id": "toyosato-old-school",
+   "minutes_walk": 1116,
+   "walk_m": 89271,
+   "straight_m": 68670,
+   "source": "estimate"
+  },
+  {
+   "hotel_id": "nara-hotel",
+   "location_id": "uji-bridge",
+   "minutes_walk": 388,
+   "walk_m": 31012,
+   "straight_m": 23855,
+   "source": "estimate"
+  },
+  {
+   "hotel_id": "nara-hotel",
+   "location_id": "uji-shrine",
+   "minutes_walk": 383,
+   "walk_m": 30679,
+   "straight_m": 23599,
+   "source": "estimate"
+  },
+  {
    "hotel_id": "new-hakkei-en",
    "location_id": "love-live-mitsu-no-ura-info-center",
    "minutes_walk": 59,
@@ -2672,6 +4504,62 @@
    "minutes_walk": 52,
    "walk_m": 4174,
    "straight_m": 3211,
+   "source": "estimate"
+  },
+  {
+   "hotel_id": "nohga-hotel-akihabara",
+   "location_id": "akihabara-electric-town",
+   "minutes_walk": 3,
+   "walk_m": 227,
+   "straight_m": 89,
+   "source": "osrm-foot"
+  },
+  {
+   "hotel_id": "nohga-hotel-akihabara",
+   "location_id": "gallery-aamo-tokyo-dome-city",
+   "minutes_walk": 26,
+   "walk_m": 2071,
+   "straight_m": 1691,
+   "source": "osrm-foot"
+  },
+  {
+   "hotel_id": "nohga-hotel-akihabara",
+   "location_id": "jimbocho-booktown",
+   "minutes_walk": 23,
+   "walk_m": 1817,
+   "straight_m": 1341,
+   "source": "osrm-foot"
+  },
+  {
+   "hotel_id": "nohga-hotel-akihabara",
+   "location_id": "ochanomizu-station",
+   "minutes_walk": 13,
+   "walk_m": 1053,
+   "straight_m": 534,
+   "source": "osrm-foot"
+  },
+  {
+   "hotel_id": "nohga-hotel-akihabara",
+   "location_id": "university-of-tokyo-hongo",
+   "minutes_walk": 23,
+   "walk_m": 1812,
+   "straight_m": 1341,
+   "source": "osrm-foot"
+  },
+  {
+   "hotel_id": "notoya-ryokan-ginzan",
+   "location_id": "notoya-ryokan-ginzan",
+   "minutes_walk": 2,
+   "walk_m": 177,
+   "straight_m": 173,
+   "source": "osrm-foot"
+  },
+  {
+   "hotel_id": "notoya-ryokan-ginzan",
+   "location_id": "yamadera",
+   "minutes_walk": 489,
+   "walk_m": 39118,
+   "straight_m": 30091,
    "source": "estimate"
   },
   {
@@ -2720,6 +4608,54 @@
    "minutes_walk": 12,
    "walk_m": 948,
    "straight_m": 775,
+   "source": "osrm-foot"
+  },
+  {
+   "hotel_id": "ookawa-so",
+   "location_id": "demon-slayer-kinugawa-onsen",
+   "minutes_walk": 1024,
+   "walk_m": 81904,
+   "straight_m": 63003,
+   "source": "estimate"
+  },
+  {
+   "hotel_id": "oshioso-ryokan",
+   "location_id": "naruto-park-senzen-dai",
+   "minutes_walk": 64,
+   "walk_m": 5151,
+   "straight_m": 3963,
+   "source": "estimate"
+  },
+  {
+   "hotel_id": "oshioso-ryokan",
+   "location_id": "naruto-station",
+   "minutes_walk": 173,
+   "walk_m": 13859,
+   "straight_m": 10661,
+   "source": "estimate"
+  },
+  {
+   "hotel_id": "oshioso-ryokan",
+   "location_id": "naruto-whirlpool-walk",
+   "minutes_walk": 64,
+   "walk_m": 5082,
+   "straight_m": 3909,
+   "source": "estimate"
+  },
+  {
+   "hotel_id": "pension-yamaichiya-awaji",
+   "location_id": "koyasan",
+   "minutes_walk": 1073,
+   "walk_m": 85864,
+   "straight_m": 66049,
+   "source": "estimate"
+  },
+  {
+   "hotel_id": "pension-yamaichiya-awaji",
+   "location_id": "nijigen-no-mori-naruto",
+   "minutes_walk": 41,
+   "walk_m": 3295,
+   "straight_m": 1839,
    "source": "osrm-foot"
   },
   {
@@ -2840,6 +4776,230 @@
    "minutes_walk": 26,
    "walk_m": 2072,
    "straight_m": 1702,
+   "source": "osrm-foot"
+  },
+  {
+   "hotel_id": "quintessa-fukuoka-tenjin",
+   "location_id": "attack-on-titan-hita-museum",
+   "minutes_walk": 1067,
+   "walk_m": 85391,
+   "straight_m": 65685,
+   "source": "estimate"
+  },
+  {
+   "hotel_id": "quintessa-fukuoka-tenjin",
+   "location_id": "demon-slayer-mizoguchi-kamado-shrine",
+   "minutes_walk": 764,
+   "walk_m": 61106,
+   "straight_m": 47005,
+   "source": "estimate"
+  },
+  {
+   "hotel_id": "quintessa-fukuoka-tenjin",
+   "location_id": "levi-statue-hita-station",
+   "minutes_walk": 957,
+   "walk_m": 76526,
+   "straight_m": 58866,
+   "source": "estimate"
+  },
+  {
+   "hotel_id": "quintessa-fukuoka-tenjin",
+   "location_id": "ooyama-dam-statues",
+   "minutes_walk": 1054,
+   "walk_m": 84347,
+   "straight_m": 64883,
+   "source": "estimate"
+  },
+  {
+   "hotel_id": "quintessa-fukuoka-tenjin",
+   "location_id": "shingeki-no-hita-cafe",
+   "minutes_walk": 953,
+   "walk_m": 76205,
+   "straight_m": 58619,
+   "source": "estimate"
+  },
+  {
+   "hotel_id": "quintessa-fukuoka-tenjin",
+   "location_id": "yanagawa",
+   "minutes_walk": 769,
+   "walk_m": 61548,
+   "straight_m": 47345,
+   "source": "estimate"
+  },
+  {
+   "hotel_id": "quintessa-osaka-shinsaibashi",
+   "location_id": "arashiyama-bamboo-grove",
+   "minutes_walk": 669,
+   "walk_m": 53544,
+   "straight_m": 41187,
+   "source": "estimate"
+  },
+  {
+   "hotel_id": "quintessa-osaka-shinsaibashi",
+   "location_id": "byodoin",
+   "minutes_walk": 595,
+   "walk_m": 47578,
+   "straight_m": 36599,
+   "source": "estimate"
+  },
+  {
+   "hotel_id": "quintessa-osaka-shinsaibashi",
+   "location_id": "daikichiyama-observation-deck",
+   "minutes_walk": 605,
+   "walk_m": 48395,
+   "straight_m": 37227,
+   "source": "estimate"
+  },
+  {
+   "hotel_id": "quintessa-osaka-shinsaibashi",
+   "location_id": "dotonbori",
+   "minutes_walk": 9,
+   "walk_m": 687,
+   "straight_m": 604,
+   "source": "osrm-foot"
+  },
+  {
+   "hotel_id": "quintessa-osaka-shinsaibashi",
+   "location_id": "jr-uji-station",
+   "minutes_walk": 588,
+   "walk_m": 47029,
+   "straight_m": 36176,
+   "source": "estimate"
+  },
+  {
+   "hotel_id": "quintessa-osaka-shinsaibashi",
+   "location_id": "keihan-uji-station",
+   "minutes_walk": 600,
+   "walk_m": 47962,
+   "straight_m": 36894,
+   "source": "estimate"
+  },
+  {
+   "hotel_id": "quintessa-osaka-shinsaibashi",
+   "location_id": "kinkakuji",
+   "minutes_walk": 740,
+   "walk_m": 59198,
+   "straight_m": 45537,
+   "source": "estimate"
+  },
+  {
+   "hotel_id": "quintessa-osaka-shinsaibashi",
+   "location_id": "koyasan",
+   "minutes_walk": 840,
+   "walk_m": 67185,
+   "straight_m": 51681,
+   "source": "estimate"
+  },
+  {
+   "hotel_id": "quintessa-osaka-shinsaibashi",
+   "location_id": "kyoto-animation-hq",
+   "minutes_walk": 629,
+   "walk_m": 50320,
+   "straight_m": 38708,
+   "source": "estimate"
+  },
+  {
+   "hotel_id": "quintessa-osaka-shinsaibashi",
+   "location_id": "osaka-castle",
+   "minutes_walk": 40,
+   "walk_m": 3186,
+   "straight_m": 2451,
+   "source": "estimate"
+  },
+  {
+   "hotel_id": "quintessa-osaka-shinsaibashi",
+   "location_id": "ryoan-ji",
+   "minutes_walk": 723,
+   "walk_m": 57805,
+   "straight_m": 44466,
+   "source": "estimate"
+  },
+  {
+   "hotel_id": "quintessa-osaka-shinsaibashi",
+   "location_id": "shugakuin-station",
+   "minutes_walk": 801,
+   "walk_m": 64088,
+   "straight_m": 49298,
+   "source": "estimate"
+  },
+  {
+   "hotel_id": "quintessa-osaka-shinsaibashi",
+   "location_id": "sound-euphonium-ikawa-waterworks",
+   "minutes_walk": 596,
+   "walk_m": 47675,
+   "straight_m": 36673,
+   "source": "estimate"
+  },
+  {
+   "hotel_id": "quintessa-osaka-shinsaibashi",
+   "location_id": "sound-euphonium-kehada-shrine",
+   "minutes_walk": 614,
+   "walk_m": 49112,
+   "straight_m": 37778,
+   "source": "estimate"
+  },
+  {
+   "hotel_id": "quintessa-osaka-shinsaibashi",
+   "location_id": "sound-euphonium-keta-shrine",
+   "minutes_walk": 592,
+   "walk_m": 47337,
+   "straight_m": 36413,
+   "source": "estimate"
+  },
+  {
+   "hotel_id": "quintessa-osaka-shinsaibashi",
+   "location_id": "sound-euphonium-uji-culture-center",
+   "minutes_walk": 580,
+   "walk_m": 46406,
+   "straight_m": 35697,
+   "source": "estimate"
+  },
+  {
+   "hotel_id": "quintessa-osaka-shinsaibashi",
+   "location_id": "sound-euphonium-uji-riverbed",
+   "minutes_walk": 600,
+   "walk_m": 48030,
+   "straight_m": 36946,
+   "source": "estimate"
+  },
+  {
+   "hotel_id": "quintessa-osaka-shinsaibashi",
+   "location_id": "uji-bridge",
+   "minutes_walk": 597,
+   "walk_m": 47762,
+   "straight_m": 36740,
+   "source": "estimate"
+  },
+  {
+   "hotel_id": "quintessa-osaka-shinsaibashi",
+   "location_id": "uji-shrine",
+   "minutes_walk": 600,
+   "walk_m": 47972,
+   "straight_m": 36901,
+   "source": "estimate"
+  },
+  {
+   "hotel_id": "rekishi-no-yado-kanaguya",
+   "location_id": "demon-slayer-kusatsu-onsen",
+   "minutes_walk": 312,
+   "walk_m": 24935,
+   "straight_m": 19180,
+   "source": "estimate"
+  },
+  {
+   "hotel_id": "rekishi-no-yado-kanaguya",
+   "location_id": "ikaho-onsen-steps",
+   "minutes_walk": 825,
+   "walk_m": 66028,
+   "straight_m": 50791,
+   "source": "estimate"
+  },
+  {
+   "hotel_id": "rekishi-no-yado-kanaguya",
+   "location_id": "noshiyado-kanaguya",
+   "minutes_walk": 1,
+   "walk_m": 0,
+   "straight_m": 0,
    "source": "osrm-foot"
   },
   {
@@ -3795,6 +5955,30 @@
    "source": "estimate"
   },
   {
+   "hotel_id": "sekizenkan-ryokan",
+   "location_id": "demon-slayer-kusatsu-onsen",
+   "minutes_walk": 281,
+   "walk_m": 22443,
+   "straight_m": 17264,
+   "source": "estimate"
+  },
+  {
+   "hotel_id": "sekizenkan-ryokan",
+   "location_id": "ikaho-onsen-steps",
+   "minutes_walk": 402,
+   "walk_m": 32146,
+   "straight_m": 24727,
+   "source": "estimate"
+  },
+  {
+   "hotel_id": "sekizenkan-ryokan",
+   "location_id": "spirited-away-sekizenkan",
+   "minutes_walk": 1,
+   "walk_m": 14,
+   "straight_m": 11,
+   "source": "estimate"
+  },
+  {
    "hotel_id": "sequence-suidobashi",
    "location_id": "akihabara-electric-town",
    "minutes_walk": 28,
@@ -3851,6 +6035,126 @@
    "source": "estimate"
   },
   {
+   "hotel_id": "shibuya-hotel-en",
+   "location_id": "blue-note-tokyo",
+   "minutes_walk": 31,
+   "walk_m": 2446,
+   "straight_m": 1881,
+   "source": "estimate"
+  },
+  {
+   "hotel_id": "shibuya-hotel-en",
+   "location_id": "donguri-hiroba-park",
+   "minutes_walk": 40,
+   "walk_m": 3204,
+   "straight_m": 2465,
+   "source": "estimate"
+  },
+  {
+   "hotel_id": "shibuya-hotel-en",
+   "location_id": "meguro-gajoen",
+   "minutes_walk": 57,
+   "walk_m": 4548,
+   "straight_m": 3498,
+   "source": "estimate"
+  },
+  {
+   "hotel_id": "shibuya-hotel-en",
+   "location_id": "meiji-jingu",
+   "minutes_walk": 28,
+   "walk_m": 2225,
+   "straight_m": 1711,
+   "source": "estimate"
+  },
+  {
+   "hotel_id": "shibuya-hotel-en",
+   "location_id": "national-art-center-tokyo",
+   "minutes_walk": 47,
+   "walk_m": 3727,
+   "straight_m": 2867,
+   "source": "estimate"
+  },
+  {
+   "hotel_id": "shibuya-hotel-en",
+   "location_id": "shibuya-excel-hotel-tokyu",
+   "minutes_walk": 7,
+   "walk_m": 530,
+   "straight_m": 407,
+   "source": "estimate"
+  },
+  {
+   "hotel_id": "shibuya-hotel-en",
+   "location_id": "shibuya-hikarie",
+   "minutes_walk": 12,
+   "walk_m": 973,
+   "straight_m": 749,
+   "source": "estimate"
+  },
+  {
+   "hotel_id": "shibuya-hotel-en",
+   "location_id": "shibuya-scramble-crossing",
+   "minutes_walk": 7,
+   "walk_m": 597,
+   "straight_m": 459,
+   "source": "estimate"
+  },
+  {
+   "hotel_id": "shibuya-hotel-en",
+   "location_id": "shibuya109-shibuya",
+   "minutes_walk": 5,
+   "walk_m": 382,
+   "straight_m": 294,
+   "source": "estimate"
+  },
+  {
+   "hotel_id": "shibuya-hotel-en",
+   "location_id": "shimokitazawa",
+   "minutes_walk": 42,
+   "walk_m": 3366,
+   "straight_m": 2589,
+   "source": "estimate"
+  },
+  {
+   "hotel_id": "shibuya-hotel-en",
+   "location_id": "shimokitazawa-curry-festival",
+   "minutes_walk": 42,
+   "walk_m": 3358,
+   "straight_m": 2583,
+   "source": "estimate"
+  },
+  {
+   "hotel_id": "shibuya-hotel-en",
+   "location_id": "shimokitazawa-shelter",
+   "minutes_walk": 38,
+   "walk_m": 3056,
+   "straight_m": 2350,
+   "source": "estimate"
+  },
+  {
+   "hotel_id": "shibuya-hotel-en",
+   "location_id": "shimokitazawa-station",
+   "minutes_walk": 42,
+   "walk_m": 3355,
+   "straight_m": 2581,
+   "source": "estimate"
+  },
+  {
+   "hotel_id": "shibuya-hotel-en",
+   "location_id": "takeshita-dori",
+   "minutes_walk": 25,
+   "walk_m": 1983,
+   "straight_m": 1525,
+   "source": "estimate"
+  },
+  {
+   "hotel_id": "shibuya-hotel-en",
+   "location_id": "village-vanguard-shimokitazawa",
+   "minutes_walk": 40,
+   "walk_m": 3169,
+   "straight_m": 2437,
+   "source": "estimate"
+  },
+  {
    "hotel_id": "shinjuku-kuyakusho-mae-capsule-hotel",
    "location_id": "kinokuniya-shinjuku",
    "minutes_walk": 3,
@@ -3896,6 +6200,22 @@
    "minutes_walk": 31,
    "walk_m": 2493,
    "straight_m": 1918,
+   "source": "estimate"
+  },
+  {
+   "hotel_id": "shiroyamakan-shirakawa-go",
+   "location_id": "ochiai-bus-stop",
+   "minutes_walk": 322,
+   "walk_m": 25772,
+   "straight_m": 19824,
+   "source": "estimate"
+  },
+  {
+   "hotel_id": "shiroyamakan-shirakawa-go",
+   "location_id": "shirakawa-go",
+   "minutes_walk": 9,
+   "walk_m": 702,
+   "straight_m": 540,
    "source": "estimate"
   },
   {
@@ -4187,6 +6507,214 @@
    "source": "estimate"
   },
   {
+   "hotel_id": "tavinos-hamamatsucho",
+   "location_id": "asahi-inari-shrine-ginza",
+   "minutes_walk": 31,
+   "walk_m": 2476,
+   "straight_m": 1904,
+   "source": "estimate"
+  },
+  {
+   "hotel_id": "tavinos-hamamatsucho",
+   "location_id": "azabu-juban-manhole",
+   "minutes_walk": 38,
+   "walk_m": 3069,
+   "straight_m": 2361,
+   "source": "estimate"
+  },
+  {
+   "hotel_id": "tavinos-hamamatsucho",
+   "location_id": "keio-nakadori",
+   "minutes_walk": 27,
+   "walk_m": 2139,
+   "straight_m": 1645,
+   "source": "estimate"
+  },
+  {
+   "hotel_id": "tavinos-hamamatsucho",
+   "location_id": "minato-tourist-info-center",
+   "minutes_walk": 31,
+   "walk_m": 2461,
+   "straight_m": 1893,
+   "source": "estimate"
+  },
+  {
+   "hotel_id": "tavinos-hamamatsucho",
+   "location_id": "shiba-park",
+   "minutes_walk": 21,
+   "walk_m": 1641,
+   "straight_m": 1262,
+   "source": "estimate"
+  },
+  {
+   "hotel_id": "tavinos-hamamatsucho",
+   "location_id": "shiba-waterworks-park",
+   "minutes_walk": 27,
+   "walk_m": 2149,
+   "straight_m": 1653,
+   "source": "estimate"
+  },
+  {
+   "hotel_id": "tavinos-hamamatsucho",
+   "location_id": "takanawa-gateway-manhole",
+   "minutes_walk": 47,
+   "walk_m": 3784,
+   "straight_m": 2911,
+   "source": "estimate"
+  },
+  {
+   "hotel_id": "tavinos-hamamatsucho",
+   "location_id": "toyo-eiwa-jogakuin",
+   "minutes_walk": 43,
+   "walk_m": 3416,
+   "straight_m": 2628,
+   "source": "estimate"
+  },
+  {
+   "hotel_id": "tavinos-hamamatsucho",
+   "location_id": "tsukiji-outer-market",
+   "minutes_walk": 23,
+   "walk_m": 1832,
+   "straight_m": 1409,
+   "source": "estimate"
+  },
+  {
+   "hotel_id": "the-millennials-shibuya",
+   "location_id": "azabu-juban-manhole",
+   "minutes_walk": 54,
+   "walk_m": 4347,
+   "straight_m": 3344,
+   "source": "estimate"
+  },
+  {
+   "hotel_id": "the-millennials-shibuya",
+   "location_id": "blue-note-tokyo",
+   "minutes_walk": 24,
+   "walk_m": 1931,
+   "straight_m": 1486,
+   "source": "estimate"
+  },
+  {
+   "hotel_id": "the-millennials-shibuya",
+   "location_id": "meguro-gajoen",
+   "minutes_walk": 58,
+   "walk_m": 4654,
+   "straight_m": 3580,
+   "source": "estimate"
+  },
+  {
+   "hotel_id": "the-millennials-shibuya",
+   "location_id": "meiji-jingu",
+   "minutes_walk": 23,
+   "walk_m": 1822,
+   "straight_m": 1402,
+   "source": "estimate"
+  },
+  {
+   "hotel_id": "the-millennials-shibuya",
+   "location_id": "national-art-center-tokyo",
+   "minutes_walk": 40,
+   "walk_m": 3161,
+   "straight_m": 2432,
+   "source": "estimate"
+  },
+  {
+   "hotel_id": "the-millennials-shibuya",
+   "location_id": "shibuya-excel-hotel-tokyu",
+   "minutes_walk": 6,
+   "walk_m": 514,
+   "straight_m": 396,
+   "source": "estimate"
+  },
+  {
+   "hotel_id": "the-millennials-shibuya",
+   "location_id": "shibuya-hikarie",
+   "minutes_walk": 8,
+   "walk_m": 636,
+   "straight_m": 489,
+   "source": "estimate"
+  },
+  {
+   "hotel_id": "the-millennials-shibuya",
+   "location_id": "shibuya-scramble-crossing",
+   "minutes_walk": 5,
+   "walk_m": 405,
+   "straight_m": 311,
+   "source": "estimate"
+  },
+  {
+   "hotel_id": "the-millennials-shibuya",
+   "location_id": "shibuya109-shibuya",
+   "minutes_walk": 5,
+   "walk_m": 403,
+   "straight_m": 310,
+   "source": "estimate"
+  },
+  {
+   "hotel_id": "the-millennials-shibuya",
+   "location_id": "takeshita-dori",
+   "minutes_walk": 18,
+   "walk_m": 1425,
+   "straight_m": 1096,
+   "source": "estimate"
+  },
+  {
+   "hotel_id": "the-millennials-shibuya",
+   "location_id": "toyo-eiwa-jogakuin",
+   "minutes_walk": 50,
+   "walk_m": 4018,
+   "straight_m": 3091,
+   "source": "estimate"
+  },
+  {
+   "hotel_id": "tokyo-station-hotel",
+   "location_id": "asahi-inari-shrine-ginza",
+   "minutes_walk": 18,
+   "walk_m": 1437,
+   "straight_m": 1106,
+   "source": "estimate"
+  },
+  {
+   "hotel_id": "tokyo-station-hotel",
+   "location_id": "jimbocho-booktown",
+   "minutes_walk": 30,
+   "walk_m": 2427,
+   "straight_m": 1867,
+   "source": "estimate"
+  },
+  {
+   "hotel_id": "tokyo-station-hotel",
+   "location_id": "national-police-agency",
+   "minutes_walk": 25,
+   "walk_m": 2028,
+   "straight_m": 1560,
+   "source": "estimate"
+  },
+  {
+   "hotel_id": "tokyo-station-hotel",
+   "location_id": "shiba-park",
+   "minutes_walk": 45,
+   "walk_m": 3640,
+   "straight_m": 2800,
+   "source": "estimate"
+  },
+  {
+   "hotel_id": "tokyo-station-hotel",
+   "location_id": "shiba-waterworks-park",
+   "minutes_walk": 49,
+   "walk_m": 3933,
+   "straight_m": 3026,
+   "source": "estimate"
+  },
+  {
+   "hotel_id": "tokyo-station-hotel",
+   "location_id": "tsukiji-outer-market",
+   "minutes_walk": 29,
+   "walk_m": 2324,
+   "straight_m": 1788,
+   "source": "estimate"
+  },
+  {
    "hotel_id": "tomarotto-hostel",
    "location_id": "gero-onsen",
    "minutes_walk": 598,
@@ -4416,6 +6944,174 @@
    "minutes_walk": 23,
    "walk_m": 1867,
    "straight_m": 1436,
+   "source": "estimate"
+  },
+  {
+   "hotel_id": "wakashio-ryokan",
+   "location_id": "naruto-park-senzen-dai",
+   "minutes_walk": 79,
+   "walk_m": 6284,
+   "straight_m": 4834,
+   "source": "estimate"
+  },
+  {
+   "hotel_id": "wakashio-ryokan",
+   "location_id": "naruto-station",
+   "minutes_walk": 192,
+   "walk_m": 15354,
+   "straight_m": 11811,
+   "source": "estimate"
+  },
+  {
+   "hotel_id": "wakashio-ryokan",
+   "location_id": "naruto-whirlpool-walk",
+   "minutes_walk": 78,
+   "walk_m": 6257,
+   "straight_m": 4813,
+   "source": "estimate"
+  },
+  {
+   "hotel_id": "webase-takamatsu",
+   "location_id": "iya-valley",
+   "minutes_walk": 903,
+   "walk_m": 72220,
+   "straight_m": 55554,
+   "source": "estimate"
+  },
+  {
+   "hotel_id": "webase-takamatsu",
+   "location_id": "kurashiki-station",
+   "minutes_walk": 633,
+   "walk_m": 50650,
+   "straight_m": 38961,
+   "source": "estimate"
+  },
+  {
+   "hotel_id": "webase-takamatsu",
+   "location_id": "washuzan-highland",
+   "minutes_walk": 421,
+   "walk_m": 33711,
+   "straight_m": 25932,
+   "source": "estimate"
+  },
+  {
+   "hotel_id": "yado-popeye-futami",
+   "location_id": "ozu-city",
+   "minutes_walk": 343,
+   "walk_m": 27475,
+   "straight_m": 21135,
+   "source": "estimate"
+  },
+  {
+   "hotel_id": "yado-popeye-futami",
+   "location_id": "shimonada-station",
+   "minutes_walk": 83,
+   "walk_m": 6658,
+   "straight_m": 5121,
+   "source": "estimate"
+  },
+  {
+   "hotel_id": "yado-popeye-futami",
+   "location_id": "yawatahama-port",
+   "minutes_walk": 523,
+   "walk_m": 41871,
+   "straight_m": 32208,
+   "source": "estimate"
+  },
+  {
+   "hotel_id": "yasuda-ryokan",
+   "location_id": "awashima-marine-park",
+   "minutes_walk": 26,
+   "walk_m": 2104,
+   "straight_m": 1618,
+   "source": "estimate"
+  },
+  {
+   "hotel_id": "yasuda-ryokan",
+   "location_id": "love-live-mitsu-no-ura-info-center",
+   "minutes_walk": 8,
+   "walk_m": 603,
+   "straight_m": 464,
+   "source": "estimate"
+  },
+  {
+   "hotel_id": "yasuda-ryokan",
+   "location_id": "love-live-nagasaki-school",
+   "minutes_walk": 21,
+   "walk_m": 1653,
+   "straight_m": 1271,
+   "source": "estimate"
+  },
+  {
+   "hotel_id": "yasuda-ryokan",
+   "location_id": "love-live-numazu-gojo-tei-park",
+   "minutes_walk": 98,
+   "walk_m": 7872,
+   "straight_m": 6055,
+   "source": "estimate"
+  },
+  {
+   "hotel_id": "yasuda-ryokan",
+   "location_id": "love-live-numazu-rakoon",
+   "minutes_walk": 157,
+   "walk_m": 12537,
+   "straight_m": 9644,
+   "source": "estimate"
+  },
+  {
+   "hotel_id": "yasuda-ryokan",
+   "location_id": "miho-no-matsubara",
+   "minutes_walk": 555,
+   "walk_m": 44390,
+   "straight_m": 34146,
+   "source": "estimate"
+  },
+  {
+   "hotel_id": "yasuda-ryokan",
+   "location_id": "mizu-sea-paradise",
+   "minutes_walk": 2,
+   "walk_m": 176,
+   "straight_m": 135,
+   "source": "estimate"
+  },
+  {
+   "hotel_id": "yasuda-ryokan",
+   "location_id": "nagai-saki-junior-high",
+   "minutes_walk": 20,
+   "walk_m": 1576,
+   "straight_m": 1212,
+   "source": "estimate"
+  },
+  {
+   "hotel_id": "yasuda-ryokan",
+   "location_id": "numazu-port",
+   "minutes_walk": 133,
+   "walk_m": 10633,
+   "straight_m": 8179,
+   "source": "estimate"
+  },
+  {
+   "hotel_id": "yasuda-ryokan",
+   "location_id": "numazu-station",
+   "minutes_walk": 157,
+   "walk_m": 12592,
+   "straight_m": 9686,
+   "source": "estimate"
+  },
+  {
+   "hotel_id": "yasuda-ryokan",
+   "location_id": "yasudaya-inn",
+   "minutes_walk": 1,
+   "walk_m": 5,
+   "straight_m": 4,
+   "source": "estimate"
+  },
+  {
+   "hotel_id": "yokohama-minatomirai-manyo-club",
+   "location_id": "kawasaki-daishi",
+   "minutes_walk": 193,
+   "walk_m": 15470,
+   "straight_m": 11900,
    "source": "estimate"
   }
  ]

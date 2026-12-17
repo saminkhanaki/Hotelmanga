@@ -38,7 +38,11 @@
   "visit_minutes": 120,
   "free_entry": true,
   "photo_rules": "The canal and streets are free; the boat tour and the gardens are ticketed.",
-  "nearest_hotel_ids": [],
+  "nearest_hotel_ids": [
+    "daimaru-besso",
+    "hotel-cultia-dazaifu",
+    "quintessa-fukuoka-tenjin"
+  ],
   "images": [],
   "notes": "Traditional culture / otaku-area location (no anime link). OSM name: 柳川."
 }

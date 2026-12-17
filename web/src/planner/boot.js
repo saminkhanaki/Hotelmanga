@@ -28,6 +28,7 @@ const post = async (route, body) => {
   const root = document.getElementById('pm-loading');
   try {
     const [index, st] = await Promise.all([fetch('/data/index.json').then((r) => r.json()), fetch('/api/status').then((r) => r.json()).catch(() => ({ providers: [] }))]);
+    index.hotels = index.hotels.filter((h) => h.planner_eligible !== false); // hotels hidden from the planner only (the public site still lists them)
     cfg = st.config || {};saveLedger(ledgerNow());
     const on = new Set((st.providers || []).filter((p) => p.enabled).map((p) => p.kind));
     const api = { has: (k) => on.has(k), post };

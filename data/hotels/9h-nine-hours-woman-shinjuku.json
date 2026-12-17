@@ -1,0 +1,91 @@
+{
+  "id": "9h-nine-hours-woman-shinjuku",
+  "type": "hotel",
+  "country": "JP",
+  "status": "verified",
+  "sources": [
+    {
+      "url": "https://hotelmanga.com/stay/9h-nine-hours-woman-shinjuku.html",
+      "supports": "Our own stay page: name, address, price, categories, amenities, nearby places.",
+      "accessed": "2026-12-02"
+    },
+    {
+      "url": "https://www.openstreetmap.org/way/169840512",
+      "supports": "Coordinates: OpenStreetMap object \"9h nine hours woman\" (© OpenStreetMap contributors, ODbL).",
+      "accessed": "2026-12-02"
+    }
+  ],
+  "verified_by": "Samin",
+  "verified_on": "2026-12-03",
+  "updated": "2026-12-05",
+  "name_en": "9h Nine Hours Woman Shinjuku",
+  "name_jp": "",
+  "categories": [
+    "capsule-cyberpunk",
+    "otaku-districts"
+  ],
+  "interests": [],
+  "prefecture": "Tokyo",
+  "city": "Tokyo",
+  "neighbourhood": "Shinjuku",
+  "lat": 35.690293,
+  "lng": 139.708284,
+  "address": "2-13-7 Shinjuku, Shinjuku-ku, Tokyo",
+  "price_band": "budget",
+  "price_note": "From approximately ¥3,000–¥5,000 per night",
+  "amenities": [],
+  "anime_ids": [],
+  "location_ids": [
+    {
+      "id": "kinokuniya-shinjuku",
+      "minutes_walk": 8
+    },
+    {
+      "id": "shinjuku-station-south",
+      "minutes_walk": 12
+    },
+    {
+      "id": "suga-shrine-otokozaka",
+      "minutes_walk": 25
+    },
+    {
+      "id": "shinjuku-sumitomo-building",
+      "minutes_walk": 24
+    },
+    {
+      "id": "shinanocho-footbridge",
+      "minutes_walk": 28
+    },
+    {
+      "id": "meiji-jingu",
+      "minutes_walk": 33
+    }
+  ],
+  "page": "stay/9h-nine-hours-woman-shinjuku.html",
+  "listed_on_stay": true,
+  "booking": {
+    "booking_url": null,
+    "agoda_url": null,
+    "trip_url": null,
+    "hotels_url": null
+  },
+  "own_photos": [
+    {
+      "file": "assets/stay/nine-hours-woman-hero.webp",
+      "alt": "9h Nine Hours Shinjuku — designer capsule hotel with cocoon-shaped pods",
+      "source_and_licence": "Existing image of our own site; licence to be confirmed in Part 5."
+    }
+  ],
+  "notes": "Access (from page): Shinjuku Sanchome — 5 min walk (300m) Listing tagline from stay.html: Women Only · Sleep Science Capsule Gender policy (from page): Women only Page tags: Shinjuku · Women Only anime_ids and location_ids are filled in 2-m3 and 2-m6. [coords] Coordinates from OpenStreetMap; Google Maps agrees within 22 m (2-m4 check).",
+  "base_score": {
+    "D": 34.1,
+    "C": 25.4,
+    "A": 11.7,
+    "F": 0,
+    "R": 0,
+    "total": 71.2,
+    "computed_on": "2026-12-17"
+  },
+  "planner_eligible": false,
+  "planner_hidden_reason": "No guest rating or review count (Samin 2026-12-17): hidden from the planner, still shown on the public site."
+}
