@@ -44,11 +44,7 @@
   "visit_minutes": 120,
   "free_entry": true,
   "photo_rules": "Follow the organisers' visitor route during the tours.",
-  "nearest_hotel_ids": [
-    "highland-resort-hotel",
-    "hotel-amanogawa-shirabiso",
-    "magokoro-guesthouse-iida"
-  ],
+  "nearest_hotel_ids": [],
   "images": [],
   "notes": "Coordinates from the GSI address search (\"山梨県身延町常葉\"), area level. Point fixed in 2-m4 round 3: Samin confirmed the address 常盤450 (seichi-map); the point is the school building mapped in OSM, 14 m from Samin's point."
 }
