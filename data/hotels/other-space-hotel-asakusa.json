@@ -30,6 +30,12 @@
   "lng": 139.7973872,
   "coord_source": "maps-link",
   "agoda_hotel_id": 37294722,
+  "guest_rating": {
+    "platform": "Agoda",
+    "score": 9.1,
+    "reviews": 1732,
+    "source_url": "https://www.agoda.com/partners/partnersearch.aspx?hid=37294722"
+  },
   "booking": {
     "booking_url": null,
     "agoda_url": "https://www.agoda.com/partners/partnersearch.aspx?hid=37294722",
@@ -57,8 +63,8 @@
     "C": 15.7,
     "A": 12.7,
     "F": 0,
-    "R": 0,
-    "total": 70.4,
+    "R": 11.2,
+    "total": 81.6,
     "computed_on": "2026-12-17"
   }
 }

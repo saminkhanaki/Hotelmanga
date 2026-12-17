@@ -30,6 +30,12 @@
   "lng": 130.9600677,
   "coord_source": "maps-link",
   "agoda_hotel_id": 15343263,
+  "guest_rating": {
+    "platform": "Agoda",
+    "score": 8.7,
+    "reviews": 32,
+    "source_url": "https://www.agoda.com/shimayado-hope-tanegashima/hotel/kagoshima-jp.html"
+  },
   "booking": {
     "booking_url": null,
     "agoda_url": "https://www.agoda.com/shimayado-hope-tanegashima/hotel/kagoshima-jp.html",
@@ -57,8 +63,8 @@
     "C": 0,
     "A": 0,
     "F": 0,
-    "R": 0,
-    "total": 16,
+    "R": 7.9,
+    "total": 23.8,
     "computed_on": "2026-12-17"
   }
 }

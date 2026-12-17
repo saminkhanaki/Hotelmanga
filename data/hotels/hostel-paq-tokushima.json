@@ -35,6 +35,12 @@
   "lng": 134.5516533,
   "coord_source": "maps-link",
   "agoda_hotel_id": 7220324,
+  "guest_rating": {
+    "platform": "Agoda",
+    "score": 8.8,
+    "reviews": 1150,
+    "source_url": "https://www.agoda.com/hostel-paq-tokushima/hotel/tokushima-jp.html"
+  },
   "booking": {
     "booking_url": null,
     "agoda_url": "https://www.agoda.com/hostel-paq-tokushima/hotel/tokushima-jp.html",
@@ -62,8 +68,8 @@
     "C": 0,
     "A": 0,
     "F": 0,
-    "R": 0,
-    "total": 26.1,
+    "R": 12,
+    "total": 38.1,
     "computed_on": "2026-12-17"
   }
 }

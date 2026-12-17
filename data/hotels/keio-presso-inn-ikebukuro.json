@@ -35,6 +35,12 @@
   "lng": 139.71566629999998,
   "coord_source": "maps-link",
   "agoda_hotel_id": 477822,
+  "guest_rating": {
+    "platform": "Agoda",
+    "score": 8.6,
+    "reviews": 3625,
+    "source_url": "https://www.agoda.com/keio-presso-inn-ikebukuro/hotel/tokyo-jp.html"
+  },
   "booking": {
     "booking_url": null,
     "agoda_url": "https://www.agoda.com/keio-presso-inn-ikebukuro/hotel/tokyo-jp.html",
@@ -62,8 +68,8 @@
     "C": 12.4,
     "A": 14.5,
     "F": 0,
-    "R": 0,
-    "total": 59,
+    "R": 9.4,
+    "total": 68.4,
     "computed_on": "2026-12-17"
   }
 }

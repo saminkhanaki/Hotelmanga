@@ -40,6 +40,12 @@
   "lng": 130.7062372,
   "coord_source": "maps-link",
   "agoda_hotel_id": 503275,
+  "guest_rating": {
+    "platform": "Agoda",
+    "score": 8.4,
+    "reviews": 4253,
+    "source_url": "https://www.agoda.com/riverside-hotel-kumamoto/hotel/kumamoto-jp.html"
+  },
   "booking": {
     "booking_url": null,
     "agoda_url": "https://www.agoda.com/riverside-hotel-kumamoto/hotel/kumamoto-jp.html",
@@ -67,8 +73,8 @@
     "C": 3.7,
     "A": 17.9,
     "F": 0,
-    "R": 0,
-    "total": 54.2,
+    "R": 10.3,
+    "total": 64.5,
     "computed_on": "2026-12-17"
   }
 }

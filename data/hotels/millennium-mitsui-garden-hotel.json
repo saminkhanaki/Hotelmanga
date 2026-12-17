@@ -1,0 +1,78 @@
+{
+  "id": "millennium-mitsui-garden-hotel",
+  "type": "hotel",
+  "country": "JP",
+  "status": "verified",
+  "sources": [
+    {
+      "url": "http://www.gardenhotels.co.jp/millennium-tokyo/?utm_source=googlebusinessprofile&utm_medium=google&utm_campaign=maps",
+      "supports": "hotel site: rooms and policies | Maps: address, category, rating and times | Booking.com: house rules",
+      "accessed": "2026-12-17"
+    },
+    {
+      "url": "https://www.google.com/maps/place/Millennium+Mitsui+Garden+Hotel/@35.6698093,139.7660397,17z/data=!4m2!3m1!1s0x60188be6e27584e9:0xdcb509c7e2b35d87",
+      "supports": "hotel site: rooms and policies | Maps: address, category, rating and times | Booking.com: house rules",
+      "accessed": "2026-12-17"
+    },
+    {
+      "url": "https://www.booking.com/hotel/jp/millennium-mitsui-garden-hotel-tokyo.en-gb.html",
+      "supports": "hotel site: rooms and policies | Maps: address, category, rating and times | Booking.com: house rules",
+      "accessed": "2026-12-17"
+    }
+  ],
+  "verified_by": "Samin",
+  "verified_on": "2026-12-17",
+  "updated": "2026-12-17",
+  "notes": "Check-in 15:00 / check-out 12:00 (Booking.com). 0.86 km from centre. Extra point: ordinary hotel",
+  "name_en": "Millennium Mitsui Garden Hotel",
+  "name_jp": "ミレニアム 三井ガーデンホテル 東京",
+  "categories": [
+    "anime-pilgrimage",
+    "general"
+  ],
+  "prefecture": "Tokyo",
+  "city": "Chuo",
+  "lat": 35.6698093,
+  "lng": 139.7660397,
+  "coord_source": "maps-link",
+  "agoda_hotel_id": 648873,
+  "guest_rating": {
+    "platform": "Agoda",
+    "score": 9.1,
+    "reviews": 9777,
+    "source_url": "https://www.agoda.com/millennium-mitsui-garden-hotel-tokyo/hotel/tokyo-jp.html"
+  },
+  "booking": {
+    "booking_url": null,
+    "agoda_url": "https://www.agoda.com/millennium-mitsui-garden-hotel-tokyo/hotel/tokyo-jp.html",
+    "trip_url": null,
+    "hotels_url": null
+  },
+  "anime_ids": [
+    "death-note",
+    "suzume",
+    "weathering-with-you"
+  ],
+  "listed_on_stay": false,
+  "pet_friendly": false,
+  "allows_children": true,
+  "is_capsule": false,
+  "children_note": "Booking.com lists children of any age as welcome. No cots or extra beds.",
+  "gender_policy": "mixed",
+  "cluster_scores": [
+    {
+      "cluster_id": "c012",
+      "extra_direct": false,
+      "extra_points": 0
+    }
+  ],
+  "base_score": {
+    "D": 40.2,
+    "C": 23.2,
+    "A": 13.5,
+    "F": 0,
+    "R": 11.2,
+    "total": 88.2,
+    "computed_on": "2026-12-17"
+  }
+}

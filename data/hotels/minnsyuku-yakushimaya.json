@@ -40,6 +40,12 @@
   "lng": 130.5569116,
   "coord_source": "maps-link",
   "agoda_hotel_id": 1307137,
+  "guest_rating": {
+    "platform": "Agoda",
+    "score": 8.1,
+    "reviews": 79,
+    "source_url": "https://www.agoda.com/minnsyuku-yakushimaya/hotel/yakushima-jp.html"
+  },
   "booking": {
     "booking_url": null,
     "agoda_url": "https://www.agoda.com/minnsyuku-yakushimaya/hotel/yakushima-jp.html",
@@ -67,8 +73,8 @@
     "C": 1.2,
     "A": 18,
     "F": 0,
-    "R": 0,
-    "total": 49.3,
+    "R": 7.4,
+    "total": 56.7,
     "computed_on": "2026-12-17"
   }
 }

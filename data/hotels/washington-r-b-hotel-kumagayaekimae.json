@@ -45,6 +45,12 @@
   "lng": 139.39074739999998,
   "coord_source": "maps-link",
   "agoda_hotel_id": 255685,
+  "guest_rating": {
+    "platform": "Agoda",
+    "score": 8.1,
+    "reviews": 1287,
+    "source_url": "https://www.agoda.com/r-b-hotel-kumagayaekimae/hotel/kumagaya-jp.html"
+  },
   "booking": {
     "booking_url": null,
     "agoda_url": "https://www.agoda.com/r-b-hotel-kumagayaekimae/hotel/kumagaya-jp.html",
@@ -73,8 +79,8 @@
     "C": 0,
     "A": 0,
     "F": 0,
-    "R": 0,
-    "total": 24,
+    "R": 9,
+    "total": 33,
     "computed_on": "2026-12-17"
   }
 }

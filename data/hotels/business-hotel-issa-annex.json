@@ -35,6 +35,12 @@
   "lng": 139.480129,
   "coord_source": "maps-link",
   "agoda_hotel_id": 55830997,
+  "guest_rating": {
+    "platform": "Agoda",
+    "score": 7.8,
+    "reviews": 100,
+    "source_url": "https://www.agoda.com/business-hotel-issa-annex_2/hotel/musashino-jp.html"
+  },
   "booking": {
     "booking_url": null,
     "agoda_url": "https://www.agoda.com/business-hotel-issa-annex_2/hotel/musashino-jp.html",
@@ -63,8 +69,8 @@
     "C": 1.6,
     "A": 16.9,
     "F": 0,
-    "R": 0,
-    "total": 35.3,
+    "R": 5.6,
+    "total": 40.8,
     "computed_on": "2026-12-17"
   }
 }

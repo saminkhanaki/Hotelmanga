@@ -40,6 +40,12 @@
   "lng": 130.9830145,
   "coord_source": "maps-link",
   "agoda_hotel_id": 2396125,
+  "guest_rating": {
+    "platform": "Agoda",
+    "score": 9.2,
+    "reviews": 181,
+    "source_url": "https://www.agoda.com/okuhita-onsen-umehibiki/hotel/oita-jp.html"
+  },
   "booking": {
     "booking_url": null,
     "agoda_url": "https://www.agoda.com/okuhita-onsen-umehibiki/hotel/oita-jp.html",
@@ -67,8 +73,8 @@
     "C": 3.3,
     "A": 8,
     "F": 0,
-    "R": 0,
-    "total": 43.5,
+    "R": 13,
+    "total": 56.5,
     "computed_on": "2026-12-17"
   }
 }

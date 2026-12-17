@@ -40,6 +40,12 @@
   "lng": 130.9944193,
   "coord_source": "maps-link",
   "agoda_hotel_id": 862900,
+  "guest_rating": {
+    "platform": "Agoda",
+    "score": 9,
+    "reviews": 81,
+    "source_url": "https://www.agoda.com/ryokan-konomama/hotel/aso-jp.html"
+  },
   "booking": {
     "booking_url": null,
     "agoda_url": "https://www.agoda.com/ryokan-konomama/hotel/aso-jp.html",
@@ -72,8 +78,8 @@
     "C": 1,
     "A": 8,
     "F": 0,
-    "R": 0,
-    "total": 40.6,
+    "R": 10.6,
+    "total": 51.2,
     "computed_on": "2026-12-17"
   }
 }

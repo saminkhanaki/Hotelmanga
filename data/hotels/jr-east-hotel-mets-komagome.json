@@ -35,6 +35,12 @@
   "lng": 139.7472151,
   "coord_source": "maps-link",
   "agoda_hotel_id": 6260255,
+  "guest_rating": {
+    "platform": "Agoda",
+    "score": 9,
+    "reviews": 2058,
+    "source_url": "https://www.agoda.com/jr-east-hotel-mets-komagome/hotel/tokyo-jp.html"
+  },
   "booking": {
     "booking_url": null,
     "agoda_url": "https://www.agoda.com/jr-east-hotel-mets-komagome/hotel/tokyo-jp.html",
@@ -62,8 +68,8 @@
     "C": 12.7,
     "A": 14.5,
     "F": 0,
-    "R": 0,
-    "total": 66.1,
+    "R": 10.9,
+    "total": 77,
     "computed_on": "2026-12-17"
   }
 }

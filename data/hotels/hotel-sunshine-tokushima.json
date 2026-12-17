@@ -35,6 +35,12 @@
   "lng": 134.544367,
   "coord_source": "maps-link",
   "agoda_hotel_id": 339129,
+  "guest_rating": {
+    "platform": "Agoda",
+    "score": 7.5,
+    "reviews": 378,
+    "source_url": "https://www.agoda.com/hotel-sunshine-tokushima/hotel/tokushima-jp.html"
+  },
   "booking": {
     "booking_url": null,
     "agoda_url": "https://www.agoda.com/hotel-sunshine-tokushima/hotel/tokushima-jp.html",
@@ -62,8 +68,8 @@
     "C": 0,
     "A": 0,
     "F": 0,
-    "R": 0,
-    "total": 26.3,
+    "R": 6.4,
+    "total": 32.7,
     "computed_on": "2026-12-17"
   }
 }

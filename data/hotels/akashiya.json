@@ -35,6 +35,12 @@
   "lng": 134.3624077,
   "coord_source": "maps-link",
   "agoda_hotel_id": 15631880,
+  "guest_rating": {
+    "platform": "Agoda",
+    "score": 8.5,
+    "reviews": 19,
+    "source_url": "https://www.agoda.com/akashiya/hotel/iwami-jp.html"
+  },
   "booking": {
     "booking_url": null,
     "agoda_url": "https://www.agoda.com/akashiya/hotel/iwami-jp.html",
@@ -62,8 +68,8 @@
     "C": 0.1,
     "A": 8,
     "F": 0,
-    "R": 0,
-    "total": 36.2,
+    "R": 6.4,
+    "total": 42.6,
     "computed_on": "2026-12-17"
   }
 }

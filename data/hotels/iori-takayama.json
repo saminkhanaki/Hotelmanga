@@ -30,6 +30,12 @@
   "lng": 137.2576813,
   "coord_source": "maps-link",
   "agoda_hotel_id": 1981543,
+  "guest_rating": {
+    "platform": "Agoda",
+    "score": 9.4,
+    "reviews": 156,
+    "source_url": "https://www.agoda.com/iori-stay-h1981543/hotel/takayama-jp.html"
+  },
   "booking": {
     "booking_url": null,
     "agoda_url": "https://www.agoda.com/iori-stay-h1981543/hotel/takayama-jp.html",
@@ -57,8 +63,8 @@
     "C": 15,
     "A": 16,
     "F": 0,
-    "R": 0,
-    "total": 64.2,
+    "R": 13.4,
+    "total": 77.7,
     "computed_on": "2026-12-17"
   }
 }

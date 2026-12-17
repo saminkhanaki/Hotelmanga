@@ -35,6 +35,12 @@
   "lng": 130.7902837,
   "coord_source": "maps-link",
   "agoda_hotel_id": 46871064,
+  "guest_rating": {
+    "platform": "Agoda",
+    "score": 9.1,
+    "reviews": 130,
+    "source_url": "https://www.agoda.com/ryokan-toyotomi/hotel/asakura-jp.html"
+  },
   "booking": {
     "booking_url": null,
     "agoda_url": "https://www.agoda.com/ryokan-toyotomi/hotel/asakura-jp.html",
@@ -62,8 +68,8 @@
     "C": 0,
     "A": 0,
     "F": 0,
-    "R": 0,
-    "total": 26.6,
+    "R": 11.9,
+    "total": 38.4,
     "computed_on": "2026-12-17"
   }
 }

@@ -31,11 +31,17 @@
     "character-themed"
   ],
   "prefecture": "Tokyo",
-  "city": "Toshima",
+  "city": "Kita",
   "lat": 35.751878999999995,
   "lng": 139.736125,
   "coord_source": "maps-link",
   "agoda_hotel_id": 2837376,
+  "guest_rating": {
+    "platform": "Agoda",
+    "score": 8.3,
+    "reviews": 1062,
+    "source_url": "https://www.agoda.com/tokyo-guest-house-ouji-music-lounge_2/hotel/tokyo-jp.html"
+  },
   "booking": {
     "booking_url": null,
     "agoda_url": "https://www.agoda.com/tokyo-guest-house-ouji-music-lounge_2/hotel/tokyo-jp.html",
@@ -63,8 +69,8 @@
     "C": 6.5,
     "A": 12,
     "F": 0,
-    "R": 0,
-    "total": 48.2,
+    "R": 8.3,
+    "total": 56.5,
     "computed_on": "2026-12-17"
   }
 }

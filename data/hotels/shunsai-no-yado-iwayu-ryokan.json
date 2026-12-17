@@ -35,6 +35,12 @@
   "lng": 133.8942531,
   "coord_source": "maps-link",
   "agoda_hotel_id": 900938,
+  "guest_rating": {
+    "platform": "Agoda",
+    "score": 8,
+    "reviews": 56,
+    "source_url": "https://www.agoda.com/shunsai-no-yado-iwayu-ryokan/hotel/misasa-jp.html"
+  },
   "booking": {
     "booking_url": null,
     "agoda_url": "https://www.agoda.com/shunsai-no-yado-iwayu-ryokan/hotel/misasa-jp.html",
@@ -62,8 +68,8 @@
     "C": 0,
     "A": 0,
     "F": 0,
-    "R": 0,
-    "total": 28.4,
+    "R": 6.6,
+    "total": 34.9,
     "computed_on": "2026-12-17"
   }
 }

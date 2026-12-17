@@ -40,6 +40,12 @@
   "lng": 136.90315719999998,
   "coord_source": "maps-link",
   "agoda_hotel_id": 9084550,
+  "guest_rating": {
+    "platform": "Agoda",
+    "score": 8.8,
+    "reviews": 12584,
+    "source_url": "https://www.agoda.com/hotel-keihan-nagoya/hotel/hatasho-cho-jp.html"
+  },
   "booking": {
     "booking_url": null,
     "agoda_url": "https://www.agoda.com/hotel-keihan-nagoya/hotel/hatasho-cho-jp.html",
@@ -67,8 +73,8 @@
     "C": 3.4,
     "A": 9.7,
     "F": 0,
-    "R": 0,
-    "total": 34.7,
+    "R": 11.1,
+    "total": 45.8,
     "computed_on": "2026-12-17"
   }
 }

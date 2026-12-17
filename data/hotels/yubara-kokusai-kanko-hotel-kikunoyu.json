@@ -40,6 +40,12 @@
   "lng": 133.7310836,
   "coord_source": "maps-link",
   "agoda_hotel_id": 2570911,
+  "guest_rating": {
+    "platform": "Agoda",
+    "score": 7.5,
+    "reviews": 245,
+    "source_url": "https://www.agoda.com/yubara-kokusai-kanko-hotel-kikunoyu_2/hotel/maniwa-jp.html"
+  },
   "booking": {
     "booking_url": null,
     "agoda_url": "https://www.agoda.com/yubara-kokusai-kanko-hotel-kikunoyu_2/hotel/maniwa-jp.html",
@@ -68,8 +74,8 @@
     "C": 0,
     "A": 0,
     "F": 0,
-    "R": 0,
-    "total": 21.5,
+    "R": 6.4,
+    "total": 27.9,
     "computed_on": "2026-12-17"
   }
 }

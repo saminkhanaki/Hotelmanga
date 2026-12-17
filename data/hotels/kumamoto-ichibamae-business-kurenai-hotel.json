@@ -40,6 +40,12 @@
   "lng": 130.6760937,
   "coord_source": "maps-link",
   "agoda_hotel_id": 37425042,
+  "guest_rating": {
+    "platform": "Agoda",
+    "score": 8.4,
+    "reviews": 72,
+    "source_url": "https://www.agoda.com/kumamoto-ekimae-kurenai-hotel/hotel/kumamoto-jp.html"
+  },
   "booking": {
     "booking_url": null,
     "agoda_url": "https://www.agoda.com/kumamoto-ekimae-kurenai-hotel/hotel/kumamoto-jp.html",
@@ -67,8 +73,8 @@
     "C": 2.6,
     "A": 17.9,
     "F": 0,
-    "R": 0,
-    "total": 52.4,
+    "R": 8.3,
+    "total": 60.7,
     "computed_on": "2026-12-17"
   }
 }

@@ -40,6 +40,12 @@
   "lng": 130.6527601,
   "coord_source": "maps-link",
   "agoda_hotel_id": 6429685,
+  "guest_rating": {
+    "platform": "Agoda",
+    "score": 8.3,
+    "reviews": 236,
+    "source_url": "https://www.agoda.com/hotel-yakushima-sanso_3/hotel/yakushima-jp.html"
+  },
   "booking": {
     "booking_url": null,
     "agoda_url": "https://www.agoda.com/hotel-yakushima-sanso_3/hotel/yakushima-jp.html",
@@ -67,8 +73,8 @@
     "C": 1.5,
     "A": 13,
     "F": 0,
-    "R": 0,
-    "total": 45.4,
+    "R": 9.7,
+    "total": 55.1,
     "computed_on": "2026-12-17"
   }
 }

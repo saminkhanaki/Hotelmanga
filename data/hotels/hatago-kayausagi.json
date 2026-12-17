@@ -35,6 +35,12 @@
   "lng": 130.9369972,
   "coord_source": "maps-link",
   "agoda_hotel_id": 3803213,
+  "guest_rating": {
+    "platform": "Agoda",
+    "score": 9.3,
+    "reviews": 620,
+    "source_url": "https://www.agoda.com/hatago-kayausagi_4/hotel/hita-jp.html"
+  },
   "booking": {
     "booking_url": null,
     "agoda_url": "https://www.agoda.com/hatago-kayausagi_4/hotel/hita-jp.html",
@@ -62,8 +68,8 @@
     "C": 4,
     "A": 8,
     "F": 0,
-    "R": 0,
-    "total": 45.9,
+    "R": 14.1,
+    "total": 60,
     "computed_on": "2026-12-17"
   }
 }

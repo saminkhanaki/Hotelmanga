@@ -35,6 +35,12 @@
   "lng": 135.75994409999998,
   "coord_source": "maps-link",
   "agoda_hotel_id": 281605,
+  "guest_rating": {
+    "platform": "Agoda",
+    "score": 7.5,
+    "reviews": 566,
+    "source_url": "https://www.agoda.com/hotel-seiki-kyoto-station/hotel/kyoto-jp.html"
+  },
   "booking": {
     "booking_url": null,
     "agoda_url": "https://www.agoda.com/hotel-seiki-kyoto-station/hotel/kyoto-jp.html",
@@ -64,8 +70,8 @@
     "C": 12.8,
     "A": 15.9,
     "F": 0,
-    "R": 0,
-    "total": 52.1,
+    "R": 6.4,
+    "total": 58.5,
     "computed_on": "2026-12-17"
   }
 }

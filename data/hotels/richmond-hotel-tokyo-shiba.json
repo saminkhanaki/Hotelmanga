@@ -35,6 +35,12 @@
   "lng": 139.7522368,
   "coord_source": "maps-link",
   "agoda_hotel_id": 3037674,
+  "guest_rating": {
+    "platform": "Agoda",
+    "score": 9,
+    "reviews": 1772,
+    "source_url": "https://www.agoda.com/richmond-hotel-tokyo-shiba/hotel/tokyo-jp.html"
+  },
   "booking": {
     "booking_url": null,
     "agoda_url": "https://www.agoda.com/richmond-hotel-tokyo-shiba/hotel/tokyo-jp.html",
@@ -67,8 +73,8 @@
     "C": 22.7,
     "A": 14.1,
     "F": 0,
-    "R": 0,
-    "total": 73.7,
+    "R": 10.9,
+    "total": 84.5,
     "computed_on": "2026-12-17"
   }
 }

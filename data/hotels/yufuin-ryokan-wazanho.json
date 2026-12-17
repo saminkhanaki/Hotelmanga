@@ -35,6 +35,12 @@
   "lng": 131.3515371,
   "coord_source": "maps-link",
   "agoda_hotel_id": 1197585,
+  "guest_rating": {
+    "platform": "Agoda",
+    "score": 8.8,
+    "reviews": 2792,
+    "source_url": "https://www.agoda.com/yufuin-ryokan-wazanho/hotel/yufu-jp.html"
+  },
   "booking": {
     "booking_url": null,
     "agoda_url": "https://www.agoda.com/yufuin-ryokan-wazanho/hotel/yufu-jp.html",
@@ -63,8 +69,8 @@
     "C": 1.6,
     "A": 20,
     "F": 0,
-    "R": 0,
-    "total": 50.2,
+    "R": 12,
+    "total": 62.2,
     "computed_on": "2026-12-17"
   }
 }

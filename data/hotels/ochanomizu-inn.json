@@ -20,11 +20,17 @@
     "general"
   ],
   "prefecture": "Tokyo",
-  "city": "Bunkyo",
+  "city": "Bunkyō",
   "lat": 35.7015279,
   "lng": 139.7662808,
   "coord_source": "maps-link",
   "agoda_hotel_id": 2571629,
+  "guest_rating": {
+    "platform": "Agoda",
+    "score": 8.6,
+    "reviews": 475,
+    "source_url": "https://www.agoda.com/partners/partnersearch.aspx?hid=2571629"
+  },
   "booking": {
     "booking_url": null,
     "agoda_url": "https://www.agoda.com/partners/partnersearch.aspx?hid=2571629",
@@ -53,8 +59,8 @@
     "C": 24,
     "A": 16.9,
     "F": 0,
-    "R": 0,
-    "total": 81.9,
+    "R": 9.4,
+    "total": 91.4,
     "computed_on": "2026-12-17"
   }
 }

@@ -1,0 +1,78 @@
+{
+  "id": "tokyu-stay-ginza",
+  "type": "hotel",
+  "country": "JP",
+  "status": "verified",
+  "sources": [
+    {
+      "url": "https://www.tokyustay.co.jp/hotel/GZ/?utm_source=google&utm_medium=gbp&utm_campaign=ginza",
+      "supports": "hotel site: rooms and policies | Maps: address, category, rating and times | Booking.com: house rules",
+      "accessed": "2026-12-17"
+    },
+    {
+      "url": "https://www.google.com/maps/place/Tokyu+Stay+Ginza/@35.6703118,139.7673442,17z/data=!4m2!3m1!1s0x60188be729f3ebeb:0x72aee130722289c9",
+      "supports": "hotel site: rooms and policies | Maps: address, category, rating and times | Booking.com: house rules",
+      "accessed": "2026-12-17"
+    },
+    {
+      "url": "https://www.booking.com/hotel/jp/tokyu-stay-ginza.en-gb.html",
+      "supports": "hotel site: rooms and policies | Maps: address, category, rating and times | Booking.com: house rules",
+      "accessed": "2026-12-17"
+    }
+  ],
+  "verified_by": "Samin",
+  "verified_on": "2026-12-17",
+  "updated": "2026-12-17",
+  "notes": "Check-in 15:00 / check-out 11:00 (Booking.com). 0.93 km from centre. Extra point: ordinary hotel",
+  "name_en": "Tokyu Stay Ginza",
+  "name_jp": "東急ステイ 銀座",
+  "categories": [
+    "anime-pilgrimage",
+    "general"
+  ],
+  "prefecture": "Tokyo",
+  "city": "Chuo",
+  "lat": 35.6703118,
+  "lng": 139.7673442,
+  "coord_source": "maps-link",
+  "agoda_hotel_id": 1095291,
+  "guest_rating": {
+    "platform": "Agoda",
+    "score": 8.9,
+    "reviews": 5830,
+    "source_url": "https://www.agoda.com/tokyu-stay-ginza/hotel/tokyo-jp.html"
+  },
+  "booking": {
+    "booking_url": null,
+    "agoda_url": "https://www.agoda.com/tokyu-stay-ginza/hotel/tokyo-jp.html",
+    "trip_url": null,
+    "hotels_url": null
+  },
+  "anime_ids": [
+    "death-note",
+    "suzume",
+    "weathering-with-you"
+  ],
+  "listed_on_stay": false,
+  "pet_friendly": false,
+  "allows_children": true,
+  "is_capsule": false,
+  "children_note": "Booking.com lists children of any age as welcome. Children aged 7 and over are charged as adults; no cots or extra beds.",
+  "gender_policy": "mixed",
+  "cluster_scores": [
+    {
+      "cluster_id": "c012",
+      "extra_direct": false,
+      "extra_points": 0
+    }
+  ],
+  "base_score": {
+    "D": 39.8,
+    "C": 23,
+    "A": 13.5,
+    "F": 0,
+    "R": 10.5,
+    "total": 86.8,
+    "computed_on": "2026-12-17"
+  }
+}

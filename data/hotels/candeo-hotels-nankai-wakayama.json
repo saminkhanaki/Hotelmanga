@@ -30,6 +30,12 @@
   "lng": 135.1669158,
   "coord_source": "maps-link",
   "agoda_hotel_id": 10670748,
+  "guest_rating": {
+    "platform": "Agoda",
+    "score": 9.2,
+    "reviews": 5130,
+    "source_url": "https://www.agoda.com/candeo-hotels-nankai-wakayama/hotel/wakayama-jp.html"
+  },
   "booking": {
     "booking_url": null,
     "agoda_url": "https://www.agoda.com/candeo-hotels-nankai-wakayama/hotel/wakayama-jp.html",
@@ -57,8 +63,8 @@
     "C": 0,
     "A": 0,
     "F": 0,
-    "R": 0,
-    "total": 15.8,
+    "R": 13.7,
+    "total": 29.5,
     "computed_on": "2026-12-17"
   }
 }

@@ -35,6 +35,12 @@
   "lng": 139.52149699999998,
   "coord_source": "maps-link",
   "agoda_hotel_id": 2523851,
+  "guest_rating": {
+    "platform": "Agoda",
+    "score": 7.7,
+    "reviews": 305,
+    "source_url": "https://www.agoda.com/hotel-musashino-no-mori-h2523851/hotel/chofu-jp.html"
+  },
   "booking": {
     "booking_url": null,
     "agoda_url": "https://www.agoda.com/hotel-musashino-no-mori-h2523851/hotel/chofu-jp.html",
@@ -63,8 +69,8 @@
     "C": 1.4,
     "A": 16.9,
     "F": 0,
-    "R": 0,
-    "total": 37.9,
+    "R": 6.2,
+    "total": 44.1,
     "computed_on": "2026-12-17"
   }
 }

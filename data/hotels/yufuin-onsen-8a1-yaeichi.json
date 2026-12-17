@@ -31,6 +31,12 @@
   "lng": 131.35374009999998,
   "coord_source": "maps-link",
   "agoda_hotel_id": 79946051,
+  "guest_rating": {
+    "platform": "Agoda",
+    "score": 9.6,
+    "reviews": 241,
+    "source_url": "https://www.agoda.com/yufuin-onsen-8a1-yaeichi/hotel/yufu-jp.html"
+  },
   "booking": {
     "booking_url": null,
     "agoda_url": "https://www.agoda.com/yufuin-onsen-8a1-yaeichi/hotel/yufu-jp.html",
@@ -59,8 +65,8 @@
     "C": 2.1,
     "A": 4,
     "F": 0,
-    "R": 0,
-    "total": 35.2,
+    "R": 14.8,
+    "total": 50.1,
     "computed_on": "2026-12-17"
   }
 }

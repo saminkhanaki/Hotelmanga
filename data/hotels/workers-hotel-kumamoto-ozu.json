@@ -35,6 +35,12 @@
   "lng": 130.8897228,
   "coord_source": "maps-link",
   "agoda_hotel_id": 84461673,
+  "guest_rating": {
+    "platform": "Agoda",
+    "score": 8.1,
+    "reviews": 56,
+    "source_url": "https://www.agoda.com/h84461673/hotel/aso-jp.html"
+  },
   "booking": {
     "booking_url": null,
     "agoda_url": "https://www.agoda.com/h84461673/hotel/aso-jp.html",
@@ -67,8 +73,8 @@
     "C": 0.6,
     "A": 20,
     "F": 0,
-    "R": 0,
-    "total": 47.9,
+    "R": 6.9,
+    "total": 54.7,
     "computed_on": "2026-12-17"
   }
 }

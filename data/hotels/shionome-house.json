@@ -35,6 +35,12 @@
   "lng": 135.6957707,
   "coord_source": "maps-link",
   "agoda_hotel_id": 54512540,
+  "guest_rating": {
+    "platform": "Agoda",
+    "score": 9.3,
+    "reviews": 32,
+    "source_url": "https://www.agoda.com/shinonome-house/hotel/ikoma-jp.html"
+  },
   "booking": {
     "booking_url": null,
     "agoda_url": "https://www.agoda.com/shinonome-house/hotel/ikoma-jp.html",
@@ -62,8 +68,8 @@
     "C": 0,
     "A": 0,
     "F": 0,
-    "R": 0,
-    "total": 26.5,
+    "R": 9.6,
+    "total": 36.1,
     "computed_on": "2026-12-17"
   }
 }

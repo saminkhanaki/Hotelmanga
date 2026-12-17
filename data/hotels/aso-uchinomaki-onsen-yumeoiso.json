@@ -35,6 +35,12 @@
   "lng": 131.0371207,
   "coord_source": "maps-link",
   "agoda_hotel_id": 478532,
+  "guest_rating": {
+    "platform": "Agoda",
+    "score": 8.4,
+    "reviews": 1258,
+    "source_url": "https://www.agoda.com/aso-uchinomaki-onsen-yumeoiso/hotel/aso-jp.html"
+  },
   "booking": {
     "booking_url": null,
     "agoda_url": "https://www.agoda.com/aso-uchinomaki-onsen-yumeoiso/hotel/aso-jp.html",
@@ -62,8 +68,8 @@
     "C": 0.8,
     "A": 8,
     "F": 0,
-    "R": 0,
-    "total": 38.4,
+    "R": 10.3,
+    "total": 48.7,
     "computed_on": "2026-12-17"
   }
 }

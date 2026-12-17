@@ -1,0 +1,78 @@
+{
+  "id": "the-square-hotel-ginza",
+  "type": "hotel",
+  "country": "JP",
+  "status": "verified",
+  "sources": [
+    {
+      "url": "https://www.the-squarehotel.com/sgi/?utm_source=google&utm_medium=gbp&utm_campaign=gbp_sgi",
+      "supports": "hotel site: rooms and policies | Maps: address, category, rating and times | Booking.com: house rules",
+      "accessed": "2026-12-17"
+    },
+    {
+      "url": "https://www.google.com/maps/place/the+square+hotel+GINZA/@35.6722578,139.7691355,17z/data=!4m2!3m1!1s0x60188be1154c5453:0xeeb140c028bf6b6b",
+      "supports": "hotel site: rooms and policies | Maps: address, category, rating and times | Booking.com: house rules",
+      "accessed": "2026-12-17"
+    },
+    {
+      "url": "https://www.booking.com/hotel/jp/the-square-ginza.en-gb.html",
+      "supports": "hotel site: rooms and policies | Maps: address, category, rating and times | Booking.com: house rules",
+      "accessed": "2026-12-17"
+    }
+  ],
+  "verified_by": "Samin",
+  "verified_on": "2026-12-17",
+  "updated": "2026-12-17",
+  "notes": "Check-in 15:00 / check-out 11:00 (Booking.com). 0.99 km from centre. Extra point: ordinary hotel",
+  "name_en": "the square hotel GINZA",
+  "name_jp": "ザ・スクエアホテル銀座",
+  "categories": [
+    "anime-pilgrimage",
+    "general"
+  ],
+  "prefecture": "Tokyo",
+  "city": "Chuo",
+  "lat": 35.6722578,
+  "lng": 139.7691355,
+  "coord_source": "maps-link",
+  "agoda_hotel_id": 5486714,
+  "guest_rating": {
+    "platform": "Agoda",
+    "score": 8.8,
+    "reviews": 4766,
+    "source_url": "https://www.agoda.com/the-square-hotel-ginza/hotel/tokyo-jp.html"
+  },
+  "booking": {
+    "booking_url": null,
+    "agoda_url": "https://www.agoda.com/the-square-hotel-ginza/hotel/tokyo-jp.html",
+    "trip_url": null,
+    "hotels_url": null
+  },
+  "anime_ids": [
+    "death-note",
+    "suzume",
+    "weathering-with-you"
+  ],
+  "listed_on_stay": false,
+  "pet_friendly": false,
+  "allows_children": true,
+  "is_capsule": false,
+  "children_note": "Booking.com lists children of any age as welcome. Children aged 6 and over are charged as adults; no cots or extra beds.",
+  "gender_policy": "mixed",
+  "cluster_scores": [
+    {
+      "cluster_id": "c012",
+      "extra_direct": false,
+      "extra_points": 0
+    }
+  ],
+  "base_score": {
+    "D": 39.4,
+    "C": 22.9,
+    "A": 13.5,
+    "F": 0,
+    "R": 10.2,
+    "total": 86,
+    "computed_on": "2026-12-17"
+  }
+}

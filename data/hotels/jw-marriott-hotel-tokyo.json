@@ -35,6 +35,12 @@
   "lng": 139.7393849,
   "coord_source": "maps-link",
   "agoda_hotel_id": 78039894,
+  "guest_rating": {
+    "platform": "Agoda",
+    "score": 8.6,
+    "reviews": 26,
+    "source_url": "https://www.agoda.com/jw-marriott-hotel-tokyo/hotel/tokyo-jp.html"
+  },
   "booking": {
     "booking_url": null,
     "agoda_url": "https://www.agoda.com/jw-marriott-hotel-tokyo/hotel/tokyo-jp.html",
@@ -67,8 +73,8 @@
     "C": 16.4,
     "A": 14.4,
     "F": 0,
-    "R": 0,
-    "total": 66.4,
+    "R": 6.1,
+    "total": 72.5,
     "computed_on": "2026-12-17"
   }
 }

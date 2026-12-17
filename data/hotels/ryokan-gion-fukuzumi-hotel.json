@@ -35,6 +35,12 @@
   "lng": 135.77743569999998,
   "coord_source": "maps-link",
   "agoda_hotel_id": 8858,
+  "guest_rating": {
+    "platform": "Agoda",
+    "score": 9.1,
+    "reviews": 54,
+    "source_url": "https://www.agoda.com/ryokan-gion-fukuzumi-hotel/hotel/kyoto-jp.html"
+  },
   "booking": {
     "booking_url": null,
     "agoda_url": "https://www.agoda.com/ryokan-gion-fukuzumi-hotel/hotel/kyoto-jp.html",
@@ -62,8 +68,8 @@
     "C": 17.1,
     "A": 9.7,
     "F": 0,
-    "R": 0,
-    "total": 58.7,
+    "R": 10.1,
+    "total": 68.7,
     "computed_on": "2026-12-17"
   }
 }

@@ -35,6 +35,12 @@
   "lng": 131.07698059999998,
   "coord_source": "maps-link",
   "agoda_hotel_id": 2392183,
+  "guest_rating": {
+    "platform": "Agoda",
+    "score": 9,
+    "reviews": 276,
+    "source_url": "https://www.agoda.com/shukubo-aso/hotel/kumamoto-jp.html"
+  },
   "booking": {
     "booking_url": null,
     "agoda_url": "https://www.agoda.com/shukubo-aso/hotel/kumamoto-jp.html",
@@ -67,8 +73,8 @@
     "C": 1.5,
     "A": 8,
     "F": 0,
-    "R": 0,
-    "total": 41.3,
+    "R": 12.9,
+    "total": 54.2,
     "computed_on": "2026-12-17"
   }
 }

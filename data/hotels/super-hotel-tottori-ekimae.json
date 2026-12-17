@@ -35,6 +35,12 @@
   "lng": 134.2259537,
   "coord_source": "maps-link",
   "agoda_hotel_id": 4435985,
+  "guest_rating": {
+    "platform": "Agoda",
+    "score": 8.8,
+    "reviews": 588,
+    "source_url": "https://www.agoda.com/super-hotel-tottori-ekimae/hotel/tottori-jp.html"
+  },
   "booking": {
     "booking_url": null,
     "agoda_url": "https://www.agoda.com/super-hotel-tottori-ekimae/hotel/tottori-jp.html",
@@ -62,8 +68,8 @@
     "C": 2.4,
     "A": 16.7,
     "F": 0,
-    "R": 0,
-    "total": 51.5,
+    "R": 12,
+    "total": 63.5,
     "computed_on": "2026-12-17"
   }
 }

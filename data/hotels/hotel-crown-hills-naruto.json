@@ -35,6 +35,12 @@
   "lng": 134.6135568,
   "coord_source": "maps-link",
   "agoda_hotel_id": 55826166,
+  "guest_rating": {
+    "platform": "Agoda",
+    "score": 7.7,
+    "reviews": 311,
+    "source_url": "https://www.agoda.com/business-hotel-hokuyo/hotel/naruto-jp.html"
+  },
   "booking": {
     "booking_url": null,
     "agoda_url": "https://www.agoda.com/business-hotel-hokuyo/hotel/naruto-jp.html",
@@ -62,8 +68,8 @@
     "C": 3,
     "A": 16.7,
     "F": 0,
-    "R": 0,
-    "total": 52.9,
+    "R": 7.3,
+    "total": 60.1,
     "computed_on": "2026-12-17"
   }
 }

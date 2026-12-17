@@ -35,6 +35,12 @@
   "lng": 131.0694183,
   "coord_source": "maps-link",
   "agoda_hotel_id": 64204,
+  "guest_rating": {
+    "platform": "Agoda",
+    "score": 8.1,
+    "reviews": 2170,
+    "source_url": "https://www.agoda.com/aso-villa-park-hotel/hotel/aso-jp.html"
+  },
   "booking": {
     "booking_url": null,
     "agoda_url": "https://www.agoda.com/aso-villa-park-hotel/hotel/aso-jp.html",
@@ -62,8 +68,8 @@
     "C": 1.5,
     "A": 8,
     "F": 0,
-    "R": 0,
-    "total": 41.3,
+    "R": 9,
+    "total": 50.3,
     "computed_on": "2026-12-17"
   }
 }

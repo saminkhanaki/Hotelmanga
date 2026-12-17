@@ -35,6 +35,12 @@
   "lng": 139.4440996,
   "coord_source": "maps-link",
   "agoda_hotel_id": 551887,
+  "guest_rating": {
+    "platform": "Agoda",
+    "score": 7.7,
+    "reviews": 1118,
+    "source_url": "https://www.agoda.com/hotel-machida-villa/hotel/machida-jp.html"
+  },
   "booking": {
     "booking_url": null,
     "agoda_url": "https://www.agoda.com/hotel-machida-villa/hotel/machida-jp.html",
@@ -63,8 +69,8 @@
     "C": 0,
     "A": 0,
     "F": 0,
-    "R": 0,
-    "total": 29.9,
+    "R": 6.2,
+    "total": 36.1,
     "computed_on": "2026-12-17"
   }
 }

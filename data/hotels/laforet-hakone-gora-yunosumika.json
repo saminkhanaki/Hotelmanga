@@ -45,6 +45,12 @@
   "lng": 139.0398172,
   "coord_source": "maps-link",
   "agoda_hotel_id": 5028127,
+  "guest_rating": {
+    "platform": "Agoda",
+    "score": 8.5,
+    "reviews": 2654,
+    "source_url": "https://www.agoda.com/laforet-club-hakone-gora-yunosumika_6/hotel/hakone-jp.html"
+  },
   "booking": {
     "booking_url": null,
     "agoda_url": "https://www.agoda.com/laforet-club-hakone-gora-yunosumika_6/hotel/hakone-jp.html",
@@ -72,8 +78,8 @@
     "C": 5.6,
     "A": 13.5,
     "F": 0,
-    "R": 0,
-    "total": 52.2,
+    "R": 10.7,
+    "total": 62.9,
     "computed_on": "2026-12-17"
   }
 }

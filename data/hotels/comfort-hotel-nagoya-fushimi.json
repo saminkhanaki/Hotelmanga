@@ -40,6 +40,12 @@
   "lng": 136.900691,
   "coord_source": "maps-link",
   "agoda_hotel_id": 5547423,
+  "guest_rating": {
+    "platform": "Agoda",
+    "score": 8.9,
+    "reviews": 1025,
+    "source_url": "https://www.agoda.com/comfort-hotel-nagoya-fushimi_6/hotel/nagoya-jp.html"
+  },
   "booking": {
     "booking_url": null,
     "agoda_url": "https://www.agoda.com/comfort-hotel-nagoya-fushimi_6/hotel/nagoya-jp.html",
@@ -67,8 +73,8 @@
     "C": 3.6,
     "A": 9.7,
     "F": 0,
-    "R": 0,
-    "total": 34,
+    "R": 11.5,
+    "total": 45.4,
     "computed_on": "2026-12-17"
   }
 }

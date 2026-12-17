@@ -40,6 +40,12 @@
   "lng": 139.7282505,
   "coord_source": "maps-link",
   "agoda_hotel_id": 665695,
+  "guest_rating": {
+    "platform": "Agoda",
+    "score": 8.8,
+    "reviews": 969,
+    "source_url": "https://www.agoda.com/super-hotel-tokyo-otsuka/hotel/tokyo-jp.html"
+  },
   "booking": {
     "booking_url": null,
     "agoda_url": "https://www.agoda.com/super-hotel-tokyo-otsuka/hotel/tokyo-jp.html",
@@ -67,8 +73,8 @@
     "C": 12.1,
     "A": 14.5,
     "F": 0,
-    "R": 0,
-    "total": 64.1,
+    "R": 10.2,
+    "total": 74.3,
     "computed_on": "2026-12-17"
   }
 }

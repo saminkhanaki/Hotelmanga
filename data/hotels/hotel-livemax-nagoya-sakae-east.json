@@ -35,6 +35,12 @@
   "lng": 136.914444,
   "coord_source": "maps-link",
   "agoda_hotel_id": 2803613,
+  "guest_rating": {
+    "platform": "Agoda",
+    "score": 7.3,
+    "reviews": 7265,
+    "source_url": "https://www.agoda.com/hotel-livemax-nagoya-sakae-east/hotel/nagoya-jp.html"
+  },
   "booking": {
     "booking_url": null,
     "agoda_url": "https://www.agoda.com/hotel-livemax-nagoya-sakae-east/hotel/nagoya-jp.html",
@@ -62,8 +68,8 @@
     "C": 3.2,
     "A": 9.7,
     "F": 0,
-    "R": 0,
-    "total": 39.7,
+    "R": 5.1,
+    "total": 44.9,
     "computed_on": "2026-12-17"
   }
 }

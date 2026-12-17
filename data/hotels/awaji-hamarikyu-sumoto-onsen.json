@@ -30,6 +30,12 @@
   "lng": 134.7342033,
   "coord_source": "maps-link",
   "agoda_hotel_id": 648868,
+  "guest_rating": {
+    "platform": "Agoda",
+    "score": 9.2,
+    "reviews": 201,
+    "source_url": "https://www.agoda.com/awaji-hamarikyu-sumoto-onsen/hotel/kobe-jp.html"
+  },
   "booking": {
     "booking_url": null,
     "agoda_url": "https://www.agoda.com/awaji-hamarikyu-sumoto-onsen/hotel/kobe-jp.html",
@@ -57,8 +63,8 @@
     "C": 0,
     "A": 0,
     "F": 0,
-    "R": 0,
-    "total": 26.8,
+    "R": 13.2,
+    "total": 40,
     "computed_on": "2026-12-17"
   }
 }

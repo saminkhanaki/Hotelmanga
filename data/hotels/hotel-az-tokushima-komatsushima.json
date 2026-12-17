@@ -35,6 +35,12 @@
   "lng": 134.6042924,
   "coord_source": "maps-link",
   "agoda_hotel_id": 20486120,
+  "guest_rating": {
+    "platform": "Agoda",
+    "score": 7.5,
+    "reviews": 23,
+    "source_url": "https://www.agoda.com/hotel-az-tokushima-komatsushima/hotel/tokushima-jp.html"
+  },
   "booking": {
     "booking_url": null,
     "agoda_url": "https://www.agoda.com/hotel-az-tokushima-komatsushima/hotel/tokushima-jp.html",
@@ -62,8 +68,8 @@
     "C": 0,
     "A": 0,
     "F": 0,
-    "R": 0,
-    "total": 22.3,
+    "R": 4,
+    "total": 26.4,
     "computed_on": "2026-12-17"
   }
 }

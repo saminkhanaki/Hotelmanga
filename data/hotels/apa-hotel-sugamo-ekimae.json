@@ -40,6 +40,12 @@
   "lng": 139.73770009999998,
   "coord_source": "maps-link",
   "agoda_hotel_id": 1162209,
+  "guest_rating": {
+    "platform": "Agoda",
+    "score": 8.7,
+    "reviews": 13019,
+    "source_url": "https://www.agoda.com/apa-hotel-sugamo-ekimae/hotel/tokyo-jp.html"
+  },
   "booking": {
     "booking_url": null,
     "agoda_url": "https://www.agoda.com/apa-hotel-sugamo-ekimae/hotel/tokyo-jp.html",
@@ -67,8 +73,8 @@
     "C": 12.6,
     "A": 14.5,
     "F": 0,
-    "R": 0,
-    "total": 67.5,
+    "R": 9.8,
+    "total": 77.3,
     "computed_on": "2026-12-17"
   }
 }

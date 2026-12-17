@@ -30,6 +30,12 @@
   "lng": 138.86189299999998,
   "coord_source": "maps-link",
   "agoda_hotel_id": 8820211,
+  "guest_rating": {
+    "platform": "Agoda",
+    "score": 7.6,
+    "reviews": 6176,
+    "source_url": "https://www.agoda.com/hotel-livemax-numazu-ekimae/hotel/gotenba-jp.html"
+  },
   "booking": {
     "booking_url": null,
     "agoda_url": "https://www.agoda.com/hotel-livemax-numazu-ekimae/hotel/gotenba-jp.html",
@@ -57,8 +63,8 @@
     "C": 5,
     "A": 16.7,
     "F": 0,
-    "R": 0,
-    "total": 25.5,
+    "R": 6.9,
+    "total": 32.4,
     "computed_on": "2026-12-17"
   }
 }

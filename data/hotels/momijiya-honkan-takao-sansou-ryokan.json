@@ -35,6 +35,12 @@
   "lng": 135.6737712,
   "coord_source": "maps-link",
   "agoda_hotel_id": 813034,
+  "guest_rating": {
+    "platform": "Agoda",
+    "score": 8.7,
+    "reviews": 1272,
+    "source_url": "https://www.agoda.com/momijiya-honkan-takao-sansou-ryokan/hotel/kyoto-jp.html"
+  },
   "booking": {
     "booking_url": null,
     "agoda_url": "https://www.agoda.com/momijiya-honkan-takao-sansou-ryokan/hotel/kyoto-jp.html",
@@ -62,8 +68,8 @@
     "C": 1.9,
     "A": 14.6,
     "F": 0,
-    "R": 0,
-    "total": 33.4,
+    "R": 11.6,
+    "total": 45,
     "computed_on": "2026-12-17"
   }
 }

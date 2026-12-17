@@ -40,6 +40,12 @@
   "lng": 130.8539396,
   "coord_source": "maps-link",
   "agoda_hotel_id": 73260177,
+  "guest_rating": {
+    "platform": "Agoda",
+    "score": 9,
+    "reviews": 51,
+    "source_url": "https://www.agoda.com/super-hotel-premier-aso-kumamoto-airport/hotel/kumamoto-jp.html"
+  },
   "booking": {
     "booking_url": null,
     "agoda_url": "https://www.agoda.com/super-hotel-premier-aso-kumamoto-airport/hotel/kumamoto-jp.html",
@@ -67,8 +73,8 @@
     "C": 0.3,
     "A": 20,
     "F": 0,
-    "R": 0,
-    "total": 46.3,
+    "R": 9.6,
+    "total": 56,
     "computed_on": "2026-12-17"
   }
 }

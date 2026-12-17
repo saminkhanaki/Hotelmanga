@@ -35,6 +35,12 @@
   "lng": 139.4936346,
   "coord_source": "maps-link",
   "agoda_hotel_id": 46167387,
+  "guest_rating": {
+    "platform": "Agoda",
+    "score": 8.4,
+    "reviews": 479,
+    "source_url": "https://www.agoda.com/toyoko-inn-tokyo-keio-sen-higashi-fuchu-eki-kita-guchi/hotel/chofu-jp.html"
+  },
   "booking": {
     "booking_url": null,
     "agoda_url": "https://www.agoda.com/toyoko-inn-tokyo-keio-sen-higashi-fuchu-eki-kita-guchi/hotel/chofu-jp.html",
@@ -63,8 +69,8 @@
     "C": 1.2,
     "A": 16.9,
     "F": 0,
-    "R": 0,
-    "total": 34.6,
+    "R": 8.7,
+    "total": 43.3,
     "computed_on": "2026-12-17"
   }
 }

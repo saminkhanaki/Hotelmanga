@@ -40,6 +40,12 @@
   "lng": 139.3908491,
   "coord_source": "maps-link",
   "agoda_hotel_id": 85404279,
+  "guest_rating": {
+    "platform": "Agoda",
+    "score": 8.8,
+    "reviews": 141,
+    "source_url": "https://www.agoda.com/apa-hotel-kumagaya-ekimae-kita/hotel/kumagaya-jp.html"
+  },
   "booking": {
     "booking_url": null,
     "agoda_url": "https://www.agoda.com/apa-hotel-kumagaya-ekimae-kita/hotel/kumagaya-jp.html",
@@ -68,8 +74,8 @@
     "C": 0,
     "A": 0,
     "F": 0,
-    "R": 0,
-    "total": 24,
+    "R": 10.9,
+    "total": 34.8,
     "computed_on": "2026-12-17"
   }
 }

@@ -30,6 +30,12 @@
   "lng": 135.77835109999998,
   "coord_source": "maps-link",
   "agoda_hotel_id": 442355,
+  "guest_rating": {
+    "platform": "Agoda",
+    "score": 8.3,
+    "reviews": 88,
+    "source_url": "https://www.agoda.com/kyoto-inn-higashiyama/hotel/kyoto-jp.html"
+  },
   "booking": {
     "booking_url": null,
     "agoda_url": "https://www.agoda.com/kyoto-inn-higashiyama/hotel/kyoto-jp.html",
@@ -59,8 +65,8 @@
     "C": 13.8,
     "A": 15.9,
     "F": 0,
-    "R": 0,
-    "total": 54,
+    "R": 8.2,
+    "total": 62.2,
     "computed_on": "2026-12-17"
   }
 }

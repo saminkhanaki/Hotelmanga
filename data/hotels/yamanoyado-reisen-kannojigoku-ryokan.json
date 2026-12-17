@@ -30,6 +30,12 @@
   "lng": 131.2275086,
   "coord_source": "maps-link",
   "agoda_hotel_id": 1031251,
+  "guest_rating": {
+    "platform": "Agoda",
+    "score": 8.9,
+    "reviews": 63,
+    "source_url": "https://www.agoda.com/yamanoyado-reisen-kannojigoku-ryokan/hotel/kokonoe-jp.html"
+  },
   "booking": {
     "booking_url": null,
     "agoda_url": "https://www.agoda.com/yamanoyado-reisen-kannojigoku-ryokan/hotel/kokonoe-jp.html",
@@ -58,8 +64,8 @@
     "C": 0.4,
     "A": 20,
     "F": 0,
-    "R": 0,
-    "total": 50.3,
+    "R": 9.7,
+    "total": 60,
     "computed_on": "2026-12-17"
   }
 }

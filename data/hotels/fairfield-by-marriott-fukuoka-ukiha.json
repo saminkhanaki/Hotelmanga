@@ -30,6 +30,12 @@
   "lng": 130.8192708,
   "coord_source": "maps-link",
   "agoda_hotel_id": 42939963,
+  "guest_rating": {
+    "platform": "Agoda",
+    "score": 9.3,
+    "reviews": 294,
+    "source_url": "https://www.agoda.com/fairfield-by-marriott-fukuoka-ukiha/hotel/asakura-jp.html"
+  },
   "booking": {
     "booking_url": null,
     "agoda_url": "https://www.agoda.com/fairfield-by-marriott-fukuoka-ukiha/hotel/asakura-jp.html",
@@ -57,8 +63,8 @@
     "C": 0.2,
     "A": 20,
     "F": 0,
-    "R": 0,
-    "total": 48.4,
+    "R": 14.1,
+    "total": 62.6,
     "computed_on": "2026-12-17"
   }
 }

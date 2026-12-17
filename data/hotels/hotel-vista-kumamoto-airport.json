@@ -40,6 +40,12 @@
   "lng": 130.8534449,
   "coord_source": "maps-link",
   "agoda_hotel_id": 411028,
+  "guest_rating": {
+    "platform": "Agoda",
+    "score": 8,
+    "reviews": 871,
+    "source_url": "https://www.agoda.com/hotel-vista-kumamoto-airport/hotel/kumamoto-jp.html"
+  },
   "booking": {
     "booking_url": null,
     "agoda_url": "https://www.agoda.com/hotel-vista-kumamoto-airport/hotel/kumamoto-jp.html",
@@ -67,8 +73,8 @@
     "C": 0.4,
     "A": 20,
     "F": 0,
-    "R": 0,
-    "total": 47,
+    "R": 8.6,
+    "total": 55.6,
     "computed_on": "2026-12-17"
   }
 }

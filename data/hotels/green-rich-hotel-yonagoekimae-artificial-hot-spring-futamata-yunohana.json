@@ -40,6 +40,12 @@
   "lng": 133.3338793,
   "coord_source": "maps-link",
   "agoda_hotel_id": 10946648,
+  "guest_rating": {
+    "platform": "Agoda",
+    "score": 8.8,
+    "reviews": 1979,
+    "source_url": "https://www.agoda.com/green-rich-hotel-yonagoekimae/hotel/yonago-jp.html"
+  },
   "booking": {
     "booking_url": null,
     "agoda_url": "https://www.agoda.com/green-rich-hotel-yonagoekimae/hotel/yonago-jp.html",
@@ -68,8 +74,8 @@
     "C": 0,
     "A": 0,
     "F": 0,
-    "R": 0,
-    "total": 15.9,
+    "R": 12,
+    "total": 27.9,
     "computed_on": "2026-12-17"
   }
 }

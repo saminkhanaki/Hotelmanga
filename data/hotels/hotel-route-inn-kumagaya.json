@@ -45,6 +45,12 @@
   "lng": 139.3637785,
   "coord_source": "maps-link",
   "agoda_hotel_id": 2061984,
+  "guest_rating": {
+    "platform": "Agoda",
+    "score": 8.3,
+    "reviews": 443,
+    "source_url": "https://www.agoda.com/hotel-route-inn-kumagaya/hotel/kumagaya-jp.html"
+  },
   "booking": {
     "booking_url": null,
     "agoda_url": "https://www.agoda.com/hotel-route-inn-kumagaya/hotel/kumagaya-jp.html",
@@ -73,8 +79,8 @@
     "C": 0,
     "A": 0,
     "F": 0,
-    "R": 0,
-    "total": 22.7,
+    "R": 9.9,
+    "total": 32.6,
     "computed_on": "2026-12-17"
   }
 }

@@ -35,6 +35,12 @@
   "lng": 134.5508697,
   "coord_source": "maps-link",
   "agoda_hotel_id": 64214,
+  "guest_rating": {
+    "platform": "Agoda",
+    "score": 8.8,
+    "reviews": 3865,
+    "source_url": "https://www.agoda.com/jr-hotel-clement-tokushima/hotel/tokushima-jp.html"
+  },
   "booking": {
     "booking_url": null,
     "agoda_url": "https://www.agoda.com/jr-hotel-clement-tokushima/hotel/tokushima-jp.html",
@@ -62,8 +68,8 @@
     "C": 0,
     "A": 0,
     "F": 0,
-    "R": 0,
-    "total": 26.3,
+    "R": 12,
+    "total": 38.3,
     "computed_on": "2026-12-17"
   }
 }

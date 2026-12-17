@@ -35,6 +35,12 @@
   "lng": 135.7623222,
   "coord_source": "maps-link",
   "agoda_hotel_id": 78407914,
+  "guest_rating": {
+    "platform": "Agoda",
+    "score": 9.5,
+    "reviews": 141,
+    "source_url": "https://www.agoda.com/kiori-takakura/hotel/kyoto-jp.html"
+  },
   "booking": {
     "booking_url": null,
     "agoda_url": "https://www.agoda.com/kiori-takakura/hotel/kyoto-jp.html",
@@ -63,8 +69,8 @@
     "C": 17.2,
     "A": 14.5,
     "F": 0,
-    "R": 0,
-    "total": 64.6,
+    "R": 13.6,
+    "total": 78.2,
     "computed_on": "2026-12-17"
   }
 }

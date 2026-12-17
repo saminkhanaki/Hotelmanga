@@ -40,6 +40,12 @@
   "lng": 131.1440912,
   "coord_source": "maps-link",
   "agoda_hotel_id": 3088993,
+  "guest_rating": {
+    "platform": "Agoda",
+    "score": 9.3,
+    "reviews": 124,
+    "source_url": "https://www.agoda.com/kurokawa-onsen-ryokan-ichinoi/hotel/kumamoto-jp.html"
+  },
   "booking": {
     "booking_url": null,
     "agoda_url": "https://www.agoda.com/kurokawa-onsen-ryokan-ichinoi/hotel/kumamoto-jp.html",
@@ -73,8 +79,8 @@
     "C": 1.5,
     "A": 20,
     "F": 0,
-    "R": 0,
-    "total": 48.1,
+    "R": 12.5,
+    "total": 60.6,
     "computed_on": "2026-12-17"
   }
 }

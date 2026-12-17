@@ -35,6 +35,12 @@
   "lng": 139.7647294,
   "coord_source": "maps-link",
   "agoda_hotel_id": 295761,
+  "guest_rating": {
+    "platform": "Agoda",
+    "score": 9.1,
+    "reviews": 186,
+    "source_url": "https://www.agoda.com/annex-katsutaro-ryokan/hotel/tokyo-jp.html"
+  },
   "booking": {
     "booking_url": null,
     "agoda_url": "https://www.agoda.com/annex-katsutaro-ryokan/hotel/tokyo-jp.html",
@@ -62,8 +68,8 @@
     "C": 16.6,
     "A": 8.9,
     "F": 0,
-    "R": 0,
-    "total": 58.6,
+    "R": 10.7,
+    "total": 69.2,
     "computed_on": "2026-12-17"
   }
 }

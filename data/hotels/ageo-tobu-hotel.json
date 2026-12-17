@@ -45,6 +45,12 @@
   "lng": 139.58835,
   "coord_source": "maps-link",
   "agoda_hotel_id": 2680852,
+  "guest_rating": {
+    "platform": "Agoda",
+    "score": 7,
+    "reviews": 435,
+    "source_url": "https://www.agoda.com/ageo-tobu-hotel_2/hotel/saitama-jp.html"
+  },
   "booking": {
     "booking_url": null,
     "agoda_url": "https://www.agoda.com/ageo-tobu-hotel_2/hotel/saitama-jp.html",
@@ -73,8 +79,8 @@
     "C": 0,
     "A": 0,
     "F": 0,
-    "R": 0,
-    "total": 25.8,
+    "R": 4.3,
+    "total": 30.1,
     "computed_on": "2026-12-17"
   }
 }

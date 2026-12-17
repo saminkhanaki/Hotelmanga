@@ -30,6 +30,12 @@
   "lng": 135.74821599999999,
   "coord_source": "maps-link",
   "agoda_hotel_id": 8820181,
+  "guest_rating": {
+    "platform": "Agoda",
+    "score": 7.4,
+    "reviews": 1880,
+    "source_url": "https://www.agoda.com/hotel-livemax-kyoto-nijo-jo-kita/hotel/wachi-cho-jp.html"
+  },
   "booking": {
     "booking_url": null,
     "agoda_url": "https://www.agoda.com/hotel-livemax-kyoto-nijo-jo-kita/hotel/wachi-cho-jp.html",
@@ -57,8 +63,8 @@
     "C": 15.1,
     "A": 17.5,
     "F": 0,
-    "R": 0,
-    "total": 60.4,
+    "R": 6,
+    "total": 66.4,
     "computed_on": "2026-12-17"
   }
 }

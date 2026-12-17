@@ -35,6 +35,12 @@
   "lng": 139.47251799999998,
   "coord_source": "maps-link",
   "agoda_hotel_id": 1094277,
+  "guest_rating": {
+    "platform": "Agoda",
+    "score": 8.3,
+    "reviews": 639,
+    "source_url": "https://www.agoda.com/tokorozawa-park-hotel/hotel/tokorozawa-jp.html"
+  },
   "booking": {
     "booking_url": null,
     "agoda_url": "https://www.agoda.com/tokorozawa-park-hotel/hotel/tokorozawa-jp.html",
@@ -63,8 +69,8 @@
     "C": 3.6,
     "A": 16.7,
     "F": 0,
-    "R": 0,
-    "total": 50.8,
+    "R": 9.9,
+    "total": 60.6,
     "computed_on": "2026-12-17"
   }
 }

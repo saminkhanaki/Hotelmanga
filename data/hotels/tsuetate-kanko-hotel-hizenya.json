@@ -35,6 +35,12 @@
   "lng": 131.030888,
   "coord_source": "maps-link",
   "agoda_hotel_id": 479087,
+  "guest_rating": {
+    "platform": "Agoda",
+    "score": 8.6,
+    "reviews": 248,
+    "source_url": "https://www.agoda.com/tsuetate-kanko-hotel-hizenya/hotel/minamioguni-jp.html"
+  },
   "booking": {
     "booking_url": null,
     "agoda_url": "https://www.agoda.com/tsuetate-kanko-hotel-hizenya/hotel/minamioguni-jp.html",
@@ -62,8 +68,8 @@
     "C": 0.8,
     "A": 8,
     "F": 0,
-    "R": 0,
-    "total": 37.3,
+    "R": 11.1,
+    "total": 48.3,
     "computed_on": "2026-12-17"
   }
 }

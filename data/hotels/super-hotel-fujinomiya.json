@@ -35,6 +35,12 @@
   "lng": 138.6204792,
   "coord_source": "maps-link",
   "agoda_hotel_id": 16651919,
+  "guest_rating": {
+    "platform": "Agoda",
+    "score": 8.6,
+    "reviews": 799,
+    "source_url": "https://www.agoda.com/natural-onsen-sakuya-no-yu-super-hotel-fujinomiya/hotel/gotenba-jp.html"
+  },
   "booking": {
     "booking_url": null,
     "agoda_url": "https://www.agoda.com/natural-onsen-sakuya-no-yu-super-hotel-fujinomiya/hotel/gotenba-jp.html",
@@ -64,8 +70,8 @@
     "C": 0,
     "A": 0,
     "F": 0,
-    "R": 0,
-    "total": 20.8,
+    "R": 11.1,
+    "total": 32,
     "computed_on": "2026-12-17"
   }
 }

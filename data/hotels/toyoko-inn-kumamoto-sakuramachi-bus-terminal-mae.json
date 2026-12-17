@@ -40,6 +40,12 @@
   "lng": 130.7050853,
   "coord_source": "maps-link",
   "agoda_hotel_id": 444186,
+  "guest_rating": {
+    "platform": "Agoda",
+    "score": 7.9,
+    "reviews": 303,
+    "source_url": "https://www.agoda.com/toyoko-inn-kumamoto-kotsu-center-mae/hotel/kumamoto-jp.html"
+  },
   "booking": {
     "booking_url": null,
     "agoda_url": "https://www.agoda.com/toyoko-inn-kumamoto-kotsu-center-mae/hotel/kumamoto-jp.html",
@@ -67,8 +73,8 @@
     "C": 3.6,
     "A": 17.9,
     "F": 0,
-    "R": 0,
-    "total": 54.1,
+    "R": 8.1,
+    "total": 62.3,
     "computed_on": "2026-12-17"
   }
 }

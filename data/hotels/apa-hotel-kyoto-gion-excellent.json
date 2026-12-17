@@ -35,6 +35,12 @@
   "lng": 135.77618429999998,
   "coord_source": "maps-link",
   "agoda_hotel_id": 59173,
+  "guest_rating": {
+    "platform": "Agoda",
+    "score": 8.3,
+    "reviews": 2709,
+    "source_url": "https://www.agoda.com/apa-hotel-kyoto-gion-excellent/hotel/kyoto-jp.html"
+  },
   "booking": {
     "booking_url": null,
     "agoda_url": "https://www.agoda.com/apa-hotel-kyoto-gion-excellent/hotel/kyoto-jp.html",
@@ -62,8 +68,8 @@
     "C": 17.2,
     "A": 14.2,
     "F": 0,
-    "R": 0,
-    "total": 62.7,
+    "R": 9.9,
+    "total": 72.5,
     "computed_on": "2026-12-17"
   }
 }

@@ -35,6 +35,12 @@
   "lng": 139.7368924,
   "coord_source": "maps-link",
   "agoda_hotel_id": 10622817,
+  "guest_rating": {
+    "platform": "Agoda",
+    "score": 8.3,
+    "reviews": 1071,
+    "source_url": "https://www.agoda.com/olympic-inn-azabu_6/hotel/tokyo-jp.html"
+  },
   "booking": {
     "booking_url": null,
     "agoda_url": "https://www.agoda.com/olympic-inn-azabu_6/hotel/tokyo-jp.html",
@@ -67,8 +73,8 @@
     "C": 23.9,
     "A": 16.9,
     "F": 0,
-    "R": 0,
-    "total": 84.2,
+    "R": 8.3,
+    "total": 92.5,
     "computed_on": "2026-12-17"
   }
 }

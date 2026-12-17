@@ -35,6 +35,12 @@
   "lng": 131.1507827,
   "coord_source": "maps-link",
   "agoda_hotel_id": 47122922,
+  "guest_rating": {
+    "platform": "Agoda",
+    "score": 9,
+    "reviews": 16,
+    "source_url": "https://www.agoda.com/kurokawa-onsen-kiyashiki/hotel/kumamoto-jp.html"
+  },
   "booking": {
     "booking_url": null,
     "agoda_url": "https://www.agoda.com/kurokawa-onsen-kiyashiki/hotel/kumamoto-jp.html",
@@ -62,8 +68,8 @@
     "C": 1.5,
     "A": 20,
     "F": 0,
-    "R": 0,
-    "total": 48.1,
+    "R": 7.4,
+    "total": 55.4,
     "computed_on": "2026-12-17"
   }
 }

@@ -40,6 +40,12 @@
   "lng": 139.3890758,
   "coord_source": "maps-link",
   "agoda_hotel_id": 26930241,
+  "guest_rating": {
+    "platform": "Agoda",
+    "score": 8.1,
+    "reviews": 323,
+    "source_url": "https://www.agoda.com/hotel-grand-wise-kumagai-ekimae/hotel/kumagaya-jp.html"
+  },
   "booking": {
     "booking_url": null,
     "agoda_url": "https://www.agoda.com/hotel-grand-wise-kumagai-ekimae/hotel/kumagaya-jp.html",
@@ -68,8 +74,8 @@
     "C": 0,
     "A": 0,
     "F": 0,
-    "R": 0,
-    "total": 23.9,
+    "R": 9,
+    "total": 32.9,
     "computed_on": "2026-12-17"
   }
 }

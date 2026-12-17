@@ -35,6 +35,12 @@
   "lng": 134.55236,
   "coord_source": "maps-link",
   "agoda_hotel_id": 675551,
+  "guest_rating": {
+    "platform": "Agoda",
+    "score": 7.9,
+    "reviews": 384,
+    "source_url": "https://www.agoda.com/apa-hotel-tokushima-ekimae/hotel/tokushima-jp.html"
+  },
   "booking": {
     "booking_url": null,
     "agoda_url": "https://www.agoda.com/apa-hotel-tokushima-ekimae/hotel/tokushima-jp.html",
@@ -62,8 +68,8 @@
     "C": 0,
     "A": 0,
     "F": 0,
-    "R": 0,
-    "total": 26.2,
+    "R": 8.1,
+    "total": 34.3,
     "computed_on": "2026-12-17"
   }
 }

@@ -40,6 +40,12 @@
   "lng": 136.89930769999998,
   "coord_source": "maps-link",
   "agoda_hotel_id": 30165188,
+  "guest_rating": {
+    "platform": "Agoda",
+    "score": 8.7,
+    "reviews": 3339,
+    "source_url": "https://www.agoda.com/apa-hotel-nagoya-fushimi-ekikita-h30165188/hotel/nagoya-jp.html"
+  },
   "booking": {
     "booking_url": null,
     "agoda_url": "https://www.agoda.com/apa-hotel-nagoya-fushimi-ekikita-h30165188/hotel/nagoya-jp.html",
@@ -67,8 +73,8 @@
     "C": 3.6,
     "A": 9.7,
     "F": 0,
-    "R": 0,
-    "total": 33.3,
+    "R": 10.7,
+    "total": 43.9,
     "computed_on": "2026-12-17"
   }
 }

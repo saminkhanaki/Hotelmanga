@@ -35,6 +35,12 @@
   "lng": 130.7132342,
   "coord_source": "maps-link",
   "agoda_hotel_id": 6912868,
+  "guest_rating": {
+    "platform": "Agoda",
+    "score": 8.7,
+    "reviews": 5780,
+    "source_url": "https://www.agoda.com/hotel-wing-international-select-kumamoto/hotel/kumamoto-jp.html"
+  },
   "booking": {
     "booking_url": null,
     "agoda_url": "https://www.agoda.com/hotel-wing-international-select-kumamoto/hotel/kumamoto-jp.html",
@@ -62,8 +68,8 @@
     "C": 3.8,
     "A": 17.9,
     "F": 0,
-    "R": 0,
-    "total": 54.2,
+    "R": 11.6,
+    "total": 65.8,
     "computed_on": "2026-12-17"
   }
 }

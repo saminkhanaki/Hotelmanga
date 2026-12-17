@@ -35,6 +35,12 @@
   "lng": 139.7908263,
   "coord_source": "maps-link",
   "agoda_hotel_id": 80462271,
+  "guest_rating": {
+    "platform": "Agoda",
+    "score": 7.5,
+    "reviews": 17,
+    "source_url": "https://www.agoda.com/oyama-grand-hotel_2/hotel/tochigi-jp.html"
+  },
   "booking": {
     "booking_url": null,
     "agoda_url": "https://www.agoda.com/oyama-grand-hotel_2/hotel/tochigi-jp.html",
@@ -63,8 +69,8 @@
     "C": 0,
     "A": 0,
     "F": 0,
-    "R": 0,
-    "total": 23.3,
+    "R": 3.7,
+    "total": 27,
     "computed_on": "2026-12-17"
   }
 }

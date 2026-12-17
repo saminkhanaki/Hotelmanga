@@ -40,6 +40,12 @@
   "lng": 138.565193,
   "coord_source": "maps-link",
   "agoda_hotel_id": 29379519,
+  "guest_rating": {
+    "platform": "Agoda",
+    "score": 7.6,
+    "reviews": 724,
+    "source_url": "https://www.agoda.com/guest-house-sonomama/hotel/kofu-jp.html"
+  },
   "booking": {
     "booking_url": null,
     "agoda_url": "https://www.agoda.com/guest-house-sonomama/hotel/kofu-jp.html",
@@ -69,8 +75,8 @@
     "C": 0.6,
     "A": 8,
     "F": 0,
-    "R": 0,
-    "total": 33.4,
+    "R": 6.9,
+    "total": 40.2,
     "computed_on": "2026-12-17"
   }
 }

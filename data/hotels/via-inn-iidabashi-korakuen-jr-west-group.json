@@ -30,11 +30,17 @@
     "general"
   ],
   "prefecture": "Tokyo",
-  "city": "Toshima",
+  "city": "Shinjuku",
   "lat": 35.7055757,
   "lng": 139.7434073,
   "coord_source": "maps-link",
   "agoda_hotel_id": 25575250,
+  "guest_rating": {
+    "platform": "Agoda",
+    "score": 8.6,
+    "reviews": 1546,
+    "source_url": "https://www.agoda.com/via-inn-iidabashi-korakuen/hotel/tokyo-jp.html"
+  },
   "booking": {
     "booking_url": null,
     "agoda_url": "https://www.agoda.com/via-inn-iidabashi-korakuen/hotel/tokyo-jp.html",
@@ -60,10 +66,10 @@
   "base_score": {
     "D": 37,
     "C": 24.4,
-    "A": 16.9,
+    "A": 14.7,
     "F": 0,
-    "R": 0,
-    "total": 78.3,
+    "R": 9.4,
+    "total": 85.6,
     "computed_on": "2026-12-17"
   }
 }

@@ -40,6 +40,12 @@
   "lng": 139.7481857,
   "coord_source": "maps-link",
   "agoda_hotel_id": 1622509,
+  "guest_rating": {
+    "platform": "Agoda",
+    "score": 8,
+    "reviews": 2432,
+    "source_url": "https://www.agoda.com/koraku-garden-hotel/hotel/tokyo-jp.html"
+  },
   "booking": {
     "booking_url": null,
     "agoda_url": "https://www.agoda.com/koraku-garden-hotel/hotel/tokyo-jp.html",
@@ -67,8 +73,8 @@
     "C": 24.9,
     "A": 16.9,
     "F": 0,
-    "R": 0,
-    "total": 81.5,
+    "R": 7.3,
+    "total": 88.7,
     "computed_on": "2026-12-17"
   }
 }

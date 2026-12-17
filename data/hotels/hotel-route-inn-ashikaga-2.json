@@ -35,6 +35,12 @@
   "lng": 139.446608,
   "coord_source": "maps-link",
   "agoda_hotel_id": 284988,
+  "guest_rating": {
+    "platform": "Agoda",
+    "score": 8,
+    "reviews": 292,
+    "source_url": "https://www.agoda.com/hotel-route-inn-ashikaga-2/hotel/sano-jp.html"
+  },
   "booking": {
     "booking_url": null,
     "agoda_url": "https://www.agoda.com/hotel-route-inn-ashikaga-2/hotel/sano-jp.html",
@@ -63,8 +69,8 @@
     "C": 0.7,
     "A": 10,
     "F": 0,
-    "R": 0,
-    "total": 32.9,
+    "R": 8.6,
+    "total": 41.4,
     "computed_on": "2026-12-17"
   }
 }

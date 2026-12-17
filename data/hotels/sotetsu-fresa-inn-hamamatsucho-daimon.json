@@ -35,6 +35,12 @@
   "lng": 139.7543821,
   "coord_source": "maps-link",
   "agoda_hotel_id": 285712,
+  "guest_rating": {
+    "platform": "Agoda",
+    "score": 8.3,
+    "reviews": 7889,
+    "source_url": "https://www.agoda.com/sotetsu-fresa-inn-hamamatsucho-daimon/hotel/tokyo-jp.html"
+  },
   "booking": {
     "booking_url": null,
     "agoda_url": "https://www.agoda.com/sotetsu-fresa-inn-hamamatsucho-daimon/hotel/tokyo-jp.html",
@@ -67,8 +73,8 @@
     "C": 23.1,
     "A": 14.1,
     "F": 0,
-    "R": 0,
-    "total": 72.6,
+    "R": 8.3,
+    "total": 81,
     "computed_on": "2026-12-17"
   }
 }

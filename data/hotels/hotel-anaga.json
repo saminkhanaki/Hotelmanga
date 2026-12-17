@@ -40,6 +40,12 @@
   "lng": 134.66504989999999,
   "coord_source": "maps-link",
   "agoda_hotel_id": 51420753,
+  "guest_rating": {
+    "platform": "Agoda",
+    "score": 9.2,
+    "reviews": 83,
+    "source_url": "https://www.agoda.com/hotel-anaga/hotel/kobe-jp.html"
+  },
   "booking": {
     "booking_url": null,
     "agoda_url": "https://www.agoda.com/hotel-anaga/hotel/kobe-jp.html",
@@ -67,8 +73,8 @@
     "C": 2,
     "A": 16.7,
     "F": 0,
-    "R": 0,
-    "total": 50.3,
+    "R": 11.3,
+    "total": 61.6,
     "computed_on": "2026-12-17"
   }
 }

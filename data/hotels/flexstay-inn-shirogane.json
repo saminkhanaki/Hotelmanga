@@ -35,6 +35,12 @@
   "lng": 139.72459369999999,
   "coord_source": "maps-link",
   "agoda_hotel_id": 165466,
+  "guest_rating": {
+    "platform": "Agoda",
+    "score": 7.5,
+    "reviews": 721,
+    "source_url": "https://www.agoda.com/flexstay-inn-shirogane/hotel/tokyo-jp.html"
+  },
   "booking": {
     "booking_url": null,
     "agoda_url": "https://www.agoda.com/flexstay-inn-shirogane/hotel/tokyo-jp.html",
@@ -67,8 +73,8 @@
     "C": 22,
     "A": 16.9,
     "F": 0,
-    "R": 0,
-    "total": 76.1,
+    "R": 5.4,
+    "total": 81.5,
     "computed_on": "2026-12-17"
   }
 }

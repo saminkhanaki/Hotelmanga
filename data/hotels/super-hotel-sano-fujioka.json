@@ -40,6 +40,12 @@
   "lng": 139.5828329,
   "coord_source": "maps-link",
   "agoda_hotel_id": 22731624,
+  "guest_rating": {
+    "platform": "Agoda",
+    "score": 8.5,
+    "reviews": 174,
+    "source_url": "https://www.agoda.com/h22731624/hotel/sano-jp.html"
+  },
   "booking": {
     "booking_url": null,
     "agoda_url": "https://www.agoda.com/h22731624/hotel/sano-jp.html",
@@ -68,8 +74,8 @@
     "C": 0.8,
     "A": 10,
     "F": 0,
-    "R": 0,
-    "total": 35.6,
+    "R": 10.1,
+    "total": 45.7,
     "computed_on": "2026-12-17"
   }
 }

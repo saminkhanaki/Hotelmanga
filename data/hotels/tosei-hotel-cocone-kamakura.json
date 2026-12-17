@@ -1,0 +1,76 @@
+{
+  "id": "tosei-hotel-cocone-kamakura",
+  "type": "hotel",
+  "country": "JP",
+  "status": "verified",
+  "sources": [
+    {
+      "url": "https://tosei-hotel.co.jp/kamakura/",
+      "supports": "hotel site: rooms and policies | Maps: address, category, rating and times | Booking.com: house rules",
+      "accessed": "2026-12-17"
+    },
+    {
+      "url": "https://www.google.com/maps/place/TOSEI+HOTEL+COCONE+Kamakura/@35.3166424,139.5489069,17z/data=!4m2!3m1!1s0x6018459d7f09e9ad:0xe684471e3e05c7a6",
+      "supports": "hotel site: rooms and policies | Maps: address, category, rating and times | Booking.com: house rules",
+      "accessed": "2026-12-17"
+    },
+    {
+      "url": "https://www.booking.com/hotel/jp/toseihoterukokonelian-cang.en-gb.html",
+      "supports": "hotel site: rooms and policies | Maps: address, category, rating and times | Booking.com: house rules",
+      "accessed": "2026-12-17"
+    }
+  ],
+  "verified_by": "Samin",
+  "verified_on": "2026-12-17",
+  "updated": "2026-12-17",
+  "notes": "Check-in 15:00 / check-out 10:00 (Booking.com). 5.35 km from centre. Extra point: ordinary hotel",
+  "name_en": "TOSEI HOTEL COCONE Kamakura",
+  "name_jp": "トーセイホテル ココネ鎌倉",
+  "categories": [
+    "anime-pilgrimage",
+    "general"
+  ],
+  "prefecture": "Kanagawa",
+  "city": "Kamakura",
+  "lat": 35.3166424,
+  "lng": 139.5489069,
+  "coord_source": "maps-link",
+  "agoda_hotel_id": 28811367,
+  "guest_rating": {
+    "platform": "Agoda",
+    "score": 9,
+    "reviews": 3629,
+    "source_url": "https://www.agoda.com/tosei-hotel-cocone-kamakura/hotel/yokohama-jp.html"
+  },
+  "booking": {
+    "booking_url": null,
+    "agoda_url": "https://www.agoda.com/tosei-hotel-cocone-kamakura/hotel/yokohama-jp.html",
+    "trip_url": null,
+    "hotels_url": null
+  },
+  "anime_ids": [
+    "slam-dunk"
+  ],
+  "listed_on_stay": false,
+  "pet_friendly": false,
+  "allows_children": true,
+  "is_capsule": false,
+  "children_note": "Booking.com lists children of any age as welcome. Children aged 6 and over are charged as adults; no cots or extra beds.",
+  "gender_policy": "mixed",
+  "cluster_scores": [
+    {
+      "cluster_id": "c010",
+      "extra_direct": false,
+      "extra_points": 0
+    }
+  ],
+  "base_score": {
+    "D": 27.6,
+    "C": 9.3,
+    "A": 16.7,
+    "F": 0,
+    "R": 12.9,
+    "total": 66.5,
+    "computed_on": "2026-12-17"
+  }
+}

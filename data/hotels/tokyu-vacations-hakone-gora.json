@@ -35,6 +35,12 @@
   "lng": 139.038222,
   "coord_source": "maps-link",
   "agoda_hotel_id": 62516684,
+  "guest_rating": {
+    "platform": "Agoda",
+    "score": 8.8,
+    "reviews": 93,
+    "source_url": "https://www.agoda.com/tokyu-vacations-hakone-gora/hotel/hakone-jp.html"
+  },
   "booking": {
     "booking_url": null,
     "agoda_url": "https://www.agoda.com/tokyu-vacations-hakone-gora/hotel/hakone-jp.html",
@@ -62,8 +68,8 @@
     "C": 5.6,
     "A": 13.3,
     "F": 0,
-    "R": 0,
-    "total": 52.1,
+    "R": 10.1,
+    "total": 62.2,
     "computed_on": "2026-12-17"
   }
 }

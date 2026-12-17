@@ -45,6 +45,12 @@
   "lng": 133.365148,
   "coord_source": "maps-link",
   "agoda_hotel_id": 4436879,
+  "guest_rating": {
+    "platform": "Agoda",
+    "score": 8.4,
+    "reviews": 162,
+    "source_url": "https://www.agoda.com/kaike-no-yado-yururi/hotel/yonago-jp.html"
+  },
   "booking": {
     "booking_url": null,
     "agoda_url": "https://www.agoda.com/kaike-no-yado-yururi/hotel/yonago-jp.html",
@@ -73,8 +79,8 @@
     "C": 0,
     "A": 0,
     "F": 0,
-    "R": 0,
-    "total": 17.3,
+    "R": 9.5,
+    "total": 26.9,
     "computed_on": "2026-12-17"
   }
 }

@@ -40,6 +40,12 @@
   "lng": 130.937298,
   "coord_source": "maps-link",
   "agoda_hotel_id": 3582700,
+  "guest_rating": {
+    "platform": "Agoda",
+    "score": 8.4,
+    "reviews": 759,
+    "source_url": "https://www.agoda.com/hotel-socia_3/hotel/hita-jp.html"
+  },
   "booking": {
     "booking_url": null,
     "agoda_url": "https://www.agoda.com/hotel-socia_3/hotel/hita-jp.html",
@@ -67,8 +73,8 @@
     "C": 4,
     "A": 20,
     "F": 0,
-    "R": 0,
-    "total": 57,
+    "R": 10.3,
+    "total": 67.2,
     "computed_on": "2026-12-17"
   }
 }

@@ -40,6 +40,12 @@
   "lng": 133.3603039,
   "coord_source": "maps-link",
   "agoda_hotel_id": 81018688,
+  "guest_rating": {
+    "platform": "Agoda",
+    "score": 7,
+    "reviews": 46,
+    "source_url": "https://www.agoda.com/yukai-resort-kaike-saichoraku_2/hotel/tottori-jp.html"
+  },
   "booking": {
     "booking_url": null,
     "agoda_url": "https://www.agoda.com/yukai-resort-kaike-saichoraku_2/hotel/tottori-jp.html",
@@ -68,8 +74,8 @@
     "C": 0,
     "A": 0,
     "F": 0,
-    "R": 0,
-    "total": 17.1,
+    "R": 3.1,
+    "total": 20.3,
     "computed_on": "2026-12-17"
   }
 }

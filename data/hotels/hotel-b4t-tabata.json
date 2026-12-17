@@ -35,6 +35,12 @@
   "lng": 139.7618386,
   "coord_source": "maps-link",
   "agoda_hotel_id": 55119696,
+  "guest_rating": {
+    "platform": "Agoda",
+    "score": 9,
+    "reviews": 85,
+    "source_url": "https://www.agoda.com/hotel-b4t-tabata/hotel/tokyo-jp.html"
+  },
   "booking": {
     "booking_url": null,
     "agoda_url": "https://www.agoda.com/hotel-b4t-tabata/hotel/tokyo-jp.html",
@@ -62,8 +68,8 @@
     "C": 12.4,
     "A": 16.9,
     "F": 0,
-    "R": 0,
-    "total": 61.7,
+    "R": 9,
+    "total": 70.8,
     "computed_on": "2026-12-17"
   }
 }

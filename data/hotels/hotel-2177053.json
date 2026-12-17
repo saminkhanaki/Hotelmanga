@@ -37,6 +37,12 @@
   "lng": 140.58829799999998,
   "coord_source": "maps-link",
   "agoda_hotel_id": 2177053,
+  "guest_rating": {
+    "platform": "Agoda",
+    "score": 8.7,
+    "reviews": 83,
+    "source_url": "https://www.agoda.com/tobitaso/hotel/ibaraki-jp.html"
+  },
   "booking": {
     "booking_url": null,
     "agoda_url": "https://www.agoda.com/tobitaso/hotel/ibaraki-jp.html",
@@ -64,8 +70,8 @@
     "C": 8.9,
     "A": 18,
     "F": 0,
-    "R": 0,
-    "total": 60.9,
+    "R": 9.5,
+    "total": 70.5,
     "computed_on": "2026-12-17"
   }
 }

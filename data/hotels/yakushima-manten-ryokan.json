@@ -35,6 +35,12 @@
   "lng": 130.65901359999998,
   "coord_source": "maps-link",
   "agoda_hotel_id": 1155634,
+  "guest_rating": {
+    "platform": "Agoda",
+    "score": 8.7,
+    "reviews": 181,
+    "source_url": "https://www.agoda.com/yakushima-manten-ryokan/hotel/yakushima-jp.html"
+  },
   "booking": {
     "booking_url": null,
     "agoda_url": "https://www.agoda.com/yakushima-manten-ryokan/hotel/yakushima-jp.html",
@@ -62,8 +68,8 @@
     "C": 1,
     "A": 13,
     "F": 0,
-    "R": 0,
-    "total": 44.8,
+    "R": 10.9,
+    "total": 55.7,
     "computed_on": "2026-12-17"
   }
 }

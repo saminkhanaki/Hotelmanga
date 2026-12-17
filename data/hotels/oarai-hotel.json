@@ -35,6 +35,12 @@
   "lng": 140.58706139999998,
   "coord_source": "maps-link",
   "agoda_hotel_id": 15368877,
+  "guest_rating": {
+    "platform": "Agoda",
+    "score": 8.9,
+    "reviews": 281,
+    "source_url": "https://www.agoda.com/oarai-hotel-h15368877/hotel/mito-jp.html"
+  },
   "booking": {
     "booking_url": null,
     "agoda_url": "https://www.agoda.com/oarai-hotel-h15368877/hotel/mito-jp.html",
@@ -62,8 +68,8 @@
     "C": 9.5,
     "A": 16,
     "F": 0,
-    "R": 0,
-    "total": 60,
+    "R": 12.4,
+    "total": 72.4,
     "computed_on": "2026-12-17"
   }
 }

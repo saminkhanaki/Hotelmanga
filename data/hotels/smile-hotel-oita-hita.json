@@ -30,6 +30,12 @@
   "lng": 130.934181,
   "coord_source": "maps-link",
   "agoda_hotel_id": 15370864,
+  "guest_rating": {
+    "platform": "Agoda",
+    "score": 8.3,
+    "reviews": 262,
+    "source_url": "https://www.agoda.com/sun-hotel-hita-from-apr-1-2018-smile-hotel-oita-hita/hotel/hita-jp.html"
+  },
   "booking": {
     "booking_url": null,
     "agoda_url": "https://www.agoda.com/sun-hotel-hita-from-apr-1-2018-smile-hotel-oita-hita/hotel/hita-jp.html",
@@ -57,8 +63,8 @@
     "C": 3.9,
     "A": 20,
     "F": 0,
-    "R": 0,
-    "total": 56.8,
+    "R": 9.9,
+    "total": 66.6,
     "computed_on": "2026-12-17"
   }
 }

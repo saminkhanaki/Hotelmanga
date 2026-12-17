@@ -35,6 +35,12 @@
   "lng": 139.409382,
   "coord_source": "maps-link",
   "agoda_hotel_id": 444595,
+  "guest_rating": {
+    "platform": "Agoda",
+    "score": 8.1,
+    "reviews": 995,
+    "source_url": "https://www.agoda.com/toyoko-inn-tokyo-tachikawa-eki-kita-guchi/hotel/hachioji-jp.html"
+  },
   "booking": {
     "booking_url": null,
     "agoda_url": "https://www.agoda.com/toyoko-inn-tokyo-tachikawa-eki-kita-guchi/hotel/hachioji-jp.html",
@@ -63,8 +69,8 @@
     "C": 1.2,
     "A": 14.1,
     "F": 0,
-    "R": 0,
-    "total": 56.2,
+    "R": 7.6,
+    "total": 63.9,
     "computed_on": "2026-12-17"
   }
 }

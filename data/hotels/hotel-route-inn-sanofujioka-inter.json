@@ -40,6 +40,12 @@
   "lng": 139.5951843,
   "coord_source": "maps-link",
   "agoda_hotel_id": 285090,
+  "guest_rating": {
+    "platform": "Agoda",
+    "score": 7.7,
+    "reviews": 279,
+    "source_url": "https://www.agoda.com/hotel-route-inn-sanofujioka-inter/hotel/sano-jp.html"
+  },
   "booking": {
     "booking_url": null,
     "agoda_url": "https://www.agoda.com/hotel-route-inn-sanofujioka-inter/hotel/sano-jp.html",
@@ -68,8 +74,8 @@
     "C": 0.6,
     "A": 10,
     "F": 0,
-    "R": 0,
-    "total": 36.5,
+    "R": 7.3,
+    "total": 43.8,
     "computed_on": "2026-12-17"
   }
 }

@@ -35,6 +35,12 @@
   "lng": 134.5486876,
   "coord_source": "maps-link",
   "agoda_hotel_id": 15704279,
+  "guest_rating": {
+    "platform": "Agoda",
+    "score": 8.5,
+    "reviews": 76,
+    "source_url": "https://www.agoda.com/grandpalace-tokushima/hotel/default-city-km.html"
+  },
   "booking": {
     "booking_url": null,
     "agoda_url": "https://www.agoda.com/grandpalace-tokushima/hotel/default-city-km.html",
@@ -62,8 +68,8 @@
     "C": 0,
     "A": 0,
     "F": 0,
-    "R": 0,
-    "total": 26.2,
+    "R": 8.7,
+    "total": 34.9,
     "computed_on": "2026-12-17"
   }
 }

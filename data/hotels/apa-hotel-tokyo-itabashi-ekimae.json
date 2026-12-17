@@ -40,6 +40,12 @@
   "lng": 139.7195285,
   "coord_source": "maps-link",
   "agoda_hotel_id": 42490,
+  "guest_rating": {
+    "platform": "Agoda",
+    "score": 8.1,
+    "reviews": 4554,
+    "source_url": "https://www.agoda.com/apa-hotel-tokyo-itabashi-ekimae/hotel/tokyo-jp.html"
+  },
   "booking": {
     "booking_url": null,
     "agoda_url": "https://www.agoda.com/apa-hotel-tokyo-itabashi-ekimae/hotel/tokyo-jp.html",
@@ -67,8 +73,8 @@
     "C": 7,
     "A": 11.2,
     "F": 0,
-    "R": 0,
-    "total": 47.9,
+    "R": 7.6,
+    "total": 55.5,
     "computed_on": "2026-12-17"
   }
 }

@@ -30,6 +30,12 @@
   "lng": 139.47072,
   "coord_source": "maps-link",
   "agoda_hotel_id": 1060167,
+  "guest_rating": {
+    "platform": "Agoda",
+    "score": 7,
+    "reviews": 880,
+    "source_url": "https://www.agoda.com/hotel-livemax-kita-fuchu/hotel/chofu-jp.html"
+  },
   "booking": {
     "booking_url": null,
     "agoda_url": "https://www.agoda.com/hotel-livemax-kita-fuchu/hotel/chofu-jp.html",
@@ -58,8 +64,8 @@
     "C": 1.2,
     "A": 14.1,
     "F": 0,
-    "R": 0,
-    "total": 28.4,
+    "R": 3.6,
+    "total": 32.1,
     "computed_on": "2026-12-17"
   }
 }

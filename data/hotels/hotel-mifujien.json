@@ -40,6 +40,12 @@
   "lng": 138.77413389999998,
   "coord_source": "maps-link",
   "agoda_hotel_id": 286901,
+  "guest_rating": {
+    "platform": "Agoda",
+    "score": 8.2,
+    "reviews": 6597,
+    "source_url": "https://www.agoda.com/hotel-mifujien/hotel/fujikawaguchiko-jp.html"
+  },
   "booking": {
     "booking_url": null,
     "agoda_url": "https://www.agoda.com/hotel-mifujien/hotel/fujikawaguchiko-jp.html",
@@ -69,8 +75,8 @@
     "C": 2.4,
     "A": 8,
     "F": 0,
-    "R": 0,
-    "total": 38.5,
+    "R": 9.4,
+    "total": 47.9,
     "computed_on": "2026-12-17"
   }
 }

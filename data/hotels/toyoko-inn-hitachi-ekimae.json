@@ -35,6 +35,12 @@
   "lng": 140.6602807,
   "coord_source": "maps-link",
   "agoda_hotel_id": 444357,
+  "guest_rating": {
+    "platform": "Agoda",
+    "score": 8.3,
+    "reviews": 814,
+    "source_url": "https://www.agoda.com/toyoko-inn-hitachi-ekimae/hotel/hitachi-jp.html"
+  },
   "booking": {
     "booking_url": null,
     "agoda_url": "https://www.agoda.com/toyoko-inn-hitachi-ekimae/hotel/hitachi-jp.html",
@@ -62,8 +68,8 @@
     "C": 0,
     "A": 0,
     "F": 0,
-    "R": 0,
-    "total": 19.2,
+    "R": 9.9,
+    "total": 29,
     "computed_on": "2026-12-17"
   }
 }

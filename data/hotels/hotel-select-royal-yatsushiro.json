@@ -35,6 +35,12 @@
   "lng": 130.601868,
   "coord_source": "maps-link",
   "agoda_hotel_id": 813047,
+  "guest_rating": {
+    "platform": "Agoda",
+    "score": 7.2,
+    "reviews": 1230,
+    "source_url": "https://www.agoda.com/hotel-select-royal-yatsushiro/hotel/yatsushiro-jp.html"
+  },
   "booking": {
     "booking_url": null,
     "agoda_url": "https://www.agoda.com/hotel-select-royal-yatsushiro/hotel/yatsushiro-jp.html",
@@ -62,8 +68,8 @@
     "C": 0,
     "A": 0,
     "F": 0,
-    "R": 0,
-    "total": 19.4,
+    "R": 5.1,
+    "total": 24.6,
     "computed_on": "2026-12-17"
   }
 }

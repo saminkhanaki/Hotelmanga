@@ -35,6 +35,12 @@
   "lng": 135.1937127,
   "coord_source": "maps-link",
   "agoda_hotel_id": 444072,
+  "guest_rating": {
+    "platform": "Agoda",
+    "score": 8.4,
+    "reviews": 3340,
+    "source_url": "https://www.agoda.com/wakayama-urban-hotel-wakayama-station/hotel/wakayama-jp.html"
+  },
   "booking": {
     "booking_url": null,
     "agoda_url": "https://www.agoda.com/wakayama-urban-hotel-wakayama-station/hotel/wakayama-jp.html",
@@ -62,8 +68,8 @@
     "C": 0,
     "A": 0,
     "F": 0,
-    "R": 0,
-    "total": 17,
+    "R": 10.3,
+    "total": 27.3,
     "computed_on": "2026-12-17"
   }
 }

@@ -35,6 +35,12 @@
   "lng": 139.0485793,
   "coord_source": "maps-link",
   "agoda_hotel_id": 6851831,
+  "guest_rating": {
+    "platform": "Agoda",
+    "score": 9.2,
+    "reviews": 52,
+    "source_url": "https://www.agoda.com/bar-hotel-hakone-kazan/hotel/hakone-jp.html"
+  },
   "booking": {
     "booking_url": null,
     "agoda_url": "https://www.agoda.com/bar-hotel-hakone-kazan/hotel/hakone-jp.html",
@@ -62,8 +68,8 @@
     "C": 5.8,
     "A": 13.5,
     "F": 0,
-    "R": 0,
-    "total": 52.4,
+    "R": 10.3,
+    "total": 62.7,
     "computed_on": "2026-12-17"
   }
 }

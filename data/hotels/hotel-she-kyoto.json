@@ -35,6 +35,12 @@
   "lng": 135.7594799,
   "coord_source": "maps-link",
   "agoda_hotel_id": 1179168,
+  "guest_rating": {
+    "platform": "Agoda",
+    "score": 8.7,
+    "reviews": 709,
+    "source_url": "https://www.agoda.com/hotel-she-kyoto/hotel/kyoto-jp.html"
+  },
   "booking": {
     "booking_url": null,
     "agoda_url": "https://www.agoda.com/hotel-she-kyoto/hotel/kyoto-jp.html",
@@ -64,8 +70,8 @@
     "C": 12,
     "A": 15.9,
     "F": 0,
-    "R": 0,
-    "total": 49.2,
+    "R": 11.6,
+    "total": 60.7,
     "computed_on": "2026-12-17"
   }
 }

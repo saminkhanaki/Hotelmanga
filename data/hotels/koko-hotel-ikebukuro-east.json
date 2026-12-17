@@ -35,6 +35,12 @@
   "lng": 139.71865409999998,
   "coord_source": "maps-link",
   "agoda_hotel_id": 96267,
+  "guest_rating": {
+    "platform": "Agoda",
+    "score": 8.3,
+    "reviews": 2514,
+    "source_url": "https://www.agoda.com/hotel-wing-international-ikebukuro/hotel/tokyo-jp.html"
+  },
   "booking": {
     "booking_url": null,
     "agoda_url": "https://www.agoda.com/hotel-wing-international-ikebukuro/hotel/tokyo-jp.html",
@@ -62,8 +68,8 @@
     "C": 11.2,
     "A": 15.8,
     "F": 0,
-    "R": 0,
-    "total": 60.2,
+    "R": 8.3,
+    "total": 68.6,
     "computed_on": "2026-12-17"
   }
 }

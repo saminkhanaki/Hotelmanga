@@ -35,6 +35,12 @@
   "lng": 130.5675506,
   "coord_source": "maps-link",
   "agoda_hotel_id": 813058,
+  "guest_rating": {
+    "platform": "Agoda",
+    "score": 9.3,
+    "reviews": 17,
+    "source_url": "https://www.agoda.com/wa-no-cottage-sen-no-ie/hotel/yakushima-jp.html"
+  },
   "booking": {
     "booking_url": null,
     "agoda_url": "https://www.agoda.com/wa-no-cottage-sen-no-ie/hotel/yakushima-jp.html",
@@ -62,8 +68,8 @@
     "C": 1.8,
     "A": 18,
     "F": 0,
-    "R": 0,
-    "total": 51.4,
+    "R": 8.2,
+    "total": 59.6,
     "computed_on": "2026-12-17"
   }
 }

@@ -35,6 +35,12 @@
   "lng": 131.03136229999998,
   "coord_source": "maps-link",
   "agoda_hotel_id": 700840,
+  "guest_rating": {
+    "platform": "Agoda",
+    "score": 8.8,
+    "reviews": 397,
+    "source_url": "https://www.agoda.com/ryokan-ukiha-bekkan-shinshiyo/hotel/hita-jp.html"
+  },
   "booking": {
     "booking_url": null,
     "agoda_url": "https://www.agoda.com/ryokan-ukiha-bekkan-shinshiyo/hotel/hita-jp.html",
@@ -62,8 +68,8 @@
     "C": 1.7,
     "A": 8,
     "F": 0,
-    "R": 0,
-    "total": 40.7,
+    "R": 12,
+    "total": 52.7,
     "computed_on": "2026-12-17"
   }
 }

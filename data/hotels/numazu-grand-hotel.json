@@ -40,6 +40,12 @@
   "lng": 138.8607347,
   "coord_source": "maps-link",
   "agoda_hotel_id": 334860,
+  "guest_rating": {
+    "platform": "Agoda",
+    "score": 7.6,
+    "reviews": 986,
+    "source_url": "https://www.agoda.com/numazu-grand-hotel/hotel/gotenba-jp.html"
+  },
   "booking": {
     "booking_url": null,
     "agoda_url": "https://www.agoda.com/numazu-grand-hotel/hotel/gotenba-jp.html",
@@ -67,8 +73,8 @@
     "C": 5.1,
     "A": 16.7,
     "F": 0,
-    "R": 0,
-    "total": 26.3,
+    "R": 6.9,
+    "total": 33.2,
     "computed_on": "2026-12-17"
   }
 }

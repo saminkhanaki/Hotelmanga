@@ -35,6 +35,12 @@
   "lng": 139.7190125,
   "coord_source": "maps-link",
   "agoda_hotel_id": 21915384,
+  "guest_rating": {
+    "platform": "Agoda",
+    "score": 8.8,
+    "reviews": 5406,
+    "source_url": "https://www.agoda.com/dormy-inn-ikebukuro-hot-spring/hotel/tokyo-jp.html"
+  },
   "booking": {
     "booking_url": null,
     "agoda_url": "https://www.agoda.com/dormy-inn-ikebukuro-hot-spring/hotel/tokyo-jp.html",
@@ -62,8 +68,8 @@
     "C": 11.4,
     "A": 14.5,
     "F": 0,
-    "R": 0,
-    "total": 59.4,
+    "R": 10.2,
+    "total": 69.5,
     "computed_on": "2026-12-17"
   }
 }

@@ -1,0 +1,78 @@
+{
+  "id": "the-royal-park-canvas-ginza-8",
+  "type": "hotel",
+  "country": "JP",
+  "status": "verified",
+  "sources": [
+    {
+      "url": "https://www.canvas-ginza8.jp/",
+      "supports": "hotel site: rooms and policies | Maps: address, category, rating and times | Booking.com: house rules",
+      "accessed": "2026-12-17"
+    },
+    {
+      "url": "https://www.google.com/maps/place/The+Royal+Park+Canvas+Ginza+8/@35.6682614,139.7624046,17z/data=!4m2!3m1!1s0x60188be1ae78572f:0x3f3e1206a8167590",
+      "supports": "hotel site: rooms and policies | Maps: address, category, rating and times | Booking.com: house rules",
+      "accessed": "2026-12-17"
+    },
+    {
+      "url": "https://www.booking.com/hotel/jp/the-royal-park-canvas-tokyo-ginza.en-gb.html",
+      "supports": "hotel site: rooms and policies | Maps: address, category, rating and times | Booking.com: house rules",
+      "accessed": "2026-12-17"
+    }
+  ],
+  "verified_by": "Samin",
+  "verified_on": "2026-12-17",
+  "updated": "2026-12-17",
+  "notes": "Check-in 15:00 / check-out 11:00 (Booking.com). 0.78 km from centre. Extra point: art hotel",
+  "name_en": "The Royal Park Canvas Ginza 8",
+  "name_jp": "ザ ロイヤルパーク キャンバス 銀座",
+  "categories": [
+    "anime-pilgrimage",
+    "general"
+  ],
+  "prefecture": "Tokyo",
+  "city": "Chuo",
+  "lat": 35.6682614,
+  "lng": 139.7624046,
+  "coord_source": "maps-link",
+  "agoda_hotel_id": 5089982,
+  "guest_rating": {
+    "platform": "Agoda",
+    "score": 9,
+    "reviews": 3450,
+    "source_url": "https://www.agoda.com/the-royal-park-canvas-ginza-8/hotel/tokyo-jp.html"
+  },
+  "booking": {
+    "booking_url": null,
+    "agoda_url": "https://www.agoda.com/the-royal-park-canvas-ginza-8/hotel/tokyo-jp.html",
+    "trip_url": null,
+    "hotels_url": null
+  },
+  "anime_ids": [
+    "death-note",
+    "suzume",
+    "weathering-with-you"
+  ],
+  "listed_on_stay": false,
+  "pet_friendly": false,
+  "allows_children": true,
+  "is_capsule": false,
+  "children_note": "Booking.com lists children of any age as welcome. Cot on request.",
+  "gender_policy": "mixed",
+  "cluster_scores": [
+    {
+      "cluster_id": "c012",
+      "extra_direct": false,
+      "extra_points": 1
+    }
+  ],
+  "base_score": {
+    "D": 40.6,
+    "C": 23.7,
+    "A": 16.9,
+    "F": 0,
+    "R": 10.9,
+    "total": 92.1,
+    "computed_on": "2026-12-17"
+  }
+}

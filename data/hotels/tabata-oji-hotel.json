@@ -35,6 +35,12 @@
   "lng": 139.7675078,
   "coord_source": "maps-link",
   "agoda_hotel_id": 52272480,
+  "guest_rating": {
+    "platform": "Agoda",
+    "score": 7.5,
+    "reviews": 754,
+    "source_url": "https://www.agoda.com/tabata-prince-hotel/hotel/tokyo-jp.html"
+  },
   "booking": {
     "booking_url": null,
     "agoda_url": "https://www.agoda.com/tabata-prince-hotel/hotel/tokyo-jp.html",
@@ -62,8 +68,8 @@
     "C": 12.2,
     "A": 14.5,
     "F": 0,
-    "R": 0,
-    "total": 56.4,
+    "R": 5.4,
+    "total": 61.9,
     "computed_on": "2026-12-17"
   }
 }

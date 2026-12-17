@@ -35,6 +35,12 @@
   "lng": 139.0360668,
   "coord_source": "maps-link",
   "agoda_hotel_id": 572402,
+  "guest_rating": {
+    "platform": "Agoda",
+    "score": 8.1,
+    "reviews": 178,
+    "source_url": "https://www.agoda.com/hotel-kasansui/hotel/hakone-jp.html"
+  },
   "booking": {
     "booking_url": null,
     "agoda_url": "https://www.agoda.com/hotel-kasansui/hotel/hakone-jp.html",
@@ -62,8 +68,8 @@
     "C": 5.8,
     "A": 16.7,
     "F": 0,
-    "R": 0,
-    "total": 55.9,
+    "R": 8.5,
+    "total": 64.3,
     "computed_on": "2026-12-17"
   }
 }

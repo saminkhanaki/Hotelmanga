@@ -35,6 +35,12 @@
   "lng": 138.5292627,
   "coord_source": "maps-link",
   "agoda_hotel_id": 1095553,
+  "guest_rating": {
+    "platform": "Agoda",
+    "score": 8.4,
+    "reviews": 258,
+    "source_url": "https://www.agoda.com/okushiga-kogen-hotel/hotel/nagano-jp.html"
+  },
   "booking": {
     "booking_url": null,
     "agoda_url": "https://www.agoda.com/okushiga-kogen-hotel/hotel/nagano-jp.html",
@@ -63,8 +69,8 @@
     "C": 0.3,
     "A": 18,
     "F": 0,
-    "R": 0,
-    "total": 47,
+    "R": 10.3,
+    "total": 57.2,
     "computed_on": "2026-12-17"
   }
 }

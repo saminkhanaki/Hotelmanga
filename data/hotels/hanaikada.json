@@ -35,6 +35,12 @@
   "lng": 135.67713759999998,
   "coord_source": "maps-link",
   "agoda_hotel_id": 6709916,
+  "guest_rating": {
+    "platform": "Agoda",
+    "score": 8.9,
+    "reviews": 89,
+    "source_url": "https://www.agoda.com/hanaikada_4/hotel/kyoto-jp.html"
+  },
   "booking": {
     "booking_url": null,
     "agoda_url": "https://www.agoda.com/hanaikada_4/hotel/kyoto-jp.html",
@@ -62,8 +68,8 @@
     "C": 3.2,
     "A": 11.4,
     "F": 0,
-    "R": 0,
-    "total": 34.7,
+    "R": 10.4,
+    "total": 45,
     "computed_on": "2026-12-17"
   }
 }

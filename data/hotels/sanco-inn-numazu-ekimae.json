@@ -40,6 +40,12 @@
   "lng": 138.858776,
   "coord_source": "maps-link",
   "agoda_hotel_id": 3612565,
+  "guest_rating": {
+    "platform": "Agoda",
+    "score": 8.3,
+    "reviews": 1944,
+    "source_url": "https://www.agoda.com/sanco-inn-numazu-ekimae_3/hotel/gotenba-jp.html"
+  },
   "booking": {
     "booking_url": null,
     "agoda_url": "https://www.agoda.com/sanco-inn-numazu-ekimae_3/hotel/gotenba-jp.html",
@@ -67,8 +73,8 @@
     "C": 5,
     "A": 20,
     "F": 0,
-    "R": 0,
-    "total": 30.2,
+    "R": 9.9,
+    "total": 40,
     "computed_on": "2026-12-17"
   }
 }

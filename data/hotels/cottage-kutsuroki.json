@@ -35,6 +35,12 @@
   "lng": 130.65414429999998,
   "coord_source": "maps-link",
   "agoda_hotel_id": 1371552,
+  "guest_rating": {
+    "platform": "Agoda",
+    "score": 8.7,
+    "reviews": 42,
+    "source_url": "https://www.agoda.com/cottage-kutsuroki/hotel/yakushima-jp.html"
+  },
   "booking": {
     "booking_url": null,
     "agoda_url": "https://www.agoda.com/cottage-kutsuroki/hotel/yakushima-jp.html",
@@ -62,8 +68,8 @@
     "C": 1.5,
     "A": 15,
     "F": 0,
-    "R": 0,
-    "total": 47.6,
+    "R": 8.3,
+    "total": 55.9,
     "computed_on": "2026-12-17"
   }
 }

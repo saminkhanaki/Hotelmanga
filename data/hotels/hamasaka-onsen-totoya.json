@@ -35,6 +35,12 @@
   "lng": 134.4413299,
   "coord_source": "maps-link",
   "agoda_hotel_id": 15364732,
+  "guest_rating": {
+    "platform": "Agoda",
+    "score": 8,
+    "reviews": 33,
+    "source_url": "https://www.agoda.com/hamasaka-onsen-totoya/hotel/hyogo-jp.html"
+  },
   "booking": {
     "booking_url": null,
     "agoda_url": "https://www.agoda.com/hamasaka-onsen-totoya/hotel/hyogo-jp.html",
@@ -62,8 +68,8 @@
     "C": 0,
     "A": 0,
     "F": 0,
-    "R": 0,
-    "total": 23.4,
+    "R": 5.9,
+    "total": 29.3,
     "computed_on": "2026-12-17"
   }
 }

@@ -35,6 +35,12 @@
   "lng": 139.33586119999998,
   "coord_source": "maps-link",
   "agoda_hotel_id": 856443,
+  "guest_rating": {
+    "platform": "Agoda",
+    "score": 7.2,
+    "reviews": 1400,
+    "source_url": "https://www.agoda.com/marroad-inn-hachioji/hotel/hachioji-jp.html"
+  },
   "booking": {
     "booking_url": null,
     "agoda_url": "https://www.agoda.com/marroad-inn-hachioji/hotel/hachioji-jp.html",
@@ -63,8 +69,8 @@
     "C": 0.5,
     "A": 8.5,
     "F": 0,
-    "R": 0,
-    "total": 46.7,
+    "R": 4.4,
+    "total": 51.1,
     "computed_on": "2026-12-17"
   }
 }

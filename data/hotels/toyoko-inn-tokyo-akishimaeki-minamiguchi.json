@@ -35,6 +35,12 @@
   "lng": 139.35792039999998,
   "coord_source": "maps-link",
   "agoda_hotel_id": 25988719,
+  "guest_rating": {
+    "platform": "Agoda",
+    "score": 8.4,
+    "reviews": 542,
+    "source_url": "https://www.agoda.com/toyoko-inn-tokyo-akishimaeki-minamiguchi/hotel/hachioji-jp.html"
+  },
   "booking": {
     "booking_url": null,
     "agoda_url": "https://www.agoda.com/toyoko-inn-tokyo-akishimaeki-minamiguchi/hotel/hachioji-jp.html",
@@ -63,8 +69,8 @@
     "C": 0.5,
     "A": 12.7,
     "F": 0,
-    "R": 0,
-    "total": 55.3,
+    "R": 8.7,
+    "total": 64,
     "computed_on": "2026-12-17"
   }
 }

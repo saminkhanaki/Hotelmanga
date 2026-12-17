@@ -35,6 +35,12 @@
   "lng": 138.781411,
   "coord_source": "maps-link",
   "agoda_hotel_id": 812930,
+  "guest_rating": {
+    "platform": "Agoda",
+    "score": 8.5,
+    "reviews": 719,
+    "source_url": "https://www.agoda.com/west-inn-fuji-yoshida/hotel/fujikawaguchiko-jp.html"
+  },
   "booking": {
     "booking_url": null,
     "agoda_url": "https://www.agoda.com/west-inn-fuji-yoshida/hotel/fujikawaguchiko-jp.html",
@@ -64,8 +70,8 @@
     "C": 3,
     "A": 20,
     "F": 0,
-    "R": 0,
-    "total": 50.9,
+    "R": 10.7,
+    "total": 61.6,
     "computed_on": "2026-12-17"
   }
 }

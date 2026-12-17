@@ -35,6 +35,12 @@
   "lng": 131.1299319,
   "coord_source": "maps-link",
   "agoda_hotel_id": 862884,
+  "guest_rating": {
+    "platform": "Agoda",
+    "score": 9.4,
+    "reviews": 195,
+    "source_url": "https://www.agoda.com/ryokan-aso-no-shiki/hotel/aso-jp.html"
+  },
   "booking": {
     "booking_url": null,
     "agoda_url": "https://www.agoda.com/ryokan-aso-no-shiki/hotel/aso-jp.html",
@@ -62,8 +68,8 @@
     "C": 1,
     "A": 8,
     "F": 0,
-    "R": 0,
-    "total": 39.2,
+    "R": 13.9,
+    "total": 53.1,
     "computed_on": "2026-12-17"
   }
 }

@@ -35,6 +35,12 @@
   "lng": 138.59254199999998,
   "coord_source": "maps-link",
   "agoda_hotel_id": 9067887,
+  "guest_rating": {
+    "platform": "Agoda",
+    "score": 8.4,
+    "reviews": 33,
+    "source_url": "https://www.agoda.com/pension-hino-ataru-basho/hotel/nagano-jp.html"
+  },
   "booking": {
     "booking_url": null,
     "agoda_url": "https://www.agoda.com/pension-hino-ataru-basho/hotel/nagano-jp.html",
@@ -63,8 +69,8 @@
     "C": 1.5,
     "A": 20,
     "F": 0,
-    "R": 0,
-    "total": 53.6,
+    "R": 7,
+    "total": 60.6,
     "computed_on": "2026-12-17"
   }
 }

@@ -35,6 +35,12 @@
   "lng": 135.7784297,
   "coord_source": "maps-link",
   "agoda_hotel_id": 31360622,
+  "guest_rating": {
+    "platform": "Agoda",
+    "score": 9.2,
+    "reviews": 265,
+    "source_url": "https://www.agoda.com/hotel-ethnography-higashiyama-sanjo/hotel/kyoto-jp.html"
+  },
   "booking": {
     "booking_url": null,
     "agoda_url": "https://www.agoda.com/hotel-ethnography-higashiyama-sanjo/hotel/kyoto-jp.html",
@@ -62,8 +68,8 @@
     "C": 16.8,
     "A": 17.4,
     "F": 0,
-    "R": 0,
-    "total": 65.9,
+    "R": 13.7,
+    "total": 79.7,
     "computed_on": "2026-12-17"
   }
 }

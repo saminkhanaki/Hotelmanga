@@ -35,6 +35,12 @@
   "lng": 135.75522229999999,
   "coord_source": "maps-link",
   "agoda_hotel_id": 6912271,
+  "guest_rating": {
+    "platform": "Agoda",
+    "score": 9.1,
+    "reviews": 305,
+    "source_url": "https://www.agoda.com/nagi-kyoto-sanjo_2/hotel/kyoto-jp.html"
+  },
   "booking": {
     "booking_url": null,
     "agoda_url": "https://www.agoda.com/nagi-kyoto-sanjo_2/hotel/kyoto-jp.html",
@@ -63,8 +69,8 @@
     "C": 16.5,
     "A": 17.3,
     "F": 0,
-    "R": 0,
-    "total": 66.5,
+    "R": 13.3,
+    "total": 79.8,
     "computed_on": "2026-12-17"
   }
 }

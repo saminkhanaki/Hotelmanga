@@ -35,6 +35,12 @@
   "lng": 135.69953859999998,
   "coord_source": "maps-link",
   "agoda_hotel_id": 338195,
+  "guest_rating": {
+    "platform": "Agoda",
+    "score": 8.7,
+    "reviews": 1378,
+    "source_url": "https://www.agoda.com/kyoto-utano-youth-hostel/hotel/kyoto-jp.html"
+  },
   "booking": {
     "booking_url": null,
     "agoda_url": "https://www.agoda.com/kyoto-utano-youth-hostel/hotel/kyoto-jp.html",
@@ -62,8 +68,8 @@
     "C": 5.8,
     "A": 13.4,
     "F": 0,
-    "R": 0,
-    "total": 50.8,
+    "R": 11.6,
+    "total": 62.4,
     "computed_on": "2026-12-17"
   }
 }

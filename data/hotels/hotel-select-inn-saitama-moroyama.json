@@ -35,6 +35,12 @@
   "lng": 139.3066045,
   "coord_source": "maps-link",
   "agoda_hotel_id": 529386,
+  "guest_rating": {
+    "platform": "Agoda",
+    "score": 7.4,
+    "reviews": 548,
+    "source_url": "https://www.agoda.com/hotel-select-inn-saitama-moroyama/hotel/hanno-jp.html"
+  },
   "booking": {
     "booking_url": null,
     "agoda_url": "https://www.agoda.com/hotel-select-inn-saitama-moroyama/hotel/hanno-jp.html",
@@ -63,8 +69,8 @@
     "C": 0,
     "A": 0,
     "F": 0,
-    "R": 0,
-    "total": 24.5,
+    "R": 6,
+    "total": 30.5,
     "computed_on": "2026-12-17"
   }
 }

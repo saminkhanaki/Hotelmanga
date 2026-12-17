@@ -35,6 +35,12 @@
   "lng": 139.5613879,
   "coord_source": "maps-link",
   "agoda_hotel_id": 58281022,
+  "guest_rating": {
+    "platform": "Agoda",
+    "score": 8.5,
+    "reviews": 305,
+    "source_url": "https://www.agoda.com/richmond-hotel-tokyo-musashino/hotel/tokyo-jp.html"
+  },
   "booking": {
     "booking_url": null,
     "agoda_url": "https://www.agoda.com/richmond-hotel-tokyo-musashino/hotel/tokyo-jp.html",
@@ -63,8 +69,8 @@
     "C": 2.2,
     "A": 14.4,
     "F": 0,
-    "R": 0,
-    "total": 45.5,
+    "R": 9.1,
+    "total": 54.6,
     "computed_on": "2026-12-17"
   }
 }

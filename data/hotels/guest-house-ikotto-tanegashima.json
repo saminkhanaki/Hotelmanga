@@ -35,6 +35,12 @@
   "lng": 130.994719,
   "coord_source": "maps-link",
   "agoda_hotel_id": 67157336,
+  "guest_rating": {
+    "platform": "Agoda",
+    "score": 8.3,
+    "reviews": 43,
+    "source_url": "https://www.agoda.com/h67157336/hotel/tanegashima-jp.html"
+  },
   "booking": {
     "booking_url": null,
     "agoda_url": "https://www.agoda.com/h67157336/hotel/tanegashima-jp.html",
@@ -62,8 +68,8 @@
     "C": 0,
     "A": 0,
     "F": 0,
-    "R": 0,
-    "total": 5.5,
+    "R": 7.1,
+    "total": 12.6,
     "computed_on": "2026-12-17"
   }
 }

@@ -1,0 +1,78 @@
+{
+  "id": "the-royal-park-canvas-ginza-corridor",
+  "type": "hotel",
+  "country": "JP",
+  "status": "verified",
+  "sources": [
+    {
+      "url": "https://www.royalparkhotels.co.jp/canvas/ginzacorridor/",
+      "supports": "hotel site: rooms and policies | Maps: address, category, rating and times | Booking.com: house rules",
+      "accessed": "2026-12-17"
+    },
+    {
+      "url": "https://www.google.com/maps/place/The+Royal+Park+Canvas-+Ginza+Corridor/@35.6713972,139.76053299999998,17z/data=!4m2!3m1!1s0x60188bf3af1b5481:0x885eb0c70ad1eadf",
+      "supports": "hotel site: rooms and policies | Maps: address, category, rating and times | Booking.com: house rules",
+      "accessed": "2026-12-17"
+    },
+    {
+      "url": "https://www.booking.com/hotel/jp/za-roiyarupakukiyanbasu-yin-zuo-korido-dong-jing.en-gb.html",
+      "supports": "hotel site: rooms and policies | Maps: address, category, rating and times | Booking.com: house rules",
+      "accessed": "2026-12-17"
+    }
+  ],
+  "verified_by": "Samin",
+  "verified_on": "2026-12-17",
+  "updated": "2026-12-17",
+  "notes": "Check-in 15:00 / check-out 11:00 (Booking.com). 0.39 km from centre. Extra point: art hotel",
+  "name_en": "The Royal Park Canvas- Ginza Corridor",
+  "name_jp": "ザ ロイヤルパーク キャンバス 銀座コリドー",
+  "categories": [
+    "anime-pilgrimage",
+    "general"
+  ],
+  "prefecture": "Tokyo",
+  "city": "Chuo",
+  "lat": 35.6713972,
+  "lng": 139.76053299999998,
+  "coord_source": "maps-link",
+  "agoda_hotel_id": 32182323,
+  "guest_rating": {
+    "platform": "Agoda",
+    "score": 8.9,
+    "reviews": 2132,
+    "source_url": "https://www.agoda.com/the-royal-park-canvas-ginza-corridor/hotel/tokyo-jp.html"
+  },
+  "booking": {
+    "booking_url": null,
+    "agoda_url": "https://www.agoda.com/the-royal-park-canvas-ginza-corridor/hotel/tokyo-jp.html",
+    "trip_url": null,
+    "hotels_url": null
+  },
+  "anime_ids": [
+    "death-note",
+    "suzume",
+    "weathering-with-you"
+  ],
+  "listed_on_stay": false,
+  "pet_friendly": false,
+  "allows_children": true,
+  "is_capsule": false,
+  "children_note": "Booking.com lists children of any age as welcome. Children aged 6 and over are charged as adults; no cots or extra beds.",
+  "gender_policy": "mixed",
+  "cluster_scores": [
+    {
+      "cluster_id": "c012",
+      "extra_direct": false,
+      "extra_points": 1
+    }
+  ],
+  "base_score": {
+    "D": 42.8,
+    "C": 24.8,
+    "A": 13.5,
+    "F": 0,
+    "R": 10.5,
+    "total": 91.6,
+    "computed_on": "2026-12-17"
+  }
+}

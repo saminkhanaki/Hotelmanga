@@ -30,6 +30,12 @@
   "lng": 135.7569445,
   "coord_source": "maps-link",
   "agoda_hotel_id": 868634,
+  "guest_rating": {
+    "platform": "Agoda",
+    "score": 8.1,
+    "reviews": 672,
+    "source_url": "https://www.agoda.com/ebisu-ryokan/hotel/kyoto-jp.html"
+  },
   "booking": {
     "booking_url": null,
     "agoda_url": "https://www.agoda.com/ebisu-ryokan/hotel/kyoto-jp.html",
@@ -59,8 +65,8 @@
     "C": 12.6,
     "A": 12.1,
     "F": 0,
-    "R": 0,
-    "total": 48,
+    "R": 9,
+    "total": 57,
     "computed_on": "2026-12-17"
   }
 }

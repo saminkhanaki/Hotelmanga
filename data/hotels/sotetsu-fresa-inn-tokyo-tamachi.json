@@ -40,6 +40,12 @@
   "lng": 139.747853,
   "coord_source": "maps-link",
   "agoda_hotel_id": 478190,
+  "guest_rating": {
+    "platform": "Agoda",
+    "score": 8.6,
+    "reviews": 7412,
+    "source_url": "https://www.agoda.com/sotetsu-fresa-inn-tokyo-tamachi/hotel/tokyo-jp.html"
+  },
   "booking": {
     "booking_url": null,
     "agoda_url": "https://www.agoda.com/sotetsu-fresa-inn-tokyo-tamachi/hotel/tokyo-jp.html",
@@ -78,8 +84,8 @@
     "C": 18.5,
     "A": 16.9,
     "F": 0,
-    "R": 0,
-    "total": 74.1,
+    "R": 9.4,
+    "total": 83.5,
     "computed_on": "2026-12-17"
   }
 }

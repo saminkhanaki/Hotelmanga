@@ -35,6 +35,12 @@
   "lng": 135.7472537,
   "coord_source": "maps-link",
   "agoda_hotel_id": 43058746,
+  "guest_rating": {
+    "platform": "Agoda",
+    "score": 8.3,
+    "reviews": 1049,
+    "source_url": "https://www.agoda.com/h43058746/hotel/kyoto-jp.html"
+  },
   "booking": {
     "booking_url": null,
     "agoda_url": "https://www.agoda.com/h43058746/hotel/kyoto-jp.html",
@@ -64,8 +70,8 @@
     "C": 10,
     "A": 15.9,
     "F": 0,
-    "R": 0,
-    "total": 44.8,
+    "R": 9.9,
+    "total": 54.6,
     "computed_on": "2026-12-17"
   }
 }

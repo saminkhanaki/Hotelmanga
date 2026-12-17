@@ -35,6 +35,12 @@
   "lng": 138.5088174,
   "coord_source": "maps-link",
   "agoda_hotel_id": 680738,
+  "guest_rating": {
+    "platform": "Agoda",
+    "score": 7.8,
+    "reviews": 794,
+    "source_url": "https://www.agoda.com/manza-kogen-hotel/hotel/tsumagoi-jp.html"
+  },
   "booking": {
     "booking_url": null,
     "agoda_url": "https://www.agoda.com/manza-kogen-hotel/hotel/tsumagoi-jp.html",
@@ -63,8 +69,8 @@
     "C": 0.5,
     "A": 8,
     "F": 0,
-    "R": 0,
-    "total": 38.7,
+    "R": 7.7,
+    "total": 46.4,
     "computed_on": "2026-12-17"
   }
 }

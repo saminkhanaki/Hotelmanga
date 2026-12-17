@@ -35,6 +35,12 @@
   "lng": 131.14105709999998,
   "coord_source": "maps-link",
   "agoda_hotel_id": 9087472,
+  "guest_rating": {
+    "platform": "Agoda",
+    "score": 9.3,
+    "reviews": 72,
+    "source_url": "https://www.agoda.com/ryokan-nanjoen-h9087472/hotel/minamioguni-jp.html"
+  },
   "booking": {
     "booking_url": null,
     "agoda_url": "https://www.agoda.com/ryokan-nanjoen-h9087472/hotel/minamioguni-jp.html",
@@ -62,8 +68,8 @@
     "C": 1.5,
     "A": 20,
     "F": 0,
-    "R": 0,
-    "total": 48,
+    "R": 11.4,
+    "total": 59.3,
     "computed_on": "2026-12-17"
   }
 }

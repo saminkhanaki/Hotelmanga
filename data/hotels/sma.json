@@ -36,6 +36,12 @@
   "lng": 140.3794043,
   "coord_source": "maps-link",
   "agoda_hotel_id": 87796970,
+  "guest_rating": {
+    "platform": "Agoda",
+    "score": 8,
+    "reviews": 126,
+    "source_url": "https://www.agoda.com/sma-mo-inn-omitama/hotel/omitama-jp.html"
+  },
   "booking": {
     "booking_url": null,
     "agoda_url": "https://www.agoda.com/sma-mo-inn-omitama/hotel/omitama-jp.html",
@@ -63,8 +69,8 @@
     "C": 0,
     "A": 0,
     "F": 0,
-    "R": 0,
-    "total": 23.8,
+    "R": 7.6,
+    "total": 31.4,
     "computed_on": "2026-12-17"
   }
 }

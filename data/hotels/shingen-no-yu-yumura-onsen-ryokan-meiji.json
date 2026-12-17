@@ -35,6 +35,12 @@
   "lng": 138.5483974,
   "coord_source": "maps-link",
   "agoda_hotel_id": 75240586,
+  "guest_rating": {
+    "platform": "Agoda",
+    "score": 8.7,
+    "reviews": 29,
+    "source_url": "https://www.agoda.com/ryokan-meiji-h75240586/hotel/kofu-jp.html"
+  },
   "booking": {
     "booking_url": null,
     "agoda_url": "https://www.agoda.com/ryokan-meiji-h75240586/hotel/kofu-jp.html",
@@ -64,8 +70,8 @@
     "C": 0.3,
     "A": 4,
     "F": 0,
-    "R": 0,
-    "total": 29.3,
+    "R": 7.7,
+    "total": 37,
     "computed_on": "2026-12-17"
   }
 }

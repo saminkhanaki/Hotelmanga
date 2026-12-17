@@ -35,6 +35,12 @@
   "lng": 131.13635969999999,
   "coord_source": "maps-link",
   "agoda_hotel_id": 853642,
+  "guest_rating": {
+    "platform": "Agoda",
+    "score": 9.2,
+    "reviews": 363,
+    "source_url": "https://www.agoda.com/kurokawa-so/hotel/minamioguni-jp.html"
+  },
   "booking": {
     "booking_url": null,
     "agoda_url": "https://www.agoda.com/kurokawa-so/hotel/minamioguni-jp.html",
@@ -62,8 +68,8 @@
     "C": 1.5,
     "A": 20,
     "F": 0,
-    "R": 0,
-    "total": 47.9,
+    "R": 13.7,
+    "total": 61.6,
     "computed_on": "2026-12-17"
   }
 }

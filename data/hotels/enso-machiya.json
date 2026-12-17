@@ -40,6 +40,12 @@
   "lng": 135.7489746,
   "coord_source": "maps-link",
   "agoda_hotel_id": 71908521,
+  "guest_rating": {
+    "platform": "Agoda",
+    "score": 8.6,
+    "reviews": 25,
+    "source_url": "https://www.agoda.com/enso-machiya/hotel/kyoto-jp.html"
+  },
   "booking": {
     "booking_url": null,
     "agoda_url": "https://www.agoda.com/enso-machiya/hotel/kyoto-jp.html",
@@ -67,8 +73,8 @@
     "C": 13.5,
     "A": 10.5,
     "F": 0,
-    "R": 0,
-    "total": 47.3,
+    "R": 7.1,
+    "total": 54.4,
     "computed_on": "2026-12-17"
   }
 }

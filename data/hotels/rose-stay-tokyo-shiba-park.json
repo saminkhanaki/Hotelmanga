@@ -35,6 +35,12 @@
   "lng": 139.7497798,
   "coord_source": "maps-link",
   "agoda_hotel_id": 31617534,
+  "guest_rating": {
+    "platform": "Agoda",
+    "score": 8.2,
+    "reviews": 3417,
+    "source_url": "https://www.agoda.com/h31484647/hotel/tokyo-jp.html"
+  },
   "booking": {
     "booking_url": null,
     "agoda_url": "https://www.agoda.com/h31484647/hotel/tokyo-jp.html",
@@ -67,8 +73,8 @@
     "C": 21.5,
     "A": 13.9,
     "F": 0,
-    "R": 0,
-    "total": 74.7,
+    "R": 8,
+    "total": 82.7,
     "computed_on": "2026-12-17"
   }
 }

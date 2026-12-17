@@ -35,6 +35,12 @@
   "lng": 139.5785561,
   "coord_source": "maps-link",
   "agoda_hotel_id": 35154251,
+  "guest_rating": {
+    "platform": "Agoda",
+    "score": 8.7,
+    "reviews": 1833,
+    "source_url": "https://www.agoda.com/kichijoji-excel-hotel-tokyu-h34402735/hotel/musashino-jp.html"
+  },
   "booking": {
     "booking_url": null,
     "agoda_url": "https://www.agoda.com/kichijoji-excel-hotel-tokyu-h34402735/hotel/musashino-jp.html",
@@ -69,8 +75,8 @@
     "C": 1.9,
     "A": 11.1,
     "F": 0,
-    "R": 0,
-    "total": 33.3,
+    "R": 9.8,
+    "total": 43.1,
     "computed_on": "2026-12-17"
   }
 }

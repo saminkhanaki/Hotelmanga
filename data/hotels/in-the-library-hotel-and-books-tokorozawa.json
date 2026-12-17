@@ -31,6 +31,12 @@
   "lng": 139.5066857,
   "coord_source": "maps-link",
   "agoda_hotel_id": 73682345,
+  "guest_rating": {
+    "platform": "Agoda",
+    "score": 9.2,
+    "reviews": 103,
+    "source_url": "https://www.agoda.com/in-the-library-hotel-and-books-tokorozawa/hotel/tokyo-jp.html"
+  },
   "booking": {
     "booking_url": null,
     "agoda_url": "https://www.agoda.com/in-the-library-hotel-and-books-tokorozawa/hotel/tokyo-jp.html",
@@ -59,8 +65,8 @@
     "C": 2.3,
     "A": 13.3,
     "F": 0,
-    "R": 0,
-    "total": 44.4,
+    "R": 11.8,
+    "total": 56.1,
     "computed_on": "2026-12-17"
   }
 }

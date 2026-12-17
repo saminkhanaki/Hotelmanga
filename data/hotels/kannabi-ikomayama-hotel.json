@@ -35,6 +35,12 @@
   "lng": 135.6892085,
   "coord_source": "maps-link",
   "agoda_hotel_id": 51421566,
+  "guest_rating": {
+    "platform": "Agoda",
+    "score": 7.7,
+    "reviews": 45,
+    "source_url": "https://www.agoda.com/kannabi-ikomayama-hotel/hotel/ikoma-jp.html"
+  },
   "booking": {
     "booking_url": null,
     "agoda_url": "https://www.agoda.com/kannabi-ikomayama-hotel/hotel/ikoma-jp.html",
@@ -62,8 +68,8 @@
     "C": 0,
     "A": 0,
     "F": 0,
-    "R": 0,
-    "total": 31.3,
+    "R": 5.3,
+    "total": 36.7,
     "computed_on": "2026-12-17"
   }
 }

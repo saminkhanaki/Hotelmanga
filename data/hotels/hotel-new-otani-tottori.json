@@ -45,6 +45,12 @@
   "lng": 134.2253891,
   "coord_source": "maps-link",
   "agoda_hotel_id": 51466,
+  "guest_rating": {
+    "platform": "Agoda",
+    "score": 8.2,
+    "reviews": 388,
+    "source_url": "https://www.agoda.com/hotel-new-otani-tottori-h51466/hotel/tottori-jp.html"
+  },
   "booking": {
     "booking_url": null,
     "agoda_url": "https://www.agoda.com/hotel-new-otani-tottori-h51466/hotel/tottori-jp.html",
@@ -78,8 +84,8 @@
     "C": 2.5,
     "A": 16.7,
     "F": 0,
-    "R": 0,
-    "total": 51.8,
+    "R": 9.4,
+    "total": 61.2,
     "computed_on": "2026-12-17"
   }
 }

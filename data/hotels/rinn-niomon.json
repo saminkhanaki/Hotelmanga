@@ -35,6 +35,12 @@
   "lng": 135.77794889999998,
   "coord_source": "maps-link",
   "agoda_hotel_id": 16469960,
+  "guest_rating": {
+    "platform": "Agoda",
+    "score": 9,
+    "reviews": 558,
+    "source_url": "https://www.agoda.com/rinn-niomon/hotel/kyoto-jp.html"
+  },
   "booking": {
     "booking_url": null,
     "agoda_url": "https://www.agoda.com/rinn-niomon/hotel/kyoto-jp.html",
@@ -62,8 +68,8 @@
     "C": 16.7,
     "A": 17.4,
     "F": 0,
-    "R": 0,
-    "total": 65,
+    "R": 12.9,
+    "total": 77.9,
     "computed_on": "2026-12-17"
   }
 }

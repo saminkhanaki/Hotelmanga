@@ -45,6 +45,12 @@
   "lng": 133.85012179999998,
   "coord_source": "maps-link",
   "agoda_hotel_id": 870167,
+  "guest_rating": {
+    "platform": "Agoda",
+    "score": 8.7,
+    "reviews": 637,
+    "source_url": "https://www.agoda.com/hotel-st-palace-kurayoshi_2/hotel/kurayoshi-jp.html"
+  },
   "booking": {
     "booking_url": null,
     "agoda_url": "https://www.agoda.com/hotel-st-palace-kurayoshi_2/hotel/kurayoshi-jp.html",
@@ -78,8 +84,8 @@
     "C": 1.7,
     "A": 20,
     "F": 0,
-    "R": 0,
-    "total": 52.4,
+    "R": 11.6,
+    "total": 64,
     "computed_on": "2026-12-17"
   }
 }

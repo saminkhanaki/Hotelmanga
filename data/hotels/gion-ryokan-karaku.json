@@ -35,6 +35,12 @@
   "lng": 135.7791938,
   "coord_source": "maps-link",
   "agoda_hotel_id": 255481,
+  "guest_rating": {
+    "platform": "Agoda",
+    "score": 8.8,
+    "reviews": 399,
+    "source_url": "https://www.agoda.com/gion-ryokan-karaku-hotel/hotel/kyoto-jp.html"
+  },
   "booking": {
     "booking_url": null,
     "agoda_url": "https://www.agoda.com/gion-ryokan-karaku-hotel/hotel/kyoto-jp.html",
@@ -62,8 +68,8 @@
     "C": 16.8,
     "A": 10.5,
     "F": 0,
-    "R": 0,
-    "total": 59.3,
+    "R": 12,
+    "total": 71.3,
     "computed_on": "2026-12-17"
   }
 }

@@ -35,6 +35,12 @@
   "lng": 131.27765979999998,
   "coord_source": "maps-link",
   "agoda_hotel_id": 37684004,
+  "guest_rating": {
+    "platform": "Agoda",
+    "score": 8.5,
+    "reviews": 66,
+    "source_url": "https://www.agoda.com/resonate-club-kuju-hotel/hotel/oita-beppu-jp.html"
+  },
   "booking": {
     "booking_url": null,
     "agoda_url": "https://www.agoda.com/resonate-club-kuju-hotel/hotel/oita-beppu-jp.html",
@@ -69,8 +75,8 @@
     "C": 0,
     "A": 0,
     "F": 0,
-    "R": 0,
-    "total": 27.2,
+    "R": 8.5,
+    "total": 35.7,
     "computed_on": "2026-12-17"
   }
 }

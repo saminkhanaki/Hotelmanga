@@ -45,6 +45,12 @@
   "lng": 139.712592,
   "coord_source": "maps-link",
   "agoda_hotel_id": 284996,
+  "guest_rating": {
+    "platform": "Agoda",
+    "score": 8.2,
+    "reviews": 1505,
+    "source_url": "https://www.agoda.com/hotel-route-inn-koga-ekimae/hotel/koga-jp.html"
+  },
   "booking": {
     "booking_url": null,
     "agoda_url": "https://www.agoda.com/hotel-route-inn-koga-ekimae/hotel/koga-jp.html",
@@ -73,8 +79,8 @@
     "C": 0.2,
     "A": 16,
     "F": 0,
-    "R": 0,
-    "total": 46.4,
+    "R": 9.4,
+    "total": 55.8,
     "computed_on": "2026-12-17"
   }
 }

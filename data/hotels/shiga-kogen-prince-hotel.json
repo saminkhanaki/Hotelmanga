@@ -35,6 +35,12 @@
   "lng": 138.5161856,
   "coord_source": "maps-link",
   "agoda_hotel_id": 239496,
+  "guest_rating": {
+    "platform": "Agoda",
+    "score": 8.1,
+    "reviews": 773,
+    "source_url": "https://www.agoda.com/shiga-kogen-prince-hotel/hotel/nagano-jp.html"
+  },
   "booking": {
     "booking_url": null,
     "agoda_url": "https://www.agoda.com/shiga-kogen-prince-hotel/hotel/nagano-jp.html",
@@ -63,8 +69,8 @@
     "C": 0.6,
     "A": 20,
     "F": 0,
-    "R": 0,
-    "total": 50.4,
+    "R": 9,
+    "total": 59.4,
     "computed_on": "2026-12-17"
   }
 }

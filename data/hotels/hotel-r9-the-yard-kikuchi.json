@@ -35,6 +35,12 @@
   "lng": 130.7920021,
   "coord_source": "maps-link",
   "agoda_hotel_id": 37207209,
+  "guest_rating": {
+    "platform": "Agoda",
+    "score": 8.4,
+    "reviews": 330,
+    "source_url": "https://www.agoda.com/hotel-r9-the-yard-h36823031/hotel/kumamoto-jp.html"
+  },
   "booking": {
     "booking_url": null,
     "agoda_url": "https://www.agoda.com/hotel-r9-the-yard-h36823031/hotel/kumamoto-jp.html",
@@ -67,8 +73,8 @@
     "C": 0,
     "A": 0,
     "F": 0,
-    "R": 0,
-    "total": 23.1,
+    "R": 10.3,
+    "total": 33.4,
     "computed_on": "2026-12-17"
   }
 }

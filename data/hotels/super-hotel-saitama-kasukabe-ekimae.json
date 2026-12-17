@@ -40,6 +40,12 @@
   "lng": 139.75302059999999,
   "coord_source": "maps-link",
   "agoda_hotel_id": 59731515,
+  "guest_rating": {
+    "platform": "Agoda",
+    "score": 9.2,
+    "reviews": 86,
+    "source_url": "https://www.agoda.com/super-hotel-saitama-kasukabe-ekimae-natural-hot-spring/hotel/koshigaya-jp.html"
+  },
   "booking": {
     "booking_url": null,
     "agoda_url": "https://www.agoda.com/super-hotel-saitama-kasukabe-ekimae-natural-hot-spring/hotel/koshigaya-jp.html",
@@ -68,8 +74,8 @@
     "C": 0,
     "A": 0,
     "F": 0,
-    "R": 0,
-    "total": 25,
+    "R": 11.4,
+    "total": 36.3,
     "computed_on": "2026-12-17"
   }
 }

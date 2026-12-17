@@ -35,6 +35,12 @@
   "lng": 131.0302243,
   "coord_source": "maps-link",
   "agoda_hotel_id": 10942293,
+  "guest_rating": {
+    "platform": "Agoda",
+    "score": 8.3,
+    "reviews": 43,
+    "source_url": "https://www.agoda.com/amagase-kanko-hotel-seitenkaku-oita/hotel/hita-jp.html"
+  },
   "booking": {
     "booking_url": null,
     "agoda_url": "https://www.agoda.com/amagase-kanko-hotel-seitenkaku-oita/hotel/hita-jp.html",
@@ -62,8 +68,8 @@
     "C": 1.8,
     "A": 8,
     "F": 0,
-    "R": 0,
-    "total": 40.8,
+    "R": 7.1,
+    "total": 47.9,
     "computed_on": "2026-12-17"
   }
 }

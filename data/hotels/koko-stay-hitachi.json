@@ -30,11 +30,17 @@
     "general"
   ],
   "prefecture": "Ibaraki",
-  "city": "Oarai",
+  "city": "Hitachi",
   "lat": 36.5925814,
   "lng": 140.659235,
   "coord_source": "maps-link",
   "agoda_hotel_id": 9391025,
+  "guest_rating": {
+    "platform": "Agoda",
+    "score": 8.1,
+    "reviews": 901,
+    "source_url": "https://www.agoda.com/hotel-wing-international-hitachi/hotel/hitachi-jp.html"
+  },
   "booking": {
     "booking_url": null,
     "agoda_url": "https://www.agoda.com/hotel-wing-international-hitachi/hotel/hitachi-jp.html",
@@ -62,8 +68,8 @@
     "C": 0,
     "A": 0,
     "F": 0,
-    "R": 0,
-    "total": 19.2,
+    "R": 9,
+    "total": 28.2,
     "computed_on": "2026-12-17"
   }
 }

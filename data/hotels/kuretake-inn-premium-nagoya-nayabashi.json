@@ -40,6 +40,12 @@
   "lng": 136.8913299,
   "coord_source": "maps-link",
   "agoda_hotel_id": 86074362,
+  "guest_rating": {
+    "platform": "Agoda",
+    "score": 8.6,
+    "reviews": 121,
+    "source_url": "https://www.agoda.com/kuretake-inn-premium-nagoya-nayabashi/hotel/nagoya-jp.html"
+  },
   "booking": {
     "booking_url": null,
     "agoda_url": "https://www.agoda.com/kuretake-inn-premium-nagoya-nayabashi/hotel/nagoya-jp.html",
@@ -67,8 +73,8 @@
     "C": 3.6,
     "A": 9.7,
     "F": 0,
-    "R": 0,
-    "total": 29.8,
+    "R": 9.1,
+    "total": 38.8,
     "computed_on": "2026-12-17"
   }
 }

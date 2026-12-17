@@ -13,12 +13,17 @@
       "url": "https://www.google.com/maps/place/Four+Seasons/@36.1452157,137.2560047,17z/data=!4m2!3m1!1s0x6002bad6f2e0553f:0xf4155ff23dce58a7",
       "supports": "hotel page: room and bath photos plus facilities | Maps place page: address and category plus check-in and check-out times",
       "accessed": "2026-12-17"
+    },
+    {
+      "url": "https://www.booking.com/hotel/jp/takayama-city-four-seasons.en-gb.html",
+      "supports": "hotel site: rooms and policies | Maps: address, category, rating and times | Booking.com: house rules",
+      "accessed": "2026-12-17"
     }
   ],
   "verified_by": "Samin",
   "verified_on": "2026-12-17",
   "updated": "2026-12-17",
-  "notes": "Full name: Takayama City Hotel Four Seasons. Check-in 15:00 / check-out 10:00. 0.30 km from centre. Extra point: ordinary hotel",
+  "notes": "Full name: Takayama City Hotel Four Seasons. Check-in 15:00 / check-out 10:00. 0.30 km from centre. Check-in 15:00 / check-out 10:00 (Booking.com). 11.86 km from centre. Extra point: ordinary hotel",
   "name_en": "Four Seasons",
   "categories": [
     "anime-pilgrimage",
@@ -30,24 +35,36 @@
   "lng": 137.2560047,
   "coord_source": "maps-link",
   "agoda_hotel_id": 1200019,
+  "guest_rating": {
+    "platform": "Agoda",
+    "score": 8.3,
+    "reviews": 214,
+    "source_url": "https://www.agoda.com/takayama-city-hotel-four-seasons/hotel/takayama-jp.html"
+  },
   "booking": {
     "booking_url": null,
-    "agoda_url": "https://www.agoda.com/partners/partnersearch.aspx?hid=1200019",
+    "agoda_url": "https://www.agoda.com/takayama-city-hotel-four-seasons/hotel/takayama-jp.html",
     "trip_url": null,
     "hotels_url": null
   },
   "anime_ids": [
-    "hyouka"
+    "hyouka",
+    "your-name"
   ],
   "listed_on_stay": false,
   "pet_friendly": false,
   "allows_children": true,
   "is_capsule": false,
-  "children_note": "Booking.com lists children of any age as welcome.",
+  "children_note": "Booking.com lists children of any age as welcome. No cots or extra beds.",
   "gender_policy": "mixed",
   "cluster_scores": [
     {
       "cluster_id": "c002",
+      "extra_direct": false,
+      "extra_points": 0
+    },
+    {
+      "cluster_id": "c009",
       "extra_direct": false,
       "extra_points": 0
     }
@@ -55,10 +72,10 @@
   "base_score": {
     "D": 33.7,
     "C": 14.9,
-    "A": 20,
+    "A": 16,
     "F": 0,
-    "R": 0,
-    "total": 68.6,
+    "R": 9.6,
+    "total": 74.1,
     "computed_on": "2026-12-17"
   }
 }

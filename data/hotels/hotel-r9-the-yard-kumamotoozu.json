@@ -35,6 +35,12 @@
   "lng": 130.8498248,
   "coord_source": "maps-link",
   "agoda_hotel_id": 88096675,
+  "guest_rating": {
+    "platform": "Agoda",
+    "score": 8.1,
+    "reviews": 15,
+    "source_url": "https://www.agoda.com/hotel-r9-the-yard-kumamotoozu/hotel/aso-jp.html"
+  },
   "booking": {
     "booking_url": null,
     "agoda_url": "https://www.agoda.com/hotel-r9-the-yard-kumamotoozu/hotel/aso-jp.html",
@@ -67,8 +73,8 @@
     "C": 0.1,
     "A": 20,
     "F": 0,
-    "R": 0,
-    "total": 45.4,
+    "R": 5.1,
+    "total": 50.5,
     "computed_on": "2026-12-17"
   }
 }

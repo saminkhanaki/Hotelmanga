@@ -41,6 +41,12 @@
   "lng": 136.896888,
   "coord_source": "maps-link",
   "agoda_hotel_id": 34247089,
+  "guest_rating": {
+    "platform": "Agoda",
+    "score": 9,
+    "reviews": 1164,
+    "source_url": "https://www.agoda.com/henn-na-hotel-express-nagoya-fushimi-ekimae/hotel/nagoya-jp.html"
+  },
   "booking": {
     "booking_url": null,
     "agoda_url": "https://www.agoda.com/henn-na-hotel-express-nagoya-fushimi-ekimae/hotel/nagoya-jp.html",
@@ -68,8 +74,8 @@
     "C": 3.6,
     "A": 11.1,
     "F": 0,
-    "R": 0,
-    "total": 33.6,
+    "R": 11.9,
+    "total": 45.5,
     "computed_on": "2026-12-17"
   }
 }

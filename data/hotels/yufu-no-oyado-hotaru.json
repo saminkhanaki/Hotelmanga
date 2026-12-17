@@ -35,6 +35,12 @@
   "lng": 131.3280704,
   "coord_source": "maps-link",
   "agoda_hotel_id": 35723706,
+  "guest_rating": {
+    "platform": "Agoda",
+    "score": 9.1,
+    "reviews": 1090,
+    "source_url": "https://www.agoda.com/yufu-no-oyado-hotaru_3/hotel/yufu-jp.html"
+  },
   "booking": {
     "booking_url": null,
     "agoda_url": "https://www.agoda.com/yufu-no-oyado-hotaru_3/hotel/yufu-jp.html",
@@ -63,8 +69,8 @@
     "C": 2,
     "A": 20,
     "F": 0,
-    "R": 0,
-    "total": 52.3,
+    "R": 13.3,
+    "total": 65.6,
     "computed_on": "2026-12-17"
   }
 }

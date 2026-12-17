@@ -35,6 +35,12 @@
   "lng": 131.2293724,
   "coord_source": "maps-link",
   "agoda_hotel_id": 1163948,
+  "guest_rating": {
+    "platform": "Agoda",
+    "score": 7.9,
+    "reviews": 37,
+    "source_url": "https://www.agoda.com/kuju-kogenso-hotel/hotel/kokonoe-jp.html"
+  },
   "booking": {
     "booking_url": null,
     "agoda_url": "https://www.agoda.com/kuju-kogenso-hotel/hotel/kokonoe-jp.html",
@@ -62,8 +68,8 @@
     "C": 0.5,
     "A": 20,
     "F": 0,
-    "R": 0,
-    "total": 47.1,
+    "R": 5.7,
+    "total": 52.8,
     "computed_on": "2026-12-17"
   }
 }

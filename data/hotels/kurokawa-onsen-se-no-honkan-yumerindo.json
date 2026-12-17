@@ -35,6 +35,12 @@
   "lng": 131.1442083,
   "coord_source": "maps-link",
   "agoda_hotel_id": 28741390,
+  "guest_rating": {
+    "platform": "Agoda",
+    "score": 8.6,
+    "reviews": 17,
+    "source_url": "https://www.agoda.com/senomotokan-yumerindo-h28741390/hotel/minamioguni-jp.html"
+  },
   "booking": {
     "booking_url": null,
     "agoda_url": "https://www.agoda.com/senomotokan-yumerindo-h28741390/hotel/minamioguni-jp.html",
@@ -62,8 +68,8 @@
     "C": 1.5,
     "A": 20,
     "F": 0,
-    "R": 0,
-    "total": 48,
+    "R": 6.5,
+    "total": 54.5,
     "computed_on": "2026-12-17"
   }
 }

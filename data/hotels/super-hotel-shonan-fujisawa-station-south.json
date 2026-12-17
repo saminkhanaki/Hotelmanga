@@ -25,6 +25,12 @@
   "lng": 139.486072,
   "coord_source": "maps-link",
   "agoda_hotel_id": 6472317,
+  "guest_rating": {
+    "platform": "Agoda",
+    "score": 8.8,
+    "reviews": 548,
+    "source_url": "https://www.agoda.com/super-hotel-shonan-fujisawaeki-minamiguchi/hotel/kamakura-jp.html"
+  },
   "booking": {
     "booking_url": null,
     "agoda_url": "https://www.agoda.com/super-hotel-shonan-fujisawaeki-minamiguchi/hotel/kamakura-jp.html",
@@ -52,8 +58,8 @@
     "C": 6.5,
     "A": 16.7,
     "F": 0,
-    "R": 0,
-    "total": 42.3,
+    "R": 12,
+    "total": 54.3,
     "computed_on": "2026-12-17"
   }
 }

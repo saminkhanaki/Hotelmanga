@@ -35,6 +35,12 @@
   "lng": 135.7546146,
   "coord_source": "maps-link",
   "agoda_hotel_id": 99063,
+  "guest_rating": {
+    "platform": "Agoda",
+    "score": 8.6,
+    "reviews": 6284,
+    "source_url": "https://www.agoda.com/hotel-mystays-kyoto-shijo/hotel/kyoto-jp.html"
+  },
   "booking": {
     "booking_url": null,
     "agoda_url": "https://www.agoda.com/hotel-mystays-kyoto-shijo/hotel/kyoto-jp.html",
@@ -63,8 +69,8 @@
     "C": 16.2,
     "A": 17.3,
     "F": 0,
-    "R": 0,
-    "total": 66.9,
+    "R": 11.1,
+    "total": 78,
     "computed_on": "2026-12-17"
   }
 }

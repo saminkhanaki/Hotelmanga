@@ -35,6 +35,12 @@
   "lng": 139.7337569,
   "coord_source": "maps-link",
   "agoda_hotel_id": 65818,
+  "guest_rating": {
+    "platform": "Agoda",
+    "score": 8.4,
+    "reviews": 1183,
+    "source_url": "https://www.agoda.com/the-b-tokyo-roppongi/hotel/tokyo-jp.html"
+  },
   "booking": {
     "booking_url": null,
     "agoda_url": "https://www.agoda.com/the-b-tokyo-roppongi/hotel/tokyo-jp.html",
@@ -67,8 +73,8 @@
     "C": 25.4,
     "A": 16.9,
     "F": 0,
-    "R": 0,
-    "total": 78.2,
+    "R": 8.7,
+    "total": 86.9,
     "computed_on": "2026-12-17"
   }
 }

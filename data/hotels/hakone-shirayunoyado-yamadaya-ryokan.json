@@ -30,6 +30,12 @@
   "lng": 139.0329558,
   "coord_source": "maps-link",
   "agoda_hotel_id": 572489,
+  "guest_rating": {
+    "platform": "Agoda",
+    "score": 8.2,
+    "reviews": 952,
+    "source_url": "https://www.agoda.com/hakone-shirayunoyado-yamadaya-ryokan/hotel/hakone-jp.html"
+  },
   "booking": {
     "booking_url": null,
     "agoda_url": "https://www.agoda.com/hakone-shirayunoyado-yamadaya-ryokan/hotel/hakone-jp.html",
@@ -57,8 +63,8 @@
     "C": 5.8,
     "A": 14.7,
     "F": 0,
-    "R": 0,
-    "total": 54,
+    "R": 9.4,
+    "total": 63.4,
     "computed_on": "2026-12-17"
   }
 }

@@ -40,6 +40,12 @@
   "lng": 139.7545447,
   "coord_source": "maps-link",
   "agoda_hotel_id": 9791527,
+  "guest_rating": {
+    "platform": "Agoda",
+    "score": 8.7,
+    "reviews": 1039,
+    "source_url": "https://www.agoda.com/richmond-hotel-tokyo-suidobashi/hotel/tokyo-jp.html"
+  },
   "booking": {
     "booking_url": null,
     "agoda_url": "https://www.agoda.com/richmond-hotel-tokyo-suidobashi/hotel/tokyo-jp.html",
@@ -67,8 +73,8 @@
     "C": 24.1,
     "A": 16.9,
     "F": 0,
-    "R": 0,
-    "total": 82.9,
+    "R": 9.8,
+    "total": 92.7,
     "computed_on": "2026-12-17"
   }
 }

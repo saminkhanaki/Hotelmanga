@@ -40,6 +40,12 @@
   "lng": 135.6785962,
   "coord_source": "maps-link",
   "agoda_hotel_id": 11414231,
+  "guest_rating": {
+    "platform": "Agoda",
+    "score": 9.3,
+    "reviews": 388,
+    "source_url": "https://www.agoda.com/hostel-kyoto-arashiyama/hotel/kyoto-jp.html"
+  },
   "booking": {
     "booking_url": null,
     "agoda_url": "https://www.agoda.com/hostel-kyoto-arashiyama/hotel/kyoto-jp.html",
@@ -67,8 +73,8 @@
     "C": 3.4,
     "A": 16.6,
     "F": 0,
-    "R": 0,
-    "total": 40.4,
+    "R": 14.1,
+    "total": 54.5,
     "computed_on": "2026-12-17"
   }
 }

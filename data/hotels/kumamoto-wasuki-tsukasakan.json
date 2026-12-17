@@ -40,6 +40,12 @@
   "lng": 130.7115744,
   "coord_source": "maps-link",
   "agoda_hotel_id": 25917581,
+  "guest_rating": {
+    "platform": "Agoda",
+    "score": 8.2,
+    "reviews": 263,
+    "source_url": "https://www.agoda.com/kumamoto-wasuki-tsukasakan_4/hotel/kumamoto-jp.html"
+  },
   "booking": {
     "booking_url": null,
     "agoda_url": "https://www.agoda.com/kumamoto-wasuki-tsukasakan_4/hotel/kumamoto-jp.html",
@@ -72,8 +78,8 @@
     "C": 3.8,
     "A": 10.1,
     "F": 0,
-    "R": 0,
-    "total": 46.3,
+    "R": 9.4,
+    "total": 55.8,
     "computed_on": "2026-12-17"
   }
 }

@@ -35,6 +35,12 @@
   "lng": 139.74903849999998,
   "coord_source": "maps-link",
   "agoda_hotel_id": 5824761,
+  "guest_rating": {
+    "platform": "Agoda",
+    "score": 9,
+    "reviews": 177,
+    "source_url": "https://www.agoda.com/pullman-tokyo-tamachi/hotel/tokyo-jp.html"
+  },
   "booking": {
     "booking_url": null,
     "agoda_url": "https://www.agoda.com/pullman-tokyo-tamachi/hotel/tokyo-jp.html",
@@ -67,8 +73,8 @@
     "C": 19.4,
     "A": 16.9,
     "F": 0,
-    "R": 0,
-    "total": 75.5,
+    "R": 10.2,
+    "total": 85.8,
     "computed_on": "2026-12-17"
   }
 }

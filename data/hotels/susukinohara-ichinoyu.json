@@ -40,6 +40,12 @@
   "lng": 139.0089898,
   "coord_source": "maps-link",
   "agoda_hotel_id": 2314990,
+  "guest_rating": {
+    "platform": "Agoda",
+    "score": 8.8,
+    "reviews": 1711,
+    "source_url": "https://www.agoda.com/susukinohara-ichinoyu_2/hotel/hakone-jp.html"
+  },
   "booking": {
     "booking_url": null,
     "agoda_url": "https://www.agoda.com/susukinohara-ichinoyu_2/hotel/hakone-jp.html",
@@ -67,8 +73,8 @@
     "C": 4.9,
     "A": 14.7,
     "F": 0,
-    "R": 0,
-    "total": 52.8,
+    "R": 12,
+    "total": 64.8,
     "computed_on": "2026-12-17"
   }
 }

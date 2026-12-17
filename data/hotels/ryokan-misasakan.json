@@ -40,6 +40,12 @@
   "lng": 133.8898299,
   "coord_source": "maps-link",
   "agoda_hotel_id": 1177469,
+  "guest_rating": {
+    "platform": "Agoda",
+    "score": 8.7,
+    "reviews": 398,
+    "source_url": "https://www.agoda.com/ryokan-misasakan/hotel/misasa-jp.html"
+  },
   "booking": {
     "booking_url": null,
     "agoda_url": "https://www.agoda.com/ryokan-misasakan/hotel/misasa-jp.html",
@@ -73,8 +79,8 @@
     "C": 0,
     "A": 0,
     "F": 0,
-    "R": 0,
-    "total": 28.6,
+    "R": 11.6,
+    "total": 40.2,
     "computed_on": "2026-12-17"
   }
 }

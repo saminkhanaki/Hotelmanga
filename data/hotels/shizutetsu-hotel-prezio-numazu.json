@@ -45,6 +45,12 @@
   "lng": 138.8609338,
   "coord_source": "maps-link",
   "agoda_hotel_id": 1100436,
+  "guest_rating": {
+    "platform": "Agoda",
+    "score": 8.8,
+    "reviews": 1397,
+    "source_url": "https://www.agoda.com/shizutetsu-hotel-prezio-numazu/hotel/gotenba-jp.html"
+  },
   "booking": {
     "booking_url": null,
     "agoda_url": "https://www.agoda.com/shizutetsu-hotel-prezio-numazu/hotel/gotenba-jp.html",
@@ -72,8 +78,8 @@
     "C": 4.8,
     "A": 16.7,
     "F": 0,
-    "R": 0,
-    "total": 24.8,
+    "R": 12,
+    "total": 36.8,
     "computed_on": "2026-12-17"
   }
 }

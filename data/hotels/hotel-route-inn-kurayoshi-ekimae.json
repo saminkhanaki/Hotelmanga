@@ -45,6 +45,12 @@
   "lng": 133.84770799999998,
   "coord_source": "maps-link",
   "agoda_hotel_id": 72312582,
+  "guest_rating": {
+    "platform": "Agoda",
+    "score": 8.9,
+    "reviews": 274,
+    "source_url": "https://www.agoda.com/hotel-route-inn-kurayoshi-ekimae/hotel/yurihama-jp.html"
+  },
   "booking": {
     "booking_url": null,
     "agoda_url": "https://www.agoda.com/hotel-route-inn-kurayoshi-ekimae/hotel/yurihama-jp.html",
@@ -78,8 +84,8 @@
     "C": 1.9,
     "A": 20,
     "F": 0,
-    "R": 0,
-    "total": 52.6,
+    "R": 12.4,
+    "total": 65.1,
     "computed_on": "2026-12-17"
   }
 }

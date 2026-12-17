@@ -35,6 +35,12 @@
   "lng": 130.5570855,
   "coord_source": "maps-link",
   "agoda_hotel_id": 907368,
+  "guest_rating": {
+    "platform": "Agoda",
+    "score": 7.9,
+    "reviews": 304,
+    "source_url": "https://www.agoda.com/tamana-onsen-hotel-shirasagi/hotel/kumamoto-jp.html"
+  },
   "booking": {
     "booking_url": null,
     "agoda_url": "https://www.agoda.com/tamana-onsen-hotel-shirasagi/hotel/kumamoto-jp.html",
@@ -62,8 +68,8 @@
     "C": 0,
     "A": 0,
     "F": 0,
-    "R": 0,
-    "total": 22.3,
+    "R": 8.1,
+    "total": 30.4,
     "computed_on": "2026-12-17"
   }
 }

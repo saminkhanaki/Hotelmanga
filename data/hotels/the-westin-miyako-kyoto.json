@@ -35,6 +35,12 @@
   "lng": 135.7882674,
   "coord_source": "maps-link",
   "agoda_hotel_id": 51415,
+  "guest_rating": {
+    "platform": "Agoda",
+    "score": 8.6,
+    "reviews": 485,
+    "source_url": "https://www.agoda.com/the-westin-miyako-kyoto_4/hotel/kyoto-jp.html"
+  },
   "booking": {
     "booking_url": null,
     "agoda_url": "https://www.agoda.com/the-westin-miyako-kyoto_4/hotel/kyoto-jp.html",
@@ -62,8 +68,8 @@
     "C": 15.6,
     "A": 17.4,
     "F": 0,
-    "R": 0,
-    "total": 66.4,
+    "R": 11.1,
+    "total": 77.6,
     "computed_on": "2026-12-17"
   }
 }

@@ -35,6 +35,12 @@
   "lng": 139.33040259999999,
   "coord_source": "maps-link",
   "agoda_hotel_id": 6508470,
+  "guest_rating": {
+    "platform": "Agoda",
+    "score": 7.4,
+    "reviews": 660,
+    "source_url": "https://www.agoda.com/apa-hotel-hachioji-eki-nishi/hotel/hachioji-jp.html"
+  },
   "booking": {
     "booking_url": null,
     "agoda_url": "https://www.agoda.com/apa-hotel-hachioji-eki-nishi/hotel/hachioji-jp.html",
@@ -63,8 +69,8 @@
     "C": 0.5,
     "A": 8.5,
     "F": 0,
-    "R": 0,
-    "total": 46.7,
+    "R": 5.1,
+    "total": 51.7,
     "computed_on": "2026-12-17"
   }
 }

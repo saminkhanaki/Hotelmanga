@@ -40,6 +40,12 @@
   "lng": 138.6922592,
   "coord_source": "maps-link",
   "agoda_hotel_id": 10002427,
+  "guest_rating": {
+    "platform": "Agoda",
+    "score": 8.5,
+    "reviews": 105,
+    "source_url": "https://www.agoda.com/hotel-nizi/hotel/yamanashi-jp.html"
+  },
   "booking": {
     "booking_url": null,
     "agoda_url": "https://www.agoda.com/hotel-nizi/hotel/yamanashi-jp.html",
@@ -69,8 +75,8 @@
     "C": 0.7,
     "A": 8,
     "F": 0,
-    "R": 0,
-    "total": 36.1,
+    "R": 9.2,
+    "total": 45.3,
     "computed_on": "2026-12-17"
   }
 }

@@ -1,0 +1,76 @@
+{
+  "id": "hotel-route-inn-grand-chichibu",
+  "type": "hotel",
+  "country": "JP",
+  "status": "verified",
+  "sources": [
+    {
+      "url": "https://www.route-inn.co.jp/hotel_list/saitama/index_hotel_id_714/?utm_source=google&utm_medium=gbp&utm_campaign=web",
+      "supports": "hotel site: rooms and policies | Maps: address, category, rating and times | Booking.com: house rules",
+      "accessed": "2026-12-17"
+    },
+    {
+      "url": "https://www.google.com/maps/place/Hotel+Route-Inn+Grand+Chichibu/@35.9973232,139.0898809,17z/data=!4m2!3m1!1s0x601ec91c9390c877:0x482b7af5dd49451",
+      "supports": "hotel site: rooms and policies | Maps: address, category, rating and times | Booking.com: house rules",
+      "accessed": "2026-12-17"
+    },
+    {
+      "url": "https://www.booking.com/hotel/jp/route-inn-grand-chichibu.en-gb.html",
+      "supports": "hotel site: rooms and policies | Maps: address, category, rating and times | Booking.com: house rules",
+      "accessed": "2026-12-17"
+    }
+  ],
+  "verified_by": "Samin",
+  "verified_on": "2026-12-17",
+  "updated": "2026-12-17",
+  "notes": "Check-in 15:00 / check-out 10:00 (Booking.com). 0.54 km from centre. Extra point: ordinary hotel",
+  "name_en": "Hotel Route-Inn Grand Chichibu",
+  "name_jp": "ホテルルートイン",
+  "categories": [
+    "anime-pilgrimage",
+    "general"
+  ],
+  "prefecture": "Saitama",
+  "city": "Chichibu",
+  "lat": 35.9973232,
+  "lng": 139.0898809,
+  "coord_source": "maps-link",
+  "agoda_hotel_id": 45023250,
+  "guest_rating": {
+    "platform": "Agoda",
+    "score": 8.9,
+    "reviews": 1020,
+    "source_url": "https://www.agoda.com/hotel-route-inn-grand-chichibu/hotel/chichibu-jp.html"
+  },
+  "booking": {
+    "booking_url": null,
+    "agoda_url": "https://www.agoda.com/hotel-route-inn-grand-chichibu/hotel/chichibu-jp.html",
+    "trip_url": null,
+    "hotels_url": null
+  },
+  "anime_ids": [
+    "anohana"
+  ],
+  "listed_on_stay": false,
+  "pet_friendly": false,
+  "allows_children": false,
+  "is_capsule": false,
+  "children_note": "Booking.com states that children are not allowed at this property.",
+  "gender_policy": "mixed",
+  "cluster_scores": [
+    {
+      "cluster_id": "c011",
+      "extra_direct": false,
+      "extra_points": 0
+    }
+  ],
+  "base_score": {
+    "D": 34.7,
+    "C": 8.6,
+    "A": 16,
+    "F": 0,
+    "R": 12.4,
+    "total": 71.7,
+    "computed_on": "2026-12-17"
+  }
+}

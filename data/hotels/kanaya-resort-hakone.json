@@ -30,6 +30,12 @@
   "lng": 139.02678899999998,
   "coord_source": "maps-link",
   "agoda_hotel_id": 43452957,
+  "guest_rating": {
+    "platform": "Agoda",
+    "score": 9.2,
+    "reviews": 49,
+    "source_url": "https://www.agoda.com/kanaya-resort-hakone_2/hotel/hakone-jp.html"
+  },
   "booking": {
     "booking_url": null,
     "agoda_url": "https://www.agoda.com/kanaya-resort-hakone_2/hotel/hakone-jp.html",
@@ -57,8 +63,8 @@
     "C": 5.7,
     "A": 16.7,
     "F": 0,
-    "R": 0,
-    "total": 55.9,
+    "R": 10.2,
+    "total": 66.1,
     "computed_on": "2026-12-17"
   }
 }

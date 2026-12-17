@@ -36,6 +36,12 @@
   "lng": 131.3577214,
   "coord_source": "maps-link",
   "agoda_hotel_id": 35444368,
+  "guest_rating": {
+    "platform": "Agoda",
+    "score": 8.9,
+    "reviews": 1137,
+    "source_url": "https://www.agoda.com/yufuin-onsen-kokoro-no-oyado-kazenomori/hotel/yufu-jp.html"
+  },
   "booking": {
     "booking_url": null,
     "agoda_url": "https://www.agoda.com/yufuin-onsen-kokoro-no-oyado-kazenomori/hotel/yufu-jp.html",
@@ -64,8 +70,8 @@
     "C": 2.1,
     "A": 4,
     "F": 0,
-    "R": 0,
-    "total": 35.1,
+    "R": 12.4,
+    "total": 47.6,
     "computed_on": "2026-12-17"
   }
 }

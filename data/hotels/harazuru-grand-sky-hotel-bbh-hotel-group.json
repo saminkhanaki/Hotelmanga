@@ -35,6 +35,12 @@
   "lng": 130.78420979999999,
   "coord_source": "maps-link",
   "agoda_hotel_id": 908417,
+  "guest_rating": {
+    "platform": "Agoda",
+    "score": 7.4,
+    "reviews": 138,
+    "source_url": "https://www.agoda.com/harazuru-grand-sky-hotel_2/hotel/asakura-jp.html"
+  },
   "booking": {
     "booking_url": null,
     "agoda_url": "https://www.agoda.com/harazuru-grand-sky-hotel_2/hotel/asakura-jp.html",
@@ -62,8 +68,8 @@
     "C": 0,
     "A": 0,
     "F": 0,
-    "R": 0,
-    "total": 26.3,
+    "R": 5.4,
+    "total": 31.7,
     "computed_on": "2026-12-17"
   }
 }

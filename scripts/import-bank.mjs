@@ -224,6 +224,7 @@ function hotelCandidates(rows) {
     if (r.children_note) g.flags.children_note = r.children_note;
     const gp = (r.gender_policy || '').toLowerCase(); if (gp) { if (!['mixed', 'women-only', 'men-only'].includes(gp)) add('ERROR', r._row, 'gender_policy', 'mixed, women-only or men-only'); else g.flags.gender_policy = gp; }
     for (const col of ['price_band', 'prefecture', 'city', 'name_en', 'name_jp', 'categories', 'styles_confirmed', 'agoda_link']) if (r[col]) g.overrides[col] = r[col];
+    if (r.agoda_rating) { const sc = +r.agoda_rating, rv = +r.agoda_reviews; if (!(sc >= 0 && sc <= 10) || !Number.isInteger(rv) || rv < 0) add('ERROR', r._row, 'agoda_rating', 'score 0-10 and a whole number of reviews'); else g.overrides.guest_rating = { platform: 'Agoda', score: sc, reviews: rv, ...(r.agoda_link ? { source_url: r.agoda_link } : {}) }; }
     if (r.agoda_id) { const a = +r.agoda_id; if (!Number.isInteger(a) || a < 1) add('ERROR', r._row, 'agoda_id', 'must be a whole number'); else g.overrides.agoda_id = a; }
     if (c && !g.maps) g.maps = c;
     if (statusOf(r) !== 'verified') g.status = statusOf(r) === 'draft' || g.status === 'draft' ? 'draft' : 'checked'; else if (g.rows.length === 1) g.status = 'verified';
@@ -256,7 +257,7 @@ function toNewHotel(g) {
     prefecture: g.overrides.prefecture || place.prefecture, city: g.overrides.city || place.city,
     lat: g.maps ? g.maps.lat : null, lng: g.maps ? g.maps.lng : null, coord_source: g.maps ? 'maps-link' : 'none',
     ...(priceBand ? { price_band: priceBand } : {}),
-    ...(g.overrides.agoda_id ? { agoda_hotel_id: g.overrides.agoda_id } : {}), ...(g.overrides.agoda_link ? { booking: { booking_url: null, agoda_url: g.overrides.agoda_link, trip_url: null, hotels_url: null } } : {}),
+    ...(g.overrides.agoda_id ? { agoda_hotel_id: g.overrides.agoda_id } : {}), ...(g.overrides.guest_rating ? { guest_rating: g.overrides.guest_rating } : {}), ...(g.overrides.agoda_link ? { booking: { booking_url: null, agoda_url: g.overrides.agoda_link, trip_url: null, hotels_url: null } } : {}),
     anime_ids: [...anime].sort(), listed_on_stay: false,
     ...g.flags, cluster_scores: [...g.scores.values()],
   };

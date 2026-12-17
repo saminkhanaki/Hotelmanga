@@ -35,6 +35,12 @@
   "lng": 139.5076789,
   "coord_source": "maps-link",
   "agoda_hotel_id": 56350712,
+  "guest_rating": {
+    "platform": "Agoda",
+    "score": 8.8,
+    "reviews": 1190,
+    "source_url": "https://www.agoda.com/wild-cherry-blossom-hostel-tokyo-koganei/hotel/musashino-jp.html"
+  },
   "booking": {
     "booking_url": null,
     "agoda_url": "https://www.agoda.com/wild-cherry-blossom-hostel-tokyo-koganei/hotel/musashino-jp.html",
@@ -69,8 +75,8 @@
     "C": 2.6,
     "A": 16.9,
     "F": 0,
-    "R": 0,
-    "total": 52.5,
+    "R": 10.2,
+    "total": 62.7,
     "computed_on": "2026-12-17"
   }
 }

@@ -35,6 +35,12 @@
   "lng": 140.4779646,
   "coord_source": "maps-link",
   "agoda_hotel_id": 812282,
+  "guest_rating": {
+    "platform": "Agoda",
+    "score": 7.9,
+    "reviews": 5165,
+    "source_url": "https://www.agoda.com/court-hotel-mito/hotel/mito-jp.html"
+  },
   "booking": {
     "booking_url": null,
     "agoda_url": "https://www.agoda.com/court-hotel-mito/hotel/mito-jp.html",
@@ -62,8 +68,8 @@
     "C": 1.4,
     "A": 20,
     "F": 0,
-    "R": 0,
-    "total": 51.1,
+    "R": 8.1,
+    "total": 59.3,
     "computed_on": "2026-12-17"
   }
 }

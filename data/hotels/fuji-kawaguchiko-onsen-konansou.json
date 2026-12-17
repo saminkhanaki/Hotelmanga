@@ -40,6 +40,12 @@
   "lng": 138.76841109999998,
   "coord_source": "maps-link",
   "agoda_hotel_id": 479218,
+  "guest_rating": {
+    "platform": "Agoda",
+    "score": 9.3,
+    "reviews": 5552,
+    "source_url": "https://www.agoda.com/fuji-kawaguchiko-onsen-konansou/hotel/fujikawaguchiko-jp.html"
+  },
   "booking": {
     "booking_url": null,
     "agoda_url": "https://www.agoda.com/fuji-kawaguchiko-onsen-konansou/hotel/fujikawaguchiko-jp.html",
@@ -69,8 +75,8 @@
     "C": 2.6,
     "A": 8,
     "F": 0,
-    "R": 0,
-    "total": 39,
+    "R": 14.1,
+    "total": 53.2,
     "computed_on": "2026-12-17"
   }
 }

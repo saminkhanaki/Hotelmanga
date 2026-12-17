@@ -35,6 +35,12 @@
   "lng": 139.4817338,
   "coord_source": "maps-link",
   "agoda_hotel_id": 168978,
+  "guest_rating": {
+    "platform": "Agoda",
+    "score": 8,
+    "reviews": 2134,
+    "source_url": "https://www.agoda.com/hotel-continental/hotel/chofu-jp.html"
+  },
   "booking": {
     "booking_url": null,
     "agoda_url": "https://www.agoda.com/hotel-continental/hotel/chofu-jp.html",
@@ -63,8 +69,8 @@
     "C": 1.1,
     "A": 16.9,
     "F": 0,
-    "R": 0,
-    "total": 31.3,
+    "R": 7.3,
+    "total": 38.5,
     "computed_on": "2026-12-17"
   }
 }

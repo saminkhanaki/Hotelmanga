@@ -35,6 +35,12 @@
   "lng": 135.7656857,
   "coord_source": "maps-link",
   "agoda_hotel_id": 28934552,
+  "guest_rating": {
+    "platform": "Agoda",
+    "score": 9.2,
+    "reviews": 49,
+    "source_url": "https://www.agoda.com/family-inn-kei-h9409852/hotel/kyoto-jp.html"
+  },
   "booking": {
     "booking_url": null,
     "agoda_url": "https://www.agoda.com/family-inn-kei-h9409852/hotel/kyoto-jp.html",
@@ -64,8 +70,8 @@
     "C": 12.8,
     "A": 15.9,
     "F": 0,
-    "R": 0,
-    "total": 50.8,
+    "R": 10.2,
+    "total": 61,
     "computed_on": "2026-12-17"
   }
 }

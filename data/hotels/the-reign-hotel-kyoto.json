@@ -35,6 +35,12 @@
   "lng": 135.764043,
   "coord_source": "maps-link",
   "agoda_hotel_id": 32881650,
+  "guest_rating": {
+    "platform": "Agoda",
+    "score": 8.7,
+    "reviews": 385,
+    "source_url": "https://www.agoda.com/the-reign-hotel-kyoto/hotel/kyoto-jp.html"
+  },
   "booking": {
     "booking_url": null,
     "agoda_url": "https://www.agoda.com/the-reign-hotel-kyoto/hotel/kyoto-jp.html",
@@ -64,8 +70,8 @@
     "C": 11.4,
     "A": 15.9,
     "F": 0,
-    "R": 0,
-    "total": 46.7,
+    "R": 11.6,
+    "total": 58.2,
     "computed_on": "2026-12-17"
   }
 }

@@ -1,0 +1,78 @@
+{
+  "id": "hotel-monterey-ginza",
+  "type": "hotel",
+  "country": "JP",
+  "status": "verified",
+  "sources": [
+    {
+      "url": "https://www.hotelmonterey.co.jp/ginza/?utm_source=google&utm_medium=mybusiness&utm_campaign=website_mongin",
+      "supports": "hotel site: rooms and policies | Maps: address, category, rating and times | Booking.com: house rules",
+      "accessed": "2026-12-17"
+    },
+    {
+      "url": "https://www.google.com/maps/place/Hotel+Monterey+Ginza/@35.672809,139.76892189999998,17z/data=!4m2!3m1!1s0x60188be142b2a27f:0x6c3ccde492241d39",
+      "supports": "hotel site: rooms and policies | Maps: address, category, rating and times | Booking.com: house rules",
+      "accessed": "2026-12-17"
+    },
+    {
+      "url": "https://www.booking.com/hotel/jp/monterey-ginza-tokyo.en-gb.html",
+      "supports": "hotel site: rooms and policies | Maps: address, category, rating and times | Booking.com: house rules",
+      "accessed": "2026-12-17"
+    }
+  ],
+  "verified_by": "Samin",
+  "verified_on": "2026-12-17",
+  "updated": "2026-12-17",
+  "notes": "Check-in 15:00 / check-out 11:00 (Booking.com). 0.96 km from centre. Extra point: ordinary hotel",
+  "name_en": "Hotel Monterey Ginza",
+  "name_jp": "ホテルモントレ銀座",
+  "categories": [
+    "anime-pilgrimage",
+    "general"
+  ],
+  "prefecture": "Tokyo",
+  "city": "Chuo",
+  "lat": 35.672809,
+  "lng": 139.76892189999998,
+  "coord_source": "maps-link",
+  "agoda_hotel_id": 69305,
+  "guest_rating": {
+    "platform": "Agoda",
+    "score": 8.5,
+    "reviews": 6007,
+    "source_url": "https://www.agoda.com/hotel-monterey-ginza/hotel/tokyo-jp.html"
+  },
+  "booking": {
+    "booking_url": null,
+    "agoda_url": "https://www.agoda.com/hotel-monterey-ginza/hotel/tokyo-jp.html",
+    "trip_url": null,
+    "hotels_url": null
+  },
+  "anime_ids": [
+    "death-note",
+    "suzume",
+    "weathering-with-you"
+  ],
+  "listed_on_stay": false,
+  "pet_friendly": false,
+  "allows_children": true,
+  "is_capsule": false,
+  "children_note": "Booking.com lists children of any age as welcome. Children aged 7 and over are charged as adults; cot on request.",
+  "gender_policy": "mixed",
+  "cluster_scores": [
+    {
+      "cluster_id": "c012",
+      "extra_direct": false,
+      "extra_points": 0
+    }
+  ],
+  "base_score": {
+    "D": 39.6,
+    "C": 23,
+    "A": 13.5,
+    "F": 0,
+    "R": 9.1,
+    "total": 85.2,
+    "computed_on": "2026-12-17"
+  }
+}

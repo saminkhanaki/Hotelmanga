@@ -45,6 +45,12 @@
   "lng": 139.7260373,
   "coord_source": "maps-link",
   "agoda_hotel_id": 26047306,
+  "guest_rating": {
+    "platform": "Agoda",
+    "score": 8.3,
+    "reviews": 372,
+    "source_url": "https://www.agoda.com/hotel-r9-the-yard-koga/hotel/koga-jp.html"
+  },
   "booking": {
     "booking_url": null,
     "agoda_url": "https://www.agoda.com/hotel-r9-the-yard-koga/hotel/koga-jp.html",
@@ -73,8 +79,8 @@
     "C": 1.1,
     "A": 16,
     "F": 0,
-    "R": 0,
-    "total": 47.5,
+    "R": 9.9,
+    "total": 57.4,
     "computed_on": "2026-12-17"
   }
 }

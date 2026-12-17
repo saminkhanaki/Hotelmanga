@@ -36,6 +36,12 @@
   "lng": 131.34998579999998,
   "coord_source": "maps-link",
   "agoda_hotel_id": 5991456,
+  "guest_rating": {
+    "platform": "Agoda",
+    "score": 9.2,
+    "reviews": 1000,
+    "source_url": "https://www.agoda.com/yufuin-onsen-toshoan_2/hotel/yufu-jp.html"
+  },
   "booking": {
     "booking_url": null,
     "agoda_url": "https://www.agoda.com/yufuin-onsen-toshoan_2/hotel/yufu-jp.html",
@@ -64,8 +70,8 @@
     "C": 2.1,
     "A": 4,
     "F": 0,
-    "R": 0,
-    "total": 35.5,
+    "R": 13.7,
+    "total": 49.2,
     "computed_on": "2026-12-17"
   }
 }

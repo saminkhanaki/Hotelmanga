@@ -40,6 +40,12 @@
   "lng": 135.727277,
   "coord_source": "maps-link",
   "agoda_hotel_id": 1254487,
+  "guest_rating": {
+    "platform": "Agoda",
+    "score": 8.9,
+    "reviews": 126,
+    "source_url": "https://www.agoda.com/villa-kyoto-saiin/hotel/kyoto-jp.html"
+  },
   "booking": {
     "booking_url": null,
     "agoda_url": "https://www.agoda.com/villa-kyoto-saiin/hotel/kyoto-jp.html",
@@ -65,10 +71,10 @@
   "base_score": {
     "D": 22.5,
     "C": 11.3,
-    "A": 10.5,
+    "A": 8,
     "F": 0,
-    "R": 0,
-    "total": 44.3,
+    "R": 11,
+    "total": 52.9,
     "computed_on": "2026-12-17"
   }
 }

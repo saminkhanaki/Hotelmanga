@@ -35,6 +35,12 @@
   "lng": 139.4825966,
   "coord_source": "maps-link",
   "agoda_hotel_id": 15527107,
+  "guest_rating": {
+    "platform": "Agoda",
+    "score": 7.3,
+    "reviews": 41,
+    "source_url": "https://www.agoda.com/fuchu-urban-hotel_2/hotel/tokyo-jp.html"
+  },
   "booking": {
     "booking_url": null,
     "agoda_url": "https://www.agoda.com/fuchu-urban-hotel_2/hotel/tokyo-jp.html",
@@ -63,8 +69,8 @@
     "C": 1.1,
     "A": 16.9,
     "F": 0,
-    "R": 0,
-    "total": 31.8,
+    "R": 3.4,
+    "total": 35.1,
     "computed_on": "2026-12-17"
   }
 }

@@ -35,6 +35,12 @@
   "lng": 138.5679295,
   "coord_source": "maps-link",
   "agoda_hotel_id": 19748546,
+  "guest_rating": {
+    "platform": "Agoda",
+    "score": 7,
+    "reviews": 280,
+    "source_url": "https://www.agoda.com/hotel-crown-hills-kofu-h19748546/hotel/kofu-jp.html"
+  },
   "booking": {
     "booking_url": null,
     "agoda_url": "https://www.agoda.com/hotel-crown-hills-kofu-h19748546/hotel/kofu-jp.html",
@@ -64,8 +70,8 @@
     "C": 0.6,
     "A": 4,
     "F": 0,
-    "R": 0,
-    "total": 29.2,
+    "R": 4.3,
+    "total": 33.5,
     "computed_on": "2026-12-17"
   }
 }

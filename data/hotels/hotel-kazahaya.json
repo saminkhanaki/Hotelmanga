@@ -40,6 +40,12 @@
   "lng": 130.9366844,
   "coord_source": "maps-link",
   "agoda_hotel_id": 399703,
+  "guest_rating": {
+    "platform": "Agoda",
+    "score": 9.5,
+    "reviews": 125,
+    "source_url": "https://www.agoda.com/hotel-kazahaya_2/hotel/hita-jp.html"
+  },
   "booking": {
     "booking_url": null,
     "agoda_url": "https://www.agoda.com/hotel-kazahaya_2/hotel/hita-jp.html",
@@ -67,8 +73,8 @@
     "C": 3.5,
     "A": 8,
     "F": 0,
-    "R": 0,
-    "total": 43.9,
+    "R": 13.3,
+    "total": 57.2,
     "computed_on": "2026-12-17"
   }
 }

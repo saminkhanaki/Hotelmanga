@@ -30,6 +30,12 @@
   "lng": 130.7364208,
   "coord_source": "maps-link",
   "agoda_hotel_id": 863009,
+  "guest_rating": {
+    "platform": "Agoda",
+    "score": 8.9,
+    "reviews": 121,
+    "source_url": "https://www.agoda.com/ryotei-matsuya-honkan-suizenji-ryokan/hotel/kumamoto-jp.html"
+  },
   "booking": {
     "booking_url": null,
     "agoda_url": "https://www.agoda.com/ryotei-matsuya-honkan-suizenji-ryokan/hotel/kumamoto-jp.html",
@@ -62,8 +68,8 @@
     "C": 4.6,
     "A": 8,
     "F": 0,
-    "R": 0,
-    "total": 45.9,
+    "R": 11,
+    "total": 56.9,
     "computed_on": "2026-12-17"
   }
 }

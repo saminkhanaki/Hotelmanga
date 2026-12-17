@@ -40,6 +40,12 @@
   "lng": 136.8976413,
   "coord_source": "maps-link",
   "agoda_hotel_id": 6431872,
+  "guest_rating": {
+    "platform": "Agoda",
+    "score": 8.8,
+    "reviews": 2398,
+    "source_url": "https://www.agoda.com/hotel-androoms-nagoya-fushimi/hotel/nagoya-jp.html"
+  },
   "booking": {
     "booking_url": null,
     "agoda_url": "https://www.agoda.com/hotel-androoms-nagoya-fushimi/hotel/nagoya-jp.html",
@@ -67,8 +73,8 @@
     "C": 3.6,
     "A": 11.1,
     "F": 0,
-    "R": 0,
-    "total": 33.9,
+    "R": 11.1,
+    "total": 44.9,
     "computed_on": "2026-12-17"
   }
 }

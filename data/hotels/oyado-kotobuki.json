@@ -36,6 +36,12 @@
   "lng": 134.4893966,
   "coord_source": "maps-link",
   "agoda_hotel_id": 39869588,
+  "guest_rating": {
+    "platform": "Agoda",
+    "score": 9.4,
+    "reviews": 17,
+    "source_url": "https://www.agoda.com/h30770852/hotel/shin-onsen-jp.html"
+  },
   "booking": {
     "booking_url": null,
     "agoda_url": "https://www.agoda.com/h30770852/hotel/shin-onsen-jp.html",
@@ -63,8 +69,8 @@
     "C": 0,
     "A": 0,
     "F": 0,
-    "R": 0,
-    "total": 22.4,
+    "R": 8.5,
+    "total": 30.9,
     "computed_on": "2026-12-17"
   }
 }

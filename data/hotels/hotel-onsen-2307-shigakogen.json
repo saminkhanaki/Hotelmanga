@@ -30,6 +30,12 @@
   "lng": 138.4974789,
   "coord_source": "maps-link",
   "agoda_hotel_id": 35936662,
+  "guest_rating": {
+    "platform": "Agoda",
+    "score": 7.4,
+    "reviews": 18,
+    "source_url": "https://www.agoda.com/shiga-kiraku-hotel_2/hotel/nagano-jp.html"
+  },
   "booking": {
     "booking_url": null,
     "agoda_url": "https://www.agoda.com/shiga-kiraku-hotel_2/hotel/nagano-jp.html",
@@ -58,8 +64,8 @@
     "C": 0.6,
     "A": 14.5,
     "F": 0,
-    "R": 0,
-    "total": 45.5,
+    "R": 3.5,
+    "total": 49.1,
     "computed_on": "2026-12-17"
   }
 }

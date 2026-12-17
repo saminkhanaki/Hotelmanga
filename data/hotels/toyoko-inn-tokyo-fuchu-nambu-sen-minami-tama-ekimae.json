@@ -35,6 +35,12 @@
   "lng": 139.48882419999998,
   "coord_source": "maps-link",
   "agoda_hotel_id": 5664528,
+  "guest_rating": {
+    "platform": "Agoda",
+    "score": 8.5,
+    "reviews": 800,
+    "source_url": "https://www.agoda.com/toyoko-inn-tokyo-fuchu-nambu-sen-minami-tama-ekimae/hotel/chofu-jp.html"
+  },
   "booking": {
     "booking_url": null,
     "agoda_url": "https://www.agoda.com/toyoko-inn-tokyo-fuchu-nambu-sen-minami-tama-ekimae/hotel/chofu-jp.html",
@@ -63,8 +69,8 @@
     "C": 0.4,
     "A": 16.9,
     "F": 0,
-    "R": 0,
-    "total": 22,
+    "R": 9.1,
+    "total": 31,
     "computed_on": "2026-12-17"
   }
 }

@@ -35,6 +35,12 @@
   "lng": 135.6890036,
   "coord_source": "maps-link",
   "agoda_hotel_id": 2613143,
+  "guest_rating": {
+    "platform": "Agoda",
+    "score": 8.4,
+    "reviews": 51,
+    "source_url": "https://www.agoda.com/monzen-okagero_2/hotel/ikoma-jp.html"
+  },
   "booking": {
     "booking_url": null,
     "agoda_url": "https://www.agoda.com/monzen-okagero_2/hotel/ikoma-jp.html",
@@ -62,8 +68,8 @@
     "C": 0,
     "A": 0,
     "F": 0,
-    "R": 0,
-    "total": 31.4,
+    "R": 7.7,
+    "total": 39.1,
     "computed_on": "2026-12-17"
   }
 }

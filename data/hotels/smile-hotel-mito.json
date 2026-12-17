@@ -35,6 +35,12 @@
   "lng": 140.47361759999998,
   "coord_source": "maps-link",
   "agoda_hotel_id": 237367,
+  "guest_rating": {
+    "platform": "Agoda",
+    "score": 7.6,
+    "reviews": 1108,
+    "source_url": "https://www.agoda.com/smile-hotel-mito/hotel/mito-jp.html"
+  },
   "booking": {
     "booking_url": null,
     "agoda_url": "https://www.agoda.com/smile-hotel-mito/hotel/mito-jp.html",
@@ -62,8 +68,8 @@
     "C": 1,
     "A": 20,
     "F": 0,
-    "R": 0,
-    "total": 50.5,
+    "R": 6.9,
+    "total": 57.4,
     "computed_on": "2026-12-17"
   }
 }

@@ -40,6 +40,12 @@
   "lng": 135.6867375,
   "coord_source": "maps-link",
   "agoda_hotel_id": 248047,
+  "guest_rating": {
+    "platform": "Agoda",
+    "score": 8.4,
+    "reviews": 22,
+    "source_url": "https://www.agoda.com/saga-grace-hotel/hotel/kyoto-jp.html"
+  },
   "booking": {
     "booking_url": null,
     "agoda_url": "https://www.agoda.com/saga-grace-hotel/hotel/kyoto-jp.html",
@@ -67,8 +73,8 @@
     "C": 4.3,
     "A": 14.6,
     "F": 0,
-    "R": 0,
-    "total": 44.8,
+    "R": 6.4,
+    "total": 51.2,
     "computed_on": "2026-12-17"
   }
 }

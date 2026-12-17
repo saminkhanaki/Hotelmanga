@@ -35,6 +35,12 @@
   "lng": 131.3638889,
   "coord_source": "maps-link",
   "agoda_hotel_id": 8935333,
+  "guest_rating": {
+    "platform": "Agoda",
+    "score": 9.3,
+    "reviews": 1840,
+    "source_url": "https://www.agoda.com/ryokan-mebaeso/hotel/yufu-jp.html"
+  },
   "booking": {
     "booking_url": null,
     "agoda_url": "https://www.agoda.com/ryokan-mebaeso/hotel/yufu-jp.html",
@@ -63,8 +69,8 @@
     "C": 2,
     "A": 20,
     "F": 0,
-    "R": 0,
-    "total": 50.8,
+    "R": 14.1,
+    "total": 64.9,
     "computed_on": "2026-12-17"
   }
 }

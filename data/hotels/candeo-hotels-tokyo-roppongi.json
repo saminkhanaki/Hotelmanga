@@ -35,6 +35,12 @@
   "lng": 139.7325975,
   "coord_source": "maps-link",
   "agoda_hotel_id": 2374770,
+  "guest_rating": {
+    "platform": "Agoda",
+    "score": 8.8,
+    "reviews": 6553,
+    "source_url": "https://www.agoda.com/candeo-hotels-tokyo-roppongi/hotel/tokyo-jp.html"
+  },
   "booking": {
     "booking_url": null,
     "agoda_url": "https://www.agoda.com/candeo-hotels-tokyo-roppongi/hotel/tokyo-jp.html",
@@ -67,8 +73,8 @@
     "C": 25.4,
     "A": 16.9,
     "F": 0,
-    "R": 0,
-    "total": 79,
+    "R": 10.2,
+    "total": 89.1,
     "computed_on": "2026-12-17"
   }
 }

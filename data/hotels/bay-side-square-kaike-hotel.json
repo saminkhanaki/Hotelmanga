@@ -45,6 +45,12 @@
   "lng": 133.35957299999998,
   "coord_source": "maps-link",
   "agoda_hotel_id": 910373,
+  "guest_rating": {
+    "platform": "Agoda",
+    "score": 8.8,
+    "reviews": 1927,
+    "source_url": "https://www.agoda.com/bay-side-square-kaike-hotel/hotel/yonago-jp.html"
+  },
   "booking": {
     "booking_url": null,
     "agoda_url": "https://www.agoda.com/bay-side-square-kaike-hotel/hotel/yonago-jp.html",
@@ -73,8 +79,8 @@
     "C": 0,
     "A": 0,
     "F": 0,
-    "R": 0,
-    "total": 17.1,
+    "R": 12,
+    "total": 29.1,
     "computed_on": "2026-12-17"
   }
 }

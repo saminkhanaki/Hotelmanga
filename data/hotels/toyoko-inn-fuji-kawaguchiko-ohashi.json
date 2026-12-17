@@ -40,6 +40,12 @@
   "lng": 138.7600463,
   "coord_source": "maps-link",
   "agoda_hotel_id": 6430449,
+  "guest_rating": {
+    "platform": "Agoda",
+    "score": 9.1,
+    "reviews": 8819,
+    "source_url": "https://www.agoda.com/toyoko-inn-fuji-kawaguchiko-ohashi/hotel/fujikawaguchiko-jp.html"
+  },
   "booking": {
     "booking_url": null,
     "agoda_url": "https://www.agoda.com/toyoko-inn-fuji-kawaguchiko-ohashi/hotel/fujikawaguchiko-jp.html",
@@ -69,8 +75,8 @@
     "C": 2.4,
     "A": 20,
     "F": 0,
-    "R": 0,
-    "total": 51.2,
+    "R": 13.3,
+    "total": 64.5,
     "computed_on": "2026-12-17"
   }
 }

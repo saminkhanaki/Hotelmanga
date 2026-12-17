@@ -1,0 +1,76 @@
+{
+  "id": "minshuku-iwatakan",
+  "type": "hotel",
+  "country": "JP",
+  "status": "verified",
+  "sources": [
+    {
+      "url": "http://www.iwatakan.com/",
+      "supports": "hotel site: rooms and policies | Maps: address, category, rating and times | Booking.com: house rules",
+      "accessed": "2026-12-17"
+    },
+    {
+      "url": "https://www.google.com/maps/place/Minshuku+Iwatakan/@36.1523146,137.2568972,17z/data=!4m2!3m1!1s0x6002a52b3ff404cd:0xdb7b67e0eb5c89ca",
+      "supports": "hotel site: rooms and policies | Maps: address, category, rating and times | Booking.com: house rules",
+      "accessed": "2026-12-17"
+    },
+    {
+      "url": "https://www.booking.com/hotel/jp/iwatakan.en-gb.html",
+      "supports": "hotel site: rooms and policies | Maps: address, category, rating and times | Booking.com: house rules",
+      "accessed": "2026-12-17"
+    }
+  ],
+  "verified_by": "Samin",
+  "verified_on": "2026-12-17",
+  "updated": "2026-12-17",
+  "notes": "Check-in 15:00 / check-out 10:00 (Booking.com). 11.22 km from centre. House rules: non-smoking. Extra point: strong ryokan",
+  "name_en": "Minshuku Iwatakan",
+  "name_jp": "民宿 岩田館",
+  "categories": [
+    "anime-pilgrimage",
+    "ryokan"
+  ],
+  "prefecture": "Gifu",
+  "city": "Takayama",
+  "lat": 36.1523146,
+  "lng": 137.2568972,
+  "coord_source": "maps-link",
+  "agoda_hotel_id": 296368,
+  "guest_rating": {
+    "platform": "Agoda",
+    "score": 8.4,
+    "reviews": 144,
+    "source_url": "https://www.agoda.com/minshuku-iwatakan/hotel/takayama-jp.html"
+  },
+  "booking": {
+    "booking_url": null,
+    "agoda_url": "https://www.agoda.com/minshuku-iwatakan/hotel/takayama-jp.html",
+    "trip_url": null,
+    "hotels_url": null
+  },
+  "anime_ids": [
+    "your-name"
+  ],
+  "listed_on_stay": false,
+  "pet_friendly": false,
+  "allows_children": true,
+  "is_capsule": false,
+  "children_note": "Booking.com lists children of any age as welcome. No cots or extra beds.",
+  "gender_policy": "mixed",
+  "cluster_scores": [
+    {
+      "cluster_id": "c009",
+      "extra_direct": false,
+      "extra_points": 3
+    }
+  ],
+  "base_score": {
+    "D": 30.9,
+    "C": 13.8,
+    "A": 12,
+    "F": 0,
+    "R": 9.4,
+    "total": 66,
+    "computed_on": "2026-12-17"
+  }
+}

@@ -45,6 +45,12 @@
   "lng": 134.22730149999998,
   "coord_source": "maps-link",
   "agoda_hotel_id": 76650451,
+  "guest_rating": {
+    "platform": "Agoda",
+    "score": 8.9,
+    "reviews": 864,
+    "source_url": "https://www.agoda.com/apa-hotel-tottori-ekimae-h76650451/hotel/tottori-jp.html"
+  },
   "booking": {
     "booking_url": null,
     "agoda_url": "https://www.agoda.com/apa-hotel-tottori-ekimae-h76650451/hotel/tottori-jp.html",
@@ -73,8 +79,8 @@
     "C": 2.4,
     "A": 16.7,
     "F": 0,
-    "R": 0,
-    "total": 51.5,
+    "R": 12.4,
+    "total": 64,
     "computed_on": "2026-12-17"
   }
 }

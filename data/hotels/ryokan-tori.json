@@ -30,6 +30,12 @@
   "lng": 135.7426779,
   "coord_source": "maps-link",
   "agoda_hotel_id": 1398127,
+  "guest_rating": {
+    "platform": "Agoda",
+    "score": 9.6,
+    "reviews": 69,
+    "source_url": "https://www.agoda.com/ryokan-tori/hotel/kyoto-jp.html"
+  },
   "booking": {
     "booking_url": null,
     "agoda_url": "https://www.agoda.com/ryokan-tori/hotel/kyoto-jp.html",
@@ -57,8 +63,8 @@
     "C": 12.9,
     "A": 10.5,
     "F": 0,
-    "R": 0,
-    "total": 45.6,
+    "R": 11.9,
+    "total": 57.6,
     "computed_on": "2026-12-17"
   }
 }

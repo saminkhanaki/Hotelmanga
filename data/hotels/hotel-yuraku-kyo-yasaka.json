@@ -36,6 +36,12 @@
   "lng": 135.781315,
   "coord_source": "maps-link",
   "agoda_hotel_id": 42216027,
+  "guest_rating": {
+    "platform": "Agoda",
+    "score": 9.4,
+    "reviews": 113,
+    "source_url": "https://www.agoda.com/hotel-yuraku-kyo-yasaka-h41653711/hotel/kyoto-jp.html"
+  },
   "booking": {
     "booking_url": null,
     "agoda_url": "https://www.agoda.com/hotel-yuraku-kyo-yasaka-h41653711/hotel/kyoto-jp.html",
@@ -63,8 +69,8 @@
     "C": 16.6,
     "A": 15.1,
     "F": 0,
-    "R": 0,
-    "total": 64.2,
+    "R": 12.7,
+    "total": 76.9,
     "computed_on": "2026-12-17"
   }
 }

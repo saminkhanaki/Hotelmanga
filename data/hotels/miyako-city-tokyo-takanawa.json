@@ -35,6 +35,12 @@
   "lng": 139.7377664,
   "coord_source": "maps-link",
   "agoda_hotel_id": 5830144,
+  "guest_rating": {
+    "platform": "Agoda",
+    "score": 8.8,
+    "reviews": 3554,
+    "source_url": "https://www.agoda.com/miyako-city-tokyo-takanawa/hotel/tokyo-jp.html"
+  },
   "booking": {
     "booking_url": null,
     "agoda_url": "https://www.agoda.com/miyako-city-tokyo-takanawa/hotel/tokyo-jp.html",
@@ -67,8 +73,8 @@
     "C": 16,
     "A": 14.4,
     "F": 0,
-    "R": 0,
-    "total": 65.3,
+    "R": 10.2,
+    "total": 75.4,
     "computed_on": "2026-12-17"
   }
 }

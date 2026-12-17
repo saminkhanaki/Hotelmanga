@@ -30,6 +30,12 @@
   "lng": 135.7424623,
   "coord_source": "maps-link",
   "agoda_hotel_id": 22568799,
+  "guest_rating": {
+    "platform": "Agoda",
+    "score": 7.7,
+    "reviews": 6868,
+    "source_url": "https://www.agoda.com/hotel-livemax-kyouto-nijojonishi/hotel/kyoto-jp.html"
+  },
   "booking": {
     "booking_url": null,
     "agoda_url": "https://www.agoda.com/hotel-livemax-kyouto-nijojonishi/hotel/kyoto-jp.html",
@@ -57,8 +63,8 @@
     "C": 14.4,
     "A": 17.5,
     "F": 0,
-    "R": 0,
-    "total": 58.7,
+    "R": 7.3,
+    "total": 66,
     "computed_on": "2026-12-17"
   }
 }

@@ -35,6 +35,12 @@
   "lng": 139.03027989999998,
   "coord_source": "maps-link",
   "agoda_hotel_id": 46592531,
+  "guest_rating": {
+    "platform": "Agoda",
+    "score": 8.6,
+    "reviews": 231,
+    "source_url": "https://www.agoda.com/lake-side-inn-mirahakone/hotel/hakone-jp.html"
+  },
   "booking": {
     "booking_url": null,
     "agoda_url": "https://www.agoda.com/lake-side-inn-mirahakone/hotel/hakone-jp.html",
@@ -62,8 +68,8 @@
     "C": 5.5,
     "A": 13.5,
     "F": 0,
-    "R": 0,
-    "total": 52.2,
+    "R": 10.9,
+    "total": 63.1,
     "computed_on": "2026-12-17"
   }
 }

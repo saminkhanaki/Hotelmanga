@@ -35,6 +35,12 @@
   "lng": 140.5389092,
   "coord_source": "maps-link",
   "agoda_hotel_id": 1178551,
+  "guest_rating": {
+    "platform": "Agoda",
+    "score": 7.6,
+    "reviews": 930,
+    "source_url": "https://www.agoda.com/hotel-crystal-palace/hotel/hitachinaka-jp.html"
+  },
   "booking": {
     "booking_url": null,
     "agoda_url": "https://www.agoda.com/hotel-crystal-palace/hotel/hitachinaka-jp.html",
@@ -62,8 +68,8 @@
     "C": 3.3,
     "A": 20,
     "F": 0,
-    "R": 0,
-    "total": 54.2,
+    "R": 6.9,
+    "total": 61.1,
     "computed_on": "2026-12-17"
   }
 }

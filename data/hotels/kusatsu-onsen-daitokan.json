@@ -35,6 +35,12 @@
   "lng": 138.59731399999998,
   "coord_source": "maps-link",
   "agoda_hotel_id": 1100449,
+  "guest_rating": {
+    "platform": "Agoda",
+    "score": 7.5,
+    "reviews": 2914,
+    "source_url": "https://www.agoda.com/kusatsu-onsen-daitokan/hotel/kusatsu-jp.html"
+  },
   "booking": {
     "booking_url": null,
     "agoda_url": "https://www.agoda.com/kusatsu-onsen-daitokan/hotel/kusatsu-jp.html",
@@ -63,8 +69,8 @@
     "C": 1.5,
     "A": 20,
     "F": 0,
-    "R": 0,
-    "total": 53.3,
+    "R": 6.4,
+    "total": 59.7,
     "computed_on": "2026-12-17"
   }
 }

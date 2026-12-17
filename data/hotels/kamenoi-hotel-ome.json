@@ -30,6 +30,12 @@
   "lng": 139.255809,
   "coord_source": "maps-link",
   "agoda_hotel_id": 2096507,
+  "guest_rating": {
+    "platform": "Agoda",
+    "score": 8.4,
+    "reviews": 474,
+    "source_url": "https://www.agoda.com/kanpo-no-yado-oume/hotel/hachioji-jp.html"
+  },
   "booking": {
     "booking_url": null,
     "agoda_url": "https://www.agoda.com/kanpo-no-yado-oume/hotel/hachioji-jp.html",
@@ -58,8 +64,8 @@
     "C": 0,
     "A": 0,
     "F": 0,
-    "R": 0,
-    "total": 37.4,
+    "R": 8.7,
+    "total": 46.1,
     "computed_on": "2026-12-17"
   }
 }

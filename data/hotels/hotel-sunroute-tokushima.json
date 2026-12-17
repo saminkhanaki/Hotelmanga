@@ -35,6 +35,12 @@
   "lng": 134.5506254,
   "coord_source": "maps-link",
   "agoda_hotel_id": 15717447,
+  "guest_rating": {
+    "platform": "Agoda",
+    "score": 8.9,
+    "reviews": 192,
+    "source_url": "https://www.agoda.com/hotel-sunroute-tokushima_3/hotel/tokushima-jp.html"
+  },
   "booking": {
     "booking_url": null,
     "agoda_url": "https://www.agoda.com/hotel-sunroute-tokushima_3/hotel/tokushima-jp.html",
@@ -62,8 +68,8 @@
     "C": 0,
     "A": 0,
     "F": 0,
-    "R": 0,
-    "total": 26.2,
+    "R": 11.9,
+    "total": 38,
     "computed_on": "2026-12-17"
   }
 }

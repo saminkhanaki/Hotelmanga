@@ -35,6 +35,12 @@
   "lng": 135.759492,
   "coord_source": "maps-link",
   "agoda_hotel_id": 527751,
+  "guest_rating": {
+    "platform": "Agoda",
+    "score": 8.7,
+    "reviews": 14961,
+    "source_url": "https://www.agoda.com/sakura-terrace/hotel/kyoto-jp.html"
+  },
   "booking": {
     "booking_url": null,
     "agoda_url": "https://www.agoda.com/sakura-terrace/hotel/kyoto-jp.html",
@@ -64,8 +70,8 @@
     "C": 12.5,
     "A": 15.9,
     "F": 0,
-    "R": 0,
-    "total": 51,
+    "R": 11.6,
+    "total": 62.5,
     "computed_on": "2026-12-17"
   }
 }

@@ -40,6 +40,12 @@
   "lng": 136.8888801,
   "coord_source": "maps-link",
   "agoda_hotel_id": 13308007,
+  "guest_rating": {
+    "platform": "Agoda",
+    "score": 9,
+    "reviews": 1213,
+    "source_url": "https://www.agoda.com/sanco-inn-grande-nagoya/hotel/nagoya-jp.html"
+  },
   "booking": {
     "booking_url": null,
     "agoda_url": "https://www.agoda.com/sanco-inn-grande-nagoya/hotel/nagoya-jp.html",
@@ -67,8 +73,8 @@
     "C": 3.5,
     "A": 9.7,
     "F": 0,
-    "R": 0,
-    "total": 28.5,
+    "R": 11.9,
+    "total": 40.3,
     "computed_on": "2026-12-17"
   }
 }

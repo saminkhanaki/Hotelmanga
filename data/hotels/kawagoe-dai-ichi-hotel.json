@@ -35,6 +35,12 @@
   "lng": 139.4860481,
   "coord_source": "maps-link",
   "agoda_hotel_id": 3036160,
+  "guest_rating": {
+    "platform": "Agoda",
+    "score": 7.7,
+    "reviews": 1326,
+    "source_url": "https://www.agoda.com/kawagoe-dai-ichi-hotel/hotel/kawagoe-jp.html"
+  },
   "booking": {
     "booking_url": null,
     "agoda_url": "https://www.agoda.com/kawagoe-dai-ichi-hotel/hotel/kawagoe-jp.html",
@@ -63,8 +69,8 @@
     "C": 0,
     "A": 0,
     "F": 0,
-    "R": 0,
-    "total": 25.1,
+    "R": 7.3,
+    "total": 32.4,
     "computed_on": "2026-12-17"
   }
 }

@@ -30,6 +30,12 @@
   "lng": 135.7589691,
   "coord_source": "maps-link",
   "agoda_hotel_id": 281271,
+  "guest_rating": {
+    "platform": "Agoda",
+    "score": 8.7,
+    "reviews": 2543,
+    "source_url": "https://www.agoda.com/hotel-anteroom-kyoto/hotel/kyoto-jp.html"
+  },
   "booking": {
     "booking_url": null,
     "agoda_url": "https://www.agoda.com/hotel-anteroom-kyoto/hotel/kyoto-jp.html",
@@ -59,8 +65,8 @@
     "C": 11.7,
     "A": 15.9,
     "F": 0,
-    "R": 0,
-    "total": 48.2,
+    "R": 11.6,
+    "total": 59.8,
     "computed_on": "2026-12-17"
   }
 }

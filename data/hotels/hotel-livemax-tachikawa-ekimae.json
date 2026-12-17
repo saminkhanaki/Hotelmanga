@@ -30,6 +30,12 @@
   "lng": 139.4169961,
   "coord_source": "maps-link",
   "agoda_hotel_id": 22563043,
+  "guest_rating": {
+    "platform": "Agoda",
+    "score": 7.2,
+    "reviews": 5567,
+    "source_url": "https://www.agoda.com/hotel-livemax-tachikawa-ekimae/hotel/hachioji-jp.html"
+  },
   "booking": {
     "booking_url": null,
     "agoda_url": "https://www.agoda.com/hotel-livemax-tachikawa-ekimae/hotel/hachioji-jp.html",
@@ -58,8 +64,8 @@
     "C": 1.3,
     "A": 14.1,
     "F": 0,
-    "R": 0,
-    "total": 56.1,
+    "R": 4.4,
+    "total": 60.4,
     "computed_on": "2026-12-17"
   }
 }

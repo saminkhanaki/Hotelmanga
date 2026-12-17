@@ -35,6 +35,12 @@
   "lng": 135.7535423,
   "coord_source": "maps-link",
   "agoda_hotel_id": 80063308,
+  "guest_rating": {
+    "platform": "Agoda",
+    "score": 8.5,
+    "reviews": 125,
+    "source_url": "https://www.agoda.com/omo3-kyoto-toji-by-hoshino-resorts/hotel/kyoto-jp.html"
+  },
   "booking": {
     "booking_url": null,
     "agoda_url": "https://www.agoda.com/omo3-kyoto-toji-by-hoshino-resorts/hotel/kyoto-jp.html",
@@ -64,8 +70,8 @@
     "C": 12.1,
     "A": 11.7,
     "F": 0,
-    "R": 0,
-    "total": 46.5,
+    "R": 9.5,
+    "total": 56,
     "computed_on": "2026-12-17"
   }
 }
