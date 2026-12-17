@@ -21,7 +21,7 @@ export const CONSTANTS = {
   "max_rides_standard_day": 3,
   "max_transit_minutes_standard_day": 120,
   "max_transit_minutes_relocation_day": 300,
-  "over_budget_band": 0.2,
+  "over_budget_band": 0.25,
   "hotel_change_warning": {
     "per_nights": 3,
     "more_than_changes": 1

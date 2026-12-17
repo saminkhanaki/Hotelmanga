@@ -32,10 +32,10 @@ test('remainder never goes negative and per-night survives one night', () => {
   assert.equal(r.per_night_jpy, 0);
 });
 
-test('nightly cap: ok, slightly over up to +20%, hidden above', () => {
+test('nightly cap: ok, slightly over up to +25%, hidden above', () => {
   assert.equal(nightlyCap(22000, 22000), 'ok');
-  assert.equal(nightlyCap(26400, 22000), 'slightly_over');
-  assert.equal(nightlyCap(26401, 22000), 'hidden');
+  assert.equal(nightlyCap(27500, 22000), 'slightly_over');
+  assert.equal(nightlyCap(27501, 22000), 'hidden');
   assert.equal(nightlyCap(99999, null), 'ok');
   assert.equal(nightlyCap(null, 22000), 'ok');
 });

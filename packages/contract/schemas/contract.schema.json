@@ -81,7 +81,10 @@
             "ESTIMATE_ONLY",
             "SLIGHTLY_OVER_BUDGET",
             "NIGHTS_UNFILLED",
-            "EVENT_DAY_REPLACED_PLACES"
+            "EVENT_DAY_REPLACED_PLACES",
+            "NO_HOTEL_UNDER_CAP",
+            "NEIGHBOUR_CLUSTER_HOTEL",
+            "MOVE_ONE_NIGHT_SUGGESTED"
           ]
         },
         "severity": {

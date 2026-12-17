@@ -10,5 +10,7 @@ export * from './notes.ts';
 export * from './flights.ts';
 export * from './budget.ts';
 export * from './credits.ts';
+export * from './hotel-weights.ts';
+export * from './hotel-scoring.ts';
 export * from './stays.ts';
 export { CONSTANTS, CREDIT_COSTS } from './constants.ts';

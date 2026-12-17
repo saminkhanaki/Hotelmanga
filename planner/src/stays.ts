@@ -1,6 +1,8 @@
 import type { Base, Brief, BookRef, HotelChoice, Money, Stay, StayPlan, StayStyle, Warning, BudgetFit } from '../../packages/contract/src/index.ts';
 import { C } from './time.ts';
 import { nightlyCap } from './budget.ts';
+import { scoreHotels, rankScored, rankStay } from './hotel-scoring.ts';
+import type { LivePrices, ScoredHotel, StayRanking, FallbackStep } from './hotel-scoring.ts';
 
 /** Quality and facilities, not price. Optional on every hotel: missing or empty means not audited yet. */
 export type QualityClass = 'budget' | 'mid' | 'prime' | 'luxury';
@@ -19,7 +21,6 @@ export interface StayHotel {
   gender_policy?: 'mixed' | 'women-only' | 'men-only' | null; nightly_usd_min?: number; nightly_usd_max?: number;
 }
 
-export const SCORE_WEIGHTS = { base: 0.5, mood: 0.3, extra: 0.2 } as const;
 export const USD_JPY = 150; // rough conversion, prices are always shown as approximate
 const NO_CHILDREN_CATEGORIES = new Set(['capsule-cyberpunk', 'manga-kissa']);
 
@@ -101,49 +102,53 @@ export function filterByBudget<T extends StayHotel>(hotels: T[], capJpy: number 
   return hotels.map((hotel) => ({ hotel, fit: nightlyCap(nightlyJpy(hotel).jpy, capJpy) })).filter((x) => x.fit !== 'hidden');
 }
 
-// ------------------------------------------------------------ 4. ranking
-function baseTotal(h: StayHotel): number {
-  const s = h.base_score;
-  if (!s) return 0;
-  if (typeof s.total === 'number') return s.total;
-  return Math.min(100, Object.values(s).reduce((a, v) => a + (typeof v === 'number' ? v : 0), 0));
-}
-export function hotelScore(h: StayHotel, clusterIds: string[]): number {
-  const ours = h.clusters.filter((c) => clusterIds.includes(c.cluster_id));
-  let mood = 0, extra = 0;
-  for (const c of ours) {
-    const ms = [c.mood_user, c.mood_claude].filter((x): x is number => typeof x === 'number');
-    if (ms.length) mood = Math.max(mood, ms.reduce((a, b) => a + b, 0) / ms.length);
-    extra = Math.max(extra, c.extra_direct ? 10 : Math.min(9, c.extra_points ?? 0));
-  }
-  const home = ours.some((c) => c.role === 'home') ? 1 : 0;
-  return Math.round((SCORE_WEIGHTS.base * baseTotal(h) + SCORE_WEIGHTS.mood * mood * 10 + SCORE_WEIGHTS.extra * extra * 10 + home) * 1000) / 1000;
-}
+// ------------------------------------------------------------ 4. ranking (scoring itself lives in hotel-scoring.ts, weights in hotel-weights.ts)
+export interface Candidate { hotel: StayHotel; fit: BudgetFit; score: number; warnings: Warning['code'][]; price_jpy?: number | null; extra_warnings?: Warning[] }
 
-export interface Candidate { hotel: StayHotel; fit: BudgetFit; score: number; warnings: Warning['code'][] }
+/** What the scorer needs besides the hotels. All optional so older callers keep working. */
+export interface CandidateOpts {
+  /** live price per night (JPY) per hotel id. With it a hotel with no price is never offered (strict mode). */
+  live?: LivePrices | null;
+  /** days per chosen anime in the plan; default: one day for each anime in the brief */
+  animeDays?: Record<string, number>;
+  clusterAnime?: Record<string, string[]>;
+  /** neighbouring clusters for fallback step 2 (see neighbourClusters) */
+  neighbourIds?: string[];
+}
+export interface StayCandidates { step: FallbackStep; candidates: Candidate[]; warnings: Warning[] }
 
-/** Valid hotels for one stay, best first. Deterministic: ties by extra points, then id. */
-export function candidatesFor(stay: Stay, baseClusterIds: string[], hotels: StayHotel[], brief: Brief): Candidate[] {
-  const ok: { hotel: StayHotel; warnings: Warning['code'][] }[] = [];
-  for (const h of hotels) {
-    if (!h.categories.includes(stay.category)) continue;
-    if (!h.clusters.some((c) => baseClusterIds.includes(c.cluster_id))) continue;
-    const r = passesTravellerRules(h, brief);
-    if (r.ok) ok.push({ hotel: h, warnings: r.warnings });
+/** Valid hotels for one stay, best first, plus the fallback step used and its warnings. Deterministic. */
+export function candidatesForStay(stay: Stay, baseClusterIds: string[], hotels: StayHotel[], brief: Brief, opts: CandidateOpts = {}): StayCandidates {
+  const animeDays = opts.animeDays ?? Object.fromEntries(brief.anime_ids.map((a) => [a, 1]));
+  const ctx = { brief, stay, clusterIds: baseClusterIds, live: opts.live ?? null, animeDays, clusterAnime: opts.clusterAnime ?? {} };
+  const all = hotels as ScoredHotel[];
+  const warnCodes = (h: StayHotel) => passesTravellerRules(h, brief).warnings;
+  if (ctx.live) {
+    const r: StayRanking = rankStay(all, ctx, opts.neighbourIds ?? []);
+    const candidates = r.ranked.map((x) => ({ hotel: x.hotel, fit: (x.over_cap > 0 ? 'slightly_over' : 'ok') as BudgetFit, score: x.total, warnings: warnCodes(x.hotel), price_jpy: x.price_jpy, extra_warnings: x.warnings.filter((w) => w.code === 'SLIGHTLY_OVER_BUDGET') }));
+    return { step: r.step, candidates, warnings: r.warnings };
   }
-  const byId = new Map(ok.map((x) => [x.hotel.id, x.warnings]));
-  const budgeted = filterByBudget(ok.map((x) => x.hotel), brief.nightly_cap_jpy);
-  return budgeted
-    .map((x) => ({ ...x, score: hotelScore(x.hotel, baseClusterIds), warnings: byId.get(x.hotel.id)! }))
+  // transitional: no live prices wired in yet. Ranks without the price part; the stored USD range, when a hotel has one, still filters by the cap.
+  const scored = rankScored(scoreHotels(all, ctx));
+  const byId = new Map(scored.map((x) => [x.hotel.id, x]));
+  const budgeted = filterByBudget(scored.map((x) => x.hotel), brief.nightly_cap_jpy);
+  const candidates = budgeted.map((x) => ({ hotel: x.hotel, fit: x.fit, score: byId.get(x.hotel.id)!.total, warnings: warnCodes(x.hotel) }))
     .sort((a, b) => b.score - a.score || (a.fit === b.fit ? 0 : a.fit === 'ok' ? -1 : 1) || a.hotel.id.localeCompare(b.hotel.id));
+  return { step: 'under_cap', candidates, warnings: [] };
+}
+
+/** Same as candidatesForStay, list only (the signature the planner flow already uses). */
+export function candidatesFor(stay: Stay, baseClusterIds: string[], hotels: StayHotel[], brief: Brief, opts: CandidateOpts = {}): Candidate[] {
+  return candidatesForStay(stay, baseClusterIds, hotels, brief, opts).candidates;
 }
 
 // ------------------------------------------------------------ 5. choices
 function choiceFrom(stay: Stay, c: Candidate, mode: 'planner' | 'manual', seen: string[], exhausted: boolean): HotelChoice {
-  const p = nightlyJpy(c.hotel);
-  const nightly: Money | null = p.jpy == null ? null : { amount: p.jpy, currency: 'JPY', approx: true };
+  const live = typeof c.price_jpy === 'number';
+  const p = live ? { jpy: c.price_jpy as number, kind: 'live' as const } : nightlyJpy(c.hotel);
+  const nightly: Money | null = p.jpy == null ? null : { amount: p.jpy, currency: 'JPY', approx: !live };
   const warnings: Warning[] = c.warnings.map((code) => ({ code, severity: 'info' as const, stay_id: stay.stay_id }));
-  if (c.fit === 'slightly_over') warnings.push({ code: 'SLIGHTLY_OVER_BUDGET', severity: 'info', stay_id: stay.stay_id });
+  if (c.fit === 'slightly_over') warnings.push(...(c.extra_warnings?.length ? c.extra_warnings : [{ code: 'SLIGHTLY_OVER_BUDGET' as const, severity: 'info' as const, stay_id: stay.stay_id }]));
   return {
     stay_id: stay.stay_id, hotel_id: c.hotel.id, mode,
     total_price: nightly ? { ...nightly, amount: nightly.amount * stay.nights } : null, nightly_price: nightly,
@@ -155,17 +160,19 @@ function choiceFrom(stay: Stay, c: Candidate, mode: 'planner' | 'manual', seen: 
 }
 
 /** No hotel in the bank for this base: an Agoda area search stands in (the server builds the link). */
-export function areaSearchChoice(stay: Stay, mode: 'planner' | 'manual', cityKey: string): HotelChoice {
+export function areaSearchChoice(stay: Stay, mode: 'planner' | 'manual', cityKey: string, extra: Warning[] = []): HotelChoice {
   const book_ref: BookRef = { ref_id: `area-${stay.stay_id}`, kind: 'area_search', target_id: null, params: { area: cityKey, check_in: stay.check_in, check_out: stay.check_out } };
   return {
     stay_id: stay.stay_id, hotel_id: null, mode, total_price: null, nightly_price: null, price_kind: 'unknown', fit: 'ok', reason: '',
-    book_ref, seen_hotel_ids: [], exhausted: false, warnings: [{ code: 'NO_HOME_HOTEL', severity: 'info', stay_id: stay.stay_id }],
+    book_ref, seen_hotel_ids: [], exhausted: false, warnings: [{ code: 'NO_HOME_HOTEL', severity: 'info', stay_id: stay.stay_id }, ...extra],
   };
 }
 
 /** Planner mode: one best hotel, nothing else exposed (no list, no count). */
-export function proposeHotel(stay: Stay, cands: Candidate[], cityKey: string): HotelChoice {
-  return cands.length ? choiceFrom(stay, cands[0], 'planner', [cands[0].hotel.id], false) : areaSearchChoice(stay, 'planner', cityKey);
+export function proposeHotel(stay: Stay, cands: Candidate[], cityKey: string, extra: Warning[] = []): HotelChoice {
+  if (!cands.length) return areaSearchChoice(stay, 'planner', cityKey, extra);
+  const choice = choiceFrom(stay, cands[0], 'planner', [cands[0].hotel.id], false);
+  return extra.length ? { ...choice, warnings: [...choice.warnings, ...extra.filter((w) => !choice.warnings.some((x) => x.code === w.code))] } : choice;
 }
 
 /** After a rejection in planner mode: every other valid hotel, best first. The caller shows them all and never a count. */
