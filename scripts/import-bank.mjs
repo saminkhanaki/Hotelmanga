@@ -25,6 +25,7 @@ import path from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { parseCsv } from './lib/csv.mjs';
 import { check } from './lib/schema-check.mjs';
+import { RULES, minReviewsFor } from './lib/hotel-rules.mjs';
 
 const root = path.join(path.dirname(fileURLToPath(import.meta.url)), '..');
 const args = process.argv.slice(2);
@@ -225,6 +226,7 @@ function hotelCandidates(rows) {
     const gp = (r.gender_policy || '').toLowerCase(); if (gp) { if (!['mixed', 'women-only', 'men-only'].includes(gp)) add('ERROR', r._row, 'gender_policy', 'mixed, women-only or men-only'); else g.flags.gender_policy = gp; }
     for (const col of ['price_band', 'prefecture', 'city', 'name_en', 'name_jp', 'categories', 'styles_confirmed', 'agoda_link']) if (r[col]) g.overrides[col] = r[col];
     if (r.agoda_rating) { const sc = +r.agoda_rating, rv = +r.agoda_reviews; if (!(sc >= 0 && sc <= 10) || !Number.isInteger(rv) || rv < 0) add('ERROR', r._row, 'agoda_rating', 'score 0-10 and a whole number of reviews'); else g.overrides.guest_rating = { platform: 'Agoda', score: sc, reviews: rv, ...(r.agoda_link ? { source_url: r.agoda_link } : {}) }; }
+    if (r.agoda_rating && g.overrides.guest_rating) { const gr = g.overrides.guest_rating, min = minReviewsFor('Agoda'); if (gr.score < RULES.gate.min_guest_score || gr.reviews < min) add('ERROR', r._row, 'agoda_rating', `below the hotel gate: Agoda needs score >= ${RULES.gate.min_guest_score} and >= ${min} reviews (hotel-rules.json)`); }
     if (r.agoda_id) { const a = +r.agoda_id; if (!Number.isInteger(a) || a < 1) add('ERROR', r._row, 'agoda_id', 'must be a whole number'); else g.overrides.agoda_id = a; }
     if (c && !g.maps) g.maps = c;
     if (statusOf(r) !== 'verified') g.status = statusOf(r) === 'draft' || g.status === 'draft' ? 'draft' : 'checked'; else if (g.rows.length === 1) g.status = 'verified';
