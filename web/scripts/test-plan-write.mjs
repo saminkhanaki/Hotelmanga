@@ -72,3 +72,21 @@ assert.ok(PLAN_TOOL.schema.required.includes('days') && FIX_TOOL.schema.required
 assert.ok(!JSON.stringify(PLAN_TOOL.schema).includes('"url"'));
 assert.ok(planUserMessage(pack).length > 1000);
 console.log('plan writer: all checks passed');
+
+// ---- 4-m18 pipeline: write, inspect, repair, notes
+const { buildPlan, lintErrors } = await import('../functions/_lib/plan-build.js');
+const overfull = { ...goodPlan, days: goodPlan.days.map((d) => (d.day === 3 ? { ...d, morning: { ...d.morning, place_ids: region.places.slice(0, 1).map((x) => x.id), text: 'Visit.' }, overview: undefined } : d)), overview: 'See www.example.com' };
+let step = 0;
+const scripted = async (env, args) => {
+  step++;
+  if (args.tool.name === 'submit_plan') return { input: overfull, usage: { in: 1000, out: 500 }, model: 'fake' };
+  // repair: fix the overview text only when asked for a plan-level change; days are returned unchanged
+  return { input: { days: [] }, usage: { in: 200, out: 50 }, model: 'fake' };
+};
+const built = await buildPlan({}, pack, { call: scripted });
+assert.ok(built.plan); assert.ok(built.rounds <= 3);
+assert.ok(built.errors.some((e) => e.code === 'TEXT_RULE'), 'the URL stays as a leftover error because a plan-level text cannot be repaired by day');
+assert.ok(built.notes.notes.length > 0 && built.notes.notes.length <= 7);
+assert.equal(lintErrors(bad).some((e) => e.code === 'TEXT_RULE' && e.day === 3), true);
+assert.equal(built.usage.calls >= 1, true);
+console.log('plan pipeline: all checks passed');
