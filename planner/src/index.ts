@@ -13,4 +13,6 @@ export * from './credits.ts';
 export * from './hotel-weights.ts';
 export * from './hotel-scoring.ts';
 export * from './stays.ts';
+export * from './calendar.ts';
+export * from './datapack.ts';
 export { CONSTANTS, CREDIT_COSTS } from './constants.ts';
