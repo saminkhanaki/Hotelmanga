@@ -8,7 +8,7 @@ const cats = (hotel.categories ?? []).filter((c: string) => c !== 'general');
    data-cats={(hotel.categories ?? []).join(' ')} data-price={hotel.price_band} data-score={hotel.base_score?.total ?? 0}>
   <div class="ph" style={t.image ? `background-image:url(${t.image})` : ''}>{!t.image && <span>🏨</span>}</div>
   <div class="tx">
-    <div class="tags">{cats.slice(0, 2).map((c: string) => <span class="tag">{label(CATEGORY_LABEL, c)}</span>)}<span class="pr">{label(PRICE_LABEL, hotel.price_band)}</span></div>
+    <div class="tags">{cats.slice(0, 2).map((c: string) => <span class="tag">{label(CATEGORY_LABEL, c)}</span>)}{hotel.price_band && <span class="pr">{label(PRICE_LABEL, hotel.price_band)}</span>}</div>
     <h3>{hotel.name_en}</h3>
     <p>{[hotel.neighbourhood, hotel.city, hotel.prefecture].filter((x, i, a) => x && a.indexOf(x) === i).join(', ')}</p>
     {note && <p class="note">{note}</p>}
