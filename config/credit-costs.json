@@ -16,7 +16,8 @@
     "day_edit":               { "unit": "per_day",           "credits": 5,   "basis": "rewrite of one affected day after a remove/replace" },
     "hotel_change_relayout":  { "unit": "per_affected_day",  "credits": 6,   "basis": "re-layout and rewrite of every day after the changed hotel" },
     "date_change_relayout":   { "unit": "per_affected_day",  "credits": 7,   "basis": "new flight window, re-layout and rewrite of all days" },
-    "live_place_lookup":      { "unit": "per_lookup",        "credits": 0.3, "basis": "one live restaurant/bar/sight lookup through the source router" }
+    "live_place_lookup":      { "unit": "per_lookup",        "credits": 0.3, "basis": "one live restaurant/bar/sight lookup through the source router" },
+    "web_search":             { "unit": "per_use",           "credits": 4,   "basis": "one web-search use by the plan writer after the traveller agreed (PLACEHOLDER until real cost is measured)" }
   },
   "heavy_operations": ["hotel_change_relayout", "date_change_relayout"],
   "confirm_above_credits": 20

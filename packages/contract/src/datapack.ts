@@ -12,6 +12,8 @@ export interface PackHotel extends PackNotes {
   slot: string; // 'hotel:<id>'
 }
 export interface PackPlace extends PackNotes {
+  /** true for a place found by the web-search tool after the traveller agreed (4-m20): always labelled "Based on web search" */
+  based_on_web_search?: boolean;
   id: Id; name: string; cluster_id: Id; place_type: string; visit_minutes: number; anime_ids: Id[]; confidence: string;
   /** short text from the bank; may mention buses or boats */
   how_to_get_there: string | null;

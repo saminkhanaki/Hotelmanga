@@ -521,7 +521,8 @@ export type CreditOp =
   | 'day_edit'
   | 'hotel_change_relayout'
   | 'date_change_relayout'
-  | 'live_place_lookup';
+  | 'live_place_lookup'
+  | 'web_search';
 
 export interface CreditEstimate {
   op: CreditOp | 'composite';

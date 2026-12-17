@@ -96,6 +96,11 @@ export const CREDIT_COSTS = {
       "unit": "per_lookup",
       "credits": 0.3,
       "basis": "one live restaurant/bar/sight lookup through the source router"
+    },
+    "web_search": {
+      "unit": "per_use",
+      "credits": 4,
+      "basis": "one web-search use by the plan writer after the traveller agreed (PLACEHOLDER until real cost is measured)"
     }
   },
   "heavy_operations": [

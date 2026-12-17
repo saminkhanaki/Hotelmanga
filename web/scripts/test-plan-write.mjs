@@ -90,3 +90,39 @@ assert.ok(built.notes.notes.length > 0 && built.notes.notes.length <= 7);
 assert.equal(lintErrors(bad).some((e) => e.code === 'TEXT_RULE' && e.day === 3), true);
 assert.equal(built.usage.calls >= 1, true);
 console.log('plan pipeline: all checks passed');
+
+// ---- 4-m20 web search: never without consent, label always present
+const { searchWebForGaps } = await import('../functions/_lib/web-search.js');
+const { callTool } = await import('../functions/_lib/llm.js');
+const W = await import('../../planner/src/index.ts');
+await assert.rejects(() => callTool({ ANTHROPIC_API_KEY: 'x' }, { system: 's', tool: PLAN_TOOL, user: 'u', webSearch: { consent: false } }), /consent/);
+await assert.rejects(() => callTool({ ANTHROPIC_API_KEY: 'x' }, { system: 's', tool: PLAN_TOOL, user: 'u', webSearch: { maxUses: 3 } }), /consent/);
+await assert.rejects(() => callTool({ LLM_PROVIDER: 'deepseek', DEEPSEEK_API_KEY: 'x' }, { system: 's', tool: PLAN_TOOL, user: 'u', webSearch: { consent: true } }), /anthropic/);
+let told = W.startConsent([{ kind: 'anime', id: 'ghost-anime', name: 'Ghost Anime' }]);
+let searchCalls = 0;
+const searcher = async (env, args) => { searchCalls++; assert.equal(args.webSearch.consent, true); assert.ok(args.webSearch.maxUses <= 3); return { input: { places: [{ name: 'Ghost Shrine', region_id: region.id, anime_id: 'ghost-anime', why: 'Seen in the opening', minutes: 45 }, { name: 'https://bad.example', region_id: region.id, why: 'x' }, { name: 'Nowhere', region_id: 'no-such-region', why: 'x' }] }, usage: { in: 900, out: 300 }, searches: 2 }; };
+for (const stage of ['told', 'warned', 'declined']) {
+  const st = stage === 'told' ? told : stage === 'warned' ? W.advance(told, 'insist', 't') : W.advance(told, 'drop', 't');
+  await assert.rejects(() => searchWebForGaps({}, pack, st, { call: searcher }), /not allowed/);
+}
+assert.equal(searchCalls, 0, 'no model call without a recorded yes');
+assert.equal(W.advance(told, 'yes', 't').stage, 'told', 'a yes before the warning does nothing');
+const granted = W.advance(W.advance(told, 'insist', 't1'), 'yes', 't2');
+assert.equal(granted.stage, 'granted'); assert.match(W.consentMessage(W.advance(told, 'insist', 't')).text, /more mistakes/);
+const logged = [];
+const wsOut = await searchWebForGaps({}, pack, granted, { call: searcher, logger: (...a) => logged.push(a.join(' ')) });
+assert.equal(searchCalls, 1); assert.equal(wsOut.found, 1);
+const webPlace = wsOut.pack.regions.flatMap((r) => r.places).find((p) => p.based_on_web_search);
+assert.equal(webPlace.id, 'web-ghost-shrine'); assert.equal(webPlace.not_peer_reviewed, true);
+assert.ok(wsOut.pack.not_peer_reviewed.includes('web-ghost-shrine'));
+assert.equal(pack.regions.flatMap((r) => r.places).some((p) => p.based_on_web_search), false, 'the original pack is not changed');
+assert.deepEqual(checkDataPack(wsOut.pack), []);
+assert.match(logged[0], /web_search/); assert.equal(wsOut.log.uses, 2); assert.equal(wsOut.log.credits, 8);
+// the label is always present for a used web item
+const withWeb = { ...normalizePlan(goodPlan), days: normalizePlan(goodPlan).days.map((d) => (d.day === 2 ? { ...d, morning: { ...d.morning, place_ids: ['web-ghost-shrine'] } } : d)) };
+assert.deepEqual(W.webLabels(withWeb, wsOut.pack), [{ id: 'web-ghost-shrine', name: 'Ghost Shrine', label: 'Based on web search' }]);
+assert.deepEqual(W.webLabels(normalizePlan(goodPlan), wsOut.pack), []);
+// declined items are left out
+assert.equal(W.leftOutGaps(W.advance(told, 'drop', 't')).length, 1);
+assert.deepEqual(W.findGaps(pack).map((g) => g.id), brief.anime_ids.filter((a) => !pack.regions.some((r) => r.places.some((p) => p.anime_ids.includes(a)))));
+console.log('web search: all checks passed');

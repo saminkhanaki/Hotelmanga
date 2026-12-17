@@ -17,8 +17,11 @@ export const modelFor = (env, role = 'read') => (role === 'write' && env.WRITER_
  * -> {input, text, usage}. `tool.schema` is a JSON Schema object. `optionalText`: let the model also reply with text (chat mode);
  * otherwise the tool call is forced.
  */
-export async function callTool(env, { role = 'read', system, tool, user, maxTokens = 400, timeoutMs = 12000, optionalText = false }) {
+export async function callTool(env, { role = 'read', system, tool, user, maxTokens = 400, timeoutMs = 12000, optionalText = false, webSearch = null }) {
   const prov = providerName(env);
+  // Web search is OFF unless the caller passes {consent: true, maxUses}. The consent flag comes from the recorded yes of the traveller (4-m20).
+  if (webSearch && webSearch.consent !== true) throw new Error('web search needs the traveller consent');
+  if (webSearch && prov !== 'anthropic') throw new Error('web search is only available with the anthropic provider');
   const model = modelFor(env, role);
   if (prov === 'deepseek') {
     const j = await fetchJson('deepseek', 'https://api.deepseek.com/chat/completions', {
@@ -34,11 +37,11 @@ export async function callTool(env, { role = 'read', system, tool, user, maxToke
   const j = await fetchJson('anthropic', 'https://api.anthropic.com/v1/messages', {
     method: 'POST', headers: { 'x-api-key': env.ANTHROPIC_API_KEY, 'anthropic-version': '2023-06-01', 'content-type': 'application/json' },
     body: JSON.stringify({ model, max_tokens: maxTokens, system: [{ type: 'text', text: system, cache_control: { type: 'ephemeral' } }],
-      tools: [{ name: tool.name, description: tool.description, input_schema: tool.schema }],
-      ...(optionalText ? {} : { tool_choice: { type: 'tool', name: tool.name } }), messages: [{ role: 'user', content: user }] }),
+      tools: [{ name: tool.name, description: tool.description, input_schema: tool.schema }, ...(webSearch ? [{ type: 'web_search_20250305', name: 'web_search', max_uses: Math.max(1, Math.min(5, webSearch.maxUses ?? 3)) }] : [])],
+      ...(optionalText || webSearch ? {} : { tool_choice: { type: 'tool', name: tool.name } }), messages: [{ role: 'user', content: user }] }),
   }, timeoutMs);
   const blocks = j?.content ?? [];
-  return { input: blocks.find((b) => b.type === 'tool_use')?.input ?? null, text: blocks.filter((b) => b.type === 'text').map((b) => b.text).join(' ').trim(), usage: j?.usage ? { in: j.usage.input_tokens, out: j.usage.output_tokens } : null, stop: j?.stop_reason ?? null, blocks: blocks.map((b) => b.type), model: j?.model ?? model };
+  return { input: blocks.find((b) => b.type === 'tool_use')?.input ?? null, text: blocks.filter((b) => b.type === 'text').map((b) => b.text).join(' ').trim(), usage: j?.usage ? { in: j.usage.input_tokens, out: j.usage.output_tokens } : null, searches: j?.usage?.server_tool_use?.web_search_requests ?? 0, stop: j?.stop_reason ?? null, blocks: blocks.map((b) => b.type), model: j?.model ?? model };
 }
 
 /** Small models sometimes send numbers, lists or objects as strings, or wrap the whole answer in one key. Repair that using the tool's own schema. */
