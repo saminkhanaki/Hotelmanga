@@ -1,6 +1,6 @@
 // Loads the data bank and the connector status, then starts the planner chat.
 import { startPlanner } from './ui.js';
-import { newLedger, refill, charge, InsufficientCredits } from '../../../planner/src/index.ts';
+import { newLedger, refill, charge, chargeAll, estimate, needsConfirmation, InsufficientCredits } from '../../../planner/src/index.ts';
 // Every language-model turn costs credits (this device; the server-side ledger arrives with sign-in). Chatting is the visitor's free choice, it just uses the daily credit faster.
 const LKEY = 'hm-credits-v1';
 let cfg = {};
@@ -21,7 +21,7 @@ const post = async (route, body) => {
   if (route === 'chat') {
     try { led = charge(ledgerNow(), body && body.step === 'plans' ? 'itinerary_overhead' : body && body.step === 'itinerary' ? 'hotel_alternatives' : 'chat_turn', 1, new Date().toISOString()); } catch (e) { if (e instanceof InsufficientCredits) return { error: 'no_credit' }; }
     if (cfg.turnstile_required || cfg.turnstile_site_key) body = { ...body, turnstile: await turnstileToken() };
-  }
+  } else if ((route === 'plan/build' || route === 'plan/edit') && (cfg.turnstile_required || cfg.turnstile_site_key)) body = { ...body, turnstile: await turnstileToken() }; // the plan routes charge nothing here: the page spends the approved credits itself after success
   try { const r = await fetch('/api/' + route, { method: 'POST', headers: { 'content-type': 'application/json' }, body: JSON.stringify(body) }); if (led && r.ok) saveLedger(led); const j = await r.json().catch(() => ({})); return r.ok ? j : { error: j.error || 'error', message: j.message || null }; } catch { return { error: 'network' }; }
 };
 (async () => {
@@ -31,7 +31,12 @@ const post = async (route, body) => {
     index.hotels = index.hotels.filter((h) => h.planner_eligible !== false); // hotels hidden from the planner only (the public site still lists them)
     cfg = st.config || {};saveLedger(ledgerNow());
     const on = new Set((st.providers || []).filter((p) => p.enabled).map((p) => p.kind));
-    const api = { has: (k) => on.has(k), post };
+    const credits = { // this device's credits (the server-side ledger arrives with sign-in)
+      balance: () => { const l = ledgerNow(); return { balance_daily: l.balance_daily, balance_packs: l.balance_packs }; },
+      estimate: (lines) => { const e = estimate(ledgerNow(), lines); return { estimate: e, needs_confirmation: needsConfirmation(e) }; },
+      charge: (lines, ref) => { try { saveLedger(chargeAll(ledgerNow(), lines, new Date().toISOString(), ref || {})); return true; } catch { return false; } },
+    };
+    const api = { has: (k) => on.has(k), post, credits };
     document.getElementById('pm-live').textContent = 'Live connections: ' + [['hotel_price', 'Agoda prices'], ['flights', 'Flight prices'], ['flights_live', 'Live flights'], ['place_info', 'Place ratings'], ['llm_chat', 'Free-text chat']].map(([k, n]) => `${n} ${on.has(k) ? '✓' : '✗'}`).join(' · ');
     root?.remove();
     if (new URLSearchParams(location.search).get('v') === '2') { // the approved chat planner is the default; ?v=2 opens the tap-only preview

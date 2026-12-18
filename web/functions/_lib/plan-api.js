@@ -5,6 +5,7 @@ import * as P from '../../../planner/src/index.ts';
 import { providerFor, enabled, PROVIDERS } from './registry.js';
 import { ProviderError, turnstileOk } from './util.js';
 import { callTool } from './llm.js';
+import * as run from './plan-run.js';
 
 const MAX_BODY = 300000;
 const json = (data, status = 200) => new Response(JSON.stringify(data), { status, headers: { 'content-type': 'application/json', 'cache-control': 'no-store', 'x-robots-tag': 'noindex' } });
@@ -47,9 +48,9 @@ async function writeDays(env, facts) {
   } catch (e) { console.log('[plan/write] writer failed:', String(e.message || e).slice(0, 120)); return {}; }
 }
 
-export const PLAN_ROUTES = ['flights/offers', 'plan/write', 'plan/sketches', 'plan/skeleton', 'plan/validate', 'flights/lock', 'flights/shortlist', 'stays/allocate', 'stays/propose', 'stays/alternatives', 'credits/estimate'];
+export const PLAN_ROUTES = ['flights/offers', 'plan/write', 'plan/sketches', 'plan/skeleton', 'plan/validate', 'flights/lock', 'flights/shortlist', 'stays/allocate', 'stays/propose', 'stays/alternatives', 'credits/estimate', 'plan/prepare', 'plan/build', 'plan/edit'];
 
-export async function handlePlan(route, request, env) {
+export async function handlePlan(route, request, env, deps = {}) {
   if (request.method !== 'POST') return json({ error: 'use_post' }, 405);
   const raw = await request.text();
   if (raw.length > MAX_BODY) return json({ error: 'too_large' }, 413);
@@ -123,8 +124,17 @@ export async function handlePlan(route, request, env) {
     }
     // routes that need the data files
     const { idx, matrix } = await load(env, request.url);
+    if (route === 'plan/edit' && b.step === 'apply' && !(okBrief(b.brief) && okWindow(b.window))) return bad('brief and window missing or malformed');
+    if (route === 'plan/edit') return await run.edit(b, { env, idx, matrix, json, bad, request, deps });
     if (!okBrief(b.brief)) return bad('brief missing or malformed');
     switch (route) {
+      case 'plan/prepare':
+      case 'plan/build': {
+        if (!okWindow(b.window)) return bad('window missing or malformed');
+        if (!['arrival_airport', 'departure_airport'].every((k) => typeof b.window[k] === 'string' && /^[A-Z]{3}$/.test(b.window[k]))) return bad('window airports missing');
+        const ctx = { env, idx, matrix, json, bad, request, deps };
+        return await (route === 'plan/prepare' ? run.prepare(b, ctx) : run.build(b, ctx));
+      }
       case 'plan/sketches': {
         if (!okWindow(b.window)) return bad('window missing or malformed');
         return json({ sketches: P.buildSketches(idx, matrix, b.brief, b.window, cleanSeed(b.seed)) });

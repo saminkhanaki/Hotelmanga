@@ -2,6 +2,7 @@
 // running on the real data bank (data/index.json). Live data comes from the /api/* connectors and fails softly.
 import { flexMonths, FLEX_MIN, FLEX_LENS, flexLenFrom, readRevision, readLocal, whatNext, normalizeTime, maskTime, genderGroup, genderOk, GENDER_WHY, readFlightTimes, checkFlightTimes, fmtEventRange, scanAnime, moneyFrom, toUsd, money, USD_PER, startsToCatch as startsToCatchEv } from './revise.js';
 import { chooseStays, nextPage } from './stays.js';
+import { livePlan } from './plan-live.js';
 import { trimToTotal, buildRequest as buildItinReq, validate as validateItin, validatePlans as validatePlansAI } from './itinerary.js';
 export function buildDB(index) {
   const short = (t) => t.replace(/\s*\(.*?\)/, '').split(':')[0].trim();
@@ -715,7 +716,9 @@ async function hotels(){step(8);let p=getPlan(S.sk||0);
   else if(used.size>3)el('<span class="fine">That is every stay we have checked for this area.</span>','');}
  bot('Booking buttons are affiliate links: we may earn a commission at no extra cost to you.');
  chips(['Continue with my chosen stays','Change my stay preferences'],{next:s=>{if(s[0].startsWith('Change'))q2();else plan()}})}
-function plan(){step(9);const p=getPlan(S.sk||0);const month=(S.m&&S.m!=='Not sure')?S.m:'your dates';
+// final plan: the new writer pipeline when the language model is switched on (live prices, notes, edit, web-search consent, credit cost); otherwise the basic plan below
+function plan(){step(9);if(api.credits&&api.has('llm_chat')){const ctx={S,DB,api,bot,el,log,chips,iataOf,isoD,addD,USD_PER,print:()=>print(),setOnText:f=>{if(f)f.live=true;ONTEXT=f},fallback:()=>planBasic()};return livePlan(ctx)}return planBasic()}
+function planBasic(){step(9);const p=getPlan(S.sk||0);const month=(S.m&&S.m!=='Not sure')?S.m:'your dates';
  bot('Your plan is ready.','Check-out 11:00, check-in 15:00 and train times are examples; the real planner uses each hotel\'s own times and the real timetable (Navitime). Sonnet wrote the short notes on top of the fixed skeleton; the validator checked every id against the data bank before saving. Cost of this plan: about $0.08.');
  let html='',warn=[];
 
@@ -788,7 +791,7 @@ function plan(){step(9);const p=getPlan(S.sk||0);const month=(S.m&&S.m!=='Not su
  bot('Every Book button opens the list of partners. Have a great trip!');wireActs()}
 
 function finishPend(){const P=PEND;PEND=null;setSend();const s=[...P.sel];user(P.label?P.label():s.join(', '));P.w.remove();P.next(s)}
-async function handleTyped(v){const dh=ONTEXT===datesFromText;if(!dh&&backRequest(v))return;if(ONTEXT&&await ONTEXT(v))return;if(dh&&backRequest(v))return;freeChat(v)}
+async function handleTyped(v){const dh=ONTEXT===datesFromText;if(ONTEXT&&ONTEXT.live&&await ONTEXT(v))return;if(!dh&&backRequest(v))return;if(ONTEXT&&await ONTEXT(v))return;if(dh&&backRequest(v))return;freeChat(v)}
 function sendFree(){const v=$('#ft').value.trim();
  if(PEND&&PEND.typed&&v){const P=PEND;PEND=null;$('#ft').value='';P.w.remove();user(v);P.next(v);return}
  if(v&&!(PEND&&PEND.anime)){$('#ft').value='';user(v);handleTyped(v);return}

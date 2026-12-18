@@ -17,3 +17,5 @@ jobs:
       - run: node web/scripts/test-stays.mjs
       - run: node web/scripts/test-plan-write.mjs
       - run: node web/scripts/test-plan-edit.mjs
+      - run: node web/scripts/test-plan-run.mjs
+      - run: node web/scripts/test-plan-live.mjs
