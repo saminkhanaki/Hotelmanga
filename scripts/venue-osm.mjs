@@ -56,18 +56,28 @@ async function search(q, c) {
   return null;
 }
 const GSI = process.env.GSI_URL || 'https://msearch.gsi.go.jp/address-search/AddressSearch';
+// GSI wants a bare address: no 〒/zip, no 番地/号 words, no building name after a space.
+function addressVariants(a) {
+  const base = a.replace(/〒?\s*\d{3}-?\d{4}\s*/u, '').trim();
+  const noBuilding = base.split(/[\s　]+/u)[0];
+  const plain = noBuilding.replace(/番地$/u, '').replace(/(\d+)番地?(\d+)号?/u, '$1-$2').replace(/(\d+)番地?$/u, '$1');
+  return [...new Set([noBuilding, plain])].filter(Boolean);
+}
 async function gsi(address, c) {
-  try {
-    const res = await fetch(`${GSI}?${new URLSearchParams({ q: address })}`, { headers: { 'User-Agent': 'hotelmanga-data-bank/1.0 (venue coordinate check)' } });
-    if (!res.ok) return null;
-    const list = await res.json();
-    const city = (address.match(/^.+?[都道府県].+?[市区町村郡]/u) || [address])[0];
-    for (const f of Array.isArray(list) ? list : []) {
-      const [lng, lat] = f.geometry?.coordinates || [];
-      if (!Number.isFinite(lat) || !(f.properties?.title || '').startsWith(city)) continue;
-      if (Math.abs(lat - c.lat) <= BOX * 1.6 && Math.abs(lng - c.lng) <= BOX * 1.6) return { lat, lng };
-    }
-  } catch { /* no answer */ }
+  const city = (address.replace(/〒?\s*\d{3}-?\d{4}\s*/u, '').match(/^.+?[都道府県].+?[市区町村郡]/u) || [address])[0];
+  for (const q of addressVariants(address)) {
+    try {
+      const res = await fetch(`${GSI}?${new URLSearchParams({ q })}`, { headers: { 'User-Agent': 'hotelmanga-data-bank/1.0 (venue coordinate check)' } });
+      if (!res.ok) continue;
+      const list = await res.json();
+      for (const f of Array.isArray(list) ? list : []) {
+        const [lng, lat] = f.geometry?.coordinates || [];
+        if (!Number.isFinite(lat) || !(f.properties?.title || '').startsWith(city)) continue;
+        if (Math.abs(lat - c.lat) <= BOX * 1.6 && Math.abs(lng - c.lng) <= BOX * 1.6) return { lat, lng };
+      }
+    } catch { /* no answer */ }
+    await sleep(300);
+  }
   return null;
 }
 const q2 = (v) => `"${String(v ?? '').replace(/"/g, '""')}"`;
