@@ -7,7 +7,7 @@
 
 Writes next to the file (or into --out):
   <name>.problems.csv   every ERROR / WARN with the row number (paste the ERROR lines back to Gemini)
-  <name>.clean.csv      only the rows without ERROR (for venue the lat/lng columns are filled from the Maps link)
+  <name>.clean.csv      only the rows without ERROR (coordinates come from OpenStreetMap, see scripts/venue-osm.mjs)
 Exit code 0 = no ERROR, 1 = at least one ERROR.
 
 The reference lists (clusters, our hotels, anime, events, places) come from inputs/reference.json,
@@ -158,16 +158,19 @@ def run(kind, path, resolve, outdir):
             near = [h.strip() for h in (r.get('nearest_hotel_ids') or '').split('|') if h.strip()]
             for h in near:
                 if h not in ref['hotels']: add('ERROR', i, 'nearest_hotel_ids', f'hotel id {h} is not in our bank (use only ids from the cluster file)')
-            if (r.get('osm_ref') or '').strip(): add('WARN', i, 'osm_ref', 'should be empty: filled later')
-            if not (r.get('google_place_id') or '').strip(): add('WARN', i, 'google_place_id', 'empty (fine: a later lookup fills it)')
-            elif not r['google_place_id'].strip().startswith('ChIJ'): add('ERROR', i, 'google_place_id', 'a Google Place ID starts with ChIJ; otherwise leave empty')
-            lat, lng, how = coords_from_link(r.get('map_url') or '', resolve)
-            if lat is None: add('ERROR', i, 'map_url', how)
+            # Coordinates: from OpenStreetMap (scripts/venue-osm.mjs fills lat, lng, osm_ref). A Google link only gives coordinates if it carries them.
+            lat = lng = None
+            if (r.get('lat') or '').strip() and (r.get('lng') or '').strip():
+                try: lat, lng = float(r['lat']), float(r['lng'])
+                except ValueError: add('ERROR', i, 'lat', 'lat and lng must be numbers')
             else:
-                r['lat'], r['lng'], r['coord_source'] = f'{lat:.6f}', f'{lng:.6f}', 'maps-link'
-                if not (JAPAN[0] <= lat <= JAPAN[1] and JAPAN[2] <= lng <= JAPAN[3]): add('ERROR', i, 'map_url', f'({lat}, {lng}) is outside Japan')
+                la, ln, how = coords_from_link(r.get('map_url') or '', resolve)
+                if la is not None: lat, lng = la, ln; r['lat'], r['lng'], r['coord_source'] = f'{la:.6f}', f'{ln:.6f}', 'maps-link'
+            if lat is None: add('WARN', i, 'lat', 'no coordinates yet (not found in OpenStreetMap): a person adds them; the planner cannot place this venue on a map until then')
+            else:
+                if not (JAPAN[0] <= lat <= JAPAN[1] and JAPAN[2] <= lng <= JAPAN[3]): add('ERROR', i, 'lat', f'({lat}, {lng}) is outside Japan')
                 if cl and hav(cl['lat'], cl['lng'], lat, lng) > VENUE_TO_CLUSTER_KM[cl['area']]:
-                    add('ERROR', i, 'map_url', f"{hav(cl['lat'], cl['lng'], lat, lng):.1f} km from the cluster centre: too far, probably a wrong link")
+                    add('ERROR', i, 'lat', f"{hav(cl['lat'], cl['lng'], lat, lng):.1f} km from the cluster centre: too far, probably the wrong place")
                 for h in near[:1]:
                     if h in ref['hotels']:
                         dh = hav(ref['hotels'][h]['lat'], ref['hotels'][h]['lng'], lat, lng)

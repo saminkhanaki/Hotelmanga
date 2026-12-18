@@ -3,7 +3,7 @@
 **Attach for each run:** `inputs/venue/<cluster_id>.csv` (the cluster, its centre, and our hotels near it with their ids) and `inputs/anime-ids.csv`. Both are rebuilt from the repo by `node scripts/gemini-inputs.mjs`.
 **Batch:** ONE cluster per prompt (about 20 rows). Order: wave 1 first (c001 to c008), then wave 2, then wave 3 (the wave is in the file `inputs/venue/<cluster>.csv`). Pilot: c005 (Akihabara) only; compare it with a second model or with our checks before running the rest.
 **Tool setting:** strongest Gemini model, web search ON. New chat for every cluster.
-**After each run:** save as `venue-c005.csv`, run `python tools/check_gemini_output.py venue venue-c005.csv`. The checker fills lat and lng from the Maps link. **New step before the checker:** `node scripts/venue-places.mjs docs/gemini/work/venue-c005.csv` (fills coordinates from the Place IDs, writes `venue-c005.places.csv`); run the checker on THAT file. Then import `venue-c005.places.clean.csv` with `node scripts/import-bank.mjs venue ...`.
+**After each run:** save as `venue-c005.csv`, run `python tools/check_gemini_output.py venue venue-c005.csv`. The checker fills lat and lng from the Maps link. **New step before the checker:** `node scripts/venue-osm.mjs docs/gemini/work/venue-c005.csv` (finds coordinates in OpenStreetMap, never from Google; writes `venue-c005.osm.csv`); run the checker on THAT file. Then import `venue-c005.osm.clean.csv` with `node scripts/import-bank.mjs venue ...`.
 
 ---- COPY FROM HERE ----
 
@@ -21,7 +21,7 @@ CLUSTER FOR THIS RUN: <PASTE e.g. c005>
 6. `status` is always `draft` where the column exists. A human checks everything later.
 7. Use only ids that I give you (cluster ids, hotel ids, anime ids, ticket target ids). Never create a new cluster id or hotel id.
 8. OUTPUT FORMAT: one single CSV table inside ONE code block, first line = the header exactly as given, nothing renamed, no column added or removed, no blank lines, no text inside the code block except the CSV. EVERY cell inside "double quotes" (links contain commas). No line breaks inside a cell. If a text needs a double quote, write it as two double quotes. Write UTF-8 (Japanese names are welcome).
-9. Maps link and coordinates: in THIS job leave `map_url` EMPTY and never write coordinates. Instead copy the Google Place ID (starts with `ChIJ`) of every place from your Maps tool into `google_place_id`; a script then looks the coordinates up from that ID. If your tool gives no Place ID for a place, leave `google_place_id` empty and add the place's full street address in Japanese at the start of `source_note` ("Address: ..."). Never make up an ID.
+9. Maps link and coordinates: in THIS job leave `map_url` EMPTY and never write coordinates. Instead copy the Google Place ID (starts with `ChIJ`) of every place from your Maps tool into `google_place_id`; we keep the ID (Google allows storing Place IDs); the coordinates are found by a script in OpenStreetMap. If your tool gives no Place ID for a place, leave `google_place_id` empty and add the place's full street address in Japanese at the start of `source_note` ("Address: ..."). Never make up an ID.
 10. After the code block write at most 5 plain lines: what you could not find or are unsure about. Nothing else.
 
 ## What to find (about 20 rows)
