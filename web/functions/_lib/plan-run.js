@@ -11,6 +11,19 @@ import { searchWebForGaps } from './web-search.js';
 import { classifyEdit, editOneDay, estimateRelayout, applyRelayout } from './plan-edit.js';
 
 const JPY_PER_USD = 150; // only used if the price API answers in dollars although yen was asked for; the pack says prices are approximate
+const MIN_ROOM_JPY = 6000; // below this a room for the party is not a real price: the rate is per person or per bed, or in another unit
+const MAX_ROOM_JPY = 600000;
+/** The live rate as yen per night for the whole room, or null when it cannot be trusted. Agoda's rate must be a room-night figure:
+ *  a number under the floor, over the ceiling, or under a third of the hotel's own stored range is dropped (that hotel is then not offered). */
+export function plausibleNightlyJpy(r, stored) {
+  const raw = Number(r?.per_night);
+  if (!(raw > 0)) return null;
+  const jpy = r.currency === 'JPY' ? raw : r.currency === 'USD' ? raw * JPY_PER_USD : null;
+  if (!jpy || jpy < MIN_ROOM_JPY || jpy > MAX_ROOM_JPY) return null;
+  const lo = Number(stored?.nightly_usd_min);
+  if (lo > 0 && jpy < (lo * JPY_PER_USD) / 3) return null;
+  return Math.round(jpy);
+}
 const isObj = (x) => x && typeof x === 'object' && !Array.isArray(x);
 
 export const writerOn = (env) => { const p = PROVIDERS.find((x) => x.kind === 'llm_chat'); return !!p && enabled(env, p); };
@@ -32,19 +45,19 @@ export async function fetchLivePrices(env, idx, matrix, brief, window) {
   const nights = Math.max(1, Math.min(3, window.nights));
   const checkout = new Date(Date.parse(checkin + 'T00:00:00Z') + nights * 86400000).toISOString().slice(0, 10);
   const adults = Math.max(1, brief.travellers.men + brief.travellers.women);
-  const live = {}; let priced = 0; let failed = 0;
+  const live = {}; let priced = 0; let failed = 0; let implausible = 0;
   for (let i = 0; i < ids.length; i += 12) {
     const batch = ids.slice(i, i + 12).map((id) => byId.get(id)).filter(Boolean).map((h) => ({ id: h.id, name: h.name_en, prefecture: h.prefecture, agoda_hotel_id: h.agoda_hotel_id || null }));
     try {
       const res = await prov.run(env, { hotels: batch, checkin, checkout, adults, children: brief.travellers.child_ages.length, currency: 'JPY' });
       for (const [id, r] of Object.entries(res.prices || {})) {
         if (!r || r.available === false || !(r.per_night > 0)) continue;
-        const jpy = r.currency === 'JPY' ? r.per_night : r.currency === 'USD' ? r.per_night * JPY_PER_USD : null;
-        if (jpy) { live[id] = Math.round(jpy); priced++; }
+        const jpy = plausibleNightlyJpy(r, byId.get(id));
+        if (jpy) { live[id] = jpy; priced++; } else implausible++;
       }
     } catch { failed++; }
   }
-  return { live: priced ? live : null, asked: ids.length, priced, note: failed ? 'partial' : null };
+  return { live: priced ? live : null, asked: ids.length, priced, implausible, note: failed ? 'partial' : null };
 }
 
 async function packFor(env, idx, matrix, b) {
@@ -78,7 +91,7 @@ export async function prepare(b, { env, idx, matrix, json }) {
   const { pack, lp } = await packFor(env, idx, matrix, b);
   const gaps = findGaps(pack);
   return json({
-    gaps, missing: pack.missing, live: { asked: lp.asked, priced: lp.priced, available: !!lp.live, note: lp.note },
+    gaps, missing: pack.missing, live: { asked: lp.asked, priced: lp.priced, implausible: lp.implausible, available: !!lp.live, note: lp.note },
     regions: pack.regions.map((r) => ({ id: r.id, name: r.hub_name, hotels: Object.values(r.hotels).reduce((n, x) => n + x.length, 0), places: r.places.length })),
     pack_tokens: packTokens(pack), writer: writerOn(env), days: b.window.nights + 1,
   });
