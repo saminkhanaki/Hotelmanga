@@ -31,6 +31,33 @@ function airportMinutes(airport: string, anchor: { lat: number; lng: number }): 
   return Math.round(30 + ((haversineKm(a, anchor) * 1.4) / 80) * 60); // same rule as the matrix estimate: 30 min + 80 km/h on 1.4x distance
 }
 
+/** The regions the pack covers: best scores first, plus every region with an event in the trip. */
+function chooseRegions(idx: PackIndex, matrix: TravelMatrix, brief: Brief, w: LockedWindow) {
+  const { regions: rs, eventRegions } = regionsFor(idx, matrix, brief, w);
+  const chosen = [...rs.filter((r) => r.score > 1 || eventRegions.includes(r)).slice(0, PACK_LIMITS.regions)];
+  for (const er of eventRegions) if (!chosen.includes(er)) chosen.push(er);
+  return chosen;
+}
+
+/**
+ * Hotels worth asking the live price API about: for each region and chosen style, the best `perStyle` hotels that pass the hard
+ * filters, ranked as if every hotel had a price at the cap. Keeps the live calls small (the pack only keeps the best few anyway).
+ */
+export function candidateHotelIds(idx: PackIndex, matrix: TravelMatrix, brief: Brief, w: LockedWindow, perStyle = 6): string[] {
+  const chosen = chooseRegions(idx, matrix, brief, w);
+  const styles = brief.stay_styles.length ? brief.stay_styles : (['general'] as const);
+  const animeDays = Object.fromEntries(brief.anime_ids.map((a) => [a, 1]));
+  const clusterAnime = clusterAnimeMap(idx.locations);
+  const flat: LivePrices = Object.fromEntries(idx.hotels.map((h) => [h.id, brief.nightly_cap_jpy ?? 15000]));
+  const out = new Set<string>();
+  for (const r of chosen) for (const style of styles) {
+    const stay = { stay_id: `cand-${r.key}-${style}`, base_id: r.key, category: style, nights: 3, check_in: dateOf(w.arrive_at), check_out: addDays(dateOf(w.arrive_at), 3), status: 'planned' as const, hotel_id: null };
+    const rk = rankStay(idx.hotels, { brief, stay, clusterIds: r.clusterIds, live: flat, animeDays, clusterAnime }, []);
+    for (const s of rk.ranked.slice(0, perStyle)) out.add(s.hotel.id);
+  }
+  return [...out];
+}
+
 export function buildDataPack(inp: PackInput): DataPack {
   const { idx, matrix, brief, window: w, live } = inp;
   const L = PACK_LIMITS;
@@ -40,9 +67,7 @@ export function buildDataPack(inp: PackInput): DataPack {
 
   const placeById = new Map(idx.locations.map((p) => [p.id, p]));
   const clusterAnime = clusterAnimeMap(idx.locations);
-  const { regions: rs, eventRegions } = regionsFor(idx, matrix, brief, w);
-  const chosen = [...rs.filter((r) => r.score > 1 || eventRegions.includes(r)).slice(0, L.regions)];
-  for (const er of eventRegions) if (!chosen.includes(er)) chosen.push(er);
+  const chosen = chooseRegions(idx, matrix, brief, w);
   const styles = brief.stay_styles.length ? brief.stay_styles : (['general'] as const);
   const animeDays = Object.fromEntries(brief.anime_ids.map((a) => [a, 1]));
   const hubName = new Map(matrix.hubs.map((h) => [h.id, h.name_en]));
