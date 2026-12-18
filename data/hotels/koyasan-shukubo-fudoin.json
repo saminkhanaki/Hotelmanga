@@ -1,0 +1,88 @@
+{
+  "id": "koyasan-shukubo-fudoin",
+  "type": "hotel",
+  "country": "JP",
+  "status": "verified",
+  "sources": [
+    {
+      "url": "https://www.agoda.com/koyasan-shukubo-fudoin_2/hotel/koya-jp.html",
+      "supports": "Agoda: photos/rating/rules/times|Maps: address/location/open status|site: hotel info/policies|site: pet/child rules|site: pet/child rules|Booking: pet/child rules",
+      "accessed": "2026-12-18"
+    },
+    {
+      "url": "https://www.google.com/maps/place/%E9%AB%98%E9%87%8E%E5%B1%B1+%E5%AE%BF%E5%9D%8A+%E4%B8%8D%E5%8B%95%E9%99%A2+-Koyasan+Shukubo+Fudoin-/@34.2116012,135.5906067,17z/data=!3m1!4b1!4m6!3m5!1s0x60072768babd0bfb:0x439d491e0bf8a39d!8m2!3d34.2116012!4d135.5906067!16s%2Fg%2F11n9c8zm36?hl=en",
+      "supports": "Agoda: photos/rating/rules/times|Maps: address/location/open status|site: hotel info/policies|site: pet/child rules|site: pet/child rules|Booking: pet/child rules",
+      "accessed": "2026-12-18"
+    },
+    {
+      "url": "https://www.fudouin.or.jp/",
+      "supports": "Agoda: photos/rating/rules/times|Maps: address/location/open status|site: hotel info/policies|site: pet/child rules|site: pet/child rules|Booking: pet/child rules",
+      "accessed": "2026-12-18"
+    },
+    {
+      "url": "https://www.fudouin.or.jp/zen_guidetour.html",
+      "supports": "Agoda: photos/rating/rules/times|Maps: address/location/open status|site: hotel info/policies|site: pet/child rules|site: pet/child rules|Booking: pet/child rules",
+      "accessed": "2026-12-18"
+    },
+    {
+      "url": "https://www.fudouin.or.jp/zen_hanare.html",
+      "supports": "Agoda: photos/rating/rules/times|Maps: address/location/open status|site: hotel info/policies|site: pet/child rules|site: pet/child rules|Booking: pet/child rules",
+      "accessed": "2026-12-18"
+    },
+    {
+      "url": "https://www.booking.com/hotel/jp/su-fang-bu-dong-yuan.html",
+      "supports": "Agoda: photos/rating/rules/times|Maps: address/location/open status|site: hotel info/policies|site: pet/child rules|site: pet/child rules|Booking: pet/child rules",
+      "accessed": "2026-12-18"
+    }
+  ],
+  "verified_by": "Samin",
+  "verified_on": "2026-12-18",
+  "updated": "2026-12-18",
+  "notes": "Check-in from 15:00 / check-out until 10:00 (Agoda). 0.68 km from centre. Agoda lists pets as not allowed. Booking.com also states pets are not allowed. Agoda plan check: Standard (Max 2 adults); children are accepted on the checked plan; children must use an extra bed on the checked plan. Booking.com checked; Trip.com unmatched. Extra point: strong ryokan",
+  "name_en": "Koyasan Shukubo Fudoin",
+  "categories": [
+    "anime-pilgrimage",
+    "ryokan"
+  ],
+  "prefecture": "Wakayama",
+  "city": "Koya",
+  "lat": 34.2116012,
+  "lng": 135.5906067,
+  "coord_source": "maps-link",
+  "agoda_hotel_id": 4991841,
+  "guest_rating": {
+    "platform": "Agoda",
+    "score": 9.3,
+    "reviews": 89,
+    "source_url": "https://www.agoda.com/koyasan-shukubo-fudoin_2/hotel/koya-jp.html"
+  },
+  "booking": {
+    "booking_url": null,
+    "agoda_url": "https://www.agoda.com/koyasan-shukubo-fudoin_2/hotel/koya-jp.html",
+    "trip_url": null,
+    "hotels_url": null
+  },
+  "anime_ids": [],
+  "listed_on_stay": false,
+  "pet_friendly": false,
+  "allows_children": true,
+  "is_capsule": false,
+  "children_note": "Agoda states children older than 13 years are welcome. Booking.com states children over 13 are welcome. Booking.com lists cribs and extra beds as unavailable.",
+  "gender_policy": "mixed",
+  "cluster_scores": [
+    {
+      "cluster_id": "c054",
+      "extra_direct": false,
+      "extra_points": 3
+    }
+  ],
+  "base_score": {
+    "D": 34.7,
+    "C": 1.5,
+    "A": 20,
+    "F": 0,
+    "R": 11.8,
+    "total": 67.9,
+    "computed_on": "2026-12-18"
+  }
+}

@@ -18,11 +18,21 @@
       "url": "https://kyotogion-ublhotel.jp/",
       "supports": "Agoda: rooms/photos/house rules | Maps: address/category/location | hotel website: house rules",
       "accessed": "2026-12-17"
+    },
+    {
+      "url": "https://kyotogion-ublhotel.jp/room/",
+      "supports": "Agoda: photos/rating/rules|Maps: address/open status|site: hotel info|site: policy rules|Booking: rules",
+      "accessed": "2026-12-18"
+    },
+    {
+      "url": "https://www.booking.com/hotel/jp/kyoto-gion-u-bell-hotel.html",
+      "supports": "Agoda: photos/rating/rules|Maps: address/open status|site: hotel info|site: policy rules|Booking: rules",
+      "accessed": "2026-12-18"
     }
   ],
   "verified_by": "Samin",
-  "verified_on": "2026-12-17",
-  "updated": "2026-12-17",
+  "verified_on": "2026-12-18",
+  "updated": "2026-12-18",
   "notes": "Check-in from 15:00 / check-out until 10:00 (hotel website and Maps). 0.92 km from centre. Second source: hotel website checked. Agoda lists a smoke-free property. Extra point: ordinary hotel",
   "name_en": "Kyoto Gion U-BELL Hotel",
   "categories": [
@@ -54,13 +64,18 @@
   "pet_friendly": false,
   "allows_children": true,
   "is_capsule": false,
-  "children_note": "Agoda lists children of any age as welcome.",
+  "children_note": "Agoda lists children of any age as welcome. Agoda adds: infants under 1 year stay free when sharing existing bedding; cot or crib availability depends on the room; children aged 1 must use an extra bed;",
   "gender_policy": "mixed",
   "cluster_scores": [
     {
       "cluster_id": "c016",
       "extra_direct": false,
       "extra_points": 0
+    },
+    {
+      "cluster_id": "c064",
+      "extra_direct": false,
+      "extra_points": 1
     }
   ],
   "base_score": {

@@ -1,0 +1,78 @@
+{
+  "id": "nine-stories-hotel",
+  "type": "hotel",
+  "country": "JP",
+  "status": "verified",
+  "sources": [
+    {
+      "url": "https://www.agoda.com/nine-stories-hotel/hotel/kotohira-jp.html",
+      "supports": "Agoda: rooms/photos/rating/rules/times|Maps: address/category/location/open status|property site: hotel info and policies|Booking.com: house rules/pet/child rules",
+      "accessed": "2026-12-18"
+    },
+    {
+      "url": "https://www.google.com/maps/place/NINE+STORIES+HOTEL/@34.1877625,133.8202572,17z/data=!3m1!4b1!4m6!3m5!1s0x3553d7001eabf38d:0xebaa843629cdb1ed!8m2!3d34.1877625!4d133.8202572!16s%2Fg%2F11w9hxs41j?hl=en",
+      "supports": "Agoda: rooms/photos/rating/rules/times|Maps: address/category/location/open status|property site: hotel info and policies|Booking.com: house rules/pet/child rules",
+      "accessed": "2026-12-18"
+    },
+    {
+      "url": "https://www.nine-storieshotel.jp/",
+      "supports": "Agoda: rooms/photos/rating/rules/times|Maps: address/category/location/open status|property site: hotel info and policies|Booking.com: house rules/pet/child rules",
+      "accessed": "2026-12-18"
+    },
+    {
+      "url": "https://www.booking.com/hotel/jp/nine-stories.html?lang=en-us",
+      "supports": "Agoda: rooms/photos/rating/rules/times|Maps: address/category/location/open status|property site: hotel info and policies|Booking.com: house rules/pet/child rules",
+      "accessed": "2026-12-18"
+    }
+  ],
+  "verified_by": "Samin",
+  "verified_on": "2026-12-18",
+  "updated": "2026-12-18",
+  "notes": "Check-in from 16:00 / check-out until 10:00 (Agoda). 34.80 km from centre. Agoda lists pets as not allowed. Booking.com also states pets are not allowed. Agoda plan check: Luxury Quadruple Room (Max 6 adults); children are accepted on the checked plan; children must use an extra bed on the checked plan. Booking.com checked; Trip.com unmatched. Extra point: design theme",
+  "name_en": "nine stories hotel",
+  "categories": [
+    "anime-pilgrimage",
+    "character-themed"
+  ],
+  "prefecture": "Tokushima",
+  "city": "Miyoshi",
+  "lat": 34.1877625,
+  "lng": 133.8202572,
+  "coord_source": "maps-link",
+  "agoda_hotel_id": 87557167,
+  "guest_rating": {
+    "platform": "Agoda",
+    "score": 8.9,
+    "reviews": 17,
+    "source_url": "https://www.agoda.com/nine-stories-hotel/hotel/kotohira-jp.html"
+  },
+  "booking": {
+    "booking_url": null,
+    "agoda_url": "https://www.agoda.com/nine-stories-hotel/hotel/kotohira-jp.html",
+    "trip_url": null,
+    "hotels_url": null
+  },
+  "anime_ids": [],
+  "listed_on_stay": false,
+  "pet_friendly": false,
+  "allows_children": true,
+  "is_capsule": false,
+  "children_note": "Agoda lists children of any age as welcome. Booking.com lists cribs and extra beds as unavailable.",
+  "gender_policy": "mixed",
+  "cluster_scores": [
+    {
+      "cluster_id": "c051",
+      "extra_direct": false,
+      "extra_points": 1
+    }
+  ],
+  "base_score": {
+    "D": 17.6,
+    "C": 0,
+    "A": 0,
+    "F": 0,
+    "R": 7.2,
+    "total": 24.8,
+    "computed_on": "2026-12-18"
+  }
+}

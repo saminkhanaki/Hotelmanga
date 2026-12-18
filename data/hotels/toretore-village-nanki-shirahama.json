@@ -1,0 +1,89 @@
+{
+  "id": "toretore-village-nanki-shirahama",
+  "type": "hotel",
+  "country": "JP",
+  "status": "verified",
+  "sources": [
+    {
+      "url": "https://www.agoda.com/toretore-village_2/hotel/shirahama-jp.html",
+      "supports": "Agoda: photos/rating/rules/times|Maps: address/location/open status|site: hotel info/policies|site: pet/child rules|site: pet/child rules|Booking: pet/child rules",
+      "accessed": "2026-12-18"
+    },
+    {
+      "url": "https://www.google.com/maps/place/Nanki+Shirahama+Toretore+Village/@33.6799866,135.3769117,17z/data=!3m1!4b1!4m6!3m5!1s0x6007a6b579c1daad:0x773b5d4c36b8c8a7!8m2!3d33.6799866!4d135.3769117!16s%2Fg%2F1xtf1jdm?hl=en",
+      "supports": "Agoda: photos/rating/rules/times|Maps: address/location/open status|site: hotel info/policies|site: pet/child rules|site: pet/child rules|Booking: pet/child rules",
+      "accessed": "2026-12-18"
+    },
+    {
+      "url": "https://village.toretore.com/",
+      "supports": "Agoda: photos/rating/rules/times|Maps: address/location/open status|site: hotel info/policies|site: pet/child rules|site: pet/child rules|Booking: pet/child rules",
+      "accessed": "2026-12-18"
+    },
+    {
+      "url": "https://village.toretore.com/faq/",
+      "supports": "Agoda: photos/rating/rules/times|Maps: address/location/open status|site: hotel info/policies|site: pet/child rules|site: pet/child rules|Booking: pet/child rules",
+      "accessed": "2026-12-18"
+    },
+    {
+      "url": "https://village.toretore.com/rooms/",
+      "supports": "Agoda: photos/rating/rules/times|Maps: address/location/open status|site: hotel info/policies|site: pet/child rules|site: pet/child rules|Booking: pet/child rules",
+      "accessed": "2026-12-18"
+    },
+    {
+      "url": "https://www.booking.com/hotel/jp/toretorevillage-nankisirahama.html",
+      "supports": "Agoda: photos/rating/rules/times|Maps: address/location/open status|site: hotel info/policies|site: pet/child rules|site: pet/child rules|Booking: pet/child rules",
+      "accessed": "2026-12-18"
+    }
+  ],
+  "verified_by": "Samin",
+  "verified_on": "2026-12-18",
+  "updated": "2026-12-18",
+  "notes": "Check-in from 15:00 / check-out until 11:00 (Agoda). 1.06 km from centre. The property site FAQ says up to 8 designated rooms accept small dogs up to 10 kg with one cage per room and no pets in the restaurant; Booking.com lists pets as not allowed (conflict) and the property site rule is used. Fee and vaccination rules were not stated on the opened FAQ, and guests are asked to call ahead to confirm a pet room. Agoda plan: Basic Quadruple Room, Non Smoking (Fairy tale) (Max 2 adults); children accepted; extra bed required. Booking.com checked; Trip.com unmatched. Extra point: ryokan|themed hotel",
+  "name_en": "Toretore Village Nanki Shirahama",
+  "categories": [
+    "anime-pilgrimage",
+    "ryokan",
+    "character-themed"
+  ],
+  "prefecture": "Wakayama",
+  "city": "Shirahama",
+  "lat": 33.6799866,
+  "lng": 135.3769117,
+  "coord_source": "maps-link",
+  "agoda_hotel_id": 80190257,
+  "guest_rating": {
+    "platform": "Agoda",
+    "score": 8.7,
+    "reviews": 44,
+    "source_url": "https://www.agoda.com/toretore-village_2/hotel/shirahama-jp.html"
+  },
+  "booking": {
+    "booking_url": null,
+    "agoda_url": "https://www.agoda.com/toretore-village_2/hotel/shirahama-jp.html",
+    "trip_url": null,
+    "hotels_url": null
+  },
+  "anime_ids": [],
+  "listed_on_stay": false,
+  "pet_friendly": true,
+  "allows_children": true,
+  "is_capsule": false,
+  "children_note": "Agoda lists children of any age as welcome. The property site FAQ says ages 0-2 stay free, ages 3 to under elementary school pay a child rate and count toward room capacity, elementary school children pay a child rate and junior high school and older pay adult rates.",
+  "gender_policy": "mixed",
+  "cluster_scores": [
+    {
+      "cluster_id": "c057",
+      "extra_direct": false,
+      "extra_points": 4
+    }
+  ],
+  "base_score": {
+    "D": 34.5,
+    "C": 1.4,
+    "A": 4,
+    "F": 0,
+    "R": 8.4,
+    "total": 48.3,
+    "computed_on": "2026-12-18"
+  }
+}

@@ -1,0 +1,85 @@
+{
+  "id": "hotel-and-resort-nasu-kasumigajyo-golf-club",
+  "type": "hotel",
+  "country": "JP",
+  "status": "verified",
+  "sources": [
+    {
+      "url": "https://www.agoda.com/hotel-resort-nasu-kasumigajo-golf-club/hotel/nasu-jp.html",
+      "supports": "Agoda property page: rooms, photos, rating, house rules and times|Maps place page: address, category, location and open status|property site: hotel information and policy pages|property site: pet and children rules|property site: pet and children rules",
+      "accessed": "2026-12-18"
+    },
+    {
+      "url": "https://www.google.com/maps/place/Nasukasumigajo+Golf+Club/@36.951605799999996,140.1866071,17z/data=!3m1!4b1!4m6!3m5!1s0x602033486814d42d:0xbdbb9cbb27f42776!8m2!3d36.951605799999996!4d140.1866071!16s%2Fg%2F11z04y5vv6?hl=en",
+      "supports": "Agoda property page: rooms, photos, rating, house rules and times|Maps place page: address, category, location and open status|property site: hotel information and policy pages|property site: pet and children rules|property site: pet and children rules",
+      "accessed": "2026-12-18"
+    },
+    {
+      "url": "https://nasukasumigajo.com/en",
+      "supports": "Agoda property page: rooms, photos, rating, house rules and times|Maps place page: address, category, location and open status|property site: hotel information and policy pages|property site: pet and children rules|property site: pet and children rules",
+      "accessed": "2026-12-18"
+    },
+    {
+      "url": "https://nasukasumigajo.com/en/access",
+      "supports": "Agoda property page: rooms, photos, rating, house rules and times|Maps place page: address, category, location and open status|property site: hotel information and policy pages|property site: pet and children rules|property site: pet and children rules",
+      "accessed": "2026-12-18"
+    },
+    {
+      "url": "https://nasukasumigajo.com/en/plan",
+      "supports": "Agoda property page: rooms, photos, rating, house rules and times|Maps place page: address, category, location and open status|property site: hotel information and policy pages|property site: pet and children rules|property site: pet and children rules",
+      "accessed": "2026-12-18"
+    }
+  ],
+  "verified_by": "Samin",
+  "verified_on": "2026-12-18",
+  "updated": "2026-12-18",
+  "notes": "Check-in from 15:00 / check-out until 11:00 (Agoda). 23.00 km from centre. Agoda lists pets as not allowed. Agoda plan check: DOUBLE A (Max 2 adults); children are accepted on the checked plan; children must use an extra bed on the checked plan. Agoda rating 8.8 from 57 reviews. Booking.com and Trip.com property pages did not return a usable matching page when checked. Photo evidence: Golf resort exterior, timber-framed lobby and restaurant with hanging lights, modern bathhouse and hot-spring bath.. Extra point: ordinary hotel",
+  "name_en": "Hotel and Resort Nasu Kasumigajyo Golf Club",
+  "categories": [
+    "anime-pilgrimage",
+    "general"
+  ],
+  "prefecture": "Ibaraki",
+  "city": "Daigo",
+  "lat": 36.951605799999996,
+  "lng": 140.1866071,
+  "coord_source": "maps-link",
+  "agoda_hotel_id": 60155144,
+  "guest_rating": {
+    "platform": "Agoda",
+    "score": 9,
+    "reviews": 31,
+    "source_url": "https://www.agoda.com/hotel-resort-nasu-kasumigajo-golf-club/hotel/nasu-jp.html"
+  },
+  "booking": {
+    "booking_url": null,
+    "agoda_url": "https://www.agoda.com/hotel-resort-nasu-kasumigajo-golf-club/hotel/nasu-jp.html",
+    "trip_url": null,
+    "hotels_url": null
+  },
+  "anime_ids": [
+    "girls-und-panzer"
+  ],
+  "listed_on_stay": false,
+  "pet_friendly": false,
+  "allows_children": true,
+  "is_capsule": false,
+  "children_note": "Agoda lists children of any age as welcome. Agoda adds: infants under 1 year stay free when sharing existing bedding; cot or crib availability depends on the room; children aged 1 must use an extra bed; extra beds may be requested from the property with possible extra charges.",
+  "gender_policy": "mixed",
+  "cluster_scores": [
+    {
+      "cluster_id": "c046",
+      "extra_direct": false,
+      "extra_points": 0
+    }
+  ],
+  "base_score": {
+    "D": 23.5,
+    "C": 0,
+    "A": 0,
+    "F": 0,
+    "R": 8.7,
+    "total": 32.2,
+    "computed_on": "2026-12-18"
+  }
+}

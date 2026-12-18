@@ -1,0 +1,86 @@
+{
+  "id": "oiso-prince-hotel",
+  "type": "hotel",
+  "country": "JP",
+  "status": "verified",
+  "sources": [
+    {
+      "url": "https://www.agoda.com/oiso-prince-hotel/hotel/oiso-jp.html",
+      "supports": "Agoda: photos/rating/rules|Maps: address/location/status|site: hotel info/policies/FAQ|Booking: pet/child rules|Trip: pet/child rules",
+      "accessed": "2026-12-18"
+    },
+    {
+      "url": "https://www.google.com/maps/place/Oiso+Prince+Hotel/@35.301393399999995,139.2804936,17z/data=!3m1!4b1!4m6!3m5!1s0x6019ae7937b50671:0xad84af21ddb23f9a!8m2!3d35.301393399999995!4d139.2804936!16s%2Fg%2F11llx1l2j5?hl=en",
+      "supports": "Agoda: photos/rating/rules|Maps: address/location/status|site: hotel info/policies/FAQ|Booking: pet/child rules|Trip: pet/child rules",
+      "accessed": "2026-12-18"
+    },
+    {
+      "url": "https://www.princehotels.co.jp/oiso/",
+      "supports": "Agoda: photos/rating/rules|Maps: address/location/status|site: hotel info/policies/FAQ|Booking: pet/child rules|Trip: pet/child rules",
+      "accessed": "2026-12-18"
+    },
+    {
+      "url": "https://www.booking.com/hotel/jp/oiso-prince-hotel.html",
+      "supports": "Agoda: photos/rating/rules|Maps: address/location/status|site: hotel info/policies/FAQ|Booking: pet/child rules|Trip: pet/child rules",
+      "accessed": "2026-12-18"
+    },
+    {
+      "url": "https://www.trip.com/hotels/oiso-hotel-detail-3709631/oiso-prince-hotel",
+      "supports": "Agoda: photos/rating/rules|Maps: address/location/status|site: hotel info/policies/FAQ|Booking: pet/child rules|Trip: pet/child rules",
+      "accessed": "2026-12-18"
+    }
+  ],
+  "verified_by": "Samin",
+  "verified_on": "2026-12-18",
+  "updated": "2026-12-18",
+  "notes": "Check-in from 15:00 / check-out until 11:00 (Agoda). 6.92 km from centre. Agoda: service animals accepted; ordinary pets not allowed. Booking.com: no pets. Trip.com: no pets. Plan check: Mountain View Twin Room (Max 2 adults); children accepted; children aged 0-5 stay free on a checked plan; extra bed required for children. Booking.com and Trip.com checked. Extra point: ordinary hotel",
+  "name_en": "Oiso Prince Hotel",
+  "name_jp": "大磯プリンスホテル",
+  "categories": [
+    "anime-pilgrimage",
+    "general"
+  ],
+  "prefecture": "Kanagawa",
+  "city": "Hiratsuka",
+  "lat": 35.301393399999995,
+  "lng": 139.2804936,
+  "coord_source": "maps-link",
+  "agoda_hotel_id": 288816,
+  "guest_rating": {
+    "platform": "Agoda",
+    "score": 8.7,
+    "reviews": 1401,
+    "source_url": "https://www.agoda.com/oiso-prince-hotel/hotel/oiso-jp.html"
+  },
+  "booking": {
+    "booking_url": null,
+    "agoda_url": "https://www.agoda.com/oiso-prince-hotel/hotel/oiso-jp.html",
+    "trip_url": null,
+    "hotels_url": null
+  },
+  "anime_ids": [
+    "slam-dunk"
+  ],
+  "listed_on_stay": false,
+  "pet_friendly": false,
+  "allows_children": true,
+  "is_capsule": false,
+  "children_note": "Agoda: children of any age welcome. Agoda: extra beds/cots may be available on request and may cost extra. Booking.com: cribs/extra beds unavailable. Booking.com fine print: Please note that children under the age of 12 have limited access to spa facilities. Trip.com: For all room types, cribs and extra beds cannot be added.",
+  "gender_policy": "mixed",
+  "cluster_scores": [
+    {
+      "cluster_id": "c065",
+      "extra_direct": false,
+      "extra_points": 0
+    }
+  ],
+  "base_score": {
+    "D": 4.7,
+    "C": 0.2,
+    "A": 20,
+    "F": 0,
+    "R": 11.6,
+    "total": 36.5,
+    "computed_on": "2026-12-18"
+  }
+}

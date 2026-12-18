@@ -1,0 +1,68 @@
+{
+  "id": "aomori-iroha-ryokan",
+  "type": "hotel",
+  "country": "JP",
+  "status": "verified",
+  "sources": [
+    {
+      "url": "https://www.agoda.com/aomori-iroha-ryokan/hotel/aomori-jp.html",
+      "supports": "Agoda property page: rooms, photos, rating, house rules and times|Maps place page: address, category, location and open status",
+      "accessed": "2026-12-18"
+    },
+    {
+      "url": "https://www.google.com/maps/place/Iroha+Ryokan/@40.8285335,140.73627349999998,17z/data=!3m1!4b1!4m6!3m5!1s0x5f9b9f1fb213c089:0xf4abcbeeb3c4395c!8m2!3d40.8285335!4d140.73627349999998!16s%2Fg%2F1tdcrc9n?hl=en",
+      "supports": "Agoda property page: rooms, photos, rating, house rules and times|Maps place page: address, category, location and open status",
+      "accessed": "2026-12-18"
+    }
+  ],
+  "verified_by": "Samin",
+  "verified_on": "2026-12-18",
+  "updated": "2026-12-18",
+  "notes": "Check-in from 15:00 / check-out until 10:00 (Agoda). 33.61 km from centre. Agoda lists pets as not allowed. Agoda plan check: Japanese Style - Shared Bath (Max 2 adults); children are accepted on the checked plan; children must use an extra bed on the checked plan. Agoda rating 8.7 from 2224 reviews. Official property site not checked because Maps listed no usable site (no official website URL on Maps). Booking.com and Trip.com property pages did not return a usable matching page when checked. Photo evidence: Only pink-tiled shower/bath rooms and exterior signage are shown; no tatami, futon, shoji or manga visible.. Extra point: ordinary hotel",
+  "name_en": "Aomori Iroha Ryokan",
+  "categories": [
+    "anime-pilgrimage",
+    "general"
+  ],
+  "prefecture": "Aomori",
+  "city": "Hirosaki",
+  "lat": 40.8285335,
+  "lng": 140.73627349999998,
+  "coord_source": "maps-link",
+  "agoda_hotel_id": 299108,
+  "guest_rating": {
+    "platform": "Agoda",
+    "score": 8.8,
+    "reviews": 618,
+    "source_url": "https://www.agoda.com/aomori-iroha-ryokan/hotel/aomori-jp.html"
+  },
+  "booking": {
+    "booking_url": null,
+    "agoda_url": "https://www.agoda.com/aomori-iroha-ryokan/hotel/aomori-jp.html",
+    "trip_url": null,
+    "hotels_url": null
+  },
+  "anime_ids": [],
+  "listed_on_stay": false,
+  "pet_friendly": false,
+  "allows_children": true,
+  "is_capsule": false,
+  "children_note": "Agoda lists children of any age as welcome. Agoda adds: infants under 1 year stay free when sharing existing bedding; cot or crib availability depends on the room; children aged 1 must use an extra bed; extra beds may be requested from the property with possible extra charges.",
+  "gender_policy": "mixed",
+  "cluster_scores": [
+    {
+      "cluster_id": "c048",
+      "extra_direct": false,
+      "extra_points": 0
+    }
+  ],
+  "base_score": {
+    "D": 18.2,
+    "C": 0,
+    "A": 0,
+    "F": 0,
+    "R": 12,
+    "total": 30.2,
+    "computed_on": "2026-12-18"
+  }
+}

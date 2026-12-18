@@ -1,0 +1,75 @@
+{
+  "id": "masutomi-ryokan",
+  "type": "hotel",
+  "country": "JP",
+  "status": "verified",
+  "sources": [
+    {
+      "url": "https://www.agoda.com/hakone-yumoto-onsen-mamaneyu-masutomi-ryokan/hotel/hakone-jp.html",
+      "supports": "Agoda: photos/rating/times/house rules | Maps: address/category/location/open status | property site: pet/children rules",
+      "accessed": "2026-12-18"
+    },
+    {
+      "url": "https://www.google.com/maps/place/Masutomi+Ryokan/@35.2317298,139.0995573,17z/data=!3m1!4b1!4m6!3m5!1s0x6019a30a8b1da393:0xa77f1a29db65265b!8m2!3d35.2317298!4d139.0995573!16s%2Fg%2F1tj4ys05?hl=en",
+      "supports": "Agoda: photos/rating/times/house rules | Maps: address/category/location/open status | property site: pet/children rules",
+      "accessed": "2026-12-18"
+    },
+    {
+      "url": "http://www.mamaneyu.jp/",
+      "supports": "Agoda: photos/rating/times/house rules | Maps: address/category/location/open status | property site: pet/children rules",
+      "accessed": "2026-12-18"
+    }
+  ],
+  "verified_by": "Samin",
+  "verified_on": "2026-12-18",
+  "updated": "2026-12-18",
+  "notes": "Check-in from 15:00 / check-out until 10:00 (Maps). 0.40 km from centre. Agoda lists pets as not allowed. Agoda plan check: no bookable plan returned. Policy: Agoda and property site checked. Extra point: ryokan",
+  "name_en": "Masutomi Ryokan",
+  "categories": [
+    "anime-pilgrimage",
+    "ryokan"
+  ],
+  "prefecture": "Kanagawa",
+  "city": "Hakone",
+  "lat": 35.2317298,
+  "lng": 139.0995573,
+  "coord_source": "maps-link",
+  "agoda_hotel_id": 28177578,
+  "guest_rating": {
+    "platform": "Agoda",
+    "score": 9.3,
+    "reviews": 94,
+    "source_url": "https://www.agoda.com/hakone-yumoto-onsen-mamaneyu-masutomi-ryokan/hotel/hakone-jp.html"
+  },
+  "booking": {
+    "booking_url": null,
+    "agoda_url": "https://www.agoda.com/hakone-yumoto-onsen-mamaneyu-masutomi-ryokan/hotel/hakone-jp.html",
+    "trip_url": null,
+    "hotels_url": null
+  },
+  "anime_ids": [
+    "neon-genesis-evangelion"
+  ],
+  "listed_on_stay": false,
+  "pet_friendly": false,
+  "allows_children": true,
+  "is_capsule": false,
+  "children_note": "Agoda lists children of any age as welcome. Agoda adds: infant aged 0-2 stay free when sharing existing bedding; a cot or crib may be requested subject to availability; children aged 3-12 require an extra bed; an extra bed carries an additional charge. The property site adds that free child-stay conditions are mentioned.",
+  "gender_policy": "mixed",
+  "cluster_scores": [
+    {
+      "cluster_id": "c040",
+      "extra_direct": false,
+      "extra_points": 2
+    }
+  ],
+  "base_score": {
+    "D": 34.8,
+    "C": 4.8,
+    "A": 14.5,
+    "F": 0,
+    "R": 11.9,
+    "total": 66,
+    "computed_on": "2026-12-18"
+  }
+}

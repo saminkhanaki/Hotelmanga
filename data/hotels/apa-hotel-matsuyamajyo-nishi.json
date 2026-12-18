@@ -1,0 +1,76 @@
+{
+  "id": "apa-hotel-matsuyamajyo-nishi",
+  "type": "hotel",
+  "country": "JP",
+  "status": "verified",
+  "sources": [
+    {
+      "url": "https://www.agoda.com/apa-hotel-matsuyamajyo-nishi_4/hotel/matsuyama-jp.html",
+      "supports": "Agoda: photos/rating/times/house rules | Maps: address/category/location/open status | property site: pet/children rules",
+      "accessed": "2026-12-18"
+    },
+    {
+      "url": "https://www.google.com/maps/place/APA+HOTEL+MATSUYAMAJYO-NISHI/@33.84474,132.75851169999999,17z/data=!3m1!4b1!4m6!3m5!1s0x354fe59050d15a55:0x5694acc5c5c9ec51!8m2!3d33.84474!4d132.75851169999999!16s%2Fg%2F1pp2t_2n0?hl=en",
+      "supports": "Agoda: photos/rating/times/house rules | Maps: address/category/location/open status | property site: pet/children rules",
+      "accessed": "2026-12-18"
+    },
+    {
+      "url": "https://www.apahotel.com/hotel/chushikoku/ehime/matsuyamajyo-nishi/",
+      "supports": "Agoda: photos/rating/times/house rules | Maps: address/category/location/open status | property site: pet/children rules",
+      "accessed": "2026-12-18"
+    }
+  ],
+  "verified_by": "Samin",
+  "verified_on": "2026-12-18",
+  "updated": "2026-12-18",
+  "notes": "Check-in from 15:00 / check-out until 10:00 (Agoda). 40.54 km from centre. Agoda lists pets as not allowed. Service animals are welcome; ordinary pets are not. Agoda plan: Semi Double Room - Smoking (Max 2 adults); children allowed on plan; extra bed required for children. Policy: Agoda and property site checked. Extra point: ordinary hotel",
+  "name_en": "APA Hotel MatsuyamaJyo-Nishi",
+  "categories": [
+    "anime-pilgrimage",
+    "general"
+  ],
+  "prefecture": "Ehime",
+  "city": "Ozu",
+  "lat": 33.84474,
+  "lng": 132.75851169999999,
+  "coord_source": "maps-link",
+  "agoda_hotel_id": 503368,
+  "guest_rating": {
+    "platform": "Agoda",
+    "score": 7.7,
+    "reviews": 2503,
+    "source_url": "https://www.agoda.com/apa-hotel-matsuyamajyo-nishi_4/hotel/matsuyama-jp.html"
+  },
+  "booking": {
+    "booking_url": null,
+    "agoda_url": "https://www.agoda.com/apa-hotel-matsuyamajyo-nishi_4/hotel/matsuyama-jp.html",
+    "trip_url": null,
+    "hotels_url": null
+  },
+  "anime_ids": [
+    "spirited-away",
+    "suzume"
+  ],
+  "listed_on_stay": false,
+  "pet_friendly": false,
+  "allows_children": true,
+  "is_capsule": false,
+  "children_note": "Agoda lists children of any age as welcome. Agoda adds: infants under 1 year stay free when sharing existing bedding; a cot or crib may be requested subject to availability; children aged 1 and older require an extra bed; an extra bed carries an additional charge. The property site adds that co-sleeping rules are mentioned; free child-stay conditions are mentioned.",
+  "gender_policy": "mixed",
+  "cluster_scores": [
+    {
+      "cluster_id": "c038",
+      "extra_direct": false,
+      "extra_points": 0
+    }
+  ],
+  "base_score": {
+    "D": 33.7,
+    "C": 2.4,
+    "A": 8,
+    "F": 0,
+    "R": 7.3,
+    "total": 51.4,
+    "computed_on": "2026-12-18"
+  }
+}

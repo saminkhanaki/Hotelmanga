@@ -18,11 +18,21 @@
       "url": "https://www.booking.com/hotel/jp/ryokufuen-kiyoharu.en-gb.html",
       "supports": "hotel site: rooms and policies | Maps: address, category, rating and times | Booking.com: house rules",
       "accessed": "2026-12-17"
+    },
+    {
+      "url": "https://www.agoda.com/ryokufuen-kiyoharu_2/hotel/takayama-jp.html",
+      "supports": "Agoda: ID/rating/reviews/rules|Maps: location/status|site: policies",
+      "accessed": "2026-12-18"
+    },
+    {
+      "url": "https://www.google.com/maps/place/Ryokufuen+Kiyoharu/@36.1523985,137.248269,17z/data=!3m1!4b1!4m6!3m5!1s0x6002a4d14c341829:0x4935999325587e0b!8m2!3d36.1523985!4d137.248269!16s%2Fg%2F1tknkc1t?hl=en",
+      "supports": "Agoda: ID/rating/reviews/rules|Maps: location/status|site: policies",
+      "accessed": "2026-12-18"
     }
   ],
   "verified_by": "Samin",
-  "verified_on": "2026-12-17",
-  "updated": "2026-12-17",
+  "verified_on": "2026-12-18",
+  "updated": "2026-12-18",
   "notes": "Check-in 15:00 / check-out 10:00 (Booking.com). 10.82 km from centre. House rules: non-smoking. Extra point: ryokan",
   "name_en": "Ryokufuen Kiyoharu",
   "name_jp": "緑風苑 きよはる",
@@ -55,13 +65,18 @@
   "pet_friendly": false,
   "allows_children": true,
   "is_capsule": false,
-  "children_note": "Booking.com lists children of any age as welcome. No cots or extra beds.",
+  "children_note": "Agoda: all ages welcome. Agoda band Infant 0-0: free using existing bedding; cot may cost, subject to availability.; Agoda band Children 1-0: must use extra bed; cots on request;",
   "gender_policy": "mixed",
   "cluster_scores": [
     {
       "cluster_id": "c009",
       "extra_direct": false,
       "extra_points": 2
+    },
+    {
+      "cluster_id": "c073",
+      "extra_direct": false,
+      "extra_points": 3
     }
   ],
   "base_score": {

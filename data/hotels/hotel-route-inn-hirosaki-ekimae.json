@@ -1,0 +1,83 @@
+{
+  "id": "hotel-route-inn-hirosaki-ekimae",
+  "type": "hotel",
+  "country": "JP",
+  "status": "verified",
+  "sources": [
+    {
+      "url": "https://www.agoda.com/hotel-route-inn-hirosaki-ekimae/hotel/hirosaki-jp.html",
+      "supports": "Agoda property page: rooms, photos, rating, house rules and times|Maps place page: address, category, location and open status|property site: hotel information and policy pages|property site: pet and children rules|property site: pet and children rules",
+      "accessed": "2026-12-18"
+    },
+    {
+      "url": "https://www.google.com/maps/place/Hirosaki+Hotel/@40.5985781,140.48239949999999,17z/data=!3m1!4b1!4m6!3m5!1s0x5f9b01f26c6fb2dd:0x4f8c3b8bba2f5862!8m2!3d40.5985781!4d140.48239949999999!16s%2Fg%2F1tfql6gv?hl=en",
+      "supports": "Agoda property page: rooms, photos, rating, house rules and times|Maps place page: address, category, location and open status|property site: hotel information and policy pages|property site: pet and children rules|property site: pet and children rules",
+      "accessed": "2026-12-18"
+    },
+    {
+      "url": "https://www.route-inn.co.jp/hotel_list/aomori/index_hotel_id_258/",
+      "supports": "Agoda property page: rooms, photos, rating, house rules and times|Maps place page: address, category, location and open status|property site: hotel information and policy pages|property site: pet and children rules|property site: pet and children rules",
+      "accessed": "2026-12-18"
+    },
+    {
+      "url": "https://www.route-inn.co.jp/faq/",
+      "supports": "Agoda property page: rooms, photos, rating, house rules and times|Maps place page: address, category, location and open status|property site: hotel information and policy pages|property site: pet and children rules|property site: pet and children rules",
+      "accessed": "2026-12-18"
+    },
+    {
+      "url": "https://www.route-inn.co.jp/stay/stay_travel.php",
+      "supports": "Agoda property page: rooms, photos, rating, house rules and times|Maps place page: address, category, location and open status|property site: hotel information and policy pages|property site: pet and children rules|property site: pet and children rules",
+      "accessed": "2026-12-18"
+    }
+  ],
+  "verified_by": "Samin",
+  "verified_on": "2026-12-18",
+  "updated": "2026-12-18",
+  "notes": "Check-in from 15:00 / check-out until 10:00 (Agoda). 1.89 km from centre. The property site states pets are not accepted for stays; the property-site rule is used. Agoda plan check: Semi Double Room - Non-Smoking (Max 2 adults); some room options on the checked plans exclude children; children must use an extra bed on the checked plan. Agoda rating 8.2 from 1752 reviews. Booking.com and Trip.com property pages did not return a usable matching page when checked. Photo evidence: Business hotel exterior, twin room with ordinary beds, lobby, restaurant and bathhouse.. Extra point: ordinary hotel",
+  "name_en": "Hotel Route Inn Hirosaki Ekimae",
+  "categories": [
+    "anime-pilgrimage",
+    "general"
+  ],
+  "prefecture": "Aomori",
+  "city": "Hirosaki",
+  "lat": 40.5985781,
+  "lng": 140.48239949999999,
+  "coord_source": "maps-link",
+  "agoda_hotel_id": 267438,
+  "guest_rating": {
+    "platform": "Agoda",
+    "score": 8.2,
+    "reviews": 1493,
+    "source_url": "https://www.agoda.com/hotel-route-inn-hirosaki-ekimae/hotel/hirosaki-jp.html"
+  },
+  "booking": {
+    "booking_url": null,
+    "agoda_url": "https://www.agoda.com/hotel-route-inn-hirosaki-ekimae/hotel/hirosaki-jp.html",
+    "trip_url": null,
+    "hotels_url": null
+  },
+  "anime_ids": [],
+  "listed_on_stay": false,
+  "pet_friendly": false,
+  "allows_children": true,
+  "is_capsule": false,
+  "children_note": "Agoda lists children of any age as welcome. Agoda adds: infants under 1 year stay free when sharing existing bedding; cot or crib availability depends on the room; children aged 1 stay free when sharing existing bedding; extra beds may be requested from the property with possible extra charges. The property site mentions co-sleeping (bed-sharing) rules. The property site mentions free or reduced rates for young children. The property site gives child age bands or child rates.",
+  "gender_policy": "mixed",
+  "cluster_scores": [
+    {
+      "cluster_id": "c048",
+      "extra_direct": false,
+      "extra_points": 0
+    }
+  ],
+  "base_score": {
+    "D": 34.1,
+    "C": 1.3,
+    "A": 10,
+    "F": 0,
+    "R": 9.4,
+    "total": 54.8,
+    "computed_on": "2026-12-18"
+  }
+}

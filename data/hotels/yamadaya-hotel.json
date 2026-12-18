@@ -1,0 +1,91 @@
+{
+  "id": "yamadaya-hotel",
+  "type": "hotel",
+  "country": "JP",
+  "status": "verified",
+  "sources": [
+    {
+      "url": "https://www.agoda.com/yamadaya-hotel/hotel/fujikawaguchiko-jp.html",
+      "supports": "Agoda: photos/rating/rules|Maps: address/open status|site: hotel info|site: policy rules|Booking: rules",
+      "accessed": "2026-12-18"
+    },
+    {
+      "url": "https://www.google.com/maps/place/Yamadaya+Hotel/@35.491522599999996,138.60272709999998,17z/data=!3m1!4b1!4m6!3m5!1s0x601be68923f964dd:0x69d4ef3cfffa7ef6!8m2!3d35.491522599999996!4d138.60272709999998!16s%2Fg%2F1vc81wpp?hl=en",
+      "supports": "Agoda: photos/rating/rules|Maps: address/open status|site: hotel info|site: policy rules|Booking: rules",
+      "accessed": "2026-12-18"
+    },
+    {
+      "url": "https://shoujiko.com/",
+      "supports": "Agoda: photos/rating/rules|Maps: address/open status|site: hotel info|site: policy rules|Booking: rules",
+      "accessed": "2026-12-18"
+    },
+    {
+      "url": "https://shoujiko.com/guest_room.html",
+      "supports": "Agoda: photos/rating/rules|Maps: address/open status|site: hotel info|site: policy rules|Booking: rules",
+      "accessed": "2026-12-18"
+    },
+    {
+      "url": "https://www.booking.com/hotel/jp/yamadaya-hotel.html",
+      "supports": "Agoda: photos/rating/rules|Maps: address/open status|site: hotel info|site: policy rules|Booking: rules",
+      "accessed": "2026-12-18"
+    }
+  ],
+  "verified_by": "Samin",
+  "verified_on": "2026-12-18",
+  "updated": "2026-12-18",
+  "notes": "Check-in from 15:00 / check-out until 10:00 (Agoda). 57.47 km from centre. Agoda lists pets as allowed and Booking.com lists pets allowed on request with charges possibly applying. The property site pet page accepts dogs other than large dogs, cats and small animals; basic house training is required, Agoda plan: no bookable plan returned. Booking.com checked; Trip.com unmatched. Property site checked. Check-in from 15:00 / check-out until 10:00 (Agoda). 41.90 km from centre. Agoda lists pets as allowed and Booking.com lists pets allowed on request with charges possibly applying. The property site pet page accepts dogs other than large dogs, cats and small animals; basic house training is required, Agoda plan: no bookable plan returned. Booking.com checked; Trip.com unmatched. Property site checked. Extra point: strong ryokan",
+  "name_en": "Yamadaya Hotel",
+  "categories": [
+    "anime-pilgrimage",
+    "ryokan"
+  ],
+  "prefecture": "Nagano",
+  "city": "Iida",
+  "lat": 35.491522599999996,
+  "lng": 138.60272709999998,
+  "coord_source": "maps-link",
+  "agoda_hotel_id": 297771,
+  "guest_rating": {
+    "platform": "Agoda",
+    "score": 9,
+    "reviews": 1387,
+    "source_url": "https://www.agoda.com/yamadaya-hotel/hotel/fujikawaguchiko-jp.html"
+  },
+  "booking": {
+    "booking_url": null,
+    "agoda_url": "https://www.agoda.com/yamadaya-hotel/hotel/fujikawaguchiko-jp.html",
+    "trip_url": null,
+    "hotels_url": null
+  },
+  "anime_ids": [
+    "laid-back-camp",
+    "spirited-away"
+  ],
+  "listed_on_stay": false,
+  "pet_friendly": true,
+  "allows_children": true,
+  "is_capsule": false,
+  "children_note": "Agoda lists children of any age as welcome (infants under 1 stay free sharing existing bedding; children aged 1 must use an extra bed; cots depend on the room) and Booking.com lists children of all ages as welcome.",
+  "gender_policy": "mixed",
+  "cluster_scores": [
+    {
+      "cluster_id": "c062",
+      "extra_direct": false,
+      "extra_points": 3
+    },
+    {
+      "cluster_id": "c063",
+      "extra_direct": false,
+      "extra_points": 3
+    }
+  ],
+  "base_score": {
+    "D": 34,
+    "C": 1.5,
+    "A": 13,
+    "F": 0,
+    "R": 12.9,
+    "total": 61.3,
+    "computed_on": "2026-12-18"
+  }
+}

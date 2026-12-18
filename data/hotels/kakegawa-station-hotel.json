@@ -1,0 +1,101 @@
+{
+  "id": "kakegawa-station-hotel",
+  "type": "hotel",
+  "country": "JP",
+  "status": "verified",
+  "sources": [
+    {
+      "url": "https://www.agoda.com/kakegawa-station-hotel/hotel/hamamatsu-jp.html",
+      "supports": "Agoda: rooms/photos/rating/rules/times|Maps: address/category/location/open status|property site: hotel info and policies|Booking.com: house rules/pet/child rules|Trip.com: pet/child rules",
+      "accessed": "2026-12-18"
+    },
+    {
+      "url": "https://www.google.com/maps/place/Kakegawa+Station+Hotel/@34.7685023,138.0140712,17z/data=!3m1!4b1!4m6!3m5!1s0x601af993b8308983:0xdbbda18f49a25705!8m2!3d34.7685023!4d138.0140712!16s%2Fg%2F1vyn3y93?hl=en",
+      "supports": "Agoda: rooms/photos/rating/rules/times|Maps: address/category/location/open status|property site: hotel info and policies|Booking.com: house rules/pet/child rules|Trip.com: pet/child rules",
+      "accessed": "2026-12-18"
+    },
+    {
+      "url": "https://kuretake-inn.com/",
+      "supports": "Agoda: rooms/photos/rating/rules/times|Maps: address/category/location/open status|property site: hotel info and policies|Booking.com: house rules/pet/child rules|Trip.com: pet/child rules",
+      "accessed": "2026-12-18"
+    },
+    {
+      "url": "https://www.booking.com/hotel/jp/kakegawa-station.html?lang=en-us",
+      "supports": "Agoda: rooms/photos/rating/rules/times|Maps: address/category/location/open status|property site: hotel info and policies|Booking.com: house rules/pet/child rules|Trip.com: pet/child rules",
+      "accessed": "2026-12-18"
+    },
+    {
+      "url": "https://www.trip.com/hotels/kakegawa-hotel-detail-1643080/kakegawa-station-hotel",
+      "supports": "Agoda: rooms/photos/rating/rules/times|Maps: address/category/location/open status|property site: hotel info and policies|Booking.com: house rules/pet/child rules|Trip.com: pet/child rules",
+      "accessed": "2026-12-18"
+    },
+    {
+      "url": "https://kuretake-inn.com/form/longterm-stay",
+      "supports": "Agoda: photos/rating/rules|Maps: address/open status|site: hotel info|site: policy rules|Booking: rules|Trip: rules",
+      "accessed": "2026-12-18"
+    },
+    {
+      "url": "https://www.booking.com/hotel/jp/kakegawa-station.html",
+      "supports": "Agoda: photos/rating/rules|Maps: address/open status|site: hotel info|site: policy rules|Booking: rules|Trip: rules",
+      "accessed": "2026-12-18"
+    }
+  ],
+  "verified_by": "Samin",
+  "verified_on": "2026-12-18",
+  "updated": "2026-12-18",
+  "notes": "Check-in from 15:00 / check-out until 10:00 (Agoda). 7.77 km from centre. Agoda lists pets as not allowed. Booking.com also states pets are not allowed. Trip.com also states pets are not allowed. Agoda plan check: Semi-Double Room, Double Occupancy, Smoking, WiFi (Max 2 adults); children are accepted on the checked plan; children must use an extra bed on the checked plan. Booking.com and Trip.com checked. Check-in from 15:00 / check-out until 10:00 (Agoda). 67.38 km from centre. Agoda lists pets as not allowed. Booking.com also states pets are not allowed. Trip.com also states pets are not allowed. Agoda plan: Semi-Double Room, Double Occupancy, Smoking, WiFi (Max 2 adults); Booking.com and Trip.com checked. Property site checked. Extra point: manga; ordinary hotel",
+  "name_en": "Kakegawa Station Hotel",
+  "categories": [
+    "anime-pilgrimage",
+    "manga-sleepover"
+  ],
+  "prefecture": "Shizuoka",
+  "city": "Kakegawa",
+  "lat": 34.7685023,
+  "lng": 138.0140712,
+  "coord_source": "maps-link",
+  "agoda_hotel_id": 869553,
+  "guest_rating": {
+    "platform": "Agoda",
+    "score": 7.4,
+    "reviews": 422,
+    "source_url": "https://www.agoda.com/kakegawa-station-hotel/hotel/hamamatsu-jp.html"
+  },
+  "booking": {
+    "booking_url": null,
+    "agoda_url": "https://www.agoda.com/kakegawa-station-hotel/hotel/hamamatsu-jp.html",
+    "trip_url": null,
+    "hotels_url": null
+  },
+  "anime_ids": [
+    "hyouka",
+    "spirited-away"
+  ],
+  "listed_on_stay": false,
+  "pet_friendly": false,
+  "allows_children": true,
+  "is_capsule": false,
+  "children_note": "Agoda lists children of any age as welcome. Agoda adds: infants under 1 year stay free when sharing existing bedding; cot or crib availability depends on the room; children aged 1 stay free when sharing existing bedding;",
+  "gender_policy": "mixed",
+  "cluster_scores": [
+    {
+      "cluster_id": "c049",
+      "extra_direct": false,
+      "extra_points": 3
+    },
+    {
+      "cluster_id": "c062",
+      "extra_direct": false,
+      "extra_points": 0
+    }
+  ],
+  "base_score": {
+    "D": 31.1,
+    "C": 0.6,
+    "A": 18,
+    "F": 0,
+    "R": 6,
+    "total": 55.7,
+    "computed_on": "2026-12-18"
+  }
+}

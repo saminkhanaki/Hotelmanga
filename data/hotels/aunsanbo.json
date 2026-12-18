@@ -1,0 +1,90 @@
+{
+  "id": "aunsanbo",
+  "type": "hotel",
+  "country": "JP",
+  "status": "verified",
+  "sources": [
+    {
+      "url": "https://www.agoda.com/aunsanbo_2/hotel/tsuyama-jp.html",
+      "supports": "Agoda: photos/rating/rules/times|Maps: address/location/open status|site: hotel info/policies|site: pet/child rules|site: pet/child rules|Booking: pet/child rules",
+      "accessed": "2026-12-18"
+    },
+    {
+      "url": "https://www.google.com/maps/place/Aunsanbo+Terraced+Rice+Paddy/@34.945721999999996,133.91064169999999,17z/data=!3m1!4b1!4m6!3m5!1s0x355422fa2ad1105f:0x8cd4f0c5e6e71762!8m2!3d34.945721999999996!4d133.91064169999999!16s%2Fg%2F1tmpbs5c?hl=en",
+      "supports": "Agoda: photos/rating/rules/times|Maps: address/location/open status|site: hotel info/policies|site: pet/child rules|site: pet/child rules|Booking: pet/child rules",
+      "accessed": "2026-12-18"
+    },
+    {
+      "url": "https://aunsanbou.com/",
+      "supports": "Agoda: photos/rating/rules/times|Maps: address/location/open status|site: hotel info/policies|site: pet/child rules|site: pet/child rules|Booking: pet/child rules",
+      "accessed": "2026-12-18"
+    },
+    {
+      "url": "https://aunsanbou.com/rooms.php",
+      "supports": "Agoda: photos/rating/rules/times|Maps: address/location/open status|site: hotel info/policies|site: pet/child rules|site: pet/child rules|Booking: pet/child rules",
+      "accessed": "2026-12-18"
+    },
+    {
+      "url": "https://aunsanbou.com/stay.php",
+      "supports": "Agoda: photos/rating/rules/times|Maps: address/location/open status|site: hotel info/policies|site: pet/child rules|site: pet/child rules|Booking: pet/child rules",
+      "accessed": "2026-12-18"
+    },
+    {
+      "url": "https://www.booking.com/hotel/jp/aun-sanbou.html",
+      "supports": "Agoda: photos/rating/rules/times|Maps: address/location/open status|site: hotel info/policies|site: pet/child rules|site: pet/child rules|Booking: pet/child rules",
+      "accessed": "2026-12-18"
+    }
+  ],
+  "verified_by": "Samin",
+  "verified_on": "2026-12-18",
+  "updated": "2026-12-18",
+  "notes": "Check-in from 15:00 / check-out until 11:00 (Agoda). 31.20 km from centre. Agoda house rules state that pets are not allowed. Booking.com also states pets are not allowed. Agoda plan: Twin (Max 2 adults); children accepted; extra bed required. Booking.com checked; Trip.com unmatched. Child-rule conflict: see children_note. Extra point: ryokan",
+  "name_en": "Aunsanbo",
+  "categories": [
+    "anime-pilgrimage",
+    "ryokan"
+  ],
+  "prefecture": "Okayama",
+  "city": "Nagi",
+  "lat": 34.945721999999996,
+  "lng": 133.91064169999999,
+  "coord_source": "maps-link",
+  "agoda_hotel_id": 2801820,
+  "guest_rating": {
+    "platform": "Agoda",
+    "score": 9.7,
+    "reviews": 17,
+    "source_url": "https://www.agoda.com/aunsanbo_2/hotel/tsuyama-jp.html"
+  },
+  "booking": {
+    "booking_url": null,
+    "agoda_url": "https://www.agoda.com/aunsanbo_2/hotel/tsuyama-jp.html",
+    "trip_url": null,
+    "hotels_url": null
+  },
+  "anime_ids": [
+    "naruto"
+  ],
+  "listed_on_stay": false,
+  "pet_friendly": false,
+  "allows_children": true,
+  "is_capsule": false,
+  "children_note": "Agoda states children older than 12 years are welcome. Booking.com lists children as not allowed. Booking.com lists cribs and extra beds as unavailable.",
+  "gender_policy": "mixed",
+  "cluster_scores": [
+    {
+      "cluster_id": "c058",
+      "extra_direct": false,
+      "extra_points": 2
+    }
+  ],
+  "base_score": {
+    "D": 19.4,
+    "C": 0,
+    "A": 0,
+    "F": 0,
+    "R": 8.7,
+    "total": 28.1,
+    "computed_on": "2026-12-18"
+  }
+}

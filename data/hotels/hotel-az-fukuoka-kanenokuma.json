@@ -1,0 +1,75 @@
+{
+  "id": "hotel-az-fukuoka-kanenokuma",
+  "type": "hotel",
+  "country": "JP",
+  "status": "verified",
+  "sources": [
+    {
+      "url": "https://www.agoda.com/hotel-az-fukuoka-kanenokuma/hotel/fukuoka-jp.html",
+      "supports": "Agoda: rooms/photos/rating/rules/times|Maps: address/category/location/open status|property site: hotel info and policies",
+      "accessed": "2026-12-18"
+    },
+    {
+      "url": "https://www.google.com/maps/place/Hotel+AZ+Fukuoka+Kanenokuma/@33.5530958,130.4780685,17z/data=!3m1!4b1!4m6!3m5!1s0x35419a8419efeb1d:0x169f0d71375342e4!8m2!3d33.5530958!4d130.4780685!16s%2Fg%2F1td_wck9?hl=en",
+      "supports": "Agoda: rooms/photos/rating/rules/times|Maps: address/category/location/open status|property site: hotel info and policies",
+      "accessed": "2026-12-18"
+    },
+    {
+      "url": "https://www.az-hotel.com/kanenokuma/",
+      "supports": "Agoda: rooms/photos/rating/rules/times|Maps: address/category/location/open status|property site: hotel info and policies",
+      "accessed": "2026-12-18"
+    }
+  ],
+  "verified_by": "Samin",
+  "verified_on": "2026-12-18",
+  "updated": "2026-12-18",
+  "notes": "Check-in from 15:00 / check-out until 10:00 (Agoda). 7.40 km from centre. Agoda lists pets as not allowed. The property site mentions assistance or service dogs. Agoda plan check: no bookable plan returned. Booking.com and Trip.com unmatched. Extra point: ordinary hotel",
+  "name_en": "Hotel AZ Fukuoka Kanenokuma",
+  "categories": [
+    "anime-pilgrimage",
+    "general"
+  ],
+  "prefecture": "Fukuoka",
+  "city": "Dazaifu",
+  "lat": 33.5530958,
+  "lng": 130.4780685,
+  "coord_source": "maps-link",
+  "agoda_hotel_id": 272444,
+  "guest_rating": {
+    "platform": "Agoda",
+    "score": 7.2,
+    "reviews": 81,
+    "source_url": "https://www.agoda.com/hotel-az-fukuoka-kanenokuma/hotel/fukuoka-jp.html"
+  },
+  "booking": {
+    "booking_url": null,
+    "agoda_url": "https://www.agoda.com/hotel-az-fukuoka-kanenokuma/hotel/fukuoka-jp.html",
+    "trip_url": null,
+    "hotels_url": null
+  },
+  "anime_ids": [
+    "demon-slayer"
+  ],
+  "listed_on_stay": false,
+  "pet_friendly": false,
+  "allows_children": true,
+  "is_capsule": false,
+  "children_note": "Agoda lists children of any age as welcome (infants 0-5 and children 6-12 stay free sharing existing bedding; guests 13 and older count as adults; a cot is available on request and extra beds incur a charge). Trip.com/Booking.com also list children of all ages as welcome. The property site notes that co-sleeping must be noted in the booking or confirmed by phone and that some plans do not accept co-sleeping; unaccompanied minors need parental consent.",
+  "gender_policy": "mixed",
+  "cluster_scores": [
+    {
+      "cluster_id": "c052",
+      "extra_direct": false,
+      "extra_points": 0
+    }
+  ],
+  "base_score": {
+    "D": 2.6,
+    "C": 0.1,
+    "A": 8,
+    "F": 0,
+    "R": 4.2,
+    "total": 15,
+    "computed_on": "2026-12-18"
+  }
+}

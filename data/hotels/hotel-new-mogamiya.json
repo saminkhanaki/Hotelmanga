@@ -1,0 +1,75 @@
+{
+  "id": "hotel-new-mogamiya",
+  "type": "hotel",
+  "country": "JP",
+  "status": "verified",
+  "sources": [
+    {
+      "url": "https://www.agoda.com/hotel-new-mogamiya/hotel/yamagata-jp.html",
+      "supports": "Agoda: ID/rating/reviews/rules|Maps: location/status|site: policies",
+      "accessed": "2026-12-18"
+    },
+    {
+      "url": "https://www.google.com/maps/place/%E3%83%8B%E3%83%A5%E3%83%BC%E6%9C%80%E4%B8%8A%E5%B1%8B/@38.2496499,140.3294286,17z/data=!3m1!4b1!4m6!3m5!1s0x5f8bb75e95087727:0xbea4e878b3c6291c!8m2!3d38.2496499!4d140.3294286!16s%2Fg%2F11t_q6dz0r?hl=en",
+      "supports": "Agoda: ID/rating/reviews/rules|Maps: location/status|site: policies",
+      "accessed": "2026-12-18"
+    },
+    {
+      "url": "http://www.mogamiya.co.jp/",
+      "supports": "Agoda: ID/rating/reviews/rules|Maps: location/status|site: policies",
+      "accessed": "2026-12-18"
+    }
+  ],
+  "verified_by": "Samin",
+  "verified_on": "2026-12-18",
+  "updated": "2026-12-18",
+  "notes": "Check-in from 15:00 / out 10:00 (Agoda). 25.02 km from centre. Pets not allowed (Agoda). Plan: no bookable plan returned on the checked dates. Booking.com/Trip.com unmatched. Extra point: ryokan",
+  "name_en": "Hotel New Mogamiya",
+  "categories": [
+    "anime-pilgrimage",
+    "ryokan"
+  ],
+  "prefecture": "Yamagata",
+  "city": "Obanazawa",
+  "lat": 38.2496499,
+  "lng": 140.3294286,
+  "coord_source": "maps-link",
+  "agoda_hotel_id": 812562,
+  "guest_rating": {
+    "platform": "Agoda",
+    "score": 7.4,
+    "reviews": 737,
+    "source_url": "https://www.agoda.com/hotel-new-mogamiya/hotel/yamagata-jp.html"
+  },
+  "booking": {
+    "booking_url": null,
+    "agoda_url": "https://www.agoda.com/hotel-new-mogamiya/hotel/yamagata-jp.html",
+    "trip_url": null,
+    "hotels_url": null
+  },
+  "anime_ids": [
+    "spirited-away"
+  ],
+  "listed_on_stay": false,
+  "pet_friendly": false,
+  "allows_children": true,
+  "is_capsule": false,
+  "children_note": "Agoda: all ages welcome. Agoda: extra beds on request may cost.",
+  "gender_policy": "mixed",
+  "cluster_scores": [
+    {
+      "cluster_id": "c075",
+      "extra_direct": false,
+      "extra_points": 2
+    }
+  ],
+  "base_score": {
+    "D": 22.5,
+    "C": 0.1,
+    "A": 20,
+    "F": 0,
+    "R": 6,
+    "total": 48.6,
+    "computed_on": "2026-12-18"
+  }
+}

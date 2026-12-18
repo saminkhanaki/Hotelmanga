@@ -1,0 +1,83 @@
+{
+  "id": "hotel-mystays-aomori-station",
+  "type": "hotel",
+  "country": "JP",
+  "status": "verified",
+  "sources": [
+    {
+      "url": "https://www.agoda.com/hotel-mystays-aomori-station/hotel/aomori-jp.html",
+      "supports": "Agoda property page: rooms, photos, rating, house rules and times|Maps place page: address, category, location and open status|property site: hotel information and policy pages|property site: pet and children rules|property site: pet and children rules",
+      "accessed": "2026-12-18"
+    },
+    {
+      "url": "https://www.google.com/maps/place/HOTEL+MYSTAYS+Aomori+Station/@40.827042,140.73748899999998,17z/data=!3m1!4b1!4m6!3m5!1s0x5f9b9f1e888075d9:0xb4691c47d840431b!8m2!3d40.827042!4d140.73748899999998!16s%2Fg%2F1tdd9pgs?hl=en",
+      "supports": "Agoda property page: rooms, photos, rating, house rules and times|Maps place page: address, category, location and open status|property site: hotel information and policy pages|property site: pet and children rules|property site: pet and children rules",
+      "accessed": "2026-12-18"
+    },
+    {
+      "url": "https://iconia.co.jp/hotel-mystays-aomori-station-aomori/",
+      "supports": "Agoda property page: rooms, photos, rating, house rules and times|Maps place page: address, category, location and open status|property site: hotel information and policy pages|property site: pet and children rules|property site: pet and children rules",
+      "accessed": "2026-12-18"
+    },
+    {
+      "url": "https://iconia.co.jp/onsen",
+      "supports": "Agoda property page: rooms, photos, rating, house rules and times|Maps place page: address, category, location and open status|property site: hotel information and policy pages|property site: pet and children rules|property site: pet and children rules",
+      "accessed": "2026-12-18"
+    },
+    {
+      "url": "https://iconia.co.jp/hotel-mystays-aomori-station-aomori",
+      "supports": "Agoda property page: rooms, photos, rating, house rules and times|Maps place page: address, category, location and open status|property site: hotel information and policy pages|property site: pet and children rules|property site: pet and children rules",
+      "accessed": "2026-12-18"
+    }
+  ],
+  "verified_by": "Samin",
+  "verified_on": "2026-12-18",
+  "updated": "2026-12-18",
+  "notes": "Check-in from 15:00 / check-out until 11:00 (Agoda). 33.56 km from centre. Agoda lists pets as not allowed. The opened chain page contained generic group dog-room information but did not confirm pet rooms at this property; the Agoda rule is used. Agoda plan check: Standard Double Room - Non-Smoking (Max 2 adults); children are accepted on the checked plan; children must use an extra bed on the checked plan. Agoda rating 8.6 from 3500 reviews. Booking.com and Trip.com property pages did not return a usable matching page when checked. Photo evidence: Modern lobby, restaurant and triple room with ordinary beds.. Extra point: ordinary hotel",
+  "name_en": "HOTEL MYSTAYS Aomori Station",
+  "categories": [
+    "anime-pilgrimage",
+    "general"
+  ],
+  "prefecture": "Aomori",
+  "city": "Hirosaki",
+  "lat": 40.827042,
+  "lng": 140.73748899999998,
+  "coord_source": "maps-link",
+  "agoda_hotel_id": 7030973,
+  "guest_rating": {
+    "platform": "Agoda",
+    "score": 8.7,
+    "reviews": 2972,
+    "source_url": "https://www.agoda.com/hotel-mystays-aomori-station/hotel/aomori-jp.html"
+  },
+  "booking": {
+    "booking_url": null,
+    "agoda_url": "https://www.agoda.com/hotel-mystays-aomori-station/hotel/aomori-jp.html",
+    "trip_url": null,
+    "hotels_url": null
+  },
+  "anime_ids": [],
+  "listed_on_stay": false,
+  "pet_friendly": false,
+  "allows_children": true,
+  "is_capsule": false,
+  "children_note": "Agoda lists children of any age as welcome. The property site mentions co-sleeping (bed-sharing) rules. The property site mentions crib or baby-bed information. The property site mentions extra-bed information. The property site mentions free or reduced rates for young children.",
+  "gender_policy": "mixed",
+  "cluster_scores": [
+    {
+      "cluster_id": "c048",
+      "extra_direct": false,
+      "extra_points": 0
+    }
+  ],
+  "base_score": {
+    "D": 18.2,
+    "C": 0,
+    "A": 0,
+    "F": 0,
+    "R": 11.6,
+    "total": 29.8,
+    "computed_on": "2026-12-18"
+  }
+}

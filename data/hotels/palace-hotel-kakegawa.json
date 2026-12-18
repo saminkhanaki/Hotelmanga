@@ -1,0 +1,85 @@
+{
+  "id": "palace-hotel-kakegawa",
+  "type": "hotel",
+  "country": "JP",
+  "status": "verified",
+  "sources": [
+    {
+      "url": "https://www.agoda.com/palace-hotel-kakegawa/hotel/hamamatsu-jp.html",
+      "supports": "Agoda: rooms/photos/rating/rules/times|Maps: address/category/location/open status|property site: hotel info and policies|Booking.com: house rules/pet/child rules|Trip.com: pet/child rules",
+      "accessed": "2026-12-18"
+    },
+    {
+      "url": "https://www.google.com/maps/place/Palace+Hotel+Kakegawa/@34.7651034,138.0147209,17z/data=!3m1!4b1!4m6!3m5!1s0x601af99347a7cf5d:0x1d272c3b2e95f2dc!8m2!3d34.7651034!4d138.0147209!16s%2Fg%2F1tmqrfb5?hl=en",
+      "supports": "Agoda: rooms/photos/rating/rules/times|Maps: address/category/location/open status|property site: hotel info and policies|Booking.com: house rules/pet/child rules|Trip.com: pet/child rules",
+      "accessed": "2026-12-18"
+    },
+    {
+      "url": "https://breezbay-group.com/kakegawa-ph/",
+      "supports": "Agoda: rooms/photos/rating/rules/times|Maps: address/category/location/open status|property site: hotel info and policies|Booking.com: house rules/pet/child rules|Trip.com: pet/child rules",
+      "accessed": "2026-12-18"
+    },
+    {
+      "url": "https://www.booking.com/hotel/jp/paresuhoterugua-chuan.html?lang=en-us",
+      "supports": "Agoda: rooms/photos/rating/rules/times|Maps: address/category/location/open status|property site: hotel info and policies|Booking.com: house rules/pet/child rules|Trip.com: pet/child rules",
+      "accessed": "2026-12-18"
+    },
+    {
+      "url": "https://www.trip.com/hotels/kakegawa-hotel-detail-8172700/palace-hotel-kakegawa",
+      "supports": "Agoda: rooms/photos/rating/rules/times|Maps: address/category/location/open status|property site: hotel info and policies|Booking.com: house rules/pet/child rules|Trip.com: pet/child rules",
+      "accessed": "2026-12-18"
+    }
+  ],
+  "verified_by": "Samin",
+  "verified_on": "2026-12-18",
+  "updated": "2026-12-18",
+  "notes": "Check-in from 15:00 / check-out until 10:00 (Agoda). 8.12 km from centre. Agoda house rules state that pets are not allowed. The property site mentions assistance or service dogs. Booking.com also states pets are not allowed. Trip.com also states pets are not allowed. Agoda plan check: Standard Twin Room-Non-Smoking (Max 2 adults); children are accepted on the checked plan; children must use an extra bed on the checked plan. Booking.com and Trip.com checked. Extra point: ordinary hotel",
+  "name_en": "Palace Hotel Kakegawa",
+  "categories": [
+    "anime-pilgrimage",
+    "general"
+  ],
+  "prefecture": "Shizuoka",
+  "city": "Kakegawa",
+  "lat": 34.7651034,
+  "lng": 138.0147209,
+  "coord_source": "maps-link",
+  "agoda_hotel_id": 62507186,
+  "guest_rating": {
+    "platform": "Agoda",
+    "score": 7.4,
+    "reviews": 188,
+    "source_url": "https://www.agoda.com/palace-hotel-kakegawa/hotel/hamamatsu-jp.html"
+  },
+  "booking": {
+    "booking_url": null,
+    "agoda_url": "https://www.agoda.com/palace-hotel-kakegawa/hotel/hamamatsu-jp.html",
+    "trip_url": null,
+    "hotels_url": null
+  },
+  "anime_ids": [
+    "hyouka"
+  ],
+  "listed_on_stay": false,
+  "pet_friendly": false,
+  "allows_children": true,
+  "is_capsule": false,
+  "children_note": "Agoda house rules allow children of any age and state that no cots or extra beds are added. Booking.com and Trip.com also list children of all ages as welcome; the property site advertises a family plan with an extra bed in the deluxe twin. Booking.com lists cribs and extra beds as unavailable. Trip.com: Extra bed policies vary according to room type. Please refer to the relevant room type policy. For crib policies, please contact the hotel.",
+  "gender_policy": "mixed",
+  "cluster_scores": [
+    {
+      "cluster_id": "c049",
+      "extra_direct": false,
+      "extra_points": 0
+    }
+  ],
+  "base_score": {
+    "D": 30.9,
+    "C": 0.5,
+    "A": 20,
+    "F": 0,
+    "R": 5.7,
+    "total": 57.1,
+    "computed_on": "2026-12-18"
+  }
+}

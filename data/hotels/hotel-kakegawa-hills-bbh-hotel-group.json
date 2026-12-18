@@ -1,0 +1,85 @@
+{
+  "id": "hotel-kakegawa-hills-bbh-hotel-group",
+  "type": "hotel",
+  "country": "JP",
+  "status": "verified",
+  "sources": [
+    {
+      "url": "https://www.agoda.com/kakegawa-business-hotel-ekinan-inn/hotel/hamamatsu-jp.html",
+      "supports": "Agoda: rooms/photos/rating/rules/times|Maps: address/category/location/open status|property site: hotel info and policies|Booking.com: house rules/pet/child rules|Trip.com: pet/child rules",
+      "accessed": "2026-12-18"
+    },
+    {
+      "url": "https://www.google.com/maps/place/Hotel+Kakegawa+Hills/@34.7669254,138.0150816,17z/data=!3m1!4b1!4m6!3m5!1s0x601af9939d8e53a9:0xca249d3ca93ece61!8m2!3d34.7669254!4d138.0150816!16s%2Fg%2F1tngqbw0?hl=en",
+      "supports": "Agoda: rooms/photos/rating/rules/times|Maps: address/category/location/open status|property site: hotel info and policies|Booking.com: house rules/pet/child rules|Trip.com: pet/child rules",
+      "accessed": "2026-12-18"
+    },
+    {
+      "url": "https://breezbay-group.com/kakegawa-hills/",
+      "supports": "Agoda: rooms/photos/rating/rules/times|Maps: address/category/location/open status|property site: hotel info and policies|Booking.com: house rules/pet/child rules|Trip.com: pet/child rules",
+      "accessed": "2026-12-18"
+    },
+    {
+      "url": "https://www.booking.com/hotel/jp/kakegawa-business-ekinan-inn.html?lang=en-us",
+      "supports": "Agoda: rooms/photos/rating/rules/times|Maps: address/category/location/open status|property site: hotel info and policies|Booking.com: house rules/pet/child rules|Trip.com: pet/child rules",
+      "accessed": "2026-12-18"
+    },
+    {
+      "url": "https://www.trip.com/hotels/kakegawa-hotel-detail-106709851/hotel-kakegawa-hills",
+      "supports": "Agoda: rooms/photos/rating/rules/times|Maps: address/category/location/open status|property site: hotel info and policies|Booking.com: house rules/pet/child rules|Trip.com: pet/child rules",
+      "accessed": "2026-12-18"
+    }
+  ],
+  "verified_by": "Samin",
+  "verified_on": "2026-12-18",
+  "updated": "2026-12-18",
+  "notes": "Check-in from 16:00 / check-out until 10:00 (Agoda). 7.97 km from centre. Agoda lists pets as not allowed. Booking.com also states pets are not allowed. Agoda plan check: Semi-double room, Smoking (Double occupancy (2 persons per room)) (Max 2 adults); children are accepted on the checked plan; children must use an extra bed on the checked plan. Booking.com and Trip.com checked. Extra point: manga",
+  "name_en": "Hotel Kakegawa Hills - BBH Hotel Group",
+  "categories": [
+    "anime-pilgrimage",
+    "manga-sleepover"
+  ],
+  "prefecture": "Shizuoka",
+  "city": "Kakegawa",
+  "lat": 34.7669254,
+  "lng": 138.0150816,
+  "coord_source": "maps-link",
+  "agoda_hotel_id": 1235482,
+  "guest_rating": {
+    "platform": "Agoda",
+    "score": 7.4,
+    "reviews": 242,
+    "source_url": "https://www.agoda.com/kakegawa-business-hotel-ekinan-inn/hotel/hamamatsu-jp.html"
+  },
+  "booking": {
+    "booking_url": null,
+    "agoda_url": "https://www.agoda.com/kakegawa-business-hotel-ekinan-inn/hotel/hamamatsu-jp.html",
+    "trip_url": null,
+    "hotels_url": null
+  },
+  "anime_ids": [
+    "hyouka"
+  ],
+  "listed_on_stay": false,
+  "pet_friendly": false,
+  "allows_children": true,
+  "is_capsule": false,
+  "children_note": "Agoda lists children of any age as welcome (ages 0-5 require an extra bed at a charge; guests 6 and older count as adults). Booking.com and Trip.com also list children as welcome; Booking.com states age 6 and above is charged as adults. Booking.com states children aged 6 and above are charged as adults. Booking.com lists cribs and extra beds as unavailable. Booking.com fine print: The fine print Must-know information for guests at this property See availability Please be informed that child rates are applicable. Trip.com: For all room types, cribs and extra beds cannot be added.",
+  "gender_policy": "mixed",
+  "cluster_scores": [
+    {
+      "cluster_id": "c049",
+      "extra_direct": false,
+      "extra_points": 3
+    }
+  ],
+  "base_score": {
+    "D": 31,
+    "C": 0.5,
+    "A": 18,
+    "F": 0,
+    "R": 5.9,
+    "total": 55.5,
+    "computed_on": "2026-12-18"
+  }
+}

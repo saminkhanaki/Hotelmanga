@@ -1,0 +1,78 @@
+{
+  "id": "iya-kankou-ryokan",
+  "type": "hotel",
+  "country": "JP",
+  "status": "verified",
+  "sources": [
+    {
+      "url": "https://www.agoda.com/iya-kanko-ryokan_2/hotel/tokushima-jp.html",
+      "supports": "Agoda: rooms/photos/rating/rules/times|Maps: address/category/location/open status|property site: hotel info and policies|Booking.com: house rules/pet/child rules",
+      "accessed": "2026-12-18"
+    },
+    {
+      "url": "https://www.google.com/maps/place/Iya+Kanko+Ryokan/@33.875430099999996,133.8340038,17z/data=!3m1!4b1!4m6!3m5!1s0x355226d37f1df56d:0xac2a4fc0379b9370!8m2!3d33.875430099999996!4d133.8340038!16s%2Fg%2F1tfsktgm?hl=en",
+      "supports": "Agoda: rooms/photos/rating/rules/times|Maps: address/category/location/open status|property site: hotel info and policies|Booking.com: house rules/pet/child rules",
+      "accessed": "2026-12-18"
+    },
+    {
+      "url": "https://iyakankouryokan.com/",
+      "supports": "Agoda: rooms/photos/rating/rules/times|Maps: address/category/location/open status|property site: hotel info and policies|Booking.com: house rules/pet/child rules",
+      "accessed": "2026-12-18"
+    },
+    {
+      "url": "https://www.booking.com/hotel/jp/iyakankouryokan.html?lang=en-us",
+      "supports": "Agoda: rooms/photos/rating/rules/times|Maps: address/category/location/open status|property site: hotel info and policies|Booking.com: house rules/pet/child rules",
+      "accessed": "2026-12-18"
+    }
+  ],
+  "verified_by": "Samin",
+  "verified_on": "2026-12-18",
+  "updated": "2026-12-18",
+  "notes": "Check-in from 15:00 / check-out until 10:00 (Agoda). 0.14 km from centre. Agoda lists pets as not allowed. Booking.com also states pets are not allowed. Agoda plan check: 6-tatami-mat Japanese room (Main building, Regular floor, Regular, Non-smoking, (Max 2 adults); children are accepted on the checked plan; children must use an extra bed on the checked plan. Booking.com checked; Trip.com unmatched. Extra point: strong ryokan",
+  "name_en": "Iya Kankou Ryokan",
+  "categories": [
+    "anime-pilgrimage",
+    "ryokan"
+  ],
+  "prefecture": "Tokushima",
+  "city": "Miyoshi",
+  "lat": 33.875430099999996,
+  "lng": 133.8340038,
+  "coord_source": "maps-link",
+  "agoda_hotel_id": 37856149,
+  "guest_rating": {
+    "platform": "Agoda",
+    "score": 9.1,
+    "reviews": 94,
+    "source_url": "https://www.agoda.com/iya-kanko-ryokan_2/hotel/tokushima-jp.html"
+  },
+  "booking": {
+    "booking_url": null,
+    "agoda_url": "https://www.agoda.com/iya-kanko-ryokan_2/hotel/tokushima-jp.html",
+    "trip_url": null,
+    "hotels_url": null
+  },
+  "anime_ids": [],
+  "listed_on_stay": false,
+  "pet_friendly": false,
+  "allows_children": true,
+  "is_capsule": false,
+  "children_note": "Agoda lists children of any age as welcome. Booking.com lists cribs and extra beds as unavailable.",
+  "gender_policy": "mixed",
+  "cluster_scores": [
+    {
+      "cluster_id": "c051",
+      "extra_direct": false,
+      "extra_points": 3
+    }
+  ],
+  "base_score": {
+    "D": 34.9,
+    "C": 1.5,
+    "A": 20,
+    "F": 0,
+    "R": 11.2,
+    "total": 67.6,
+    "computed_on": "2026-12-18"
+  }
+}

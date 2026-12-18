@@ -1,0 +1,69 @@
+{
+  "id": "kenji-no-yado",
+  "type": "hotel",
+  "country": "JP",
+  "status": "verified",
+  "sources": [
+    {
+      "url": "https://www.agoda.com/kenji-no-yado/hotel/default-city-km.html",
+      "supports": "Agoda: photos/rating/times/house rules | Maps: address/category/location/open status",
+      "accessed": "2026-12-18"
+    },
+    {
+      "url": "https://www.google.com/maps/place/Kenji-no-Yado/@39.406803,141.168698,17z/data=!3m1!4b1!4m6!3m5!1s0x5f8f608545dd9d5d:0xd0ac885eb1855557!8m2!3d39.406803!4d141.168698!16s%2Fg%2F1v27v9zr?hl=en",
+      "supports": "Agoda: photos/rating/times/house rules | Maps: address/category/location/open status",
+      "accessed": "2026-12-18"
+    }
+  ],
+  "verified_by": "Samin",
+  "verified_on": "2026-12-18",
+  "updated": "2026-12-18",
+  "notes": "Check-in from 16:00 / check-out until 09:00 (Agoda). 68.02 km from centre. Agoda lists pets as not allowed. Agoda plan check: no bookable plan returned. Policy: Agoda checked; no usable property site found on Maps. Extra point: strong ryokan",
+  "name_en": "Kenji no Yado",
+  "categories": [
+    "anime-pilgrimage",
+    "ryokan"
+  ],
+  "prefecture": "Iwate",
+  "city": "Yamada",
+  "lat": 39.406803,
+  "lng": 141.168698,
+  "coord_source": "maps-link",
+  "agoda_hotel_id": 9068791,
+  "guest_rating": {
+    "platform": "Agoda",
+    "score": 8.8,
+    "reviews": 204,
+    "source_url": "https://www.agoda.com/kenji-no-yado/hotel/default-city-km.html"
+  },
+  "booking": {
+    "booking_url": null,
+    "agoda_url": "https://www.agoda.com/kenji-no-yado/hotel/default-city-km.html",
+    "trip_url": null,
+    "hotels_url": null
+  },
+  "anime_ids": [
+    "suzume"
+  ],
+  "listed_on_stay": false,
+  "pet_friendly": false,
+  "is_capsule": false,
+  "children_note": "No children policy or age rule found on Agoda, the hotel website, Booking.com, Trip.com or Maps.",
+  "gender_policy": "mixed",
+  "cluster_scores": [
+    {
+      "cluster_id": "c043",
+      "extra_direct": false,
+      "extra_points": 3
+    }
+  ],
+  "base_score": {
+    "D": 1,
+    "C": 0,
+    "A": 0,
+    "F": 0,
+    "R": 11.6,
+    "total": 12.5,
+    "computed_on": "2026-12-18"
+  }
+}

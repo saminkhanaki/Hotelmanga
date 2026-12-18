@@ -1,0 +1,81 @@
+{
+  "id": "kannawaso",
+  "type": "hotel",
+  "country": "JP",
+  "status": "verified",
+  "sources": [
+    {
+      "url": "https://www.agoda.com/kannawaso/hotel/beppu-jp.html",
+      "supports": "Agoda: photos/rating/rules|Maps: address/location/status|site: hotel info/policies/FAQ|Booking: pet/child rules",
+      "accessed": "2026-12-18"
+    },
+    {
+      "url": "https://www.google.com/maps/place/Kannawaso/@33.3162275,131.478919,17z/data=!3m1!4b1!4m6!3m5!1s0x3546a79f8056d7c3:0x8af2ae1906cf71a6!8m2!3d33.3162275!4d131.478919!16s%2Fg%2F1tgcpn_x?hl=en",
+      "supports": "Agoda: photos/rating/rules|Maps: address/location/status|site: hotel info/policies/FAQ|Booking: pet/child rules",
+      "accessed": "2026-12-18"
+    },
+    {
+      "url": "https://kannawasou.com/",
+      "supports": "Agoda: photos/rating/rules|Maps: address/location/status|site: hotel info/policies/FAQ|Booking: pet/child rules",
+      "accessed": "2026-12-18"
+    },
+    {
+      "url": "https://www.booking.com/hotel/jp/kannawaso.html",
+      "supports": "Agoda: photos/rating/rules|Maps: address/location/status|site: hotel info/policies/FAQ|Booking: pet/child rules",
+      "accessed": "2026-12-18"
+    }
+  ],
+  "verified_by": "Samin",
+  "verified_on": "2026-12-18",
+  "updated": "2026-12-18",
+  "notes": "Check-in from 15:00 / check-out until 10:00 (Agoda). 1.93 km from centre. Pets not allowed (Agoda). Booking.com: no pets. Plan check: Japanese-Style Room with Shared Bathroom (Max 2 adults); children accepted; extra bed required for children. Booking.com checked; Trip.com unmatched. Extra point: strong ryokan",
+  "name_en": "Kannawaso",
+  "name_jp": "別府鉄輪温泉 かんなわ荘",
+  "categories": [
+    "anime-pilgrimage",
+    "ryokan"
+  ],
+  "prefecture": "Oita",
+  "city": "Beppu",
+  "lat": 33.3162275,
+  "lng": 131.478919,
+  "coord_source": "maps-link",
+  "agoda_hotel_id": 1217711,
+  "guest_rating": {
+    "platform": "Agoda",
+    "score": 8.4,
+    "reviews": 21,
+    "source_url": "https://www.agoda.com/kannawaso/hotel/beppu-jp.html"
+  },
+  "booking": {
+    "booking_url": null,
+    "agoda_url": "https://www.agoda.com/kannawaso/hotel/beppu-jp.html",
+    "trip_url": null,
+    "hotels_url": null
+  },
+  "anime_ids": [
+    "demon-slayer"
+  ],
+  "listed_on_stay": false,
+  "pet_friendly": false,
+  "allows_children": true,
+  "is_capsule": false,
+  "children_note": "Agoda and Booking.com welcome children of all ages; the property site accepts children and allows co-sleeping up to age 6 (excluding elementary-school children) up to the number of adults, with every co-sleeping child counted in the booking. Check-in 15:00-21:00 and check-out 10:00, and dinner-plan guests must arrive by 18:00 (property site).",
+  "gender_policy": "mixed",
+  "cluster_scores": [
+    {
+      "cluster_id": "c070",
+      "extra_direct": false,
+      "extra_points": 3
+    }
+  ],
+  "base_score": {
+    "D": 34,
+    "C": 2.2,
+    "A": 20,
+    "F": 0,
+    "R": 6.3,
+    "total": 62.6,
+    "computed_on": "2026-12-18"
+  }
+}

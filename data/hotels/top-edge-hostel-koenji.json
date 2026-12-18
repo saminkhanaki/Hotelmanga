@@ -1,0 +1,75 @@
+{
+  "id": "top-edge-hostel-koenji",
+  "type": "hotel",
+  "country": "JP",
+  "status": "verified",
+  "sources": [
+    {
+      "url": "https://www.agoda.com/top-edge-hostel-koenji/hotel/tokyo-jp.html",
+      "supports": "Agoda: photos/rating/times/house rules | Maps: address/category/location/open status | property site: pet/children rules",
+      "accessed": "2026-12-18"
+    },
+    {
+      "url": "https://www.google.com/maps/place/Top+Edge+Hostel+K%C5%8Denji/@35.700519799999995,139.6475479,17z/data=!3m1!4b1!4m6!3m5!1s0x6018f3bf02954ed1:0xf8b897136ae168cb!8m2!3d35.700519799999995!4d139.6475479!16s%2Fg%2F11gm80n0n2?hl=en",
+      "supports": "Agoda: photos/rating/times/house rules | Maps: address/category/location/open status | property site: pet/children rules",
+      "accessed": "2026-12-18"
+    },
+    {
+      "url": "https://topedge.jp/",
+      "supports": "Agoda: photos/rating/times/house rules | Maps: address/category/location/open status | property site: pet/children rules",
+      "accessed": "2026-12-18"
+    }
+  ],
+  "verified_by": "Samin",
+  "verified_on": "2026-12-18",
+  "updated": "2026-12-18",
+  "notes": "Check-in from 15:00 / check-out until 14:00 (Agoda). 1.21 km from centre. Agoda lists pets as not allowed. Agoda plan check: no bookable plan returned. Policy: Agoda and property site checked. Extra point: design theme",
+  "name_en": "TOP EDGE HOSTEL Koenji",
+  "categories": [
+    "anime-pilgrimage",
+    "character-themed"
+  ],
+  "prefecture": "Tokyo",
+  "city": "Suginami",
+  "lat": 35.700519799999995,
+  "lng": 139.6475479,
+  "coord_source": "maps-link",
+  "agoda_hotel_id": 27848303,
+  "guest_rating": {
+    "platform": "Agoda",
+    "score": 7.3,
+    "reviews": 192,
+    "source_url": "https://www.agoda.com/top-edge-hostel-koenji/hotel/tokyo-jp.html"
+  },
+  "booking": {
+    "booking_url": null,
+    "agoda_url": "https://www.agoda.com/top-edge-hostel-koenji/hotel/tokyo-jp.html",
+    "trip_url": null,
+    "hotels_url": null
+  },
+  "anime_ids": [
+    "weathering-with-you"
+  ],
+  "listed_on_stay": false,
+  "pet_friendly": false,
+  "allows_children": false,
+  "is_capsule": false,
+  "children_note": "Agoda states that children are not allowed at this property.",
+  "gender_policy": "mixed",
+  "cluster_scores": [
+    {
+      "cluster_id": "c042",
+      "extra_direct": false,
+      "extra_points": 1
+    }
+  ],
+  "base_score": {
+    "D": 38.2,
+    "C": 10,
+    "A": 12,
+    "F": 0,
+    "R": 4.5,
+    "total": 64.7,
+    "computed_on": "2026-12-18"
+  }
+}

@@ -1,0 +1,80 @@
+{
+  "id": "guest-house-kyotoabiya",
+  "type": "hotel",
+  "country": "JP",
+  "status": "verified",
+  "sources": [
+    {
+      "url": "https://www.agoda.com/guest-house-kyotoabiya/hotel/kyoto-jp.html",
+      "supports": "Agoda: photos/rating/rules|Maps: address/open status|site: hotel info|site: policy rules",
+      "accessed": "2026-12-18"
+    },
+    {
+      "url": "https://www.google.com/maps/place/Guest+House+Kyoto+Abiya/@35.0171109,135.7686931,17z/data=!3m1!4b1!4m6!3m5!1s0x6001088b0a77adc1:0x7b897d5bdd20c7a7!8m2!3d35.0171109!4d135.7686931!16s%2Fg%2F11c20t3gzc?hl=en",
+      "supports": "Agoda: photos/rating/rules|Maps: address/open status|site: hotel info|site: policy rules",
+      "accessed": "2026-12-18"
+    },
+    {
+      "url": "http://kyotoabi.blogspot.com/",
+      "supports": "Agoda: photos/rating/rules|Maps: address/open status|site: hotel info|site: policy rules",
+      "accessed": "2026-12-18"
+    },
+    {
+      "url": "http://kyotoabi.blogspot.com/2020/11/4-6-7.html",
+      "supports": "Agoda: photos/rating/rules|Maps: address/open status|site: hotel info|site: policy rules",
+      "accessed": "2026-12-18"
+    }
+  ],
+  "verified_by": "Samin",
+  "verified_on": "2026-12-18",
+  "updated": "2026-12-18",
+  "notes": "Check-in from 16:00 / check-out until 10:00 (Agoda). 4.18 km from centre. Agoda lists pets as not allowed. Agoda plan: no bookable plan returned. Booking.com and Trip.com unmatched. Property site checked. Extra point: ryokan",
+  "name_en": "Guest House Kyotoabiya",
+  "categories": [
+    "anime-pilgrimage",
+    "ryokan"
+  ],
+  "prefecture": "Kyoto",
+  "city": "Kyoto",
+  "lat": 35.0171109,
+  "lng": 135.7686931,
+  "coord_source": "maps-link",
+  "agoda_hotel_id": 1184385,
+  "guest_rating": {
+    "platform": "Agoda",
+    "score": 9.3,
+    "reviews": 170,
+    "source_url": "https://www.agoda.com/guest-house-kyotoabiya/hotel/kyoto-jp.html"
+  },
+  "booking": {
+    "booking_url": null,
+    "agoda_url": "https://www.agoda.com/guest-house-kyotoabiya/hotel/kyoto-jp.html",
+    "trip_url": null,
+    "hotels_url": null
+  },
+  "anime_ids": [
+    "k-on"
+  ],
+  "listed_on_stay": false,
+  "pet_friendly": false,
+  "allows_children": true,
+  "is_capsule": false,
+  "children_note": "Agoda lists children of any age as welcome.",
+  "gender_policy": "mixed",
+  "cluster_scores": [
+    {
+      "cluster_id": "c064",
+      "extra_direct": false,
+      "extra_points": 2
+    }
+  ],
+  "base_score": {
+    "D": 27.9,
+    "C": 16.4,
+    "A": 7.3,
+    "F": 0,
+    "R": 13.2,
+    "total": 64.8,
+    "computed_on": "2026-12-18"
+  }
+}

@@ -1,0 +1,75 @@
+{
+  "id": "bingoya-ryokan",
+  "type": "hotel",
+  "country": "JP",
+  "status": "verified",
+  "sources": [
+    {
+      "url": "https://www.agoda.com/bingoya-ryokan/hotel/kurashiki-jp.html",
+      "supports": "Agoda: ID/rating/reviews/rules|Maps: location/status|site: policies",
+      "accessed": "2026-12-18"
+    },
+    {
+      "url": "https://www.google.com/maps/place/%E5%82%99%E5%BE%8C%E5%B1%8B/@34.5403619,133.6681366,17z/data=!3m1!4b1!4m6!3m5!1s0x35515b72e5fc50bf:0x870f49f378503cb6!8m2!3d34.5403619!4d133.6681366!16s%2Fg%2F1tf45z3y?hl=en",
+      "supports": "Agoda: ID/rating/reviews/rules|Maps: location/status|site: policies",
+      "accessed": "2026-12-18"
+    },
+    {
+      "url": "http://bingoya.ne.jp/",
+      "supports": "Agoda: ID/rating/reviews/rules|Maps: location/status|site: policies",
+      "accessed": "2026-12-18"
+    }
+  ],
+  "verified_by": "Samin",
+  "verified_on": "2026-12-18",
+  "updated": "2026-12-18",
+  "notes": "Check-in from 16:00 / out 10:00 (Agoda). 10.59 km from centre. Agoda: assistance dogs only; no ordinary pets. Plan: kids ok; extra bed needed. Booking.com/Trip.com unmatched. Extra point: strong ryokan",
+  "name_en": "Bingoya Ryokan",
+  "categories": [
+    "anime-pilgrimage",
+    "ryokan"
+  ],
+  "prefecture": "Okayama",
+  "city": "Kurashiki",
+  "lat": 34.5403619,
+  "lng": 133.6681366,
+  "coord_source": "maps-link",
+  "agoda_hotel_id": 1039554,
+  "guest_rating": {
+    "platform": "Agoda",
+    "score": 8.9,
+    "reviews": 46,
+    "source_url": "https://www.agoda.com/bingoya-ryokan/hotel/kurashiki-jp.html"
+  },
+  "booking": {
+    "booking_url": null,
+    "agoda_url": "https://www.agoda.com/bingoya-ryokan/hotel/kurashiki-jp.html",
+    "trip_url": null,
+    "hotels_url": null
+  },
+  "anime_ids": [
+    "suzume"
+  ],
+  "listed_on_stay": false,
+  "pet_friendly": false,
+  "allows_children": true,
+  "is_capsule": false,
+  "children_note": "Agoda: all ages welcome. Agoda: extra beds on request may cost.",
+  "gender_policy": "mixed",
+  "cluster_scores": [
+    {
+      "cluster_id": "c072",
+      "extra_direct": false,
+      "extra_points": 3
+    }
+  ],
+  "base_score": {
+    "D": 29.7,
+    "C": 0.1,
+    "A": 8,
+    "F": 0,
+    "R": 9.1,
+    "total": 46.9,
+    "computed_on": "2026-12-18"
+  }
+}

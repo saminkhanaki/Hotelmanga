@@ -1,0 +1,75 @@
+{
+  "id": "okubo-hotel-hawaii",
+  "type": "hotel",
+  "country": "JP",
+  "status": "verified",
+  "sources": [
+    {
+      "url": "https://www.agoda.com/h21945438/hotel/tokyo-jp.html",
+      "supports": "Agoda: photos/rating/times/house rules | Maps: address/category/location/open status | property site: pet/children rules",
+      "accessed": "2026-12-18"
+    },
+    {
+      "url": "https://www.google.com/maps/place/Okubo+Hotel+Hawaii/@35.7004152,139.6981042,17z/data=!3m1!4b1!4m6!3m5!1s0x60188d2ece33db0f:0xad990995f927e8ff!8m2!3d35.7004152!4d139.6981042!16s%2Fg%2F11lrm_mwz9?hl=en",
+      "supports": "Agoda: photos/rating/times/house rules | Maps: address/category/location/open status | property site: pet/children rules",
+      "accessed": "2026-12-18"
+    },
+    {
+      "url": "https://la-hotelgroup.com/hawaii/",
+      "supports": "Agoda: photos/rating/times/house rules | Maps: address/category/location/open status | property site: pet/children rules",
+      "accessed": "2026-12-18"
+    }
+  ],
+  "verified_by": "Samin",
+  "verified_on": "2026-12-18",
+  "updated": "2026-12-18",
+  "notes": "Check-in from 16:00 / check-out until 10:00 (Agoda). 3.66 km from centre. The property site states that pets are not accepted for stays. Agoda plan: Japanese-Style Room (Max 2 adults); the property rule bars children, so plan-level child flags are not used. Policy: Agoda and property site checked. Extra point: themed hotel",
+  "name_en": "Okubo Hotel Hawaii",
+  "categories": [
+    "anime-pilgrimage",
+    "character-themed"
+  ],
+  "prefecture": "Tokyo",
+  "city": "Suginami",
+  "lat": 35.7004152,
+  "lng": 139.6981042,
+  "coord_source": "maps-link",
+  "agoda_hotel_id": 21945438,
+  "guest_rating": {
+    "platform": "Agoda",
+    "score": 8.7,
+    "reviews": 887,
+    "source_url": "https://www.agoda.com/h21945438/hotel/tokyo-jp.html"
+  },
+  "booking": {
+    "booking_url": null,
+    "agoda_url": "https://www.agoda.com/h21945438/hotel/tokyo-jp.html",
+    "trip_url": null,
+    "hotels_url": null
+  },
+  "anime_ids": [
+    "weathering-with-you"
+  ],
+  "listed_on_stay": false,
+  "pet_friendly": false,
+  "allows_children": false,
+  "is_capsule": false,
+  "children_note": "Agoda states that children are not allowed at this property.",
+  "gender_policy": "mixed",
+  "cluster_scores": [
+    {
+      "cluster_id": "c042",
+      "extra_direct": false,
+      "extra_points": 2
+    }
+  ],
+  "base_score": {
+    "D": 27.2,
+    "C": 21.3,
+    "A": 11.7,
+    "F": 0,
+    "R": 9.8,
+    "total": 70,
+    "computed_on": "2026-12-18"
+  }
+}

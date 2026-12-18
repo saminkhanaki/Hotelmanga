@@ -1,0 +1,86 @@
+{
+  "id": "apa-hotel-sagaeki-minamiguchi",
+  "type": "hotel",
+  "country": "JP",
+  "status": "verified",
+  "sources": [
+    {
+      "url": "https://www.agoda.com/apa-hotel-sagaeki-minamiguchi/hotel/saga-jp.html",
+      "supports": "Agoda: photos/rating/rules|Maps: address/location/status|site: hotel info/policies/FAQ|Booking: pet/child rules|Trip: pet/child rules",
+      "accessed": "2026-12-18"
+    },
+    {
+      "url": "https://www.google.com/maps/place/APA+Hotel+Saga-Eki-Minamiguchi/@33.2629784,130.2996532,17z/data=!3m1!4b1!4m6!3m5!1s0x3541cbdf955bea77:0xe90226b1789896d9!8m2!3d33.2629784!4d130.2996532!16s%2Fg%2F1tncqpf4?hl=en",
+      "supports": "Agoda: photos/rating/rules|Maps: address/location/status|site: hotel info/policies/FAQ|Booking: pet/child rules|Trip: pet/child rules",
+      "accessed": "2026-12-18"
+    },
+    {
+      "url": "https://www.apahotel.com/hotel/kyushu-okinawa/saga/sagaeki-minamiguchi/",
+      "supports": "Agoda: photos/rating/rules|Maps: address/location/status|site: hotel info/policies/FAQ|Booking: pet/child rules|Trip: pet/child rules",
+      "accessed": "2026-12-18"
+    },
+    {
+      "url": "https://www.booking.com/hotel/jp/saga-washington-plaza.html",
+      "supports": "Agoda: photos/rating/rules|Maps: address/location/status|site: hotel info/policies/FAQ|Booking: pet/child rules|Trip: pet/child rules",
+      "accessed": "2026-12-18"
+    },
+    {
+      "url": "https://www.trip.com/hotels/saga-hotel-detail-1642288/apa-hotel-sagaeki-minamiguchi",
+      "supports": "Agoda: photos/rating/rules|Maps: address/location/status|site: hotel info/policies/FAQ|Booking: pet/child rules|Trip: pet/child rules",
+      "accessed": "2026-12-18"
+    }
+  ],
+  "verified_by": "Samin",
+  "verified_on": "2026-12-18",
+  "updated": "2026-12-18",
+  "notes": "Check-in from 15:00 / check-out until 10:00 (Agoda). 18.92 km from centre. Agoda: service animals accepted; ordinary pets not allowed. Booking.com: no pets. Trip.com: no pets. Plan check: Double Room Non-Smoking (Max 2 adults); children accepted; extra bed required for children. Booking.com and Trip.com checked. Extra point: ordinary hotel",
+  "name_en": "APA Hotel Sagaeki-Minamiguchi",
+  "name_jp": "アパホテル〈佐賀駅南口〉",
+  "categories": [
+    "anime-pilgrimage",
+    "general"
+  ],
+  "prefecture": "Fukuoka",
+  "city": "Chikugo",
+  "lat": 33.2629784,
+  "lng": 130.2996532,
+  "coord_source": "maps-link",
+  "agoda_hotel_id": 4974391,
+  "guest_rating": {
+    "platform": "Agoda",
+    "score": 8.2,
+    "reviews": 2212,
+    "source_url": "https://www.agoda.com/apa-hotel-sagaeki-minamiguchi/hotel/saga-jp.html"
+  },
+  "booking": {
+    "booking_url": null,
+    "agoda_url": "https://www.agoda.com/apa-hotel-sagaeki-minamiguchi/hotel/saga-jp.html",
+    "trip_url": null,
+    "hotels_url": null
+  },
+  "anime_ids": [
+    "demon-slayer"
+  ],
+  "listed_on_stay": false,
+  "pet_friendly": false,
+  "allows_children": true,
+  "is_capsule": false,
+  "children_note": "Agoda and Booking.com welcome children of all ages; the property site lists free co-sleeping for preschool children.",
+  "gender_policy": "mixed",
+  "cluster_scores": [
+    {
+      "cluster_id": "c071",
+      "extra_direct": false,
+      "extra_points": 0
+    }
+  ],
+  "base_score": {
+    "D": 25.5,
+    "C": 0,
+    "A": 0,
+    "F": 0,
+    "R": 9.4,
+    "total": 35,
+    "computed_on": "2026-12-18"
+  }
+}

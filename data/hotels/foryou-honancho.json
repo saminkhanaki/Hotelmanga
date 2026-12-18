@@ -1,0 +1,71 @@
+{
+  "id": "foryou-honancho",
+  "type": "hotel",
+  "country": "JP",
+  "status": "verified",
+  "sources": [
+    {
+      "url": "https://www.agoda.com/foryou-h67492383/hotel/asagaya-jp.html",
+      "supports": "Agoda: photos/rating/times/house rules | Maps: address/category/location/open status",
+      "accessed": "2026-12-18"
+    },
+    {
+      "url": "https://www.google.com/maps/place/ForYou%E6%96%B9%E5%8D%97%E7%94%BAHotel/@35.6837401,139.65702679999998,17z/data=!3m1!4b1!4m6!3m5!1s0x6018f3105980c781:0xc21fae9c21b184ec!8m2!3d35.6837401!4d139.65702679999998!16s%2Fg%2F11m6m03z68?hl=en",
+      "supports": "Agoda: photos/rating/times/house rules | Maps: address/category/location/open status",
+      "accessed": "2026-12-18"
+    }
+  ],
+  "verified_by": "Samin",
+  "verified_on": "2026-12-18",
+  "updated": "2026-12-18",
+  "notes": "Check-in from 15:00 / check-out until 11:00 (Agoda). 2.59 km from centre. Agoda lists pets as not allowed. Agoda plan: Standard Double Room (Max 2 adults); children allowed on plan; extra bed required for children. Policy: Agoda checked; no usable property site found on Maps. Extra point: design theme",
+  "name_en": "ForYou Honancho",
+  "name_jp": "方南町",
+  "categories": [
+    "anime-pilgrimage",
+    "character-themed"
+  ],
+  "prefecture": "Tokyo",
+  "city": "Suginami",
+  "lat": 35.6837401,
+  "lng": 139.65702679999998,
+  "coord_source": "maps-link",
+  "agoda_hotel_id": 67492383,
+  "guest_rating": {
+    "platform": "Agoda",
+    "score": 8.7,
+    "reviews": 68,
+    "source_url": "https://www.agoda.com/foryou-h67492383/hotel/asagaya-jp.html"
+  },
+  "booking": {
+    "booking_url": null,
+    "agoda_url": "https://www.agoda.com/foryou-h67492383/hotel/asagaya-jp.html",
+    "trip_url": null,
+    "hotels_url": null
+  },
+  "anime_ids": [
+    "weathering-with-you"
+  ],
+  "listed_on_stay": false,
+  "pet_friendly": false,
+  "allows_children": true,
+  "is_capsule": false,
+  "children_note": "Agoda lists children of any age as welcome.",
+  "gender_policy": "mixed",
+  "cluster_scores": [
+    {
+      "cluster_id": "c042",
+      "extra_direct": false,
+      "extra_points": 1
+    }
+  ],
+  "base_score": {
+    "D": 30.4,
+    "C": 14.6,
+    "A": 13.5,
+    "F": 0,
+    "R": 7.8,
+    "total": 66.3,
+    "computed_on": "2026-12-18"
+  }
+}

@@ -1,0 +1,76 @@
+{
+  "id": "tendo-hotel",
+  "type": "hotel",
+  "country": "JP",
+  "status": "verified",
+  "sources": [
+    {
+      "url": "https://www.agoda.com/tendo-hotel/hotel/yamagata-jp.html",
+      "supports": "Agoda: ID/rating/reviews/rules|Maps: location/status|site: policies",
+      "accessed": "2026-12-18"
+    },
+    {
+      "url": "https://www.google.com/maps/place/Tendo+Hotel/@38.3594017,140.38214109999998,17z/data=!3m1!4b1!4m6!3m5!1s0x5f8bc50bc06179d1:0xbfc9f88f5fae818a!8m2!3d38.3594017!4d140.38214109999998!16s%2Fg%2F1v27v9vt?hl=en",
+      "supports": "Agoda: ID/rating/reviews/rules|Maps: location/status|site: policies",
+      "accessed": "2026-12-18"
+    },
+    {
+      "url": "https://www.tendohotel.co.jp/",
+      "supports": "Agoda: ID/rating/reviews/rules|Maps: location/status|site: policies",
+      "accessed": "2026-12-18"
+    }
+  ],
+  "verified_by": "Samin",
+  "verified_on": "2026-12-18",
+  "updated": "2026-12-18",
+  "notes": "Check-in from 15:00 / out 10:00 (Agoda). 12.52 km from centre. Pets not allowed (Agoda). Plan: some plans exclude kids; children aged 0-2 stay free on a checked plan; extra bed needed. Booking.com/Trip.com unmatched. Extra point: strong ryokan",
+  "name_en": "Tendo Hotel",
+  "name_jp": "美味求真の宿天童ホテル",
+  "categories": [
+    "anime-pilgrimage",
+    "ryokan"
+  ],
+  "prefecture": "Yamagata",
+  "city": "Obanazawa",
+  "lat": 38.3594017,
+  "lng": 140.38214109999998,
+  "coord_source": "maps-link",
+  "agoda_hotel_id": 36919291,
+  "guest_rating": {
+    "platform": "Agoda",
+    "score": 9,
+    "reviews": 323,
+    "source_url": "https://www.agoda.com/tendo-hotel/hotel/yamagata-jp.html"
+  },
+  "booking": {
+    "booking_url": null,
+    "agoda_url": "https://www.agoda.com/tendo-hotel/hotel/yamagata-jp.html",
+    "trip_url": null,
+    "hotels_url": null
+  },
+  "anime_ids": [
+    "spirited-away"
+  ],
+  "listed_on_stay": false,
+  "pet_friendly": false,
+  "allows_children": true,
+  "is_capsule": false,
+  "children_note": "Agoda: all ages welcome. Agoda band Infant 0-2 : Stay for free if using existing bedding. Note, if you need a cot, it may incur an extra charge and is subject to availability.;",
+  "gender_policy": "mixed",
+  "cluster_scores": [
+    {
+      "cluster_id": "c075",
+      "extra_direct": false,
+      "extra_points": 3
+    }
+  ],
+  "base_score": {
+    "D": 28.7,
+    "C": 0.6,
+    "A": 20,
+    "F": 0,
+    "R": 12.9,
+    "total": 62.2,
+    "computed_on": "2026-12-18"
+  }
+}

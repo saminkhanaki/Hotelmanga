@@ -1,0 +1,88 @@
+{
+  "id": "daiwa-roynet-hotel-kawasaki",
+  "type": "hotel",
+  "country": "JP",
+  "status": "verified",
+  "sources": [
+    {
+      "url": "https://www.agoda.com/daiwa-roynet-hotel-kawasaki/hotel/yokohama-jp.html",
+      "supports": "Agoda: photos/rating/rules/times|Maps: address/location/open status|site: hotel info/policies|site: pet/child rules|site: pet/child rules|Booking: pet/child rules",
+      "accessed": "2026-12-18"
+    },
+    {
+      "url": "https://www.google.com/maps/place/Daiwa+Roynet+Hotel+Kawasaki/@35.5286772,139.6998655,17z/data=!3m1!4b1!4m6!3m5!1s0x601860a2e128275f:0x874b31a0186596e4!8m2!3d35.5286772!4d139.6998655!16s%2Fg%2F1td1pvxv?hl=en",
+      "supports": "Agoda: photos/rating/rules/times|Maps: address/location/open status|site: hotel info/policies|site: pet/child rules|site: pet/child rules|Booking: pet/child rules",
+      "accessed": "2026-12-18"
+    },
+    {
+      "url": "https://www.daiwaroynet.jp/kawasaki/",
+      "supports": "Agoda: photos/rating/rules/times|Maps: address/location/open status|site: hotel info/policies|site: pet/child rules|site: pet/child rules|Booking: pet/child rules",
+      "accessed": "2026-12-18"
+    },
+    {
+      "url": "https://www.daiwaroynet.jp/kawasaki/room/",
+      "supports": "Agoda: photos/rating/rules/times|Maps: address/location/open status|site: hotel info/policies|site: pet/child rules|site: pet/child rules|Booking: pet/child rules",
+      "accessed": "2026-12-18"
+    },
+    {
+      "url": "https://www.daiwaroynet.jp/en/kawasaki/",
+      "supports": "Agoda: photos/rating/rules/times|Maps: address/location/open status|site: hotel info/policies|site: pet/child rules|site: pet/child rules|Booking: pet/child rules",
+      "accessed": "2026-12-18"
+    },
+    {
+      "url": "https://www.booking.com/hotel/jp/daiwa-roynet-kawasaki.html",
+      "supports": "Agoda: photos/rating/rules/times|Maps: address/location/open status|site: hotel info/policies|site: pet/child rules|site: pet/child rules|Booking: pet/child rules",
+      "accessed": "2026-12-18"
+    }
+  ],
+  "verified_by": "Samin",
+  "verified_on": "2026-12-18",
+  "updated": "2026-12-18",
+  "notes": "Check-in from 14:00 / check-out until 11:00 (Agoda). 2.50 km from centre. Agoda lists pets as not allowed. Booking.com also states pets are not allowed. Agoda plan check: Standard Double Room - Smoking (Max 2 adults); children are accepted on the checked plan; children must use an extra bed on the checked plan. Booking.com checked; Trip.com unmatched. Extra point: ordinary hotel",
+  "name_en": "Daiwa Roynet Hotel Kawasaki",
+  "categories": [
+    "anime-pilgrimage",
+    "general"
+  ],
+  "prefecture": "Kanagawa",
+  "city": "Kawasaki",
+  "lat": 35.5286772,
+  "lng": 139.6998655,
+  "coord_source": "maps-link",
+  "agoda_hotel_id": 400373,
+  "guest_rating": {
+    "platform": "Agoda",
+    "score": 8.5,
+    "reviews": 4652,
+    "source_url": "https://www.agoda.com/daiwa-roynet-hotel-kawasaki/hotel/yokohama-jp.html"
+  },
+  "booking": {
+    "booking_url": null,
+    "agoda_url": "https://www.agoda.com/daiwa-roynet-hotel-kawasaki/hotel/yokohama-jp.html",
+    "trip_url": null,
+    "hotels_url": null
+  },
+  "anime_ids": [],
+  "listed_on_stay": false,
+  "pet_friendly": false,
+  "allows_children": true,
+  "is_capsule": false,
+  "children_note": "Agoda lists children of any age as welcome. Agoda adds: infants under 1 year stay free when sharing existing bedding; cot or crib availability depends on the room; children aged 1 stay free when sharing existing bedding; extra beds may be requested from the property with possible extra charges;",
+  "gender_policy": "mixed",
+  "cluster_scores": [
+    {
+      "cluster_id": "c053",
+      "extra_direct": false,
+      "extra_points": 0
+    }
+  ],
+  "base_score": {
+    "D": 24.1,
+    "C": 1.1,
+    "A": 15.5,
+    "F": 0,
+    "R": 10.7,
+    "total": 51.3,
+    "computed_on": "2026-12-18"
+  }
+}

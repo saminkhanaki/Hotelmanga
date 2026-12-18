@@ -1,0 +1,78 @@
+{
+  "id": "ginrinsou",
+  "type": "hotel",
+  "country": "JP",
+  "status": "verified",
+  "sources": [
+    {
+      "url": "https://www.agoda.com/ginrinsou-h15526015/hotel/otaru-jp.html",
+      "supports": "Agoda: photos/rating/rules|Maps: address/open status|site: hotel info|site: policy rules",
+      "accessed": "2026-12-18"
+    },
+    {
+      "url": "https://www.google.com/maps/place/Ginrinsou/@43.1806664,141.03500879999999,17z/data=!3m1!4b1!4m6!3m5!1s0x5f0ae071bb716855:0x8b39f34ce647252b!8m2!3d43.1806664!4d141.03500879999999!16s%2Fg%2F11f_pxqysd?hl=en",
+      "supports": "Agoda: photos/rating/rules|Maps: address/open status|site: hotel info|site: policy rules",
+      "accessed": "2026-12-18"
+    },
+    {
+      "url": "https://www.ginrinsou.com/",
+      "supports": "Agoda: photos/rating/rules|Maps: address/open status|site: hotel info|site: policy rules",
+      "accessed": "2026-12-18"
+    },
+    {
+      "url": "https://www.ginrinsou.com/faq/list/",
+      "supports": "Agoda: photos/rating/rules|Maps: address/open status|site: hotel info|site: policy rules",
+      "accessed": "2026-12-18"
+    }
+  ],
+  "verified_by": "Samin",
+  "verified_on": "2026-12-18",
+  "updated": "2026-12-18",
+  "notes": "Check-in from 15:00 / check-out until 11:00 (Agoda). 3.62 km from centre. Agoda lists pets as not allowed. Agoda plan: Main Building Japanese Style Room Ginrei (Max 2 adults); Booking.com and Trip.com unmatched. Property site checked. Extra point: ryokan",
+  "name_en": "Ginrinsou",
+  "categories": [
+    "anime-pilgrimage",
+    "ryokan"
+  ],
+  "prefecture": "Hokkaido",
+  "city": "Otaru",
+  "lat": 43.1806664,
+  "lng": 141.03500879999999,
+  "coord_source": "maps-link",
+  "agoda_hotel_id": 15526015,
+  "guest_rating": {
+    "platform": "Agoda",
+    "score": 9.3,
+    "reviews": 53,
+    "source_url": "https://www.agoda.com/ginrinsou-h15526015/hotel/otaru-jp.html"
+  },
+  "booking": {
+    "booking_url": null,
+    "agoda_url": "https://www.agoda.com/ginrinsou-h15526015/hotel/otaru-jp.html",
+    "trip_url": null,
+    "hotels_url": null
+  },
+  "anime_ids": [],
+  "listed_on_stay": false,
+  "pet_friendly": false,
+  "allows_children": true,
+  "is_capsule": false,
+  "children_note": "Agoda lists children of any age as welcome. The property site FAQ says small children are not refused but asks guests to take care with the furnishings and historic building, and staff may speak to guests about this;",
+  "gender_policy": "mixed",
+  "cluster_scores": [
+    {
+      "cluster_id": "c061",
+      "extra_direct": false,
+      "extra_points": 2
+    }
+  ],
+  "base_score": {
+    "D": 33.2,
+    "C": 1.1,
+    "A": 20,
+    "F": 0,
+    "R": 10.7,
+    "total": 65,
+    "computed_on": "2026-12-18"
+  }
+}

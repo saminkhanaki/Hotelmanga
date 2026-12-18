@@ -1,0 +1,83 @@
+{
+  "id": "guest-house-shirahama-r-cafe",
+  "type": "hotel",
+  "country": "JP",
+  "status": "verified",
+  "sources": [
+    {
+      "url": "https://www.agoda.com/guest-house-shirahama-r-cafe/hotel/shirahama-jp.html",
+      "supports": "Agoda: photos/rating/rules/times|Maps: address/location/open status|site: hotel info/policies|site: pet/child rules|site: pet/child rules",
+      "accessed": "2026-12-18"
+    },
+    {
+      "url": "https://www.google.com/maps/place/%E3%82%B2%E3%82%B9%E3%83%88%E3%83%8F%E3%82%A6%E3%82%B9%E7%99%BD%E6%B5%9C%EF%BC%B2%EF%BD%83%EF%BD%81%EF%BD%86%EF%BD%85/@33.688255,135.348216,17z/data=!3m1!4b1!4m6!3m5!1s0x6007a0e30ee71039:0xc5c4ee0dba20f6c!8m2!3d33.688255!4d135.348216!16s%2Fg%2F11b6b5rjhy?hl=en",
+      "supports": "Agoda: photos/rating/rules/times|Maps: address/location/open status|site: hotel info/policies|site: pet/child rules|site: pet/child rules",
+      "accessed": "2026-12-18"
+    },
+    {
+      "url": "https://r.goope.jp/shirahama109015/",
+      "supports": "Agoda: photos/rating/rules/times|Maps: address/location/open status|site: hotel info/policies|site: pet/child rules|site: pet/child rules",
+      "accessed": "2026-12-18"
+    },
+    {
+      "url": "https://r.goope.jp/shirahama109015/info",
+      "supports": "Agoda: photos/rating/rules/times|Maps: address/location/open status|site: hotel info/policies|site: pet/child rules|site: pet/child rules",
+      "accessed": "2026-12-18"
+    },
+    {
+      "url": "https://r.goope.jp/shirahama109015/about",
+      "supports": "Agoda: photos/rating/rules/times|Maps: address/location/open status|site: hotel info/policies|site: pet/child rules|site: pet/child rules",
+      "accessed": "2026-12-18"
+    }
+  ],
+  "verified_by": "Samin",
+  "verified_on": "2026-12-18",
+  "updated": "2026-12-18",
+  "notes": "Check-in from 15:00 / check-out until 09:00 (Agoda). 3.86 km from centre. Agoda lists pets as not allowed. Agoda plan: Female Room (Max 2 adults); children accepted; extra bed required. Booking.com and Trip.com unmatched. Extra point: ordinary hotel",
+  "name_en": "Guest House Shirahama R Café",
+  "categories": [
+    "anime-pilgrimage",
+    "general"
+  ],
+  "prefecture": "Wakayama",
+  "city": "Shirahama",
+  "lat": 33.688255,
+  "lng": 135.348216,
+  "coord_source": "maps-link",
+  "agoda_hotel_id": 782086,
+  "guest_rating": {
+    "platform": "Agoda",
+    "score": 8.5,
+    "reviews": 84,
+    "source_url": "https://www.agoda.com/guest-house-shirahama-r-cafe/hotel/shirahama-jp.html"
+  },
+  "booking": {
+    "booking_url": null,
+    "agoda_url": "https://www.agoda.com/guest-house-shirahama-r-cafe/hotel/shirahama-jp.html",
+    "trip_url": null,
+    "hotels_url": null
+  },
+  "anime_ids": [],
+  "listed_on_stay": false,
+  "pet_friendly": false,
+  "allows_children": true,
+  "is_capsule": false,
+  "children_note": "Agoda states children older than 6 years are welcome.",
+  "gender_policy": "mixed",
+  "cluster_scores": [
+    {
+      "cluster_id": "c057",
+      "extra_direct": false,
+      "extra_points": 0
+    }
+  ],
+  "base_score": {
+    "D": 33.1,
+    "C": 1.1,
+    "A": 8,
+    "F": 0,
+    "R": 8.9,
+    "total": 51,
+    "computed_on": "2026-12-18"
+  }
+}

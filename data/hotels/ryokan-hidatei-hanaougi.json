@@ -1,0 +1,76 @@
+{
+  "id": "ryokan-hidatei-hanaougi",
+  "type": "hotel",
+  "country": "JP",
+  "status": "verified",
+  "sources": [
+    {
+      "url": "https://www.agoda.com/ryokan-hidatei-hanaougi/hotel/takayama-jp.html",
+      "supports": "Agoda: ID/rating/reviews/rules|Maps: location/status|site: policies",
+      "accessed": "2026-12-18"
+    },
+    {
+      "url": "https://www.google.com/maps/place/Hidatei+Hanaougi/@36.1606664,137.2498094,17z/data=!3m1!4b1!4m6!3m5!1s0x6002a4d935e7de51:0xe8ee34b9ec5139c1!8m2!3d36.1606664!4d137.2498094!16s%2Fg%2F1tmkkx2r?hl=en",
+      "supports": "Agoda: ID/rating/reviews/rules|Maps: location/status|site: policies",
+      "accessed": "2026-12-18"
+    },
+    {
+      "url": "https://www.hanaougi.co.jp/",
+      "supports": "Agoda: ID/rating/reviews/rules|Maps: location/status|site: policies",
+      "accessed": "2026-12-18"
+    }
+  ],
+  "verified_by": "Samin",
+  "verified_on": "2026-12-18",
+  "updated": "2026-12-18",
+  "notes": "Check-in from 14:00 / out 11:00 (Agoda). 25.23 km from centre. Pets not allowed (Agoda). Plan: no bookable plan returned on the checked dates. Booking.com/Trip.com unmatched. Extra point: strong ryokan",
+  "name_en": "Ryokan Hidatei Hanaougi",
+  "name_jp": "飛騨亭 花扇",
+  "categories": [
+    "anime-pilgrimage",
+    "ryokan"
+  ],
+  "prefecture": "Gifu",
+  "city": "Hida",
+  "lat": 36.1606664,
+  "lng": 137.2498094,
+  "coord_source": "maps-link",
+  "agoda_hotel_id": 551862,
+  "guest_rating": {
+    "platform": "Agoda",
+    "score": 9,
+    "reviews": 140,
+    "source_url": "https://www.agoda.com/ryokan-hidatei-hanaougi/hotel/takayama-jp.html"
+  },
+  "booking": {
+    "booking_url": null,
+    "agoda_url": "https://www.agoda.com/ryokan-hidatei-hanaougi/hotel/takayama-jp.html",
+    "trip_url": null,
+    "hotels_url": null
+  },
+  "anime_ids": [
+    "your-name"
+  ],
+  "listed_on_stay": false,
+  "pet_friendly": false,
+  "allows_children": true,
+  "is_capsule": false,
+  "children_note": "Agoda: all ages welcome. The property FAQ says some rooms accept up to 6 guests including children and co-sleeping children; pets are not allowed.",
+  "gender_policy": "mixed",
+  "cluster_scores": [
+    {
+      "cluster_id": "c073",
+      "extra_direct": false,
+      "extra_points": 3
+    }
+  ],
+  "base_score": {
+    "D": 26.1,
+    "C": 11.6,
+    "A": 12,
+    "F": 0,
+    "R": 11.6,
+    "total": 61.4,
+    "computed_on": "2026-12-18"
+  }
+}

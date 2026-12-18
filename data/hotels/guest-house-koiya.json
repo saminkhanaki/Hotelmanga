@@ -18,11 +18,21 @@
       "url": "https://koiya-kyoto.com/",
       "supports": "Agoda: rooms/photos/rules | Maps: address/category/location | property site: pet/children rules",
       "accessed": "2026-12-17"
+    },
+    {
+      "url": "https://koiya-kyoto.com/room.html",
+      "supports": "Agoda: photos/rating/rules|Maps: address/open status|site: hotel info|site: policy rules|Booking: rules",
+      "accessed": "2026-12-18"
+    },
+    {
+      "url": "https://www.booking.com/hotel/jp/guest-house-koiya.html",
+      "supports": "Agoda: photos/rating/rules|Maps: address/open status|site: hotel info|site: policy rules|Booking: rules",
+      "accessed": "2026-12-18"
     }
   ],
   "verified_by": "Samin",
-  "verified_on": "2026-12-17",
-  "updated": "2026-12-17",
+  "verified_on": "2026-12-18",
+  "updated": "2026-12-18",
   "notes": "Check-in from 15:00 / check-out until 11:00 (Agoda). 4.07 km from centre. Agoda lists pets as not allowed. Agoda plan grid (2027-02-01): no bookable room plan. Extra point: ryokan",
   "name_en": "Guest House Koiya",
   "categories": [
@@ -54,13 +64,18 @@
   "pet_friendly": false,
   "allows_children": true,
   "is_capsule": false,
-  "children_note": "Agoda lists children of any age as welcome. Agoda adds: infants under 1 yr stay free with existing bedding; cot/crib on request subject to availability; children aged 1+ need an extra bed; extra beds may cost more.",
+  "children_note": "Agoda lists children of any age as welcome (infants under 1 stay free sharing existing bedding; children aged 1 must use an extra bed) and Booking.com lists children as not allowed (conflict recorded; the Agoda wording is used).",
   "gender_policy": "mixed",
   "cluster_scores": [
     {
       "cluster_id": "c019",
       "extra_direct": false,
       "extra_points": 2
+    },
+    {
+      "cluster_id": "c064",
+      "extra_direct": false,
+      "extra_points": 3
     }
   ],
   "base_score": {

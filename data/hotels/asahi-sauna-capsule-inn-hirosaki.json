@@ -1,0 +1,83 @@
+{
+  "id": "asahi-sauna-capsule-inn-hirosaki",
+  "type": "hotel",
+  "country": "JP",
+  "status": "verified",
+  "sources": [
+    {
+      "url": "https://www.agoda.com/capsule-inn-hirosaki/hotel/hirosaki-jp.html",
+      "supports": "Agoda property page: rooms, photos, rating, house rules and times|Maps place page: address, category, location and open status|property site: hotel information and policy pages|property site: pet and children rules|property site: pet and children rules",
+      "accessed": "2026-12-18"
+    },
+    {
+      "url": "https://www.google.com/maps/place/Capsule+Inn+Hirosaki/@40.6021839,140.4709526,17z/data=!3m1!4b1!4m6!3m5!1s0x5f9b01e90a90b245:0x9899abc2d29c876!8m2!3d40.6021839!4d140.4709526!16s%2Fg%2F1tgf7mgd?hl=en",
+      "supports": "Agoda property page: rooms, photos, rating, house rules and times|Maps place page: address, category, location and open status|property site: hotel information and policy pages|property site: pet and children rules|property site: pet and children rules",
+      "accessed": "2026-12-18"
+    },
+    {
+      "url": "http://asahiweb.jp/capsulein.html",
+      "supports": "Agoda property page: rooms, photos, rating, house rules and times|Maps place page: address, category, location and open status|property site: hotel information and policy pages|property site: pet and children rules|property site: pet and children rules",
+      "accessed": "2026-12-18"
+    },
+    {
+      "url": "http://asahiweb.jp/access.html",
+      "supports": "Agoda property page: rooms, photos, rating, house rules and times|Maps place page: address, category, location and open status|property site: hotel information and policy pages|property site: pet and children rules|property site: pet and children rules",
+      "accessed": "2026-12-18"
+    },
+    {
+      "url": "http://asahiweb.jp/2026/05/5615.html",
+      "supports": "Agoda property page: rooms, photos, rating, house rules and times|Maps place page: address, category, location and open status|property site: hotel information and policy pages|property site: pet and children rules|property site: pet and children rules",
+      "accessed": "2026-12-18"
+    }
+  ],
+  "verified_by": "Samin",
+  "verified_on": "2026-12-18",
+  "updated": "2026-12-18",
+  "notes": "Check-in from 15:00 / check-out until 12:00 (Agoda). 0.89 km from centre. Agoda lists pets as not allowed. Agoda plan check: no bookable plan returned. Agoda rating 8.1 from 700 reviews. Booking.com and Trip.com property pages did not return a usable matching page when checked. Photo evidence: Rows of white capsule sleeping pods and a wooden sauna are visible alongside the lobby and restaurant.. Extra point: capsule hotel",
+  "name_en": "Asahi sauna Capsule Inn Hirosaki",
+  "categories": [
+    "anime-pilgrimage",
+    "capsule-cyberpunk"
+  ],
+  "prefecture": "Aomori",
+  "city": "Hirosaki",
+  "lat": 40.6021839,
+  "lng": 140.4709526,
+  "coord_source": "maps-link",
+  "agoda_hotel_id": 56034253,
+  "guest_rating": {
+    "platform": "Agoda",
+    "score": 8.1,
+    "reviews": 254,
+    "source_url": "https://www.agoda.com/capsule-inn-hirosaki/hotel/hirosaki-jp.html"
+  },
+  "booking": {
+    "booking_url": null,
+    "agoda_url": "https://www.agoda.com/capsule-inn-hirosaki/hotel/hirosaki-jp.html",
+    "trip_url": null,
+    "hotels_url": null
+  },
+  "anime_ids": [],
+  "listed_on_stay": false,
+  "pet_friendly": false,
+  "allows_children": false,
+  "is_capsule": true,
+  "children_note": "Agoda states that children are not allowed at this property.",
+  "gender_policy": "mixed",
+  "cluster_scores": [
+    {
+      "cluster_id": "c048",
+      "extra_direct": false,
+      "extra_points": 2
+    }
+  ],
+  "base_score": {
+    "D": 34.6,
+    "C": 1.4,
+    "A": 4,
+    "F": 0,
+    "R": 9,
+    "total": 49,
+    "computed_on": "2026-12-18"
+  }
+}

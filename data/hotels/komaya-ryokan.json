@@ -1,0 +1,80 @@
+{
+  "id": "komaya-ryokan",
+  "type": "hotel",
+  "country": "JP",
+  "status": "verified",
+  "sources": [
+    {
+      "url": "https://www.agoda.com/komaya-ryokan/hotel/fujikawaguchiko-jp.html",
+      "supports": "Agoda: photos/rating/rules|Maps: address/open status|site: hotel info|Booking: rules",
+      "accessed": "2026-12-18"
+    },
+    {
+      "url": "https://www.google.com/maps/place/Komaya+Ryokan/@35.5230397,138.76709309999998,17z/data=!3m1!4b1!4m6!3m5!1s0x60195e4f038f02db:0x1c2e81ddfc052b00!8m2!3d35.5230397!4d138.76709309999998!16s%2Fg%2F1tf5kpxy?hl=en",
+      "supports": "Agoda: photos/rating/rules|Maps: address/open status|site: hotel info|Booking: rules",
+      "accessed": "2026-12-18"
+    },
+    {
+      "url": "https://www.aco.co.jp/komaya/",
+      "supports": "Agoda: photos/rating/rules|Maps: address/open status|site: hotel info|Booking: rules",
+      "accessed": "2026-12-18"
+    },
+    {
+      "url": "https://www.booking.com/hotel/jp/komaya-ryokan.html",
+      "supports": "Agoda: photos/rating/rules|Maps: address/open status|site: hotel info|Booking: rules",
+      "accessed": "2026-12-18"
+    }
+  ],
+  "verified_by": "Samin",
+  "verified_on": "2026-12-18",
+  "updated": "2026-12-18",
+  "notes": "Check-in from 15:00 / check-out until 10:00 (Agoda). 44.54 km from centre. Agoda and Booking.com state that pets are not allowed. The property site text mentioning an off-site dog park was a nearby. Agoda plan: Japanese-Style Room with Shared Bathroom (Max 2 adults); Booking.com checked; Trip.com unmatched. Property site checked. Extra point: strong ryokan",
+  "name_en": "Komaya Ryokan",
+  "categories": [
+    "anime-pilgrimage",
+    "ryokan"
+  ],
+  "prefecture": "Yamanashi",
+  "city": "Hokuto",
+  "lat": 35.5230397,
+  "lng": 138.76709309999998,
+  "coord_source": "maps-link",
+  "agoda_hotel_id": 410885,
+  "guest_rating": {
+    "platform": "Agoda",
+    "score": 9.1,
+    "reviews": 859,
+    "source_url": "https://www.agoda.com/komaya-ryokan/hotel/fujikawaguchiko-jp.html"
+  },
+  "booking": {
+    "booking_url": null,
+    "agoda_url": "https://www.agoda.com/komaya-ryokan/hotel/fujikawaguchiko-jp.html",
+    "trip_url": null,
+    "hotels_url": null
+  },
+  "anime_ids": [
+    "laid-back-camp"
+  ],
+  "listed_on_stay": false,
+  "pet_friendly": false,
+  "allows_children": true,
+  "is_capsule": false,
+  "children_note": "Agoda lists children of any age as welcome (ages 0-2 must use an extra bed at a possible charge) and Booking.com lists children of all ages as welcome. The property site mentions child conditions for baths or dining;",
+  "gender_policy": "mixed",
+  "cluster_scores": [
+    {
+      "cluster_id": "c063",
+      "extra_direct": false,
+      "extra_points": 3
+    }
+  ],
+  "base_score": {
+    "D": 28.3,
+    "C": 2,
+    "A": 8,
+    "F": 0,
+    "R": 13.3,
+    "total": 51.6,
+    "computed_on": "2026-12-18"
+  }
+}

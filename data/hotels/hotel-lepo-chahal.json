@@ -1,0 +1,81 @@
+{
+  "id": "hotel-lepo-chahal",
+  "type": "hotel",
+  "country": "JP",
+  "status": "verified",
+  "sources": [
+    {
+      "url": "https://www.agoda.com/hotel-lepo-chahal/hotel/matsuyama-jp.html",
+      "supports": "Agoda: photos/rating/times/house rules | Maps: address/category/location/open status | property site: pet/children rules",
+      "accessed": "2026-12-18"
+    },
+    {
+      "url": "https://www.google.com/maps/place/HOTEL+LEPO+CHAHAL/@33.8408775,132.7693481,17z/data=!3m1!4b1!4m6!3m5!1s0x354fe5382743c5b9:0x589c1bdd687768e0!8m2!3d33.8408775!4d132.7693481!16s%2Fg%2F11sg_3lpqc?hl=en",
+      "supports": "Agoda: photos/rating/times/house rules | Maps: address/category/location/open status | property site: pet/children rules",
+      "accessed": "2026-12-18"
+    },
+    {
+      "url": "https://hotel-lepo.jp/",
+      "supports": "Agoda: photos/rating/times/house rules | Maps: address/category/location/open status | property site: pet/children rules",
+      "accessed": "2026-12-18"
+    }
+  ],
+  "verified_by": "Samin",
+  "verified_on": "2026-12-18",
+  "updated": "2026-12-18",
+  "notes": "Check-in from 15:00 / check-out until 11:00 (Agoda). 40.75 km from centre. The property site states that pets are not accepted for stays. Agoda plan: Quad Room (Max 2 adults); children allowed on plan; extra bed required for children. Policy: Agoda and property site checked. Check-in from 15:00 / check-out until 11:00 (Agoda). 1.90 km from centre. The property site states that pets are not accepted for stays. Agoda plan: Quad Room (Max 2 adults); children allowed on plan; extra bed required for children. Policy: Agoda and property site checked. Extra point: design theme",
+  "name_en": "Hotel Lepo Chahal",
+  "categories": [
+    "anime-pilgrimage",
+    "character-themed"
+  ],
+  "prefecture": "Ehime",
+  "city": "Ozu",
+  "lat": 33.8408775,
+  "lng": 132.7693481,
+  "coord_source": "maps-link",
+  "agoda_hotel_id": 34731455,
+  "guest_rating": {
+    "platform": "Agoda",
+    "score": 9.6,
+    "reviews": 162,
+    "source_url": "https://www.agoda.com/hotel-lepo-chahal/hotel/matsuyama-jp.html"
+  },
+  "booking": {
+    "booking_url": null,
+    "agoda_url": "https://www.agoda.com/hotel-lepo-chahal/hotel/matsuyama-jp.html",
+    "trip_url": null,
+    "hotels_url": null
+  },
+  "anime_ids": [
+    "spirited-away",
+    "suzume"
+  ],
+  "listed_on_stay": false,
+  "pet_friendly": false,
+  "allows_children": true,
+  "is_capsule": false,
+  "children_note": "The property site FAQ says children can stay and that children's meal portions can be adjusted. Agoda lists a minimum guest age of 18; the property-site rule is used.",
+  "gender_policy": "mixed",
+  "cluster_scores": [
+    {
+      "cluster_id": "c038",
+      "extra_direct": false,
+      "extra_points": 1
+    },
+    {
+      "cluster_id": "c039",
+      "extra_direct": false,
+      "extra_points": 1
+    }
+  ],
+  "base_score": {
+    "D": 34,
+    "C": 2.6,
+    "A": 4,
+    "F": 0,
+    "R": 13.9,
+    "total": 54.6,
+    "computed_on": "2026-12-18"
+  }
+}

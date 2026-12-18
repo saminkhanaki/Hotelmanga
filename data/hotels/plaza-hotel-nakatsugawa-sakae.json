@@ -1,0 +1,73 @@
+{
+  "id": "plaza-hotel-nakatsugawa-sakae",
+  "type": "hotel",
+  "country": "JP",
+  "status": "verified",
+  "sources": [
+    {
+      "url": "https://www.agoda.com/plaza-hotel-nakatsugawa-sakae/hotel/nakatsugawa-jp.html",
+      "supports": "Agoda: photos/rating/rules|Maps: address/location/status|site: hotel info/policies/FAQ",
+      "accessed": "2026-12-18"
+    },
+    {
+      "url": "https://www.google.com/maps/place/Plaza+Hotel+Sakae/@35.5005381,137.504953,17z/data=!3m1!4b1!4m6!3m5!1s0x601cb449036e0f27:0x613b89a8bb6007ab!8m2!3d35.5005381!4d137.504953!16s%2Fg%2F1tfq4qv4?hl=en",
+      "supports": "Agoda: photos/rating/rules|Maps: address/location/status|site: hotel info/policies/FAQ",
+      "accessed": "2026-12-18"
+    },
+    {
+      "url": "https://ph-na.com/sakae/",
+      "supports": "Agoda: photos/rating/rules|Maps: address/location/status|site: hotel info/policies/FAQ",
+      "accessed": "2026-12-18"
+    }
+  ],
+  "verified_by": "Samin",
+  "verified_on": "2026-12-18",
+  "updated": "2026-12-18",
+  "notes": "Check-in from 15:00 / check-out until 10:00 (Agoda). 11.80 km from centre. Pets not allowed (Agoda). Plan check: no bookable plan returned on the checked dates. Booking.com and Trip.com unmatched. Extra point: ordinary hotel",
+  "name_en": "Plaza Hotel Nakatsugawa Sakae",
+  "name_jp": "プラザホテル栄",
+  "categories": [
+    "anime-pilgrimage",
+    "general"
+  ],
+  "prefecture": "Nagano",
+  "city": "Nagano",
+  "lat": 35.5005381,
+  "lng": 137.504953,
+  "coord_source": "maps-link",
+  "agoda_hotel_id": 9071081,
+  "guest_rating": {
+    "platform": "Agoda",
+    "score": 7.7,
+    "reviews": 51,
+    "source_url": "https://www.agoda.com/plaza-hotel-nakatsugawa-sakae/hotel/nakatsugawa-jp.html"
+  },
+  "booking": {
+    "booking_url": null,
+    "agoda_url": "https://www.agoda.com/plaza-hotel-nakatsugawa-sakae/hotel/nakatsugawa-jp.html",
+    "trip_url": null,
+    "hotels_url": null
+  },
+  "anime_ids": [],
+  "listed_on_stay": false,
+  "pet_friendly": false,
+  "is_capsule": false,
+  "children_note": "No children policy or age rule found on Agoda, the hotel website, Booking.com, Trip.com or Maps.",
+  "gender_policy": "mixed",
+  "cluster_scores": [
+    {
+      "cluster_id": "c068",
+      "extra_direct": false,
+      "extra_points": 0
+    }
+  ],
+  "base_score": {
+    "D": 29.1,
+    "C": 0,
+    "A": 8,
+    "F": 0,
+    "R": 5.5,
+    "total": 42.6,
+    "computed_on": "2026-12-18"
+  }
+}

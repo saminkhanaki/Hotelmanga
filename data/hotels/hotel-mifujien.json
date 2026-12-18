@@ -23,11 +23,21 @@
       "url": "https://www.trip.com/hotels/fujikawaguchiko-hotel-detail-706371/kawaguchiko-onsen-hotel-mifujien/",
       "supports": "Agoda property page: photos/rating/times/house rules | Maps place page: address/category/location/open status | property site: checked for pet/children rules and facilities | Trip.com: property policies cross-check",
       "accessed": "2026-12-17"
+    },
+    {
+      "url": "https://www.mifujien.co.jp/faq/",
+      "supports": "Agoda: photos/rating/rules|Maps: address/open status|site: hotel info|site: policy rules|Trip: rules",
+      "accessed": "2026-12-18"
+    },
+    {
+      "url": "https://www.trip.com/hotels/fujikawaguchiko-hotel-detail-706371/kawaguchiko-onsen-hotel-mifujien",
+      "supports": "Agoda: photos/rating/rules|Maps: address/open status|site: hotel info|site: policy rules|Trip: rules",
+      "accessed": "2026-12-18"
     }
   ],
   "verified_by": "Samin",
-  "verified_on": "2026-12-17",
-  "updated": "2026-12-17",
+  "verified_on": "2026-12-18",
+  "updated": "2026-12-18",
   "notes": "Check-in from 15:00 / check-out until 10:00 (Agoda). 13.77 km from centre. The property site states that pets are not accepted for stays. Trip.com lists pets as not allowed. Agoda plan check: Mount Fuji View Japanese Style Room - Non-Smoking (Max 2 adults); children allowed on plan; extra bed required for children. Extra point: strong ryokan",
   "name_en": "Hotel Mifujien",
   "categories": [
@@ -61,11 +71,16 @@
   "pet_friendly": false,
   "allows_children": true,
   "is_capsule": false,
-  "children_note": "Agoda lists children of any age as welcome. The property site adds that co-sleeping rules are mentioned; free child-stay conditions are mentioned; elementary-school-age conditions are mentioned. The property site notes that one Modern Japanese-Western Room is limited to guests aged 13 and over and cannot be used with children aged 12 or under; other Japanese-style rooms are not subject to that note.",
+  "children_note": "Agoda lists children of any age as welcome. Agoda adds: children aged 3 and over are counted as adults. The property site mentions co-sleeping (bed-sharing) rules. The property site mentions free or reduced rates for young children.",
   "gender_policy": "mixed",
   "cluster_scores": [
     {
       "cluster_id": "c031",
+      "extra_direct": false,
+      "extra_points": 3
+    },
+    {
+      "cluster_id": "c063",
       "extra_direct": false,
       "extra_points": 3
     }

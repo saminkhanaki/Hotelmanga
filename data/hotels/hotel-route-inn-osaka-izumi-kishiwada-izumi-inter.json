@@ -1,0 +1,88 @@
+{
+  "id": "hotel-route-inn-osaka-izumi-kishiwada-izumi-inter",
+  "type": "hotel",
+  "country": "JP",
+  "status": "verified",
+  "sources": [
+    {
+      "url": "https://www.agoda.com/hotel-route-inn-osaka-izumi/hotel/sakai-jp.html",
+      "supports": "Agoda: photos/rating/rules/times|Maps: address/location/open status|site: hotel info/policies|site: pet/child rules|site: pet/child rules|Booking: pet/child rules",
+      "accessed": "2026-12-18"
+    },
+    {
+      "url": "https://www.google.com/maps/place/Hotel+Route+Inn+Osaka+Izumi/@34.436206,135.449971,17z/data=!3m1!4b1!4m6!3m5!1s0x6000ce28bd88b055:0x2d96a05fe400e865!8m2!3d34.436206!4d135.449971!16s%2Fg%2F11c6hpn96v?hl=en",
+      "supports": "Agoda: photos/rating/rules/times|Maps: address/location/open status|site: hotel info/policies|site: pet/child rules|site: pet/child rules|Booking: pet/child rules",
+      "accessed": "2026-12-18"
+    },
+    {
+      "url": "https://www.route-inn.co.jp/hotel_list/osaka/index_hotel_id_650/",
+      "supports": "Agoda: photos/rating/rules/times|Maps: address/location/open status|site: hotel info/policies|site: pet/child rules|site: pet/child rules|Booking: pet/child rules",
+      "accessed": "2026-12-18"
+    },
+    {
+      "url": "https://www.route-inn.co.jp/faq/",
+      "supports": "Agoda: photos/rating/rules/times|Maps: address/location/open status|site: hotel info/policies|site: pet/child rules|site: pet/child rules|Booking: pet/child rules",
+      "accessed": "2026-12-18"
+    },
+    {
+      "url": "https://www.route-inn.co.jp/stay/stay_travel.php",
+      "supports": "Agoda: photos/rating/rules/times|Maps: address/location/open status|site: hotel info/policies|site: pet/child rules|site: pet/child rules|Booking: pet/child rules",
+      "accessed": "2026-12-18"
+    },
+    {
+      "url": "https://www.booking.com/hotel/jp/route-inn-osaka-izumifuchu.html",
+      "supports": "Agoda: photos/rating/rules/times|Maps: address/location/open status|site: hotel info/policies|site: pet/child rules|site: pet/child rules|Booking: pet/child rules",
+      "accessed": "2026-12-18"
+    }
+  ],
+  "verified_by": "Samin",
+  "verified_on": "2026-12-18",
+  "updated": "2026-12-18",
+  "notes": "Check-in from 15:00 / check-out until 10:00 (Agoda). 27.60 km from centre. The property site states pets are not accepted for stays; the property-site rule is used. Booking.com also states pets are not allowed. Agoda plan check: Twin Room - Smoking Heated Cigarettes Only (Max 2 adults); some room options on the checked plans exclude children; children must use an extra bed on the checked plan. Booking.com checked; Trip.com unmatched. Extra point: ordinary hotel",
+  "name_en": "Hotel Route Inn Osaka Izumi Kishiwada Izumi Inter",
+  "categories": [
+    "anime-pilgrimage",
+    "general"
+  ],
+  "prefecture": "Wakayama",
+  "city": "Koya",
+  "lat": 34.436206,
+  "lng": 135.449971,
+  "coord_source": "maps-link",
+  "agoda_hotel_id": 2061981,
+  "guest_rating": {
+    "platform": "Agoda",
+    "score": 8.5,
+    "reviews": 709,
+    "source_url": "https://www.agoda.com/hotel-route-inn-osaka-izumi/hotel/sakai-jp.html"
+  },
+  "booking": {
+    "booking_url": null,
+    "agoda_url": "https://www.agoda.com/hotel-route-inn-osaka-izumi/hotel/sakai-jp.html",
+    "trip_url": null,
+    "hotels_url": null
+  },
+  "anime_ids": [],
+  "listed_on_stay": false,
+  "pet_friendly": false,
+  "allows_children": true,
+  "is_capsule": false,
+  "children_note": "Agoda lists children of any age as welcome. Agoda adds: infants under 1 year stay free when sharing existing bedding; cot or crib availability depends on the room; children aged 1 stay free when sharing existing bedding; extra beds may be requested from the property with possible extra charges.",
+  "gender_policy": "mixed",
+  "cluster_scores": [
+    {
+      "cluster_id": "c054",
+      "extra_direct": false,
+      "extra_points": 0
+    }
+  ],
+  "base_score": {
+    "D": 21.2,
+    "C": 0,
+    "A": 0,
+    "F": 0,
+    "R": 10.7,
+    "total": 31.9,
+    "computed_on": "2026-12-18"
+  }
+}

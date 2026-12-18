@@ -18,11 +18,21 @@
       "url": "https://shsg.jp/selectinn/moroyama/",
       "supports": "Agoda: photos/rating/times/rules | Maps: address/category/location/status | official site: pet/children rules",
       "accessed": "2026-12-17"
+    },
+    {
+      "url": "https://shsg.jp/selectinn/moroyama/faq/",
+      "supports": "Agoda property page: rooms, photos, rating, house rules and times|Maps place page: address, category, location and open status|property site: hotel information and policy pages|property site: pet and children rules|property site: pet and children rules",
+      "accessed": "2026-12-18"
+    },
+    {
+      "url": "https://shsg.jp/faq/",
+      "supports": "Agoda property page: rooms, photos, rating, house rules and times|Maps place page: address, category, location and open status|property site: hotel information and policy pages|property site: pet and children rules|property site: pet and children rules",
+      "accessed": "2026-12-18"
     }
   ],
   "verified_by": "Samin",
-  "verified_on": "2026-12-17",
-  "updated": "2026-12-17",
+  "verified_on": "2026-12-18",
+  "updated": "2026-12-18",
   "notes": "Check-in from 15:00 / check-out until 10:00 (Agoda). 22.18 km from centre. Agoda lists pets as not allowed. The property site FAQ states that the hotel chain currently has no facility where guests can stay with pets. Agoda plan: Standard Semi Double Smoking (Max 2 adults); children allowed on plan; extra bed required for children. Booking.com blocked access; Trip.com property page not matched without a browser. Extra point: ordinary hotel",
   "name_en": "Hotel Select Inn Saitama Moroyama",
   "categories": [
@@ -55,11 +65,16 @@
   "pet_friendly": false,
   "allows_children": true,
   "is_capsule": false,
-  "children_note": "Agoda lists children of any age as welcome. The property site FAQ says preschoolers sharing an existing bed stay free and can eat breakfast free, while elementary school children and older are charged the adult rate.",
+  "children_note": "Agoda lists children of any age as welcome. Agoda adds: infants under 1 year stay free when sharing existing bedding; cot or crib availability depends on the room; children aged 1 must use an extra bed; extra beds may be requested from the property with possible extra charges. The property site mentions co-sleeping (bed-sharing) rules. The property site mentions free or reduced rates for young children. The property site gives child age bands or child rates. The property site mentions age or child conditions for baths or dining facilities.",
   "gender_policy": "mixed",
   "cluster_scores": [
     {
       "cluster_id": "c035",
+      "extra_direct": false,
+      "extra_points": 0
+    },
+    {
+      "cluster_id": "c045",
       "extra_direct": false,
       "extra_points": 0
     }

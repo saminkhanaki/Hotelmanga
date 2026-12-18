@@ -1,0 +1,86 @@
+{
+  "id": "hotel-r9-the-yard-higashiomi",
+  "type": "hotel",
+  "country": "JP",
+  "status": "verified",
+  "sources": [
+    {
+      "url": "https://www.agoda.com/hotel-r9-the-yard-higashiomi/hotel/higashiomi-jp.html",
+      "supports": "Agoda: photos/rating/rules|Maps: address/location/status|site: hotel info/policies/FAQ|Booking: pet/child rules|Trip: pet/child rules",
+      "accessed": "2026-12-18"
+    },
+    {
+      "url": "https://www.google.com/maps/place/HOTEL+R+9+The+Yard+Higashiomi/@35.1550179,136.1921123,17z/data=!3m1!4b1!4m6!3m5!1s0x60017d983c06204b:0x1826e814110c36a8!8m2!3d35.1550179!4d136.1921123!16s%2Fg%2F11p14vlqdh?hl=en",
+      "supports": "Agoda: photos/rating/rules|Maps: address/location/status|site: hotel info/policies/FAQ|Booking: pet/child rules|Trip: pet/child rules",
+      "accessed": "2026-12-18"
+    },
+    {
+      "url": "https://hotel-r9.jp/hotels/higashiomi/",
+      "supports": "Agoda: photos/rating/rules|Maps: address/location/status|site: hotel info/policies/FAQ|Booking: pet/child rules|Trip: pet/child rules",
+      "accessed": "2026-12-18"
+    },
+    {
+      "url": "https://www.booking.com/hotel/jp/r9-the-yard-higashiomi.html",
+      "supports": "Agoda: photos/rating/rules|Maps: address/location/status|site: hotel info/policies/FAQ|Booking: pet/child rules|Trip: pet/child rules",
+      "accessed": "2026-12-18"
+    },
+    {
+      "url": "https://www.trip.com/hotels/higashiomi-hotel-detail-91574494/hotel-r9-the-yard-higashiomi",
+      "supports": "Agoda: photos/rating/rules|Maps: address/location/status|site: hotel info/policies/FAQ|Booking: pet/child rules|Trip: pet/child rules",
+      "accessed": "2026-12-18"
+    }
+  ],
+  "verified_by": "Samin",
+  "verified_on": "2026-12-18",
+  "updated": "2026-12-18",
+  "notes": "Check-in from 15:00 / check-out until 10:00 (Agoda). 6.54 km from centre. Agoda, Booking.com and Trip.com state that pets are not allowed; the current property site FAQ also says pets are not accepted except guide dogs, although an older FAQ page still mentions a dog-friendly room type. Plan check: Double Room - Non-Smoking (Max 2 adults); children accepted; children aged 0-2 stay free on a checked plan; extra bed required for children. Booking.com and Trip.com checked. Extra point: ordinary hotel",
+  "name_en": "HOTEL R9 The Yard Higashiomi",
+  "name_jp": "東近江",
+  "categories": [
+    "anime-pilgrimage",
+    "general"
+  ],
+  "prefecture": "Shiga",
+  "city": "Toyosato",
+  "lat": 35.1550179,
+  "lng": 136.1921123,
+  "coord_source": "maps-link",
+  "agoda_hotel_id": 27746302,
+  "guest_rating": {
+    "platform": "Agoda",
+    "score": 8.4,
+    "reviews": 482,
+    "source_url": "https://www.agoda.com/hotel-r9-the-yard-higashiomi/hotel/higashiomi-jp.html"
+  },
+  "booking": {
+    "booking_url": null,
+    "agoda_url": "https://www.agoda.com/hotel-r9-the-yard-higashiomi/hotel/higashiomi-jp.html",
+    "trip_url": null,
+    "hotels_url": null
+  },
+  "anime_ids": [
+    "k-on"
+  ],
+  "listed_on_stay": false,
+  "pet_friendly": false,
+  "allows_children": true,
+  "is_capsule": false,
+  "children_note": "Agoda and Booking.com welcome children of all ages; Booking.com charges ages 6 and above as adults and lists cribs and extra beds as unavailable. The property FAQ states that elementary-school children and younger cannot stay unaccompanied, junior-high guests must be accompanied by a guardian, and high-school guests need a consent form.",
+  "gender_policy": "mixed",
+  "cluster_scores": [
+    {
+      "cluster_id": "c067",
+      "extra_direct": false,
+      "extra_points": 0
+    }
+  ],
+  "base_score": {
+    "D": 31.7,
+    "C": 0.7,
+    "A": 20,
+    "F": 0,
+    "R": 10.3,
+    "total": 62.7,
+    "computed_on": "2026-12-18"
+  }
+}

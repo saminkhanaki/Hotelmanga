@@ -28,11 +28,26 @@
       "url": "https://www.trip.com/hotels/tottori-hotel-detail-132423510/apa-hotel-tottori-ekimae/",
       "supports": "Agoda property page: photos/rating/times/house rules | Maps place page: address/category/location/open status | property site: checked for pet/children rules and facilities | Booking.com: house rules/pet and child policy cross-check | Trip.com: property policies cross-check",
       "accessed": "2026-12-17"
+    },
+    {
+      "url": "https://www.apahotel.com/hotel/chushikoku/tottori/tottoriekimae/roomtype/",
+      "supports": "Agoda: photos/rating/rules/times|Maps: address/location/open status|site: hotel info/policies|site: pet/child rules|site: pet/child rules|Booking: pet/child rules|Trip: pet/child rules",
+      "accessed": "2026-12-18"
+    },
+    {
+      "url": "https://www.apahotel.com/customer/",
+      "supports": "Agoda: photos/rating/rules/times|Maps: address/location/open status|site: hotel info/policies|site: pet/child rules|site: pet/child rules|Booking: pet/child rules|Trip: pet/child rules",
+      "accessed": "2026-12-18"
+    },
+    {
+      "url": "https://www.trip.com/hotels/tottori-hotel-detail-132423510/apa-hotel-tottori-ekimae",
+      "supports": "Agoda: photos/rating/rules/times|Maps: address/location/open status|site: hotel info/policies|site: pet/child rules|site: pet/child rules|Booking: pet/child rules|Trip: pet/child rules",
+      "accessed": "2026-12-18"
     }
   ],
   "verified_by": "Samin",
-  "verified_on": "2026-12-17",
-  "updated": "2026-12-17",
+  "verified_on": "2026-12-18",
+  "updated": "2026-12-18",
   "notes": "Check-in from 15:00 / check-out until 10:00 (Agoda). 43.11 km from centre. Agoda lists pets as not allowed. Service animals are welcome; ordinary pets are not. Booking.com lists pets as not allowed. Agoda plan check: Double Room for 2 People - Non-Smoking (Max 2 adults); children allowed on plan; extra bed required for children. Extra point: ordinary hotel",
   "name_en": "APA Hotel Tottori Ekimae",
   "categories": [
@@ -65,13 +80,18 @@
   "pet_friendly": false,
   "allows_children": true,
   "is_capsule": false,
-  "children_note": "Agoda lists children of any age as welcome. The property site adds that co-sleeping rules are mentioned. Booking.com lists children of all ages as welcome. children aged 6 and above are charged as adults. extra-bed/crib availability is mentioned. no age restriction for check-in. Trip.com lists children of all ages as welcome.",
+  "children_note": "Agoda and Booking.com list children of all ages as welcome, with Booking.com charging ages 6 and above as adults and listing cribs and extra beds as unavailable. The property site advertises free co-sleeping for preschool children and child breakfast prices for ages 4-12.",
   "gender_policy": "mixed",
   "cluster_scores": [
     {
       "cluster_id": "c029",
       "extra_direct": false,
       "extra_points": 0
+    },
+    {
+      "cluster_id": "c058",
+      "extra_direct": false,
+      "extra_points": 1
     }
   ],
   "base_score": {

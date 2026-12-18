@@ -1,0 +1,76 @@
+{
+  "id": "yamagata-nanokamachi-washington-hotel",
+  "type": "hotel",
+  "country": "JP",
+  "status": "verified",
+  "sources": [
+    {
+      "url": "https://www.agoda.com/yamagata-nanokamachi-washington-hotel/hotel/yamagata-jp.html",
+      "supports": "Agoda: ID/rating/reviews/rules|Maps: location/status|site: policies",
+      "accessed": "2026-12-18"
+    },
+    {
+      "url": "https://www.google.com/maps/place/Yamagata+Nanukamachi+Washington+Hotel/@38.2536448,140.3389472,17z/data=!3m1!4b1!4m6!3m5!1s0x5f8bb6031d5139bb:0x50bf30e0ca78c61e!8m2!3d38.2536448!4d140.3389472!16s%2Fg%2F1tw1dng1?hl=en",
+      "supports": "Agoda: ID/rating/reviews/rules|Maps: location/status|site: policies",
+      "accessed": "2026-12-18"
+    },
+    {
+      "url": "https://washington-hotels.jp:443/yamagata-nanokamachi/",
+      "supports": "Agoda: ID/rating/reviews/rules|Maps: location/status|site: policies",
+      "accessed": "2026-12-18"
+    }
+  ],
+  "verified_by": "Samin",
+  "verified_on": "2026-12-18",
+  "updated": "2026-12-18",
+  "notes": "Check-in from 14:00 / out 10:00 (Agoda). 24.21 km from centre. Pets not allowed (Agoda). Plan: kids ok; children aged 0-6 stay free on a checked plan; extra bed needed. Booking.com/Trip.com unmatched. Extra point: ordinary hotel",
+  "name_en": "Yamagata Nanokamachi Washington Hotel",
+  "name_jp": "山形七日町ワシントンホテル",
+  "categories": [
+    "anime-pilgrimage",
+    "general"
+  ],
+  "prefecture": "Yamagata",
+  "city": "Obanazawa",
+  "lat": 38.2536448,
+  "lng": 140.3389472,
+  "coord_source": "maps-link",
+  "agoda_hotel_id": 930416,
+  "guest_rating": {
+    "platform": "Agoda",
+    "score": 7.3,
+    "reviews": 1462,
+    "source_url": "https://www.agoda.com/yamagata-nanokamachi-washington-hotel/hotel/yamagata-jp.html"
+  },
+  "booking": {
+    "booking_url": null,
+    "agoda_url": "https://www.agoda.com/yamagata-nanokamachi-washington-hotel/hotel/yamagata-jp.html",
+    "trip_url": null,
+    "hotels_url": null
+  },
+  "anime_ids": [
+    "spirited-away"
+  ],
+  "listed_on_stay": false,
+  "pet_friendly": false,
+  "allows_children": true,
+  "is_capsule": false,
+  "children_note": "Agoda: all ages welcome. Agoda band Infant 0-0: free using existing bedding; cot may cost, subject to availability.; Agoda band Children 1-6 : Stay for free if using existing bedding.;",
+  "gender_policy": "mixed",
+  "cluster_scores": [
+    {
+      "cluster_id": "c075",
+      "extra_direct": false,
+      "extra_points": 0
+    }
+  ],
+  "base_score": {
+    "D": 22.9,
+    "C": 0.2,
+    "A": 8,
+    "F": 0,
+    "R": 5.6,
+    "total": 36.7,
+    "computed_on": "2026-12-18"
+  }
+}

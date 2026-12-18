@@ -18,11 +18,31 @@
       "url": "https://hotel-monarque.jp/",
       "supports": "Agoda: rooms/photos/rules | Maps: address/open status | property site: pet/children",
       "accessed": "2026-12-17"
+    },
+    {
+      "url": "https://hotel-monarque.jp/faq",
+      "supports": "Agoda: photos/rating/rules/times|Maps: address/location/open status|site: hotel info/policies|site: pet/child rules|site: pet/child rules|Booking: pet/child rules|Trip: pet/child rules",
+      "accessed": "2026-12-18"
+    },
+    {
+      "url": "https://hotel-monarque.jp/room",
+      "supports": "Agoda: photos/rating/rules/times|Maps: address/location/open status|site: hotel info/policies|site: pet/child rules|site: pet/child rules|Booking: pet/child rules|Trip: pet/child rules",
+      "accessed": "2026-12-18"
+    },
+    {
+      "url": "https://www.booking.com/hotel/jp/monarque-tottori.html",
+      "supports": "Agoda: photos/rating/rules/times|Maps: address/location/open status|site: hotel info/policies|site: pet/child rules|site: pet/child rules|Booking: pet/child rules|Trip: pet/child rules",
+      "accessed": "2026-12-18"
+    },
+    {
+      "url": "https://www.trip.com/hotels/tottori-hotel-detail-1489966/hotel-monarque-tottori",
+      "supports": "Agoda: photos/rating/rules/times|Maps: address/location/open status|site: hotel info/policies|site: pet/child rules|site: pet/child rules|Booking: pet/child rules|Trip: pet/child rules",
+      "accessed": "2026-12-18"
     }
   ],
   "verified_by": "Samin",
-  "verified_on": "2026-12-17",
-  "updated": "2026-12-17",
+  "verified_on": "2026-12-18",
+  "updated": "2026-12-18",
   "notes": "Check-in from 15:00 / check-out until 10:00 (Agoda). 5.09 km from centre. The property site states that pets are not accepted for stays. Service animals are welcome; ordinary pets are not. Agoda plan check: no bookable plan. Extra point: ordinary hotel",
   "name_en": "Hotel Monarque Tottori",
   "categories": [
@@ -54,13 +74,18 @@
   "pet_friendly": false,
   "allows_children": true,
   "is_capsule": false,
-  "children_note": "Agoda states children older than 1 years are welcome. Agoda adds: children aged 1 and older require an extra bed; an extra bed carries an additional charge.",
+  "children_note": "Agoda states children older than 1 years are welcome. Agoda adds: children aged 1 must use an extra bed; extra beds may be requested from the property with possible extra charges. The property site mentions free or reduced rates for young children.",
   "gender_policy": "mixed",
   "cluster_scores": [
     {
       "cluster_id": "c023",
       "extra_direct": false,
       "extra_points": 0
+    },
+    {
+      "cluster_id": "c058",
+      "extra_direct": false,
+      "extra_points": 1
     }
   ],
   "base_score": {

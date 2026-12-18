@@ -18,11 +18,26 @@
       "url": "https://www.booking.com/hotel/jp/ryokan-tanabe.en-gb.html",
       "supports": "hotel site: rooms and policies | Maps: address, category, rating and times | Booking.com: house rules",
       "accessed": "2026-12-17"
+    },
+    {
+      "url": "https://www.agoda.com/ryokan-tanabe/hotel/takayama-jp.html",
+      "supports": "Agoda: photos/rating/times/house rules | Maps: address/category/location/open status | property site: pet/children rules",
+      "accessed": "2026-12-18"
+    },
+    {
+      "url": "https://www.google.com/maps/place/Ryokan+Tanabe/@36.1427197,137.25641199999998,17z/data=!3m1!4b1!4m6!3m5!1s0x6002bad765682b57:0xc7568f327e3f54e7!8m2!3d36.1427197!4d137.25641199999998!16s%2Fg%2F1tg2kljm?hl=en",
+      "supports": "Agoda: photos/rating/times/house rules | Maps: address/category/location/open status | property site: pet/children rules",
+      "accessed": "2026-12-18"
+    },
+    {
+      "url": "https://tanabe-ryokan.jp/",
+      "supports": "Agoda: photos/rating/times/house rules | Maps: address/category/location/open status | property site: pet/children rules",
+      "accessed": "2026-12-18"
     }
   ],
   "verified_by": "Samin",
-  "verified_on": "2026-12-17",
-  "updated": "2026-12-17",
+  "verified_on": "2026-12-18",
+  "updated": "2026-12-18",
   "notes": "Check-in 15:00 / check-out 10:00. 0.27 km from centre. Check-in 15:00 / check-out 10:00 (Booking.com). 12.12 km from centre. House rules: non-smoking. Extra point: ryokan; strong ryokan",
   "name_en": "Ryokan Tanabe",
   "categories": [
@@ -55,7 +70,7 @@
   "pet_friendly": false,
   "allows_children": true,
   "is_capsule": false,
-  "children_note": "Booking.com lists children of any age as welcome. No cots or extra beds.",
+  "children_note": "Agoda lists children of any age as welcome. The property site adds that free child-stay conditions are mentioned.",
   "gender_policy": "mixed",
   "cluster_scores": [
     {
@@ -65,6 +80,11 @@
     },
     {
       "cluster_id": "c009",
+      "extra_direct": false,
+      "extra_points": 3
+    },
+    {
+      "cluster_id": "c041",
       "extra_direct": false,
       "extra_points": 3
     }

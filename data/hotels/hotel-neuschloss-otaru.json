@@ -1,0 +1,83 @@
+{
+  "id": "hotel-neuschloss-otaru",
+  "type": "hotel",
+  "country": "JP",
+  "status": "verified",
+  "sources": [
+    {
+      "url": "https://www.agoda.com/hotel-neuschloss-otaru/hotel/otaru-jp.html",
+      "supports": "Agoda: photos/rating/rules|Maps: address/open status|site: hotel info|site: policy rules|Trip: rules",
+      "accessed": "2026-12-18"
+    },
+    {
+      "url": "https://www.google.com/maps/place/Hotel+Neuschloss+Otaru/@43.2376474,141.0073576,17z/data=!3m1!4b1!4m6!3m5!1s0x5f0b1e04449c087b:0x2be418f01956984c!8m2!3d43.2376474!4d141.0073576!16s%2Fg%2F11fmzcj1qs?hl=en",
+      "supports": "Agoda: photos/rating/rules|Maps: address/open status|site: hotel info|site: policy rules|Trip: rules",
+      "accessed": "2026-12-18"
+    },
+    {
+      "url": "https://www.neuschloss.com/",
+      "supports": "Agoda: photos/rating/rules|Maps: address/open status|site: hotel info|site: policy rules|Trip: rules",
+      "accessed": "2026-12-18"
+    },
+    {
+      "url": "https://www.neuschloss.com/concept/staying.html",
+      "supports": "Agoda: photos/rating/rules|Maps: address/open status|site: hotel info|site: policy rules|Trip: rules",
+      "accessed": "2026-12-18"
+    },
+    {
+      "url": "https://www.trip.com/hotels/otaru-hotel-detail-705960/hotel-neu-schloss-otaru",
+      "supports": "Agoda: photos/rating/rules|Maps: address/open status|site: hotel info|site: policy rules|Trip: rules",
+      "accessed": "2026-12-18"
+    }
+  ],
+  "verified_by": "Samin",
+  "verified_on": "2026-12-18",
+  "updated": "2026-12-18",
+  "notes": "Check-in from 15:00 / check-out until 11:00 (Agoda). 3.94 km from centre. The property site sells dog-inclusive plans (LOVE wan-chan plans) in open-air-bath rooms, with limited A and B room types available one room per day each; dogs stay with guests on those plans. Agoda plan: Twin B - Non-Smoking (Max 2 adults); Trip.com checked; Booking.com unmatched. Property site checked. Extra point: ordinary hotel",
+  "name_en": "Hotel Neuschloss Otaru",
+  "categories": [
+    "anime-pilgrimage",
+    "general"
+  ],
+  "prefecture": "Hokkaido",
+  "city": "Otaru",
+  "lat": 43.2376474,
+  "lng": 141.0073576,
+  "coord_source": "maps-link",
+  "agoda_hotel_id": 287688,
+  "guest_rating": {
+    "platform": "Agoda",
+    "score": 8.4,
+    "reviews": 859,
+    "source_url": "https://www.agoda.com/hotel-neuschloss-otaru/hotel/otaru-jp.html"
+  },
+  "booking": {
+    "booking_url": null,
+    "agoda_url": "https://www.agoda.com/hotel-neuschloss-otaru/hotel/otaru-jp.html",
+    "trip_url": null,
+    "hotels_url": null
+  },
+  "anime_ids": [],
+  "listed_on_stay": false,
+  "pet_friendly": true,
+  "allows_children": true,
+  "is_capsule": false,
+  "children_note": "Agoda lists children of any age as welcome. Agoda adds: infants under 1 year stay free when sharing existing bedding; cot or crib availability depends on the room; children aged 1 stay free when sharing existing bedding;",
+  "gender_policy": "mixed",
+  "cluster_scores": [
+    {
+      "cluster_id": "c061",
+      "extra_direct": false,
+      "extra_points": 0
+    }
+  ],
+  "base_score": {
+    "D": 33,
+    "C": 1.1,
+    "A": 8,
+    "F": 0,
+    "R": 10.3,
+    "total": 52.4,
+    "computed_on": "2026-12-18"
+  }
+}

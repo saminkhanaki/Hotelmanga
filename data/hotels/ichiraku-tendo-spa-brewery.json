@@ -1,0 +1,76 @@
+{
+  "id": "ichiraku-tendo-spa-brewery",
+  "type": "hotel",
+  "country": "JP",
+  "status": "verified",
+  "sources": [
+    {
+      "url": "https://www.agoda.com/ichiraku/hotel/yamagata-jp.html",
+      "supports": "Agoda: ID/rating/reviews/rules|Maps: location/status|site: policies",
+      "accessed": "2026-12-18"
+    },
+    {
+      "url": "https://www.google.com/maps/place/Yubou+Ichiraku/@38.3592835,140.3849067,17z/data=!3m1!4b1!4m6!3m5!1s0x5f8bc50c7f3dfb35:0x311016ebde4b9b7d!8m2!3d38.3592835!4d140.3849067!16s%2Fg%2F1tg2d9pk?hl=en",
+      "supports": "Agoda: ID/rating/reviews/rules|Maps: location/status|site: policies",
+      "accessed": "2026-12-18"
+    },
+    {
+      "url": "https://itiraku.com/",
+      "supports": "Agoda: ID/rating/reviews/rules|Maps: location/status|site: policies",
+      "accessed": "2026-12-18"
+    }
+  ],
+  "verified_by": "Samin",
+  "verified_on": "2026-12-18",
+  "updated": "2026-12-18",
+  "notes": "Check-in from 15:00 / out 11:00 (Agoda). 12.36 km from centre. Pets not allowed (Agoda). Plan: kids ok; extra bed needed. Booking.com/Trip.com unmatched. Extra point: design theme",
+  "name_en": "Ichiraku tendo spa & brewery",
+  "name_jp": "湯坊いちらく",
+  "categories": [
+    "anime-pilgrimage",
+    "character-themed"
+  ],
+  "prefecture": "Yamagata",
+  "city": "Obanazawa",
+  "lat": 38.3592835,
+  "lng": 140.3849067,
+  "coord_source": "maps-link",
+  "agoda_hotel_id": 1979309,
+  "guest_rating": {
+    "platform": "Agoda",
+    "score": 9,
+    "reviews": 151,
+    "source_url": "https://www.agoda.com/ichiraku/hotel/yamagata-jp.html"
+  },
+  "booking": {
+    "booking_url": null,
+    "agoda_url": "https://www.agoda.com/ichiraku/hotel/yamagata-jp.html",
+    "trip_url": null,
+    "hotels_url": null
+  },
+  "anime_ids": [
+    "spirited-away"
+  ],
+  "listed_on_stay": false,
+  "pet_friendly": false,
+  "allows_children": true,
+  "is_capsule": false,
+  "children_note": "Agoda: all ages welcome. Agoda: extra beds on request may cost.",
+  "gender_policy": "mixed",
+  "cluster_scores": [
+    {
+      "cluster_id": "c075",
+      "extra_direct": false,
+      "extra_points": 1
+    }
+  ],
+  "base_score": {
+    "D": 28.8,
+    "C": 0.6,
+    "A": 4,
+    "F": 0,
+    "R": 11.8,
+    "total": 45.3,
+    "computed_on": "2026-12-18"
+  }
+}

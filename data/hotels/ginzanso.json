@@ -1,0 +1,76 @@
+{
+  "id": "ginzanso",
+  "type": "hotel",
+  "country": "JP",
+  "status": "verified",
+  "sources": [
+    {
+      "url": "https://www.agoda.com/ginzanso-h15351004/hotel/obanazawa-jp.html",
+      "supports": "Agoda: ID/rating/reviews/rules|Maps: location/status|site: policies",
+      "accessed": "2026-12-18"
+    },
+    {
+      "url": "https://www.google.com/maps/place/Ginzan-so/@38.5722719,140.5284019,17z/data=!3m1!4b1!4m6!3m5!1s0x5f895dd003648b29:0xe2b924b7f17001f0!8m2!3d38.5722719!4d140.5284019!16s%2Fg%2F1tcy8q05?hl=en",
+      "supports": "Agoda: ID/rating/reviews/rules|Maps: location/status|site: policies",
+      "accessed": "2026-12-18"
+    },
+    {
+      "url": "https://www.ginzanso.jp/?argument=oyHlAHgb&dmai=google_ginzan",
+      "supports": "Agoda: ID/rating/reviews/rules|Maps: location/status|site: policies",
+      "accessed": "2026-12-18"
+    }
+  ],
+  "verified_by": "Samin",
+  "verified_on": "2026-12-18",
+  "updated": "2026-12-18",
+  "notes": "Check-in from 15:00 / out 10:00 (Agoda). 15.24 km from centre. Pets not allowed (Agoda). Plan: no bookable plan returned on the checked dates. Booking.com/Trip.com unmatched. Extra point: strong ryokan",
+  "name_en": "Ginzanso",
+  "name_jp": "銀山温泉・仙峡の宿 銀山荘",
+  "categories": [
+    "anime-pilgrimage",
+    "ryokan"
+  ],
+  "prefecture": "Yamagata",
+  "city": "Obanazawa",
+  "lat": 38.5722719,
+  "lng": 140.5284019,
+  "coord_source": "maps-link",
+  "agoda_hotel_id": 15351004,
+  "guest_rating": {
+    "platform": "Agoda",
+    "score": 8.9,
+    "reviews": 33,
+    "source_url": "https://www.agoda.com/ginzanso-h15351004/hotel/obanazawa-jp.html"
+  },
+  "booking": {
+    "booking_url": null,
+    "agoda_url": "https://www.agoda.com/ginzanso-h15351004/hotel/obanazawa-jp.html",
+    "trip_url": null,
+    "hotels_url": null
+  },
+  "anime_ids": [
+    "spirited-away"
+  ],
+  "listed_on_stay": false,
+  "pet_friendly": false,
+  "allows_children": true,
+  "is_capsule": false,
+  "children_note": "Agoda: all ages welcome. Agoda: extra beds on request may cost.",
+  "gender_policy": "mixed",
+  "cluster_scores": [
+    {
+      "cluster_id": "c075",
+      "extra_direct": false,
+      "extra_points": 3
+    }
+  ],
+  "base_score": {
+    "D": 27.4,
+    "C": 0,
+    "A": 0,
+    "F": 0,
+    "R": 8.5,
+    "total": 35.9,
+    "computed_on": "2026-12-18"
+  }
+}

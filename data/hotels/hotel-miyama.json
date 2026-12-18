@@ -18,11 +18,36 @@
       "url": "https://www.booking.com/hotel/jp/miyama.en-gb.html",
       "supports": "hotel site: rooms and policies | Maps: address, category, rating and times | Booking.com: house rules",
       "accessed": "2026-12-17"
+    },
+    {
+      "url": "https://www.agoda.com/hotel-miyama/hotel/chichibu-jp.html",
+      "supports": "Agoda property page: rooms, photos, rating, house rules and times|Maps place page: address, category, location and open status|property site: hotel information and policy pages|property site: pet and children rules|property site: pet and children rules",
+      "accessed": "2026-12-18"
+    },
+    {
+      "url": "https://www.google.com/maps/place/Hotel+Miyama/@36.014462099999996,139.10974969999998,17z/data=!3m1!4b1!4m6!3m5!1s0x601ec9451f3c9621:0x1e7dd244c3ecb6d!8m2!3d36.014462099999996!4d139.10974969999998!16s%2Fg%2F1hhjq0g6c?hl=en",
+      "supports": "Agoda property page: rooms, photos, rating, house rules and times|Maps place page: address, category, location and open status|property site: hotel information and policy pages|property site: pet and children rules|property site: pet and children rules",
+      "accessed": "2026-12-18"
+    },
+    {
+      "url": "https://www.miyama-onsen.com/",
+      "supports": "Agoda property page: rooms, photos, rating, house rules and times|Maps place page: address, category, location and open status|property site: hotel information and policy pages|property site: pet and children rules|property site: pet and children rules",
+      "accessed": "2026-12-18"
+    },
+    {
+      "url": "https://www.miyama-onsen.com/rooms/price.asp",
+      "supports": "Agoda property page: rooms, photos, rating, house rules and times|Maps place page: address, category, location and open status|property site: hotel information and policy pages|property site: pet and children rules|property site: pet and children rules",
+      "accessed": "2026-12-18"
+    },
+    {
+      "url": "https://www.miyama-onsen.com/policy.asp",
+      "supports": "Agoda property page: rooms, photos, rating, house rules and times|Maps place page: address, category, location and open status|property site: hotel information and policy pages|property site: pet and children rules|property site: pet and children rules",
+      "accessed": "2026-12-18"
     }
   ],
   "verified_by": "Samin",
-  "verified_on": "2026-12-17",
-  "updated": "2026-12-17",
+  "verified_on": "2026-12-18",
+  "updated": "2026-12-18",
   "notes": "Check-in 15:00 / check-out 10:00 (Booking.com). 2.71 km from centre. House rules: non-smoking. Extra point: ryokan",
   "name_en": "Hotel Miyama",
   "name_jp": "ホテル美やま",
@@ -55,13 +80,18 @@
   "pet_friendly": false,
   "allows_children": true,
   "is_capsule": false,
-  "children_note": "Booking.com lists children of any age as welcome. Children aged 6 and over are charged as adults; no cots or extra beds.",
+  "children_note": "Agoda lists children of any age as welcome. The property site gives child age bands or child rates. The property site mentions age or child conditions for baths or dining facilities.",
   "gender_policy": "mixed",
   "cluster_scores": [
     {
       "cluster_id": "c011",
       "extra_direct": false,
       "extra_points": 2
+    },
+    {
+      "cluster_id": "c045",
+      "extra_direct": false,
+      "extra_points": 3
     }
   ],
   "base_score": {

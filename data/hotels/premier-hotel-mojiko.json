@@ -1,0 +1,81 @@
+{
+  "id": "premier-hotel-mojiko",
+  "type": "hotel",
+  "country": "JP",
+  "status": "verified",
+  "sources": [
+    {
+      "url": "https://www.agoda.com/premier-hotel-mojiko/hotel/kitakyushu-jp.html",
+      "supports": "Agoda: photos/rating/rules|Maps: address/location/status|Booking: pet/child rules|Trip: pet/child rules",
+      "accessed": "2026-12-18"
+    },
+    {
+      "url": "https://www.google.com/maps/place/Premier+Hotel+Mojiko/@33.9468604,130.9626485,17z/data=!3m1!4b1!4m6!3m5!1s0x3543962943287279:0x4c03622da7733def!8m2!3d33.9468604!4d130.9626485!16s%2Fg%2F122lq22v?hl=en",
+      "supports": "Agoda: photos/rating/rules|Maps: address/location/status|Booking: pet/child rules|Trip: pet/child rules",
+      "accessed": "2026-12-18"
+    },
+    {
+      "url": "https://www.booking.com/hotel/jp/mojiko-kitakyushu.html",
+      "supports": "Agoda: photos/rating/rules|Maps: address/location/status|Booking: pet/child rules|Trip: pet/child rules",
+      "accessed": "2026-12-18"
+    },
+    {
+      "url": "https://www.trip.com/hotels/kita-kyushu-hotel-detail-705438/premier-hotel-mojiko",
+      "supports": "Agoda: photos/rating/rules|Maps: address/location/status|Booking: pet/child rules|Trip: pet/child rules",
+      "accessed": "2026-12-18"
+    }
+  ],
+  "verified_by": "Samin",
+  "verified_on": "2026-12-18",
+  "updated": "2026-12-18",
+  "notes": "Check-in from 15:00 / check-out until 11:00 (Agoda). 27.17 km from centre. Pets not allowed (Agoda). Booking.com: no pets. Trip.com: no pets. Plan check: Twin Ocean View (Max 2 adults); children accepted; extra bed required for children. Booking.com and Trip.com checked. Official property site not checked because Maps listed no usable site (Maps website is a booking portal, not an official site). Extra point: ordinary hotel",
+  "name_en": "Premier Hotel Mojiko",
+  "name_jp": "プレミアホテル門司港",
+  "categories": [
+    "anime-pilgrimage",
+    "general"
+  ],
+  "prefecture": "Yamaguchi",
+  "city": "Ube",
+  "lat": 33.9468604,
+  "lng": 130.9626485,
+  "coord_source": "maps-link",
+  "agoda_hotel_id": 251713,
+  "guest_rating": {
+    "platform": "Agoda",
+    "score": 9,
+    "reviews": 6664,
+    "source_url": "https://www.agoda.com/premier-hotel-mojiko/hotel/kitakyushu-jp.html"
+  },
+  "booking": {
+    "booking_url": null,
+    "agoda_url": "https://www.agoda.com/premier-hotel-mojiko/hotel/kitakyushu-jp.html",
+    "trip_url": null,
+    "hotels_url": null
+  },
+  "anime_ids": [
+    "neon-genesis-evangelion"
+  ],
+  "listed_on_stay": false,
+  "pet_friendly": false,
+  "allows_children": true,
+  "is_capsule": false,
+  "children_note": "Agoda: children of any age welcome. Agoda: extra beds depend on room and may cost extra; children aged 0-5 stay free when sharing an existing bed; children aged 6-12 stay free when sharing an existing bed; cots may be available on request; extra beds on request may cost extra; child meal conditions are mentioned. Booking.com charges ages 13+ as adults. Booking.com extra-bed/crib note: 0 - 2 years Crib upon request ¥1,100 per child, per night Prices for cribs aren't included in the total price. They'll have to be paid for separately. Trip.com: Extra bed and crib policies may vary according to room type....",
+  "gender_policy": "mixed",
+  "cluster_scores": [
+    {
+      "cluster_id": "c069",
+      "extra_direct": false,
+      "extra_points": 0
+    }
+  ],
+  "base_score": {
+    "D": 21.4,
+    "C": 0,
+    "A": 0,
+    "F": 0,
+    "R": 12.9,
+    "total": 34.3,
+    "computed_on": "2026-12-18"
+  }
+}

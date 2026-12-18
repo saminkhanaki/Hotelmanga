@@ -1,0 +1,80 @@
+{
+  "id": "natural-hot-spring-spa-dormy-inn-express-kakegawa",
+  "type": "hotel",
+  "country": "JP",
+  "status": "verified",
+  "sources": [
+    {
+      "url": "https://www.agoda.com/natural-hot-spring-spa-dormy-inn-express-kakegawa/hotel/hamamatsu-jp.html",
+      "supports": "Agoda: rooms/photos/rating/rules/times|Maps: address/category/location/open status|Booking.com: house rules/pet/child rules|Trip.com: pet/child rules",
+      "accessed": "2026-12-18"
+    },
+    {
+      "url": "https://www.google.com/maps/place/Dormy+Inn+Express+Kakegawa/@34.7732386,138.0176064,17z/data=!3m1!4b1!4m6!3m5!1s0x601af997a9e17715:0x3c73672e65ab52e4!8m2!3d34.7732386!4d138.0176064!16s%2Fg%2F124yl26pl?hl=en",
+      "supports": "Agoda: rooms/photos/rating/rules/times|Maps: address/category/location/open status|Booking.com: house rules/pet/child rules|Trip.com: pet/child rules",
+      "accessed": "2026-12-18"
+    },
+    {
+      "url": "https://www.booking.com/hotel/jp/dormy-inn-express-kakegawa.html?lang=en-us",
+      "supports": "Agoda: rooms/photos/rating/rules/times|Maps: address/category/location/open status|Booking.com: house rules/pet/child rules|Trip.com: pet/child rules",
+      "accessed": "2026-12-18"
+    },
+    {
+      "url": "https://www.trip.com/hotels/kakegawa-hotel-detail-706517/hotel-dormy-inn-express-kakegawa",
+      "supports": "Agoda: rooms/photos/rating/rules/times|Maps: address/category/location/open status|Booking.com: house rules/pet/child rules|Trip.com: pet/child rules",
+      "accessed": "2026-12-18"
+    }
+  ],
+  "verified_by": "Samin",
+  "verified_on": "2026-12-18",
+  "updated": "2026-12-18",
+  "notes": "Check-in from 15:00 / check-out until 11:00 (Agoda). 7.54 km from centre. Agoda lists pets as not allowed. Booking.com also states pets are not allowed. Trip.com also states pets are not allowed. Agoda plan check: No Cleaning Service - Standard Double Room - Non-Smoking (Max 2 adults); children are accepted on the checked plan; children must use an extra bed on the checked plan. Booking.com and Trip.com checked. Official property site not checked because Maps listed no usable site (Maps website is a booking portal, not an official site). Extra point: ordinary hotel",
+  "name_en": "Natural Hot Spring Spa Dormy Inn Express Kakegawa",
+  "categories": [
+    "anime-pilgrimage",
+    "general"
+  ],
+  "prefecture": "Shizuoka",
+  "city": "Kakegawa",
+  "lat": 34.7732386,
+  "lng": 138.0176064,
+  "coord_source": "maps-link",
+  "agoda_hotel_id": 444600,
+  "guest_rating": {
+    "platform": "Agoda",
+    "score": 8.6,
+    "reviews": 1541,
+    "source_url": "https://www.agoda.com/natural-hot-spring-spa-dormy-inn-express-kakegawa/hotel/hamamatsu-jp.html"
+  },
+  "booking": {
+    "booking_url": null,
+    "agoda_url": "https://www.agoda.com/natural-hot-spring-spa-dormy-inn-express-kakegawa/hotel/hamamatsu-jp.html",
+    "trip_url": null,
+    "hotels_url": null
+  },
+  "anime_ids": [
+    "hyouka"
+  ],
+  "listed_on_stay": false,
+  "pet_friendly": false,
+  "allows_children": true,
+  "is_capsule": false,
+  "children_note": "Agoda lists children of any age as welcome. Agoda adds: children aged 0-2 stay free; children aged 3-12 are charged JPY 3,000 per child per night when using existing bed. Booking.com states children aged 13 and above are charged as adults. Booking.com lists cribs and extra beds as unavailable. Booking.com fine print: The fine print Must-know information for guests at this property See availability Meal-inclusive rate does not include meals for children sleeping in existing beds. Trip.com: Extra bed and crib policies may vary according to room type. Please refer to the room type details for more information.",
+  "gender_policy": "mixed",
+  "cluster_scores": [
+    {
+      "cluster_id": "c049",
+      "extra_direct": false,
+      "extra_points": 0
+    }
+  ],
+  "base_score": {
+    "D": 31.2,
+    "C": 0.6,
+    "A": 20,
+    "F": 0,
+    "R": 11.1,
+    "total": 63,
+    "computed_on": "2026-12-18"
+  }
+}

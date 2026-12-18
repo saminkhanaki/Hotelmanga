@@ -1,0 +1,81 @@
+{
+  "id": "highness-hotel-kurume",
+  "type": "hotel",
+  "country": "JP",
+  "status": "verified",
+  "sources": [
+    {
+      "url": "https://www.agoda.com/highness-hotel-kurume/hotel/fukuoka-jp.html",
+      "supports": "Agoda: photos/rating/rules|Maps: address/location/status|Booking: pet/child rules|Trip: pet/child rules",
+      "accessed": "2026-12-18"
+    },
+    {
+      "url": "https://www.google.com/maps/place/Highness+Hotel+Kurume/@33.312162,130.52236539999998,17z/data=!3m1!4b1!4m6!3m5!1s0x3541a4502d1f672f:0x944001f02a6778ee!8m2!3d33.312162!4d130.52236539999998!16s%2Fg%2F1v3kkvnz?hl=en",
+      "supports": "Agoda: photos/rating/rules|Maps: address/location/status|Booking: pet/child rules|Trip: pet/child rules",
+      "accessed": "2026-12-18"
+    },
+    {
+      "url": "https://www.booking.com/hotel/jp/highness-kurume.html",
+      "supports": "Agoda: photos/rating/rules|Maps: address/location/status|Booking: pet/child rules|Trip: pet/child rules",
+      "accessed": "2026-12-18"
+    },
+    {
+      "url": "https://www.trip.com/hotels/kurume-hotel-detail-4533397/highness-hotel-kurume",
+      "supports": "Agoda: photos/rating/rules|Maps: address/location/status|Booking: pet/child rules|Trip: pet/child rules",
+      "accessed": "2026-12-18"
+    }
+  ],
+  "verified_by": "Samin",
+  "verified_on": "2026-12-18",
+  "updated": "2026-12-18",
+  "notes": "Check-in from 14:00 / check-out until 11:00 (Agoda). 15.78 km from centre. Pets not allowed (Agoda). Booking.com: no pets. Trip.com: no pets. Plan check: Triple Room - Non-Smoking (Max 3 adults); children accepted; children aged 0-0 stay free on a checked plan; extra bed required for children. Booking.com and Trip.com checked. Official property site not checked because Maps listed no usable site (fetch failed). Extra point: ordinary hotel",
+  "name_en": "Highness Hotel Kurume",
+  "name_jp": "ハイネスホテル 久留米",
+  "categories": [
+    "anime-pilgrimage",
+    "general"
+  ],
+  "prefecture": "Fukuoka",
+  "city": "Chikugo",
+  "lat": 33.312162,
+  "lng": 130.52236539999998,
+  "coord_source": "maps-link",
+  "agoda_hotel_id": 24201311,
+  "guest_rating": {
+    "platform": "Agoda",
+    "score": 7.7,
+    "reviews": 2568,
+    "source_url": "https://www.agoda.com/highness-hotel-kurume/hotel/fukuoka-jp.html"
+  },
+  "booking": {
+    "booking_url": null,
+    "agoda_url": "https://www.agoda.com/highness-hotel-kurume/hotel/fukuoka-jp.html",
+    "trip_url": null,
+    "hotels_url": null
+  },
+  "anime_ids": [
+    "demon-slayer"
+  ],
+  "listed_on_stay": false,
+  "pet_friendly": false,
+  "allows_children": true,
+  "is_capsule": false,
+  "children_note": "Agoda: children of any age welcome. Agoda: extra beds/cots may be available on request and may cost extra. Booking.com extra-bed/crib note: 0+ years Extra bed upon request ¥5,000 per person, per night Prices for extra beds aren't included in the total price. They'll have to be paid for sep. Trip.com: extra-bed rules vary by room; contact hotel for cribs.",
+  "gender_policy": "mixed",
+  "cluster_scores": [
+    {
+      "cluster_id": "c071",
+      "extra_direct": false,
+      "extra_points": 0
+    }
+  ],
+  "base_score": {
+    "D": 27.1,
+    "C": 0,
+    "A": 0,
+    "F": 0,
+    "R": 7.3,
+    "total": 34.4,
+    "computed_on": "2026-12-18"
+  }
+}

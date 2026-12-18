@@ -1,0 +1,85 @@
+{
+  "id": "nikko-nishimachi-club-a-la-tout",
+  "type": "hotel",
+  "country": "JP",
+  "status": "verified",
+  "sources": [
+    {
+      "url": "https://www.agoda.com/nikko-nishimachi-club-aratouto/hotel/nikko-jp.html",
+      "supports": "Agoda property page: rooms, photos, rating, house rules and times|Maps place page: address, category, location and open status|property site: hotel information and policy pages|property site: pet and children rules|property site: pet and children rules",
+      "accessed": "2026-12-18"
+    },
+    {
+      "url": "https://www.google.com/maps/place/Nikko+Nishimachi+Club+%C3%A0+la+touto/@36.7554593,139.5967447,17z/data=!3m1!4b1!4m6!3m5!1s0x601fa6db1d4a5f77:0xc31fea7ebebb7c48!8m2!3d36.7554593!4d139.5967447!16s%2Fg%2F1tdft77x?hl=en",
+      "supports": "Agoda property page: rooms, photos, rating, house rules and times|Maps place page: address, category, location and open status|property site: hotel information and policy pages|property site: pet and children rules|property site: pet and children rules",
+      "accessed": "2026-12-18"
+    },
+    {
+      "url": "https://www.nikko-nishimachiclub.jp/",
+      "supports": "Agoda property page: rooms, photos, rating, house rules and times|Maps place page: address, category, location and open status|property site: hotel information and policy pages|property site: pet and children rules|property site: pet and children rules",
+      "accessed": "2026-12-18"
+    },
+    {
+      "url": "https://www.nikko-nishimachiclub.jp/faq/",
+      "supports": "Agoda property page: rooms, photos, rating, house rules and times|Maps place page: address, category, location and open status|property site: hotel information and policy pages|property site: pet and children rules|property site: pet and children rules",
+      "accessed": "2026-12-18"
+    },
+    {
+      "url": "https://www.nikko-nishimachiclub.jp/access/sightseeing.html",
+      "supports": "Agoda property page: rooms, photos, rating, house rules and times|Maps place page: address, category, location and open status|property site: hotel information and policy pages|property site: pet and children rules|property site: pet and children rules",
+      "accessed": "2026-12-18"
+    }
+  ],
+  "verified_by": "Samin",
+  "verified_on": "2026-12-18",
+  "updated": "2026-12-18",
+  "notes": "Check-in from 15:00 / check-out until 12:00 (Agoda). 13.02 km from centre. Agoda lists pets as not allowed. Agoda plan check: Suite Feature Non-smoking (Max 2 adults); children are accepted on the checked plan; children must use an extra bed on the checked plan. Agoda rating 9.6 from 88 reviews. Booking.com and Trip.com property pages did not return a usable matching page when checked. Photo evidence: Modern concrete-and-wood designer suites with stone fireplaces, private stone baths and a landscaped courtyard.. Extra point: design theme",
+  "name_en": "Nikko nishimachi club a la tout",
+  "categories": [
+    "anime-pilgrimage",
+    "character-themed"
+  ],
+  "prefecture": "Tochigi",
+  "city": "Nikko",
+  "lat": 36.7554593,
+  "lng": 139.5967447,
+  "coord_source": "maps-link",
+  "agoda_hotel_id": 39783643,
+  "guest_rating": {
+    "platform": "Agoda",
+    "score": 9.6,
+    "reviews": 54,
+    "source_url": "https://www.agoda.com/nikko-nishimachi-club-aratouto/hotel/nikko-jp.html"
+  },
+  "booking": {
+    "booking_url": null,
+    "agoda_url": "https://www.agoda.com/nikko-nishimachi-club-aratouto/hotel/nikko-jp.html",
+    "trip_url": null,
+    "hotels_url": null
+  },
+  "anime_ids": [
+    "demon-slayer"
+  ],
+  "listed_on_stay": false,
+  "pet_friendly": false,
+  "allows_children": false,
+  "is_capsule": false,
+  "children_note": "The property site states that children of elementary-school age and younger are not accepted except for private charter bookings; Agoda lists children of any age as welcome; property site used (Agoda says children are welcome; property site says they are not accepted except for charter; property site used).",
+  "gender_policy": "mixed",
+  "cluster_scores": [
+    {
+      "cluster_id": "c044",
+      "extra_direct": false,
+      "extra_points": 1
+    }
+  ],
+  "base_score": {
+    "D": 28.5,
+    "C": 0,
+    "A": 0,
+    "F": 0,
+    "R": 11.4,
+    "total": 39.9,
+    "computed_on": "2026-12-18"
+  }
+}

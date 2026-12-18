@@ -1,0 +1,81 @@
+{
+  "id": "apa-hotel-miyagi-furukawa-ekimae",
+  "type": "hotel",
+  "country": "JP",
+  "status": "verified",
+  "sources": [
+    {
+      "url": "https://www.agoda.com/tohoku-inn-furukawa-ekimae/hotel/osaki-jp.html",
+      "supports": "Agoda: photos/rating/rules|Maps: address/location/status|site: hotel info/policies/FAQ|Booking: pet/child rules",
+      "accessed": "2026-12-18"
+    },
+    {
+      "url": "https://www.google.com/maps/place/APA+HOTEL+MIYAGI+FURUKAWA+EKIMAE/@38.571317199999996,140.9655392,17z/data=!3m1!4b1!4m6!3m5!1s0x5f8912a0ebc69e53:0xfbcaf6ac7e881b54!8m2!3d38.571317199999996!4d140.9655392!16s%2Fg%2F1pty5rwsg?hl=en",
+      "supports": "Agoda: photos/rating/rules|Maps: address/location/status|site: hotel info/policies/FAQ|Booking: pet/child rules",
+      "accessed": "2026-12-18"
+    },
+    {
+      "url": "https://www.apahotel.com/hotel/hokkaido-tohoku/miyagi/miyagi-furukawa/",
+      "supports": "Agoda: photos/rating/rules|Maps: address/location/status|site: hotel info/policies/FAQ|Booking: pet/child rules",
+      "accessed": "2026-12-18"
+    },
+    {
+      "url": "https://www.booking.com/hotel/jp/apahoteru-gong-cheng-gu-chuan-yi-qian.html",
+      "supports": "Agoda: photos/rating/rules|Maps: address/location/status|site: hotel info/policies/FAQ|Booking: pet/child rules",
+      "accessed": "2026-12-18"
+    }
+  ],
+  "verified_by": "Samin",
+  "verified_on": "2026-12-18",
+  "updated": "2026-12-18",
+  "notes": "Check-in from 15:00 / check-out until 10:00 (Agoda). 58.51 km from centre. Agoda: service animals accepted; ordinary pets not allowed. Booking.com: no pets. Plan check: Double Room for 2 People - Smoking (Max 2 adults); children accepted; children aged 0-5 stay free on a checked plan; extra bed required for children. Booking.com checked; Trip.com unmatched. Extra point: ordinary hotel",
+  "name_en": "APA Hotel Miyagi Furukawa Ekimae",
+  "name_jp": "アパホテル〈宮城古川駅前〉",
+  "categories": [
+    "anime-pilgrimage",
+    "general"
+  ],
+  "prefecture": "Miyagi",
+  "city": "Kesennuma",
+  "lat": 38.571317199999996,
+  "lng": 140.9655392,
+  "coord_source": "maps-link",
+  "agoda_hotel_id": 24176981,
+  "guest_rating": {
+    "platform": "Agoda",
+    "score": 8.4,
+    "reviews": 1765,
+    "source_url": "https://www.agoda.com/tohoku-inn-furukawa-ekimae/hotel/osaki-jp.html"
+  },
+  "booking": {
+    "booking_url": null,
+    "agoda_url": "https://www.agoda.com/tohoku-inn-furukawa-ekimae/hotel/osaki-jp.html",
+    "trip_url": null,
+    "hotels_url": null
+  },
+  "anime_ids": [
+    "suzume"
+  ],
+  "listed_on_stay": false,
+  "pet_friendly": false,
+  "allows_children": true,
+  "is_capsule": false,
+  "children_note": "Agoda and Booking.com welcome children of all ages; Booking.com charges ages 6 and above as adults and lists cribs and extra beds as unavailable. The APA property site lists free co-sleeping for preschool children and asks that elementary-school children in the baths be accompanied by a guardian, subject to prefectural mixed-bathing age limits.",
+  "gender_policy": "mixed",
+  "cluster_scores": [
+    {
+      "cluster_id": "c066",
+      "extra_direct": false,
+      "extra_points": 0
+    }
+  ],
+  "base_score": {
+    "D": 12.7,
+    "C": 0,
+    "A": 0,
+    "F": 0,
+    "R": 10.3,
+    "total": 23,
+    "computed_on": "2026-12-18"
+  }
+}

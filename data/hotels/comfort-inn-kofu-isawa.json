@@ -28,11 +28,21 @@
       "url": "https://www.trip.com/hotels/fuefuki-hotel-detail-706374/comfort-inn-kofu-isawa/",
       "supports": "Agoda property page: photos/rating/times/house rules | Maps place page: address/category/location/open status | property site: checked for pet/children rules and facilities | Booking.com: house rules/pet and child policy cross-check | Trip.com: property policies cross-check",
       "accessed": "2026-12-17"
+    },
+    {
+      "url": "https://www.choice-hotels.jp/inn/kofuisawa/?faq_widget_open=true",
+      "supports": "Agoda: photos/rating/rules|Maps: address/open status|site: hotel info|site: policy rules|Booking: rules|Trip: rules",
+      "accessed": "2026-12-18"
+    },
+    {
+      "url": "https://www.trip.com/hotels/fuefuki-hotel-detail-706374/comfort-inn-kofu-isawa",
+      "supports": "Agoda: photos/rating/rules|Maps: address/open status|site: hotel info|site: policy rules|Booking: rules|Trip: rules",
+      "accessed": "2026-12-18"
     }
   ],
   "verified_by": "Samin",
-  "verified_on": "2026-12-17",
-  "updated": "2026-12-17",
+  "verified_on": "2026-12-18",
+  "updated": "2026-12-18",
   "notes": "Check-in from 15:00 / check-out until 10:00 (Agoda). 17.41 km from centre. The property site states that pets are not accepted for stays. Service animals are welcome; ordinary pets are not. Booking.com lists pets as not allowed. Trip.com lists pets as not allowed. Agoda plan check: 1 Double Bed, Nonsmoking (Max 2 adults); children allowed on plan; extra bed required for children; plan terms mention Extra beds are dependent on the room you choose. Please check the individual room capacity for more details. Extra point: ordinary hotel",
   "name_en": "Comfort Inn Kofu Isawa",
   "categories": [
@@ -66,11 +76,21 @@
   "pet_friendly": false,
   "allows_children": true,
   "is_capsule": false,
-  "children_note": "Agoda lists children of any age as welcome. Agoda adds: infants under 1 year stay free when sharing existing bedding; a cot or crib may be requested subject to availability; children aged 1-12 require an extra bed; an extra bed carries an additional charge. The property site adds that co-sleeping rules are mentioned; free child-stay conditions are mentioned; elementary-school-age conditions are mentioned. Booking.com lists children of all ages as welcome. children aged 13 and above are charged as adults. extra-bed/crib availability is mentioned. no age restriction for check-in. Trip.com lists children of all ages as welcome.",
+  "children_note": "Agoda has no child policy. Booking.com and Trip.com list children of all ages as welcome; Booking.com charges ages 13 and above as adults. The property site says rooms with loft beds are recommended for families with children.",
   "gender_policy": "mixed",
   "cluster_scores": [
     {
       "cluster_id": "c031",
+      "extra_direct": false,
+      "extra_points": 0
+    },
+    {
+      "cluster_id": "c062",
+      "extra_direct": false,
+      "extra_points": 0
+    },
+    {
+      "cluster_id": "c063",
       "extra_direct": false,
       "extra_points": 0
     }

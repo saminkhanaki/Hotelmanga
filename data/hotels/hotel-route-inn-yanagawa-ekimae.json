@@ -1,0 +1,86 @@
+{
+  "id": "hotel-route-inn-yanagawa-ekimae",
+  "type": "hotel",
+  "country": "JP",
+  "status": "verified",
+  "sources": [
+    {
+      "url": "https://www.agoda.com/hotel-route-inn-yanagawa-ekimae/hotel/yanagawa-jp.html",
+      "supports": "Agoda: photos/rating/rules|Maps: address/location/status|site: hotel info/policies/FAQ|Booking: pet/child rules|Trip: pet/child rules",
+      "accessed": "2026-12-18"
+    },
+    {
+      "url": "https://www.google.com/maps/place/Hotel+Route+Inn+Yanagawa+Ekimae/@33.165175399999995,130.42047829999998,17z/data=!3m1!4b1!4m6!3m5!1s0x3541b33024cfffff:0xd9b5ed0327103efb!8m2!3d33.165175399999995!4d130.42047829999998!16s%2Fg%2F11f4_5fwvc?hl=en",
+      "supports": "Agoda: photos/rating/rules|Maps: address/location/status|site: hotel info/policies/FAQ|Booking: pet/child rules|Trip: pet/child rules",
+      "accessed": "2026-12-18"
+    },
+    {
+      "url": "https://www.route-inn.co.jp/hotel_list/fukuoka/index_hotel_id_651/",
+      "supports": "Agoda: photos/rating/rules|Maps: address/location/status|site: hotel info/policies/FAQ|Booking: pet/child rules|Trip: pet/child rules",
+      "accessed": "2026-12-18"
+    },
+    {
+      "url": "https://www.booking.com/hotel/jp/route-inn-yanagawa.html",
+      "supports": "Agoda: photos/rating/rules|Maps: address/location/status|site: hotel info/policies/FAQ|Booking: pet/child rules|Trip: pet/child rules",
+      "accessed": "2026-12-18"
+    },
+    {
+      "url": "https://www.trip.com/hotels/yanagawa-hotel-detail-7394394/hotel-route-inn-yanagawa-ekimae",
+      "supports": "Agoda: photos/rating/rules|Maps: address/location/status|site: hotel info/policies/FAQ|Booking: pet/child rules|Trip: pet/child rules",
+      "accessed": "2026-12-18"
+    }
+  ],
+  "verified_by": "Samin",
+  "verified_on": "2026-12-18",
+  "updated": "2026-12-18",
+  "notes": "Check-in from 15:00 / check-out until 10:00 (Agoda). 5.17 km from centre. Pets not allowed (Agoda). Booking.com: no pets. Trip.com: no pets. Plan check: Twin Room Smoking (Max 2 adults); some checked plans exclude children; children aged 0-0 stay free on a checked plan; extra bed required for children. Booking.com and Trip.com checked. Extra point: ordinary hotel",
+  "name_en": "Hotel Route Inn Yanagawa Ekimae",
+  "name_jp": "ホテルルートイン 柳川駅前",
+  "categories": [
+    "anime-pilgrimage",
+    "general"
+  ],
+  "prefecture": "Fukuoka",
+  "city": "Chikugo",
+  "lat": 33.165175399999995,
+  "lng": 130.42047829999998,
+  "coord_source": "maps-link",
+  "agoda_hotel_id": 2102094,
+  "guest_rating": {
+    "platform": "Agoda",
+    "score": 8.7,
+    "reviews": 1274,
+    "source_url": "https://www.agoda.com/hotel-route-inn-yanagawa-ekimae/hotel/yanagawa-jp.html"
+  },
+  "booking": {
+    "booking_url": null,
+    "agoda_url": "https://www.agoda.com/hotel-route-inn-yanagawa-ekimae/hotel/yanagawa-jp.html",
+    "trip_url": null,
+    "hotels_url": null
+  },
+  "anime_ids": [
+    "demon-slayer"
+  ],
+  "listed_on_stay": false,
+  "pet_friendly": false,
+  "allows_children": true,
+  "is_capsule": false,
+  "children_note": "Agoda lists children of any age as welcome; the Route Inn FAQ charges co-sleeping elementary-school children JPY 2,000 and preschool children free only when exceeding room capacity, and children aged 7 and over use sex-separated baths.",
+  "gender_policy": "mixed",
+  "cluster_scores": [
+    {
+      "cluster_id": "c071",
+      "extra_direct": false,
+      "extra_points": 0
+    }
+  ],
+  "base_score": {
+    "D": 32.4,
+    "C": 1.7,
+    "A": 8,
+    "F": 0,
+    "R": 11.6,
+    "total": 53.7,
+    "computed_on": "2026-12-18"
+  }
+}

@@ -1,0 +1,75 @@
+{
+  "id": "sekiya-resort-bettei-haruki",
+  "type": "hotel",
+  "country": "JP",
+  "status": "verified",
+  "sources": [
+    {
+      "url": "https://www.agoda.com/bettei-haruki_2/hotel/beppu-jp.html",
+      "supports": "Agoda: photos/rating/rules|Maps: address/location/status|site: hotel info/policies/FAQ",
+      "accessed": "2026-12-18"
+    },
+    {
+      "url": "https://www.google.com/maps/place/%E5%88%A5%E9%82%B8+%E3%81%AF%E3%82%8B%E6%A8%B9/@33.3089297,131.4810044,17z/data=!3m1!4b1!4m6!3m5!1s0x3546a709db33c125:0x5922bfdfb34a7a5b!8m2!3d33.3089297!4d131.4810044!16s%2Fg%2F1vystbkz?hl=en",
+      "supports": "Agoda: photos/rating/rules|Maps: address/location/status|site: hotel info/policies/FAQ",
+      "accessed": "2026-12-18"
+    },
+    {
+      "url": "https://e-haruki.jp/en/",
+      "supports": "Agoda: photos/rating/rules|Maps: address/location/status|site: hotel info/policies/FAQ",
+      "accessed": "2026-12-18"
+    }
+  ],
+  "verified_by": "Samin",
+  "verified_on": "2026-12-18",
+  "updated": "2026-12-18",
+  "notes": "Check-in from 15:00 / check-out until 11:00 (Agoda). 1.34 km from centre. Agoda: service animals accepted; ordinary pets not allowed. Plan check: Japanese Style with Open-Air Bath (Max 2 adults); children accepted; extra bed required for children. Booking.com and Trip.com unmatched. Extra point: strong ryokan",
+  "name_en": "SEKIYA RESORT Bettei Haruki",
+  "categories": [
+    "anime-pilgrimage",
+    "ryokan"
+  ],
+  "prefecture": "Oita",
+  "city": "Beppu",
+  "lat": 33.3089297,
+  "lng": 131.4810044,
+  "coord_source": "maps-link",
+  "agoda_hotel_id": 2571609,
+  "guest_rating": {
+    "platform": "Agoda",
+    "score": 9,
+    "reviews": 436,
+    "source_url": "https://www.agoda.com/bettei-haruki_2/hotel/beppu-jp.html"
+  },
+  "booking": {
+    "booking_url": null,
+    "agoda_url": "https://www.agoda.com/bettei-haruki_2/hotel/beppu-jp.html",
+    "trip_url": null,
+    "hotels_url": null
+  },
+  "anime_ids": [
+    "demon-slayer"
+  ],
+  "listed_on_stay": false,
+  "pet_friendly": false,
+  "allows_children": true,
+  "is_capsule": false,
+  "children_note": "Agoda states children older than 12 years are welcome. Agoda: extra beds may be available on request and may cost extra.",
+  "gender_policy": "mixed",
+  "cluster_scores": [
+    {
+      "cluster_id": "c070",
+      "extra_direct": false,
+      "extra_points": 3
+    }
+  ],
+  "base_score": {
+    "D": 34.3,
+    "C": 2.2,
+    "A": 20,
+    "F": 0,
+    "R": 12.9,
+    "total": 69.4,
+    "computed_on": "2026-12-18"
+  }
+}

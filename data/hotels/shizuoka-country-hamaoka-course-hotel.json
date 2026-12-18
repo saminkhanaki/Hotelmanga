@@ -1,0 +1,85 @@
+{
+  "id": "shizuoka-country-hamaoka-course-hotel",
+  "type": "hotel",
+  "country": "JP",
+  "status": "verified",
+  "sources": [
+    {
+      "url": "https://www.agoda.com/shizuoka-country-hamaoka-course-hotel/hotel/shizuoka-jp.html",
+      "supports": "Agoda: rooms/photos/rating/rules/times|Maps: address/category/location/open status|property site: hotel info and policies|Booking.com: house rules/pet/child rules|Trip.com: pet/child rules",
+      "accessed": "2026-12-18"
+    },
+    {
+      "url": "https://www.google.com/maps/place/Shizuoka+Country+Hamaoka+Course+%26+Hotel/@34.654638999999996,138.095428,17z/data=!3m1!4b1!4m6!3m5!1s0x601a5f948079ba91:0x25ae472286cfe433!8m2!3d34.654638999999996!4d138.095428!16s%2Fg%2F11clw757yv?hl=en",
+      "supports": "Agoda: rooms/photos/rating/rules/times|Maps: address/category/location/open status|property site: hotel info and policies|Booking.com: house rules/pet/child rules|Trip.com: pet/child rules",
+      "accessed": "2026-12-18"
+    },
+    {
+      "url": "https://hamaoka-hotel.jp/",
+      "supports": "Agoda: rooms/photos/rating/rules/times|Maps: address/category/location/open status|property site: hotel info and policies|Booking.com: house rules/pet/child rules|Trip.com: pet/child rules",
+      "accessed": "2026-12-18"
+    },
+    {
+      "url": "https://www.booking.com/hotel/jp/shizuoka-country-course-and-hotel.html?lang=en-us",
+      "supports": "Agoda: rooms/photos/rating/rules/times|Maps: address/category/location/open status|property site: hotel info and policies|Booking.com: house rules/pet/child rules|Trip.com: pet/child rules",
+      "accessed": "2026-12-18"
+    },
+    {
+      "url": "https://www.trip.com/hotels/omaezaki-hotel-detail-2328195/shizuoka-country-hamaoka-course-and-hotel",
+      "supports": "Agoda: rooms/photos/rating/rules/times|Maps: address/category/location/open status|property site: hotel info and policies|Booking.com: house rules/pet/child rules|Trip.com: pet/child rules",
+      "accessed": "2026-12-18"
+    }
+  ],
+  "verified_by": "Samin",
+  "verified_on": "2026-12-18",
+  "updated": "2026-12-18",
+  "notes": "Check-in from 15:00 / check-out until 11:00 (Agoda). 22.44 km from centre. Agoda house rules state that pets are not allowed. Booking.com also states pets are not allowed. Trip.com also states pets are not allowed. Agoda plan check: Hotel-selected room, Non-smoking (Max 2 adults); children are accepted on the checked plan; children must use an extra bed on the checked plan. Booking.com and Trip.com checked. Extra point: ryokan",
+  "name_en": "Shizuoka Country Hamaoka Course & Hotel",
+  "categories": [
+    "anime-pilgrimage",
+    "ryokan"
+  ],
+  "prefecture": "Shizuoka",
+  "city": "Kakegawa",
+  "lat": 34.654638999999996,
+  "lng": 138.095428,
+  "coord_source": "maps-link",
+  "agoda_hotel_id": 1183499,
+  "guest_rating": {
+    "platform": "Agoda",
+    "score": 8.2,
+    "reviews": 91,
+    "source_url": "https://www.agoda.com/shizuoka-country-hamaoka-course-hotel/hotel/shizuoka-jp.html"
+  },
+  "booking": {
+    "booking_url": null,
+    "agoda_url": "https://www.agoda.com/shizuoka-country-hamaoka-course-hotel/hotel/shizuoka-jp.html",
+    "trip_url": null,
+    "hotels_url": null
+  },
+  "anime_ids": [
+    "hyouka"
+  ],
+  "listed_on_stay": false,
+  "pet_friendly": false,
+  "allows_children": true,
+  "is_capsule": false,
+  "children_note": "Agoda lists children of any age as welcome. Agoda adds: children aged 0 and over are counted as adults. The property site mentions crib or baby-bed information. Booking.com lists children as not allowed. Booking.com lists cribs and extra beds as unavailable. Booking.com fine print: The fine print Must-know information for guests at this property Check available dates Children can be accommodated if accompanied by an adult. Trip.com lists children as not permitted to stay. Trip.com: Extra bed and crib policies may vary according to room type. Please refer to the room type details for more information.",
+  "gender_policy": "mixed",
+  "cluster_scores": [
+    {
+      "cluster_id": "c049",
+      "extra_direct": false,
+      "extra_points": 2
+    }
+  ],
+  "base_score": {
+    "D": 23.8,
+    "C": 0,
+    "A": 0,
+    "F": 0,
+    "R": 7.9,
+    "total": 31.7,
+    "computed_on": "2026-12-18"
+  }
+}

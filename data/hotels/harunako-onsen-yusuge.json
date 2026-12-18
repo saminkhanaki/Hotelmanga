@@ -1,0 +1,80 @@
+{
+  "id": "harunako-onsen-yusuge",
+  "type": "hotel",
+  "country": "JP",
+  "status": "verified",
+  "sources": [
+    {
+      "url": "https://www.agoda.com/harunako-onsen-yusuge-motoyu/hotel/gunma-jp.html",
+      "supports": "Agoda: rooms/photos/rating/rules/times|Maps: address/category/location/open status|Booking.com: house rules/pet/child rules|Trip.com: pet/child rules",
+      "accessed": "2026-12-18"
+    },
+    {
+      "url": "https://www.google.com/maps/place/Harunako+Onsen+Yusuge/@36.481510199999995,138.8730316,17z/data=!3m1!4b1!4m6!3m5!1s0x601e7ca92fef154f:0xdf05fe78f888b506!8m2!3d36.481510199999995!4d138.8730316!16s%2Fg%2F11_0m2mm4l?hl=en",
+      "supports": "Agoda: rooms/photos/rating/rules/times|Maps: address/category/location/open status|Booking.com: house rules/pet/child rules|Trip.com: pet/child rules",
+      "accessed": "2026-12-18"
+    },
+    {
+      "url": "https://www.booking.com/hotel/jp/harunako-onsen-lakeside-yusuge.html?lang=en-us",
+      "supports": "Agoda: rooms/photos/rating/rules/times|Maps: address/category/location/open status|Booking.com: house rules/pet/child rules|Trip.com: pet/child rules",
+      "accessed": "2026-12-18"
+    },
+    {
+      "url": "https://www.trip.com/hotels/takasaki-hotel-detail-17452613/harunako-onsen-yusuge",
+      "supports": "Agoda: rooms/photos/rating/rules/times|Maps: address/category/location/open status|Booking.com: house rules/pet/child rules|Trip.com: pet/child rules",
+      "accessed": "2026-12-18"
+    }
+  ],
+  "verified_by": "Samin",
+  "verified_on": "2026-12-18",
+  "updated": "2026-12-18",
+  "notes": "Check-in from 15:00 / check-out until 10:00 (Agoda). 4.46 km from centre. Agoda lists pets as not allowed. Booking.com also states pets are not allowed. Trip.com also states pets are not allowed. Agoda plan check: Japanese Room, Lake View, Non-Smoking (Japanese-Style Room (Capacity: 4 Guests) (Max 2 adults); children are accepted on the checked plan; children must use an extra bed on the checked plan. Booking.com and Trip.com checked. Official property site not checked because Maps listed no usable site (Maps website was a booking portal or dead page). Extra point: strong ryokan",
+  "name_en": "Harunako Onsen Yusuge",
+  "categories": [
+    "anime-pilgrimage",
+    "ryokan"
+  ],
+  "prefecture": "Gunma",
+  "city": "Shibukawa",
+  "lat": 36.481510199999995,
+  "lng": 138.8730316,
+  "coord_source": "maps-link",
+  "agoda_hotel_id": 2439696,
+  "guest_rating": {
+    "platform": "Agoda",
+    "score": 8.5,
+    "reviews": 99,
+    "source_url": "https://www.agoda.com/harunako-onsen-yusuge-motoyu/hotel/gunma-jp.html"
+  },
+  "booking": {
+    "booking_url": null,
+    "agoda_url": "https://www.agoda.com/harunako-onsen-yusuge-motoyu/hotel/gunma-jp.html",
+    "trip_url": null,
+    "hotels_url": null
+  },
+  "anime_ids": [
+    "spirited-away"
+  ],
+  "listed_on_stay": false,
+  "pet_friendly": false,
+  "allows_children": true,
+  "is_capsule": false,
+  "children_note": "Agoda lists children of any age as welcome. Agoda adds: children aged 0-3 stay free when sharing existing bedding; extra beds may be requested from the property with possible extra charges. Booking.com states children aged 4 and above are charged as adults. Booking.com lists cribs and extra beds as unavailable. Booking.com fine print: The fine print Must-know information for guests at this property Check available dates Guests with children must inform the property at time of booking. Trip.com: Extra bed and crib policies may vary according to room type. Please refer to the room type details for more information.",
+  "gender_policy": "mixed",
+  "cluster_scores": [
+    {
+      "cluster_id": "c050",
+      "extra_direct": false,
+      "extra_points": 3
+    }
+  ],
+  "base_score": {
+    "D": 32.8,
+    "C": 1,
+    "A": 8,
+    "F": 0,
+    "R": 9.1,
+    "total": 50.9,
+    "computed_on": "2026-12-18"
+  }
+}

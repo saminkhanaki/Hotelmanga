@@ -1,0 +1,78 @@
+{
+  "id": "hotel-obokekyo-mannaka",
+  "type": "hotel",
+  "country": "JP",
+  "status": "verified",
+  "sources": [
+    {
+      "url": "https://www.agoda.com/hotel-obokekyo-mannaka/hotel/miyoshi-shi-jp.html",
+      "supports": "Agoda: rooms/photos/rating/rules/times|Maps: address/category/location/open status|property site: hotel info and policies|Trip.com: pet/child rules",
+      "accessed": "2026-12-18"
+    },
+    {
+      "url": "https://www.google.com/maps/place/Obokekyo+Mannaka/@33.8839593,133.7596068,17z/data=!3m1!4b1!4m6!3m5!1s0x35518a492b743649:0xa0fe41f208f8b1d0!8m2!3d33.8839593!4d133.7596068!16s%2Fg%2F1tdvxqhf?hl=en",
+      "supports": "Agoda: rooms/photos/rating/rules/times|Maps: address/category/location/open status|property site: hotel info and policies|Trip.com: pet/child rules",
+      "accessed": "2026-12-18"
+    },
+    {
+      "url": "https://mannaka.co.jp/",
+      "supports": "Agoda: rooms/photos/rating/rules/times|Maps: address/category/location/open status|property site: hotel info and policies|Trip.com: pet/child rules",
+      "accessed": "2026-12-18"
+    },
+    {
+      "url": "https://www.trip.com/hotels/miyoshi-hotel-detail-705162/obokekyo-mannaka",
+      "supports": "Agoda: rooms/photos/rating/rules/times|Maps: address/category/location/open status|property site: hotel info and policies|Trip.com: pet/child rules",
+      "accessed": "2026-12-18"
+    }
+  ],
+  "verified_by": "Samin",
+  "verified_on": "2026-12-18",
+  "updated": "2026-12-18",
+  "notes": "Check-in from 15:00 / check-out until 10:00 (Agoda). 7.07 km from centre. Agoda lists pets as not allowed. Trip.com also states pets are not allowed. Agoda plan check: no bookable plan returned. Trip.com checked; Booking.com unmatched. Extra point: strong ryokan",
+  "name_en": "Hotel Obokekyo Mannaka",
+  "categories": [
+    "anime-pilgrimage",
+    "ryokan"
+  ],
+  "prefecture": "Tokushima",
+  "city": "Miyoshi",
+  "lat": 33.8839593,
+  "lng": 133.7596068,
+  "coord_source": "maps-link",
+  "agoda_hotel_id": 295816,
+  "guest_rating": {
+    "platform": "Agoda",
+    "score": 9,
+    "reviews": 739,
+    "source_url": "https://www.agoda.com/hotel-obokekyo-mannaka/hotel/miyoshi-shi-jp.html"
+  },
+  "booking": {
+    "booking_url": null,
+    "agoda_url": "https://www.agoda.com/hotel-obokekyo-mannaka/hotel/miyoshi-shi-jp.html",
+    "trip_url": null,
+    "hotels_url": null
+  },
+  "anime_ids": [],
+  "listed_on_stay": false,
+  "pet_friendly": false,
+  "allows_children": true,
+  "is_capsule": false,
+  "children_note": "Agoda lists children of any age as welcome. Trip.com: Please contact the hotel for details about crib and extra bed policies.",
+  "gender_policy": "mixed",
+  "cluster_scores": [
+    {
+      "cluster_id": "c051",
+      "extra_direct": false,
+      "extra_points": 3
+    }
+  ],
+  "base_score": {
+    "D": 31.5,
+    "C": 0.6,
+    "A": 20,
+    "F": 0,
+    "R": 12.9,
+    "total": 65,
+    "computed_on": "2026-12-18"
+  }
+}

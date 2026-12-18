@@ -1,0 +1,68 @@
+{
+  "id": "minamitei",
+  "type": "hotel",
+  "country": "JP",
+  "status": "verified",
+  "sources": [
+    {
+      "url": "https://www.agoda.com/minamitei/hotel/osaka-jp.html",
+      "supports": "Agoda: photos/rating/rules/times|Maps: address/location/open status",
+      "accessed": "2026-12-18"
+    },
+    {
+      "url": "https://www.google.com/maps/place/Minamitei/@34.3422775,135.37480159999998,17z/data=!3m1!4b1!4m6!3m5!1s0x6000cc7ff529b5ff:0xd9fba0554415!8m2!3d34.3422775!4d135.37480159999998!16s%2Fg%2F1tjfb3y3?hl=en",
+      "supports": "Agoda: photos/rating/rules/times|Maps: address/location/open status",
+      "accessed": "2026-12-18"
+    }
+  ],
+  "verified_by": "Samin",
+  "verified_on": "2026-12-18",
+  "updated": "2026-12-18",
+  "notes": "Check-in from 16:00 / check-out until 10:00 (Agoda). 23.92 km from centre. Agoda lists pets as not allowed. Agoda plan check: Japanese room, Mountain view, River view, Smoking/non-smoking not specified (For (Max 2 adults); children are accepted on the checked plan; children must use an extra bed on the checked plan. Booking.com and Trip.com unmatched. No usable official site on Maps. Extra point: ryokan",
+  "name_en": "Minamitei",
+  "categories": [
+    "anime-pilgrimage",
+    "ryokan"
+  ],
+  "prefecture": "Wakayama",
+  "city": "Koya",
+  "lat": 34.3422775,
+  "lng": 135.37480159999998,
+  "coord_source": "maps-link",
+  "agoda_hotel_id": 28815261,
+  "guest_rating": {
+    "platform": "Agoda",
+    "score": 8.2,
+    "reviews": 16,
+    "source_url": "https://www.agoda.com/minamitei/hotel/osaka-jp.html"
+  },
+  "booking": {
+    "booking_url": null,
+    "agoda_url": "https://www.agoda.com/minamitei/hotel/osaka-jp.html",
+    "trip_url": null,
+    "hotels_url": null
+  },
+  "anime_ids": [],
+  "listed_on_stay": false,
+  "pet_friendly": false,
+  "allows_children": true,
+  "is_capsule": false,
+  "children_note": "Agoda lists children of any age as welcome.",
+  "gender_policy": "mixed",
+  "cluster_scores": [
+    {
+      "cluster_id": "c054",
+      "extra_direct": false,
+      "extra_points": 2
+    }
+  ],
+  "base_score": {
+    "D": 23,
+    "C": 0,
+    "A": 0,
+    "F": 0,
+    "R": 5.4,
+    "total": 28.4,
+    "computed_on": "2026-12-18"
+  }
+}

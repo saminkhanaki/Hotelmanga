@@ -1,0 +1,94 @@
+{
+  "id": "rex-inn-kawasaki-male-only",
+  "type": "hotel",
+  "country": "JP",
+  "status": "verified",
+  "sources": [
+    {
+      "url": "https://www.agoda.com/rex-inn-kawasaki-male-only/hotel/yokohama-jp.html",
+      "supports": "Agoda: photos/rating/rules/times|Maps: address/location/open status|site: hotel info/policies|site: pet/child rules|site: pet/child rules|Booking: pet/child rules|Trip: pet/child rules",
+      "accessed": "2026-12-18"
+    },
+    {
+      "url": "https://www.google.com/maps/place/Rex+Inn+Kawasaki/@35.5275803,139.69651489999998,17z/data=!3m1!4b1!4m6!3m5!1s0x601860a228e865b5:0xbef9664033e84b95!8m2!3d35.5275803!4d139.69651489999998!16s%2Fg%2F1v0lkrms?hl=en",
+      "supports": "Agoda: photos/rating/rules/times|Maps: address/location/open status|site: hotel info/policies|site: pet/child rules|site: pet/child rules|Booking: pet/child rules|Trip: pet/child rules",
+      "accessed": "2026-12-18"
+    },
+    {
+      "url": "https://www.rexinn.co.jp/kawasaki/",
+      "supports": "Agoda: photos/rating/rules/times|Maps: address/location/open status|site: hotel info/policies|site: pet/child rules|site: pet/child rules|Booking: pet/child rules|Trip: pet/child rules",
+      "accessed": "2026-12-18"
+    },
+    {
+      "url": "https://www.rexinn.co.jp/kawasaki/information/15",
+      "supports": "Agoda: photos/rating/rules/times|Maps: address/location/open status|site: hotel info/policies|site: pet/child rules|site: pet/child rules|Booking: pet/child rules|Trip: pet/child rules",
+      "accessed": "2026-12-18"
+    },
+    {
+      "url": "https://www.rexinn.co.jp/kawasaki/information/4",
+      "supports": "Agoda: photos/rating/rules/times|Maps: address/location/open status|site: hotel info/policies|site: pet/child rules|site: pet/child rules|Booking: pet/child rules|Trip: pet/child rules",
+      "accessed": "2026-12-18"
+    },
+    {
+      "url": "https://www.booking.com/hotel/jp/rex-inn-kawasaki.html",
+      "supports": "Agoda: photos/rating/rules/times|Maps: address/location/open status|site: hotel info/policies|site: pet/child rules|site: pet/child rules|Booking: pet/child rules|Trip: pet/child rules",
+      "accessed": "2026-12-18"
+    },
+    {
+      "url": "https://www.trip.com/hotels/kawasaki-hotel-detail-3073960/rex-inn-kawasaki",
+      "supports": "Agoda: photos/rating/rules/times|Maps: address/location/open status|site: hotel info/policies|site: pet/child rules|site: pet/child rules|Booking: pet/child rules|Trip: pet/child rules",
+      "accessed": "2026-12-18"
+    }
+  ],
+  "verified_by": "Samin",
+  "verified_on": "2026-12-18",
+  "updated": "2026-12-18",
+  "notes": "Check-in from 15:00 / check-out until 10:00 (Agoda). 2.83 km from centre. Agoda lists pets as not allowed. Booking.com also states pets are not allowed. Trip.com also states pets are not allowed. Agoda plan check: Standard Capsule - Male Only (Max 1 adult); the property rule bars children so plan child flags are not used. Booking.com and Trip.com checked. Extra point: capsule hotel|manga",
+  "name_en": "Rex Inn Kawasaki - Male Only",
+  "categories": [
+    "anime-pilgrimage",
+    "capsule-cyberpunk",
+    "manga-sleepover"
+  ],
+  "prefecture": "Kanagawa",
+  "city": "Kawasaki",
+  "lat": 35.5275803,
+  "lng": 139.69651489999998,
+  "coord_source": "maps-link",
+  "agoda_hotel_id": 1030424,
+  "guest_rating": {
+    "platform": "Agoda",
+    "score": 7.8,
+    "reviews": 2311,
+    "source_url": "https://www.agoda.com/rex-inn-kawasaki-male-only/hotel/yokohama-jp.html"
+  },
+  "booking": {
+    "booking_url": null,
+    "agoda_url": "https://www.agoda.com/rex-inn-kawasaki-male-only/hotel/yokohama-jp.html",
+    "trip_url": null,
+    "hotels_url": null
+  },
+  "anime_ids": [],
+  "listed_on_stay": false,
+  "pet_friendly": false,
+  "allows_children": false,
+  "is_capsule": true,
+  "children_note": "Agoda, Booking.com and Trip.com state children are not allowed at this property; Booking.com and Trip.com list cribs and extra beds as unavailable.",
+  "gender_policy": "men-only",
+  "cluster_scores": [
+    {
+      "cluster_id": "c053",
+      "extra_direct": false,
+      "extra_points": 5
+    }
+  ],
+  "base_score": {
+    "D": 22.6,
+    "C": 1,
+    "A": 12.8,
+    "F": 0,
+    "R": 7.7,
+    "total": 44.1,
+    "computed_on": "2026-12-18"
+  }
+}

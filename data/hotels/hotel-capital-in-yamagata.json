@@ -1,0 +1,71 @@
+{
+  "id": "hotel-capital-in-yamagata",
+  "type": "hotel",
+  "country": "JP",
+  "status": "verified",
+  "sources": [
+    {
+      "url": "https://www.agoda.com/h18203815/hotel/shiroishi-jp.html",
+      "supports": "Agoda: ID/rating/reviews/rules|Maps: location/status",
+      "accessed": "2026-12-18"
+    },
+    {
+      "url": "https://www.google.com/maps/place/Hotel+Capital+in+Yamagata/@38.2432733,140.32729609999998,17z/data=!3m1!4b1!4m6!3m5!1s0x5f8bb60adc2bf609:0xe7016f605c3e827b!8m2!3d38.2432733!4d140.32729609999998!16s%2Fg%2F1tjtj2r5?hl=en",
+      "supports": "Agoda: ID/rating/reviews/rules|Maps: location/status",
+      "accessed": "2026-12-18"
+    }
+  ],
+  "verified_by": "Samin",
+  "verified_on": "2026-12-18",
+  "updated": "2026-12-18",
+  "notes": "Check-in from 15:00 / out 10:00 (Agoda). 25.72 km from centre. Pets not allowed (Agoda). Plan: kids ok; extra bed needed. Booking.com/Trip.com unmatched. No usable official site on Maps. Extra point: ordinary hotel",
+  "name_en": "Hotel Capital in Yamagata",
+  "name_jp": "キャピタルイン山形",
+  "categories": [
+    "anime-pilgrimage",
+    "general"
+  ],
+  "prefecture": "Yamagata",
+  "city": "Obanazawa",
+  "lat": 38.2432733,
+  "lng": 140.32729609999998,
+  "coord_source": "maps-link",
+  "agoda_hotel_id": 18203815,
+  "guest_rating": {
+    "platform": "Agoda",
+    "score": 7.1,
+    "reviews": 178,
+    "source_url": "https://www.agoda.com/h18203815/hotel/shiroishi-jp.html"
+  },
+  "booking": {
+    "booking_url": null,
+    "agoda_url": "https://www.agoda.com/h18203815/hotel/shiroishi-jp.html",
+    "trip_url": null,
+    "hotels_url": null
+  },
+  "anime_ids": [
+    "spirited-away"
+  ],
+  "listed_on_stay": false,
+  "pet_friendly": false,
+  "allows_children": true,
+  "is_capsule": false,
+  "children_note": "Agoda: all ages welcome. Agoda: extra beds on request may cost.",
+  "gender_policy": "mixed",
+  "cluster_scores": [
+    {
+      "cluster_id": "c075",
+      "extra_direct": false,
+      "extra_points": 0
+    }
+  ],
+  "base_score": {
+    "D": 22.1,
+    "C": 0,
+    "A": 8,
+    "F": 0,
+    "R": 4.4,
+    "total": 34.6,
+    "computed_on": "2026-12-18"
+  }
+}

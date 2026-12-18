@@ -1,0 +1,85 @@
+{
+  "id": "comfesta-inn-kabe",
+  "type": "hotel",
+  "country": "JP",
+  "status": "verified",
+  "sources": [
+    {
+      "url": "https://www.agoda.com/comfesta-inn-kabe-h61599826/hotel/hachioji-jp.html",
+      "supports": "Agoda property page: rooms, photos, rating, house rules and times|Maps place page: address, category, location and open status|property site: hotel information and policy pages|property site: pet and children rules|property site: pet and children rules",
+      "accessed": "2026-12-18"
+    },
+    {
+      "url": "https://www.google.com/maps/place/Comfesta+In+Kabe/@35.7857333,139.2835638,17z/data=!3m1!4b1!4m6!3m5!1s0x6019240031ded697:0x42c8454532965440!8m2!3d35.7857333!4d139.2835638!16s%2Fg%2F1wnf12tb?hl=en",
+      "supports": "Agoda property page: rooms, photos, rating, house rules and times|Maps place page: address, category, location and open status|property site: hotel information and policy pages|property site: pet and children rules|property site: pet and children rules",
+      "accessed": "2026-12-18"
+    },
+    {
+      "url": "https://comfesta.net/",
+      "supports": "Agoda property page: rooms, photos, rating, house rules and times|Maps place page: address, category, location and open status|property site: hotel information and policy pages|property site: pet and children rules|property site: pet and children rules",
+      "accessed": "2026-12-18"
+    },
+    {
+      "url": "https://comfesta.net/term/",
+      "supports": "Agoda property page: rooms, photos, rating, house rules and times|Maps place page: address, category, location and open status|property site: hotel information and policy pages|property site: pet and children rules|property site: pet and children rules",
+      "accessed": "2026-12-18"
+    },
+    {
+      "url": "https://comfesta.net/faq/",
+      "supports": "Agoda property page: rooms, photos, rating, house rules and times|Maps place page: address, category, location and open status|property site: hotel information and policy pages|property site: pet and children rules|property site: pet and children rules",
+      "accessed": "2026-12-18"
+    }
+  ],
+  "verified_by": "Samin",
+  "verified_on": "2026-12-18",
+  "updated": "2026-12-18",
+  "notes": "Check-in from 15:00 / check-out until 11:00 (Agoda). 31.59 km from centre. Agoda lists pets as not allowed. Agoda plan check: no bookable plan returned. Agoda rating 7.4 from 85 reviews. Booking.com and Trip.com property pages did not return a usable matching page when checked. Photo evidence: Modern business hotel with ordinary beds, an entrance and exterior, with no capsules or manga shelves visible.. Extra point: ordinary hotel",
+  "name_en": "Comfesta Inn Kabe",
+  "categories": [
+    "anime-pilgrimage",
+    "general"
+  ],
+  "prefecture": "Tokyo",
+  "city": "Okutama",
+  "lat": 35.7857333,
+  "lng": 139.2835638,
+  "coord_source": "maps-link",
+  "agoda_hotel_id": 61599826,
+  "guest_rating": {
+    "platform": "Agoda",
+    "score": 7.4,
+    "reviews": 69,
+    "source_url": "https://www.agoda.com/comfesta-inn-kabe-h61599826/hotel/hachioji-jp.html"
+  },
+  "booking": {
+    "booking_url": null,
+    "agoda_url": "https://www.agoda.com/comfesta-inn-kabe-h61599826/hotel/hachioji-jp.html",
+    "trip_url": null,
+    "hotels_url": null
+  },
+  "anime_ids": [
+    "demon-slayer"
+  ],
+  "listed_on_stay": false,
+  "pet_friendly": false,
+  "allows_children": true,
+  "is_capsule": false,
+  "children_note": "Agoda has no child age rule on the opened page. The property site house rules mention a 50% surcharge for accompanying children above a stated age threshold, with children under 3 exempt.",
+  "gender_policy": "mixed",
+  "cluster_scores": [
+    {
+      "cluster_id": "c045",
+      "extra_direct": false,
+      "extra_points": 0
+    }
+  ],
+  "base_score": {
+    "D": 38.8,
+    "C": 0.1,
+    "A": 16.9,
+    "F": 0,
+    "R": 4,
+    "total": 59.9,
+    "computed_on": "2026-12-18"
+  }
+}

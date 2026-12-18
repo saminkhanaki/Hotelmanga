@@ -1,0 +1,70 @@
+{
+  "id": "hotel-alpha-one-takayama-bypass",
+  "type": "hotel",
+  "country": "JP",
+  "status": "verified",
+  "sources": [
+    {
+      "url": "https://www.agoda.com/hotel-alpha-one-takayama-bypass/hotel/takayama-jp.html",
+      "supports": "Agoda: photos/rating/times/house rules | Maps: address/category/location/open status",
+      "accessed": "2026-12-18"
+    },
+    {
+      "url": "https://www.google.com/maps/place/Hotel+Alpha-1+Takayama+Bypass/@36.1256889,137.2572556,17z/data=!3m1!4b1!4m6!3m5!1s0x6002bae341deae07:0xc3691ae55065c543!8m2!3d36.1256889!4d137.2572556!16s%2Fg%2F1tdmkd6v?hl=en",
+      "supports": "Agoda: photos/rating/times/house rules | Maps: address/category/location/open status",
+      "accessed": "2026-12-18"
+    }
+  ],
+  "verified_by": "Samin",
+  "verified_on": "2026-12-18",
+  "updated": "2026-12-18",
+  "notes": "Check-in from 15:00 / check-out until 10:00 (Agoda). 4.33 km from centre. Agoda lists pets as not allowed. Agoda plan: Double Room - Smoking (Max 2 adults); children allowed on plan; extra bed required for children. Policy: Agoda checked; no usable property site found on Maps. Extra point: ordinary hotel",
+  "name_en": "Hotel Alpha-One Takayama Bypass",
+  "categories": [
+    "anime-pilgrimage",
+    "general"
+  ],
+  "prefecture": "Gifu",
+  "city": "Takayama",
+  "lat": 36.1256889,
+  "lng": 137.2572556,
+  "coord_source": "maps-link",
+  "agoda_hotel_id": 50609839,
+  "guest_rating": {
+    "platform": "Agoda",
+    "score": 8,
+    "reviews": 185,
+    "source_url": "https://www.agoda.com/hotel-alpha-one-takayama-bypass/hotel/takayama-jp.html"
+  },
+  "booking": {
+    "booking_url": null,
+    "agoda_url": "https://www.agoda.com/hotel-alpha-one-takayama-bypass/hotel/takayama-jp.html",
+    "trip_url": null,
+    "hotels_url": null
+  },
+  "anime_ids": [
+    "hyouka"
+  ],
+  "listed_on_stay": false,
+  "pet_friendly": false,
+  "allows_children": true,
+  "is_capsule": false,
+  "children_note": "Agoda lists children of any age as welcome.",
+  "gender_policy": "mixed",
+  "cluster_scores": [
+    {
+      "cluster_id": "c041",
+      "extra_direct": false,
+      "extra_points": 0
+    }
+  ],
+  "base_score": {
+    "D": 26.1,
+    "C": 13.1,
+    "A": 8.7,
+    "F": 0,
+    "R": 8.1,
+    "total": 55.9,
+    "computed_on": "2026-12-18"
+  }
+}

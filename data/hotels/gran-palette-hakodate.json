@@ -1,0 +1,85 @@
+{
+  "id": "gran-palette-hakodate",
+  "type": "hotel",
+  "country": "JP",
+  "status": "verified",
+  "sources": [
+    {
+      "url": "https://www.agoda.com/h31010127/hotel/hakodate-jp.html",
+      "supports": "Agoda property page: rooms, photos, rating, house rules and times|Maps place page: address, category, location and open status|property site: hotel information and policy pages|property site: pet and children rules|property site: pet and children rules",
+      "accessed": "2026-12-18"
+    },
+    {
+      "url": "https://www.google.com/maps/place/Gran+Palette+Hakodate/@41.7662048,140.7240885,17z/data=!3m1!4b1!4m6!3m5!1s0x5f9ef309c12b3759:0x44136fd0b2d3c1e1!8m2!3d41.7662048!4d140.7240885!16s%2Fg%2F11s4_2268z?hl=en",
+      "supports": "Agoda property page: rooms, photos, rating, house rules and times|Maps place page: address, category, location and open status|property site: hotel information and policy pages|property site: pet and children rules|property site: pet and children rules",
+      "accessed": "2026-12-18"
+    },
+    {
+      "url": "https://granpalette.com/",
+      "supports": "Agoda property page: rooms, photos, rating, house rules and times|Maps place page: address, category, location and open status|property site: hotel information and policy pages|property site: pet and children rules|property site: pet and children rules",
+      "accessed": "2026-12-18"
+    },
+    {
+      "url": "https://granpalette.com/faq/",
+      "supports": "Agoda property page: rooms, photos, rating, house rules and times|Maps place page: address, category, location and open status|property site: hotel information and policy pages|property site: pet and children rules|property site: pet and children rules",
+      "accessed": "2026-12-18"
+    },
+    {
+      "url": "https://granpalette.com/privacypolicy/",
+      "supports": "Agoda property page: rooms, photos, rating, house rules and times|Maps place page: address, category, location and open status|property site: hotel information and policy pages|property site: pet and children rules|property site: pet and children rules",
+      "accessed": "2026-12-18"
+    }
+  ],
+  "verified_by": "Samin",
+  "verified_on": "2026-12-18",
+  "updated": "2026-12-18",
+  "notes": "Check-in from 15:00 / check-out until 10:00 (Agoda). 1.26 km from centre. Agoda says pets are not allowed; property site says pets are accepted; property site used. The property site markets the hotel as pet-friendly and lists several pet-friendly rooms (standard twin, deluxe twin, double and suite) for stays with pets. Size, number and fee conditions were not stated on the opened pages. Agoda plan check: no bookable plan returned. Agoda rating 8.6 from 1250 reviews. Booking.com and Trip.com property pages did not return a usable matching page when checked. Photo evidence: Modern hotel with Western beds, brick-accented lobby and lounge, with no capsules, tatami or manga.. Extra point: ordinary hotel",
+  "name_en": "Gran Palette Hakodate",
+  "categories": [
+    "anime-pilgrimage",
+    "general"
+  ],
+  "prefecture": "Hokkaido",
+  "city": "Hakodate",
+  "lat": 41.7662048,
+  "lng": 140.7240885,
+  "coord_source": "maps-link",
+  "agoda_hotel_id": 31010127,
+  "guest_rating": {
+    "platform": "Agoda",
+    "score": 8.8,
+    "reviews": 718,
+    "source_url": "https://www.agoda.com/h31010127/hotel/hakodate-jp.html"
+  },
+  "booking": {
+    "booking_url": null,
+    "agoda_url": "https://www.agoda.com/h31010127/hotel/hakodate-jp.html",
+    "trip_url": null,
+    "hotels_url": null
+  },
+  "anime_ids": [
+    "love-live-sunshine"
+  ],
+  "listed_on_stay": false,
+  "pet_friendly": true,
+  "allows_children": true,
+  "is_capsule": false,
+  "children_note": "Agoda lists children of any age as welcome. Agoda adds: infants under 1 year stay free when sharing existing bedding; cot or crib availability depends on the room; children aged 1 must use an extra bed; extra beds may be requested from the property with possible extra charges. The property site mentions co-sleeping (bed-sharing) rules.",
+  "gender_policy": "mixed",
+  "cluster_scores": [
+    {
+      "cluster_id": "c047",
+      "extra_direct": false,
+      "extra_points": 0
+    }
+  ],
+  "base_score": {
+    "D": 34.4,
+    "C": 1.4,
+    "A": 20,
+    "F": 0,
+    "R": 12,
+    "total": 67.8,
+    "computed_on": "2026-12-18"
+  }
+}

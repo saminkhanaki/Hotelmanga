@@ -18,11 +18,26 @@
       "url": "https://onsen-marumo.com/",
       "supports": "Agoda property page: photos/rating/times/house rules | Maps place page: address/category/location/open status | property site: checked for pet/children rules and facilities",
       "accessed": "2026-12-17"
+    },
+    {
+      "url": "https://onsen-marumo.com/faq/",
+      "supports": "Agoda: photos/rating/rules/times|Maps: address/location/open status|site: hotel info/policies|site: pet/child rules|site: pet/child rules|Trip: pet/child rules",
+      "accessed": "2026-12-18"
+    },
+    {
+      "url": "https://onsen-marumo.com/onsen/",
+      "supports": "Agoda: photos/rating/rules/times|Maps: address/location/open status|site: hotel info/policies|site: pet/child rules|site: pet/child rules|Trip: pet/child rules",
+      "accessed": "2026-12-18"
+    },
+    {
+      "url": "https://www.trip.com/hotels/tottori-hotel-detail-3247250/ryokan-marumo",
+      "supports": "Agoda: photos/rating/rules/times|Maps: address/location/open status|site: hotel info/policies|site: pet/child rules|site: pet/child rules|Trip: pet/child rules",
+      "accessed": "2026-12-18"
     }
   ],
   "verified_by": "Samin",
-  "verified_on": "2026-12-17",
-  "updated": "2026-12-17",
+  "verified_on": "2026-12-18",
+  "updated": "2026-12-18",
   "notes": "Check-in from 16:00 / check-out until 10:00 (Agoda). 43.41 km from centre. Agoda lists pets as not allowed. Agoda plan check: no bookable plan returned. Check-in from 16:00 / check-out until 10:00 (Agoda). 5.14 km from centre. Agoda lists pets as not allowed. Agoda plan check: no bookable plan. Extra point: strong ryokan; ryokan",
   "name_en": "Onsenryokan Marumo",
   "categories": [
@@ -55,7 +70,7 @@
   "pet_friendly": false,
   "allows_children": true,
   "is_capsule": false,
-  "children_note": "Agoda lists children of any age as welcome. The property site also includes family or child information.",
+  "children_note": "Agoda lists children of any age as welcome. The property site mentions co-sleeping (bed-sharing) rules. The property site mentions crib or baby-bed information. The property site mentions free or reduced rates for young children. The property site gives child age bands or child rates.",
   "gender_policy": "mixed",
   "cluster_scores": [
     {
@@ -65,6 +80,11 @@
     },
     {
       "cluster_id": "c023",
+      "extra_direct": false,
+      "extra_points": 2
+    },
+    {
+      "cluster_id": "c058",
       "extra_direct": false,
       "extra_points": 2
     }

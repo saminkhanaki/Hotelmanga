@@ -1,0 +1,85 @@
+{
+  "id": "takamuro-suikoen",
+  "type": "hotel",
+  "country": "JP",
+  "status": "verified",
+  "sources": [
+    {
+      "url": "https://www.agoda.com/takamuro-suikoen/hotel/morioka-jp.html",
+      "supports": "Agoda: photos/rating/times/house rules | Maps: address/category/location/open status | property site: pet/children rules",
+      "accessed": "2026-12-18"
+    },
+    {
+      "url": "https://www.google.com/maps/place/Takamuro+Suikoen/@39.3538521,141.59741979999998,17z/data=!3m1!4b1!4m6!3m5!1s0x5f85fb43d312a295:0x7bdb19855ffb9fb8!8m2!3d39.3538521!4d141.59741979999998!16s%2Fg%2F1xgzblhq?hl=en",
+      "supports": "Agoda: photos/rating/times/house rules | Maps: address/category/location/open status | property site: pet/children rules",
+      "accessed": "2026-12-18"
+    },
+    {
+      "url": "http://www.tono-suikouen.jp/",
+      "supports": "Agoda: photos/rating/times/house rules | Maps: address/category/location/open status | property site: pet/children rules",
+      "accessed": "2026-12-18"
+    },
+    {
+      "url": "https://www.booking.com/hotel/jp/takamuroshui-guang-yuan.html",
+      "supports": "Agoda: photos/rating/rules|Maps: address/location/status|site: hotel info/policies/FAQ|Booking: pet/child rules",
+      "accessed": "2026-12-18"
+    }
+  ],
+  "verified_by": "Samin",
+  "verified_on": "2026-12-18",
+  "updated": "2026-12-18",
+  "notes": "Check-in from 16:00 / check-out until 10:00 (Agoda). 32.87 km from centre. Agoda lists pets as not allowed. Agoda plan: Japanese-Style Room (Max 2 adults); children allowed on plan; extra bed required for children. Policy: Agoda and property site checked. Check-in from 16:00 / check-out until 10:00 (Agoda). 60.01 km from centre. Pets not allowed (Agoda). Booking.com: no pets. Plan check: Japanese-Style Room (Max 2 adults); children accepted; children aged 0-2 stay free on a checked plan; extra bed required for children. Booking.com checked; Trip.com unmatched. Extra point: strong ryokan",
+  "name_en": "Takamuro Suikoen",
+  "categories": [
+    "anime-pilgrimage",
+    "ryokan"
+  ],
+  "prefecture": "Iwate",
+  "city": "Yamada",
+  "lat": 39.3538521,
+  "lng": 141.59741979999998,
+  "coord_source": "maps-link",
+  "agoda_hotel_id": 19924616,
+  "guest_rating": {
+    "platform": "Agoda",
+    "score": 8.2,
+    "reviews": 41,
+    "source_url": "https://www.agoda.com/takamuro-suikoen/hotel/morioka-jp.html"
+  },
+  "booking": {
+    "booking_url": null,
+    "agoda_url": "https://www.agoda.com/takamuro-suikoen/hotel/morioka-jp.html",
+    "trip_url": null,
+    "hotels_url": null
+  },
+  "anime_ids": [
+    "suzume"
+  ],
+  "listed_on_stay": false,
+  "pet_friendly": false,
+  "allows_children": true,
+  "is_capsule": false,
+  "children_note": "Agoda: children of any age welcome. Agoda: extra beds may be available on request and may cost extra. Booking.com charges ages 18+ as adults. Booking.com: cribs/extra beds unavailable.",
+  "gender_policy": "mixed",
+  "cluster_scores": [
+    {
+      "cluster_id": "c043",
+      "extra_direct": false,
+      "extra_points": 3
+    },
+    {
+      "cluster_id": "c066",
+      "extra_direct": false,
+      "extra_points": 3
+    }
+  ],
+  "base_score": {
+    "D": 18.6,
+    "C": 0,
+    "A": 0,
+    "F": 0,
+    "R": 6.8,
+    "total": 25.3,
+    "computed_on": "2026-12-18"
+  }
+}

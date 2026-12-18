@@ -1,0 +1,70 @@
+{
+  "id": "poppy-springs-resort-spa",
+  "type": "hotel",
+  "country": "JP",
+  "status": "verified",
+  "sources": [
+    {
+      "url": "https://www.agoda.com/poppy-springs-resort-spa_2/hotel/mimasaka-jp.html",
+      "supports": "Agoda: photos/rating/rules/times|Maps: address/location/open status",
+      "accessed": "2026-12-18"
+    },
+    {
+      "url": "https://www.google.com/maps/place/Poppy+Springs+Resort+%26+Spa/@34.9924095,134.134584,17z/data=!3m1!4b1!4m6!3m5!1s0x355448fff162b97d:0x6907c64c669b7f3a!8m2!3d34.9924095!4d134.134584!16s%2Fg%2F1tg6mzbm?hl=en",
+      "supports": "Agoda: photos/rating/rules/times|Maps: address/location/open status",
+      "accessed": "2026-12-18"
+    }
+  ],
+  "verified_by": "Samin",
+  "verified_on": "2026-12-18",
+  "updated": "2026-12-18",
+  "notes": "Check-in from 15:00 / check-out until 10:00 (Agoda). 15.12 km from centre. Agoda lists pets as not allowed. Agoda plan: no bookable plan returned. Booking.com and Trip.com unmatched. No usable official site on Maps. Extra point: ordinary hotel",
+  "name_en": "Poppy Springs Resort & Spa",
+  "categories": [
+    "anime-pilgrimage",
+    "general"
+  ],
+  "prefecture": "Okayama",
+  "city": "Nagi",
+  "lat": 34.9924095,
+  "lng": 134.134584,
+  "coord_source": "maps-link",
+  "agoda_hotel_id": 862496,
+  "guest_rating": {
+    "platform": "Agoda",
+    "score": 8.2,
+    "reviews": 72,
+    "source_url": "https://www.agoda.com/poppy-springs-resort-spa_2/hotel/mimasaka-jp.html"
+  },
+  "booking": {
+    "booking_url": null,
+    "agoda_url": "https://www.agoda.com/poppy-springs-resort-spa_2/hotel/mimasaka-jp.html",
+    "trip_url": null,
+    "hotels_url": null
+  },
+  "anime_ids": [
+    "naruto"
+  ],
+  "listed_on_stay": false,
+  "pet_friendly": false,
+  "allows_children": true,
+  "is_capsule": false,
+  "children_note": "Agoda lists children of any age as welcome. Agoda adds: infants under 1 year stay free when sharing existing bedding; cot or crib availability depends on the room; children aged 1 must use an extra bed; extra beds may be requested from the property with possible extra charges.",
+  "gender_policy": "mixed",
+  "cluster_scores": [
+    {
+      "cluster_id": "c058",
+      "extra_direct": false,
+      "extra_points": 0
+    }
+  ],
+  "base_score": {
+    "D": 27.4,
+    "C": 0,
+    "A": 0,
+    "F": 0,
+    "R": 7.6,
+    "total": 35,
+    "computed_on": "2026-12-18"
+  }
+}

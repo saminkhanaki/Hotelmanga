@@ -1,0 +1,76 @@
+{
+  "id": "vessel-hotel-kurashiki",
+  "type": "hotel",
+  "country": "JP",
+  "status": "verified",
+  "sources": [
+    {
+      "url": "https://www.agoda.com/vessel-hotel-kurashiki/hotel/kurashiki-jp.html",
+      "supports": "Agoda: ID/rating/reviews/rules|Maps: location/status|site: policies",
+      "accessed": "2026-12-18"
+    },
+    {
+      "url": "https://www.google.com/maps/place/VESSEL+HOTEL+KURASHIKI/@34.6288781,133.8018295,17z/data=!3m1!4b1!4m6!3m5!1s0x3553fe3ceafa9b67:0x2123aa766c87b5d5!8m2!3d34.6288781!4d133.8018295!16s%2Fg%2F1tlnb7np?hl=en",
+      "supports": "Agoda: ID/rating/reviews/rules|Maps: location/status|site: policies",
+      "accessed": "2026-12-18"
+    },
+    {
+      "url": "https://www.vessel-hotel.jp/hotel/kurashiki/",
+      "supports": "Agoda: ID/rating/reviews/rules|Maps: location/status|site: policies",
+      "accessed": "2026-12-18"
+    }
+  ],
+  "verified_by": "Samin",
+  "verified_on": "2026-12-18",
+  "updated": "2026-12-18",
+  "notes": "Check-in from 12:00 / out 11:00 (Agoda). 11.79 km from centre. Agoda: assistance dogs only; no ordinary pets. Plan: kids ok; age 0 free on plan; extra bed needed. Booking.com/Trip.com unmatched. Extra point: ordinary hotel",
+  "name_en": "Vessel Hotel Kurashiki",
+  "name_jp": "ベッセルホテル倉敷",
+  "categories": [
+    "anime-pilgrimage",
+    "general"
+  ],
+  "prefecture": "Okayama",
+  "city": "Kurashiki",
+  "lat": 34.6288781,
+  "lng": 133.8018295,
+  "coord_source": "maps-link",
+  "agoda_hotel_id": 100238,
+  "guest_rating": {
+    "platform": "Agoda",
+    "score": 8.5,
+    "reviews": 1245,
+    "source_url": "https://www.agoda.com/vessel-hotel-kurashiki/hotel/kurashiki-jp.html"
+  },
+  "booking": {
+    "booking_url": null,
+    "agoda_url": "https://www.agoda.com/vessel-hotel-kurashiki/hotel/kurashiki-jp.html",
+    "trip_url": null,
+    "hotels_url": null
+  },
+  "anime_ids": [
+    "suzume"
+  ],
+  "listed_on_stay": false,
+  "pet_friendly": false,
+  "allows_children": true,
+  "is_capsule": false,
+  "children_note": "Agoda: all ages welcome. The property site lists free loans of a baby bed, bed guard (not usable for under 18 months), stroller, child slippers, child thermometer, diaper bin and child toilet seat.",
+  "gender_policy": "mixed",
+  "cluster_scores": [
+    {
+      "cluster_id": "c072",
+      "extra_direct": false,
+      "extra_points": 0
+    }
+  ],
+  "base_score": {
+    "D": 29.1,
+    "C": 1,
+    "A": 20,
+    "F": 0,
+    "R": 10.7,
+    "total": 60.8,
+    "computed_on": "2026-12-18"
+  }
+}

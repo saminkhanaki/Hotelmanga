@@ -1,0 +1,86 @@
+{
+  "id": "minami-sanriku-hotel-kanyo",
+  "type": "hotel",
+  "country": "JP",
+  "status": "verified",
+  "sources": [
+    {
+      "url": "https://www.agoda.com/minami-sanriku-hotel-kanyo/hotel/ishinomaki-jp.html",
+      "supports": "Agoda: photos/rating/rules|Maps: address/location/status|site: hotel info/policies/FAQ|Booking: pet/child rules|Trip: pet/child rules",
+      "accessed": "2026-12-18"
+    },
+    {
+      "url": "https://www.google.com/maps/place/Minami+Sanriku+Hotel+Kanyo/@38.6584177,141.4491315,17z/data=!3m1!4b1!4m6!3m5!1s0x5f88feef4c497b01:0x33220b44e33abaf2!8m2!3d38.6584177!4d141.4491315!16s%2Fg%2F11qqfyxqhm?hl=en",
+      "supports": "Agoda: photos/rating/rules|Maps: address/location/status|site: hotel info/policies/FAQ|Booking: pet/child rules|Trip: pet/child rules",
+      "accessed": "2026-12-18"
+    },
+    {
+      "url": "https://www.mkanyo.jp/",
+      "supports": "Agoda: photos/rating/rules|Maps: address/location/status|site: hotel info/policies/FAQ|Booking: pet/child rules|Trip: pet/child rules",
+      "accessed": "2026-12-18"
+    },
+    {
+      "url": "https://www.booking.com/hotel/jp/nan-san-lu-hoteruguan-yang.html",
+      "supports": "Agoda: photos/rating/rules|Maps: address/location/status|site: hotel info/policies/FAQ|Booking: pet/child rules|Trip: pet/child rules",
+      "accessed": "2026-12-18"
+    },
+    {
+      "url": "https://www.trip.com/hotels/minamisanriku-hotel-detail-1676180/minamisanriku-hotel-kanyo",
+      "supports": "Agoda: photos/rating/rules|Maps: address/location/status|site: hotel info/policies/FAQ|Booking: pet/child rules|Trip: pet/child rules",
+      "accessed": "2026-12-18"
+    }
+  ],
+  "verified_by": "Samin",
+  "verified_on": "2026-12-18",
+  "updated": "2026-12-18",
+  "notes": "Check-in from 15:00 / check-out until 10:00 (Agoda). 20.01 km from centre. Pets not allowed (Agoda). Booking.com: no pets. Trip.com: no pets. Plan check: no bookable plan returned on the checked dates. Booking.com and Trip.com checked. Extra point: ryokan",
+  "name_en": "Minami Sanriku Hotel Kanyo",
+  "name_jp": "南三陸ホテル観洋",
+  "categories": [
+    "anime-pilgrimage",
+    "ryokan"
+  ],
+  "prefecture": "Miyagi",
+  "city": "Kesennuma",
+  "lat": 38.6584177,
+  "lng": 141.4491315,
+  "coord_source": "maps-link",
+  "agoda_hotel_id": 31562959,
+  "guest_rating": {
+    "platform": "Agoda",
+    "score": 8.6,
+    "reviews": 440,
+    "source_url": "https://www.agoda.com/minami-sanriku-hotel-kanyo/hotel/ishinomaki-jp.html"
+  },
+  "booking": {
+    "booking_url": null,
+    "agoda_url": "https://www.agoda.com/minami-sanriku-hotel-kanyo/hotel/ishinomaki-jp.html",
+    "trip_url": null,
+    "hotels_url": null
+  },
+  "anime_ids": [
+    "suzume"
+  ],
+  "listed_on_stay": false,
+  "pet_friendly": false,
+  "allows_children": true,
+  "is_capsule": false,
+  "children_note": "Agoda: children of any age welcome. Agoda: extra beds/cots may be available on request and may cost extra. Booking.com: cribs/extra beds unavailable. Trip.com: extra-bed/crib rules vary by room.",
+  "gender_policy": "mixed",
+  "cluster_scores": [
+    {
+      "cluster_id": "c066",
+      "extra_direct": false,
+      "extra_points": 2
+    }
+  ],
+  "base_score": {
+    "D": 25,
+    "C": 0,
+    "A": 0,
+    "F": 0,
+    "R": 11.1,
+    "total": 36.1,
+    "computed_on": "2026-12-18"
+  }
+}

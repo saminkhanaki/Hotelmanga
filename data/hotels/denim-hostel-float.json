@@ -1,0 +1,75 @@
+{
+  "id": "denim-hostel-float",
+  "type": "hotel",
+  "country": "JP",
+  "status": "verified",
+  "sources": [
+    {
+      "url": "https://www.agoda.com/denim-hostel-float/hotel/kurashiki-jp.html",
+      "supports": "Agoda: ID/rating/reviews/rules|Maps: location/status|site: policies",
+      "accessed": "2026-12-18"
+    },
+    {
+      "url": "https://www.google.com/maps/place/DENIM+HOSTEL+float/@34.4616347,133.8751313,17z/data=!3m1!4b1!4m6!3m5!1s0x3553e5fd73862263:0xbc6ae42d5f5db93e!8m2!3d34.4616347!4d133.8751313!16s%2Fg%2F11h_38dgqw?hl=en",
+      "supports": "Agoda: ID/rating/reviews/rules|Maps: location/status|site: policies",
+      "accessed": "2026-12-18"
+    },
+    {
+      "url": "https://www.denimhostelfloat.com/",
+      "supports": "Agoda: ID/rating/reviews/rules|Maps: location/status|site: policies",
+      "accessed": "2026-12-18"
+    }
+  ],
+  "verified_by": "Samin",
+  "verified_on": "2026-12-18",
+  "updated": "2026-12-18",
+  "notes": "Check-in from 16:00 / out 10:00 (Agoda). 11.00 km from centre. Pets not allowed (Agoda). Plan: Agoda bars children. Booking.com/Trip.com unmatched. Extra point: design theme",
+  "name_en": "DENIM HOSTEL float",
+  "categories": [
+    "anime-pilgrimage",
+    "character-themed"
+  ],
+  "prefecture": "Okayama",
+  "city": "Kurashiki",
+  "lat": 34.4616347,
+  "lng": 133.8751313,
+  "coord_source": "maps-link",
+  "agoda_hotel_id": 37832109,
+  "guest_rating": {
+    "platform": "Agoda",
+    "score": 8.4,
+    "reviews": 54,
+    "source_url": "https://www.agoda.com/denim-hostel-float/hotel/kurashiki-jp.html"
+  },
+  "booking": {
+    "booking_url": null,
+    "agoda_url": "https://www.agoda.com/denim-hostel-float/hotel/kurashiki-jp.html",
+    "trip_url": null,
+    "hotels_url": null
+  },
+  "anime_ids": [
+    "suzume"
+  ],
+  "listed_on_stay": false,
+  "pet_friendly": false,
+  "allows_children": false,
+  "is_capsule": false,
+  "children_note": "Agoda: no children. Agoda: extra beds on request may cost.",
+  "gender_policy": "mixed",
+  "cluster_scores": [
+    {
+      "cluster_id": "c072",
+      "extra_direct": false,
+      "extra_points": 1
+    }
+  ],
+  "base_score": {
+    "D": 29.5,
+    "C": 0.6,
+    "A": 18,
+    "F": 0,
+    "R": 7.8,
+    "total": 55.9,
+    "computed_on": "2026-12-18"
+  }
+}

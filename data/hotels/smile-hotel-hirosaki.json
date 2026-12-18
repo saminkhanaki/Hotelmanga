@@ -1,0 +1,68 @@
+{
+  "id": "smile-hotel-hirosaki",
+  "type": "hotel",
+  "country": "JP",
+  "status": "verified",
+  "sources": [
+    {
+      "url": "https://www.agoda.com/smile-hotel-hirosaki/hotel/hirosaki-jp.html",
+      "supports": "Agoda property page: rooms, photos, rating, house rules and times|Maps place page: address, category, location and open status",
+      "accessed": "2026-12-18"
+    },
+    {
+      "url": "https://www.google.com/maps/place/Smile+Hotel+Hirosaki/@40.6006085,140.4733939,17z/data=!3m1!4b1!4m6!3m5!1s0x5f9b01eeccf0726f:0xcf08522a2dc2c7f8!8m2!3d40.6006085!4d140.4733939!16s%2Fg%2F1td1v8c4?hl=en",
+      "supports": "Agoda property page: rooms, photos, rating, house rules and times|Maps place page: address, category, location and open status",
+      "accessed": "2026-12-18"
+    }
+  ],
+  "verified_by": "Samin",
+  "verified_on": "2026-12-18",
+  "updated": "2026-12-18",
+  "notes": "Check-in from 15:00 / check-out until 10:00 (Agoda). 1.16 km from centre. Agoda lists pets as not allowed. Agoda plan check: no bookable plan returned. Agoda rating 7.7 from 984 reviews. Official property site not checked because Maps listed no usable site (Maps website is a booking portal, not an official site). Booking.com and Trip.com property pages did not return a usable matching page when checked. Photo evidence: Business-hotel twin rooms with ordinary beds, a simple lobby, and an amenity rack with towels and snacks are visible.. Extra point: ordinary hotel",
+  "name_en": "Smile Hotel Hirosaki",
+  "categories": [
+    "anime-pilgrimage",
+    "general"
+  ],
+  "prefecture": "Aomori",
+  "city": "Hirosaki",
+  "lat": 40.6006085,
+  "lng": 140.4733939,
+  "coord_source": "maps-link",
+  "agoda_hotel_id": 1730376,
+  "guest_rating": {
+    "platform": "Agoda",
+    "score": 7.8,
+    "reviews": 691,
+    "source_url": "https://www.agoda.com/smile-hotel-hirosaki/hotel/hirosaki-jp.html"
+  },
+  "booking": {
+    "booking_url": null,
+    "agoda_url": "https://www.agoda.com/smile-hotel-hirosaki/hotel/hirosaki-jp.html",
+    "trip_url": null,
+    "hotels_url": null
+  },
+  "anime_ids": [],
+  "listed_on_stay": false,
+  "pet_friendly": false,
+  "allows_children": true,
+  "is_capsule": false,
+  "children_note": "Agoda lists children of any age as welcome. Agoda adds: infants under 1 year stay free when sharing existing bedding; cot or crib availability depends on the room; children aged 1 must use an extra bed; extra beds may be requested from the property with possible extra charges.",
+  "gender_policy": "mixed",
+  "cluster_scores": [
+    {
+      "cluster_id": "c048",
+      "extra_direct": false,
+      "extra_points": 0
+    }
+  ],
+  "base_score": {
+    "D": 34.4,
+    "C": 1.4,
+    "A": 10,
+    "F": 0,
+    "R": 7.7,
+    "total": 53.5,
+    "computed_on": "2026-12-18"
+  }
+}

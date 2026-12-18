@@ -1,0 +1,71 @@
+{
+  "id": "hotel-la-vista-daisetsuzan-kyoritsu-resort",
+  "type": "hotel",
+  "country": "JP",
+  "status": "verified",
+  "sources": [
+    {
+      "url": "https://www.agoda.com/la-vista-daisetsuzan_6/hotel/asahikawa-jp.html",
+      "supports": "Agoda: photos/rating/rules/times|Maps: address/location/open status",
+      "accessed": "2026-12-18"
+    },
+    {
+      "url": "https://www.google.com/maps/place/Hotel+La+Vista+Daisetsuzan/@43.6480805,142.7934555,17z/data=!3m1!4b1!4m6!3m5!1s0x3543bdb7923827a3:0x40cc744e3abf111a!8m2!3d43.6480805!4d142.7934555!16s%2Fg%2F1hc7c5jgq?hl=en",
+      "supports": "Agoda: photos/rating/rules/times|Maps: address/location/open status",
+      "accessed": "2026-12-18"
+    }
+  ],
+  "verified_by": "Samin",
+  "verified_on": "2026-12-18",
+  "updated": "2026-12-18",
+  "notes": "Check-in from 15:00 / check-out until 11:00 (Agoda). 48.39 km from centre. Agoda lists pets as not allowed. Service animals are welcome; ordinary pets are not. Agoda plan check: Standard Twin - 2 Single Beds (Max 2 adults); children are accepted on the checked plan; children must use an extra bed on the checked plan. Booking.com and Trip.com unmatched. No usable official site on Maps. Extra point: ryokan|design theme",
+  "name_en": "Hotel La Vista Daisetsuzan -Kyoritsu Resort",
+  "categories": [
+    "anime-pilgrimage",
+    "ryokan",
+    "character-themed"
+  ],
+  "prefecture": "Hokkaido",
+  "city": "Kamishihoro",
+  "lat": 43.6480805,
+  "lng": 142.7934555,
+  "coord_source": "maps-link",
+  "agoda_hotel_id": 8772827,
+  "guest_rating": {
+    "platform": "Agoda",
+    "score": 9,
+    "reviews": 736,
+    "source_url": "https://www.agoda.com/la-vista-daisetsuzan_6/hotel/asahikawa-jp.html"
+  },
+  "booking": {
+    "booking_url": null,
+    "agoda_url": "https://www.agoda.com/la-vista-daisetsuzan_6/hotel/asahikawa-jp.html",
+    "trip_url": null,
+    "hotels_url": null
+  },
+  "anime_ids": [
+    "spirited-away"
+  ],
+  "listed_on_stay": false,
+  "pet_friendly": false,
+  "allows_children": true,
+  "is_capsule": false,
+  "children_note": "Agoda lists children of any age as welcome. Agoda adds: children aged 3-6 are charged JPY 2,200 per child per night when staying on existing bedding.",
+  "gender_policy": "mixed",
+  "cluster_scores": [
+    {
+      "cluster_id": "c056",
+      "extra_direct": false,
+      "extra_points": 3
+    }
+  ],
+  "base_score": {
+    "D": 10.8,
+    "C": 0,
+    "A": 0,
+    "F": 0,
+    "R": 12.9,
+    "total": 23.7,
+    "computed_on": "2026-12-18"
+  }
+}

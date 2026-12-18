@@ -1,0 +1,75 @@
+{
+  "id": "turtle-inn-nikko",
+  "type": "hotel",
+  "country": "JP",
+  "status": "verified",
+  "sources": [
+    {
+      "url": "https://www.agoda.com/turtle-inn-nikko/hotel/nikko-jp.html",
+      "supports": "Agoda property page: rooms, photos, rating, house rules and times|Maps place page: address, category, location and open status|property site: hotel information and policy pages",
+      "accessed": "2026-12-18"
+    },
+    {
+      "url": "https://www.google.com/maps/place/Turtle+Inn+Nikko/@36.7514117,139.5959886,17z/data=!3m1!4b1!4m6!3m5!1s0x601fa6d96da156f9:0x9f10fb97e1153af3!8m2!3d36.7514117!4d139.5959886!16s%2Fg%2F1hd_vzn5p?hl=en",
+      "supports": "Agoda property page: rooms, photos, rating, house rules and times|Maps place page: address, category, location and open status|property site: hotel information and policy pages",
+      "accessed": "2026-12-18"
+    },
+    {
+      "url": "http://www.turtle-nikko.com/",
+      "supports": "Agoda property page: rooms, photos, rating, house rules and times|Maps place page: address, category, location and open status|property site: hotel information and policy pages",
+      "accessed": "2026-12-18"
+    }
+  ],
+  "verified_by": "Samin",
+  "verified_on": "2026-12-18",
+  "updated": "2026-12-18",
+  "notes": "Check-in from 14:00 / check-out until 10:00 (Agoda). 13.34 km from centre. Agoda lists pets as not allowed. Agoda plan check: Western style without bath - Twin room (Max 2 adults); children are accepted on the checked plan; children must use an extra bed on the checked plan. Agoda rating 9.0 from 1818 reviews. Booking.com and Trip.com property pages did not return a usable matching page when checked. Photo evidence: A futon on tatami in a Japanese-style room, a traditional entrance with stone lantern and a wood-lined hot spring bath are visible.. Extra point: strong ryokan",
+  "name_en": "Turtle Inn Nikko",
+  "categories": [
+    "anime-pilgrimage",
+    "ryokan"
+  ],
+  "prefecture": "Tochigi",
+  "city": "Nikko",
+  "lat": 36.7514117,
+  "lng": 139.5959886,
+  "coord_source": "maps-link",
+  "agoda_hotel_id": 445949,
+  "guest_rating": {
+    "platform": "Agoda",
+    "score": 8.8,
+    "reviews": 174,
+    "source_url": "https://www.agoda.com/turtle-inn-nikko/hotel/nikko-jp.html"
+  },
+  "booking": {
+    "booking_url": null,
+    "agoda_url": "https://www.agoda.com/turtle-inn-nikko/hotel/nikko-jp.html",
+    "trip_url": null,
+    "hotels_url": null
+  },
+  "anime_ids": [
+    "demon-slayer"
+  ],
+  "listed_on_stay": false,
+  "pet_friendly": false,
+  "allows_children": true,
+  "is_capsule": false,
+  "children_note": "Agoda lists children of any age as welcome. Agoda adds: infants under 1 year stay free when sharing existing bedding; cot or crib availability depends on the room; children aged 1 must use an extra bed; extra beds may be requested from the property with possible extra charges.",
+  "gender_policy": "mixed",
+  "cluster_scores": [
+    {
+      "cluster_id": "c044",
+      "extra_direct": false,
+      "extra_points": 3
+    }
+  ],
+  "base_score": {
+    "D": 28.3,
+    "C": 0,
+    "A": 0,
+    "F": 0,
+    "R": 11.3,
+    "total": 39.6,
+    "computed_on": "2026-12-18"
+  }
+}

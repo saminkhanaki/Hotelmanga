@@ -13,11 +13,21 @@
       "url": "https://www.google.com/maps/place/Grand+Nikko+Awaji/@34.5598984,135.0083326,17z/data=!3m1!4b1!4m6!3m5!1s0x600082ac62747675:0x164d88f60abcccef!8m2!3d34.5598984!4d135.0083326!16s%2Fg%2F120_4lg5?hl=en",
       "supports": "Agoda: rooms/photos/rules | Maps: address/open status",
       "accessed": "2026-12-17"
+    },
+    {
+      "url": "https://www.booking.com/hotel/jp/the-westin-awaji-island-resort-conference-center.html",
+      "supports": "Agoda: photos/rating/rules/times|Maps: address/location/open status|Booking: pet/child rules|Trip: pet/child rules",
+      "accessed": "2026-12-18"
+    },
+    {
+      "url": "https://www.trip.com/hotels/awaji-hotel-detail-705491/the-westin-awaji-island-resortand-conference-center",
+      "supports": "Agoda: photos/rating/rules/times|Maps: address/location/open status|Booking: pet/child rules|Trip: pet/child rules",
+      "accessed": "2026-12-18"
     }
   ],
   "verified_by": "Samin",
-  "verified_on": "2026-12-17",
-  "updated": "2026-12-17",
+  "verified_on": "2026-12-18",
+  "updated": "2026-12-18",
   "notes": "Check-in from 15:00 / check-out until 11:00 (Agoda). 51.49 km from centre. Agoda lists pets as not allowed. Agoda plan check: no bookable plan. Extra point: ordinary hotel",
   "name_en": "GRAND NIKKO AWAJI",
   "categories": [
@@ -49,11 +59,16 @@
   "pet_friendly": false,
   "allows_children": true,
   "is_capsule": false,
-  "children_note": "Agoda lists children of any age as welcome. Agoda adds: infants under 1 year stay free when sharing existing bedding; a cot or crib may be requested subject to availability; children aged 1 and older require an extra bed; an extra bed carries an additional charge.",
+  "children_note": "Agoda lists children of any age as welcome. Agoda adds: infants under 1 year stay free when sharing existing bedding; cot or crib availability depends on the room; children aged 1 must use an extra bed; extra beds may be requested from the property with possible extra charges;",
   "gender_policy": "mixed",
   "cluster_scores": [
     {
       "cluster_id": "c024",
+      "extra_direct": false,
+      "extra_points": 0
+    },
+    {
+      "cluster_id": "c059",
       "extra_direct": false,
       "extra_points": 0
     }

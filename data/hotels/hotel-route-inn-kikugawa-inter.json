@@ -1,0 +1,85 @@
+{
+  "id": "hotel-route-inn-kikugawa-inter",
+  "type": "hotel",
+  "country": "JP",
+  "status": "verified",
+  "sources": [
+    {
+      "url": "https://www.agoda.com/hotel-route-inn-kikugawa-inter/hotel/hamamatsu-jp.html",
+      "supports": "Agoda: rooms/photos/rating/rules/times|Maps: address/category/location/open status|property site: hotel info and policies|Booking.com: house rules/pet/child rules|Trip.com: pet/child rules",
+      "accessed": "2026-12-18"
+    },
+    {
+      "url": "https://www.google.com/maps/place/Hotel+Route+Inn+Kikugawa+Inter/@34.743764899999995,138.0864485,17z/data=!3m1!4b1!4m6!3m5!1s0x601a587c14a4eb1d:0xa743999a6e28c5e!8m2!3d34.743764899999995!4d138.0864485!16s%2Fg%2F1tjynsq7?hl=en",
+      "supports": "Agoda: rooms/photos/rating/rules/times|Maps: address/category/location/open status|property site: hotel info and policies|Booking.com: house rules/pet/child rules|Trip.com: pet/child rules",
+      "accessed": "2026-12-18"
+    },
+    {
+      "url": "https://www.route-inn.co.jp/hotel_list/shizuoka/index_hotel_id_220/",
+      "supports": "Agoda: rooms/photos/rating/rules/times|Maps: address/category/location/open status|property site: hotel info and policies|Booking.com: house rules/pet/child rules|Trip.com: pet/child rules",
+      "accessed": "2026-12-18"
+    },
+    {
+      "url": "https://www.booking.com/hotel/jp/route-inn-kikukawa-inter.html?lang=en-us",
+      "supports": "Agoda: rooms/photos/rating/rules/times|Maps: address/category/location/open status|property site: hotel info and policies|Booking.com: house rules/pet/child rules|Trip.com: pet/child rules",
+      "accessed": "2026-12-18"
+    },
+    {
+      "url": "https://www.trip.com/hotels/kikugawa-hotel-detail-704656/hotel-route-inn-kikugawa-inter",
+      "supports": "Agoda: rooms/photos/rating/rules/times|Maps: address/category/location/open status|property site: hotel info and policies|Booking.com: house rules/pet/child rules|Trip.com: pet/child rules",
+      "accessed": "2026-12-18"
+    }
+  ],
+  "verified_by": "Samin",
+  "verified_on": "2026-12-18",
+  "updated": "2026-12-18",
+  "notes": "Check-in from 15:00 / check-out until 10:00 (Agoda). 14.33 km from centre. The property site states pets are not accepted for stays; the property-site rule is used. Booking.com also states pets are not allowed. Trip.com also states pets are not allowed. Agoda plan check: Semi-Double Room - Non-Smoking (Max 2 adults); some room options on the checked plans exclude children; children must use an extra bed on the checked plan. Booking.com and Trip.com checked. Extra point: ordinary hotel",
+  "name_en": "Hotel Route Inn Kikugawa Inter",
+  "categories": [
+    "anime-pilgrimage",
+    "general"
+  ],
+  "prefecture": "Shizuoka",
+  "city": "Kakegawa",
+  "lat": 34.743764899999995,
+  "lng": 138.0864485,
+  "coord_source": "maps-link",
+  "agoda_hotel_id": 285094,
+  "guest_rating": {
+    "platform": "Agoda",
+    "score": 8,
+    "reviews": 198,
+    "source_url": "https://www.agoda.com/hotel-route-inn-kikugawa-inter/hotel/hamamatsu-jp.html"
+  },
+  "booking": {
+    "booking_url": null,
+    "agoda_url": "https://www.agoda.com/hotel-route-inn-kikugawa-inter/hotel/hamamatsu-jp.html",
+    "trip_url": null,
+    "hotels_url": null
+  },
+  "anime_ids": [
+    "hyouka"
+  ],
+  "listed_on_stay": false,
+  "pet_friendly": false,
+  "allows_children": true,
+  "is_capsule": false,
+  "children_note": "Agoda lists children of any age as welcome. Agoda adds: infants under 1 year stay free when sharing existing bedding; cot or crib availability depends on the room; children aged 1 stay free when sharing existing bedding; extra beds may be requested from the property with possible extra charges. The property site mentions co-sleeping (bed-sharing) rules. The property site mentions free or reduced rates for young children. The property site gives child age bands or child rates. Booking.com states children aged 13 and above are charged as adults. Booking.com lists cribs and extra beds as unavailable. Trip.com: For all room types, cribs and extra beds cannot be added.",
+  "gender_policy": "mixed",
+  "cluster_scores": [
+    {
+      "cluster_id": "c049",
+      "extra_direct": false,
+      "extra_points": 0
+    }
+  ],
+  "base_score": {
+    "D": 27.8,
+    "C": 0,
+    "A": 0,
+    "F": 0,
+    "R": 8.2,
+    "total": 36,
+    "computed_on": "2026-12-18"
+  }
+}

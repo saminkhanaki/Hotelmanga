@@ -1,0 +1,81 @@
+{
+  "id": "super-hotel-ube-kosan-street",
+  "type": "hotel",
+  "country": "JP",
+  "status": "verified",
+  "sources": [
+    {
+      "url": "https://www.agoda.com/super-hotel-ube-hot-springs/hotel/ube-jp.html",
+      "supports": "Agoda: photos/rating/rules|Maps: address/location/status|site: hotel info/policies/FAQ|Trip: pet/child rules",
+      "accessed": "2026-12-18"
+    },
+    {
+      "url": "https://www.google.com/maps/place/Super+Hotel+Ube/@33.9561978,131.2396683,17z/data=!3m1!4b1!4m6!3m5!1s0x60188be0ecfc71f5:0x49e595a3836066b1!8m2!3d33.9561978!4d131.2396683!16s%2Fg%2F1tx_44g9?hl=en",
+      "supports": "Agoda: photos/rating/rules|Maps: address/location/status|site: hotel info/policies/FAQ|Trip: pet/child rules",
+      "accessed": "2026-12-18"
+    },
+    {
+      "url": "https://www.superhotel.co.jp/h_links/ube/",
+      "supports": "Agoda: photos/rating/rules|Maps: address/location/status|site: hotel info/policies/FAQ|Trip: pet/child rules",
+      "accessed": "2026-12-18"
+    },
+    {
+      "url": "https://www.trip.com/hotels/ube-hotel-detail-17511241/super-hotel-ube-kosan-street",
+      "supports": "Agoda: photos/rating/rules|Maps: address/location/status|site: hotel info/policies/FAQ|Trip: pet/child rules",
+      "accessed": "2026-12-18"
+    }
+  ],
+  "verified_by": "Samin",
+  "verified_on": "2026-12-18",
+  "updated": "2026-12-18",
+  "notes": "Check-in from 15:00 / check-out until 10:00 (Agoda). 1.82 km from centre. Pets not allowed (Agoda). Trip.com: no pets. Plan check: Hotel-Selected Room, Smoking ([the Room Is A Surprise Until the Day of Arrival.] (Max 2 adults); children accepted; extra bed required for children. Trip.com checked; Booking.com unmatched. Extra point: ordinary hotel",
+  "name_en": "Super Hotel Ube Kosan Street",
+  "name_jp": "スーパーホテル宇部・興産通り",
+  "categories": [
+    "anime-pilgrimage",
+    "general"
+  ],
+  "prefecture": "Yamaguchi",
+  "city": "Ube",
+  "lat": 33.9561978,
+  "lng": 131.2396683,
+  "coord_source": "maps-link",
+  "agoda_hotel_id": 15649740,
+  "guest_rating": {
+    "platform": "Agoda",
+    "score": 8,
+    "reviews": 73,
+    "source_url": "https://www.agoda.com/super-hotel-ube-hot-springs/hotel/ube-jp.html"
+  },
+  "booking": {
+    "booking_url": null,
+    "agoda_url": "https://www.agoda.com/super-hotel-ube-hot-springs/hotel/ube-jp.html",
+    "trip_url": null,
+    "hotels_url": null
+  },
+  "anime_ids": [
+    "neon-genesis-evangelion"
+  ],
+  "listed_on_stay": false,
+  "pet_friendly": false,
+  "allows_children": true,
+  "is_capsule": false,
+  "children_note": "Agoda lists children of any age as welcome; the Super Hotel FAQ says preschool children may co-sleep free and count toward room occupancy, so guests should call the hotel to arrange.",
+  "gender_policy": "mixed",
+  "cluster_scores": [
+    {
+      "cluster_id": "c069",
+      "extra_direct": false,
+      "extra_points": 0
+    }
+  ],
+  "base_score": {
+    "D": 34.1,
+    "C": 2.6,
+    "A": 14,
+    "F": 0,
+    "R": 6.9,
+    "total": 57.6,
+    "computed_on": "2026-12-18"
+  }
+}

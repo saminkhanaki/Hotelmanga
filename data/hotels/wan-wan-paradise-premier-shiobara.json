@@ -1,0 +1,85 @@
+{
+  "id": "wan-wan-paradise-premier-shiobara",
+  "type": "hotel",
+  "country": "JP",
+  "status": "verified",
+  "sources": [
+    {
+      "url": "https://www.agoda.com/wan-wan-paradise-premier-shiobara/hotel/nasushiobara-jp.html",
+      "supports": "Agoda property page: rooms, photos, rating, house rules and times|Maps place page: address, category, location and open status|property site: hotel information and policy pages|property site: pet and children rules|property site: pet and children rules",
+      "accessed": "2026-12-18"
+    },
+    {
+      "url": "https://www.google.com/maps/place/Wan+Wan+Paradise+Premier+Shiobara/@36.9657506,139.8328659,17z/data=!3m1!4b1!4m6!3m5!1s0x601f906c98245633:0x19c35c277b3b903a!8m2!3d36.9657506!4d139.8328659!16s%2Fg%2F1wyc4ffs?hl=en",
+      "supports": "Agoda property page: rooms, photos, rating, house rules and times|Maps place page: address, category, location and open status|property site: hotel information and policy pages|property site: pet and children rules|property site: pet and children rules",
+      "accessed": "2026-12-18"
+    },
+    {
+      "url": "https://iconia.co.jp/hotel-wan-wan-paradise-premier-shiobara-tochigi",
+      "supports": "Agoda property page: rooms, photos, rating, house rules and times|Maps place page: address, category, location and open status|property site: hotel information and policy pages|property site: pet and children rules|property site: pet and children rules",
+      "accessed": "2026-12-18"
+    },
+    {
+      "url": "https://iconia.co.jp/rooms-hotel-wan-wan-paradise-premier-shiobara-tochigi",
+      "supports": "Agoda property page: rooms, photos, rating, house rules and times|Maps place page: address, category, location and open status|property site: hotel information and policy pages|property site: pet and children rules|property site: pet and children rules",
+      "accessed": "2026-12-18"
+    },
+    {
+      "url": "https://iconia.co.jp/onsen-hotel-wan-wan-paradise-premier-shiobara-tochigi",
+      "supports": "Agoda property page: rooms, photos, rating, house rules and times|Maps place page: address, category, location and open status|property site: hotel information and policy pages|property site: pet and children rules|property site: pet and children rules",
+      "accessed": "2026-12-18"
+    }
+  ],
+  "verified_by": "Samin",
+  "verified_on": "2026-12-18",
+  "updated": "2026-12-18",
+  "notes": "Check-in from 15:00 / check-out until 10:00 (Agoda). 18.98 km from centre. The property site says every room is a dedicated dog-friendly room, dogs are welcome in indoor areas and the restaurant, and there are indoor and outdoor dog runs plus a dog terrace; Agoda lists pets as allowed. Size, number and fee conditions were not stated on the opened pages. Agoda plan check: Japanese Style Room 8 Tatami - Non-Smoking (Max 2 adults); children are accepted on the checked plan; children must use an extra bed on the checked plan. Agoda rating 8.2 from 245 reviews. Booking.com and Trip.com property pages did not return a usable matching page when checked. Photo evidence: Rock-lined open-air hot spring baths with garden trees and a restaurant dining area with dogs are visible.. Extra point: strong ryokan",
+  "name_en": "Wan Wan Paradise Premier Shiobara",
+  "categories": [
+    "anime-pilgrimage",
+    "ryokan"
+  ],
+  "prefecture": "Tochigi",
+  "city": "Nikko",
+  "lat": 36.9657506,
+  "lng": 139.8328659,
+  "coord_source": "maps-link",
+  "agoda_hotel_id": 2081994,
+  "guest_rating": {
+    "platform": "Agoda",
+    "score": 8.3,
+    "reviews": 211,
+    "source_url": "https://www.agoda.com/wan-wan-paradise-premier-shiobara/hotel/nasushiobara-jp.html"
+  },
+  "booking": {
+    "booking_url": null,
+    "agoda_url": "https://www.agoda.com/wan-wan-paradise-premier-shiobara/hotel/nasushiobara-jp.html",
+    "trip_url": null,
+    "hotels_url": null
+  },
+  "anime_ids": [
+    "demon-slayer"
+  ],
+  "listed_on_stay": false,
+  "pet_friendly": true,
+  "allows_children": true,
+  "is_capsule": false,
+  "children_note": "Agoda lists children of any age as welcome. Agoda adds: children aged 0-2 are charged 1,650 JPY per person per night at the property. The property site mentions co-sleeping (bed-sharing) rules. The property site mentions crib or baby-bed information. The property site gives child age bands or child rates.",
+  "gender_policy": "mixed",
+  "cluster_scores": [
+    {
+      "cluster_id": "c044",
+      "extra_direct": false,
+      "extra_points": 3
+    }
+  ],
+  "base_score": {
+    "D": 25.5,
+    "C": 0,
+    "A": 0,
+    "F": 0,
+    "R": 9.5,
+    "total": 35.1,
+    "computed_on": "2026-12-18"
+  }
+}

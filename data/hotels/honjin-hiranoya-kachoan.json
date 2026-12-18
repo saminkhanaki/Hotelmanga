@@ -13,11 +13,21 @@
       "url": "https://www.google.com/maps/place/Honjin+Hiranoya+Kachoan/@36.140543099999995,137.25834559999998,17z/data=!4m2!3m1!1s0x6002bad97e5a9085:0x9ce5239e5226009f",
       "supports": "hotel page: room and bath photos plus facilities | Maps place page: address and category plus check-in and check-out times",
       "accessed": "2026-12-17"
+    },
+    {
+      "url": "https://www.agoda.com/honjin-hiranoya-kachoan/hotel/takayama-jp.html",
+      "supports": "Agoda: photos/rating/times/house rules | Maps: address/category/location/open status | property site: pet/children rules",
+      "accessed": "2026-12-18"
+    },
+    {
+      "url": "https://www.google.com/maps/place/Honjin+Hiranoya+Kachoan/@36.140543099999995,137.25834559999998,17z/data=!3m1!4b1!4m6!3m5!1s0x6002bad97e5a9085:0x9ce5239e5226009f!8m2!3d36.140543099999995!4d137.25834559999998!16s%2Fg%2F1tj57ps5?hl=en",
+      "supports": "Agoda: photos/rating/times/house rules | Maps: address/category/location/open status | property site: pet/children rules",
+      "accessed": "2026-12-18"
     }
   ],
   "verified_by": "Samin",
-  "verified_on": "2026-12-17",
-  "updated": "2026-12-17",
+  "verified_on": "2026-12-18",
+  "updated": "2026-12-18",
   "notes": "Check-in 15:00 / check-out 11:00. 0.39 km from centre. Extra point: ryokan",
   "name_en": "Honjin Hiranoya Kachoan",
   "categories": [
@@ -49,13 +59,18 @@
   "pet_friendly": false,
   "allows_children": true,
   "is_capsule": false,
-  "children_note": "Booking.com lists children of any age as welcome.",
+  "children_note": "Agoda lists children of any age as welcome. Agoda adds: the plan check shows children are not accepted on Japanese Style Deluxe Room.",
   "gender_policy": "mixed",
   "cluster_scores": [
     {
       "cluster_id": "c002",
       "extra_direct": false,
       "extra_points": 2
+    },
+    {
+      "cluster_id": "c041",
+      "extra_direct": false,
+      "extra_points": 3
     }
   ],
   "base_score": {

@@ -1,0 +1,76 @@
+{
+  "id": "livemax-seto-ohashi-beach-resort",
+  "type": "hotel",
+  "country": "JP",
+  "status": "verified",
+  "sources": [
+    {
+      "url": "https://www.agoda.com/livemax-resort-washuzan/hotel/kurashiki-jp.html",
+      "supports": "Agoda: ID/rating/reviews/rules|Maps: location/status|site: policies",
+      "accessed": "2026-12-18"
+    },
+    {
+      "url": "https://www.google.com/maps/place/LiveMax+Seto-ohashi+Beach+Resort/@34.4327091,133.8162609,17z/data=!3m1!4b1!4m6!3m5!1s0x3553e1ba4bfc8a15:0xaf5351cdcb4b52ae!8m2!3d34.4327091!4d133.8162609!16s%2Fg%2F120v5m72?hl=en",
+      "supports": "Agoda: ID/rating/reviews/rules|Maps: location/status|site: policies",
+      "accessed": "2026-12-18"
+    },
+    {
+      "url": "https://www.livemax-resort.com/okayama/seto-ohashi_br/",
+      "supports": "Agoda: ID/rating/reviews/rules|Maps: location/status|site: policies",
+      "accessed": "2026-12-18"
+    }
+  ],
+  "verified_by": "Samin",
+  "verified_on": "2026-12-18",
+  "updated": "2026-12-18",
+  "notes": "Check-in from 15:00 / out 11:00 (Agoda). 10.64 km from centre. Pets not allowed (Agoda). Plan: some plans exclude kids; children aged 0-2 stay free on a checked plan; extra bed needed. Booking.com/Trip.com unmatched. Extra point: ryokan",
+  "name_en": "Livemax Seto Ohashi Beach Resort",
+  "name_jp": "リブマックス瀬戸大橋ビーチリゾート",
+  "categories": [
+    "anime-pilgrimage",
+    "ryokan"
+  ],
+  "prefecture": "Okayama",
+  "city": "Kurashiki",
+  "lat": 34.4327091,
+  "lng": 133.8162609,
+  "coord_source": "maps-link",
+  "agoda_hotel_id": 80163168,
+  "guest_rating": {
+    "platform": "Agoda",
+    "score": 7.4,
+    "reviews": 294,
+    "source_url": "https://www.agoda.com/livemax-resort-washuzan/hotel/kurashiki-jp.html"
+  },
+  "booking": {
+    "booking_url": null,
+    "agoda_url": "https://www.agoda.com/livemax-resort-washuzan/hotel/kurashiki-jp.html",
+    "trip_url": null,
+    "hotels_url": null
+  },
+  "anime_ids": [
+    "suzume"
+  ],
+  "listed_on_stay": false,
+  "pet_friendly": false,
+  "allows_children": true,
+  "is_capsule": false,
+  "children_note": "Agoda: all ages welcome. Agoda band Infant 0-2 : Stay for free if using existing bedding. Note, if you need a cot, it may incur an extra charge and is subject to availability.;",
+  "gender_policy": "mixed",
+  "cluster_scores": [
+    {
+      "cluster_id": "c072",
+      "extra_direct": false,
+      "extra_points": 2
+    }
+  ],
+  "base_score": {
+    "D": 29.7,
+    "C": 1.3,
+    "A": 8,
+    "F": 0,
+    "R": 6,
+    "total": 45,
+    "computed_on": "2026-12-18"
+  }
+}

@@ -1,0 +1,85 @@
+{
+  "id": "shelter-garden-nikko",
+  "type": "hotel",
+  "country": "JP",
+  "status": "verified",
+  "sources": [
+    {
+      "url": "https://www.agoda.com/shelter-garden-nikko/hotel/nikko-jp.html",
+      "supports": "Agoda property page: rooms, photos, rating, house rules and times|Maps place page: address, category, location and open status|property site: hotel information and policy pages|property site: pet and children rules|property site: pet and children rules",
+      "accessed": "2026-12-18"
+    },
+    {
+      "url": "https://www.google.com/maps/place/Shelter+Garden+Nikko/@36.7662985,139.5960374,17z/data=!3m1!4b1!4m6!3m5!1s0x601fa7e9922c3b8b:0x874e1f61f8ba03e5!8m2!3d36.7662985!4d139.5960374!16s%2Fg%2F11n7qblg4f?hl=en",
+      "supports": "Agoda property page: rooms, photos, rating, house rules and times|Maps place page: address, category, location and open status|property site: hotel information and policy pages|property site: pet and children rules|property site: pet and children rules",
+      "accessed": "2026-12-18"
+    },
+    {
+      "url": "https://www.sheltergarden.jp/",
+      "supports": "Agoda property page: rooms, photos, rating, house rules and times|Maps place page: address, category, location and open status|property site: hotel information and policy pages|property site: pet and children rules|property site: pet and children rules",
+      "accessed": "2026-12-18"
+    },
+    {
+      "url": "https://www.sheltergarden.jp/faq.html",
+      "supports": "Agoda property page: rooms, photos, rating, house rules and times|Maps place page: address, category, location and open status|property site: hotel information and policy pages|property site: pet and children rules|property site: pet and children rules",
+      "accessed": "2026-12-18"
+    },
+    {
+      "url": "https://www.sheltergarden.jp/usagerules.html",
+      "supports": "Agoda property page: rooms, photos, rating, house rules and times|Maps place page: address, category, location and open status|property site: hotel information and policy pages|property site: pet and children rules|property site: pet and children rules",
+      "accessed": "2026-12-18"
+    }
+  ],
+  "verified_by": "Samin",
+  "verified_on": "2026-12-18",
+  "updated": "2026-12-18",
+  "notes": "Check-in from 15:00 / check-out until 10:00 (Agoda). 12.43 km from centre. The property site states pets are not accepted for stays; the property-site rule is used. Agoda plan check: Double Economy Room (Max 2 adults); children are accepted on the checked plan; children must use an extra bed on the checked plan. Agoda rating 9.0 from 257 reviews. Booking.com and Trip.com property pages did not return a usable matching page when checked. Photo evidence: Modern suites, a striped wood-paneled entrance, patterned tile floor and dark navy bar show a contemporary design identity.. Extra point: design theme",
+  "name_en": "Shelter garden nikko",
+  "categories": [
+    "anime-pilgrimage",
+    "character-themed"
+  ],
+  "prefecture": "Tochigi",
+  "city": "Nikko",
+  "lat": 36.7662985,
+  "lng": 139.5960374,
+  "coord_source": "maps-link",
+  "agoda_hotel_id": 27914327,
+  "guest_rating": {
+    "platform": "Agoda",
+    "score": 9.2,
+    "reviews": 119,
+    "source_url": "https://www.agoda.com/shelter-garden-nikko/hotel/nikko-jp.html"
+  },
+  "booking": {
+    "booking_url": null,
+    "agoda_url": "https://www.agoda.com/shelter-garden-nikko/hotel/nikko-jp.html",
+    "trip_url": null,
+    "hotels_url": null
+  },
+  "anime_ids": [
+    "demon-slayer"
+  ],
+  "listed_on_stay": false,
+  "pet_friendly": false,
+  "allows_children": true,
+  "is_capsule": false,
+  "children_note": "Agoda states children older than 12 years are welcome. The property site mentions co-sleeping (bed-sharing) rules. The property site mentions free or reduced rates for young children. The property site gives child age bands or child rates. The property site mentions age or child conditions for baths or dining facilities.",
+  "gender_policy": "mixed",
+  "cluster_scores": [
+    {
+      "cluster_id": "c044",
+      "extra_direct": false,
+      "extra_points": 1
+    }
+  ],
+  "base_score": {
+    "D": 28.8,
+    "C": 0,
+    "A": 0,
+    "F": 0,
+    "R": 12.1,
+    "total": 40.9,
+    "computed_on": "2026-12-18"
+  }
+}

@@ -1,0 +1,76 @@
+{
+  "id": "centurion-hotel-spa-kurashiki",
+  "type": "hotel",
+  "country": "JP",
+  "status": "verified",
+  "sources": [
+    {
+      "url": "https://www.agoda.com/centurion-hotel-spa-kurashiki-station/hotel/kurashiki-jp.html",
+      "supports": "Agoda: ID/rating/reviews/rules|Maps: location/status|site: policies",
+      "accessed": "2026-12-18"
+    },
+    {
+      "url": "https://www.google.com/maps/place/Centurion+Hotel+%26+Spa+Kurashiki/@34.6022008,133.76879599999998,17z/data=!3m1!4b1!4m6!3m5!1s0x355156410882e3c7:0x9bb0b7205ca2a7f0!8m2!3d34.6022008!4d133.76879599999998!16s%2Fg%2F11fy45_3b2?hl=en",
+      "supports": "Agoda: ID/rating/reviews/rules|Maps: location/status|site: policies",
+      "accessed": "2026-12-18"
+    },
+    {
+      "url": "https://www.centurion-hotel.com/kurashiki/",
+      "supports": "Agoda: ID/rating/reviews/rules|Maps: location/status|site: policies",
+      "accessed": "2026-12-18"
+    }
+  ],
+  "verified_by": "Samin",
+  "verified_on": "2026-12-18",
+  "updated": "2026-12-18",
+  "notes": "Check-in from 15:00 / out 11:00 (Agoda). 8.77 km from centre. Pets not allowed (Agoda). Plan: kids ok; age 0 free on plan; extra bed needed. Booking.com/Trip.com unmatched. Extra point: design theme",
+  "name_en": "Centurion Hotel & Spa Kurashiki",
+  "name_jp": "センチュリオンホテル",
+  "categories": [
+    "anime-pilgrimage",
+    "character-themed"
+  ],
+  "prefecture": "Okayama",
+  "city": "Kurashiki",
+  "lat": 34.6022008,
+  "lng": 133.76879599999998,
+  "coord_source": "maps-link",
+  "agoda_hotel_id": 2233932,
+  "guest_rating": {
+    "platform": "Agoda",
+    "score": 8.3,
+    "reviews": 2970,
+    "source_url": "https://www.agoda.com/centurion-hotel-spa-kurashiki-station/hotel/kurashiki-jp.html"
+  },
+  "booking": {
+    "booking_url": null,
+    "agoda_url": "https://www.agoda.com/centurion-hotel-spa-kurashiki-station/hotel/kurashiki-jp.html",
+    "trip_url": null,
+    "hotels_url": null
+  },
+  "anime_ids": [
+    "suzume"
+  ],
+  "listed_on_stay": false,
+  "pet_friendly": false,
+  "allows_children": true,
+  "is_capsule": false,
+  "children_note": "Agoda: all ages welcome. Agoda band Infant 0-0: free using existing bedding; cot may cost, subject to availability.; Agoda band Children 1-0: must use extra bed; cots on request;",
+  "gender_policy": "mixed",
+  "cluster_scores": [
+    {
+      "cluster_id": "c072",
+      "extra_direct": false,
+      "extra_points": 1
+    }
+  ],
+  "base_score": {
+    "D": 30.6,
+    "C": 1.5,
+    "A": 18,
+    "F": 0,
+    "R": 9.9,
+    "total": 60,
+    "computed_on": "2026-12-18"
+  }
+}
