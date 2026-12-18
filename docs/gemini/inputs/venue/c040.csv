@@ -1,0 +1,4 @@
+# CLUSTER,cluster_id,name,area,wave,centre_lat,centre_lng
+#,c040,Kanagawa / Hakone - 箱根湯本えゔぁ屋,non-urban,3,35.23328,139.10356
+# HOTELS OF OUR BANK NEAR THIS CLUSTER (use these ids in nearest_hotel_ids),hotel_id,name_en,lat,lng,km_from_centre
+# (no hotel of our bank is listed for this cluster: leave nearest_hotel_ids and walk_min_from_hotel empty and keep the places inside the cluster area)

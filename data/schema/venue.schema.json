@@ -157,9 +157,14 @@
     "coord_source": {
       "enum": [
         "osm",
+        "gsi",
         "maps-link",
         "none"
       ]
+    },
+    "address_jp": {
+      "type": "string",
+      "description": "Postal address in Japanese as printed on the venue's own page (added 2026-12-19)."
     },
     "nearest_hotel_ids": {
       "type": "array",
