@@ -21,7 +21,7 @@ export const CONSTANTS = {
   "max_rides_standard_day": 3,
   "max_transit_minutes_standard_day": 120,
   "max_transit_minutes_relocation_day": 300,
-  "over_budget_band": 0.2,
+  "over_budget_band": 0.25,
   "hotel_change_warning": {
     "per_nights": 3,
     "more_than_changes": 1
@@ -96,6 +96,11 @@ export const CREDIT_COSTS = {
       "unit": "per_lookup",
       "credits": 0.3,
       "basis": "one live restaurant/bar/sight lookup through the source router"
+    },
+    "web_search": {
+      "unit": "per_use",
+      "credits": 4,
+      "basis": "one web-search use by the plan writer after the traveller agreed (PLACEHOLDER until real cost is measured)"
     }
   },
   "heavy_operations": [

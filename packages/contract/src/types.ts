@@ -46,7 +46,10 @@ export type WarningCode =
   | 'ESTIMATE_ONLY' // a time or price is an estimate, not a timetable or live price
   | 'SLIGHTLY_OVER_BUDGET'
   | 'NIGHTS_UNFILLED'
-  | 'EVENT_DAY_REPLACED_PLACES';
+  | 'EVENT_DAY_REPLACED_PLACES'
+  | 'NO_HOTEL_UNDER_CAP' // nothing within the cap for a night; params.step says which fallback was used (over_cap, neighbour_cluster, move_night)
+  | 'NEIGHBOUR_CLUSTER_HOTEL' // the hotel is in a neighbouring cluster, not the base's own
+  | 'MOVE_ONE_NIGHT_SUGGESTED'; // no hotel found at all: suggest moving one night, with an area-search link
 
 export interface Warning {
   code: WarningCode;
@@ -518,7 +521,8 @@ export type CreditOp =
   | 'day_edit'
   | 'hotel_change_relayout'
   | 'date_change_relayout'
-  | 'live_place_lookup';
+  | 'live_place_lookup'
+  | 'web_search';
 
 export interface CreditEstimate {
   op: CreditOp | 'composite';

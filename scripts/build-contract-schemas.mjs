@@ -41,9 +41,9 @@ const STYLE = en('manga-sleepover', 'otaku-districts', 'capsule-cyberpunk', 'cha
 const SCOPE = en('stay', 'stay_flights', 'stay_flights_transport', 'everything');
 const RANKING = en('cheapest', 'fastest', 'balanced');
 const SEVERITY = en('info', 'warn');
-const OPS = ['chat_turn', 'flight_search', 'stay_allocation', 'hotel_proposal', 'hotel_alternatives', 'itinerary_day', 'itinerary_overhead', 'day_edit', 'hotel_change_relayout', 'date_change_relayout', 'live_place_lookup'];
+const OPS = ['chat_turn', 'flight_search', 'stay_allocation', 'hotel_proposal', 'hotel_alternatives', 'itinerary_day', 'itinerary_overhead', 'day_edit', 'hotel_change_relayout', 'date_change_relayout', 'live_place_lookup', 'web_search'];
 const SOURCE = en('bank', 'api', 'web');
-const WARNINGS = ['ASSUMED_FLIGHT_TIME', 'SHORT_STAY', 'MANY_HOTEL_CHANGES', 'CAPSULE_WITH_CHILDREN_BLOCKED', 'CAPSULE_CHILDREN_UNKNOWN', 'PET_POLICY_UNKNOWN', 'NO_HOME_HOTEL', 'CAR_OR_TAXI_NEEDED', 'SHORT_DAY', 'LEFT_OUT_AREA', 'ESTIMATE_ONLY', 'SLIGHTLY_OVER_BUDGET', 'NIGHTS_UNFILLED', 'EVENT_DAY_REPLACED_PLACES'];
+const WARNINGS = ['ASSUMED_FLIGHT_TIME', 'SHORT_STAY', 'MANY_HOTEL_CHANGES', 'CAPSULE_WITH_CHILDREN_BLOCKED', 'CAPSULE_CHILDREN_UNKNOWN', 'PET_POLICY_UNKNOWN', 'NO_HOME_HOTEL', 'CAR_OR_TAXI_NEEDED', 'SHORT_DAY', 'LEFT_OUT_AREA', 'ESTIMATE_ONLY', 'SLIGHTLY_OVER_BUDGET', 'NIGHTS_UNFILLED', 'EVENT_DAY_REPLACED_PLACES', 'NO_HOTEL_UNDER_CAP', 'NEIGHBOUR_CLUSTER_HOTEL', 'MOVE_ONE_NIGHT_SUGGESTED'];
 
 const defs = {
   Id: ID, ClusterId: CLUSTER, IsoDate: DATE, LocalDateTime: LDT, ClockTime: CLOCK, IsoInstant: INSTANT, Iata: IATA,

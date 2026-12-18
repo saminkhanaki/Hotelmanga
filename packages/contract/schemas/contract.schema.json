@@ -81,7 +81,10 @@
             "ESTIMATE_ONLY",
             "SLIGHTLY_OVER_BUDGET",
             "NIGHTS_UNFILLED",
-            "EVENT_DAY_REPLACED_PLACES"
+            "EVENT_DAY_REPLACED_PLACES",
+            "NO_HOTEL_UNDER_CAP",
+            "NEIGHBOUR_CLUSTER_HOTEL",
+            "MOVE_ONE_NIGHT_SUGGESTED"
           ]
         },
         "severity": {
@@ -2198,7 +2201,8 @@
         "day_edit",
         "hotel_change_relayout",
         "date_change_relayout",
-        "live_place_lookup"
+        "live_place_lookup",
+        "web_search"
       ]
     },
     "CreditEstimate": {
@@ -2227,6 +2231,7 @@
             "hotel_change_relayout",
             "date_change_relayout",
             "live_place_lookup",
+            "web_search",
             "composite"
           ]
         },
@@ -2260,7 +2265,8 @@
                   "day_edit",
                   "hotel_change_relayout",
                   "date_change_relayout",
-                  "live_place_lookup"
+                  "live_place_lookup",
+                  "web_search"
                 ]
               },
               "units": {
@@ -2426,6 +2432,7 @@
             "hotel_change_relayout",
             "date_change_relayout",
             "live_place_lookup",
+            "web_search",
             null
           ]
         },

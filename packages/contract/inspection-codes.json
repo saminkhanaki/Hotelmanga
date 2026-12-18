@@ -1,0 +1,36 @@
+{
+  "$comment": "Codes the plan inspector (4-m18) sends to the writer (errors) or shows the traveller in Notes before you go (warnings). planner/test/inspector.test.ts checks that the inspector emits only codes listed here and that every listed code can be triggered.",
+  "errors": {
+    "DAY_COUNT": "number of days is not nights + 1",
+    "DATE_MISMATCH": "a day date does not follow from the arrival date",
+    "NIGHTS_MISMATCH": "nights in bases do not add up to the trip nights",
+    "BASES_RULE": "too many bases, or a base with fewer nights than the minimum",
+    "UNKNOWN_ID": "a place, venue, event, hotel or region id that is not in the data pack",
+    "REGION_MISMATCH": "the day's region is not the base the traveller sleeps in that night",
+    "UNKNOWN_LEG": "a transport leg that is not in the pack legs",
+    "MISSING_LEG": "the region changes between two days with no travel leg",
+    "LEG_TOO_LONG": "a rail leg longer than the maximum",
+    "NIGHT_OVER_CAP": "a hotel night above the cap but within 25%",
+    "HOTEL_OVER_LIMIT": "a hotel night more than 25% above the cap",
+    "DAY_OVERFILLED": "a day is fuller than the maximum share of usable time",
+    "LAST_DAY_NOT_LIGHT": "the last day is not light although the traveller asked for a light end",
+    "MANY_HOTEL_CHANGES": "more hotel changes than one per three nights (styles the traveller asked for do not count)",
+    "VENUE_CLOSED": "a venue is planned on a day it is closed",
+    "RAIL_ONLY_VIOLATION": "a place that needs a bus, ferry or car is used although the traveller wants rail and metro only",
+    "TEXT_RULE": "forbidden text: a URL, a vague phrase, a closing offer or a clock time"
+  },
+  "warnings": {
+    "NIGHT_ABOVE_CAP": "hotel night above the cap (shown even when accepted)",
+    "NO_HOTEL_FOR_BASE": "no hotel under the cap for a base",
+    "ANIME_SHARE_LOW": "anime share lower than the traveller asked for",
+    "OPTION_NEEDS_EXCLUDED_MODE": "a place needs a bus, ferry or car, which the traveller excluded: ask",
+    "ESTIMATED_LEG": "a travel time is an estimate, not from the matrix",
+    "DATA_INCOMPLETE": "part of the data bank is empty for this trip",
+    "NOT_PEER_REVIEWED": "items from unverified bank rows",
+    "HOLIDAY_IN_TRIP": "a public holiday or busy period inside the trip",
+    "EVENT_IN_TRIP": "an event inside the trip",
+    "ROUNDS_EXHAUSTED": "errors the writer could not fix in three rounds",
+    "CAR_RENTAL_OPTION": "days outside the city where a rental car could help (an optional suggestion with an affiliate link)",
+    "LINK_SLOT_UNKNOWN": "a link slot has no link in the data bank: shown as plain text"
+  }
+}

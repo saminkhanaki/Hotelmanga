@@ -48,7 +48,7 @@ export function budgetScope(inp: BudgetScopeInput): BudgetScopeResult {
   };
 }
 
-/** ok up to the cap, slightly_over up to +20%, hidden above (design 2.15.2). No cap means everything is ok. */
+/** ok up to the cap, slightly_over up to +25% (architecture 3.5; was 20%), hidden above (design 2.15.2). No cap means everything is ok. */
 export function nightlyCap(priceJpy: number | null, capJpy: number | null): BudgetFit {
   if (capJpy == null || priceJpy == null) return 'ok';
   if (priceJpy <= capJpy) return 'ok';

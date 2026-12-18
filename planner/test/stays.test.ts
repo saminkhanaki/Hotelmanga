@@ -63,7 +63,7 @@ test('budget filter: hidden dropped, slightly_over kept with flag, no price kept
   const r = filterByBudget(hs, 16000);
   assert.deepEqual(r.map((x) => [x.hotel.id, x.fit]), [['cheap', 'ok'], ['mid', 'ok'], ['noprice', 'ok']]);
   const r2 = filterByBudget([H('x', { nightly_usd_min: 120, nightly_usd_max: 120 })], 16000);
-  assert.equal(r2[0].fit, 'slightly_over'); // 18000 yen is within +20%
+  assert.equal(r2[0].fit, 'slightly_over'); // 18000 yen is within +25%
   assert.equal(filterByBudget(hs, null).length, 4);
 });
 
@@ -95,10 +95,12 @@ test('proposeHotel gives one card, best score first, with a server book_ref and 
   assert.deepEqual(p.seen_hotel_ids, ['high']);
 });
 
-test('mood and extra points move the ranking; ties break by id', () => {
-  const a = H('a', { clusters: [{ cluster_id: 'c005', role: 'home', distance_km: 1, mood_user: 9, mood_claude: 9, extra_direct: true }] });
+test('anime relevance moves the ranking; ties break by id', () => {
+  const ca = { c005: ['love-live'] };
+  const a = H('a', { clusters: [{ cluster_id: 'c005', role: 'home', distance_km: 1, extra_direct: true }] });
   const b = H('b', { base_score: { total: 60 } });
-  assert.equal(candidatesFor(stay, ['c005'], [b, a], adults)[0].hotel.id, 'a');
+  const opts = { animeDays: { 'love-live': 2 }, clusterAnime: ca };
+  assert.equal(candidatesFor(stay, ['c005'], [b, a], { ...adults, anime_ids: ['love-live'] }, opts)[0].hotel.id, 'a');
   const t1 = H('t1'); const t2 = H('t2');
   assert.deepEqual(candidatesFor(stay, ['c005'], [t2, t1], adults).map((x) => x.hotel.id), ['t1', 't2']);
 });
