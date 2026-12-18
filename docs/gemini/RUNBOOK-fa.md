@@ -6,19 +6,20 @@
 1. در پوشهٔ سایت (`hotelmanga-site`): `git pull` و بعد `node scripts/gemini-inputs.mjs` (ضمیمه‌ها را از دادهٔ فعلی می‌سازد).
 2. Python 3 نصب باشد. چیز دیگری لازم نیست (نه pip، نه Excel).
 3. همهٔ فایل‌هایی که از Gemini می‌گیرید را در `docs\gemini\work\` ذخیره کنید (UTF-8، پسوند `.csv`). همهٔ دستورها از ریشهٔ `hotelmanga-site` اجرا می‌شوند.
-4. برای هر دسته یک گفتگوی تازه، قوی‌ترین مدل، جستجوی وب روشن. متن بین «COPY FROM HERE» و «END» را کپی کنید، جای `<PASTE ...>` (از جمله تاریخ امروز) را پر کنید و ضمیمه را بدهید. فقط بلوک کد (CSV) را ذخیره کنید.
+4. **ونیوها:** Gemini لینک نقشه نمی‌دهد و فقط Place ID (`ChIJ...`) می‌دهد. بعد از ذخیرهٔ فایل، `node scripts\venue-places.mjs docs\gemini\work\venue-c005.csv` را بزنید؛ مختصات را از Google Places می‌گیرد و `venue-c005.places.csv` می‌سازد (کلید `GOOGLE_PLACES_API_KEY` با Places API (New) در `.env` لازم است). بررسی‌کننده و import روی فایل `.places.csv` اجرا می‌شوند (خروجی تمیز: `venue-c005.places.clean.csv`).
+5. برای هر دسته یک گفتگوی تازه، قوی‌ترین مدل، جستجوی وب روشن. متن بین «COPY FROM HERE» و «END» را کپی کنید، جای `<PASTE ...>` (از جمله تاریخ امروز) را پر کنید و ضمیمه را بدهید. فقط بلوک کد (CSV) را ذخیره کنید.
 
 ## ترتیب دقیق
 | # | کار | پرامپت و ضمیمه | بررسی | به Claude بدهید | ورود به بانک |
 | --- | --- | --- | --- | --- | --- |
-| 1 | **Pilot: فقط c005** (آکیهابارا) | `prompts/job-2-venues.md` + `inputs/venue/c005.csv` + `inputs/anime-ids.csv` | `python docs\gemini\tools\check_gemini_output.py venue docs\gemini\work\venue-c005.csv` | سه فایل `venue-c005.csv`، `.clean.csv`، `.problems.csv` + ۳ تا ۵ لینک نقشه که خودتان باز کردید | `node scripts\import-bank.mjs venue docs\gemini\work\venue-c005.clean.csv` |
+| 1 | **Pilot: فقط c005** (آکیهابارا) | `prompts/job-2-venues.md` + `inputs/venue/c005.csv` + `inputs/anime-ids.csv` | `python docs\gemini\tools\check_gemini_output.py venue docs\gemini\work\venue-c005.places.csv` | سه فایل `venue-c005.csv`، `.clean.csv`، `.problems.csv` + ۳ تا ۵ لینک نقشه که خودتان باز کردید | `node scripts\import-bank.mjs venue docs\gemini\work\venue-c005.places.clean.csv` |
 | | **صبر کنید تا Claude تأیید کند.** بعد از تأیید بروید مرحلهٔ ۲. | | | | |
 | 2 | بلیط دسته‌های A تا D (هر دسته یک گفتگو) | `job-3-tickets.md` + `inputs/ticket/known-ids.csv` | `... check_gemini_output.py ticket docs\gemini\work\tickets-A.csv` | سه فایل هر دسته | `node scripts\import-bank.mjs ticket ...tickets-A.clean.csv` |
 | 3 | فرودگاه‌ها، یکی‌یکی: NRT، HND، KIX، ITM، NGO، FUK، CTS (اول NRT و HND برای سفر نومازو) | `job-4-airport-transport.md` + `inputs/clusters.csv` | `... check_gemini_output.py transport docs\gemini\work\transport-NRT.csv` | سه فایل هر فرودگاه | `node scripts\import-bank.mjs transport ...transport-NRT.clean.csv` |
 | 4 | رویداد 6A: نمایشگاه FR@GMENTS نومازو (از ۱۹ فوریه ۲۰۲۷) | `job-6-events.md` بخش 6A + `inputs/anime-ids.csv` + `inputs/ticket/known-ids.csv` | `... check_gemini_output.py event docs\gemini\work\events-6A.csv` | سه فایل | `node scripts\import-bank.mjs event ...events-6A.clean.csv` |
 | 5 | رویداد 6B: ۱۶ مکان استمپ‌ری شیزوئوکا (ساعت، روزهای تعطیل، قیمت) | همان فایل، بخش 6B | همان با `events-6B.csv` | سه فایل + نام مکان‌هایی که Gemini در ۵ خط آخر «نامطمئن» گفت | همان با `events-6B.clean.csv` |
 | 6 | بلیط دستهٔ E (نمایشگاه نومازو، Chibi Maruko-chan Land، Kakegawa Bird Garden) | `job-3-tickets.md` دستهٔ E (بعد از مرحلهٔ ۴ و ۵) | مثل مرحلهٔ ۲ با `tickets-E.csv` | سه فایل | مثل مرحلهٔ ۲ |
-| 7 | ونیو، موج ۱: c001 تا c008 (بدون c005 که pilot بود): هر خوشه یک گفتگو | `job-2-venues.md` + `inputs/venue/cNNN.csv` | مثل مرحلهٔ ۱ با `venue-cNNN.csv` | سه فایل هر خوشه (می‌توانید چند خوشه را با هم بیاورید) | مثل مرحلهٔ ۱ |
+| 7 | ونیو، موج ۱: c001 تا c008 (بدون c005 که pilot بود): هر خوشه یک گفتگو | `job-2-venues.md` + `inputs/venue/cNNN.csv` | مثل مرحلهٔ ۱ (اول `venue-places.mjs`) با `venue-cNNN.csv` | سه فایل هر خوشه (می‌توانید چند خوشه را با هم بیاورید) | مثل مرحلهٔ ۱ |
 | 8 | ونیو، موج ۲ (c009 تا c038، ۳۰ خوشه) و بعد موج ۳ (c039 تا c075، ۳۷ خوشه) | همان | همان | همان | همان |
 
 نکته‌ها:

@@ -158,8 +158,7 @@ def run(kind, path, resolve, outdir):
             near = [h.strip() for h in (r.get('nearest_hotel_ids') or '').split('|') if h.strip()]
             for h in near:
                 if h not in ref['hotels']: add('ERROR', i, 'nearest_hotel_ids', f'hotel id {h} is not in our bank (use only ids from the cluster file)')
-            for c in ('lat', 'lng', 'coord_source', 'osm_ref'):
-                if (r.get(c) or '').strip(): add('WARN', i, c, 'should be empty: the checker fills lat/lng from the Maps link')
+            if (r.get('osm_ref') or '').strip(): add('WARN', i, 'osm_ref', 'should be empty: filled later')
             if not (r.get('google_place_id') or '').strip(): add('WARN', i, 'google_place_id', 'empty (fine: a later lookup fills it)')
             elif not r['google_place_id'].strip().startswith('ChIJ'): add('ERROR', i, 'google_place_id', 'a Google Place ID starts with ChIJ; otherwise leave empty')
             lat, lng, how = coords_from_link(r.get('map_url') or '', resolve)

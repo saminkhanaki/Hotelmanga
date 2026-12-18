@@ -3,7 +3,7 @@
 **Attach for each run:** `inputs/venue/<cluster_id>.csv` (the cluster, its centre, and our hotels near it with their ids) and `inputs/anime-ids.csv`. Both are rebuilt from the repo by `node scripts/gemini-inputs.mjs`.
 **Batch:** ONE cluster per prompt (about 20 rows). Order: wave 1 first (c001 to c008), then wave 2, then wave 3 (the wave is in the file `inputs/venue/<cluster>.csv`). Pilot: c005 (Akihabara) only; compare it with a second model or with our checks before running the rest.
 **Tool setting:** strongest Gemini model, web search ON. New chat for every cluster.
-**After each run:** save as `venue-c005.csv`, run `python tools/check_gemini_output.py venue venue-c005.csv`. The checker fills lat and lng from the Maps link. Then import `venue-c005.clean.csv` with `node scripts/import-bank.mjs venue venue-c005.clean.csv`.
+**After each run:** save as `venue-c005.csv`, run `python tools/check_gemini_output.py venue venue-c005.csv`. The checker fills lat and lng from the Maps link. **New step before the checker:** `node scripts/venue-places.mjs docs/gemini/work/venue-c005.csv` (fills coordinates from the Place IDs, writes `venue-c005.places.csv`); run the checker on THAT file. Then import `venue-c005.places.clean.csv` with `node scripts/import-bank.mjs venue ...`.
 
 ---- COPY FROM HERE ----
 
@@ -21,7 +21,7 @@ CLUSTER FOR THIS RUN: <PASTE e.g. c005>
 6. `status` is always `draft` where the column exists. A human checks everything later.
 7. Use only ids that I give you (cluster ids, hotel ids, anime ids, ticket target ids). Never create a new cluster id or hotel id.
 8. OUTPUT FORMAT: one single CSV table inside ONE code block, first line = the header exactly as given, nothing renamed, no column added or removed, no blank lines, no text inside the code block except the CSV. EVERY cell inside "double quotes" (links contain commas). No line breaks inside a cell. If a text needs a double quote, write it as two double quotes. Write UTF-8 (Japanese names are welcome).
-9. Google Maps link: the long address of the place's own Google Maps page (the address that contains `@35.xxxx,139.xxxx` or `!3d35.xxxx!4d139.xxxx`). Never a short link (maps.app.goo.gl), never a search link (`maps/search/?query=Name`). The coordinates are read ONLY from this link by a script, so do NOT write coordinates yourself anywhere and never make up a link: if you cannot open the real place page, leave the link empty and the row will be dropped.
+9. Maps link and coordinates: in THIS job leave `map_url` EMPTY and never write coordinates. Instead copy the Google Place ID (starts with `ChIJ`) of every place from your Maps tool into `google_place_id`; a script then looks the coordinates up from that ID. If your tool gives no Place ID for a place, leave `google_place_id` empty and add the place's full street address in Japanese at the start of `source_note` ("Address: ..."). Never make up an ID.
 10. After the code block write at most 5 plain lines: what you could not find or are unsure about. Nothing else.
 
 ## What to find (about 20 rows)
@@ -40,7 +40,7 @@ Fill / leave empty:
 - name_en REQUIRED; name_jp optional
 - kind REQUIRED, exactly one of: ramen, conveyor-sushi, izakaya, street-food, restaurant, cafe, maid-cafe, themed-cafe, collab-cafe, bar, arcade, shop-otaku, konbini-pick
 - cluster_id REQUIRED: the cluster of this run. also_cluster_ids: leave empty unless the place clearly belongs to another cluster too (ids with `|`)
-- google_place_id: copy ONLY if you actually saw an ID starting with ChIJ on a page; otherwise LEAVE EMPTY (do not construct one)
+- google_place_id: copy the ID (ChIJ...) your Maps tool returned for the place; if you did not actually receive one, LEAVE EMPTY (never construct one)
 - osm_ref, lat, lng, coord_source: LEAVE EMPTY (a script fills lat/lng from map_url)
 - nearest_hotel_ids: ids from the attached file, separated by `|`; walk_min_from_hotel: minutes on foot from the first one, number only
 - price_band REQUIRED (venues keep it; only hotels lost it): budget = a normal meal or drink under about 1,500 yen per person, mid = about 1,500 to 4,000 yen, premium = above that. Judge by the menu prices you saw, not by the look of the place
@@ -50,7 +50,7 @@ Fill / leave empty:
 - solo_friendly (optional): yes / no or empty; vegetarian_option: yes / no or empty; halal_note: short text or empty
 - anime_ids: ids from the attached `anime-ids.csv`, separated by `|`, only if the place is clearly themed on that anime
 - why_pick REQUIRED: ONE sentence in your own words: why an otaku traveller would go
-- map_url REQUIRED: rule 9 (long Google Maps place address)
+- map_url: LEAVE EMPTY (rule 9; our script fills it)
 - source_urls REQUIRED, source_note REQUIRED, status = draft
 
 After the code block: 5 lines at most (rule 10) on what is missing or uncertain in this cluster.
