@@ -32,7 +32,9 @@ function readEnvFiles() {
   return env;
 }
 const fileEnv = readEnvFiles();
-const key = ['GOOGLE_PLACES_API_KEY', 'GOOGLE_MAPS_API_KEY', 'GOOGLE_API_KEY'].map((k) => process.env[k] || fileEnv[k]).find(Boolean);
+const keyName = ['GOOGLE_PLACES_API_KEY', 'GOOGLE_MAPS_API_KEY', 'GOOGLE_API_KEY'].find((k) => process.env[k] || fileEnv[k]);
+const key = keyName ? process.env[keyName] || fileEnv[keyName] : null;
+if (keyName) console.log(`using the key named ${keyName} (value not shown)`);
 if (!key) { console.error('No Google key found. Put GOOGLE_PLACES_API_KEY=... in .env (Places API (New) enabled), then run again.'); process.exit(2); }
 
 const csv = parseCsv(fs.readFileSync(file, 'utf8'));
@@ -50,7 +52,7 @@ for (const r of csv.rows) {
   if (!pid || !/^ChIJ[A-Za-z0-9_-]+$/.test(pid)) { problems.push(`row ${r._row} (${r.id}): no usable google_place_id`); continue; }
   try {
     const res = await fetch(`${BASE}${pid}?fields=location,displayName&languageCode=en`, { headers: { 'X-Goog-Api-Key': key, 'X-Goog-FieldMask': 'location,displayName' } });
-    if (!res.ok) { problems.push(`row ${r._row} (${r.id}): Places API answered ${res.status}${res.status === 404 ? ' (unknown Place ID: invented or stale)' : res.status === 403 ? ' (key refused: is Places API (New) enabled for this key?)' : ''}`); continue; }
+    if (!res.ok) { let why = ''; try { why = (await res.json()).error?.message || ''; } catch { /* no body */ } problems.push(`row ${r._row} (${r.id}): Places API answered ${res.status}${res.status === 404 ? ' (unknown Place ID: invented or stale)' : ''} ${why.slice(0, 220)}`); continue; }
     const p = await res.json();
     if (!p.location) { problems.push(`row ${r._row} (${r.id}): the place has no location`); continue; }
     const name = p.displayName?.text || '';

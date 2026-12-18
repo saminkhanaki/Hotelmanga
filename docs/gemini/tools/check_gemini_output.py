@@ -219,6 +219,8 @@ def run(kind, path, resolve, outdir):
     return 1 if errs else 0
 
 if __name__ == '__main__':
+    try: sys.stdout.reconfigure(encoding='utf-8')   # Windows consoles default to cp1252 and cannot print Persian
+    except Exception: pass
     a = [x for x in sys.argv[1:] if not x.startswith('--')]
     out = None
     if '--out' in sys.argv: out = sys.argv[sys.argv.index('--out') + 1]; a = [x for x in a if x != out]
