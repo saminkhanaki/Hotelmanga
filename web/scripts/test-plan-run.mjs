@@ -2,7 +2,7 @@
 import { readFileSync } from 'node:fs';
 import assert from 'node:assert/strict';
 import { handlePlan } from '../functions/_lib/plan-api.js';
-import { plausibleNightlyJpy } from '../functions/_lib/plan-run.js';
+import { checkedNightlyJpy } from '../functions/_lib/plan-run.js';
 
 const root = new URL('../../', import.meta.url);
 const env = { AGODA_API_KEY: 'fake', ASSETS: { fetch: async (u) => { const p = new URL(u).pathname.replace(/^\/data\//, ''); return new Response(readFileSync(new URL(`data/${p}`, root))); } } };
@@ -85,12 +85,14 @@ assert.equal((await post('plan/edit', { step: 'classify', plan: planA, text: '' 
 globalThis.fetch = realFetch;
 console.log('plan routes: all checks passed');
 
-// live price sanity: per-person or per-bed looking rates are dropped, normal room rates stay
-assert.equal(plausibleNightlyJpy({ per_night: 2573, currency: 'JPY' }), null);
-assert.equal(plausibleNightlyJpy({ per_night: 4909, currency: 'JPY' }), null);
-assert.equal(plausibleNightlyJpy({ per_night: 14000.4, currency: 'JPY' }), 14000);
-assert.equal(plausibleNightlyJpy({ per_night: 90, currency: 'USD' }), 13500);
-assert.equal(plausibleNightlyJpy({ per_night: 90, currency: 'EUR' }), null);
-assert.equal(plausibleNightlyJpy({ per_night: 7000, currency: 'JPY' }, { nightly_usd_min: 200 }), null);
-assert.equal(plausibleNightlyJpy({ per_night: 7000, currency: 'JPY' }, { nightly_usd_min: 50 }), 7000);
+// live price sanity: suspicious rates are kept but flagged unverified; only unusable ones are dropped
+const ck = (r, st) => checkedNightlyJpy(r, st);
+assert.deepEqual(ck({ per_night: 2573, currency: 'JPY' }), { jpy: 2573, unverified: true });
+assert.deepEqual(ck({ per_night: 4909, currency: 'JPY' }), { jpy: 4909, unverified: true });
+assert.deepEqual(ck({ per_night: 14000.4, currency: 'JPY' }), { jpy: 14000, unverified: false });
+assert.deepEqual(ck({ per_night: 90, currency: 'USD' }), { jpy: 13500, unverified: false });
+assert.equal(ck({ per_night: 90, currency: 'EUR' }), null);
+assert.equal(ck({ per_night: 0, currency: 'JPY' }), null);
+assert.equal(ck({ per_night: 7000, currency: 'JPY' }, { nightly_usd_min: 200 }).unverified, true);
+assert.equal(ck({ per_night: 7000, currency: 'JPY' }, { nightly_usd_min: 50 }).unverified, false);
 console.log('plan-run price sanity ok');
