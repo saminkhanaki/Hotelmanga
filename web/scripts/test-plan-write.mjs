@@ -47,6 +47,8 @@ r = await writePlan({}, pack, { call: fake({ nonsense: true }) }); assert.equal(
 const bad = normalizePlan({ ...goodPlan, overview: 'See https://example.com for more.', days: goodDays.map((d, i) => i === 2 ? { ...d, morning: part('Check the timetable before you go.'), afternoon: part('Be at the station at 10:30.'), evening: part('Want me to build a budget tracker?') } : d) });
 const codes = lintPlan(bad).map((x) => x.code).sort();
 assert.deepEqual([...new Set(codes)], ['CLOSING_OFFER', 'HOUR_BY_HOUR', 'URL_IN_TEXT', 'VAGUE_PHRASE']);
+// the prompt itself must not teach the writer to phrase a note the lint rejects
+{ const lo = normalizePlan({ ...goodPlan, notes: [{ topic: 'assumption', text: 'This anime has only 3 days of places, so the share is 40%.', suggestion: 'Add another anime to raise the share.' }] }); assert.deepEqual(lintPlan(lo).filter((x) => x.code === 'CLOSING_OFFER'), []); assert.ok(!/and offer to add another anime/.test(SYSTEM_PROMPT)); }
 assert.equal(lintPlan(bad).find((x) => x.code === 'VAGUE_PHRASE').day, 3);
 
 // 5. repair rewrites ONLY the faulty days; other days stay byte-identical; an unrequested day in the answer is ignored
