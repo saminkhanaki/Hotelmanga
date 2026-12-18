@@ -223,6 +223,10 @@ const eventsOut = events.map((e) => ({
   official_url: e.official_url || null,
   ticket_url: e.ticket_url || null,
   confirmed_for_year: e.confirmed_for_year ?? null,
+  ...(e.hours_note ? { hours_note: e.hours_note } : {}),
+  ...(e.closed_days ? { closed_days: e.closed_days } : {}),
+  ...(e.price_note ? { price_note: e.price_note } : {}),
+  ...(e.parent_event_id ? { parent_event_id: e.parent_event_id } : {}),
 }));
 
 // ---------------------------------------------------------------- filter lists

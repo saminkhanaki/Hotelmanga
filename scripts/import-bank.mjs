@@ -3,10 +3,11 @@
 //
 //   node scripts/import-bank.mjs <kind> <file.csv> [options]
 //
-// kinds:  venue | ticket | transport | hotel-fields | hotels
+// kinds:  venue | ticket | transport | event | hotel-fields | hotels
 //   venue         sheet "venue"            -> venues/<id>.json
 //   ticket        sheet "ticket_link"      -> tickets/<id>.json
 //   transport     sheet "transport_route"  -> transport_routes/<id>.json
+//   event         Gemini job 6 table (events, exhibitions, single stamp-rally spots) -> events/<id>.json
 //   hotel-fields  sheet "hotel_additions"  -> patches for the existing hotel records (new traveller-need and price fields)
 //   hotels        Job 1 table (cluster_id, hotel, google_maps_link, ...) -> new hotel drafts, or cluster_scores patches for existing hotels
 //
@@ -37,8 +38,8 @@ const OUT = path.resolve(opt('--out', path.join(root, '..', 'HotelManga', '03-Ph
 const INTO = flag('--into-repo');
 const VBY = opt('--verified-by'), VON = opt('--verified-on');
 
-if (!['venue', 'ticket', 'transport', 'hotel-fields', 'hotels'].includes(kind) || !file) {
-  console.error('usage: node scripts/import-bank.mjs <venue|ticket|transport|hotel-fields|hotels> <file.csv> [--out dir] [--into-repo --verified-by NAME --verified-on YYYY-MM-DD]');
+if (!['venue', 'ticket', 'transport', 'event', 'hotel-fields', 'hotels'].includes(kind) || !file) {
+  console.error('usage: node scripts/import-bank.mjs <venue|ticket|transport|event|hotel-fields|hotels> <file.csv> [--out dir] [--into-repo --verified-by NAME --verified-on YYYY-MM-DD]');
   process.exit(2);
 }
 if (INTO && (!VBY || !/^\d{4}-\d{2}-\d{2}$/.test(VON || ''))) { console.error('--into-repo needs --verified-by NAME and --verified-on YYYY-MM-DD'); process.exit(2); }
@@ -154,6 +155,39 @@ function toTransport(r) {
     last_checked: last,
   };
   return { id: r.id, status, rec: finish(rec, status), folder: 'transport_routes', schema: 'transport_route' };
+}
+
+// event: an exhibition, festival, convention, collab cafe, stamp rally, or ONE spot of a stamp rally (parent_event_id). Coordinates come from map_url.
+const EVENT_KINDS = schemaOf('event').properties.kind.enum;
+function toEvent(r) {
+  const status = statusOf(r);
+  if (!/^[a-z0-9]+(-[a-z0-9]+)*$/.test(r.id || '')) add('ERROR', r._row, 'id', `must be a lowercase slug (got "${r.id}")`);
+  if (!EVENT_KINDS.includes(r.kind)) add('ERROR', r._row, 'kind', `pick one of ${EVENT_KINDS.join(', ')}`);
+  const animeIds = list(r.anime_ids); animeIds.forEach((a) => { if (!index.anime.some((x) => x.id === a)) add('ERROR', r._row, 'anime_ids', `unknown anime "${a}"`); });
+  const recur = (r.recurrence || '').toLowerCase(); if (!['annual', 'one-off'].includes(recur)) add('ERROR', r._row, 'recurrence', 'annual or one-off');
+  const date = (col) => { const v = r[col]; if (!v) return null; if (!/^\d{4}-\d{2}-\d{2}$/.test(v) || Number.isNaN(Date.parse(v))) { add('ERROR', r._row, col, `use YYYY-MM-DD (got "${v}")`); return null; } return v; };
+  const start = date('start'), end = date('end');
+  if (start && end && end < start) add('ERROR', r._row, 'end', 'before start');
+  if (recur === 'one-off' && !start) add('ERROR', r._row, 'start', 'a one-off event needs a start date');
+  const typical = start ? Number(start.slice(5, 7)) : int(r, 'typical_month');
+  if (!typical || typical < 1 || typical > 12) add('ERROR', r._row, 'typical_month', 'no start date, so typical_month (1-12) is needed');
+  if (!r.city) add('ERROR', r._row, 'city', 'required'); if (!r.prefecture) add('ERROR', r._row, 'prefecture', 'required');
+  const c = coordsFromLink(r.map_url);
+  if (!c) add('WARN', r._row, 'map_url', 'no coordinates in the Maps link: the event has no point on the map');
+  else if (!inJapan(c)) add('ERROR', r._row, 'map_url', `(${c.lat}, ${c.lng}) is outside Japan`);
+  const parent = r.parent_event_id || '';
+  if (parent && !/^[a-z0-9]+(-[a-z0-9]+)*$/.test(parent)) add('ERROR', r._row, 'parent_event_id', 'must be an id slug');
+  if (parent && !index.events.some((e) => e.id === parent) && !csv.rows.some((x) => x.id === parent)) add('WARN', r._row, 'parent_event_id', `"${parent}" is neither a verified event nor a row of this file`);
+  const cfy = r.confirmed_for_year ? int(r, 'confirmed_for_year') : (start ? Number(start.slice(0, 4)) : null);
+  const rec = {
+    id: r.id, type: 'event', country: 'JP', status, sources: sources(r, r.last_checked || TODAY), verified_by: null, verified_on: null, updated: TODAY,
+    ...(r.notes ? { notes: r.notes } : {}), name: r.name, kind: r.kind, anime_ids: animeIds, city: r.city, prefecture: r.prefecture,
+    ...(r.venue ? { venue: r.venue } : {}), ...(c ? { lat: c.lat, lng: c.lng } : {}), recurrence: recur, start, end, typical_month: typical,
+    official_url: url(r, 'official_url'), confirmed_for_year: cfy, ticket_url: url(r, 'ticket_url'),
+    ...(r.hours_note ? { hours_note: r.hours_note } : {}), ...(r.closed_days ? { closed_days: r.closed_days } : {}), ...(r.price_note ? { price_note: r.price_note } : {}),
+    ...(parent ? { parent_event_id: parent } : {}),
+  };
+  return { id: r.id, status, rec: finish(rec, status), folder: 'events', schema: 'event' };
 }
 
 // hotel-fields: a PATCH for an existing hotel (never a whole new record)
@@ -276,6 +310,7 @@ const REQ = {
   venue: ['id', 'name_en', 'kind', 'cluster_id', 'price_band', 'hours_note', 'reservation_needed', 'why_pick', 'map_url', 'source_urls', 'source_note'],
   ticket: ['id', 'target_type', 'title', 'official_url', 'sale_opens_rule', 'sells_out_risk', 'last_checked', 'source_urls', 'source_note'],
   transport: ['id', 'from_airport', 'to_area', 'mode', 'typical_minutes', 'cost_jpy_min', 'cost_jpy_max', 'howto_note', 'last_checked', 'source_urls', 'source_note'],
+  event: ['id', 'name', 'kind', 'city', 'prefecture', 'recurrence', 'source_urls', 'source_note'],
   'hotel-fields': ['hotel_id', 'source_urls', 'source_note'],
   hotels: ['cluster_id', 'hotel', 'google_maps_link', 'source_urls', 'source_note'],
 };
@@ -302,7 +337,7 @@ if (kind === 'hotels') {
     }
   }
 } else {
-  const conv = { venue: toVenue, ticket: toTicket, transport: toTransport, 'hotel-fields': toHotelPatch }[kind];
+  const conv = { venue: toVenue, ticket: toTicket, transport: toTransport, event: toEvent, 'hotel-fields': toHotelPatch }[kind];
   for (const r of csv.rows) {
     const before = rowsBefore();
     const out = conv(r);
