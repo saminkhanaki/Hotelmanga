@@ -1,0 +1,75 @@
+{
+  "id": "hotel-route-inn-miyako",
+  "type": "hotel",
+  "country": "JP",
+  "status": "verified",
+  "sources": [
+    {
+      "url": "https://www.agoda.com/hotel-route-inn-miyako/hotel/miyako-jp.html",
+      "supports": "Agoda: photos/rating/times/house rules | Maps: address/category/location/open status | property site: pet/children rules",
+      "accessed": "2026-12-18"
+    },
+    {
+      "url": "https://www.google.com/maps/place/Hotel+Route+Inn+Miyako/@39.6119614,141.96177849999998,17z/data=!3m1!4b1!4m6!3m5!1s0x5f85cc4202d18b3d:0x52b609a9eb34407!8m2!3d39.6119614!4d141.96177849999998!16s%2Fg%2F11b5pkv0wt?hl=en",
+      "supports": "Agoda: photos/rating/times/house rules | Maps: address/category/location/open status | property site: pet/children rules",
+      "accessed": "2026-12-18"
+    },
+    {
+      "url": "https://www.route-inn.co.jp/hotel_list/iwate/index_hotel_id_614/",
+      "supports": "Agoda: photos/rating/times/house rules | Maps: address/category/location/open status | property site: pet/children rules",
+      "accessed": "2026-12-18"
+    }
+  ],
+  "verified_by": "Samin",
+  "verified_on": "2026-12-18",
+  "updated": "2026-12-18",
+  "notes": "Check-in from 15:00 / check-out until 10:00 (Agoda). 17.85 km from centre. The property site states that pets are not accepted for stays. Agoda plan: Semi Double Room - Non-Smoking (Max 2 adults); no children on this plan; extra bed required for children. Policy: Agoda and property site checked. Extra point: ordinary hotel",
+  "name_en": "Hotel Route Inn Miyako",
+  "categories": [
+    "anime-pilgrimage",
+    "general"
+  ],
+  "prefecture": "Iwate",
+  "city": "Yamada",
+  "lat": 39.6119614,
+  "lng": 141.96177849999998,
+  "coord_source": "maps-link",
+  "agoda_hotel_id": 545614,
+  "guest_rating": {
+    "platform": "Agoda",
+    "score": 8,
+    "reviews": 614,
+    "source_url": "https://www.agoda.com/hotel-route-inn-miyako/hotel/miyako-jp.html"
+  },
+  "booking": {
+    "booking_url": null,
+    "agoda_url": "https://www.agoda.com/hotel-route-inn-miyako/hotel/miyako-jp.html",
+    "trip_url": null,
+    "hotels_url": null
+  },
+  "anime_ids": [
+    "suzume"
+  ],
+  "listed_on_stay": false,
+  "pet_friendly": false,
+  "allows_children": true,
+  "is_capsule": false,
+  "children_note": "Agoda lists children of any age as welcome. Agoda adds: infants under 1 year stay free when sharing existing bedding; a cot or crib may be requested subject to availability; children aged 1 and older stay free when sharing existing bedding; an extra bed carries an additional charge; the plan check shows children are not accepted on Semi Double Room - Non-Smoking. The property site adds that co-sleeping rules are mentioned; free child-stay conditions are mentioned; elementary-school-age conditions are mentioned.",
+  "gender_policy": "mixed",
+  "cluster_scores": [
+    {
+      "cluster_id": "c043",
+      "extra_direct": false,
+      "extra_points": 0
+    }
+  ],
+  "base_score": {
+    "D": 26.1,
+    "C": 0,
+    "A": 0,
+    "F": 0,
+    "R": 8.6,
+    "total": 34.6,
+    "computed_on": "2026-12-18"
+  }
+}

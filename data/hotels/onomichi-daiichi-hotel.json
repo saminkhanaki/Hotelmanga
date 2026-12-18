@@ -1,0 +1,78 @@
+{
+  "id": "onomichi-daiichi-hotel",
+  "type": "hotel",
+  "country": "JP",
+  "status": "verified",
+  "sources": [
+    {
+      "url": "https://www.agoda.com/onomichi-daiichi-hotel/hotel/onomichi-jp.html",
+      "supports": "Agoda: photos/rating/rules/times|Maps: address/location/open status|Booking: pet/child rules|Trip: pet/child rules",
+      "accessed": "2026-12-18"
+    },
+    {
+      "url": "https://www.google.com/maps/place/Onomichi+Daiichi+Hotel/@34.4028624,133.1910869,17z/data=!3m1!4b1!4m6!3m5!1s0x3551003704a09a45:0x22b7b12c6e4a3736!8m2!3d34.4028624!4d133.1910869!16s%2Fg%2F1tdd_4q1?hl=en",
+      "supports": "Agoda: photos/rating/rules/times|Maps: address/location/open status|Booking: pet/child rules|Trip: pet/child rules",
+      "accessed": "2026-12-18"
+    },
+    {
+      "url": "https://www.booking.com/hotel/jp/onomichi-daiichi.html",
+      "supports": "Agoda: photos/rating/rules/times|Maps: address/location/open status|Booking: pet/child rules|Trip: pet/child rules",
+      "accessed": "2026-12-18"
+    },
+    {
+      "url": "https://www.trip.com/hotels/onomichi-hotel-detail-705637/onomichi-daiichi-hotel",
+      "supports": "Agoda: photos/rating/rules/times|Maps: address/location/open status|Booking: pet/child rules|Trip: pet/child rules",
+      "accessed": "2026-12-18"
+    }
+  ],
+  "verified_by": "Samin",
+  "verified_on": "2026-12-18",
+  "updated": "2026-12-18",
+  "notes": "Check-in from 14:00 / check-out until 11:00 (Agoda). 1.09 km from centre. Agoda lists pets as not allowed. Service animals are welcome; ordinary pets are not. Booking.com also states pets are not allowed. Trip.com also states pets are not allowed. Agoda plan: no bookable plan returned. Booking.com and Trip.com checked. No usable official site on Maps. Extra point: ordinary hotel",
+  "name_en": "Onomichi Daiichi Hotel",
+  "categories": [
+    "anime-pilgrimage",
+    "general"
+  ],
+  "prefecture": "Hiroshima",
+  "city": "Onomichi",
+  "lat": 34.4028624,
+  "lng": 133.1910869,
+  "coord_source": "maps-link",
+  "agoda_hotel_id": 248285,
+  "guest_rating": {
+    "platform": "Agoda",
+    "score": 7.6,
+    "reviews": 448,
+    "source_url": "https://www.agoda.com/onomichi-daiichi-hotel/hotel/onomichi-jp.html"
+  },
+  "booking": {
+    "booking_url": null,
+    "agoda_url": "https://www.agoda.com/onomichi-daiichi-hotel/hotel/onomichi-jp.html",
+    "trip_url": null,
+    "hotels_url": null
+  },
+  "anime_ids": [],
+  "listed_on_stay": false,
+  "pet_friendly": false,
+  "allows_children": true,
+  "is_capsule": false,
+  "children_note": "Agoda lists children of any age as welcome. Booking.com lists cribs and extra beds as unavailable. Booking.com fine print: The fine print Must-know information for guests at this property See availability Guests bringing a child over 5 years old should inquire with the hotel regarding rates.",
+  "gender_policy": "mixed",
+  "cluster_scores": [
+    {
+      "cluster_id": "c060",
+      "extra_direct": false,
+      "extra_points": 0
+    }
+  ],
+  "base_score": {
+    "D": 34.5,
+    "C": 1.4,
+    "A": 8,
+    "F": 0,
+    "R": 6.9,
+    "total": 50.7,
+    "computed_on": "2026-12-18"
+  }
+}

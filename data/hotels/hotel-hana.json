@@ -13,11 +13,21 @@
       "url": "https://www.google.com/maps/place/Hotel+Hana/@36.1437599,137.2541738,17z/data=!4m2!3m1!1s0x6002bad630ee04ad:0x5b93cebf3e2326bd",
       "supports": "hotel page: room and bath photos plus facilities | Maps place page: address and category plus check-in and check-out times",
       "accessed": "2026-12-17"
+    },
+    {
+      "url": "https://www.agoda.com/hotel-hana/hotel/takayama-jp.html",
+      "supports": "Agoda: ID/rating/reviews/rules|Maps: location/status|site: policies",
+      "accessed": "2026-12-18"
+    },
+    {
+      "url": "https://www.google.com/maps/place/Hotel+Hana/@36.1437599,137.2541738,17z/data=!3m1!4b1!4m6!3m5!1s0x6002bad630ee04ad:0x5b93cebf3e2326bd!8m2!3d36.1437599!4d137.2541738!16s%2Fg%2F1tlqpxkl?hl=en",
+      "supports": "Agoda: ID/rating/reviews/rules|Maps: location/status|site: policies",
+      "accessed": "2026-12-18"
     }
   ],
   "verified_by": "Samin",
-  "verified_on": "2026-12-17",
-  "updated": "2026-12-17",
+  "verified_on": "2026-12-18",
+  "updated": "2026-12-18",
   "notes": "Check-in 15:00 / check-out 10:00. 0.43 km from centre. Check-in 15:00 / check-out 10:00 (Maps). 11.92 km from centre. Pet policy not found on Maps, the hotel website or Booking.com. Extra point: ordinary hotel",
   "name_en": "Hotel Hana",
   "categories": [
@@ -50,7 +60,7 @@
   "pet_friendly": false,
   "allows_children": true,
   "is_capsule": false,
-  "children_note": "No children policy or age rule found on Maps, the hotel website or Booking.com.",
+  "children_note": "Agoda: all ages welcome. Agoda band Infant 0-0: free using existing bedding; cot may cost, subject to availability.; Agoda band Children 1-0: must use extra bed; ages 0-5 child rate;",
   "gender_policy": "mixed",
   "cluster_scores": [
     {
@@ -62,6 +72,11 @@
       "cluster_id": "c009",
       "extra_direct": false,
       "extra_points": 0
+    },
+    {
+      "cluster_id": "c073",
+      "extra_direct": false,
+      "extra_points": 2
     }
   ],
   "base_score": {

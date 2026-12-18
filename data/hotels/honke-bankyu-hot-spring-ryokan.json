@@ -1,0 +1,85 @@
+{
+  "id": "honke-bankyu-hot-spring-ryokan",
+  "type": "hotel",
+  "country": "JP",
+  "status": "verified",
+  "sources": [
+    {
+      "url": "https://www.agoda.com/honke-bankyu-hot-spring-ryokan/hotel/nikko-jp.html",
+      "supports": "Agoda property page: rooms, photos, rating, house rules and times|Maps place page: address, category, location and open status|property site: hotel information and policy pages|property site: pet and children rules|property site: pet and children rules",
+      "accessed": "2026-12-18"
+    },
+    {
+      "url": "https://www.google.com/maps/place/Honke+Bankyu/@36.9618878,139.5905914,17z/data=!3m1!4b1!4m6!3m5!1s0x601fbd7f70b6c16d:0x401fa60c848e962d!8m2!3d36.9618878!4d139.5905914!16s%2Fg%2F1ptzvp9js?hl=en",
+      "supports": "Agoda property page: rooms, photos, rating, house rules and times|Maps place page: address, category, location and open status|property site: hotel information and policy pages|property site: pet and children rules|property site: pet and children rules",
+      "accessed": "2026-12-18"
+    },
+    {
+      "url": "https://www.bankyu.co.jp/",
+      "supports": "Agoda property page: rooms, photos, rating, house rules and times|Maps place page: address, category, location and open status|property site: hotel information and policy pages|property site: pet and children rules|property site: pet and children rules",
+      "accessed": "2026-12-18"
+    },
+    {
+      "url": "https://www.bankyu.co.jp/privacy-policy/",
+      "supports": "Agoda property page: rooms, photos, rating, house rules and times|Maps place page: address, category, location and open status|property site: hotel information and policy pages|property site: pet and children rules|property site: pet and children rules",
+      "accessed": "2026-12-18"
+    },
+    {
+      "url": "https://www.bankyu.co.jp/room/",
+      "supports": "Agoda property page: rooms, photos, rating, house rules and times|Maps place page: address, category, location and open status|property site: hotel information and policy pages|property site: pet and children rules|property site: pet and children rules",
+      "accessed": "2026-12-18"
+    }
+  ],
+  "verified_by": "Samin",
+  "verified_on": "2026-12-18",
+  "updated": "2026-12-18",
+  "notes": "Check-in from 15:00 / check-out until 10:00 (Agoda). 19.11 km from centre. Agoda lists pets as not allowed. Agoda plan check: no bookable plan returned. Agoda rating 9.0 from 1169 reviews. Booking.com and Trip.com property pages did not return a usable matching page when checked. Photo evidence: Traditional timber hot-spring ryokan with multiple indoor and riverside/forest open-air baths, a wooden lobby, and timber dining hall.. Extra point: strong ryokan",
+  "name_en": "Honke Bankyu Hot Spring Ryokan",
+  "categories": [
+    "anime-pilgrimage",
+    "ryokan"
+  ],
+  "prefecture": "Tochigi",
+  "city": "Nikko",
+  "lat": 36.9618878,
+  "lng": 139.5905914,
+  "coord_source": "maps-link",
+  "agoda_hotel_id": 400453,
+  "guest_rating": {
+    "platform": "Agoda",
+    "score": 9,
+    "reviews": 275,
+    "source_url": "https://www.agoda.com/honke-bankyu-hot-spring-ryokan/hotel/nikko-jp.html"
+  },
+  "booking": {
+    "booking_url": null,
+    "agoda_url": "https://www.agoda.com/honke-bankyu-hot-spring-ryokan/hotel/nikko-jp.html",
+    "trip_url": null,
+    "hotels_url": null
+  },
+  "anime_ids": [
+    "demon-slayer"
+  ],
+  "listed_on_stay": false,
+  "pet_friendly": false,
+  "allows_children": true,
+  "is_capsule": false,
+  "children_note": "Agoda lists children of any age as welcome. Agoda adds: children aged 1-2 are charged JPY 2,200 per night when using existing bedding; children aged 3-5 are charged 50 % of the adult price; children aged 6-11 are charged 70 % of the adult price; children aged 12 and over are counted as adults.",
+  "gender_policy": "mixed",
+  "cluster_scores": [
+    {
+      "cluster_id": "c044",
+      "extra_direct": false,
+      "extra_points": 3
+    }
+  ],
+  "base_score": {
+    "D": 25.4,
+    "C": 0,
+    "A": 0,
+    "F": 0,
+    "R": 12.9,
+    "total": 38.3,
+    "computed_on": "2026-12-18"
+  }
+}

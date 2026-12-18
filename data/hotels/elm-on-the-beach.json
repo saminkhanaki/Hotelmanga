@@ -1,0 +1,70 @@
+{
+  "id": "elm-on-the-beach",
+  "type": "hotel",
+  "country": "JP",
+  "status": "verified",
+  "sources": [
+    {
+      "url": "https://www.agoda.com/elm-on-the-beach/hotel/kitaibaraki-jp.html",
+      "supports": "Agoda property page: rooms, photos, rating, house rules and times|Maps place page: address, category, location and open status",
+      "accessed": "2026-12-18"
+    },
+    {
+      "url": "https://www.google.com/maps/place/ELM+On+The+Beach/@36.7532886,140.733682,17z/data=!3m1!4b1!4m6!3m5!1s0x6021772526e300cf:0xdd6d8131769c4112!8m2!3d36.7532886!4d140.733682!16s%2Fg%2F11v4nsptw8?hl=en",
+      "supports": "Agoda property page: rooms, photos, rating, house rules and times|Maps place page: address, category, location and open status",
+      "accessed": "2026-12-18"
+    }
+  ],
+  "verified_by": "Samin",
+  "verified_on": "2026-12-18",
+  "updated": "2026-12-18",
+  "notes": "Check-in from 16:00 / check-out until 11:00 (Agoda). 36.31 km from centre. Agoda lists pets as allowed; species, size, number and fee were not stated on the opened Agoda page. Agoda plan check: Villa 5 Bedrooms Beachfront View (Max 2 adults); children are accepted on the checked plan; children must use an extra bed on the checked plan. Agoda rating 8.9 from 278 reviews. Official property site not checked because Maps listed no usable site (Maps website is a booking portal, not an official site). Booking.com and Trip.com property pages did not return a usable matching page when checked. Photo evidence: Villa with a tatami room, low table and shoji-style sliding screens alongside a Western bed and kitchen.. Extra point: ryokan",
+  "name_en": "ELM On The Beach",
+  "categories": [
+    "anime-pilgrimage",
+    "ryokan"
+  ],
+  "prefecture": "Ibaraki",
+  "city": "Daigo",
+  "lat": 36.7532886,
+  "lng": 140.733682,
+  "coord_source": "maps-link",
+  "agoda_hotel_id": 67505868,
+  "guest_rating": {
+    "platform": "Agoda",
+    "score": 8.1,
+    "reviews": 16,
+    "source_url": "https://www.agoda.com/elm-on-the-beach/hotel/kitaibaraki-jp.html"
+  },
+  "booking": {
+    "booking_url": null,
+    "agoda_url": "https://www.agoda.com/elm-on-the-beach/hotel/kitaibaraki-jp.html",
+    "trip_url": null,
+    "hotels_url": null
+  },
+  "anime_ids": [
+    "girls-und-panzer"
+  ],
+  "listed_on_stay": false,
+  "pet_friendly": true,
+  "allows_children": true,
+  "is_capsule": false,
+  "children_note": "Agoda lists children of any age as welcome.",
+  "gender_policy": "mixed",
+  "cluster_scores": [
+    {
+      "cluster_id": "c046",
+      "extra_direct": false,
+      "extra_points": 2
+    }
+  ],
+  "base_score": {
+    "D": 16.8,
+    "C": 0,
+    "A": 0,
+    "F": 0,
+    "R": 5.1,
+    "total": 22,
+    "computed_on": "2026-12-18"
+  }
+}

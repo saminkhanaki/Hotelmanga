@@ -1,0 +1,85 @@
+{
+  "id": "marikoji-inn-kyoto",
+  "type": "hotel",
+  "country": "JP",
+  "status": "verified",
+  "sources": [
+    {
+      "url": "https://www.agoda.com/marikoji-inn-kyoto_2/hotel/kyoto-jp.html",
+      "supports": "Agoda: photos/rating/rules|Maps: address/open status|site: hotel info|site: policy rules|Booking: rules",
+      "accessed": "2026-12-18"
+    },
+    {
+      "url": "https://www.google.com/maps/place/Marikoji+Inn+Kyoto+%E9%9E%A0%E5%B0%8F%E8%B7%AF%E3%82%A4%E3%83%B3%E4%BA%AC%E9%83%BD/@35.030418,135.77732899999998,17z/data=!3m1!4b1!4m6!3m5!1s0x6001085ba48facff:0x4bca0798b10d704e!8m2!3d35.030418!4d135.77732899999998!16s%2Fg%2F11gbzc3c9d?hl=en",
+      "supports": "Agoda: photos/rating/rules|Maps: address/open status|site: hotel info|site: policy rules|Booking: rules",
+      "accessed": "2026-12-18"
+    },
+    {
+      "url": "https://marikojiinnkyoto.com/",
+      "supports": "Agoda: photos/rating/rules|Maps: address/open status|site: hotel info|site: policy rules|Booking: rules",
+      "accessed": "2026-12-18"
+    },
+    {
+      "url": "https://marikojiinnkyoto.com/faq/",
+      "supports": "Agoda: photos/rating/rules|Maps: address/open status|site: hotel info|site: policy rules|Booking: rules",
+      "accessed": "2026-12-18"
+    },
+    {
+      "url": "https://www.booking.com/hotel/jp/marikoji-inn-kyoto.html",
+      "supports": "Agoda: photos/rating/rules|Maps: address/open status|site: hotel info|site: policy rules|Booking: rules",
+      "accessed": "2026-12-18"
+    }
+  ],
+  "verified_by": "Samin",
+  "verified_on": "2026-12-18",
+  "updated": "2026-12-18",
+  "notes": "Check-in from 15:00 / check-out until 10:00 (Agoda). 2.51 km from centre. Agoda lists pets as not allowed. Booking.com also states pets are not allowed. Agoda plan: no bookable plan returned. Booking.com checked; Trip.com unmatched. Property site checked. Extra point: ryokan",
+  "name_en": "Marikoji Inn Kyoto",
+  "categories": [
+    "anime-pilgrimage",
+    "ryokan"
+  ],
+  "prefecture": "Kyoto",
+  "city": "Kyoto",
+  "lat": 35.030418,
+  "lng": 135.77732899999998,
+  "coord_source": "maps-link",
+  "agoda_hotel_id": 3625037,
+  "guest_rating": {
+    "platform": "Agoda",
+    "score": 9.4,
+    "reviews": 37,
+    "source_url": "https://www.agoda.com/marikoji-inn-kyoto_2/hotel/kyoto-jp.html"
+  },
+  "booking": {
+    "booking_url": null,
+    "agoda_url": "https://www.agoda.com/marikoji-inn-kyoto_2/hotel/kyoto-jp.html",
+    "trip_url": null,
+    "hotels_url": null
+  },
+  "anime_ids": [
+    "k-on"
+  ],
+  "listed_on_stay": false,
+  "pet_friendly": false,
+  "allows_children": true,
+  "is_capsule": false,
+  "children_note": "Agoda lists children of any age as welcome. Agoda adds: infants under 1 year stay free when sharing existing bedding; cot or crib availability depends on the room; children aged 1 must use an extra bed;",
+  "gender_policy": "mixed",
+  "cluster_scores": [
+    {
+      "cluster_id": "c064",
+      "extra_direct": false,
+      "extra_points": 2
+    }
+  ],
+  "base_score": {
+    "D": 24,
+    "C": 13.7,
+    "A": 10.6,
+    "F": 0,
+    "R": 10.2,
+    "total": 58.5,
+    "computed_on": "2026-12-18"
+  }
+}

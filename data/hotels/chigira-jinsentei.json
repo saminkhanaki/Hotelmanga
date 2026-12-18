@@ -1,0 +1,80 @@
+{
+  "id": "chigira-jinsentei",
+  "type": "hotel",
+  "country": "JP",
+  "status": "verified",
+  "sources": [
+    {
+      "url": "https://www.agoda.com/chigira-jinsentei/hotel/gunma-jp.html",
+      "supports": "Agoda: rooms/photos/rating/rules/times|Maps: address/category/location/open status|Booking.com: house rules/pet/child rules|Trip.com: pet/child rules",
+      "accessed": "2026-12-18"
+    },
+    {
+      "url": "https://www.google.com/maps/place/Chigira+Jinsentei/@36.4979136,138.9160049,17z/data=!3m1!4b1!4m6!3m5!1s0x601e63796c718865:0xc7b9e5b1b2c16142!8m2!3d36.4979136!4d138.9160049!16s%2Fg%2F1wf21yr_?hl=en",
+      "supports": "Agoda: rooms/photos/rating/rules/times|Maps: address/category/location/open status|Booking.com: house rules/pet/child rules|Trip.com: pet/child rules",
+      "accessed": "2026-12-18"
+    },
+    {
+      "url": "https://www.booking.com/hotel/jp/jinsentei.html?lang=en-us",
+      "supports": "Agoda: rooms/photos/rating/rules/times|Maps: address/category/location/open status|Booking.com: house rules/pet/child rules|Trip.com: pet/child rules",
+      "accessed": "2026-12-18"
+    },
+    {
+      "url": "https://www.trip.com/hotels/shibukawa-hotel-detail-13752810/chigira-jinsentei",
+      "supports": "Agoda: rooms/photos/rating/rules/times|Maps: address/category/location/open status|Booking.com: house rules/pet/child rules|Trip.com: pet/child rules",
+      "accessed": "2026-12-18"
+    }
+  ],
+  "verified_by": "Samin",
+  "verified_on": "2026-12-18",
+  "updated": "2026-12-18",
+  "notes": "Check-in from 15:00 / check-out until 10:00 (Agoda). 0.28 km from centre. Agoda lists pets as not allowed. Booking.com also states pets are not allowed. Trip.com also states pets are not allowed. Agoda plan check: Japanese-style,Main building (Max 2 adults); children are accepted on the checked plan; children must use an extra bed on the checked plan. Booking.com and Trip.com checked. Official property site not checked because Maps listed no usable site (fetch failed). Extra point: strong ryokan",
+  "name_en": "Chigira Jinsentei",
+  "categories": [
+    "anime-pilgrimage",
+    "ryokan"
+  ],
+  "prefecture": "Gunma",
+  "city": "Shibukawa",
+  "lat": 36.4979136,
+  "lng": 138.9160049,
+  "coord_source": "maps-link",
+  "agoda_hotel_id": 2419490,
+  "guest_rating": {
+    "platform": "Agoda",
+    "score": 8.8,
+    "reviews": 98,
+    "source_url": "https://www.agoda.com/chigira-jinsentei/hotel/gunma-jp.html"
+  },
+  "booking": {
+    "booking_url": null,
+    "agoda_url": "https://www.agoda.com/chigira-jinsentei/hotel/gunma-jp.html",
+    "trip_url": null,
+    "hotels_url": null
+  },
+  "anime_ids": [
+    "spirited-away"
+  ],
+  "listed_on_stay": false,
+  "pet_friendly": false,
+  "allows_children": true,
+  "is_capsule": false,
+  "children_note": "Agoda lists children of any age as welcome. Booking.com states children aged 18 and above are charged as adults. Booking.com lists cribs and extra beds as unavailable. Trip.com: Extra bed and crib policies may vary according to room type. Please refer to the room type details for more information.",
+  "gender_policy": "mixed",
+  "cluster_scores": [
+    {
+      "cluster_id": "c050",
+      "extra_direct": false,
+      "extra_points": 3
+    }
+  ],
+  "base_score": {
+    "D": 34.9,
+    "C": 1.5,
+    "A": 8,
+    "F": 0,
+    "R": 10.2,
+    "total": 54.6,
+    "computed_on": "2026-12-18"
+  }
+}

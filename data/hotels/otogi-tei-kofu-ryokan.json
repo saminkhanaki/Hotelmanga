@@ -1,0 +1,79 @@
+{
+  "id": "otogi-tei-kofu-ryokan",
+  "type": "hotel",
+  "country": "JP",
+  "status": "verified",
+  "sources": [
+    {
+      "url": "https://www.agoda.com/otogi-tei-kofu-ryokan/hotel/iida-jp.html",
+      "supports": "Agoda: photos/rating/rules|Maps: address/location/status|site: hotel info/policies/FAQ|Trip: pet/child rules",
+      "accessed": "2026-12-18"
+    },
+    {
+      "url": "https://www.google.com/maps/place/Otogitei-Kofu/@35.4567037,137.7146577,17z/data=!3m1!4b1!4m6!3m5!1s0x601ca3089fcb9821:0x2a7a773a1eaa3ee8!8m2!3d35.4567037!4d137.7146577!16s%2Fg%2F1v8315ct?hl=en",
+      "supports": "Agoda: photos/rating/rules|Maps: address/location/status|site: hotel info/policies/FAQ|Trip: pet/child rules",
+      "accessed": "2026-12-18"
+    },
+    {
+      "url": "https://www.otogitei.com/",
+      "supports": "Agoda: photos/rating/rules|Maps: address/location/status|site: hotel info/policies/FAQ|Trip: pet/child rules",
+      "accessed": "2026-12-18"
+    },
+    {
+      "url": "https://www.trip.com/hotels/achi-hotel-detail-6237232/otogi-tei-kofu-ryokan",
+      "supports": "Agoda: photos/rating/rules|Maps: address/location/status|site: hotel info/policies/FAQ|Trip: pet/child rules",
+      "accessed": "2026-12-18"
+    }
+  ],
+  "verified_by": "Samin",
+  "verified_on": "2026-12-18",
+  "updated": "2026-12-18",
+  "notes": "Check-in from 15:00 / check-out until 10:00 (Agoda). 17.19 km from centre. Pets not allowed (Agoda). Trip.com: no pets. Plan check: no bookable plan returned on the checked dates. Trip.com checked; Booking.com unmatched. Extra point: strong ryokan",
+  "name_en": "Otogi-tei Kofu Ryokan",
+  "name_jp": "おとぎ亭光風",
+  "categories": [
+    "anime-pilgrimage",
+    "ryokan"
+  ],
+  "prefecture": "Nagano",
+  "city": "Nagano",
+  "lat": 35.4567037,
+  "lng": 137.7146577,
+  "coord_source": "maps-link",
+  "agoda_hotel_id": 917260,
+  "guest_rating": {
+    "platform": "Agoda",
+    "score": 9,
+    "reviews": 68,
+    "source_url": "https://www.agoda.com/otogi-tei-kofu-ryokan/hotel/iida-jp.html"
+  },
+  "booking": {
+    "booking_url": null,
+    "agoda_url": "https://www.agoda.com/otogi-tei-kofu-ryokan/hotel/iida-jp.html",
+    "trip_url": null,
+    "hotels_url": null
+  },
+  "anime_ids": [],
+  "listed_on_stay": false,
+  "pet_friendly": false,
+  "allows_children": true,
+  "is_capsule": false,
+  "children_note": "Agoda lists children of any age as welcome, while Trip.com states children are not permitted to stay (conflict recorded). Booking.com did not return a matching listing, and the property site had no lodging child rule on the opened pages.",
+  "gender_policy": "mixed",
+  "cluster_scores": [
+    {
+      "cluster_id": "c068",
+      "extra_direct": false,
+      "extra_points": 3
+    }
+  ],
+  "base_score": {
+    "D": 26.4,
+    "C": 0,
+    "A": 0,
+    "F": 0,
+    "R": 10.2,
+    "total": 36.6,
+    "computed_on": "2026-12-18"
+  }
+}

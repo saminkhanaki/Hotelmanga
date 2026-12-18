@@ -1,0 +1,85 @@
+{
+  "id": "miss-morgan-hotel",
+  "type": "hotel",
+  "country": "JP",
+  "status": "verified",
+  "sources": [
+    {
+      "url": "https://www.agoda.com/miss-morgan-shonan-hiratsuka/hotel/hiratsuka-jp.html",
+      "supports": "Agoda: photos/rating/rules|Maps: address/location/status|site: hotel info/policies/FAQ|Booking: pet/child rules|Trip: pet/child rules",
+      "accessed": "2026-12-18"
+    },
+    {
+      "url": "https://www.google.com/maps/place/miss+morgan+Hotel/@35.3308052,139.3477283,17z/data=!3m1!4b1!4m6!3m5!1s0x6019ad81d8823a5f:0x175d5c6ec18af15f!8m2!3d35.3308052!4d139.3477283!16s%2Fg%2F11j0md36ks?hl=en",
+      "supports": "Agoda: photos/rating/rules|Maps: address/location/status|site: hotel info/policies/FAQ|Booking: pet/child rules|Trip: pet/child rules",
+      "accessed": "2026-12-18"
+    },
+    {
+      "url": "https://miss-morgan.com/",
+      "supports": "Agoda: photos/rating/rules|Maps: address/location/status|site: hotel info/policies/FAQ|Booking: pet/child rules|Trip: pet/child rules",
+      "accessed": "2026-12-18"
+    },
+    {
+      "url": "https://www.booking.com/hotel/jp/restay-j-place.html",
+      "supports": "Agoda: photos/rating/rules|Maps: address/location/status|site: hotel info/policies/FAQ|Booking: pet/child rules|Trip: pet/child rules",
+      "accessed": "2026-12-18"
+    },
+    {
+      "url": "https://www.trip.com/hotels/hiratsuka-hotel-detail-46015250/miss-morgan-hotel",
+      "supports": "Agoda: photos/rating/rules|Maps: address/location/status|site: hotel info/policies/FAQ|Booking: pet/child rules|Trip: pet/child rules",
+      "accessed": "2026-12-18"
+    }
+  ],
+  "verified_by": "Samin",
+  "verified_on": "2026-12-18",
+  "updated": "2026-12-18",
+  "notes": "Check-in from 15:00 / check-out until 11:00 (Agoda). 1.43 km from centre. Pets not allowed (Agoda). Booking.com: no pets. Trip.com: no pets. Plan check: Deluxe Double Room (Max 2 adults); children accepted; extra bed required for children. Booking.com and Trip.com checked. Extra point: design theme",
+  "name_en": "miss morgan hotel",
+  "categories": [
+    "anime-pilgrimage",
+    "character-themed"
+  ],
+  "prefecture": "Kanagawa",
+  "city": "Hiratsuka",
+  "lat": 35.3308052,
+  "lng": 139.3477283,
+  "coord_source": "maps-link",
+  "agoda_hotel_id": 12518886,
+  "guest_rating": {
+    "platform": "Agoda",
+    "score": 8.6,
+    "reviews": 128,
+    "source_url": "https://www.agoda.com/miss-morgan-shonan-hiratsuka/hotel/hiratsuka-jp.html"
+  },
+  "booking": {
+    "booking_url": null,
+    "agoda_url": "https://www.agoda.com/miss-morgan-shonan-hiratsuka/hotel/hiratsuka-jp.html",
+    "trip_url": null,
+    "hotels_url": null
+  },
+  "anime_ids": [
+    "slam-dunk"
+  ],
+  "listed_on_stay": false,
+  "pet_friendly": false,
+  "allows_children": true,
+  "is_capsule": false,
+  "children_note": "Agoda: children of any age welcome. Agoda: extra beds may be available on request and may cost extra. Booking.com: cribs/extra beds unavailable. Trip.com: extra-bed rules vary by room; contact hotel for cribs.",
+  "gender_policy": "mixed",
+  "cluster_scores": [
+    {
+      "cluster_id": "c065",
+      "extra_direct": false,
+      "extra_points": 1
+    }
+  ],
+  "base_score": {
+    "D": 28.8,
+    "C": 1.3,
+    "A": 18,
+    "F": 0,
+    "R": 9.9,
+    "total": 58,
+    "computed_on": "2026-12-18"
+  }
+}

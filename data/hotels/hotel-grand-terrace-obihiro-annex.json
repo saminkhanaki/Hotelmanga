@@ -1,0 +1,90 @@
+{
+  "id": "hotel-grand-terrace-obihiro-annex",
+  "type": "hotel",
+  "country": "JP",
+  "status": "verified",
+  "sources": [
+    {
+      "url": "https://www.agoda.com/hotel-grand-terrace-obihiro-annex/hotel/shiranuka-jp.html",
+      "supports": "Agoda: photos/rating/rules/times|Maps: address/location/open status|site: hotel info/policies|site: pet/child rules|site: pet/child rules|Booking: pet/child rules",
+      "accessed": "2026-12-18"
+    },
+    {
+      "url": "https://www.google.com/maps/place/Hotel+Grand+Terrace+Obihiro+Annex/@42.919953799999995,143.2049801,17z/data=!3m1!4b1!4m6!3m5!1s0x5f739902f7bf2273:0xd4df6e2c2bae2ce!8m2!3d42.919953799999995!4d143.2049801!16s%2Fg%2F11j90mh7z3?hl=en",
+      "supports": "Agoda: photos/rating/rules/times|Maps: address/location/open status|site: hotel info/policies|site: pet/child rules|site: pet/child rules|Booking: pet/child rules",
+      "accessed": "2026-12-18"
+    },
+    {
+      "url": "https://breezbay-group.com/hgt-obihiro-a/",
+      "supports": "Agoda: photos/rating/rules/times|Maps: address/location/open status|site: hotel info/policies|site: pet/child rules|site: pet/child rules|Booking: pet/child rules",
+      "accessed": "2026-12-18"
+    },
+    {
+      "url": "https://breezbay-group.com/hgt-obihiro-a/room/index.html",
+      "supports": "Agoda: photos/rating/rules/times|Maps: address/location/open status|site: hotel info/policies|site: pet/child rules|site: pet/child rules|Booking: pet/child rules",
+      "accessed": "2026-12-18"
+    },
+    {
+      "url": "https://breezbay-group.com/company/information/goto/gotobbh.html",
+      "supports": "Agoda: photos/rating/rules/times|Maps: address/location/open status|site: hotel info/policies|site: pet/child rules|site: pet/child rules|Booking: pet/child rules",
+      "accessed": "2026-12-18"
+    },
+    {
+      "url": "https://www.booking.com/hotel/jp/obihiro-tokyu-inn.html",
+      "supports": "Agoda: photos/rating/rules/times|Maps: address/location/open status|site: hotel info/policies|site: pet/child rules|site: pet/child rules|Booking: pet/child rules",
+      "accessed": "2026-12-18"
+    }
+  ],
+  "verified_by": "Samin",
+  "verified_on": "2026-12-18",
+  "updated": "2026-12-18",
+  "notes": "Check-in from 15:00 / check-out until 11:00 (Agoda). 40.84 km from centre. Agoda lists pets as not allowed. Booking.com also states pets are not allowed. Agoda plan check: no bookable plan returned. Booking.com checked; Trip.com unmatched. Extra point: ordinary hotel",
+  "name_en": "Hotel Grand Terrace Obihiro Annex",
+  "categories": [
+    "anime-pilgrimage",
+    "general"
+  ],
+  "prefecture": "Hokkaido",
+  "city": "Kamishihoro",
+  "lat": 42.919953799999995,
+  "lng": 143.2049801,
+  "coord_source": "maps-link",
+  "agoda_hotel_id": 24980830,
+  "guest_rating": {
+    "platform": "Agoda",
+    "score": 7.5,
+    "reviews": 288,
+    "source_url": "https://www.agoda.com/hotel-grand-terrace-obihiro-annex/hotel/shiranuka-jp.html"
+  },
+  "booking": {
+    "booking_url": null,
+    "agoda_url": "https://www.agoda.com/hotel-grand-terrace-obihiro-annex/hotel/shiranuka-jp.html",
+    "trip_url": null,
+    "hotels_url": null
+  },
+  "anime_ids": [
+    "spirited-away"
+  ],
+  "listed_on_stay": false,
+  "pet_friendly": false,
+  "allows_children": true,
+  "is_capsule": false,
+  "children_note": "Booking.com lists children of all ages as welcome and states ages 13 and above are charged as adults; cribs are free on request subject to availability; the hotel site recommends semi-double rooms for small children.",
+  "gender_policy": "mixed",
+  "cluster_scores": [
+    {
+      "cluster_id": "c056",
+      "extra_direct": false,
+      "extra_points": 0
+    }
+  ],
+  "base_score": {
+    "D": 14.6,
+    "C": 0,
+    "A": 0,
+    "F": 0,
+    "R": 6.4,
+    "total": 21,
+    "computed_on": "2026-12-18"
+  }
+}

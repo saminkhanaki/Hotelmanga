@@ -1,0 +1,85 @@
+{
+  "id": "hotel-route-inn-iwata-inter",
+  "type": "hotel",
+  "country": "JP",
+  "status": "verified",
+  "sources": [
+    {
+      "url": "https://www.agoda.com/hotel-route-inn-iwata-inter/hotel/hamamatsu-jp.html",
+      "supports": "Agoda: rooms/photos/rating/rules/times|Maps: address/category/location/open status|property site: hotel info and policies|Booking.com: house rules/pet/child rules|Trip.com: pet/child rules",
+      "accessed": "2026-12-18"
+    },
+    {
+      "url": "https://www.google.com/maps/place/Hotel+Route-Inn+Iwata+Inter/@34.738680099999996,137.8585496,17z/data=!3m1!4b1!4m6!3m5!1s0x601ae414139ed989:0xd6f97bcb069cdf5a!8m2!3d34.738680099999996!4d137.8585496!16s%2Fg%2F1tfsbxpf?hl=en",
+      "supports": "Agoda: rooms/photos/rating/rules/times|Maps: address/category/location/open status|property site: hotel info and policies|Booking.com: house rules/pet/child rules|Trip.com: pet/child rules",
+      "accessed": "2026-12-18"
+    },
+    {
+      "url": "https://www.route-inn.co.jp/hotel_list/shizuoka/index_hotel_id_545/",
+      "supports": "Agoda: rooms/photos/rating/rules/times|Maps: address/category/location/open status|property site: hotel info and policies|Booking.com: house rules/pet/child rules|Trip.com: pet/child rules",
+      "accessed": "2026-12-18"
+    },
+    {
+      "url": "https://www.booking.com/hotel/jp/route-inn-iwata-inter.html?lang=en-us",
+      "supports": "Agoda: rooms/photos/rating/rules/times|Maps: address/category/location/open status|property site: hotel info and policies|Booking.com: house rules/pet/child rules|Trip.com: pet/child rules",
+      "accessed": "2026-12-18"
+    },
+    {
+      "url": "https://www.trip.com/hotels/iwata-hotel-detail-704658/hotel-route-inn-iwata-inter",
+      "supports": "Agoda: rooms/photos/rating/rules/times|Maps: address/category/location/open status|property site: hotel info and policies|Booking.com: house rules/pet/child rules|Trip.com: pet/child rules",
+      "accessed": "2026-12-18"
+    }
+  ],
+  "verified_by": "Samin",
+  "verified_on": "2026-12-18",
+  "updated": "2026-12-18",
+  "notes": "Check-in from 15:00 / check-out until 10:00 (Agoda). 13.79 km from centre. The property site states pets are not accepted for stays; the property-site rule is used. Booking.com also states pets are not allowed. Trip.com also states pets are not allowed. Agoda plan check: Semi Double Room - Non-Smoking (Max 2 adults); children are accepted on the checked plan; children must use an extra bed on the checked plan. Booking.com and Trip.com checked. Extra point: ordinary hotel",
+  "name_en": "Hotel Route Inn Iwata Inter",
+  "categories": [
+    "anime-pilgrimage",
+    "general"
+  ],
+  "prefecture": "Shizuoka",
+  "city": "Kakegawa",
+  "lat": 34.738680099999996,
+  "lng": 137.8585496,
+  "coord_source": "maps-link",
+  "agoda_hotel_id": 285098,
+  "guest_rating": {
+    "platform": "Agoda",
+    "score": 8.3,
+    "reviews": 398,
+    "source_url": "https://www.agoda.com/hotel-route-inn-iwata-inter/hotel/hamamatsu-jp.html"
+  },
+  "booking": {
+    "booking_url": null,
+    "agoda_url": "https://www.agoda.com/hotel-route-inn-iwata-inter/hotel/hamamatsu-jp.html",
+    "trip_url": null,
+    "hotels_url": null
+  },
+  "anime_ids": [
+    "hyouka"
+  ],
+  "listed_on_stay": false,
+  "pet_friendly": false,
+  "allows_children": true,
+  "is_capsule": false,
+  "children_note": "Agoda lists children of any age as welcome (infants under 1 stay free sharing existing bedding; children aged 1 and older may stay sharing an existing bed, with extra beds at a charge). Booking.com states that children are not allowed and Trip.com states that children are not permitted to stay; the conflict is recorded and the Agoda wording is used. Booking.com lists children as not allowed. Booking.com lists cribs and extra beds as unavailable. Trip.com lists children as not permitted to stay. Trip.com: Extra bed and crib policies may vary according to room type. Please refer to the room type details for more information. Trip.com: The main guest checking in must be at least 18 years old.",
+  "gender_policy": "mixed",
+  "cluster_scores": [
+    {
+      "cluster_id": "c049",
+      "extra_direct": false,
+      "extra_points": 0
+    }
+  ],
+  "base_score": {
+    "D": 28.1,
+    "C": 0,
+    "A": 0,
+    "F": 0,
+    "R": 9.9,
+    "total": 38,
+    "computed_on": "2026-12-18"
+  }
+}

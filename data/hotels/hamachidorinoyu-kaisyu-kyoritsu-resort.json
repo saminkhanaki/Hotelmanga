@@ -1,0 +1,69 @@
+{
+  "id": "hamachidorinoyu-kaisyu-kyoritsu-resort",
+  "type": "hotel",
+  "country": "JP",
+  "status": "verified",
+  "sources": [
+    {
+      "url": "https://www.agoda.com/hamachidorinoyu-kaisyu-kyoritsu-resort-h12243980/hotel/nishimuro-jp.html",
+      "supports": "Agoda: photos/rating/rules/times|Maps: address/location/open status",
+      "accessed": "2026-12-18"
+    },
+    {
+      "url": "https://www.google.com/maps/place/Hamachidori-no-yu+Kaishu/@33.673034,135.334343,17z/data=!3m1!4b1!4m6!3m5!1s0x6007a11afb4821ff:0x2f0caa90ac49ead8!8m2!3d33.673034!4d135.334343!16s%2Fg%2F1txnpdy2?hl=en",
+      "supports": "Agoda: photos/rating/rules/times|Maps: address/location/open status",
+      "accessed": "2026-12-18"
+    }
+  ],
+  "verified_by": "Samin",
+  "verified_on": "2026-12-18",
+  "updated": "2026-12-18",
+  "notes": "Check-in from 15:00 / check-out until 11:00 (Agoda). 4.90 km from centre. Agoda house rules state that pets are not allowed. Service animals are welcome; ordinary pets are not. Agoda plan: Akatsuki No Sho Ocean View Western Style Double Room with Shower (Max 2 adults); children accepted; extra bed required. Booking.com and Trip.com unmatched. No usable official site on Maps. Extra point: ryokan|design theme",
+  "name_en": "Hamachidorinoyu Kaisyu -Kyoritsu Resort",
+  "categories": [
+    "anime-pilgrimage",
+    "ryokan",
+    "character-themed"
+  ],
+  "prefecture": "Wakayama",
+  "city": "Shirahama",
+  "lat": 33.673034,
+  "lng": 135.334343,
+  "coord_source": "maps-link",
+  "agoda_hotel_id": 12243980,
+  "guest_rating": {
+    "platform": "Agoda",
+    "score": 8.9,
+    "reviews": 2548,
+    "source_url": "https://www.agoda.com/hamachidorinoyu-kaisyu-kyoritsu-resort-h12243980/hotel/nishimuro-jp.html"
+  },
+  "booking": {
+    "booking_url": null,
+    "agoda_url": "https://www.agoda.com/hamachidorinoyu-kaisyu-kyoritsu-resort-h12243980/hotel/nishimuro-jp.html",
+    "trip_url": null,
+    "hotels_url": null
+  },
+  "anime_ids": [],
+  "listed_on_stay": false,
+  "pet_friendly": false,
+  "allows_children": true,
+  "is_capsule": false,
+  "children_note": "Agoda lists children of any age as welcome. Agoda adds: infants under 1 year stay free when sharing existing bedding; cot or crib availability depends on the room; children aged 1 must use an extra bed; extra beds may be requested from the property with possible extra charges;",
+  "gender_policy": "mixed",
+  "cluster_scores": [
+    {
+      "cluster_id": "c057",
+      "extra_direct": false,
+      "extra_points": 3
+    }
+  ],
+  "base_score": {
+    "D": 32.6,
+    "C": 0.9,
+    "A": 4,
+    "F": 0,
+    "R": 12.4,
+    "total": 49.9,
+    "computed_on": "2026-12-18"
+  }
+}

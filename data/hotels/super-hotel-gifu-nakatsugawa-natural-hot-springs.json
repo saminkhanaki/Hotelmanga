@@ -1,0 +1,78 @@
+{
+  "id": "super-hotel-gifu-nakatsugawa-natural-hot-springs",
+  "type": "hotel",
+  "country": "JP",
+  "status": "verified",
+  "sources": [
+    {
+      "url": "https://www.agoda.com/super-hotel-gifu-nakatsugawa-natural-hot-springs/hotel/nakatsugawa-jp.html",
+      "supports": "Agoda: photos/rating/rules|Maps: address/location/status|site: hotel info/policies/FAQ|Trip: pet/child rules",
+      "accessed": "2026-12-18"
+    },
+    {
+      "url": "https://www.google.com/maps/place/%E3%82%B9%E3%83%BC%E3%83%91%E3%83%BC%E3%83%9B%E3%83%86%E3%83%AB+%E5%B2%90%E9%98%9C%E3%83%BB%E4%B8%AD%E6%B4%A5%E5%B7%9D%E5%A4%A9%E7%84%B6%E6%B8%A9%E6%B3%89/@35.468144099999996,137.4509082,17z/data=!3m1!4b1!4m6!3m5!1s0x601cb500406e1fab:0xd7975499d21e7b54!8m2!3d35.468144099999996!4d137.4509082!16s%2Fg%2F11yh_9yqt7?hl=en",
+      "supports": "Agoda: photos/rating/rules|Maps: address/location/status|site: hotel info/policies/FAQ|Trip: pet/child rules",
+      "accessed": "2026-12-18"
+    },
+    {
+      "url": "https://www.superhotel.co.jp/s_hotels/nakatsugawa/",
+      "supports": "Agoda: photos/rating/rules|Maps: address/location/status|site: hotel info/policies/FAQ|Trip: pet/child rules",
+      "accessed": "2026-12-18"
+    },
+    {
+      "url": "https://www.trip.com/hotels/nakatsugawa-hotel-detail-134132125/super-hotel-gifu-nakatsugawa-natural-hot-spring",
+      "supports": "Agoda: photos/rating/rules|Maps: address/location/status|site: hotel info/policies/FAQ|Trip: pet/child rules",
+      "accessed": "2026-12-18"
+    }
+  ],
+  "verified_by": "Samin",
+  "verified_on": "2026-12-18",
+  "updated": "2026-12-18",
+  "notes": "Check-in from 15:00 / check-out until 10:00 (Agoda). 17.82 km from centre. Pets not allowed (Agoda). Trip.com: no pets. Plan check: no bookable plan returned on the checked dates. Trip.com checked; Booking.com unmatched. Extra point: ordinary hotel",
+  "name_en": "Super Hotel Gifu Nakatsugawa Natural Hot Springs",
+  "categories": [
+    "anime-pilgrimage",
+    "general"
+  ],
+  "prefecture": "Nagano",
+  "city": "Nagano",
+  "lat": 35.468144099999996,
+  "lng": 137.4509082,
+  "coord_source": "maps-link",
+  "agoda_hotel_id": 79105210,
+  "guest_rating": {
+    "platform": "Agoda",
+    "score": 8.6,
+    "reviews": 57,
+    "source_url": "https://www.agoda.com/super-hotel-gifu-nakatsugawa-natural-hot-springs/hotel/nakatsugawa-jp.html"
+  },
+  "booking": {
+    "booking_url": null,
+    "agoda_url": "https://www.agoda.com/super-hotel-gifu-nakatsugawa-natural-hot-springs/hotel/nakatsugawa-jp.html",
+    "trip_url": null,
+    "hotels_url": null
+  },
+  "anime_ids": [],
+  "listed_on_stay": false,
+  "pet_friendly": false,
+  "allows_children": true,
+  "is_capsule": false,
+  "children_note": "Agoda lists children of any age as welcome and Trip.com notes child fees may apply for children using existing beds. The property site says preschool children may co-sleep free but are counted toward room occupancy; the hotel asks guests to call to confirm.",
+  "gender_policy": "mixed",
+  "cluster_scores": [
+    {
+      "cluster_id": "c068",
+      "extra_direct": false,
+      "extra_points": 0
+    }
+  ],
+  "base_score": {
+    "D": 26.1,
+    "C": 0,
+    "A": 0,
+    "F": 0,
+    "R": 8.5,
+    "total": 34.6,
+    "computed_on": "2026-12-18"
+  }
+}

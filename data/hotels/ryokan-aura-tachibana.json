@@ -1,0 +1,75 @@
+{
+  "id": "ryokan-aura-tachibana",
+  "type": "hotel",
+  "country": "JP",
+  "status": "verified",
+  "sources": [
+    {
+      "url": "https://www.agoda.com/ryokan-aura-tachibana/hotel/hakone-jp.html",
+      "supports": "Agoda: photos/rating/times/house rules | Maps: address/category/location/open status | property site: pet/children rules",
+      "accessed": "2026-12-18"
+    },
+    {
+      "url": "https://www.google.com/maps/place/Aura+Tachibana/@35.2286976,139.1012346,17z/data=!3m1!4b1!4m6!3m5!1s0x6019a30b5feb92c1:0xcfc7b7b05e38d50d!8m2!3d35.2286976!4d139.1012346!16s%2Fg%2F1td42k1w?hl=en",
+      "supports": "Agoda: photos/rating/times/house rules | Maps: address/category/location/open status | property site: pet/children rules",
+      "accessed": "2026-12-18"
+    },
+    {
+      "url": "https://aura-tachibana.com/",
+      "supports": "Agoda: photos/rating/times/house rules | Maps: address/category/location/open status | property site: pet/children rules",
+      "accessed": "2026-12-18"
+    }
+  ],
+  "verified_by": "Samin",
+  "verified_on": "2026-12-18",
+  "updated": "2026-12-18",
+  "notes": "Check-in from 15:00 / check-out until 10:00 (Agoda). 0.55 km from centre. Agoda lists pets as not allowed. Agoda plan: Mori No Tachi Japanese Style Room - Non-Smoking (Max 2 adults); children allowed on plan; extra bed required for children. Policy: Agoda and property site checked. Extra point: ryokan",
+  "name_en": "Ryokan Aura Tachibana",
+  "categories": [
+    "anime-pilgrimage",
+    "ryokan"
+  ],
+  "prefecture": "Kanagawa",
+  "city": "Hakone",
+  "lat": 35.2286976,
+  "lng": 139.1012346,
+  "coord_source": "maps-link",
+  "agoda_hotel_id": 570076,
+  "guest_rating": {
+    "platform": "Agoda",
+    "score": 8.6,
+    "reviews": 877,
+    "source_url": "https://www.agoda.com/ryokan-aura-tachibana/hotel/hakone-jp.html"
+  },
+  "booking": {
+    "booking_url": null,
+    "agoda_url": "https://www.agoda.com/ryokan-aura-tachibana/hotel/hakone-jp.html",
+    "trip_url": null,
+    "hotels_url": null
+  },
+  "anime_ids": [
+    "neon-genesis-evangelion"
+  ],
+  "listed_on_stay": false,
+  "pet_friendly": false,
+  "allows_children": true,
+  "is_capsule": false,
+  "children_note": "Agoda lists children of all ages as welcome. The property site says the Kaze-no-Tachi open-air-bath rooms are adults-only, while the Mori-no-Tachi Japanese-style rooms welcome families with children; the private open-air bath is for ages 10 and over (ages 9 and under may not use it).",
+  "gender_policy": "mixed",
+  "cluster_scores": [
+    {
+      "cluster_id": "c040",
+      "extra_direct": false,
+      "extra_points": 2
+    }
+  ],
+  "base_score": {
+    "D": 34.7,
+    "C": 4.7,
+    "A": 14.5,
+    "F": 0,
+    "R": 11.1,
+    "total": 65,
+    "computed_on": "2026-12-18"
+  }
+}

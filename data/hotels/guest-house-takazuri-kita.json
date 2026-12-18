@@ -1,0 +1,76 @@
+{
+  "id": "guest-house-takazuri-kita",
+  "type": "hotel",
+  "country": "JP",
+  "status": "verified",
+  "sources": [
+    {
+      "url": "https://www.agoda.com/guest-house-takazuri-kita/hotel/takaoka-jp.html",
+      "supports": "Agoda: ID/rating/reviews/rules|Maps: location/status|site: policies",
+      "accessed": "2026-12-18"
+    },
+    {
+      "url": "https://www.google.com/maps/place/Takazuri+Guest+House/@36.4033722,136.9284529,17z/data=!3m1!4b1!4m6!3m5!1s0x5ff815c9e8a598c9:0xc5e5cde545181b48!8m2!3d36.4033722!4d136.9284529!16s%2Fg%2F11f3n9ftjb?hl=en",
+      "supports": "Agoda: ID/rating/reviews/rules|Maps: location/status|site: policies",
+      "accessed": "2026-12-18"
+    },
+    {
+      "url": "https://www.takazurikita.com/",
+      "supports": "Agoda: ID/rating/reviews/rules|Maps: location/status|site: policies",
+      "accessed": "2026-12-18"
+    }
+  ],
+  "verified_by": "Samin",
+  "verified_on": "2026-12-18",
+  "updated": "2026-12-18",
+  "notes": "Check-in and check-out times could not be confirmed on Agoda, the hotel website, Booking.com, Trip.com or Maps. 15.35 km from centre. Pets not allowed (Agoda). Plan: kids ok; extra bed needed. Booking.com/Trip.com unmatched. Extra point: ryokan",
+  "name_en": "Guest House Takazuri-KITA",
+  "name_jp": "ゲストハウス タカズーリ喜多",
+  "categories": [
+    "anime-pilgrimage",
+    "ryokan"
+  ],
+  "prefecture": "Gifu",
+  "city": "Hida",
+  "lat": 36.4033722,
+  "lng": 136.9284529,
+  "coord_source": "maps-link",
+  "agoda_hotel_id": 4631439,
+  "guest_rating": {
+    "platform": "Agoda",
+    "score": 9.5,
+    "reviews": 28,
+    "source_url": "https://www.agoda.com/guest-house-takazuri-kita/hotel/takaoka-jp.html"
+  },
+  "booking": {
+    "booking_url": null,
+    "agoda_url": "https://www.agoda.com/guest-house-takazuri-kita/hotel/takaoka-jp.html",
+    "trip_url": null,
+    "hotels_url": null
+  },
+  "anime_ids": [
+    "your-name"
+  ],
+  "listed_on_stay": false,
+  "pet_friendly": false,
+  "allows_children": true,
+  "is_capsule": false,
+  "children_note": "Agoda states children older than 4 years are welcome. Agoda: extra beds on request may cost.",
+  "gender_policy": "mixed",
+  "cluster_scores": [
+    {
+      "cluster_id": "c073",
+      "extra_direct": false,
+      "extra_points": 2
+    }
+  ],
+  "base_score": {
+    "D": 27.3,
+    "C": 0,
+    "A": 0,
+    "F": 0,
+    "R": 9.9,
+    "total": 37.2,
+    "computed_on": "2026-12-18"
+  }
+}

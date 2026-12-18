@@ -1,0 +1,75 @@
+{
+  "id": "hotel-avenue-chikugo",
+  "type": "hotel",
+  "country": "JP",
+  "status": "verified",
+  "sources": [
+    {
+      "url": "https://www.agoda.com/hotel-avenue-chikugo/hotel/yanagawa-jp.html",
+      "supports": "Agoda: photos/rating/rules|Maps: address/location/status|site: hotel info/policies/FAQ",
+      "accessed": "2026-12-18"
+    },
+    {
+      "url": "https://www.google.com/maps/place/Hotel+Avenue+Chikugo/@33.2095676,130.4991794,17z/data=!3m1!4b1!4m6!3m5!1s0x3541ae71bae007e1:0x691bd626a13a7786!8m2!3d33.2095676!4d130.4991794!16s%2Fg%2F1vfw9mbf?hl=en",
+      "supports": "Agoda: photos/rating/rules|Maps: address/location/status|site: hotel info/policies/FAQ",
+      "accessed": "2026-12-18"
+    },
+    {
+      "url": "https://www.avenue-chikugo.jp/",
+      "supports": "Agoda: photos/rating/rules|Maps: address/location/status|site: hotel info/policies/FAQ",
+      "accessed": "2026-12-18"
+    }
+  ],
+  "verified_by": "Samin",
+  "verified_on": "2026-12-18",
+  "updated": "2026-12-18",
+  "notes": "Check-in from 15:00 / check-out until 10:00 (Agoda). 4.38 km from centre. Pets not allowed (Agoda). Plan check: no bookable plan returned on the checked dates. Booking.com and Trip.com unmatched. Extra point: ordinary hotel",
+  "name_en": "Hotel Avenue Chikugo",
+  "name_jp": "ホテルアベニュー筑後",
+  "categories": [
+    "anime-pilgrimage",
+    "general"
+  ],
+  "prefecture": "Fukuoka",
+  "city": "Chikugo",
+  "lat": 33.2095676,
+  "lng": 130.4991794,
+  "coord_source": "maps-link",
+  "agoda_hotel_id": 11279418,
+  "guest_rating": {
+    "platform": "Agoda",
+    "score": 7.7,
+    "reviews": 198,
+    "source_url": "https://www.agoda.com/hotel-avenue-chikugo/hotel/yanagawa-jp.html"
+  },
+  "booking": {
+    "booking_url": null,
+    "agoda_url": "https://www.agoda.com/hotel-avenue-chikugo/hotel/yanagawa-jp.html",
+    "trip_url": null,
+    "hotels_url": null
+  },
+  "anime_ids": [
+    "demon-slayer"
+  ],
+  "listed_on_stay": false,
+  "pet_friendly": false,
+  "is_capsule": false,
+  "children_note": "No children policy or age rule found on Agoda, the hotel website, Booking.com, Trip.com or Maps.",
+  "gender_policy": "mixed",
+  "cluster_scores": [
+    {
+      "cluster_id": "c071",
+      "extra_direct": false,
+      "extra_points": 0
+    }
+  ],
+  "base_score": {
+    "D": 32.8,
+    "C": 1.4,
+    "A": 8,
+    "F": 0,
+    "R": 7,
+    "total": 49.2,
+    "computed_on": "2026-12-18"
+  }
+}

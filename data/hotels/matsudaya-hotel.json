@@ -1,0 +1,81 @@
+{
+  "id": "matsudaya-hotel",
+  "type": "hotel",
+  "country": "JP",
+  "status": "verified",
+  "sources": [
+    {
+      "url": "https://www.agoda.com/matsudaya-hotel/hotel/yamaguchi-jp.html",
+      "supports": "Agoda: photos/rating/rules|Maps: address/location/status|site: hotel info/policies/FAQ|Trip: pet/child rules",
+      "accessed": "2026-12-18"
+    },
+    {
+      "url": "https://www.google.com/maps/place/Matsudaya+Hotel/@34.165190599999995,131.4572691,17z/data=!3m1!4b1!4m6!3m5!1s0x3544974925c7591b:0x47e55ca2d4a1f894!8m2!3d34.165190599999995!4d131.4572691!16s%2Fg%2F1v5_76my?hl=en",
+      "supports": "Agoda: photos/rating/rules|Maps: address/location/status|site: hotel info/policies/FAQ|Trip: pet/child rules",
+      "accessed": "2026-12-18"
+    },
+    {
+      "url": "https://www.matsudayahotel.co.jp/",
+      "supports": "Agoda: photos/rating/rules|Maps: address/location/status|site: hotel info/policies/FAQ|Trip: pet/child rules",
+      "accessed": "2026-12-18"
+    },
+    {
+      "url": "https://www.trip.com/hotels/yamaguchi-hotel-detail-1489949/matsudaya-hotel",
+      "supports": "Agoda: photos/rating/rules|Maps: address/location/status|site: hotel info/policies/FAQ|Trip: pet/child rules",
+      "accessed": "2026-12-18"
+    }
+  ],
+  "verified_by": "Samin",
+  "verified_on": "2026-12-18",
+  "updated": "2026-12-18",
+  "notes": "Check-in from 16:00 / check-out until 10:00 (Agoda). 28.96 km from centre. Agoda and Booking.com state pets are not allowed; the property FAQ also says pets are not accepted and guests bringing pets must care for them in their car. Plan check: no bookable plan returned on the checked dates. Trip.com checked; Booking.com unmatched. Extra point: strong ryokan",
+  "name_en": "Matsudaya Hotel",
+  "name_jp": "松田屋ホテル",
+  "categories": [
+    "anime-pilgrimage",
+    "ryokan"
+  ],
+  "prefecture": "Yamaguchi",
+  "city": "Ube",
+  "lat": 34.165190599999995,
+  "lng": 131.4572691,
+  "coord_source": "maps-link",
+  "agoda_hotel_id": 297022,
+  "guest_rating": {
+    "platform": "Agoda",
+    "score": 9.2,
+    "reviews": 61,
+    "source_url": "https://www.agoda.com/matsudaya-hotel/hotel/yamaguchi-jp.html"
+  },
+  "booking": {
+    "booking_url": null,
+    "agoda_url": "https://www.agoda.com/matsudaya-hotel/hotel/yamaguchi-jp.html",
+    "trip_url": null,
+    "hotels_url": null
+  },
+  "anime_ids": [
+    "neon-genesis-evangelion"
+  ],
+  "listed_on_stay": false,
+  "pet_friendly": false,
+  "allows_children": true,
+  "is_capsule": false,
+  "children_note": "Agoda and Booking.com welcome children of all ages. The property site charges junior-high students and older adult rates; elementary-school children pay 70% with adult kaiseki meals and bedding or 50% with child meals and bedding; preschool children pay a JPY 1,650 facility fee plus actual meal/bedding charges (child dinner JPY 4,620; breakfast JPY 1,056; futon JPY 1,650).",
+  "gender_policy": "mixed",
+  "cluster_scores": [
+    {
+      "cluster_id": "c069",
+      "extra_direct": false,
+      "extra_points": 3
+    }
+  ],
+  "base_score": {
+    "D": 20.5,
+    "C": 0,
+    "A": 0,
+    "F": 0,
+    "R": 10.7,
+    "total": 31.2,
+    "computed_on": "2026-12-18"
+  }
+}

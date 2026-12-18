@@ -1,0 +1,74 @@
+{
+  "id": "miharaya-ryokan",
+  "type": "hotel",
+  "country": "JP",
+  "status": "verified",
+  "sources": [
+    {
+      "url": "https://www.agoda.com/miharaya-ryokan/hotel/seki-jp.html",
+      "supports": "Agoda: ID/rating/reviews/rules|Maps: location/status|site: policies",
+      "accessed": "2026-12-18"
+    },
+    {
+      "url": "https://www.google.com/maps/place/Miharaya+Ryokan/@35.7502906,136.9582603,17z/data=!3m1!4b1!4m6!3m5!1s0x6002f06a5b984177:0xad86a2d92bdc8831!8m2!3d35.7502906!4d136.9582603!16s%2Fg%2F1tj2by07?hl=en",
+      "supports": "Agoda: ID/rating/reviews/rules|Maps: location/status|site: policies",
+      "accessed": "2026-12-18"
+    },
+    {
+      "url": "https://gujo-miharaya.com/",
+      "supports": "Agoda: ID/rating/reviews/rules|Maps: location/status|site: policies",
+      "accessed": "2026-12-18"
+    }
+  ],
+  "verified_by": "Samin",
+  "verified_on": "2026-12-18",
+  "updated": "2026-12-18",
+  "notes": "Check-in from 15:00 / out 10:00 (Agoda). 13.15 km from centre. Pets not allowed (Agoda). Plan: kids ok; extra bed needed. Booking.com/Trip.com unmatched. Extra point: strong ryokan",
+  "name_en": "Miharaya Ryokan",
+  "name_jp": "みはらや旅館",
+  "categories": [
+    "anime-pilgrimage",
+    "ryokan"
+  ],
+  "prefecture": "Gifu",
+  "city": "Gero",
+  "lat": 35.7502906,
+  "lng": 136.9582603,
+  "coord_source": "maps-link",
+  "agoda_hotel_id": 812218,
+  "guest_rating": {
+    "platform": "Agoda",
+    "score": 9,
+    "reviews": 139,
+    "source_url": "https://www.agoda.com/miharaya-ryokan/hotel/seki-jp.html"
+  },
+  "booking": {
+    "booking_url": null,
+    "agoda_url": "https://www.agoda.com/miharaya-ryokan/hotel/seki-jp.html",
+    "trip_url": null,
+    "hotels_url": null
+  },
+  "anime_ids": [],
+  "listed_on_stay": false,
+  "pet_friendly": false,
+  "allows_children": true,
+  "is_capsule": false,
+  "children_note": "Agoda: all ages welcome. no cots; no extra beds.",
+  "gender_policy": "mixed",
+  "cluster_scores": [
+    {
+      "cluster_id": "c074",
+      "extra_direct": false,
+      "extra_points": 3
+    }
+  ],
+  "base_score": {
+    "D": 28.4,
+    "C": 1.5,
+    "A": 20,
+    "F": 0,
+    "R": 11.6,
+    "total": 61.5,
+    "computed_on": "2026-12-18"
+  }
+}

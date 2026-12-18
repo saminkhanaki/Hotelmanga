@@ -1,0 +1,86 @@
+{
+  "id": "hotel-new-otani-saga",
+  "type": "hotel",
+  "country": "JP",
+  "status": "verified",
+  "sources": [
+    {
+      "url": "https://www.agoda.com/hotel-new-otani-saga/hotel/saga-jp.html",
+      "supports": "Agoda: photos/rating/rules|Maps: address/location/status|site: hotel info/policies/FAQ|Booking: pet/child rules|Trip: pet/child rules",
+      "accessed": "2026-12-18"
+    },
+    {
+      "url": "https://www.google.com/maps/place/Hotel+New+Otani+Saga/@33.249409799999995,130.295721,17z/data=!3m1!4b1!4m6!3m5!1s0x3541ca645e3ce915:0x721a6fddfad4367b!8m2!3d33.249409799999995!4d130.295721!16s%2Fg%2F1tcwth_g?hl=en",
+      "supports": "Agoda: photos/rating/rules|Maps: address/location/status|site: hotel info/policies/FAQ|Booking: pet/child rules|Trip: pet/child rules",
+      "accessed": "2026-12-18"
+    },
+    {
+      "url": "https://www.kys-newotani.co.jp/saga/",
+      "supports": "Agoda: photos/rating/rules|Maps: address/location/status|site: hotel info/policies/FAQ|Booking: pet/child rules|Trip: pet/child rules",
+      "accessed": "2026-12-18"
+    },
+    {
+      "url": "https://www.booking.com/hotel/jp/new-otani-saga.html",
+      "supports": "Agoda: photos/rating/rules|Maps: address/location/status|site: hotel info/policies/FAQ|Booking: pet/child rules|Trip: pet/child rules",
+      "accessed": "2026-12-18"
+    },
+    {
+      "url": "https://www.trip.com/hotels/saga-hotel-detail-703889/hotel-new-otani-saga",
+      "supports": "Agoda: photos/rating/rules|Maps: address/location/status|site: hotel info/policies/FAQ|Booking: pet/child rules|Trip: pet/child rules",
+      "accessed": "2026-12-18"
+    }
+  ],
+  "verified_by": "Samin",
+  "verified_on": "2026-12-18",
+  "updated": "2026-12-18",
+  "notes": "Check-in from 14:00 / check-out until 11:00 (Agoda). 18.52 km from centre. Pets not allowed (Agoda). Booking.com: no pets. Trip.com: no pets. Plan check: Double Room with Small Double Bed - Non-Smoking (Max 2 adults); children accepted; extra bed required for children. Booking.com and Trip.com checked. Extra point: ordinary hotel",
+  "name_en": "Hotel New Otani Saga",
+  "name_jp": "ホテルニューオータニ佐賀",
+  "categories": [
+    "anime-pilgrimage",
+    "general"
+  ],
+  "prefecture": "Fukuoka",
+  "city": "Chikugo",
+  "lat": 33.249409799999995,
+  "lng": 130.295721,
+  "coord_source": "maps-link",
+  "agoda_hotel_id": 51443,
+  "guest_rating": {
+    "platform": "Agoda",
+    "score": 8.2,
+    "reviews": 1996,
+    "source_url": "https://www.agoda.com/hotel-new-otani-saga/hotel/saga-jp.html"
+  },
+  "booking": {
+    "booking_url": null,
+    "agoda_url": "https://www.agoda.com/hotel-new-otani-saga/hotel/saga-jp.html",
+    "trip_url": null,
+    "hotels_url": null
+  },
+  "anime_ids": [
+    "demon-slayer"
+  ],
+  "listed_on_stay": false,
+  "pet_friendly": false,
+  "allows_children": true,
+  "is_capsule": false,
+  "children_note": "Agoda: children of any age welcome. Agoda: extra beds may be available on request and may cost extra. Booking.com charges ages 7+ as adults. Booking.com extra-bed/crib note: The number of cribs allowed depends on the option you choose. Check your selected option for more info. There are no extra beds available at this prop. Trip.com: For all room types, extra beds cannot be added. Crib policies vary according to room type. Please refer to the relevant room type policy.",
+  "gender_policy": "mixed",
+  "cluster_scores": [
+    {
+      "cluster_id": "c071",
+      "extra_direct": false,
+      "extra_points": 0
+    }
+  ],
+  "base_score": {
+    "D": 25.7,
+    "C": 0,
+    "A": 0,
+    "F": 0,
+    "R": 9.4,
+    "total": 35.2,
+    "computed_on": "2026-12-18"
+  }
+}

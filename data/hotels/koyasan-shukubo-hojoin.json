@@ -1,0 +1,79 @@
+{
+  "id": "koyasan-shukubo-hojoin",
+  "type": "hotel",
+  "country": "JP",
+  "status": "verified",
+  "sources": [
+    {
+      "url": "https://www.agoda.com/h35444864/hotel/koya-jp.html",
+      "supports": "Agoda: photos/rating/rules/times|Maps: address/location/open status|Booking: pet/child rules|Trip: pet/child rules",
+      "accessed": "2026-12-18"
+    },
+    {
+      "url": "https://www.google.com/maps/place/%E9%AB%98%E9%87%8E%E5%B1%B1+%E5%AE%BF%E5%9D%8A+%E5%AE%9D%E5%9F%8E%E9%99%A2+-Koyasan+Shukubo+Hojoin-/@34.2150192,135.5794678,17z/data=!3m1!4b1!4m6!3m5!1s0x6007270c8aa048b3:0xc00116ce66929473!8m2!3d34.2150192!4d135.5794678!16s%2Fg%2F11p7l57yxt?hl=en",
+      "supports": "Agoda: photos/rating/rules/times|Maps: address/location/open status|Booking: pet/child rules|Trip: pet/child rules",
+      "accessed": "2026-12-18"
+    },
+    {
+      "url": "https://www.booking.com/hotel/jp/gao-ye-shan-su-fang-bao-cheng-yuan.html",
+      "supports": "Agoda: photos/rating/rules/times|Maps: address/location/open status|Booking: pet/child rules|Trip: pet/child rules",
+      "accessed": "2026-12-18"
+    },
+    {
+      "url": "https://www.trip.com/hotels/koya-hotel-detail-129927984/koyasan-shukubo-hojo-in",
+      "supports": "Agoda: photos/rating/rules/times|Maps: address/location/open status|Booking: pet/child rules|Trip: pet/child rules",
+      "accessed": "2026-12-18"
+    }
+  ],
+  "verified_by": "Samin",
+  "verified_on": "2026-12-18",
+  "updated": "2026-12-18",
+  "notes": "Check-in from 15:00 / check-out until 09:00 (Agoda). 0.41 km from centre. Agoda lists pets as not allowed. Booking.com also states pets are not allowed. Agoda plan check: Economy Twin Room with Shared Bathroom (Max 2 adults); the property rule bars children so plan child flags are not used. Booking.com and Trip.com checked. No usable official site on Maps. Extra point: strong ryokan",
+  "name_en": "高野山 宿坊 宝城院 -Koyasan Shukubo Hojoin-",
+  "name_jp": "高野山 宿坊 宝城院",
+  "categories": [
+    "anime-pilgrimage",
+    "ryokan"
+  ],
+  "prefecture": "Wakayama",
+  "city": "Koya",
+  "lat": 34.2150192,
+  "lng": 135.5794678,
+  "coord_source": "maps-link",
+  "agoda_hotel_id": 35444864,
+  "guest_rating": {
+    "platform": "Agoda",
+    "score": 8.8,
+    "reviews": 19,
+    "source_url": "https://www.agoda.com/h35444864/hotel/koya-jp.html"
+  },
+  "booking": {
+    "booking_url": null,
+    "agoda_url": "https://www.agoda.com/h35444864/hotel/koya-jp.html",
+    "trip_url": null,
+    "hotels_url": null
+  },
+  "anime_ids": [],
+  "listed_on_stay": false,
+  "pet_friendly": false,
+  "allows_children": false,
+  "is_capsule": false,
+  "children_note": "Agoda and Booking.com state children are not allowed at this property; Booking.com lists cribs and extra beds as unavailable.",
+  "gender_policy": "mixed",
+  "cluster_scores": [
+    {
+      "cluster_id": "c054",
+      "extra_direct": false,
+      "extra_points": 3
+    }
+  ],
+  "base_score": {
+    "D": 34.8,
+    "C": 1.5,
+    "A": 20,
+    "F": 0,
+    "R": 7.2,
+    "total": 63.5,
+    "computed_on": "2026-12-18"
+  }
+}

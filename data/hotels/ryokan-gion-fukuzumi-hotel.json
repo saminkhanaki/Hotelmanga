@@ -18,11 +18,31 @@
       "url": "https://www.gion-fukuzumi.com/",
       "supports": "Agoda: rooms/photos/house rules | Maps: address/category/location | hotel website: house rules",
       "accessed": "2026-12-17"
+    },
+    {
+      "url": "https://www.google.com/maps/place/Kyoto+Gion+Hotel/@35.0048944,135.7753442,17z/data=!3m1!4b1!4m6!3m5!1s0x600109e81b56a121:0x535cde312f9b01f8!8m2!3d35.0048944!4d135.7753442!16s%2Fg%2F11ry7wqrv7?hl=en",
+      "supports": "Agoda: photos/rating/rules|Maps: address/open status|site: hotel info|Booking: rules|Trip: rules",
+      "accessed": "2026-12-18"
+    },
+    {
+      "url": "https://www.kyotogionhotel.top/ja",
+      "supports": "Agoda: photos/rating/rules|Maps: address/open status|site: hotel info|Booking: rules|Trip: rules",
+      "accessed": "2026-12-18"
+    },
+    {
+      "url": "https://www.booking.com/hotel/jp/kyoto-gion-jing-du-fu-jing-du-shi-dong-shan-qu-qing-ben-ting.html",
+      "supports": "Agoda: photos/rating/rules|Maps: address/open status|site: hotel info|Booking: rules|Trip: rules",
+      "accessed": "2026-12-18"
+    },
+    {
+      "url": "https://www.trip.com/hotels/kyoto-hotel-detail-135231927/apartment-hotel-11-kyoto-gion",
+      "supports": "Agoda: photos/rating/rules|Maps: address/open status|site: hotel info|Booking: rules|Trip: rules",
+      "accessed": "2026-12-18"
     }
   ],
   "verified_by": "Samin",
-  "verified_on": "2026-12-17",
-  "updated": "2026-12-17",
+  "verified_on": "2026-12-18",
+  "updated": "2026-12-18",
   "notes": "Check-in from 16:00 / check-out until 10:00 (Agoda). 0.70 km from centre. Second source: hotel website checked. Agoda lists a smoke-free property. Extra point: strong ryokan",
   "name_en": "Ryokan Gion Fukuzumi Hotel",
   "categories": [
@@ -54,13 +74,18 @@
   "pet_friendly": false,
   "allows_children": true,
   "is_capsule": false,
-  "children_note": "Agoda lists children of any age as welcome.",
+  "children_note": "Agoda lists children of any age as welcome. Booking.com states children aged 12 and above are charged as adults. Booking.com lists cribs and extra beds as unavailable.",
   "gender_policy": "mixed",
   "cluster_scores": [
     {
       "cluster_id": "c016",
       "extra_direct": false,
       "extra_points": 3
+    },
+    {
+      "cluster_id": "c064",
+      "extra_direct": false,
+      "extra_points": 2
     }
   ],
   "base_score": {

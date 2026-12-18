@@ -1,0 +1,73 @@
+{
+  "id": "kozaemon",
+  "type": "hotel",
+  "country": "JP",
+  "status": "verified",
+  "sources": [
+    {
+      "url": "https://www.agoda.com/kozaemon/hotel/seki-jp.html",
+      "supports": "Agoda: ID/rating/reviews/rules|Maps: location/status|site: policies",
+      "accessed": "2026-12-18"
+    },
+    {
+      "url": "https://www.google.com/maps/place/%E5%AE%BFCafe%E3%83%AC%E3%83%B3%E3%82%BF%E3%83%AB+%E5%B0%8F%E5%B7%A6%E3%82%A8%E9%96%80/@35.9491531,136.8795744,17z/data=!3m1!4b1!4m6!3m5!1s0x600288e1e8a0991f:0x1ccbf01c00f932c!8m2!3d35.9491531!4d136.8795744!16s%2Fg%2F1tjxfkx5?hl=en",
+      "supports": "Agoda: ID/rating/reviews/rules|Maps: location/status|site: policies",
+      "accessed": "2026-12-18"
+    },
+    {
+      "url": "https://www.kozaemon.gr.jp/",
+      "supports": "Agoda: ID/rating/reviews/rules|Maps: location/status|site: policies",
+      "accessed": "2026-12-18"
+    }
+  ],
+  "verified_by": "Samin",
+  "verified_on": "2026-12-18",
+  "updated": "2026-12-18",
+  "notes": "Check-in from 16:00 / out 10:00 (Agoda). 27.46 km from centre. Pets not allowed (Agoda). Plan: kids ok; extra bed needed. Booking.com/Trip.com unmatched. Extra point: ordinary hotel",
+  "name_en": "Kozaemon",
+  "categories": [
+    "anime-pilgrimage",
+    "general"
+  ],
+  "prefecture": "Gifu",
+  "city": "Gero",
+  "lat": 35.9491531,
+  "lng": 136.8795744,
+  "coord_source": "maps-link",
+  "agoda_hotel_id": 2834400,
+  "guest_rating": {
+    "platform": "Agoda",
+    "score": 8.5,
+    "reviews": 63,
+    "source_url": "https://www.agoda.com/kozaemon/hotel/seki-jp.html"
+  },
+  "booking": {
+    "booking_url": null,
+    "agoda_url": "https://www.agoda.com/kozaemon/hotel/seki-jp.html",
+    "trip_url": null,
+    "hotels_url": null
+  },
+  "anime_ids": [],
+  "listed_on_stay": false,
+  "pet_friendly": false,
+  "allows_children": true,
+  "is_capsule": false,
+  "children_note": "Agoda: all ages welcome. Agoda: extra beds on request may cost.",
+  "gender_policy": "mixed",
+  "cluster_scores": [
+    {
+      "cluster_id": "c074",
+      "extra_direct": false,
+      "extra_points": 0
+    }
+  ],
+  "base_score": {
+    "D": 21.3,
+    "C": 0,
+    "A": 0,
+    "F": 0,
+    "R": 8.4,
+    "total": 29.7,
+    "computed_on": "2026-12-18"
+  }
+}

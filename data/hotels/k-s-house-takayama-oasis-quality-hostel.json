@@ -1,0 +1,76 @@
+{
+  "id": "k-s-house-takayama-oasis-quality-hostel",
+  "type": "hotel",
+  "country": "JP",
+  "status": "verified",
+  "sources": [
+    {
+      "url": "https://www.agoda.com/k-s-house-takayama-oasis-quality-hostel_2/hotel/takayama-jp.html",
+      "supports": "Agoda: ID/rating/reviews/rules|Maps: location/status|site: policies",
+      "accessed": "2026-12-18"
+    },
+    {
+      "url": "https://www.google.com/maps/place/K%27s+House+Takayama+Oasis/@36.1425179,137.2526878,17z/data=!3m1!4b1!4m6!3m5!1s0x6002bb28327696f7:0x1d068e7b409fb9c0!8m2!3d36.1425179!4d137.2526878!16s%2Fg%2F11by_f7vhv?hl=en",
+      "supports": "Agoda: ID/rating/reviews/rules|Maps: location/status|site: policies",
+      "accessed": "2026-12-18"
+    },
+    {
+      "url": "https://kshouse.jp/takayama-oasis-e/index.html",
+      "supports": "Agoda: ID/rating/reviews/rules|Maps: location/status|site: policies",
+      "accessed": "2026-12-18"
+    }
+  ],
+  "verified_by": "Samin",
+  "verified_on": "2026-12-18",
+  "updated": "2026-12-18",
+  "notes": "Check-in from 15:00 / out 11:00 (Agoda). 26.59 km from centre. Pets not allowed (Agoda). Plan: kids ok; age 0 free on plan; extra bed needed. Booking.com/Trip.com unmatched. Extra point: ryokan",
+  "name_en": "K's House Takayama Oasis - Quality Hostel",
+  "name_jp": "クオリティホステル ケイズハウス高山オアシス 高山",
+  "categories": [
+    "anime-pilgrimage",
+    "ryokan"
+  ],
+  "prefecture": "Gifu",
+  "city": "Hida",
+  "lat": 36.1425179,
+  "lng": 137.2526878,
+  "coord_source": "maps-link",
+  "agoda_hotel_id": 1163240,
+  "guest_rating": {
+    "platform": "Agoda",
+    "score": 9.2,
+    "reviews": 1238,
+    "source_url": "https://www.agoda.com/k-s-house-takayama-oasis-quality-hostel_2/hotel/takayama-jp.html"
+  },
+  "booking": {
+    "booking_url": null,
+    "agoda_url": "https://www.agoda.com/k-s-house-takayama-oasis-quality-hostel_2/hotel/takayama-jp.html",
+    "trip_url": null,
+    "hotels_url": null
+  },
+  "anime_ids": [
+    "your-name"
+  ],
+  "listed_on_stay": false,
+  "pet_friendly": false,
+  "allows_children": true,
+  "is_capsule": false,
+  "children_note": "Agoda: all ages welcome. Agoda band Infant 0-0: free using existing bedding; cot may cost, subject to availability.; Agoda band Children 1-0 : Stay for free if using existing bedding.;",
+  "gender_policy": "mixed",
+  "cluster_scores": [
+    {
+      "cluster_id": "c073",
+      "extra_direct": false,
+      "extra_points": 2
+    }
+  ],
+  "base_score": {
+    "D": 32.4,
+    "C": 14.7,
+    "A": 12,
+    "F": 0,
+    "R": 13.7,
+    "total": 72.9,
+    "computed_on": "2026-12-18"
+  }
+}

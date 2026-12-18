@@ -1,0 +1,80 @@
+{
+  "id": "hotel-day-by-day",
+  "type": "hotel",
+  "country": "JP",
+  "status": "verified",
+  "sources": [
+    {
+      "url": "https://www.agoda.com/hotel-day-by-day-h12553760/hotel/hamamatsu-jp.html",
+      "supports": "Agoda: rooms/photos/rating/rules/times|Maps: address/category/location/open status|property site: hotel info and policies|Booking.com: house rules/pet/child rules",
+      "accessed": "2026-12-18"
+    },
+    {
+      "url": "https://www.google.com/maps/place/Hotel+daybyday/@34.7069818,137.7413738,17z/data=!3m1!4b1!4m6!3m5!1s0x601ade7461a6774d:0x93500dd6ab7460f8!8m2!3d34.7069818!4d137.7413738!16s%2Fg%2F1tcxpr3d?hl=en",
+      "supports": "Agoda: rooms/photos/rating/rules/times|Maps: address/category/location/open status|property site: hotel info and policies|Booking.com: house rules/pet/child rules",
+      "accessed": "2026-12-18"
+    },
+    {
+      "url": "https://hotel-daybyday.sala.jp/",
+      "supports": "Agoda: rooms/photos/rating/rules/times|Maps: address/category/location/open status|property site: hotel info and policies|Booking.com: house rules/pet/child rules",
+      "accessed": "2026-12-18"
+    },
+    {
+      "url": "https://www.booking.com/hotel/jp/hotel-day-by-day.html?lang=en-us",
+      "supports": "Agoda: rooms/photos/rating/rules/times|Maps: address/category/location/open status|property site: hotel info and policies|Booking.com: house rules/pet/child rules",
+      "accessed": "2026-12-18"
+    }
+  ],
+  "verified_by": "Samin",
+  "verified_on": "2026-12-18",
+  "updated": "2026-12-18",
+  "notes": "Check-in from 15:00 / check-out until 10:00 (Agoda). 24.39 km from centre. Agoda lists pets as not allowed. Booking.com also states pets are not allowed. Agoda plan check: Single Room - Smoking (Max 1 adult); the property rule bars children so plan child flags are not used. Booking.com checked; Trip.com unmatched. Extra point: design theme",
+  "name_en": "Hotel day by day",
+  "categories": [
+    "anime-pilgrimage",
+    "character-themed"
+  ],
+  "prefecture": "Shizuoka",
+  "city": "Kakegawa",
+  "lat": 34.7069818,
+  "lng": 137.7413738,
+  "coord_source": "maps-link",
+  "agoda_hotel_id": 12553760,
+  "guest_rating": {
+    "platform": "Agoda",
+    "score": 8.4,
+    "reviews": 55,
+    "source_url": "https://www.agoda.com/hotel-day-by-day-h12553760/hotel/hamamatsu-jp.html"
+  },
+  "booking": {
+    "booking_url": null,
+    "agoda_url": "https://www.agoda.com/hotel-day-by-day-h12553760/hotel/hamamatsu-jp.html",
+    "trip_url": null,
+    "hotels_url": null
+  },
+  "anime_ids": [
+    "hyouka"
+  ],
+  "listed_on_stay": false,
+  "pet_friendly": false,
+  "allows_children": false,
+  "is_capsule": false,
+  "children_note": "Agoda states that children are not allowed at this property. Booking.com lists children as not allowed. Booking.com lists cribs and extra beds as unavailable.",
+  "gender_policy": "mixed",
+  "cluster_scores": [
+    {
+      "cluster_id": "c049",
+      "extra_direct": false,
+      "extra_points": 1
+    }
+  ],
+  "base_score": {
+    "D": 22.8,
+    "C": 0,
+    "A": 0,
+    "F": 0,
+    "R": 7.8,
+    "total": 30.6,
+    "computed_on": "2026-12-18"
+  }
+}

@@ -1,0 +1,76 @@
+{
+  "id": "super-hotel-yamagata-sakurambo-higashine-station-front",
+  "type": "hotel",
+  "country": "JP",
+  "status": "verified",
+  "sources": [
+    {
+      "url": "https://www.agoda.com/super-hotel-yamagata-sakurambo-higashine-station-front/hotel/higashine-jp.html",
+      "supports": "Agoda: ID/rating/reviews/rules|Maps: location/status|site: policies",
+      "accessed": "2026-12-18"
+    },
+    {
+      "url": "https://www.google.com/maps/place/SUPER+HOTEL+SAKURANBO+HIGASHINE/@38.4284129,140.3851713,17z/data=!3m1!4b1!4m6!3m5!1s0x5f8bdc8da149be77:0x47222d185af56736!8m2!3d38.4284129!4d140.3851713!16s%2Fg%2F11fjtw6j6f?hl=en",
+      "supports": "Agoda: ID/rating/reviews/rules|Maps: location/status|site: policies",
+      "accessed": "2026-12-18"
+    },
+    {
+      "url": "https://www.superhotel.co.jp/s_hotels/higashine/",
+      "supports": "Agoda: ID/rating/reviews/rules|Maps: location/status|site: policies",
+      "accessed": "2026-12-18"
+    }
+  ],
+  "verified_by": "Samin",
+  "verified_on": "2026-12-18",
+  "updated": "2026-12-18",
+  "notes": "Check-in from 15:00 / out 10:00 (Agoda). 8.57 km from centre. Pets not allowed (Agoda). Plan: kids not allowed on plan; age 0 free on plan; extra bed needed. Booking.com/Trip.com unmatched. Extra point: ordinary hotel",
+  "name_en": "Super Hotel Yamagata Sakurambo-Higashine Station Front",
+  "name_jp": "スーパーホテル山形・さくらんぼ東根駅前",
+  "categories": [
+    "anime-pilgrimage",
+    "general"
+  ],
+  "prefecture": "Yamagata",
+  "city": "Obanazawa",
+  "lat": 38.4284129,
+  "lng": 140.3851713,
+  "coord_source": "maps-link",
+  "agoda_hotel_id": 23138645,
+  "guest_rating": {
+    "platform": "Agoda",
+    "score": 8.8,
+    "reviews": 583,
+    "source_url": "https://www.agoda.com/super-hotel-yamagata-sakurambo-higashine-station-front/hotel/higashine-jp.html"
+  },
+  "booking": {
+    "booking_url": null,
+    "agoda_url": "https://www.agoda.com/super-hotel-yamagata-sakurambo-higashine-station-front/hotel/higashine-jp.html",
+    "trip_url": null,
+    "hotels_url": null
+  },
+  "anime_ids": [
+    "spirited-away"
+  ],
+  "listed_on_stay": false,
+  "pet_friendly": false,
+  "allows_children": true,
+  "is_capsule": false,
+  "children_note": "Agoda: all ages welcome. no extra beds.",
+  "gender_policy": "mixed",
+  "cluster_scores": [
+    {
+      "cluster_id": "c075",
+      "extra_direct": false,
+      "extra_points": 0
+    }
+  ],
+  "base_score": {
+    "D": 30.7,
+    "C": 0,
+    "A": 0,
+    "F": 0,
+    "R": 12,
+    "total": 42.7,
+    "computed_on": "2026-12-18"
+  }
+}

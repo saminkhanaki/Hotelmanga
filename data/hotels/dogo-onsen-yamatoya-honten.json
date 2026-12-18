@@ -1,0 +1,75 @@
+{
+  "id": "dogo-onsen-yamatoya-honten",
+  "type": "hotel",
+  "country": "JP",
+  "status": "verified",
+  "sources": [
+    {
+      "url": "https://www.agoda.com/dogo-onsen-yamatoya-honten_2/hotel/matsuyama-jp.html",
+      "supports": "Agoda: photos/rating/times/house rules | Maps: address/category/location/open status | property site: pet/children rules",
+      "accessed": "2026-12-18"
+    },
+    {
+      "url": "https://www.google.com/maps/place/Yamatoya+Honten/@33.8528339,132.78613959999998,17z/data=!3m1!4b1!4m6!3m5!1s0x354fe678a2ec2e8b:0x7198e7d718edd820!8m2!3d33.8528339!4d132.78613959999998!16s%2Fg%2F1td4s2fl?hl=en",
+      "supports": "Agoda: photos/rating/times/house rules | Maps: address/category/location/open status | property site: pet/children rules",
+      "accessed": "2026-12-18"
+    },
+    {
+      "url": "https://www.yamatoyahonten.com/en/",
+      "supports": "Agoda: photos/rating/times/house rules | Maps: address/category/location/open status | property site: pet/children rules",
+      "accessed": "2026-12-18"
+    }
+  ],
+  "verified_by": "Samin",
+  "verified_on": "2026-12-18",
+  "updated": "2026-12-18",
+  "notes": "Check-in from 15:00 / check-out until 10:00 (Agoda). 0.18 km from centre. Agoda lists pets as not allowed. Agoda plan: Japanese Style Room for 5 People (Max 2 adults); children allowed on plan; extra bed required for children. Policy: Agoda and property site checked. Extra point: strong ryokan",
+  "name_en": "Dogo Onsen Yamatoya Honten",
+  "categories": [
+    "anime-pilgrimage",
+    "ryokan"
+  ],
+  "prefecture": "Ehime",
+  "city": "Matsuyama",
+  "lat": 33.8528339,
+  "lng": 132.78613959999998,
+  "coord_source": "maps-link",
+  "agoda_hotel_id": 4878549,
+  "guest_rating": {
+    "platform": "Agoda",
+    "score": 9.2,
+    "reviews": 1705,
+    "source_url": "https://www.agoda.com/dogo-onsen-yamatoya-honten_2/hotel/matsuyama-jp.html"
+  },
+  "booking": {
+    "booking_url": null,
+    "agoda_url": "https://www.agoda.com/dogo-onsen-yamatoya-honten_2/hotel/matsuyama-jp.html",
+    "trip_url": null,
+    "hotels_url": null
+  },
+  "anime_ids": [
+    "spirited-away"
+  ],
+  "listed_on_stay": false,
+  "pet_friendly": false,
+  "allows_children": true,
+  "is_capsule": false,
+  "children_note": "Agoda lists children of any age as welcome. Agoda adds: infants under 1 year stay free when sharing existing bedding; a cot or crib may be requested subject to availability; children aged 1 and older require an extra bed; an extra bed carries an additional charge.",
+  "gender_policy": "mixed",
+  "cluster_scores": [
+    {
+      "cluster_id": "c039",
+      "extra_direct": false,
+      "extra_points": 3
+    }
+  ],
+  "base_score": {
+    "D": 34.9,
+    "C": 3,
+    "A": 20,
+    "F": 0,
+    "R": 13.7,
+    "total": 71.6,
+    "computed_on": "2026-12-18"
+  }
+}

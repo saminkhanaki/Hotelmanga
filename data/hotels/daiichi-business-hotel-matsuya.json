@@ -1,0 +1,76 @@
+{
+  "id": "daiichi-business-hotel-matsuya",
+  "type": "hotel",
+  "country": "JP",
+  "status": "verified",
+  "sources": [
+    {
+      "url": "https://www.agoda.com/daiichi-business-hotel-matsuya/hotel/ehime-jp.html",
+      "supports": "Agoda: photos/rating/times/house rules | Maps: address/category/location/open status | property site: pet/children rules",
+      "accessed": "2026-12-18"
+    },
+    {
+      "url": "https://www.google.com/maps/place/Daiichi+Business+Hotel+Matsuya/@33.3626973,132.51379939999998,17z/data=!3m1!4b1!4m6!3m5!1s0x354587ccf93576ab:0xd967119b524d0523!8m2!3d33.3626973!4d132.51379939999998!16s%2Fg%2F11b7spgl7z?hl=en",
+      "supports": "Agoda: photos/rating/times/house rules | Maps: address/category/location/open status | property site: pet/children rules",
+      "accessed": "2026-12-18"
+    },
+    {
+      "url": "https://www.matsuya-ryokan.jp/",
+      "supports": "Agoda: photos/rating/times/house rules | Maps: address/category/location/open status | property site: pet/children rules",
+      "accessed": "2026-12-18"
+    }
+  ],
+  "verified_by": "Samin",
+  "verified_on": "2026-12-18",
+  "updated": "2026-12-18",
+  "notes": "Check-in from 16:00 / check-out until 10:00 (Agoda). 19.78 km from centre. Agoda lists pets as not allowed. Agoda plan: Standard Twin Room (Max 2 adults); children allowed on plan; extra bed required for children. Policy: Agoda and property site checked. Extra point: ordinary hotel",
+  "name_en": "Daiichi Business Hotel Matsuya",
+  "categories": [
+    "anime-pilgrimage",
+    "general"
+  ],
+  "prefecture": "Ehime",
+  "city": "Ozu",
+  "lat": 33.3626973,
+  "lng": 132.51379939999998,
+  "coord_source": "maps-link",
+  "agoda_hotel_id": 15372724,
+  "guest_rating": {
+    "platform": "Agoda",
+    "score": 8.4,
+    "reviews": 102,
+    "source_url": "https://www.agoda.com/daiichi-business-hotel-matsuya/hotel/ehime-jp.html"
+  },
+  "booking": {
+    "booking_url": null,
+    "agoda_url": "https://www.agoda.com/daiichi-business-hotel-matsuya/hotel/ehime-jp.html",
+    "trip_url": null,
+    "hotels_url": null
+  },
+  "anime_ids": [
+    "spirited-away",
+    "suzume"
+  ],
+  "listed_on_stay": false,
+  "pet_friendly": false,
+  "allows_children": true,
+  "is_capsule": false,
+  "children_note": "Agoda lists children of any age as welcome.",
+  "gender_policy": "mixed",
+  "cluster_scores": [
+    {
+      "cluster_id": "c038",
+      "extra_direct": false,
+      "extra_points": 0
+    }
+  ],
+  "base_score": {
+    "D": 25.1,
+    "C": 0,
+    "A": 0,
+    "F": 0,
+    "R": 8.8,
+    "total": 33.9,
+    "computed_on": "2026-12-18"
+  }
+}

@@ -1,0 +1,85 @@
+{
+  "id": "nikko-tokinoyuu-hotel",
+  "type": "hotel",
+  "country": "JP",
+  "status": "verified",
+  "sources": [
+    {
+      "url": "https://www.agoda.com/nikko-tokinoyuu-hotel/hotel/nikko-jp.html",
+      "supports": "Agoda property page: rooms, photos, rating, house rules and times|Maps place page: address, category, location and open status|property site: hotel information and policy pages|property site: pet and children rules|property site: pet and children rules",
+      "accessed": "2026-12-18"
+    },
+    {
+      "url": "https://www.google.com/maps/place/Nikko+Tokinoyuu/@36.753096899999996,139.60564209999998,17z/data=!3m1!4b1!4m6!3m5!1s0x601fa6d5b8935a8b:0xbf4fbb0a694515f9!8m2!3d36.753096899999996!4d139.60564209999998!16s%2Fg%2F1tgpy914?hl=en",
+      "supports": "Agoda property page: rooms, photos, rating, house rules and times|Maps place page: address, category, location and open status|property site: hotel information and policy pages|property site: pet and children rules|property site: pet and children rules",
+      "accessed": "2026-12-18"
+    },
+    {
+      "url": "https://www.tokinoyuu.com/",
+      "supports": "Agoda property page: rooms, photos, rating, house rules and times|Maps place page: address, category, location and open status|property site: hotel information and policy pages|property site: pet and children rules|property site: pet and children rules",
+      "accessed": "2026-12-18"
+    },
+    {
+      "url": "https://www.tokinoyuu.com/room",
+      "supports": "Agoda property page: rooms, photos, rating, house rules and times|Maps place page: address, category, location and open status|property site: hotel information and policy pages|property site: pet and children rules|property site: pet and children rules",
+      "accessed": "2026-12-18"
+    },
+    {
+      "url": "https://www.tokinoyuu.com/faq",
+      "supports": "Agoda property page: rooms, photos, rating, house rules and times|Maps place page: address, category, location and open status|property site: hotel information and policy pages|property site: pet and children rules|property site: pet and children rules",
+      "accessed": "2026-12-18"
+    }
+  ],
+  "verified_by": "Samin",
+  "verified_on": "2026-12-18",
+  "updated": "2026-12-18",
+  "notes": "Check-in from 15:00 / check-out until 10:00 (Agoda). 12.54 km from centre. Agoda lists pets as not allowed. Agoda plan check: Japanese Style Shared Bath Smoking (Max 2 adults); some room options on the checked plans exclude children; children must use an extra bed on the checked plan. Agoda rating 8.9 from 1317 reviews. Booking.com and Trip.com property pages did not return a usable matching page when checked. Photo evidence: Tatami rooms with shoji screens, a traditional wooden entrance and indoor hot spring baths, with no capsules or manga shelves.. Extra point: strong ryokan",
+  "name_en": "Nikko Tokinoyuu Hotel",
+  "categories": [
+    "anime-pilgrimage",
+    "ryokan"
+  ],
+  "prefecture": "Tochigi",
+  "city": "Nikko",
+  "lat": 36.753096899999996,
+  "lng": 139.60564209999998,
+  "coord_source": "maps-link",
+  "agoda_hotel_id": 336550,
+  "guest_rating": {
+    "platform": "Agoda",
+    "score": 8.6,
+    "reviews": 356,
+    "source_url": "https://www.agoda.com/nikko-tokinoyuu-hotel/hotel/nikko-jp.html"
+  },
+  "booking": {
+    "booking_url": null,
+    "agoda_url": "https://www.agoda.com/nikko-tokinoyuu-hotel/hotel/nikko-jp.html",
+    "trip_url": null,
+    "hotels_url": null
+  },
+  "anime_ids": [
+    "demon-slayer"
+  ],
+  "listed_on_stay": false,
+  "pet_friendly": false,
+  "allows_children": true,
+  "is_capsule": false,
+  "children_note": "Agoda lists children of any age as welcome. The property site states that the annex rooms do not accept children aged 13 or younger; the main building accepts children.",
+  "gender_policy": "mixed",
+  "cluster_scores": [
+    {
+      "cluster_id": "c044",
+      "extra_direct": false,
+      "extra_points": 3
+    }
+  ],
+  "base_score": {
+    "D": 28.7,
+    "C": 0,
+    "A": 0,
+    "F": 0,
+    "R": 11.1,
+    "total": 39.9,
+    "computed_on": "2026-12-18"
+  }
+}

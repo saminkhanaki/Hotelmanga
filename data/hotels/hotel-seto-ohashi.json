@@ -1,0 +1,71 @@
+{
+  "id": "hotel-seto-ohashi",
+  "type": "hotel",
+  "country": "JP",
+  "status": "verified",
+  "sources": [
+    {
+      "url": "https://www.agoda.com/hotel-setoohashi/hotel/kurashiki-jp.html",
+      "supports": "Agoda: ID/rating/reviews/rules|Maps: location/status",
+      "accessed": "2026-12-18"
+    },
+    {
+      "url": "https://www.google.com/maps/place/Hotel+Seto+Ohashi/@34.4910316,133.77084349999998,17z/data=!3m1!4b1!4m6!3m5!1s0x355159390b17aa33:0xb0b23ee856fa5bf7!8m2!3d34.4910316!4d133.77084349999998!16s%2Fg%2F11f7b_dw0p?hl=en",
+      "supports": "Agoda: ID/rating/reviews/rules|Maps: location/status",
+      "accessed": "2026-12-18"
+    }
+  ],
+  "verified_by": "Samin",
+  "verified_on": "2026-12-18",
+  "updated": "2026-12-18",
+  "notes": "Check-in from 15:00 / out 11:00 (Agoda). 3.82 km from centre. Pets not allowed (Agoda). Plan: kids ok; extra bed needed. Booking.com/Trip.com unmatched. Official property site not checked because Maps listed no usable site (duplicate Maps record matched a different property; unofficial source removed). Extra point: ordinary hotel",
+  "name_en": "Hotel Seto Ohashi",
+  "name_jp": "ホテル瀬戸大橋",
+  "categories": [
+    "anime-pilgrimage",
+    "general"
+  ],
+  "prefecture": "Okayama",
+  "city": "Kurashiki",
+  "lat": 34.4910316,
+  "lng": 133.77084349999998,
+  "coord_source": "maps-link",
+  "agoda_hotel_id": 15264981,
+  "guest_rating": {
+    "platform": "Agoda",
+    "score": 7.9,
+    "reviews": 34,
+    "source_url": "https://www.agoda.com/hotel-setoohashi/hotel/kurashiki-jp.html"
+  },
+  "booking": {
+    "booking_url": null,
+    "agoda_url": "https://www.agoda.com/hotel-setoohashi/hotel/kurashiki-jp.html",
+    "trip_url": null,
+    "hotels_url": null
+  },
+  "anime_ids": [
+    "suzume"
+  ],
+  "listed_on_stay": false,
+  "pet_friendly": false,
+  "allows_children": true,
+  "is_capsule": false,
+  "children_note": "Agoda: all ages welcome. Agoda: extra beds on request may cost.",
+  "gender_policy": "mixed",
+  "cluster_scores": [
+    {
+      "cluster_id": "c072",
+      "extra_direct": false,
+      "extra_points": 0
+    }
+  ],
+  "base_score": {
+    "D": 33.1,
+    "C": 0.8,
+    "A": 20,
+    "F": 0,
+    "R": 5.6,
+    "total": 59.5,
+    "computed_on": "2026-12-18"
+  }
+}

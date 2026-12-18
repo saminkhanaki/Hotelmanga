@@ -1,0 +1,71 @@
+{
+  "id": "hotel-livemax-okayama-kurashiki-ekimae",
+  "type": "hotel",
+  "country": "JP",
+  "status": "verified",
+  "sources": [
+    {
+      "url": "https://www.agoda.com/h14454730/hotel/okayama-jp.html",
+      "supports": "Agoda: ID/rating/reviews/rules|Maps: location/status",
+      "accessed": "2026-12-18"
+    },
+    {
+      "url": "https://www.google.com/maps/place/Hotel+LiveMax+Okayama+Kurashiki+Sta./@34.6025528,133.76854079999998,17z/data=!3m1!4b1!4m6!3m5!1s0x355157a95d0266b5:0xf4006eb98ed26f77!8m2!3d34.6025528!4d133.76854079999998!16s%2Fg%2F11fs0cbg13?hl=en",
+      "supports": "Agoda: ID/rating/reviews/rules|Maps: location/status",
+      "accessed": "2026-12-18"
+    }
+  ],
+  "verified_by": "Samin",
+  "verified_on": "2026-12-18",
+  "updated": "2026-12-18",
+  "notes": "Check-in from 15:00 / out 10:00 (Agoda). 8.81 km from centre. Pets not allowed (Agoda). Plan: kids ok; age 0 free on plan; extra bed needed. Booking.com/Trip.com unmatched. No usable official site on Maps. Extra point: ordinary hotel",
+  "name_en": "Hotel LiveMax Okayama Kurashiki-Ekimae",
+  "name_jp": "ホテルリブマックス岡山倉敷駅前",
+  "categories": [
+    "anime-pilgrimage",
+    "general"
+  ],
+  "prefecture": "Okayama",
+  "city": "Kurashiki",
+  "lat": 34.6025528,
+  "lng": 133.76854079999998,
+  "coord_source": "maps-link",
+  "agoda_hotel_id": 14666266,
+  "guest_rating": {
+    "platform": "Agoda",
+    "score": 8.1,
+    "reviews": 3459,
+    "source_url": "https://www.agoda.com/h14454730/hotel/okayama-jp.html"
+  },
+  "booking": {
+    "booking_url": null,
+    "agoda_url": "https://www.agoda.com/h14454730/hotel/okayama-jp.html",
+    "trip_url": null,
+    "hotels_url": null
+  },
+  "anime_ids": [
+    "suzume"
+  ],
+  "listed_on_stay": false,
+  "pet_friendly": false,
+  "allows_children": true,
+  "is_capsule": false,
+  "children_note": "Agoda: all ages welcome. Agoda band Infant 0-0: free using existing bedding; cot may cost, subject to availability.; Agoda band Children 1-0: must use extra bed; cots on request;",
+  "gender_policy": "mixed",
+  "cluster_scores": [
+    {
+      "cluster_id": "c072",
+      "extra_direct": false,
+      "extra_points": 0
+    }
+  ],
+  "base_score": {
+    "D": 30.6,
+    "C": 1.5,
+    "A": 20,
+    "F": 0,
+    "R": 9,
+    "total": 61.1,
+    "computed_on": "2026-12-18"
+  }
+}

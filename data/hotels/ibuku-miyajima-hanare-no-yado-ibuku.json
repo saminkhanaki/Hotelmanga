@@ -1,0 +1,76 @@
+{
+  "id": "ibuku-miyajima-hanare-no-yado-ibuku",
+  "type": "hotel",
+  "country": "JP",
+  "status": "verified",
+  "sources": [
+    {
+      "url": "https://www.agoda.com/miyajima-hanare-no-yado-ibuku/hotel/hiroshima-jp.html",
+      "supports": "Agoda: photos/rating/times/house rules | Maps: address/category/location/open status | property site: pet/children rules",
+      "accessed": "2026-12-18"
+    },
+    {
+      "url": "https://www.google.com/maps/place/Miyajma+Hanare-no-Yado+IBUKU/@34.271248799999995,132.2546202,17z/data=!3m1!4b1!4m6!3m5!1s0x355ab714f8ad56c1:0x1d9f06ead1458a34!8m2!3d34.271248799999995!4d132.2546202!16s%2Fg%2F11gjhlrqp8?hl=en",
+      "supports": "Agoda: photos/rating/times/house rules | Maps: address/category/location/open status | property site: pet/children rules",
+      "accessed": "2026-12-18"
+    },
+    {
+      "url": "https://ibuku.jp/",
+      "supports": "Agoda: photos/rating/times/house rules | Maps: address/category/location/open status | property site: pet/children rules",
+      "accessed": "2026-12-18"
+    }
+  ],
+  "verified_by": "Samin",
+  "verified_on": "2026-12-18",
+  "updated": "2026-12-18",
+  "notes": "Check-in from 15:00 / check-out until 11:00 (Agoda). 9.08 km from centre. Agoda lists pets as not allowed. Agoda plan: Japanese/Western-style Room (2 Beds, Main Building) (Max 2 adults); the property rule bars children, so plan-level child flags are not used. Policy: Agoda and property site checked. Extra point: ryokan",
+  "name_en": "宮島離れの宿 IBUKU -Miyajima Hanare no Yado IBUKU-",
+  "name_jp": "宮島離れの宿",
+  "categories": [
+    "anime-pilgrimage",
+    "ryokan"
+  ],
+  "prefecture": "Hiroshima",
+  "city": "Hatsukaichi",
+  "lat": 34.271248799999995,
+  "lng": 132.2546202,
+  "coord_source": "maps-link",
+  "agoda_hotel_id": 6867676,
+  "guest_rating": {
+    "platform": "Agoda",
+    "score": 9.4,
+    "reviews": 38,
+    "source_url": "https://www.agoda.com/miyajima-hanare-no-yado-ibuku/hotel/hiroshima-jp.html"
+  },
+  "booking": {
+    "booking_url": null,
+    "agoda_url": "https://www.agoda.com/miyajima-hanare-no-yado-ibuku/hotel/hiroshima-jp.html",
+    "trip_url": null,
+    "hotels_url": null
+  },
+  "anime_ids": [
+    "slam-dunk"
+  ],
+  "listed_on_stay": false,
+  "pet_friendly": false,
+  "allows_children": false,
+  "is_capsule": false,
+  "children_note": "Agoda states that children are not allowed at this property.",
+  "gender_policy": "mixed",
+  "cluster_scores": [
+    {
+      "cluster_id": "c037",
+      "extra_direct": false,
+      "extra_points": 2
+    }
+  ],
+  "base_score": {
+    "D": 30.5,
+    "C": 1.5,
+    "A": 12.8,
+    "F": 0,
+    "R": 10.3,
+    "total": 55,
+    "computed_on": "2026-12-18"
+  }
+}

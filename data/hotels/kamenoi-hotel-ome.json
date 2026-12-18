@@ -16,8 +16,8 @@
     }
   ],
   "verified_by": "Samin",
-  "verified_on": "2026-12-17",
-  "updated": "2026-12-17",
+  "verified_on": "2026-12-18",
+  "updated": "2026-12-18",
   "notes": "Check-in from 15:00 / check-out until 10:00 (Agoda). 11.88 km from centre. Agoda lists pets as allowed on request and service animals are welcome; species, size, number, fee and vaccination rules were not stated on the opened pages. Agoda plan: Standard Triple with Toilet Non-Smoking (Max 2 adults); children allowed on plan; extra bed required for children. Booking.com blocked access; Trip.com property page not matched without a browser. Extra point: ordinary hotel",
   "name_en": "KAMENOI HOTEL OME",
   "categories": [
@@ -50,11 +50,16 @@
   "pet_friendly": true,
   "allows_children": true,
   "is_capsule": false,
-  "children_note": "Agoda lists children of any age as welcome.",
+  "children_note": "Agoda lists children of any age as welcome. Agoda adds: children aged 0-2 are charged 1,650 JPY per person per night at the property.",
   "gender_policy": "mixed",
   "cluster_scores": [
     {
       "cluster_id": "c035",
+      "extra_direct": false,
+      "extra_points": 0
+    },
+    {
+      "cluster_id": "c045",
       "extra_direct": false,
       "extra_points": 0
     }

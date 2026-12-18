@@ -1,0 +1,75 @@
+{
+  "id": "hotel-fork-knife-miyajima",
+  "type": "hotel",
+  "country": "JP",
+  "status": "verified",
+  "sources": [
+    {
+      "url": "https://www.agoda.com/hotel-fork-knife-miyajima/hotel/hiroshima-jp.html",
+      "supports": "Agoda: photos/rating/times/house rules | Maps: address/category/location/open status | property site: pet/children rules",
+      "accessed": "2026-12-18"
+    },
+    {
+      "url": "https://www.google.com/maps/place/HOTEL+FORK+%26+KNIFE+Miyajima/@34.3153839,132.30292129999998,17z/data=!3m1!4b1!4m6!3m5!1s0x355ab7dd0aa11439:0xf6304280711d48c1!8m2!3d34.3153839!4d132.30292129999998!16s%2Fg%2F11mltpfpmt?hl=en",
+      "supports": "Agoda: photos/rating/times/house rules | Maps: address/category/location/open status | property site: pet/children rules",
+      "accessed": "2026-12-18"
+    },
+    {
+      "url": "https://hotelforkandknife.com/",
+      "supports": "Agoda: photos/rating/times/house rules | Maps: address/category/location/open status | property site: pet/children rules",
+      "accessed": "2026-12-18"
+    }
+  ],
+  "verified_by": "Samin",
+  "verified_on": "2026-12-18",
+  "updated": "2026-12-18",
+  "notes": "Check-in from 15:00 / check-out until 12:00 (Agoda). 2.73 km from centre. Agoda lists pets as not allowed. Agoda plan: King Room (Max 2 adults); children allowed on plan; extra bed required for children. Policy: Agoda and property site checked. Extra point: design theme",
+  "name_en": "HOTEL FORK & KNIFE Miyajima",
+  "categories": [
+    "anime-pilgrimage",
+    "character-themed"
+  ],
+  "prefecture": "Hiroshima",
+  "city": "Hatsukaichi",
+  "lat": 34.3153839,
+  "lng": 132.30292129999998,
+  "coord_source": "maps-link",
+  "agoda_hotel_id": 82659615,
+  "guest_rating": {
+    "platform": "Agoda",
+    "score": 9.2,
+    "reviews": 60,
+    "source_url": "https://www.agoda.com/hotel-fork-knife-miyajima/hotel/hiroshima-jp.html"
+  },
+  "booking": {
+    "booking_url": null,
+    "agoda_url": "https://www.agoda.com/hotel-fork-knife-miyajima/hotel/hiroshima-jp.html",
+    "trip_url": null,
+    "hotels_url": null
+  },
+  "anime_ids": [
+    "slam-dunk"
+  ],
+  "listed_on_stay": false,
+  "pet_friendly": false,
+  "allows_children": true,
+  "is_capsule": false,
+  "children_note": "Agoda lists a minimum guest age of 12 years. The property site adds that free child-stay conditions are mentioned; infant or pre-school conditions are mentioned.",
+  "gender_policy": "mixed",
+  "cluster_scores": [
+    {
+      "cluster_id": "c037",
+      "extra_direct": false,
+      "extra_points": 1
+    }
+  ],
+  "base_score": {
+    "D": 33.6,
+    "C": 1.2,
+    "A": 4,
+    "F": 0,
+    "R": 10.6,
+    "total": 49.5,
+    "computed_on": "2026-12-18"
+  }
+}

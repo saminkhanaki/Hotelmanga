@@ -1,0 +1,75 @@
+{
+  "id": "eboshiso",
+  "type": "hotel",
+  "country": "JP",
+  "status": "verified",
+  "sources": [
+    {
+      "url": "https://www.agoda.com/kokumin-shukusha-eboshiso/hotel/iwate-jp.html",
+      "supports": "Agoda: photos/rating/times/house rules | Maps: address/category/location/open status | property site: pet/children rules",
+      "accessed": "2026-12-18"
+    },
+    {
+      "url": "https://www.google.com/maps/place/Eboshiso/@40.058873899999995,141.8467052,17z/data=!3m1!4b1!4m6!3m5!1s0x5f84f375daa964f1:0x78ff2d0c86ded545!8m2!3d40.058873899999995!4d141.8467052!16s%2Fg%2F1tl9mcz0?hl=en",
+      "supports": "Agoda: photos/rating/times/house rules | Maps: address/category/location/open status | property site: pet/children rules",
+      "accessed": "2026-12-18"
+    },
+    {
+      "url": "https://ebosisou.com/",
+      "supports": "Agoda: photos/rating/times/house rules | Maps: address/category/location/open status | property site: pet/children rules",
+      "accessed": "2026-12-18"
+    }
+  ],
+  "verified_by": "Samin",
+  "verified_on": "2026-12-18",
+  "updated": "2026-12-18",
+  "notes": "Check-in from 16:00 / check-out until 10:00 (Agoda). 68.22 km from centre. Agoda lists pets as not allowed. Agoda plan: Standard Triple Room (Max 2 adults); the property rule bars children, so plan-level child flags are not used. Policy: Agoda and property site checked. Extra point: ryokan",
+  "name_en": "Eboshiso",
+  "categories": [
+    "anime-pilgrimage",
+    "ryokan"
+  ],
+  "prefecture": "Iwate",
+  "city": "Yamada",
+  "lat": 40.058873899999995,
+  "lng": 141.8467052,
+  "coord_source": "maps-link",
+  "agoda_hotel_id": 6497113,
+  "guest_rating": {
+    "platform": "Agoda",
+    "score": 8.2,
+    "reviews": 31,
+    "source_url": "https://www.agoda.com/kokumin-shukusha-eboshiso/hotel/iwate-jp.html"
+  },
+  "booking": {
+    "booking_url": null,
+    "agoda_url": "https://www.agoda.com/kokumin-shukusha-eboshiso/hotel/iwate-jp.html",
+    "trip_url": null,
+    "hotels_url": null
+  },
+  "anime_ids": [
+    "suzume"
+  ],
+  "listed_on_stay": false,
+  "pet_friendly": false,
+  "allows_children": false,
+  "is_capsule": false,
+  "children_note": "Agoda states that children are not allowed at this property.",
+  "gender_policy": "mixed",
+  "cluster_scores": [
+    {
+      "cluster_id": "c043",
+      "extra_direct": false,
+      "extra_points": 2
+    }
+  ],
+  "base_score": {
+    "D": 0.9,
+    "C": 0,
+    "A": 0,
+    "F": 0,
+    "R": 6.4,
+    "total": 7.2,
+    "computed_on": "2026-12-18"
+  }
+}

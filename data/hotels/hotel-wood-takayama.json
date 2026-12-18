@@ -13,11 +13,26 @@
       "url": "https://www.google.com/maps/place/HOTEL+WOOD+TAKAYAMA/@36.1410984,137.2603995,17z/data=!4m2!3m1!1s0x6002badba4608969:0x38771fcbe932b044",
       "supports": "hotel page: room and bath photos plus facilities | Maps place page: address and category plus check-in and check-out times",
       "accessed": "2026-12-17"
+    },
+    {
+      "url": "https://www.agoda.com/hotel-wood-takayama/hotel/takayama-jp.html",
+      "supports": "Agoda: photos/rating/times/house rules | Maps: address/category/location/open status | property site: pet/children rules",
+      "accessed": "2026-12-18"
+    },
+    {
+      "url": "https://www.google.com/maps/place/HOTEL+WOOD+TAKAYAMA/@36.1410984,137.2603995,17z/data=!3m1!4b1!4m6!3m5!1s0x6002badba4608969:0x38771fcbe932b044!8m2!3d36.1410984!4d137.2603995!16s%2Fg%2F11fk2g7f0z?hl=en",
+      "supports": "Agoda: photos/rating/times/house rules | Maps: address/category/location/open status | property site: pet/children rules",
+      "accessed": "2026-12-18"
+    },
+    {
+      "url": "https://www.hotel-wood.com/takayama/",
+      "supports": "Agoda: photos/rating/times/house rules | Maps: address/category/location/open status | property site: pet/children rules",
+      "accessed": "2026-12-18"
     }
   ],
   "verified_by": "Samin",
-  "verified_on": "2026-12-17",
-  "updated": "2026-12-17",
+  "verified_on": "2026-12-18",
+  "updated": "2026-12-18",
   "notes": "Check-in 15:00 / check-out 10:00. 0.35 km from centre. Extra point: wood design hotel",
   "name_en": "HOTEL WOOD TAKAYAMA",
   "categories": [
@@ -49,11 +64,16 @@
   "pet_friendly": false,
   "allows_children": true,
   "is_capsule": false,
-  "children_note": "Children under primary school age can share a bed free.",
+  "children_note": "Agoda lists children of any age as welcome. The property site adds that co-sleeping rules are mentioned; free child-stay conditions are mentioned; elementary-school-age conditions are mentioned.",
   "gender_policy": "mixed",
   "cluster_scores": [
     {
       "cluster_id": "c002",
+      "extra_direct": false,
+      "extra_points": 1
+    },
+    {
+      "cluster_id": "c041",
       "extra_direct": false,
       "extra_points": 1
     }

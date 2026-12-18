@@ -1,0 +1,88 @@
+{
+  "id": "kawasaki-central-hotel",
+  "type": "hotel",
+  "country": "JP",
+  "status": "verified",
+  "sources": [
+    {
+      "url": "https://www.agoda.com/kawasaki-central-hotel/hotel/yokohama-jp.html",
+      "supports": "Agoda: photos/rating/rules/times|Maps: address/location/open status|site: hotel info/policies|site: pet/child rules|site: pet/child rules|Booking: pet/child rules",
+      "accessed": "2026-12-18"
+    },
+    {
+      "url": "https://www.google.com/maps/place/Kawasaki+Central+Hotel/@35.5287856,139.7031442,17z/data=!3m1!4b1!4m6!3m5!1s0x601860bced0d2e35:0xeba7b6b5f97fae2d!8m2!3d35.5287856!4d139.7031442!16s%2Fg%2F1ths9b36?hl=en",
+      "supports": "Agoda: photos/rating/rules/times|Maps: address/location/open status|site: hotel info/policies|site: pet/child rules|site: pet/child rules|Booking: pet/child rules",
+      "accessed": "2026-12-18"
+    },
+    {
+      "url": "https://www.kawasaki-ch.co.jp/",
+      "supports": "Agoda: photos/rating/rules/times|Maps: address/location/open status|site: hotel info/policies|site: pet/child rules|site: pet/child rules|Booking: pet/child rules",
+      "accessed": "2026-12-18"
+    },
+    {
+      "url": "https://www.kawasaki-ch.co.jp/room.php",
+      "supports": "Agoda: photos/rating/rules/times|Maps: address/location/open status|site: hotel info/policies|site: pet/child rules|site: pet/child rules|Booking: pet/child rules",
+      "accessed": "2026-12-18"
+    },
+    {
+      "url": "https://www.kawasaki-ch.co.jp/access.php",
+      "supports": "Agoda: photos/rating/rules/times|Maps: address/location/open status|site: hotel info/policies|site: pet/child rules|site: pet/child rules|Booking: pet/child rules",
+      "accessed": "2026-12-18"
+    },
+    {
+      "url": "https://www.booking.com/hotel/jp/kawasaki-central.html",
+      "supports": "Agoda: photos/rating/rules/times|Maps: address/location/open status|site: hotel info/policies|site: pet/child rules|site: pet/child rules|Booking: pet/child rules",
+      "accessed": "2026-12-18"
+    }
+  ],
+  "verified_by": "Samin",
+  "verified_on": "2026-12-18",
+  "updated": "2026-12-18",
+  "notes": "Check-in from 15:00 / check-out until 11:00 (Agoda). 2.22 km from centre. Agoda lists pets as not allowed. Booking.com also states pets are not allowed. Agoda plan check: no bookable plan returned. Booking.com checked; Trip.com unmatched. Extra point: ordinary hotel",
+  "name_en": "Kawasaki Central Hotel",
+  "categories": [
+    "anime-pilgrimage",
+    "general"
+  ],
+  "prefecture": "Kanagawa",
+  "city": "Kawasaki",
+  "lat": 35.5287856,
+  "lng": 139.7031442,
+  "coord_source": "maps-link",
+  "agoda_hotel_id": 280335,
+  "guest_rating": {
+    "platform": "Agoda",
+    "score": 7.6,
+    "reviews": 403,
+    "source_url": "https://www.agoda.com/kawasaki-central-hotel/hotel/yokohama-jp.html"
+  },
+  "booking": {
+    "booking_url": null,
+    "agoda_url": "https://www.agoda.com/kawasaki-central-hotel/hotel/yokohama-jp.html",
+    "trip_url": null,
+    "hotels_url": null
+  },
+  "anime_ids": [],
+  "listed_on_stay": false,
+  "pet_friendly": false,
+  "allows_children": true,
+  "is_capsule": false,
+  "children_note": "Agoda lists children of any age as welcome. Booking.com states children aged 6 and above are charged as adults. Booking.com lists cribs and extra beds as unavailable.",
+  "gender_policy": "mixed",
+  "cluster_scores": [
+    {
+      "cluster_id": "c053",
+      "extra_direct": false,
+      "extra_points": 0
+    }
+  ],
+  "base_score": {
+    "D": 25.3,
+    "C": 1.1,
+    "A": 15.5,
+    "F": 0,
+    "R": 6.9,
+    "total": 48.8,
+    "computed_on": "2026-12-18"
+  }
+}

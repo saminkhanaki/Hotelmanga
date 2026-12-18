@@ -1,0 +1,75 @@
+{
+  "id": "miyajima-hotel-makoto",
+  "type": "hotel",
+  "country": "JP",
+  "status": "verified",
+  "sources": [
+    {
+      "url": "https://www.agoda.com/miyajima-hotel-makoto/hotel/hiroshima-jp.html",
+      "supports": "Agoda: photos/rating/times/house rules | Maps: address/category/location/open status | property site: pet/children rules",
+      "accessed": "2026-12-18"
+    },
+    {
+      "url": "https://www.google.com/maps/place/Miyajima+Hotel+Makoto/@34.2997234,132.32405789999999,17z/data=!3m1!4b1!4m6!3m5!1s0x355ab0b0626fd151:0x4f9d41274b05adc6!8m2!3d34.2997234!4d132.32405789999999!16s%2Fg%2F1thvdsg6?hl=en",
+      "supports": "Agoda: photos/rating/times/house rules | Maps: address/category/location/open status | property site: pet/children rules",
+      "accessed": "2026-12-18"
+    },
+    {
+      "url": "https://hotelmakoto.co.jp/",
+      "supports": "Agoda: photos/rating/times/house rules | Maps: address/category/location/open status | property site: pet/children rules",
+      "accessed": "2026-12-18"
+    }
+  ],
+  "verified_by": "Samin",
+  "verified_on": "2026-12-18",
+  "updated": "2026-12-18",
+  "notes": "Check-in from 15:00 / check-out until 10:00 (Agoda). 2.64 km from centre. Agoda lists pets as not allowed. Agoda plan: Japanese Style Room (Max 2 adults); children allowed on plan; extra bed required for children. Policy: Agoda and property site checked. Extra point: ryokan",
+  "name_en": "Miyajima Hotel Makoto",
+  "categories": [
+    "anime-pilgrimage",
+    "ryokan"
+  ],
+  "prefecture": "Hiroshima",
+  "city": "Hatsukaichi",
+  "lat": 34.2997234,
+  "lng": 132.32405789999999,
+  "coord_source": "maps-link",
+  "agoda_hotel_id": 230761,
+  "guest_rating": {
+    "platform": "Agoda",
+    "score": 8.6,
+    "reviews": 221,
+    "source_url": "https://www.agoda.com/miyajima-hotel-makoto/hotel/hiroshima-jp.html"
+  },
+  "booking": {
+    "booking_url": null,
+    "agoda_url": "https://www.agoda.com/miyajima-hotel-makoto/hotel/hiroshima-jp.html",
+    "trip_url": null,
+    "hotels_url": null
+  },
+  "anime_ids": [
+    "slam-dunk"
+  ],
+  "listed_on_stay": false,
+  "pet_friendly": false,
+  "allows_children": true,
+  "is_capsule": false,
+  "children_note": "Agoda lists children of any age as welcome. The property site also mentions child co-sleeping, child rates, school-age and infant conditions and crib/baby-bed information.",
+  "gender_policy": "mixed",
+  "cluster_scores": [
+    {
+      "cluster_id": "c037",
+      "extra_direct": false,
+      "extra_points": 2
+    }
+  ],
+  "base_score": {
+    "D": 33.7,
+    "C": 1.5,
+    "A": 20,
+    "F": 0,
+    "R": 10.9,
+    "total": 66,
+    "computed_on": "2026-12-18"
+  }
+}

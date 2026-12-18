@@ -1,0 +1,83 @@
+{
+  "id": "sukayu-onsen-ryokan",
+  "type": "hotel",
+  "country": "JP",
+  "status": "verified",
+  "sources": [
+    {
+      "url": "https://www.agoda.com/sukayu-onsen-ryokan_2/hotel/aomori-jp.html",
+      "supports": "Agoda property page: rooms, photos, rating, house rules and times|Maps place page: address, category, location and open status|property site: hotel information and policy pages|property site: pet and children rules|property site: pet and children rules",
+      "accessed": "2026-12-18"
+    },
+    {
+      "url": "https://www.google.com/maps/place/Sukayu+Onsen+Ryokan/@40.6502625,140.8507077,17z/data=!3m1!4b1!4m6!3m5!1s0x5f9b126d5881b547:0xeaedd4a34c20209!8m2!3d40.6502625!4d140.8507077!16s%2Fg%2F1tq4qy05?hl=en",
+      "supports": "Agoda property page: rooms, photos, rating, house rules and times|Maps place page: address, category, location and open status|property site: hotel information and policy pages|property site: pet and children rules|property site: pet and children rules",
+      "accessed": "2026-12-18"
+    },
+    {
+      "url": "https://sukayu.jp/",
+      "supports": "Agoda property page: rooms, photos, rating, house rules and times|Maps place page: address, category, location and open status|property site: hotel information and policy pages|property site: pet and children rules|property site: pet and children rules",
+      "accessed": "2026-12-18"
+    },
+    {
+      "url": "https://sukayu.jp/information1/",
+      "supports": "Agoda property page: rooms, photos, rating, house rules and times|Maps place page: address, category, location and open status|property site: hotel information and policy pages|property site: pet and children rules|property site: pet and children rules",
+      "accessed": "2026-12-18"
+    },
+    {
+      "url": "https://sukayu.jp/information2/",
+      "supports": "Agoda property page: rooms, photos, rating, house rules and times|Maps place page: address, category, location and open status|property site: hotel information and policy pages|property site: pet and children rules|property site: pet and children rules",
+      "accessed": "2026-12-18"
+    }
+  ],
+  "verified_by": "Samin",
+  "verified_on": "2026-12-18",
+  "updated": "2026-12-18",
+  "notes": "Check-in from 15:00 / check-out until 10:00 (Agoda). 33.00 km from centre. The property site states pets are not accepted for stays; the property-site rule is used. Agoda plan check: Budget Japanese-Style Room 10 Sq M (Max 2 adults); children are accepted on the checked plan; children must use an extra bed on the checked plan. Agoda rating 8.2 from 330 reviews. Booking.com and Trip.com property pages did not return a usable matching page when checked. Photo evidence: Historic wooden inn with a wooden beamed bathhouse, large indoor onsen baths, and a multi-dish kaiseki-style tray meal are visible.. Extra point: strong ryokan",
+  "name_en": "Sukayu Onsen Ryokan",
+  "categories": [
+    "anime-pilgrimage",
+    "ryokan"
+  ],
+  "prefecture": "Aomori",
+  "city": "Hirosaki",
+  "lat": 40.6502625,
+  "lng": 140.8507077,
+  "coord_source": "maps-link",
+  "agoda_hotel_id": 15261818,
+  "guest_rating": {
+    "platform": "Agoda",
+    "score": 8.1,
+    "reviews": 104,
+    "source_url": "https://www.agoda.com/sukayu-onsen-ryokan_2/hotel/aomori-jp.html"
+  },
+  "booking": {
+    "booking_url": null,
+    "agoda_url": "https://www.agoda.com/sukayu-onsen-ryokan_2/hotel/aomori-jp.html",
+    "trip_url": null,
+    "hotels_url": null
+  },
+  "anime_ids": [],
+  "listed_on_stay": false,
+  "pet_friendly": false,
+  "allows_children": true,
+  "is_capsule": false,
+  "children_note": "Agoda lists children of any age as welcome. The property site gives child age bands or child rates.",
+  "gender_policy": "mixed",
+  "cluster_scores": [
+    {
+      "cluster_id": "c048",
+      "extra_direct": false,
+      "extra_points": 3
+    }
+  ],
+  "base_score": {
+    "D": 18.5,
+    "C": 0,
+    "A": 0,
+    "F": 0,
+    "R": 7.7,
+    "total": 26.2,
+    "computed_on": "2026-12-18"
+  }
+}

@@ -1,0 +1,86 @@
+{
+  "id": "apa-hotel-isehara-ekimae",
+  "type": "hotel",
+  "country": "JP",
+  "status": "verified",
+  "sources": [
+    {
+      "url": "https://www.agoda.com/apa-hotel-isehara-ekimae_3/hotel/isehara-jp.html",
+      "supports": "Agoda: photos/rating/rules|Maps: address/location/status|site: hotel info/policies/FAQ|Booking: pet/child rules|Trip: pet/child rules",
+      "accessed": "2026-12-18"
+    },
+    {
+      "url": "https://www.google.com/maps/place/APAHOTEL+ISEHARA-EKIMAE/@35.3941297,139.31516349999998,17z/data=!3m1!4b1!4m6!3m5!1s0x6019aa52adf5340b:0x7bd146f55d0e275e!8m2!3d35.3941297!4d139.31516349999998!16s%2Fg%2F11gdtvyp7l?hl=en",
+      "supports": "Agoda: photos/rating/rules|Maps: address/location/status|site: hotel info/policies/FAQ|Booking: pet/child rules|Trip: pet/child rules",
+      "accessed": "2026-12-18"
+    },
+    {
+      "url": "https://www.apahotel.com/hotel/syutoken/kanagawa/isehara-ekimae/",
+      "supports": "Agoda: photos/rating/rules|Maps: address/location/status|site: hotel info/policies/FAQ|Booking: pet/child rules|Trip: pet/child rules",
+      "accessed": "2026-12-18"
+    },
+    {
+      "url": "https://www.booking.com/hotel/jp/apa-hotel-odakyu-isehara-ekimae.html",
+      "supports": "Agoda: photos/rating/rules|Maps: address/location/status|site: hotel info/policies/FAQ|Booking: pet/child rules|Trip: pet/child rules",
+      "accessed": "2026-12-18"
+    },
+    {
+      "url": "https://www.trip.com/hotels/isehara-hotel-detail-705983/apa-hotel-isehara-ekimae",
+      "supports": "Agoda: photos/rating/rules|Maps: address/location/status|site: hotel info/policies/FAQ|Booking: pet/child rules|Trip: pet/child rules",
+      "accessed": "2026-12-18"
+    }
+  ],
+  "verified_by": "Samin",
+  "verified_on": "2026-12-18",
+  "updated": "2026-12-18",
+  "notes": "Check-in from 15:00 / check-out until 10:00 (Agoda). 6.24 km from centre. Pets not allowed (Agoda). Booking.com: no pets. Trip.com: no pets. Plan check: Single Room - Non-Smoking (Max 1 adult); children accepted; extra bed required for children. Booking.com and Trip.com checked. Extra point: ordinary hotel",
+  "name_en": "APA Hotel Isehara-Ekimae",
+  "name_jp": "アパホテル〈伊勢原駅前〉",
+  "categories": [
+    "anime-pilgrimage",
+    "general"
+  ],
+  "prefecture": "Kanagawa",
+  "city": "Hiratsuka",
+  "lat": 35.3941297,
+  "lng": 139.31516349999998,
+  "coord_source": "maps-link",
+  "agoda_hotel_id": 4137900,
+  "guest_rating": {
+    "platform": "Agoda",
+    "score": 7.9,
+    "reviews": 268,
+    "source_url": "https://www.agoda.com/apa-hotel-isehara-ekimae_3/hotel/isehara-jp.html"
+  },
+  "booking": {
+    "booking_url": null,
+    "agoda_url": "https://www.agoda.com/apa-hotel-isehara-ekimae_3/hotel/isehara-jp.html",
+    "trip_url": null,
+    "hotels_url": null
+  },
+  "anime_ids": [
+    "slam-dunk"
+  ],
+  "listed_on_stay": false,
+  "pet_friendly": false,
+  "allows_children": true,
+  "is_capsule": false,
+  "children_note": "Agoda and Booking.com welcome children of all ages; Booking.com charges ages 6 and above as adults and lists cribs and extra beds as unavailable. Trip.com states children aged 13 and above are welcome and that extra-bed rules vary by room type (conflict recorded). The APA property site lists free co-sleeping for preschool children and asks that elementary-school children in the baths be accompanied by a guardian, subject to prefectural mixed-bathing age limits.",
+  "gender_policy": "mixed",
+  "cluster_scores": [
+    {
+      "cluster_id": "c065",
+      "extra_direct": false,
+      "extra_points": 0
+    }
+  ],
+  "base_score": {
+    "D": 7.7,
+    "C": 0.3,
+    "A": 20,
+    "F": 0,
+    "R": 8.1,
+    "total": 36.2,
+    "computed_on": "2026-12-18"
+  }
+}

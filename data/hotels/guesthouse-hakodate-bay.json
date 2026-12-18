@@ -1,0 +1,70 @@
+{
+  "id": "guesthouse-hakodate-bay",
+  "type": "hotel",
+  "country": "JP",
+  "status": "verified",
+  "sources": [
+    {
+      "url": "https://www.agoda.com/guesthouse-hakodate-bay/hotel/hakodate-jp.html",
+      "supports": "Agoda property page: rooms, photos, rating, house rules and times|Maps place page: address, category, location and open status",
+      "accessed": "2026-12-18"
+    },
+    {
+      "url": "https://www.google.com/maps/place/Guesthouse+Hakodate+bay/@41.768628199999995,140.725134,17z/data=!3m1!4b1!4m6!3m5!1s0x5f9ef3a0bdcd2c29:0x7e709065a21ea610!8m2!3d41.768628199999995!4d140.725134!16s%2Fg%2F11bx1r_w5s?hl=en",
+      "supports": "Agoda property page: rooms, photos, rating, house rules and times|Maps place page: address, category, location and open status",
+      "accessed": "2026-12-18"
+    }
+  ],
+  "verified_by": "Samin",
+  "verified_on": "2026-12-18",
+  "updated": "2026-12-18",
+  "notes": "Check-in from 15:00 / check-out until 10:00 (Agoda). 1.40 km from centre. Agoda lists pets as not allowed. Agoda plan check: no bookable plan returned. Agoda rating 7.4 from 484 reviews. Official property site not checked because Maps listed no usable site (no official website URL on Maps). Booking.com and Trip.com property pages did not return a usable matching page when checked. Photo evidence: Tatami Japanese family room and wooden bunk beds, with no capsules or manga.. Extra point: ryokan",
+  "name_en": "Guesthouse Hakodate Bay",
+  "categories": [
+    "anime-pilgrimage",
+    "ryokan"
+  ],
+  "prefecture": "Hokkaido",
+  "city": "Hakodate",
+  "lat": 41.768628199999995,
+  "lng": 140.725134,
+  "coord_source": "maps-link",
+  "agoda_hotel_id": 942463,
+  "guest_rating": {
+    "platform": "Agoda",
+    "score": 7.4,
+    "reviews": 436,
+    "source_url": "https://www.agoda.com/guesthouse-hakodate-bay/hotel/hakodate-jp.html"
+  },
+  "booking": {
+    "booking_url": null,
+    "agoda_url": "https://www.agoda.com/guesthouse-hakodate-bay/hotel/hakodate-jp.html",
+    "trip_url": null,
+    "hotels_url": null
+  },
+  "anime_ids": [
+    "love-live-sunshine"
+  ],
+  "listed_on_stay": false,
+  "pet_friendly": false,
+  "allows_children": false,
+  "is_capsule": false,
+  "children_note": "Agoda states that children are not allowed at this property.",
+  "gender_policy": "mixed",
+  "cluster_scores": [
+    {
+      "cluster_id": "c047",
+      "extra_direct": false,
+      "extra_points": 2
+    }
+  ],
+  "base_score": {
+    "D": 34.3,
+    "C": 1.4,
+    "A": 8,
+    "F": 0,
+    "R": 6,
+    "total": 49.7,
+    "computed_on": "2026-12-18"
+  }
+}

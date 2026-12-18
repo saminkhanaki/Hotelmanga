@@ -1,0 +1,86 @@
+{
+  "id": "hikone-castle-resort-spa",
+  "type": "hotel",
+  "country": "JP",
+  "status": "verified",
+  "sources": [
+    {
+      "url": "https://www.agoda.com/hikone-castle-resort-spa_8/hotel/hikone-jp.html",
+      "supports": "Agoda: photos/rating/rules|Maps: address/location/status|site: hotel info/policies/FAQ|Booking: pet/child rules|Trip: pet/child rules",
+      "accessed": "2026-12-18"
+    },
+    {
+      "url": "https://www.google.com/maps/place/Hikone+Castle+Resort+%26+Spa/@35.2736282,136.2569274,17z/data=!3m1!4b1!4m6!3m5!1s0x6003d4d207ec59dd:0x5b97aed5c8c136c8!8m2!3d35.2736282!4d136.2569274!16s%2Fg%2F1tdm_fsh?hl=en",
+      "supports": "Agoda: photos/rating/rules|Maps: address/location/status|site: hotel info/policies/FAQ|Booking: pet/child rules|Trip: pet/child rules",
+      "accessed": "2026-12-18"
+    },
+    {
+      "url": "https://www.hch.jp/",
+      "supports": "Agoda: photos/rating/rules|Maps: address/location/status|site: hotel info/policies/FAQ|Booking: pet/child rules|Trip: pet/child rules",
+      "accessed": "2026-12-18"
+    },
+    {
+      "url": "https://www.booking.com/hotel/jp/hikone-castle-hotel.html",
+      "supports": "Agoda: photos/rating/rules|Maps: address/location/status|site: hotel info/policies/FAQ|Booking: pet/child rules|Trip: pet/child rules",
+      "accessed": "2026-12-18"
+    },
+    {
+      "url": "https://www.trip.com/hotels/hikone-hotel-detail-1488824/hikone-castle-resort-and-spa",
+      "supports": "Agoda: photos/rating/rules|Maps: address/location/status|site: hotel info/policies/FAQ|Booking: pet/child rules|Trip: pet/child rules",
+      "accessed": "2026-12-18"
+    }
+  ],
+  "verified_by": "Samin",
+  "verified_on": "2026-12-18",
+  "updated": "2026-12-18",
+  "notes": "Check-in from 15:00 / check-out until 11:00 (Agoda). 8.09 km from centre. Pets not allowed (Agoda). Booking.com: no pets. Trip.com: no pets. Plan check: Single Room - Non-Smoking (Max 1 adult); children accepted; extra bed required for children. Booking.com and Trip.com checked. Extra point: ordinary hotel",
+  "name_en": "Hikone Castle Resort & Spa",
+  "name_jp": "彦根キャッスル リゾート",
+  "categories": [
+    "anime-pilgrimage",
+    "general"
+  ],
+  "prefecture": "Shiga",
+  "city": "Toyosato",
+  "lat": 35.2736282,
+  "lng": 136.2569274,
+  "coord_source": "maps-link",
+  "agoda_hotel_id": 5161304,
+  "guest_rating": {
+    "platform": "Agoda",
+    "score": 9.3,
+    "reviews": 359,
+    "source_url": "https://www.agoda.com/hikone-castle-resort-spa_8/hotel/hikone-jp.html"
+  },
+  "booking": {
+    "booking_url": null,
+    "agoda_url": "https://www.agoda.com/hikone-castle-resort-spa_8/hotel/hikone-jp.html",
+    "trip_url": null,
+    "hotels_url": null
+  },
+  "anime_ids": [
+    "k-on"
+  ],
+  "listed_on_stay": false,
+  "pet_friendly": false,
+  "allows_children": true,
+  "is_capsule": false,
+  "children_note": "Agoda, Booking.com and Trip.com welcome children of all ages; Booking.com charges ages 7 and above as adults and lists cribs and extra beds as unavailable, while Trip.com says extra-bed rules vary by room. The property site says children and infants can stay: junior-high and older pay adult rates, elementary-school children pay adult rates and infants stay free; free child goods include a diaper bucket, toilet seat and yukata, a baby cot is available for a fee on request and limited, and children may use the large bath with no age limit except diapered children are not allowed.",
+  "gender_policy": "mixed",
+  "cluster_scores": [
+    {
+      "cluster_id": "c067",
+      "extra_direct": false,
+      "extra_points": 0
+    }
+  ],
+  "base_score": {
+    "D": 31,
+    "C": 0.5,
+    "A": 10,
+    "F": 0,
+    "R": 14.1,
+    "total": 55.6,
+    "computed_on": "2026-12-18"
+  }
+}

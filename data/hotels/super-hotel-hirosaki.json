@@ -1,0 +1,83 @@
+{
+  "id": "super-hotel-hirosaki",
+  "type": "hotel",
+  "country": "JP",
+  "status": "verified",
+  "sources": [
+    {
+      "url": "https://www.agoda.com/super-hotel-hirosaki_3/hotel/hirosaki-jp.html",
+      "supports": "Agoda property page: rooms, photos, rating, house rules and times|Maps place page: address, category, location and open status|property site: hotel information and policy pages|property site: pet and children rules|property site: pet and children rules",
+      "accessed": "2026-12-18"
+    },
+    {
+      "url": "https://www.google.com/maps/place/Super+Hotel+Hirosaki/@40.597511,140.4761111,17z/data=!3m1!4b1!4m6!3m5!1s0x5f9b01efd1e02b0d:0xb3315f598fbc0c4e!8m2!3d40.597511!4d140.4761111!16s%2Fg%2F1tgd6bz0?hl=en",
+      "supports": "Agoda property page: rooms, photos, rating, house rules and times|Maps place page: address, category, location and open status|property site: hotel information and policy pages|property site: pet and children rules|property site: pet and children rules",
+      "accessed": "2026-12-18"
+    },
+    {
+      "url": "https://www.superhotel.co.jp/s_hotels/hirosaki/",
+      "supports": "Agoda property page: rooms, photos, rating, house rules and times|Maps place page: address, category, location and open status|property site: hotel information and policy pages|property site: pet and children rules|property site: pet and children rules",
+      "accessed": "2026-12-18"
+    },
+    {
+      "url": "https://www.superhotel.co.jp/lohas_stay/",
+      "supports": "Agoda property page: rooms, photos, rating, house rules and times|Maps place page: address, category, location and open status|property site: hotel information and policy pages|property site: pet and children rules|property site: pet and children rules",
+      "accessed": "2026-12-18"
+    },
+    {
+      "url": "https://www.superhotel.co.jp/otoku/family-use/",
+      "supports": "Agoda property page: rooms, photos, rating, house rules and times|Maps place page: address, category, location and open status|property site: hotel information and policy pages|property site: pet and children rules|property site: pet and children rules",
+      "accessed": "2026-12-18"
+    }
+  ],
+  "verified_by": "Samin",
+  "verified_on": "2026-12-18",
+  "updated": "2026-12-18",
+  "notes": "Check-in from 15:00 / check-out until 10:00 (Agoda). 1.57 km from centre. Agoda house rules state that pets are not allowed. Agoda plan check: Standard Double Room - Non-Smoking (Max 2 adults); some room options on the checked plans exclude children; children must use an extra bed on the checked plan. Agoda rating 8.4 from 332 reviews. Booking.com and Trip.com property pages did not return a usable matching page when checked. Photo evidence: Rooms with ordinary beds (one with a loft bunk and ladder), wood-toned restaurant, and lobby are visible.. Extra point: ordinary hotel",
+  "name_en": "Super Hotel Hirosaki",
+  "categories": [
+    "anime-pilgrimage",
+    "general"
+  ],
+  "prefecture": "Aomori",
+  "city": "Hirosaki",
+  "lat": 40.597511,
+  "lng": 140.4761111,
+  "coord_source": "maps-link",
+  "agoda_hotel_id": 5486712,
+  "guest_rating": {
+    "platform": "Agoda",
+    "score": 8.4,
+    "reviews": 269,
+    "source_url": "https://www.agoda.com/super-hotel-hirosaki_3/hotel/hirosaki-jp.html"
+  },
+  "booking": {
+    "booking_url": null,
+    "agoda_url": "https://www.agoda.com/super-hotel-hirosaki_3/hotel/hirosaki-jp.html",
+    "trip_url": null,
+    "hotels_url": null
+  },
+  "anime_ids": [],
+  "listed_on_stay": false,
+  "pet_friendly": false,
+  "allows_children": true,
+  "is_capsule": false,
+  "children_note": "Agoda lists children of any age as welcome. Agoda adds: children aged 0-5 stay free when sharing existing bedding; cot or crib availability depends on the room; children aged 6-12 must use an extra bed; extra beds may be requested from the property with possible extra charges. The property site mentions co-sleeping (bed-sharing) rules. The property site mentions free or reduced rates for young children. The property site gives child age bands or child rates.",
+  "gender_policy": "mixed",
+  "cluster_scores": [
+    {
+      "cluster_id": "c048",
+      "extra_direct": false,
+      "extra_points": 0
+    }
+  ],
+  "base_score": {
+    "D": 34.2,
+    "C": 1.4,
+    "A": 10,
+    "F": 0,
+    "R": 10.3,
+    "total": 55.9,
+    "computed_on": "2026-12-18"
+  }
+}

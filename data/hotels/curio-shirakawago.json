@@ -1,0 +1,70 @@
+{
+  "id": "curio-shirakawago",
+  "type": "hotel",
+  "country": "JP",
+  "status": "verified",
+  "sources": [
+    {
+      "url": "https://www.agoda.com/curio-shirakawago/hotel/shirakawago-jp.html",
+      "supports": "Agoda: ID/rating/reviews/rules|Maps: location/status",
+      "accessed": "2026-12-18"
+    },
+    {
+      "url": "https://www.google.com/maps/place/CURIO+Shirakawago/@36.2697244,136.898649,17z/data=!3m1!4b1!4m6!3m5!1s0x5ff871393c4d8807:0xb492cf09d9b21dbe!8m2!3d36.2697244!4d136.898649!16s%2Fg%2F11s7krx9w5?hl=en",
+      "supports": "Agoda: ID/rating/reviews/rules|Maps: location/status",
+      "accessed": "2026-12-18"
+    }
+  ],
+  "verified_by": "Samin",
+  "verified_on": "2026-12-18",
+  "updated": "2026-12-18",
+  "notes": "Check-in from 15:00 / out 10:00 (Agoda). 10.37 km from centre. Pets not allowed (Agoda). Plan: Agoda bars children. Booking.com/Trip.com unmatched. No official site on Maps. Extra point: design theme",
+  "name_en": "CURIO Shirakawago",
+  "categories": [
+    "anime-pilgrimage",
+    "character-themed"
+  ],
+  "prefecture": "Gifu",
+  "city": "Hida",
+  "lat": 36.2697244,
+  "lng": 136.898649,
+  "coord_source": "maps-link",
+  "agoda_hotel_id": 34721871,
+  "guest_rating": {
+    "platform": "Agoda",
+    "score": 8.6,
+    "reviews": 315,
+    "source_url": "https://www.agoda.com/curio-shirakawago/hotel/shirakawago-jp.html"
+  },
+  "booking": {
+    "booking_url": null,
+    "agoda_url": "https://www.agoda.com/curio-shirakawago/hotel/shirakawago-jp.html",
+    "trip_url": null,
+    "hotels_url": null
+  },
+  "anime_ids": [
+    "your-name"
+  ],
+  "listed_on_stay": false,
+  "pet_friendly": false,
+  "allows_children": false,
+  "is_capsule": false,
+  "children_note": "Agoda: no children. Agoda: extra beds on request may cost.",
+  "gender_policy": "mixed",
+  "cluster_scores": [
+    {
+      "cluster_id": "c073",
+      "extra_direct": false,
+      "extra_points": 1
+    }
+  ],
+  "base_score": {
+    "D": 29.8,
+    "C": 1.4,
+    "A": 4,
+    "F": 0,
+    "R": 11.1,
+    "total": 46.3,
+    "computed_on": "2026-12-18"
+  }
+}

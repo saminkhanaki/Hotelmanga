@@ -1,0 +1,83 @@
+{
+  "id": "a-brand-hotel-golf",
+  "type": "hotel",
+  "country": "JP",
+  "status": "verified",
+  "sources": [
+    {
+      "url": "https://www.agoda.com/a-brand-hotel-golf/hotel/niki-jp.html",
+      "supports": "Agoda: photos/rating/rules|Maps: address/open status|site: hotel info|site: policy rules|Booking: rules",
+      "accessed": "2026-12-18"
+    },
+    {
+      "url": "https://www.google.com/maps/place/A-Brand+Hotel/@43.1352091,140.8234489,17z/data=!3m1!4b1!4m6!3m5!1s0x5f0ae94ba755457b:0x6d03a4de45a8b058!8m2!3d43.1352091!4d140.8234489!16s%2Fg%2F11smlply1s?hl=en",
+      "supports": "Agoda: photos/rating/rules|Maps: address/open status|site: hotel info|site: policy rules|Booking: rules",
+      "accessed": "2026-12-18"
+    },
+    {
+      "url": "https://a-brand.jp/?page_id=43",
+      "supports": "Agoda: photos/rating/rules|Maps: address/open status|site: hotel info|site: policy rules|Booking: rules",
+      "accessed": "2026-12-18"
+    },
+    {
+      "url": "https://a-brand.jp/en/",
+      "supports": "Agoda: photos/rating/rules|Maps: address/open status|site: hotel info|site: policy rules|Booking: rules",
+      "accessed": "2026-12-18"
+    },
+    {
+      "url": "https://www.booking.com/hotel/jp/a-brand.html",
+      "supports": "Agoda: photos/rating/rules|Maps: address/open status|site: hotel info|site: policy rules|Booking: rules",
+      "accessed": "2026-12-18"
+    }
+  ],
+  "verified_by": "Samin",
+  "verified_on": "2026-12-18",
+  "updated": "2026-12-18",
+  "notes": "Check-in from 15:00 / check-out until 10:00 (Agoda). 16.28 km from centre. Agoda house rules state that pets are not allowed. Booking.com also states pets are not allowed. Agoda plan: Standard Twin Room Non-Smoking (Max 2 adults); Booking.com checked; Trip.com unmatched. Property site checked. Extra point: design theme",
+  "name_en": "A-Brand Hotel&Golf",
+  "categories": [
+    "anime-pilgrimage",
+    "character-themed"
+  ],
+  "prefecture": "Hokkaido",
+  "city": "Otaru",
+  "lat": 43.1352091,
+  "lng": 140.8234489,
+  "coord_source": "maps-link",
+  "agoda_hotel_id": 4497857,
+  "guest_rating": {
+    "platform": "Agoda",
+    "score": 7.4,
+    "reviews": 93,
+    "source_url": "https://www.agoda.com/a-brand-hotel-golf/hotel/niki-jp.html"
+  },
+  "booking": {
+    "booking_url": null,
+    "agoda_url": "https://www.agoda.com/a-brand-hotel-golf/hotel/niki-jp.html",
+    "trip_url": null,
+    "hotels_url": null
+  },
+  "anime_ids": [],
+  "listed_on_stay": false,
+  "pet_friendly": false,
+  "allows_children": true,
+  "is_capsule": false,
+  "children_note": "Agoda lists children of any age as welcome. The property site mentions free or reduced rates for young children. Booking.com lists cribs and extra beds as unavailable.",
+  "gender_policy": "mixed",
+  "cluster_scores": [
+    {
+      "cluster_id": "c061",
+      "extra_direct": false,
+      "extra_points": 1
+    }
+  ],
+  "base_score": {
+    "D": 26.9,
+    "C": 0,
+    "A": 0,
+    "F": 0,
+    "R": 5.1,
+    "total": 31.9,
+    "computed_on": "2026-12-18"
+  }
+}

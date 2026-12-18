@@ -1,0 +1,88 @@
+{
+  "id": "otaru-retreat-by-onko-chishin",
+  "type": "hotel",
+  "country": "JP",
+  "status": "verified",
+  "sources": [
+    {
+      "url": "https://www.agoda.com/kuramure-ryokan/hotel/otaru-jp.html",
+      "supports": "Agoda: photos/rating/rules|Maps: address/open status|site: hotel info|site: policy rules|Booking: rules|Trip: rules",
+      "accessed": "2026-12-18"
+    },
+    {
+      "url": "https://www.google.com/maps/place/OTARU+RETREAT+KURAMURE+by+Onko+Chishin/@43.146944399999995,141.0397222,17z/data=!3m1!4b1!4m6!3m5!1s0x5f0ade45ccf19297:0x6b1873ea8859bbb4!8m2!3d43.146944399999995!4d141.0397222!16s%2Fg%2F1tjynhz0?hl=en",
+      "supports": "Agoda: photos/rating/rules|Maps: address/open status|site: hotel info|site: policy rules|Booking: rules|Trip: rules",
+      "accessed": "2026-12-18"
+    },
+    {
+      "url": "https://otaru.by-onko-chishin.com/",
+      "supports": "Agoda: photos/rating/rules|Maps: address/open status|site: hotel info|site: policy rules|Booking: rules|Trip: rules",
+      "accessed": "2026-12-18"
+    },
+    {
+      "url": "https://otaru.by-onko-chishin.com/faq/",
+      "supports": "Agoda: photos/rating/rules|Maps: address/open status|site: hotel info|site: policy rules|Booking: rules|Trip: rules",
+      "accessed": "2026-12-18"
+    },
+    {
+      "url": "https://www.booking.com/hotel/jp/kuramure.html",
+      "supports": "Agoda: photos/rating/rules|Maps: address/open status|site: hotel info|site: policy rules|Booking: rules|Trip: rules",
+      "accessed": "2026-12-18"
+    },
+    {
+      "url": "https://www.trip.com/hotels/otaru-hotel-detail-993449/otaru-retreat-kuramure-by-onko-chishin",
+      "supports": "Agoda: photos/rating/rules|Maps: address/open status|site: hotel info|site: policy rules|Booking: rules|Trip: rules",
+      "accessed": "2026-12-18"
+    }
+  ],
+  "verified_by": "Samin",
+  "verified_on": "2026-12-18",
+  "updated": "2026-12-18",
+  "notes": "Check-in from 15:00 / check-out until 11:00 (Agoda). 6.90 km from centre. The property site states pets are not accepted for stays; the property-site rule is used. Agoda plan: Hot Spring Maisonette Japanese-Western Style Room (Max 2 adults); Booking.com and Trip.com checked. Property site checked. Extra point: design theme",
+  "name_en": "OTARU RETREAT by Onko Chishin",
+  "categories": [
+    "anime-pilgrimage",
+    "character-themed"
+  ],
+  "prefecture": "Hokkaido",
+  "city": "Otaru",
+  "lat": 43.146944399999995,
+  "lng": 141.0397222,
+  "coord_source": "maps-link",
+  "agoda_hotel_id": 444954,
+  "guest_rating": {
+    "platform": "Agoda",
+    "score": 9.2,
+    "reviews": 440,
+    "source_url": "https://www.agoda.com/kuramure-ryokan/hotel/otaru-jp.html"
+  },
+  "booking": {
+    "booking_url": null,
+    "agoda_url": "https://www.agoda.com/kuramure-ryokan/hotel/otaru-jp.html",
+    "trip_url": null,
+    "hotels_url": null
+  },
+  "anime_ids": [],
+  "listed_on_stay": false,
+  "pet_friendly": false,
+  "allows_children": true,
+  "is_capsule": false,
+  "children_note": "Agoda lists children of any age as welcome. Agoda adds: infants under 1 year stay free when sharing existing bedding; cot or crib availability depends on the room; children aged 1 stay free when sharing existing bedding;",
+  "gender_policy": "mixed",
+  "cluster_scores": [
+    {
+      "cluster_id": "c061",
+      "extra_direct": false,
+      "extra_points": 1
+    }
+  ],
+  "base_score": {
+    "D": 31.6,
+    "C": 0.7,
+    "A": 4,
+    "F": 0,
+    "R": 13.7,
+    "total": 49.9,
+    "computed_on": "2026-12-18"
+  }
+}

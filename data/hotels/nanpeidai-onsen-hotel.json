@@ -1,0 +1,85 @@
+{
+  "id": "nanpeidai-onsen-hotel",
+  "type": "hotel",
+  "country": "JP",
+  "status": "verified",
+  "sources": [
+    {
+      "url": "https://www.agoda.com/nanpeidai-onsen-hotel/hotel/nasushiobara-jp.html",
+      "supports": "Agoda property page: rooms, photos, rating, house rules and times|Maps place page: address, category, location and open status|property site: hotel information and policy pages|property site: pet and children rules|property site: pet and children rules",
+      "accessed": "2026-12-18"
+    },
+    {
+      "url": "https://www.google.com/maps/place/Nanpeidai+Onsen+Hotel/@36.7630513,140.1446265,17z/data=!3m1!4b1!4m6!3m5!1s0x6021daf70ae04755:0x92ac129df24edce!8m2!3d36.7630513!4d140.1446265!16s%2Fg%2F1tf6grfm?hl=en",
+      "supports": "Agoda property page: rooms, photos, rating, house rules and times|Maps place page: address, category, location and open status|property site: hotel information and policy pages|property site: pet and children rules|property site: pet and children rules",
+      "accessed": "2026-12-18"
+    },
+    {
+      "url": "https://www.nanpeidai-onsen.co.jp/",
+      "supports": "Agoda property page: rooms, photos, rating, house rules and times|Maps place page: address, category, location and open status|property site: hotel information and policy pages|property site: pet and children rules|property site: pet and children rules",
+      "accessed": "2026-12-18"
+    },
+    {
+      "url": "https://www.nanpeidai-onsen.co.jp/faq/",
+      "supports": "Agoda property page: rooms, photos, rating, house rules and times|Maps place page: address, category, location and open status|property site: hotel information and policy pages|property site: pet and children rules|property site: pet and children rules",
+      "accessed": "2026-12-18"
+    },
+    {
+      "url": "https://www.nanpeidai-onsen.co.jp/english/",
+      "supports": "Agoda property page: rooms, photos, rating, house rules and times|Maps place page: address, category, location and open status|property site: hotel information and policy pages|property site: pet and children rules|property site: pet and children rules",
+      "accessed": "2026-12-18"
+    }
+  ],
+  "verified_by": "Samin",
+  "verified_on": "2026-12-18",
+  "updated": "2026-12-18",
+  "notes": "Check-in from 15:00 / check-out until 10:00 (Agoda). 16.35 km from centre. The property site states pets are not accepted for stays; the property-site rule is used. Agoda plan check: no bookable plan returned. Agoda rating 7.7 from 80 reviews. Booking.com and Trip.com property pages did not return a usable matching page when checked. Photo evidence: Rock-lined open-air hot spring baths, tatami restaurant hall, shoji counter screen and traditional-roof building are visible.. Extra point: strong ryokan",
+  "name_en": "Nanpeidai Onsen Hotel",
+  "categories": [
+    "anime-pilgrimage",
+    "ryokan"
+  ],
+  "prefecture": "Ibaraki",
+  "city": "Daigo",
+  "lat": 36.7630513,
+  "lng": 140.1446265,
+  "coord_source": "maps-link",
+  "agoda_hotel_id": 666342,
+  "guest_rating": {
+    "platform": "Agoda",
+    "score": 7.8,
+    "reviews": 15,
+    "source_url": "https://www.agoda.com/nanpeidai-onsen-hotel/hotel/nasushiobara-jp.html"
+  },
+  "booking": {
+    "booking_url": null,
+    "agoda_url": "https://www.agoda.com/nanpeidai-onsen-hotel/hotel/nasushiobara-jp.html",
+    "trip_url": null,
+    "hotels_url": null
+  },
+  "anime_ids": [
+    "girls-und-panzer"
+  ],
+  "listed_on_stay": false,
+  "pet_friendly": false,
+  "allows_children": true,
+  "is_capsule": false,
+  "children_note": "Agoda lists children of any age as welcome. The property site mentions free or reduced rates for young children. The property site gives child age bands or child rates. The property site mentions age or child conditions for baths or dining facilities.",
+  "gender_policy": "mixed",
+  "cluster_scores": [
+    {
+      "cluster_id": "c046",
+      "extra_direct": false,
+      "extra_points": 3
+    }
+  ],
+  "base_score": {
+    "D": 26.8,
+    "C": 0,
+    "A": 0,
+    "F": 0,
+    "R": 4.3,
+    "total": 31.2,
+    "computed_on": "2026-12-18"
+  }
+}

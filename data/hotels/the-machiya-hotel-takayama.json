@@ -1,0 +1,76 @@
+{
+  "id": "the-machiya-hotel-takayama",
+  "type": "hotel",
+  "country": "JP",
+  "status": "verified",
+  "sources": [
+    {
+      "url": "https://www.agoda.com/the-machiya-hotel-takayama/hotel/takayama-jp.html",
+      "supports": "Agoda: photos/rating/times/house rules | Maps: address/category/location/open status | property site: pet/children rules",
+      "accessed": "2026-12-18"
+    },
+    {
+      "url": "https://www.google.com/maps/place/THE+MACHIYA+HOTEL+TAKAYAMA/@36.138336599999995,137.2554185,17z/data=!3m1!4b1!4m6!3m5!1s0x6002bb8ae048ea7b:0xa0e67f905392633b!8m2!3d36.138336599999995!4d137.2554185!16s%2Fg%2F11nnzbz9k4?hl=en",
+      "supports": "Agoda: photos/rating/times/house rules | Maps: address/category/location/open status | property site: pet/children rules",
+      "accessed": "2026-12-18"
+    },
+    {
+      "url": "https://www.machiya-inn-japan.com/takayama/mh-takayama/ja/rooms/hanare/",
+      "supports": "Agoda: photos/rating/times/house rules | Maps: address/category/location/open status | property site: pet/children rules",
+      "accessed": "2026-12-18"
+    }
+  ],
+  "verified_by": "Samin",
+  "verified_on": "2026-12-18",
+  "updated": "2026-12-18",
+  "notes": "Check-in from 15:00 / check-out until 11:00 (Agoda). 5.70 km from centre. Agoda lists pets as not allowed. Agoda plan: Classic King Room (Max 2 adults); children allowed on plan; extra bed required for children. Policy: Agoda and property site checked. Extra point: ryokan|design theme",
+  "name_en": "THE MACHIYA HOTEL TAKAYAMA",
+  "categories": [
+    "anime-pilgrimage",
+    "ryokan",
+    "character-themed"
+  ],
+  "prefecture": "Gifu",
+  "city": "Takayama",
+  "lat": 36.138336599999995,
+  "lng": 137.2554185,
+  "coord_source": "maps-link",
+  "agoda_hotel_id": 25541228,
+  "guest_rating": {
+    "platform": "Agoda",
+    "score": 9.3,
+    "reviews": 442,
+    "source_url": "https://www.agoda.com/the-machiya-hotel-takayama/hotel/takayama-jp.html"
+  },
+  "booking": {
+    "booking_url": null,
+    "agoda_url": "https://www.agoda.com/the-machiya-hotel-takayama/hotel/takayama-jp.html",
+    "trip_url": null,
+    "hotels_url": null
+  },
+  "anime_ids": [
+    "hyouka"
+  ],
+  "listed_on_stay": false,
+  "pet_friendly": false,
+  "allows_children": true,
+  "is_capsule": false,
+  "children_note": "Agoda lists children of any age as welcome. Agoda adds: infants under 1 year stay free when sharing existing bedding; a cot or crib may be requested subject to availability; children aged 1 and older require an extra bed; an extra bed carries an additional charge. The property site adds that co-sleeping rules are mentioned; free child-stay conditions are mentioned.",
+  "gender_policy": "mixed",
+  "cluster_scores": [
+    {
+      "cluster_id": "c041",
+      "extra_direct": false,
+      "extra_points": 3
+    }
+  ],
+  "base_score": {
+    "D": 31.9,
+    "C": 14.8,
+    "A": 8.7,
+    "F": 0,
+    "R": 14.1,
+    "total": 69.6,
+    "computed_on": "2026-12-18"
+  }
+}

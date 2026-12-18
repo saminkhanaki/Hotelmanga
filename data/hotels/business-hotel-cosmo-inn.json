@@ -1,0 +1,80 @@
+{
+  "id": "business-hotel-cosmo-inn",
+  "type": "hotel",
+  "country": "JP",
+  "status": "verified",
+  "sources": [
+    {
+      "url": "https://www.agoda.com/business-hotel-cosmo-inn/hotel/hamamatsu-jp.html",
+      "supports": "Agoda: rooms/photos/rating/rules/times|Maps: address/category/location/open status|property site: hotel info and policies|Trip.com: pet/child rules",
+      "accessed": "2026-12-18"
+    },
+    {
+      "url": "https://www.google.com/maps/place/Cosmo+Inn/@34.7508128,137.9617265,17z/data=!3m1!4b1!4m6!3m5!1s0x601afa58042987cf:0xab3754f865d0011!8m2!3d34.7508128!4d137.9617265!16s%2Fg%2F1tf7s62d?hl=en",
+      "supports": "Agoda: rooms/photos/rating/rules/times|Maps: address/category/location/open status|property site: hotel info and policies|Trip.com: pet/child rules",
+      "accessed": "2026-12-18"
+    },
+    {
+      "url": "http://www.cosmo-inn.jp/",
+      "supports": "Agoda: rooms/photos/rating/rules/times|Maps: address/category/location/open status|property site: hotel info and policies|Trip.com: pet/child rules",
+      "accessed": "2026-12-18"
+    },
+    {
+      "url": "https://www.trip.com/hotels/fukuroi-hotel-detail-3329710/business-hotel-cosmo-inn",
+      "supports": "Agoda: rooms/photos/rating/rules/times|Maps: address/category/location/open status|property site: hotel info and policies|Trip.com: pet/child rules",
+      "accessed": "2026-12-18"
+    }
+  ],
+  "verified_by": "Samin",
+  "verified_on": "2026-12-18",
+  "updated": "2026-12-18",
+  "notes": "Check-in from 15:00 / check-out until 10:00 (Agoda). 8.37 km from centre. Agoda lists pets as not allowed. Trip.com also states pets are not allowed. Agoda plan check: no bookable plan returned. Trip.com checked; Booking.com unmatched. Extra point: ordinary hotel",
+  "name_en": "Business Hotel Cosmo Inn",
+  "categories": [
+    "anime-pilgrimage",
+    "general"
+  ],
+  "prefecture": "Shizuoka",
+  "city": "Kakegawa",
+  "lat": 34.7508128,
+  "lng": 137.9617265,
+  "coord_source": "maps-link",
+  "agoda_hotel_id": 555495,
+  "guest_rating": {
+    "platform": "Agoda",
+    "score": 7.4,
+    "reviews": 192,
+    "source_url": "https://www.agoda.com/business-hotel-cosmo-inn/hotel/hamamatsu-jp.html"
+  },
+  "booking": {
+    "booking_url": null,
+    "agoda_url": "https://www.agoda.com/business-hotel-cosmo-inn/hotel/hamamatsu-jp.html",
+    "trip_url": null,
+    "hotels_url": null
+  },
+  "anime_ids": [
+    "hyouka"
+  ],
+  "listed_on_stay": false,
+  "pet_friendly": false,
+  "allows_children": true,
+  "is_capsule": false,
+  "children_note": "Agoda states children older than 1 years are welcome. Agoda adds: children aged 1 must use an extra bed; extra beds may be requested from the property with possible extra charges. Trip.com lists children of all ages as welcome. Trip.com: Extra bed and crib policies may vary according to room type. Please refer to the room type details for more information.",
+  "gender_policy": "mixed",
+  "cluster_scores": [
+    {
+      "cluster_id": "c049",
+      "extra_direct": false,
+      "extra_points": 0
+    }
+  ],
+  "base_score": {
+    "D": 30.8,
+    "C": 0.5,
+    "A": 20,
+    "F": 0,
+    "R": 5.7,
+    "total": 57,
+    "computed_on": "2026-12-18"
+  }
+}

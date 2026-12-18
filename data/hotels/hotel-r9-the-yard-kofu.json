@@ -23,11 +23,21 @@
       "url": "https://www.booking.com/hotel/jp/r9-the-yard-kofu.html",
       "supports": "Agoda property page: photos/rating/times/house rules | Maps place page: address/category/location/open status | property site: checked for pet/children rules and facilities | Booking.com: house rules/pet and child policy cross-check",
       "accessed": "2026-12-17"
+    },
+    {
+      "url": "https://hotel-r9.jp/faq/",
+      "supports": "Agoda: photos/rating/rules|Maps: address/open status|site: hotel info|site: policy rules|Booking: rules|Trip: rules",
+      "accessed": "2026-12-18"
+    },
+    {
+      "url": "https://www.trip.com/hotels/kofu-hotel-detail-123205578/hotel-r9-the-yard-kofu",
+      "supports": "Agoda: photos/rating/rules|Maps: address/open status|site: hotel info|site: policy rules|Booking: rules|Trip: rules",
+      "accessed": "2026-12-18"
     }
   ],
   "verified_by": "Samin",
-  "verified_on": "2026-12-17",
-  "updated": "2026-12-17",
+  "verified_on": "2026-12-18",
+  "updated": "2026-12-18",
   "notes": "Check-in from 15:00 / check-out until 10:00 (Agoda). 17.39 km from centre. The property site states that pets are not accepted for stays. Booking.com lists pets as not allowed. Agoda plan check: Double Room - Non-Smoking (Max 2 adults); children allowed on plan; extra bed required for children; plan terms mention Extra beds are dependent on the room you choose. Please check the individual room capacity for more details. Extra point: ordinary hotel",
   "name_en": "HOTEL R9 The Yard Kofu",
   "categories": [
@@ -61,13 +71,23 @@
   "pet_friendly": false,
   "allows_children": true,
   "is_capsule": false,
-  "children_note": "Agoda lists children of any age as welcome; infants under 1 year stay free with existing bedding and children 1 and older require an extra bed at an additional charge. Booking.com lists children of all ages as welcome with no age restriction for check-in. The property site FAQ only requires guardian consent for unaccompanied minors and does not bar children.",
+  "children_note": "Agoda lists children of any age as welcome. Agoda adds: infants under 1 year stay free when sharing existing bedding; cot or crib availability depends on the room; children aged 1 must use an extra bed;",
   "gender_policy": "mixed",
   "cluster_scores": [
     {
       "cluster_id": "c031",
       "extra_direct": false,
       "extra_points": 0
+    },
+    {
+      "cluster_id": "c062",
+      "extra_direct": false,
+      "extra_points": 2
+    },
+    {
+      "cluster_id": "c063",
+      "extra_direct": false,
+      "extra_points": 2
     }
   ],
   "base_score": {

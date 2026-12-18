@@ -1,0 +1,73 @@
+{
+  "id": "tokonamiso-ryokan",
+  "type": "hotel",
+  "country": "JP",
+  "status": "verified",
+  "sources": [
+    {
+      "url": "https://www.agoda.com/tokonamiso-ryokan/hotel/iida-jp.html",
+      "supports": "Agoda: photos/rating/rules|Maps: address/location/status|Booking: pet/child rules",
+      "accessed": "2026-12-18"
+    },
+    {
+      "url": "https://www.google.com/maps/place/Tokonamiso+Ryokan/@35.5657274,137.6681272,17z/data=!3m1!4b1!4m6!3m5!1s0x601cb93c51dbb52f:0x771608538029a2a0!8m2!3d35.5657274!4d137.6681272!16s%2Fg%2F11l33x79c4?hl=en",
+      "supports": "Agoda: photos/rating/rules|Maps: address/location/status|Booking: pet/child rules",
+      "accessed": "2026-12-18"
+    },
+    {
+      "url": "https://www.booking.com/hotel/jp/tokonami-so-iida.html",
+      "supports": "Agoda: photos/rating/rules|Maps: address/location/status|Booking: pet/child rules",
+      "accessed": "2026-12-18"
+    }
+  ],
+  "verified_by": "Samin",
+  "verified_on": "2026-12-18",
+  "updated": "2026-12-18",
+  "notes": "Check-in from 15:00 / check-out until 10:00 (Agoda). 6.69 km from centre. Pets not allowed (Agoda). Booking.com: no pets. Plan check: no bookable plan returned on the checked dates. Booking.com checked; Trip.com unmatched. Official property site not checked because Maps listed no usable site (no official website URL on Maps). Extra point: strong ryokan",
+  "name_en": "Tokonamiso Ryokan",
+  "categories": [
+    "anime-pilgrimage",
+    "ryokan"
+  ],
+  "prefecture": "Nagano",
+  "city": "Nagano",
+  "lat": 35.5657274,
+  "lng": 137.6681272,
+  "coord_source": "maps-link",
+  "agoda_hotel_id": 680652,
+  "guest_rating": {
+    "platform": "Agoda",
+    "score": 7.9,
+    "reviews": 157,
+    "source_url": "https://www.agoda.com/tokonamiso-ryokan/hotel/iida-jp.html"
+  },
+  "booking": {
+    "booking_url": null,
+    "agoda_url": "https://www.agoda.com/tokonamiso-ryokan/hotel/iida-jp.html",
+    "trip_url": null,
+    "hotels_url": null
+  },
+  "anime_ids": [],
+  "listed_on_stay": false,
+  "pet_friendly": false,
+  "allows_children": true,
+  "is_capsule": false,
+  "children_note": "Agoda: children of any age welcome. Agoda: extra beds may be available on request and may cost extra. Booking.com charges ages 3+ as adults. Booking.com: cribs/extra beds unavailable.",
+  "gender_policy": "mixed",
+  "cluster_scores": [
+    {
+      "cluster_id": "c068",
+      "extra_direct": false,
+      "extra_points": 3
+    }
+  ],
+  "base_score": {
+    "D": 31.7,
+    "C": 0.7,
+    "A": 20,
+    "F": 0,
+    "R": 7.5,
+    "total": 59.9,
+    "computed_on": "2026-12-18"
+  }
+}

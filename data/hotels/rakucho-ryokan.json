@@ -1,0 +1,80 @@
+{
+  "id": "rakucho-ryokan",
+  "type": "hotel",
+  "country": "JP",
+  "status": "verified",
+  "sources": [
+    {
+      "url": "https://www.agoda.com/rakucho-ryokan/hotel/kyoto-jp.html",
+      "supports": "Agoda: photos/rating/rules|Maps: address/open status|site: hotel info|Booking: rules",
+      "accessed": "2026-12-18"
+    },
+    {
+      "url": "https://www.google.com/maps/place/Rakucho+Ryokan/@35.0447834,135.7675501,17z/data=!3m1!4b1!4m6!3m5!1s0x60010817227ec7e9:0x7b6c827a63822545!8m2!3d35.0447834!4d135.7675501!16s%2Fg%2F1th7y7gl?hl=en",
+      "supports": "Agoda: photos/rating/rules|Maps: address/open status|site: hotel info|Booking: rules",
+      "accessed": "2026-12-18"
+    },
+    {
+      "url": "https://www.rakucho-ryokan.com/",
+      "supports": "Agoda: photos/rating/rules|Maps: address/open status|site: hotel info|Booking: rules",
+      "accessed": "2026-12-18"
+    },
+    {
+      "url": "https://www.booking.com/hotel/jp/rakucho-ryokan.html",
+      "supports": "Agoda: photos/rating/rules|Maps: address/open status|site: hotel info|Booking: rules",
+      "accessed": "2026-12-18"
+    }
+  ],
+  "verified_by": "Samin",
+  "verified_on": "2026-12-18",
+  "updated": "2026-12-18",
+  "notes": "Check-in from 14:00 / check-out until 10:00 (Agoda). 2.17 km from centre. Agoda house rules state that pets are not allowed. Booking.com also states pets are not allowed. Agoda plan: no bookable plan returned. Booking.com checked; Trip.com unmatched. Property site checked. Extra point: ryokan",
+  "name_en": "Rakucho Ryokan",
+  "categories": [
+    "anime-pilgrimage",
+    "ryokan"
+  ],
+  "prefecture": "Kyoto",
+  "city": "Kyoto",
+  "lat": 35.0447834,
+  "lng": 135.7675501,
+  "coord_source": "maps-link",
+  "agoda_hotel_id": 812121,
+  "guest_rating": {
+    "platform": "Agoda",
+    "score": 9.2,
+    "reviews": 36,
+    "source_url": "https://www.agoda.com/rakucho-ryokan/hotel/kyoto-jp.html"
+  },
+  "booking": {
+    "booking_url": null,
+    "agoda_url": "https://www.agoda.com/rakucho-ryokan/hotel/kyoto-jp.html",
+    "trip_url": null,
+    "hotels_url": null
+  },
+  "anime_ids": [
+    "k-on"
+  ],
+  "listed_on_stay": false,
+  "pet_friendly": false,
+  "allows_children": false,
+  "is_capsule": false,
+  "children_note": "Agoda house rules state that children are not allowed at this property. Agoda adds: cots are not available; extra beds are not available. Booking.com lists children as not allowed. Booking.com lists cribs and extra beds as unavailable.",
+  "gender_policy": "mixed",
+  "cluster_scores": [
+    {
+      "cluster_id": "c064",
+      "extra_direct": false,
+      "extra_points": 2
+    }
+  ],
+  "base_score": {
+    "D": 25.5,
+    "C": 10.5,
+    "A": 10.6,
+    "F": 0,
+    "R": 9.6,
+    "total": 56.1,
+    "computed_on": "2026-12-18"
+  }
+}

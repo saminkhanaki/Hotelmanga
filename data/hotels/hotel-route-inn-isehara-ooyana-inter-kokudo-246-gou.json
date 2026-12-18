@@ -1,0 +1,86 @@
+{
+  "id": "hotel-route-inn-isehara-ooyana-inter-kokudo-246-gou",
+  "type": "hotel",
+  "country": "JP",
+  "status": "verified",
+  "sources": [
+    {
+      "url": "https://www.agoda.com/hotel-route-inn-isehara/hotel/isehara-jp.html",
+      "supports": "Agoda: photos/rating/rules|Maps: address/location/status|site: hotel info/policies/FAQ|Booking: pet/child rules|Trip: pet/child rules",
+      "accessed": "2026-12-18"
+    },
+    {
+      "url": "https://www.google.com/maps/place/Hotel+Route+Inn+Isehara/@35.3966026,139.290863,17z/data=!3m1!4b1!4m6!3m5!1s0x6019aa267c18a64f:0x8fdac04a9dfa3416!8m2!3d35.3966026!4d139.290863!16s%2Fg%2F11b90k7yfk?hl=en",
+      "supports": "Agoda: photos/rating/rules|Maps: address/location/status|site: hotel info/policies/FAQ|Booking: pet/child rules|Trip: pet/child rules",
+      "accessed": "2026-12-18"
+    },
+    {
+      "url": "https://www.route-inn.co.jp/hotel_list/kanagawa/index_hotel_id_628/",
+      "supports": "Agoda: photos/rating/rules|Maps: address/location/status|site: hotel info/policies/FAQ|Booking: pet/child rules|Trip: pet/child rules",
+      "accessed": "2026-12-18"
+    },
+    {
+      "url": "https://www.booking.com/hotel/jp/route-inn-isehara.html",
+      "supports": "Agoda: photos/rating/rules|Maps: address/location/status|site: hotel info/policies/FAQ|Booking: pet/child rules|Trip: pet/child rules",
+      "accessed": "2026-12-18"
+    },
+    {
+      "url": "https://www.trip.com/hotels/isehara-hotel-detail-3157829/hotel-route-inn-isehara",
+      "supports": "Agoda: photos/rating/rules|Maps: address/location/status|site: hotel info/policies/FAQ|Booking: pet/child rules|Trip: pet/child rules",
+      "accessed": "2026-12-18"
+    }
+  ],
+  "verified_by": "Samin",
+  "verified_on": "2026-12-18",
+  "updated": "2026-12-18",
+  "notes": "Check-in from 15:00 / check-out until 10:00 (Agoda). 7.52 km from centre. Pets not allowed (Agoda). Booking.com: no pets. Trip.com: no pets. Plan check: no bookable plan returned on the checked dates. Booking.com and Trip.com checked. Extra point: ordinary hotel",
+  "name_en": "Hotel Route Inn Isehara Ooyana Inter -Kokudo 246 Gou-",
+  "name_jp": "ホテルルートイン伊勢原大山インター",
+  "categories": [
+    "anime-pilgrimage",
+    "general"
+  ],
+  "prefecture": "Kanagawa",
+  "city": "Hiratsuka",
+  "lat": 35.3966026,
+  "lng": 139.290863,
+  "coord_source": "maps-link",
+  "agoda_hotel_id": 920360,
+  "guest_rating": {
+    "platform": "Agoda",
+    "score": 8.2,
+    "reviews": 597,
+    "source_url": "https://www.agoda.com/hotel-route-inn-isehara/hotel/isehara-jp.html"
+  },
+  "booking": {
+    "booking_url": null,
+    "agoda_url": "https://www.agoda.com/hotel-route-inn-isehara/hotel/isehara-jp.html",
+    "trip_url": null,
+    "hotels_url": null
+  },
+  "anime_ids": [
+    "slam-dunk"
+  ],
+  "listed_on_stay": false,
+  "pet_friendly": false,
+  "allows_children": true,
+  "is_capsule": false,
+  "children_note": "Agoda: children of any age welcome. Agoda: extra beds/cots may be available on request and may cost extra. Booking.com charges ages 13+ as adults. Booking.com: cribs/extra beds unavailable. Trip.com: extra-bed/crib rules vary by room. Route Inn site: elementary co-sleep JPY 2,000; preschool free; ages 7+ use sex-separated baths.",
+  "gender_policy": "mixed",
+  "cluster_scores": [
+    {
+      "cluster_id": "c065",
+      "extra_direct": false,
+      "extra_points": 0
+    }
+  ],
+  "base_score": {
+    "D": 2.1,
+    "C": 0.1,
+    "A": 20,
+    "F": 0,
+    "R": 9.4,
+    "total": 31.6,
+    "computed_on": "2026-12-18"
+  }
+}

@@ -1,0 +1,76 @@
+{
+  "id": "hohoemino-kuyufu-tsuruya-ryokan",
+  "type": "hotel",
+  "country": "JP",
+  "status": "verified",
+  "sources": [
+    {
+      "url": "https://www.agoda.com/hohoemino-kuyufu-tsuruya-ryokan/hotel/yamagata-jp.html",
+      "supports": "Agoda: ID/rating/reviews/rules|Maps: location/status|site: policies",
+      "accessed": "2026-12-18"
+    },
+    {
+      "url": "https://www.google.com/maps/place/Hohoemino+K%C5%AByufu+Tsuruya/@38.3582816,140.3825985,17z/data=!3m1!4b1!4m6!3m5!1s0x5f8bc50ba92be819:0x44cb749b22a981f1!8m2!3d38.3582816!4d140.3825985!16s%2Fg%2F1tflrv72?hl=en",
+      "supports": "Agoda: ID/rating/reviews/rules|Maps: location/status|site: policies",
+      "accessed": "2026-12-18"
+    },
+    {
+      "url": "https://www.tsuruya-h.co.jp/",
+      "supports": "Agoda: ID/rating/reviews/rules|Maps: location/status|site: policies",
+      "accessed": "2026-12-18"
+    }
+  ],
+  "verified_by": "Samin",
+  "verified_on": "2026-12-18",
+  "updated": "2026-12-18",
+  "notes": "Check-in from 15:00 / out 10:00 (Agoda). 12.58 km from centre. Agoda: assistance dogs only; no ordinary pets. Plan: kids ok; extra bed needed. Booking.com/Trip.com unmatched. Extra point: strong ryokan",
+  "name_en": "Hohoemino Kuyufu Tsuruya Ryokan",
+  "name_jp": "ほほえみの空湯舟 つるや",
+  "categories": [
+    "anime-pilgrimage",
+    "ryokan"
+  ],
+  "prefecture": "Yamagata",
+  "city": "Obanazawa",
+  "lat": 38.3582816,
+  "lng": 140.3825985,
+  "coord_source": "maps-link",
+  "agoda_hotel_id": 929550,
+  "guest_rating": {
+    "platform": "Agoda",
+    "score": 9.4,
+    "reviews": 505,
+    "source_url": "https://www.agoda.com/hohoemino-kuyufu-tsuruya-ryokan/hotel/yamagata-jp.html"
+  },
+  "booking": {
+    "booking_url": null,
+    "agoda_url": "https://www.agoda.com/hohoemino-kuyufu-tsuruya-ryokan/hotel/yamagata-jp.html",
+    "trip_url": null,
+    "hotels_url": null
+  },
+  "anime_ids": [
+    "spirited-away"
+  ],
+  "listed_on_stay": false,
+  "pet_friendly": false,
+  "allows_children": true,
+  "is_capsule": false,
+  "children_note": "Agoda: all ages welcome. Agoda: extra beds on request may cost.",
+  "gender_policy": "mixed",
+  "cluster_scores": [
+    {
+      "cluster_id": "c075",
+      "extra_direct": false,
+      "extra_points": 3
+    }
+  ],
+  "base_score": {
+    "D": 28.7,
+    "C": 0.6,
+    "A": 20,
+    "F": 0,
+    "R": 14.6,
+    "total": 63.9,
+    "computed_on": "2026-12-18"
+  }
+}

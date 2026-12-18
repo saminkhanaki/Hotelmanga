@@ -1,0 +1,80 @@
+{
+  "id": "mojiko-guesthouse-porto",
+  "type": "hotel",
+  "country": "JP",
+  "status": "verified",
+  "sources": [
+    {
+      "url": "https://www.agoda.com/porto/hotel/kitakyushu-jp.html",
+      "supports": "Agoda: photos/rating/rules|Maps: address/location/status|Booking: pet/child rules|Trip: pet/child rules",
+      "accessed": "2026-12-18"
+    },
+    {
+      "url": "https://www.google.com/maps/place/%E9%96%80%E5%8F%B8%E6%B8%AF%E3%82%B2%E3%82%B9%E3%83%88%E3%83%8F%E3%82%A6%E3%82%B9+%E3%83%9D%E3%83%AB%E3%83%88/@33.949418,130.9700368,17z/data=!3m1!4b1!4m6!3m5!1s0x3543972636c59c99:0xc396bd3717e25822!8m2!3d33.949418!4d130.9700368!16s%2Fg%2F11g_qr681_?hl=en",
+      "supports": "Agoda: photos/rating/rules|Maps: address/location/status|Booking: pet/child rules|Trip: pet/child rules",
+      "accessed": "2026-12-18"
+    },
+    {
+      "url": "https://www.booking.com/hotel/jp/men-si-gang-gesutohausuporto-poruto.html",
+      "supports": "Agoda: photos/rating/rules|Maps: address/location/status|Booking: pet/child rules|Trip: pet/child rules",
+      "accessed": "2026-12-18"
+    },
+    {
+      "url": "https://www.trip.com/hotels/kita-kyushu-hotel-detail-47062699/mojiko-guest-house-porto",
+      "supports": "Agoda: photos/rating/rules|Maps: address/location/status|Booking: pet/child rules|Trip: pet/child rules",
+      "accessed": "2026-12-18"
+    }
+  ],
+  "verified_by": "Samin",
+  "verified_on": "2026-12-18",
+  "updated": "2026-12-18",
+  "notes": "Check-in from 16:00 / check-out until 10:00 (Agoda). 26.47 km from centre. Pets not allowed (Agoda). Booking.com: no pets. Trip.com: no pets. Plan check: Twin Room (Max 2 adults); children accepted; children aged 0-6 stay free on a checked plan; extra bed required for children. Booking.com and Trip.com checked. Official property site not checked because Maps listed no usable site (fetch failed). Extra point: ryokan",
+  "name_en": "Mojiko Guesthouse PORTO",
+  "categories": [
+    "anime-pilgrimage",
+    "ryokan"
+  ],
+  "prefecture": "Yamaguchi",
+  "city": "Ube",
+  "lat": 33.949418,
+  "lng": 130.9700368,
+  "coord_source": "maps-link",
+  "agoda_hotel_id": 32702269,
+  "guest_rating": {
+    "platform": "Agoda",
+    "score": 8.9,
+    "reviews": 169,
+    "source_url": "https://www.agoda.com/porto/hotel/kitakyushu-jp.html"
+  },
+  "booking": {
+    "booking_url": null,
+    "agoda_url": "https://www.agoda.com/porto/hotel/kitakyushu-jp.html",
+    "trip_url": null,
+    "hotels_url": null
+  },
+  "anime_ids": [
+    "neon-genesis-evangelion"
+  ],
+  "listed_on_stay": false,
+  "pet_friendly": false,
+  "allows_children": true,
+  "is_capsule": false,
+  "children_note": "Agoda: children of any age welcome. Agoda: extra beds may be available on request and may cost extra. Booking.com charges ages 13+ as adults. Booking.com: cribs/extra beds unavailable. Trip.com: For all room types, cribs and extra beds cannot be added.",
+  "gender_policy": "mixed",
+  "cluster_scores": [
+    {
+      "cluster_id": "c069",
+      "extra_direct": false,
+      "extra_points": 2
+    }
+  ],
+  "base_score": {
+    "D": 21.8,
+    "C": 0,
+    "A": 0,
+    "F": 0,
+    "R": 11.6,
+    "total": 33.4,
+    "computed_on": "2026-12-18"
+  }
+}

@@ -1,0 +1,71 @@
+{
+  "id": "smile-hotel-fukuoka-okawa",
+  "type": "hotel",
+  "country": "JP",
+  "status": "verified",
+  "sources": [
+    {
+      "url": "https://www.agoda.com/smile-hotel-fukuoka-okawa-formerly-central-hotel-okawa/hotel/yanagawa-jp.html",
+      "supports": "Agoda: photos/rating/rules|Maps: address/location/status",
+      "accessed": "2026-12-18"
+    },
+    {
+      "url": "https://www.google.com/maps/place/Smile+Hotel+-+Fukuoka+O%CC%84kawa/@33.2085486,130.37831839999998,17z/data=!3m1!4b1!4m6!3m5!1s0x3541b488fa0b2d4b:0x940667d8d2fb8557!8m2!3d33.2085486!4d130.37831839999998!16s%2Fg%2F1tdbzf5b?hl=en",
+      "supports": "Agoda: photos/rating/rules|Maps: address/location/status",
+      "accessed": "2026-12-18"
+    }
+  ],
+  "verified_by": "Samin",
+  "verified_on": "2026-12-18",
+  "updated": "2026-12-18",
+  "notes": "Check-in from 15:00 / check-out until 10:00 (Agoda). 9.65 km from centre. Pets not allowed (Agoda). Plan check: Double Room - Smoking (Max 2 adults); children accepted; children aged 0-0 stay free on a checked plan; extra bed required for children. Booking.com and Trip.com unmatched. Official property site not checked because Maps listed no usable site (Maps website is a booking portal, not an official site). Extra point: ordinary hotel",
+  "name_en": "Smile Hotel Fukuoka Okawa",
+  "name_jp": "スマイルホテル 福岡大川",
+  "categories": [
+    "anime-pilgrimage",
+    "general"
+  ],
+  "prefecture": "Fukuoka",
+  "city": "Chikugo",
+  "lat": 33.2085486,
+  "lng": 130.37831839999998,
+  "coord_source": "maps-link",
+  "agoda_hotel_id": 30230783,
+  "guest_rating": {
+    "platform": "Agoda",
+    "score": 7.8,
+    "reviews": 199,
+    "source_url": "https://www.agoda.com/smile-hotel-fukuoka-okawa-formerly-central-hotel-okawa/hotel/yanagawa-jp.html"
+  },
+  "booking": {
+    "booking_url": null,
+    "agoda_url": "https://www.agoda.com/smile-hotel-fukuoka-okawa-formerly-central-hotel-okawa/hotel/yanagawa-jp.html",
+    "trip_url": null,
+    "hotels_url": null
+  },
+  "anime_ids": [
+    "demon-slayer"
+  ],
+  "listed_on_stay": false,
+  "pet_friendly": false,
+  "allows_children": true,
+  "is_capsule": false,
+  "children_note": "Agoda: children of any age welcome. Agoda: extra beds/cots may be available on request and may cost extra.",
+  "gender_policy": "mixed",
+  "cluster_scores": [
+    {
+      "cluster_id": "c071",
+      "extra_direct": false,
+      "extra_points": 0
+    }
+  ],
+  "base_score": {
+    "D": 30.2,
+    "C": 0.8,
+    "A": 8,
+    "F": 0,
+    "R": 7.4,
+    "total": 46.4,
+    "computed_on": "2026-12-18"
+  }
+}

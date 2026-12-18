@@ -1,0 +1,70 @@
+{
+  "id": "ryokan-nadeshiko-no-yu",
+  "type": "hotel",
+  "country": "JP",
+  "status": "verified",
+  "sources": [
+    {
+      "url": "https://www.agoda.com/ryokan-nadeshiko-no-yu/hotel/kobe-jp.html",
+      "supports": "Agoda: photos/rating/rules/times|Maps: address/location/open status",
+      "accessed": "2026-12-18"
+    },
+    {
+      "url": "https://www.google.com/maps/place/Humor+Resort+Taisanji+Nadeshiko-no-yu+Hot+Spring/@34.6957203,135.06369709999998,17z/data=!3m1!4b1!4m6!3m5!1s0x600080d843655555:0xac6294f77cf0695c!8m2!3d34.6957203!4d135.06369709999998!16s%2Fg%2F12307f5g?hl=en",
+      "supports": "Agoda: photos/rating/rules/times|Maps: address/location/open status",
+      "accessed": "2026-12-18"
+    }
+  ],
+  "verified_by": "Samin",
+  "verified_on": "2026-12-18",
+  "updated": "2026-12-18",
+  "notes": "Check-in from 15:00 / check-out until 12:00 (Agoda). 14.57 km from centre. Agoda lists pets as not allowed. Agoda plan: no bookable plan returned. Booking.com and Trip.com unmatched. No usable official site on Maps. Extra point: strong ryokan",
+  "name_en": "Ryokan Nadeshiko no Yu",
+  "categories": [
+    "anime-pilgrimage",
+    "ryokan"
+  ],
+  "prefecture": "Hyogo",
+  "city": "Awaji",
+  "lat": 34.6957203,
+  "lng": 135.06369709999998,
+  "coord_source": "maps-link",
+  "agoda_hotel_id": 1031370,
+  "guest_rating": {
+    "platform": "Agoda",
+    "score": 7,
+    "reviews": 16,
+    "source_url": "https://www.agoda.com/ryokan-nadeshiko-no-yu/hotel/kobe-jp.html"
+  },
+  "booking": {
+    "booking_url": null,
+    "agoda_url": "https://www.agoda.com/ryokan-nadeshiko-no-yu/hotel/kobe-jp.html",
+    "trip_url": null,
+    "hotels_url": null
+  },
+  "anime_ids": [
+    "naruto"
+  ],
+  "listed_on_stay": false,
+  "pet_friendly": false,
+  "allows_children": true,
+  "is_capsule": false,
+  "children_note": "Agoda lists children of any age as welcome. Agoda adds: infants under 1 year stay free when sharing existing bedding; cot or crib availability depends on the room; children aged 1-6 must use an extra bed; extra beds may be requested from the property with possible extra charges.",
+  "gender_policy": "mixed",
+  "cluster_scores": [
+    {
+      "cluster_id": "c059",
+      "extra_direct": false,
+      "extra_points": 3
+    }
+  ],
+  "base_score": {
+    "D": 27.7,
+    "C": 0,
+    "A": 0,
+    "F": 0,
+    "R": 2.5,
+    "total": 30.2,
+    "computed_on": "2026-12-18"
+  }
+}

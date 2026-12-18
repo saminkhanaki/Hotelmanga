@@ -1,0 +1,86 @@
+{
+  "id": "wakariki-ryokan",
+  "type": "hotel",
+  "country": "JP",
+  "status": "verified",
+  "sources": [
+    {
+      "url": "https://www.agoda.com/wakariki-ryokan/hotel/fukuoka-jp.html",
+      "supports": "Agoda: photos/rating/rules|Maps: address/location/status|site: hotel info/policies/FAQ|Booking: pet/child rules|Trip: pet/child rules",
+      "accessed": "2026-12-18"
+    },
+    {
+      "url": "https://www.google.com/maps/place/Wakariki+Ryokan/@33.167952,130.4143914,17z/data=!3m1!4b1!4m6!3m5!1s0x3541b33713905723:0xf0fbc4eba3e68eff!8m2!3d33.167952!4d130.4143914!16s%2Fg%2F1wn_3wzk?hl=en",
+      "supports": "Agoda: photos/rating/rules|Maps: address/location/status|site: hotel info/policies/FAQ|Booking: pet/child rules|Trip: pet/child rules",
+      "accessed": "2026-12-18"
+    },
+    {
+      "url": "http://wakariki.main.jp/",
+      "supports": "Agoda: photos/rating/rules|Maps: address/location/status|site: hotel info/policies/FAQ|Booking: pet/child rules|Trip: pet/child rules",
+      "accessed": "2026-12-18"
+    },
+    {
+      "url": "https://www.booking.com/hotel/jp/ruo-li-lu-guan.html",
+      "supports": "Agoda: photos/rating/rules|Maps: address/location/status|site: hotel info/policies/FAQ|Booking: pet/child rules|Trip: pet/child rules",
+      "accessed": "2026-12-18"
+    },
+    {
+      "url": "https://www.trip.com/hotels/yanagawa-hotel-detail-10518925/wakariki-ryokan",
+      "supports": "Agoda: photos/rating/rules|Maps: address/location/status|site: hotel info/policies/FAQ|Booking: pet/child rules|Trip: pet/child rules",
+      "accessed": "2026-12-18"
+    }
+  ],
+  "verified_by": "Samin",
+  "verified_on": "2026-12-18",
+  "updated": "2026-12-18",
+  "notes": "Check-in from 15:00 / check-out until 10:00 (Agoda). 5.66 km from centre. Pets not allowed (Agoda). Booking.com: no pets. Trip.com: no pets. Plan check: Japanese-Style Room with Private Bathroom (Max 2 adults); children accepted; extra bed required for children. Booking.com and Trip.com checked. Extra point: strong ryokan",
+  "name_en": "Wakariki Ryokan",
+  "name_jp": "若力旅館",
+  "categories": [
+    "anime-pilgrimage",
+    "ryokan"
+  ],
+  "prefecture": "Fukuoka",
+  "city": "Chikugo",
+  "lat": 33.167952,
+  "lng": 130.4143914,
+  "coord_source": "maps-link",
+  "agoda_hotel_id": 2554517,
+  "guest_rating": {
+    "platform": "Agoda",
+    "score": 8.7,
+    "reviews": 62,
+    "source_url": "https://www.agoda.com/wakariki-ryokan/hotel/fukuoka-jp.html"
+  },
+  "booking": {
+    "booking_url": null,
+    "agoda_url": "https://www.agoda.com/wakariki-ryokan/hotel/fukuoka-jp.html",
+    "trip_url": null,
+    "hotels_url": null
+  },
+  "anime_ids": [
+    "demon-slayer"
+  ],
+  "listed_on_stay": false,
+  "pet_friendly": false,
+  "allows_children": true,
+  "is_capsule": false,
+  "children_note": "Agoda: children of any age welcome. Agoda: extra beds may be available on request and may cost extra. Booking.com: cribs/extra beds unavailable. Trip.com: extra-bed/crib rules vary by room.",
+  "gender_policy": "mixed",
+  "cluster_scores": [
+    {
+      "cluster_id": "c071",
+      "extra_direct": false,
+      "extra_points": 3
+    }
+  ],
+  "base_score": {
+    "D": 32.2,
+    "C": 1.6,
+    "A": 20,
+    "F": 0,
+    "R": 9,
+    "total": 62.8,
+    "computed_on": "2026-12-18"
+  }
+}

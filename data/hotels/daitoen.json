@@ -1,0 +1,90 @@
+{
+  "id": "daitoen",
+  "type": "hotel",
+  "country": "JP",
+  "status": "verified",
+  "sources": [
+    {
+      "url": "https://www.agoda.com/daitoen/hotel/yamanashi-jp.html",
+      "supports": "Agoda property page: rooms, photos, rating, house rules and times|Maps place page: address, category, location and open status|property site: hotel information and policy pages|property site: pet and children rules|property site: pet and children rules",
+      "accessed": "2026-12-18"
+    },
+    {
+      "url": "https://www.google.com/maps/place/Daito-en/@35.661801,138.661,17z/data=!3m1!4b1!4m6!3m5!1s0x601bfc3d045d0a63:0x577f327cfef1eec5!8m2!3d35.661801!4d138.661!16s%2Fg%2F1td6gkb2?hl=en",
+      "supports": "Agoda property page: rooms, photos, rating, house rules and times|Maps place page: address, category, location and open status|property site: hotel information and policy pages|property site: pet and children rules|property site: pet and children rules",
+      "accessed": "2026-12-18"
+    },
+    {
+      "url": "http://www.yado-daitoen.com/",
+      "supports": "Agoda property page: rooms, photos, rating, house rules and times|Maps place page: address, category, location and open status|property site: hotel information and policy pages|property site: pet and children rules|property site: pet and children rules",
+      "accessed": "2026-12-18"
+    },
+    {
+      "url": "http://www.yado-daitoen.com/room.html",
+      "supports": "Agoda property page: rooms, photos, rating, house rules and times|Maps place page: address, category, location and open status|property site: hotel information and policy pages|property site: pet and children rules|property site: pet and children rules",
+      "accessed": "2026-12-18"
+    },
+    {
+      "url": "http://www.yado-daitoen.com/access.html",
+      "supports": "Agoda property page: rooms, photos, rating, house rules and times|Maps place page: address, category, location and open status|property site: hotel information and policy pages|property site: pet and children rules|property site: pet and children rules",
+      "accessed": "2026-12-18"
+    }
+  ],
+  "verified_by": "Samin",
+  "verified_on": "2026-12-18",
+  "updated": "2026-12-18",
+  "notes": "Check-in from 15:00 / check-out until 10:00 (Agoda). 33.40 km from centre. Agoda lists pets as not allowed. Agoda plan check: no bookable plan returned. Agoda rating 7.3 from 104 reviews. Booking.com and Trip.com property pages did not return a usable matching page when checked. Photo evidence: Traditional inn with tatami dining room, shoji screens, stone open-air baths and a Japanese garden.. Check-in from 15:00 / check-out until 10:00 (Agoda). 26.38 km from centre. Agoda lists pets as not allowed. Agoda plan: no bookable plan returned. Booking.com and Trip.com unmatched. Property site checked. Extra point: strong ryokan",
+  "name_en": "Daitoen",
+  "categories": [
+    "anime-pilgrimage",
+    "ryokan"
+  ],
+  "prefecture": "Tokyo",
+  "city": "Okutama",
+  "lat": 35.661801,
+  "lng": 138.661,
+  "coord_source": "maps-link",
+  "agoda_hotel_id": 10571379,
+  "guest_rating": {
+    "platform": "Agoda",
+    "score": 7.2,
+    "reviews": 91,
+    "source_url": "https://www.agoda.com/daitoen/hotel/yamanashi-jp.html"
+  },
+  "booking": {
+    "booking_url": null,
+    "agoda_url": "https://www.agoda.com/daitoen/hotel/yamanashi-jp.html",
+    "trip_url": null,
+    "hotels_url": null
+  },
+  "anime_ids": [
+    "demon-slayer",
+    "laid-back-camp"
+  ],
+  "listed_on_stay": false,
+  "pet_friendly": false,
+  "is_capsule": false,
+  "children_note": "No children policy or age rule found on Agoda, the hotel website, Booking.com, Trip.com or Maps.",
+  "gender_policy": "mixed",
+  "cluster_scores": [
+    {
+      "cluster_id": "c045",
+      "extra_direct": false,
+      "extra_points": 3
+    },
+    {
+      "cluster_id": "c063",
+      "extra_direct": false,
+      "extra_points": 3
+    }
+  ],
+  "base_score": {
+    "D": 32.4,
+    "C": 1.2,
+    "A": 16.9,
+    "F": 0,
+    "R": 3.7,
+    "total": 54.2,
+    "computed_on": "2026-12-18"
+  }
+}

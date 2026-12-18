@@ -1,0 +1,81 @@
+{
+  "id": "onoda-central-hotel",
+  "type": "hotel",
+  "country": "JP",
+  "status": "verified",
+  "sources": [
+    {
+      "url": "https://www.agoda.com/onoda-central-hotel-h11279207/hotel/ube-jp.html",
+      "supports": "Agoda: photos/rating/rules|Maps: address/location/status|site: hotel info/policies/FAQ|Trip: pet/child rules",
+      "accessed": "2026-12-18"
+    },
+    {
+      "url": "https://www.google.com/maps/place/Onoda+Central+Hotel/@33.9814241,131.17818929999999,17z/data=!3m1!4b1!4m6!3m5!1s0x35453ad38467349d:0xe4f832604e2ba1cd!8m2!3d33.9814241!4d131.17818929999999!16s%2Fg%2F1thq3269?hl=en",
+      "supports": "Agoda: photos/rating/rules|Maps: address/location/status|site: hotel info/policies/FAQ|Trip: pet/child rules",
+      "accessed": "2026-12-18"
+    },
+    {
+      "url": "https://hotel.midori-gr.com/hotel/onoda-central-hotel.html",
+      "supports": "Agoda: photos/rating/rules|Maps: address/location/status|site: hotel info/policies/FAQ|Trip: pet/child rules",
+      "accessed": "2026-12-18"
+    },
+    {
+      "url": "https://www.trip.com/hotels/sanyoonoda-hotel-detail-25593280/onoda-central-hotel",
+      "supports": "Agoda: photos/rating/rules|Maps: address/location/status|site: hotel info/policies/FAQ|Trip: pet/child rules",
+      "accessed": "2026-12-18"
+    }
+  ],
+  "verified_by": "Samin",
+  "verified_on": "2026-12-18",
+  "updated": "2026-12-18",
+  "notes": "Check-in from 15:00 / check-out until 10:00 (Agoda). 7.45 km from centre. Pets not allowed (Agoda). Trip.com: no pets. Plan check: no bookable plan returned on the checked dates. Trip.com checked; Booking.com unmatched. Extra point: ordinary hotel",
+  "name_en": "Onoda Central Hotel",
+  "name_jp": "小野田セントラルホテル",
+  "categories": [
+    "anime-pilgrimage",
+    "general"
+  ],
+  "prefecture": "Yamaguchi",
+  "city": "Ube",
+  "lat": 33.9814241,
+  "lng": 131.17818929999999,
+  "coord_source": "maps-link",
+  "agoda_hotel_id": 11279207,
+  "guest_rating": {
+    "platform": "Agoda",
+    "score": 7,
+    "reviews": 46,
+    "source_url": "https://www.agoda.com/onoda-central-hotel-h11279207/hotel/ube-jp.html"
+  },
+  "booking": {
+    "booking_url": null,
+    "agoda_url": "https://www.agoda.com/onoda-central-hotel-h11279207/hotel/ube-jp.html",
+    "trip_url": null,
+    "hotels_url": null
+  },
+  "anime_ids": [
+    "neon-genesis-evangelion"
+  ],
+  "listed_on_stay": false,
+  "pet_friendly": false,
+  "allows_children": true,
+  "is_capsule": false,
+  "children_note": "Trip.com lists children as welcome. Trip.com: all ages welcome. Trip.com: contact hotel for crib/extra-bed rules.",
+  "gender_policy": "mixed",
+  "cluster_scores": [
+    {
+      "cluster_id": "c069",
+      "extra_direct": false,
+      "extra_points": 0
+    }
+  ],
+  "base_score": {
+    "D": 31.3,
+    "C": 1.2,
+    "A": 14,
+    "F": 0,
+    "R": 3.1,
+    "total": 49.6,
+    "computed_on": "2026-12-18"
+  }
+}

@@ -1,0 +1,74 @@
+{
+  "id": "hotel-ryu-resort-and-spa",
+  "type": "hotel",
+  "country": "JP",
+  "status": "verified",
+  "sources": [
+    {
+      "url": "https://www.agoda.com/hotel-ryu-resort-and-spa-h28915512/hotel/takayama-jp.html",
+      "supports": "Agoda: ID/rating/reviews/rules|Maps: location/status|site: policies",
+      "accessed": "2026-12-18"
+    },
+    {
+      "url": "https://www.google.com/maps/place/Ryu+Resort+%26+Spa/@36.0052313,136.961758,17z/data=!3m1!4b1!4m6!3m5!1s0x60028feb27112359:0x229fc66579dece10!8m2!3d36.0052313!4d136.961758!16s%2Fg%2F1ygbcdz67?hl=en",
+      "supports": "Agoda: ID/rating/reviews/rules|Maps: location/status|site: policies",
+      "accessed": "2026-12-18"
+    },
+    {
+      "url": "https://www.ryuresort.jp/",
+      "supports": "Agoda: ID/rating/reviews/rules|Maps: location/status|site: policies",
+      "accessed": "2026-12-18"
+    }
+  ],
+  "verified_by": "Samin",
+  "verified_on": "2026-12-18",
+  "updated": "2026-12-18",
+  "notes": "Check-in from 15:00 / out 10:00 (Agoda). 28.11 km from centre. Pets not allowed (Agoda). Plan: some plans exclude kids; age 0 free on plan; extra bed needed. Booking.com/Trip.com unmatched. Extra point: ryokan",
+  "name_en": "Hotel Ryu Resort and Spa",
+  "name_jp": "龍リゾート",
+  "categories": [
+    "anime-pilgrimage",
+    "ryokan"
+  ],
+  "prefecture": "Gifu",
+  "city": "Gero",
+  "lat": 36.0052313,
+  "lng": 136.961758,
+  "coord_source": "maps-link",
+  "agoda_hotel_id": 28915512,
+  "guest_rating": {
+    "platform": "Agoda",
+    "score": 8.5,
+    "reviews": 73,
+    "source_url": "https://www.agoda.com/hotel-ryu-resort-and-spa-h28915512/hotel/takayama-jp.html"
+  },
+  "booking": {
+    "booking_url": null,
+    "agoda_url": "https://www.agoda.com/hotel-ryu-resort-and-spa-h28915512/hotel/takayama-jp.html",
+    "trip_url": null,
+    "hotels_url": null
+  },
+  "anime_ids": [],
+  "listed_on_stay": false,
+  "pet_friendly": false,
+  "allows_children": true,
+  "is_capsule": false,
+  "children_note": "Agoda: all ages welcome. Agoda band Infant 0-0: free using existing bedding; cot may cost, subject to availability.; Agoda band Children 1-0: must use extra bed; cots on request;",
+  "gender_policy": "mixed",
+  "cluster_scores": [
+    {
+      "cluster_id": "c074",
+      "extra_direct": false,
+      "extra_points": 2
+    }
+  ],
+  "base_score": {
+    "D": 20.9,
+    "C": 0,
+    "A": 0,
+    "F": 0,
+    "R": 8.6,
+    "total": 29.6,
+    "computed_on": "2026-12-18"
+  }
+}

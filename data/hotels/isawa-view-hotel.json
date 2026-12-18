@@ -23,11 +23,16 @@
       "url": "https://i-view.jp/rooms/",
       "supports": "Agoda property page: photos/rating/times/house rules | Maps place page: address/category/location/open status | property site: checked for pet/children rules and facilities | property rooms page: dedicated dog rooms and conditions",
       "accessed": "2026-12-17"
+    },
+    {
+      "url": "https://i-view.jp/faq/",
+      "supports": "Agoda property page: rooms, photos, rating, house rules and times|Maps place page: address, category, location and open status|property site: hotel information and policy pages|property site: pet and children rules|property site: pet and children rules",
+      "accessed": "2026-12-18"
     }
   ],
   "verified_by": "Samin",
-  "verified_on": "2026-12-17",
-  "updated": "2026-12-17",
+  "verified_on": "2026-12-18",
+  "updated": "2026-12-18",
   "notes": "Check-in from 15:00 / check-out until 10:00 (Agoda). 19.09 km from centre. The property site offers a dog-stay plan with dedicated pet rooms: small dogs up to 10 kg, maximum two dogs, JPY 3,300 per dog per night, indoor-trained dogs only, rabies and mixed-vaccine certificates may be requested, and dogs must be kept in a carry bag when moving through the hotel. Agoda lists pets as not allowed; the property pet page is used. Agoda plan check: Main building 10 tatami Standard Japanese Non-smoking Room (Max 2 adults); children allowed on plan; extra bed required for children. Extra point: strong ryokan",
   "name_en": "Isawa View Hotel",
   "categories": [
@@ -61,13 +66,18 @@
   "pet_friendly": true,
   "allows_children": true,
   "is_capsule": false,
-  "children_note": "Agoda lists children of any age as welcome. The property site offers a family plan in which children under 3 years sharing existing bedding stay free and baby goods are provided; no age-band rate beyond that was stated on the opened pages.",
+  "children_note": "Agoda lists children of any age as welcome. The property site mentions co-sleeping (bed-sharing) rules. The property site mentions free or reduced rates for young children. The property site gives child age bands or child rates. The property site mentions age or child conditions for baths or dining facilities.",
   "gender_policy": "mixed",
   "cluster_scores": [
     {
       "cluster_id": "c031",
       "extra_direct": false,
       "extra_points": 3
+    },
+    {
+      "cluster_id": "c045",
+      "extra_direct": false,
+      "extra_points": 2
     }
   ],
   "base_score": {

@@ -1,0 +1,86 @@
+{
+  "id": "motomachi",
+  "type": "hotel",
+  "country": "JP",
+  "status": "verified",
+  "sources": [
+    {
+      "url": "https://www.agoda.com/motomachi/hotel/daigo-jp.html",
+      "supports": "Agoda property page: rooms, photos, rating, house rules and times|Maps place page: address, category, location and open status|property site: hotel information and policy pages|property site: pet and children rules|property site: pet and children rules",
+      "accessed": "2026-12-18"
+    },
+    {
+      "url": "https://www.google.com/maps/place/%E3%81%BE%E3%81%A1%E3%82%84%E3%81%A9%E3%80%8CMotomachi%E3%80%8D/@36.771514599999996,140.3543997,17z/data=!3m1!4b1!4m6!3m5!1s0x6021bf862f5daa07:0x2c8f8a7ba8889388!8m2!3d36.771514599999996!4d140.3543997!16s%2Fg%2F11hlmxdws7?hl=en",
+      "supports": "Agoda property page: rooms, photos, rating, house rules and times|Maps place page: address, category, location and open status|property site: hotel information and policy pages|property site: pet and children rules|property site: pet and children rules",
+      "accessed": "2026-12-18"
+    },
+    {
+      "url": "https://daigo-machiyado.jp/",
+      "supports": "Agoda property page: rooms, photos, rating, house rules and times|Maps place page: address, category, location and open status|property site: hotel information and policy pages|property site: pet and children rules|property site: pet and children rules",
+      "accessed": "2026-12-18"
+    },
+    {
+      "url": "https://daigo-machiyado.jp/faq/",
+      "supports": "Agoda property page: rooms, photos, rating, house rules and times|Maps place page: address, category, location and open status|property site: hotel information and policy pages|property site: pet and children rules|property site: pet and children rules",
+      "accessed": "2026-12-18"
+    },
+    {
+      "url": "https://daigo-machiyado.jp/menu/",
+      "supports": "Agoda property page: rooms, photos, rating, house rules and times|Maps place page: address, category, location and open status|property site: hotel information and policy pages|property site: pet and children rules|property site: pet and children rules",
+      "accessed": "2026-12-18"
+    }
+  ],
+  "verified_by": "Samin",
+  "verified_on": "2026-12-18",
+  "updated": "2026-12-18",
+  "notes": "Check-in from 16:00 / check-out until 10:00 (Agoda). 2.53 km from centre. Agoda says pets are not allowed; property site says pets are accepted; property site used. The property site FAQ says pets can stay by prior consultation, requires the property to be booked as a private charter, and asks for vaccination in advance. Size, number and fee were not stated on the opened pages. Agoda plan check: Family Room (Max 4 adults); children are accepted on the checked plan; children must use an extra bed on the checked plan. Agoda rating 8.5 from 37 reviews. Booking.com and Trip.com property pages did not return a usable matching page when checked. Photo evidence: Eclectic vintage lounge and bar filled with framed artwork, posters, stained-glass lamps and a small bookshelf.. Extra point: design theme",
+  "name_en": "まちやど Motomachi",
+  "name_jp": "まちやど",
+  "categories": [
+    "anime-pilgrimage",
+    "character-themed"
+  ],
+  "prefecture": "Ibaraki",
+  "city": "Daigo",
+  "lat": 36.771514599999996,
+  "lng": 140.3543997,
+  "coord_source": "maps-link",
+  "agoda_hotel_id": 42537736,
+  "guest_rating": {
+    "platform": "Agoda",
+    "score": 8.7,
+    "reviews": 29,
+    "source_url": "https://www.agoda.com/motomachi/hotel/daigo-jp.html"
+  },
+  "booking": {
+    "booking_url": null,
+    "agoda_url": "https://www.agoda.com/motomachi/hotel/daigo-jp.html",
+    "trip_url": null,
+    "hotels_url": null
+  },
+  "anime_ids": [
+    "girls-und-panzer"
+  ],
+  "listed_on_stay": false,
+  "pet_friendly": true,
+  "allows_children": true,
+  "is_capsule": false,
+  "children_note": "Agoda lists children of any age as welcome. Agoda adds: children aged 0-5 stay free when sharing existing bedding; extra beds may be requested from the property with possible extra charges. The property site mentions age or child conditions for baths or dining facilities.",
+  "gender_policy": "mixed",
+  "cluster_scores": [
+    {
+      "cluster_id": "c046",
+      "extra_direct": false,
+      "extra_points": 1
+    }
+  ],
+  "base_score": {
+    "D": 33.7,
+    "C": 1.2,
+    "A": 18,
+    "F": 0,
+    "R": 7.7,
+    "total": 60.6,
+    "computed_on": "2026-12-18"
+  }
+}

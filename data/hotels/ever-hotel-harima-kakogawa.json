@@ -1,0 +1,85 @@
+{
+  "id": "ever-hotel-harima-kakogawa",
+  "type": "hotel",
+  "country": "JP",
+  "status": "verified",
+  "sources": [
+    {
+      "url": "https://www.agoda.com/ever-hotel-harima-kakogawa/hotel/hyogo-jp.html",
+      "supports": "Agoda: photos/rating/rules/times|Maps: address/location/open status|site: hotel info/policies|site: pet/child rules|site: pet/child rules",
+      "accessed": "2026-12-18"
+    },
+    {
+      "url": "https://www.google.com/maps/place/Ever+Hotel+Harima+Kakogawa/@34.7157437,134.87195839999998,17z/data=!3m1!4b1!4m6!3m5!1s0x3554d70d86ecb8a1:0x422075d2b1358017!8m2!3d34.7157437!4d134.87195839999998!16s%2Fg%2F1tg4j680?hl=en",
+      "supports": "Agoda: photos/rating/rules/times|Maps: address/location/open status|site: hotel info/policies|site: pet/child rules|site: pet/child rules",
+      "accessed": "2026-12-18"
+    },
+    {
+      "url": "https://www.everhotel.co.jp/harimakakogawa/",
+      "supports": "Agoda: photos/rating/rules/times|Maps: address/location/open status|site: hotel info/policies|site: pet/child rules|site: pet/child rules",
+      "accessed": "2026-12-18"
+    },
+    {
+      "url": "https://www.everhotel.co.jp/harimakakogawa/information.php",
+      "supports": "Agoda: photos/rating/rules/times|Maps: address/location/open status|site: hotel info/policies|site: pet/child rules|site: pet/child rules",
+      "accessed": "2026-12-18"
+    },
+    {
+      "url": "https://www.everhotel.co.jp/harimakakogawa/access.php",
+      "supports": "Agoda: photos/rating/rules/times|Maps: address/location/open status|site: hotel info/policies|site: pet/child rules|site: pet/child rules",
+      "accessed": "2026-12-18"
+    }
+  ],
+  "verified_by": "Samin",
+  "verified_on": "2026-12-18",
+  "updated": "2026-12-18",
+  "notes": "Check-in from 15:00 / check-out until 10:00 (Agoda). 19.68 km from centre. Agoda lists pets as not allowed. Agoda plan: no bookable plan returned. Booking.com and Trip.com unmatched. Extra point: ordinary hotel",
+  "name_en": "Ever Hotel Harima Kakogawa",
+  "categories": [
+    "anime-pilgrimage",
+    "general"
+  ],
+  "prefecture": "Hyogo",
+  "city": "Awaji",
+  "lat": 34.7157437,
+  "lng": 134.87195839999998,
+  "coord_source": "maps-link",
+  "agoda_hotel_id": 15366090,
+  "guest_rating": {
+    "platform": "Agoda",
+    "score": 8.6,
+    "reviews": 16,
+    "source_url": "https://www.agoda.com/ever-hotel-harima-kakogawa/hotel/hyogo-jp.html"
+  },
+  "booking": {
+    "booking_url": null,
+    "agoda_url": "https://www.agoda.com/ever-hotel-harima-kakogawa/hotel/hyogo-jp.html",
+    "trip_url": null,
+    "hotels_url": null
+  },
+  "anime_ids": [
+    "naruto"
+  ],
+  "listed_on_stay": false,
+  "pet_friendly": false,
+  "allows_children": true,
+  "is_capsule": false,
+  "children_note": "The property site lists free co-sleeping for preschool children and child rates, asks that elementary-school children not stay alone, and asks minors under 18 to be accompanied or provide guardian contact details; children are accepted with a guardian.",
+  "gender_policy": "mixed",
+  "cluster_scores": [
+    {
+      "cluster_id": "c059",
+      "extra_direct": false,
+      "extra_points": 0
+    }
+  ],
+  "base_score": {
+    "D": 25.2,
+    "C": 0,
+    "A": 0,
+    "F": 0,
+    "R": 6.4,
+    "total": 31.5,
+    "computed_on": "2026-12-18"
+  }
+}

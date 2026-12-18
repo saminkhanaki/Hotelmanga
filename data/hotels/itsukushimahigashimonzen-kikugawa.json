@@ -1,0 +1,75 @@
+{
+  "id": "itsukushimahigashimonzen-kikugawa",
+  "type": "hotel",
+  "country": "JP",
+  "status": "verified",
+  "sources": [
+    {
+      "url": "https://www.agoda.com/guest-house-kikugawa/hotel/hiroshima-jp.html",
+      "supports": "Agoda: photos/rating/times/house rules | Maps: address/category/location/open status | property site: pet/children rules",
+      "accessed": "2026-12-18"
+    },
+    {
+      "url": "https://www.google.com/maps/place/Guest+House+Kikugawa/@34.3003521,132.323153,17z/data=!3m1!4b1!4m6!3m5!1s0x355ab0b05a574195:0x60a3a88c7b587e8d!8m2!3d34.3003521!4d132.323153!16s%2Fg%2F1td5czc_?hl=en",
+      "supports": "Agoda: photos/rating/times/house rules | Maps: address/category/location/open status | property site: pet/children rules",
+      "accessed": "2026-12-18"
+    },
+    {
+      "url": "https://kikugawa.ne.jp/",
+      "supports": "Agoda: photos/rating/times/house rules | Maps: address/category/location/open status | property site: pet/children rules",
+      "accessed": "2026-12-18"
+    }
+  ],
+  "verified_by": "Samin",
+  "verified_on": "2026-12-18",
+  "updated": "2026-12-18",
+  "notes": "Check-in from 15:00 / check-out until 10:00 (Maps). 2.59 km from centre. Agoda house rules state that pets are not allowed. Agoda plan check: no bookable plan returned. Policy: Agoda and property site checked. Extra point: strong ryokan",
+  "name_en": "Itsukushimahigashimonzen Kikugawa",
+  "categories": [
+    "anime-pilgrimage",
+    "ryokan"
+  ],
+  "prefecture": "Hiroshima",
+  "city": "Hatsukaichi",
+  "lat": 34.3003521,
+  "lng": 132.323153,
+  "coord_source": "maps-link",
+  "agoda_hotel_id": 4542349,
+  "guest_rating": {
+    "platform": "Agoda",
+    "score": 9.2,
+    "reviews": 37,
+    "source_url": "https://www.agoda.com/guest-house-kikugawa/hotel/hiroshima-jp.html"
+  },
+  "booking": {
+    "booking_url": null,
+    "agoda_url": "https://www.agoda.com/guest-house-kikugawa/hotel/hiroshima-jp.html",
+    "trip_url": null,
+    "hotels_url": null
+  },
+  "anime_ids": [
+    "slam-dunk"
+  ],
+  "listed_on_stay": false,
+  "pet_friendly": false,
+  "allows_children": false,
+  "is_capsule": false,
+  "children_note": "Agoda house rules state that children are not allowed at this property. It adds that cots are not available; extra beds are not available.",
+  "gender_policy": "mixed",
+  "cluster_scores": [
+    {
+      "cluster_id": "c037",
+      "extra_direct": false,
+      "extra_points": 3
+    }
+  ],
+  "base_score": {
+    "D": 33.7,
+    "C": 1.5,
+    "A": 20,
+    "F": 0,
+    "R": 9.6,
+    "total": 64.8,
+    "computed_on": "2026-12-18"
+  }
+}

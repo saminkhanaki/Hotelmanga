@@ -1,0 +1,68 @@
+{
+  "id": "pearl-hotel-kawasaki",
+  "type": "hotel",
+  "country": "JP",
+  "status": "verified",
+  "sources": [
+    {
+      "url": "https://www.agoda.com/pearl-hotel-kawasaki/hotel/yokohama-jp.html",
+      "supports": "Agoda: photos/rating/rules/times|Maps: address/location/open status",
+      "accessed": "2026-12-18"
+    },
+    {
+      "url": "https://www.google.com/maps/place/Pearl+Hotel+Kawasaki/@35.5272854,139.69913259999998,17z/data=!3m1!4b1!4m6!3m5!1s0x601860a30c6c2a43:0x51c3a6c946d4abd0!8m2!3d35.5272854!4d139.69913259999998!16s%2Fg%2F1vhq3pdw?hl=en",
+      "supports": "Agoda: photos/rating/rules/times|Maps: address/location/open status",
+      "accessed": "2026-12-18"
+    }
+  ],
+  "verified_by": "Samin",
+  "verified_on": "2026-12-18",
+  "updated": "2026-12-18",
+  "notes": "Check-in from 15:00 / check-out until 10:00 (Agoda). 2.62 km from centre. Agoda lists pets as not allowed. Agoda plan check: Double Smoking (Max 2 adults); children are accepted on the checked plan; children must use an extra bed on the checked plan. Booking.com and Trip.com unmatched. No usable official site on Maps. Extra point: ordinary hotel",
+  "name_en": "Pearl Hotel Kawasaki",
+  "categories": [
+    "anime-pilgrimage",
+    "general"
+  ],
+  "prefecture": "Kanagawa",
+  "city": "Kawasaki",
+  "lat": 35.5272854,
+  "lng": 139.69913259999998,
+  "coord_source": "maps-link",
+  "agoda_hotel_id": 256080,
+  "guest_rating": {
+    "platform": "Agoda",
+    "score": 7.5,
+    "reviews": 1399,
+    "source_url": "https://www.agoda.com/pearl-hotel-kawasaki/hotel/yokohama-jp.html"
+  },
+  "booking": {
+    "booking_url": null,
+    "agoda_url": "https://www.agoda.com/pearl-hotel-kawasaki/hotel/yokohama-jp.html",
+    "trip_url": null,
+    "hotels_url": null
+  },
+  "anime_ids": [],
+  "listed_on_stay": false,
+  "pet_friendly": false,
+  "allows_children": true,
+  "is_capsule": false,
+  "children_note": "Agoda lists children of any age as welcome. Agoda adds: infants under 1 year stay free when sharing existing bedding; cot or crib availability depends on the room; children aged 1 must use an extra bed; extra beds may be requested from the property with possible extra charges.",
+  "gender_policy": "mixed",
+  "cluster_scores": [
+    {
+      "cluster_id": "c053",
+      "extra_direct": false,
+      "extra_points": 0
+    }
+  ],
+  "base_score": {
+    "D": 23.6,
+    "C": 1.1,
+    "A": 15.5,
+    "F": 0,
+    "R": 6.4,
+    "total": 46.5,
+    "computed_on": "2026-12-18"
+  }
+}

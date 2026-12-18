@@ -1,0 +1,73 @@
+{
+  "id": "onomichi-konoya",
+  "type": "hotel",
+  "country": "JP",
+  "status": "verified",
+  "sources": [
+    {
+      "url": "https://www.agoda.com/onomichi-kounoya/hotel/onomichi-jp.html",
+      "supports": "Agoda: photos/rating/rules/times|Maps: address/location/open status|site: hotel info/policies",
+      "accessed": "2026-12-18"
+    },
+    {
+      "url": "https://www.google.com/maps/place/Onomichi+Konoya/@34.4411054,133.2349274,17z/data=!3m1!4b1!4m6!3m5!1s0x355103ea324c8985:0x7fe29c30b640d341!8m2!3d34.4411054!4d133.2349274!16s%2Fg%2F1tg84gf1?hl=en",
+      "supports": "Agoda: photos/rating/rules/times|Maps: address/location/open status|site: hotel info/policies",
+      "accessed": "2026-12-18"
+    },
+    {
+      "url": "https://kounogroup.com/",
+      "supports": "Agoda: photos/rating/rules/times|Maps: address/location/open status|site: hotel info/policies",
+      "accessed": "2026-12-18"
+    }
+  ],
+  "verified_by": "Samin",
+  "verified_on": "2026-12-18",
+  "updated": "2026-12-18",
+  "notes": "Check-in from 15:00 / check-out until 11:00 (Agoda). 4.77 km from centre. Agoda states that pets are allowed. Agoda plan: no bookable plan returned. Booking.com and Trip.com unmatched. Extra point: ryokan|design theme",
+  "name_en": "Onomichi Konoya",
+  "categories": [
+    "anime-pilgrimage",
+    "ryokan",
+    "character-themed"
+  ],
+  "prefecture": "Hiroshima",
+  "city": "Onomichi",
+  "lat": 34.4411054,
+  "lng": 133.2349274,
+  "coord_source": "maps-link",
+  "agoda_hotel_id": 9071964,
+  "guest_rating": {
+    "platform": "Agoda",
+    "score": 7.3,
+    "reviews": 16,
+    "source_url": "https://www.agoda.com/onomichi-kounoya/hotel/onomichi-jp.html"
+  },
+  "booking": {
+    "booking_url": null,
+    "agoda_url": "https://www.agoda.com/onomichi-kounoya/hotel/onomichi-jp.html",
+    "trip_url": null,
+    "hotels_url": null
+  },
+  "anime_ids": [],
+  "listed_on_stay": false,
+  "pet_friendly": true,
+  "is_capsule": false,
+  "children_note": "No children policy or age rule found on Agoda, the hotel website, Booking.com, Trip.com or Maps.",
+  "gender_policy": "mixed",
+  "cluster_scores": [
+    {
+      "cluster_id": "c060",
+      "extra_direct": false,
+      "extra_points": 3
+    }
+  ],
+  "base_score": {
+    "D": 32.6,
+    "C": 0.9,
+    "A": 4,
+    "F": 0,
+    "R": 3.2,
+    "total": 40.7,
+    "computed_on": "2026-12-18"
+  }
+}

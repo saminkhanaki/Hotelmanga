@@ -1,0 +1,86 @@
+{
+  "id": "toyoko-inn-shin-yamaguchi-eki-shinkansen-guchi",
+  "type": "hotel",
+  "country": "JP",
+  "status": "verified",
+  "sources": [
+    {
+      "url": "https://www.agoda.com/toyoko-inn-shin-yamaguchi-eki-shinkansen-guchi/hotel/yamaguchi-jp.html",
+      "supports": "Agoda: photos/rating/rules|Maps: address/location/status|site: hotel info/policies/FAQ|Booking: pet/child rules|Trip: pet/child rules",
+      "accessed": "2026-12-18"
+    },
+    {
+      "url": "https://www.google.com/maps/place/Toyoko+Inn+Shin-yamaguchi-eki+Shinkansen-guchi/@34.0915228,131.3964176,17z/data=!3m1!4b1!4m6!3m5!1s0x354484de0425f93f:0xf39bd4af12d9c661!8m2!3d34.0915228!4d131.3964176!16s%2Fg%2F1wrt9nfn?hl=en",
+      "supports": "Agoda: photos/rating/rules|Maps: address/location/status|site: hotel info/policies/FAQ|Booking: pet/child rules|Trip: pet/child rules",
+      "accessed": "2026-12-18"
+    },
+    {
+      "url": "https://www.toyoko-inn.com/eng/search/detail/00093/",
+      "supports": "Agoda: photos/rating/rules|Maps: address/location/status|site: hotel info/policies/FAQ|Booking: pet/child rules|Trip: pet/child rules",
+      "accessed": "2026-12-18"
+    },
+    {
+      "url": "https://www.booking.com/hotel/jp/toyoko-inn-shin-yamaguchi-eki-shinkansen-guchi.html",
+      "supports": "Agoda: photos/rating/rules|Maps: address/location/status|site: hotel info/policies/FAQ|Booking: pet/child rules|Trip: pet/child rules",
+      "accessed": "2026-12-18"
+    },
+    {
+      "url": "https://www.trip.com/hotels/yamaguchi-hotel-detail-705225/toyoko-inn-shin-yamaguchi-eki-shinkansen-guchi",
+      "supports": "Agoda: photos/rating/rules|Maps: address/location/status|site: hotel info/policies/FAQ|Booking: pet/child rules|Trip: pet/child rules",
+      "accessed": "2026-12-18"
+    }
+  ],
+  "verified_by": "Samin",
+  "verified_on": "2026-12-18",
+  "updated": "2026-12-18",
+  "notes": "Check-in from 15:00 / check-out until 10:00 (Agoda). 19.11 km from centre. Pets not allowed (Agoda). Booking.com: no pets. Trip.com: no pets. Plan check: Economy Double Smoking (Max 2 adults); children accepted; children aged 0-0 stay free on a checked plan; extra bed required for children. Booking.com and Trip.com checked. Extra point: ordinary hotel",
+  "name_en": "Toyoko Inn Shin-yamaguchi-eki Shinkansen-guchi",
+  "name_jp": "東横",
+  "categories": [
+    "anime-pilgrimage",
+    "general"
+  ],
+  "prefecture": "Yamaguchi",
+  "city": "Ube",
+  "lat": 34.0915228,
+  "lng": 131.3964176,
+  "coord_source": "maps-link",
+  "agoda_hotel_id": 445028,
+  "guest_rating": {
+    "platform": "Agoda",
+    "score": 8.3,
+    "reviews": 863,
+    "source_url": "https://www.agoda.com/toyoko-inn-shin-yamaguchi-eki-shinkansen-guchi/hotel/yamaguchi-jp.html"
+  },
+  "booking": {
+    "booking_url": null,
+    "agoda_url": "https://www.agoda.com/toyoko-inn-shin-yamaguchi-eki-shinkansen-guchi/hotel/yamaguchi-jp.html",
+    "trip_url": null,
+    "hotels_url": null
+  },
+  "anime_ids": [
+    "neon-genesis-evangelion"
+  ],
+  "listed_on_stay": false,
+  "pet_friendly": false,
+  "allows_children": true,
+  "is_capsule": false,
+  "children_note": "Agoda: children of any age welcome. Agoda: extra beds/cots may be available on request and may cost extra. Booking.com charges ages 13+ as adults. Booking.com: cribs/extra beds unavailable. Trip.com: no extra beds; contact hotel for cribs.",
+  "gender_policy": "mixed",
+  "cluster_scores": [
+    {
+      "cluster_id": "c069",
+      "extra_direct": false,
+      "extra_points": 0
+    }
+  ],
+  "base_score": {
+    "D": 25.4,
+    "C": 0,
+    "A": 0,
+    "F": 0,
+    "R": 9.9,
+    "total": 35.3,
+    "computed_on": "2026-12-18"
+  }
+}

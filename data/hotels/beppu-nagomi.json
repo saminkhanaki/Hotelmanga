@@ -1,0 +1,80 @@
+{
+  "id": "beppu-nagomi",
+  "type": "hotel",
+  "country": "JP",
+  "status": "verified",
+  "sources": [
+    {
+      "url": "https://www.agoda.com/beppu-nagomi-h63535932/hotel/beppu-jp.html",
+      "supports": "Agoda: photos/rating/rules|Maps: address/location/status|site: hotel info/policies/FAQ|Booking: pet/child rules",
+      "accessed": "2026-12-18"
+    },
+    {
+      "url": "https://www.google.com/maps/place/BEPPU+NAGOMI/@33.2825085,131.5013085,17z/data=!3m1!4b1!4m6!3m5!1s0x3546a70079771f85:0x8078bd24320572e8!8m2!3d33.2825085!4d131.5013085!16s%2Fg%2F11wc2q1b4w?hl=en",
+      "supports": "Agoda: photos/rating/rules|Maps: address/location/status|site: hotel info/policies/FAQ|Booking: pet/child rules",
+      "accessed": "2026-12-18"
+    },
+    {
+      "url": "https://www.nextstay.co.jp/beppu-nagomi/",
+      "supports": "Agoda: photos/rating/rules|Maps: address/location/status|site: hotel info/policies/FAQ|Booking: pet/child rules",
+      "accessed": "2026-12-18"
+    },
+    {
+      "url": "https://www.booking.com/hotel/jp/ryokan-nagomitsuki.html",
+      "supports": "Agoda: photos/rating/rules|Maps: address/location/status|site: hotel info/policies/FAQ|Booking: pet/child rules",
+      "accessed": "2026-12-18"
+    }
+  ],
+  "verified_by": "Samin",
+  "verified_on": "2026-12-18",
+  "updated": "2026-12-18",
+  "notes": "Check-in from 15:00 / check-out until 10:00 (Agoda). 2.57 km from centre. Agoda, Booking.com and Trip.com state pets are not allowed; the property house rules also prohibit pets. Plan check: B Type (Max 4 adults); children accepted; children aged 0-0 stay free on a checked plan; extra bed required for children. Booking.com checked; Trip.com unmatched. Extra point: design theme",
+  "name_en": "BEPPU NAGOMI",
+  "categories": [
+    "anime-pilgrimage",
+    "character-themed"
+  ],
+  "prefecture": "Oita",
+  "city": "Beppu",
+  "lat": 33.2825085,
+  "lng": 131.5013085,
+  "coord_source": "maps-link",
+  "agoda_hotel_id": 63535932,
+  "guest_rating": {
+    "platform": "Agoda",
+    "score": 8.3,
+    "reviews": 186,
+    "source_url": "https://www.agoda.com/beppu-nagomi-h63535932/hotel/beppu-jp.html"
+  },
+  "booking": {
+    "booking_url": null,
+    "agoda_url": "https://www.agoda.com/beppu-nagomi-h63535932/hotel/beppu-jp.html",
+    "trip_url": null,
+    "hotels_url": null
+  },
+  "anime_ids": [
+    "demon-slayer"
+  ],
+  "listed_on_stay": false,
+  "pet_friendly": false,
+  "allows_children": true,
+  "is_capsule": false,
+  "children_note": "Agoda: children of any age welcome. Agoda: extra beds/cots may be available on request and may cost extra. Booking.com: children over 13 welcome. Booking.com: cribs/extra beds unavailable.",
+  "gender_policy": "mixed",
+  "cluster_scores": [
+    {
+      "cluster_id": "c070",
+      "extra_direct": false,
+      "extra_points": 1
+    }
+  ],
+  "base_score": {
+    "D": 33.7,
+    "C": 2.3,
+    "A": 4,
+    "F": 0,
+    "R": 9.4,
+    "total": 49.3,
+    "computed_on": "2026-12-18"
+  }
+}

@@ -1,0 +1,78 @@
+{
+  "id": "iyanoyado-kazuraya",
+  "type": "hotel",
+  "country": "JP",
+  "status": "verified",
+  "sources": [
+    {
+      "url": "https://www.agoda.com/iyanoyado-kazuraya/hotel/miyoshi-shi-jp.html",
+      "supports": "Agoda: rooms/photos/rating/rules/times|Maps: address/category/location/open status|property site: hotel info and policies|Trip.com: pet/child rules",
+      "accessed": "2026-12-18"
+    },
+    {
+      "url": "https://www.google.com/maps/place/Iyanoyado+Kazuraya/@33.878122999999995,133.84005399999998,17z/data=!3m1!4b1!4m6!3m5!1s0x355226cfbdb49b23:0xf310d76562493484!8m2!3d33.878122999999995!4d133.84005399999998!16s%2Fg%2F1tj5hzl0?hl=en",
+      "supports": "Agoda: rooms/photos/rating/rules/times|Maps: address/category/location/open status|property site: hotel info and policies|Trip.com: pet/child rules",
+      "accessed": "2026-12-18"
+    },
+    {
+      "url": "https://iyanoyado-kazuraya.com/",
+      "supports": "Agoda: rooms/photos/rating/rules/times|Maps: address/category/location/open status|property site: hotel info and policies|Trip.com: pet/child rules",
+      "accessed": "2026-12-18"
+    },
+    {
+      "url": "https://www.trip.com/hotels/miyoshi-hotel-detail-21887813/iyanoyado-kazuraya",
+      "supports": "Agoda: rooms/photos/rating/rules/times|Maps: address/category/location/open status|property site: hotel info and policies|Trip.com: pet/child rules",
+      "accessed": "2026-12-18"
+    }
+  ],
+  "verified_by": "Samin",
+  "verified_on": "2026-12-18",
+  "updated": "2026-12-18",
+  "notes": "Check-in from 15:00 / check-out until 10:00 (Agoda). 0.54 km from centre. Agoda lists pets as not allowed. Trip.com also states pets are not allowed. Agoda plan check: Standard Twin Room (Max 1 adult); some room options on the checked plans exclude children; children must use an extra bed on the checked plan. Trip.com checked; Booking.com unmatched. Extra point: strong ryokan",
+  "name_en": "iyanoyado kazuraya",
+  "categories": [
+    "anime-pilgrimage",
+    "ryokan"
+  ],
+  "prefecture": "Tokushima",
+  "city": "Miyoshi",
+  "lat": 33.878122999999995,
+  "lng": 133.84005399999998,
+  "coord_source": "maps-link",
+  "agoda_hotel_id": 4973691,
+  "guest_rating": {
+    "platform": "Agoda",
+    "score": 9.2,
+    "reviews": 266,
+    "source_url": "https://www.agoda.com/iyanoyado-kazuraya/hotel/miyoshi-shi-jp.html"
+  },
+  "booking": {
+    "booking_url": null,
+    "agoda_url": "https://www.agoda.com/iyanoyado-kazuraya/hotel/miyoshi-shi-jp.html",
+    "trip_url": null,
+    "hotels_url": null
+  },
+  "anime_ids": [],
+  "listed_on_stay": false,
+  "pet_friendly": false,
+  "allows_children": true,
+  "is_capsule": false,
+  "children_note": "Agoda lists children of any age as welcome. Agoda adds: infants under 1 year stay free when sharing existing bedding; cot or crib availability depends on the room; children aged 1 must use an extra bed; extra beds may be requested from the property with possible extra charges. The property site mentions crib or baby-bed information. Trip.com: Children aged 12 and above are welcome at this hotel. Trip.com: For all room types, cribs and extra beds cannot be added.",
+  "gender_policy": "mixed",
+  "cluster_scores": [
+    {
+      "cluster_id": "c051",
+      "extra_direct": false,
+      "extra_points": 3
+    }
+  ],
+  "base_score": {
+    "D": 34.7,
+    "C": 1.5,
+    "A": 20,
+    "F": 0,
+    "R": 13.7,
+    "total": 69.9,
+    "computed_on": "2026-12-18"
+  }
+}

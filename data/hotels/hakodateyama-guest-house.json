@@ -1,0 +1,85 @@
+{
+  "id": "hakodateyama-guest-house",
+  "type": "hotel",
+  "country": "JP",
+  "status": "verified",
+  "sources": [
+    {
+      "url": "https://www.agoda.com/hakodateyama-guest-house/hotel/hakodate-jp.html",
+      "supports": "Agoda property page: rooms, photos, rating, house rules and times|Maps place page: address, category, location and open status|property site: hotel information and policy pages|property site: pet and children rules|property site: pet and children rules",
+      "accessed": "2026-12-18"
+    },
+    {
+      "url": "https://www.google.com/maps/place/Hakodateyama+Guest+House/@41.7483414,140.7166712,17z/data=!3m1!4b1!4m6!3m5!1s0x5f9ef2e6bbddd789:0x4c7188ae2b3a3ae!8m2!3d41.7483414!4d140.7166712!16s%2Fg%2F1tgmw2_x?hl=en",
+      "supports": "Agoda property page: rooms, photos, rating, house rules and times|Maps place page: address, category, location and open status|property site: hotel information and policy pages|property site: pet and children rules|property site: pet and children rules",
+      "accessed": "2026-12-18"
+    },
+    {
+      "url": "https://hakog.cloud-line.com/",
+      "supports": "Agoda property page: rooms, photos, rating, house rules and times|Maps place page: address, category, location and open status|property site: hotel information and policy pages|property site: pet and children rules|property site: pet and children rules",
+      "accessed": "2026-12-18"
+    },
+    {
+      "url": "https://hakog.cloud-line.com/room/",
+      "supports": "Agoda property page: rooms, photos, rating, house rules and times|Maps place page: address, category, location and open status|property site: hotel information and policy pages|property site: pet and children rules|property site: pet and children rules",
+      "accessed": "2026-12-18"
+    },
+    {
+      "url": "https://hakog.cloud-line.com/access/",
+      "supports": "Agoda property page: rooms, photos, rating, house rules and times|Maps place page: address, category, location and open status|property site: hotel information and policy pages|property site: pet and children rules|property site: pet and children rules",
+      "accessed": "2026-12-18"
+    }
+  ],
+  "verified_by": "Samin",
+  "verified_on": "2026-12-18",
+  "updated": "2026-12-18",
+  "notes": "Check-in from 16:00 / check-out until 10:00 (Agoda). 1.96 km from centre. Agoda lists pets as not allowed. Agoda plan check: no bookable plan returned. Agoda rating 8.7 from 159 reviews. Booking.com and Trip.com property pages did not return a usable matching page when checked. Photo evidence: Traditional guesthouse with tatami rooms, futons on tatami, shoji screens and garden.. Extra point: strong ryokan",
+  "name_en": "Hakodateyama Guest House",
+  "categories": [
+    "anime-pilgrimage",
+    "ryokan"
+  ],
+  "prefecture": "Hokkaido",
+  "city": "Hakodate",
+  "lat": 41.7483414,
+  "lng": 140.7166712,
+  "coord_source": "maps-link",
+  "agoda_hotel_id": 460315,
+  "guest_rating": {
+    "platform": "Agoda",
+    "score": 8.7,
+    "reviews": 149,
+    "source_url": "https://www.agoda.com/hakodateyama-guest-house/hotel/hakodate-jp.html"
+  },
+  "booking": {
+    "booking_url": null,
+    "agoda_url": "https://www.agoda.com/hakodateyama-guest-house/hotel/hakodate-jp.html",
+    "trip_url": null,
+    "hotels_url": null
+  },
+  "anime_ids": [
+    "love-live-sunshine"
+  ],
+  "listed_on_stay": false,
+  "pet_friendly": false,
+  "allows_children": true,
+  "is_capsule": false,
+  "children_note": "Agoda lists children of any age as welcome. Agoda adds: children aged 0-1 must use an extra bed; extra beds may be requested from the property with possible extra charges.",
+  "gender_policy": "mixed",
+  "cluster_scores": [
+    {
+      "cluster_id": "c047",
+      "extra_direct": false,
+      "extra_points": 3
+    }
+  ],
+  "base_score": {
+    "D": 34,
+    "C": 1.3,
+    "A": 8,
+    "F": 0,
+    "R": 10.6,
+    "total": 53.9,
+    "computed_on": "2026-12-18"
+  }
+}

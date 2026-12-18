@@ -1,0 +1,69 @@
+{
+  "id": "fairfield-by-marriott-gifu-takayama-shirakawa-go",
+  "type": "hotel",
+  "country": "JP",
+  "status": "verified",
+  "sources": [
+    {
+      "url": "https://www.agoda.com/fairfield-by-marriott-gifu-takayama-shokawa/hotel/gifu-jp.html",
+      "supports": "Agoda: ID/rating/reviews/rules|Maps: location/status",
+      "accessed": "2026-12-18"
+    },
+    {
+      "url": "https://www.google.com/maps/place/Fairfield+by+Marriott+Gifu+Takayama+Shirakawa+Go/@36.020392099999995,136.96679269999998,17z/data=!3m1!4b1!4m6!3m5!1s0x601e95dbdc42e281:0xfa2066b244129cc3!8m2!3d36.020392099999995!4d136.96679269999998!16s%2Fg%2F11rg1q660h?hl=en",
+      "supports": "Agoda: ID/rating/reviews/rules|Maps: location/status",
+      "accessed": "2026-12-18"
+    }
+  ],
+  "verified_by": "Samin",
+  "verified_on": "2026-12-18",
+  "updated": "2026-12-18",
+  "notes": "Check-in from 15:00 / out 11:00 (Agoda). 29.44 km from centre. Pets not allowed (Agoda). Plan: kids ok; children aged 0-12 stay free on a checked plan; extra bed needed. Booking.com/Trip.com unmatched. Official site fetch failed. Extra point: ordinary hotel",
+  "name_en": "Fairfield by Marriott Gifu Takayama Shirakawa Go",
+  "name_jp": "フェアフィールド",
+  "categories": [
+    "anime-pilgrimage",
+    "general"
+  ],
+  "prefecture": "Gifu",
+  "city": "Gero",
+  "lat": 36.020392099999995,
+  "lng": 136.96679269999998,
+  "coord_source": "maps-link",
+  "agoda_hotel_id": 28010519,
+  "guest_rating": {
+    "platform": "Agoda",
+    "score": 9,
+    "reviews": 307,
+    "source_url": "https://www.agoda.com/fairfield-by-marriott-gifu-takayama-shokawa/hotel/gifu-jp.html"
+  },
+  "booking": {
+    "booking_url": null,
+    "agoda_url": "https://www.agoda.com/fairfield-by-marriott-gifu-takayama-shokawa/hotel/gifu-jp.html",
+    "trip_url": null,
+    "hotels_url": null
+  },
+  "anime_ids": [],
+  "listed_on_stay": false,
+  "pet_friendly": false,
+  "allows_children": true,
+  "is_capsule": false,
+  "children_note": "Agoda: all ages welcome. Agoda: extra beds on request may cost.",
+  "gender_policy": "mixed",
+  "cluster_scores": [
+    {
+      "cluster_id": "c074",
+      "extra_direct": false,
+      "extra_points": 0
+    }
+  ],
+  "base_score": {
+    "D": 20.3,
+    "C": 0,
+    "A": 0,
+    "F": 0,
+    "R": 12.9,
+    "total": 33.1,
+    "computed_on": "2026-12-18"
+  }
+}

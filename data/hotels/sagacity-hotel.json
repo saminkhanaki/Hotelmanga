@@ -1,0 +1,86 @@
+{
+  "id": "sagacity-hotel",
+  "type": "hotel",
+  "country": "JP",
+  "status": "verified",
+  "sources": [
+    {
+      "url": "https://www.agoda.com/saga-city-hotel/hotel/saga-jp.html",
+      "supports": "Agoda: photos/rating/rules|Maps: address/location/status|site: hotel info/policies/FAQ|Booking: pet/child rules|Trip: pet/child rules",
+      "accessed": "2026-12-18"
+    },
+    {
+      "url": "https://www.google.com/maps/place/Saga+City+Hotel/@33.2620565,130.2972476,17z/data=!3m1!4b1!4m6!3m5!1s0x3541ca12c99b45ab:0xbd03a4b166e73dd3!8m2!3d33.2620565!4d130.2972476!16s%2Fg%2F1tf7_cnl?hl=en",
+      "supports": "Agoda: photos/rating/rules|Maps: address/location/status|site: hotel info/policies/FAQ|Booking: pet/child rules|Trip: pet/child rules",
+      "accessed": "2026-12-18"
+    },
+    {
+      "url": "https://www.sagacity-hotel.com/",
+      "supports": "Agoda: photos/rating/rules|Maps: address/location/status|site: hotel info/policies/FAQ|Booking: pet/child rules|Trip: pet/child rules",
+      "accessed": "2026-12-18"
+    },
+    {
+      "url": "https://www.booking.com/hotel/jp/saga-city.html",
+      "supports": "Agoda: photos/rating/rules|Maps: address/location/status|site: hotel info/policies/FAQ|Booking: pet/child rules|Trip: pet/child rules",
+      "accessed": "2026-12-18"
+    },
+    {
+      "url": "https://www.trip.com/hotels/saga-hotel-detail-2195120/saga-city-hotel",
+      "supports": "Agoda: photos/rating/rules|Maps: address/location/status|site: hotel info/policies/FAQ|Booking: pet/child rules|Trip: pet/child rules",
+      "accessed": "2026-12-18"
+    }
+  ],
+  "verified_by": "Samin",
+  "verified_on": "2026-12-18",
+  "updated": "2026-12-18",
+  "notes": "Check-in from 15:00 / check-out until 10:00 (Agoda). 19.06 km from centre. Pets not allowed (Agoda). Booking.com: no pets. Trip.com: no pets. Plan check: Semi Double Room - Non-Smoking (Max 2 adults); children accepted; children aged 0-0 stay free on a checked plan; extra bed required for children. Booking.com and Trip.com checked. Extra point: manga",
+  "name_en": "SagaCity Hotel",
+  "name_jp": "サガシティホテル",
+  "categories": [
+    "anime-pilgrimage",
+    "manga-sleepover"
+  ],
+  "prefecture": "Fukuoka",
+  "city": "Chikugo",
+  "lat": 33.2620565,
+  "lng": 130.2972476,
+  "coord_source": "maps-link",
+  "agoda_hotel_id": 25010366,
+  "guest_rating": {
+    "platform": "Agoda",
+    "score": 7.7,
+    "reviews": 6121,
+    "source_url": "https://www.agoda.com/saga-city-hotel/hotel/saga-jp.html"
+  },
+  "booking": {
+    "booking_url": null,
+    "agoda_url": "https://www.agoda.com/saga-city-hotel/hotel/saga-jp.html",
+    "trip_url": null,
+    "hotels_url": null
+  },
+  "anime_ids": [
+    "demon-slayer"
+  ],
+  "listed_on_stay": false,
+  "pet_friendly": false,
+  "allows_children": true,
+  "is_capsule": false,
+  "children_note": "Agoda: children of any age welcome. Agoda: extra beds/cots may be available on request and may cost extra. Booking.com charges ages 6+ as adults. Booking.com: cribs/extra beds unavailable. Trip.com: For all room types, cribs and extra beds cannot be added.",
+  "gender_policy": "mixed",
+  "cluster_scores": [
+    {
+      "cluster_id": "c071",
+      "extra_direct": false,
+      "extra_points": 3
+    }
+  ],
+  "base_score": {
+    "D": 25.5,
+    "C": 0,
+    "A": 0,
+    "F": 0,
+    "R": 7.3,
+    "total": 32.8,
+    "computed_on": "2026-12-18"
+  }
+}
