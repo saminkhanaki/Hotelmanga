@@ -7,6 +7,8 @@
 //
 // For every row without coordinates it searches Nominatim for name_jp (then a shortened name_jp, then name_en), only inside a box
 // of about +-5 km around the cluster centre, and accepts a hit only if its OSM names share a real word with our name.
+// If the name is not found, the Japanese address (address_jp, column filled by Gemini) is sent to the free geocoder of the Geospatial
+// Information Authority of Japan (GSI, msearch.gsi.go.jp; credit: 国土地理院), coord_source=gsi.
 // Rows without a good match keep empty coordinates and are listed (a person adds them later); they are not guessed.
 //   lat, lng, osm_ref=node/123, coord_source=osm
 //   map_url = https://www.google.com/maps/search/?api=1&query=NAME&query_place_id=ChIJ...   (built from the Place ID, or from the name)
@@ -53,8 +55,23 @@ async function search(q, c) {
   }
   return null;
 }
+const GSI = process.env.GSI_URL || 'https://msearch.gsi.go.jp/address-search/AddressSearch';
+async function gsi(address, c) {
+  try {
+    const res = await fetch(`${GSI}?${new URLSearchParams({ q: address })}`, { headers: { 'User-Agent': 'hotelmanga-data-bank/1.0 (venue coordinate check)' } });
+    if (!res.ok) return null;
+    const list = await res.json();
+    const city = (address.match(/^.+?[都道府県].+?[市区町村郡]/u) || [address])[0];
+    for (const f of Array.isArray(list) ? list : []) {
+      const [lng, lat] = f.geometry?.coordinates || [];
+      if (!Number.isFinite(lat) || !(f.properties?.title || '').startsWith(city)) continue;
+      if (Math.abs(lat - c.lat) <= BOX * 1.6 && Math.abs(lng - c.lng) <= BOX * 1.6) return { lat, lng };
+    }
+  } catch { /* no answer */ }
+  return null;
+}
 const q2 = (v) => `"${String(v ?? '').replace(/"/g, '""')}"`;
-const lines = []; let filled = 0; const missing = [];
+const lines = []; let filled = 0; let viaGsi = 0; const missing = [];
 for (const r of csv.rows) {
   if (r._ncols !== H.length) { lines.push(null); missing.push(`row ${r._row}: ${r._ncols} cells, header has ${H.length} (row dropped: ask Gemini to redo it)`); continue; }
   const c = ref.clusters[r.cluster_id];
@@ -66,6 +83,11 @@ for (const r of csv.rows) {
       found = hits.find((h) => matches(r, h)); if (found) break;
     }
     if (found) { r.lat = found.lat; r.lng = found.lon; r.osm_ref = `${found.osm_type}/${found.osm_id}`; r.coord_source = 'osm'; filled++; }
+    else if (H.includes('address_jp') && r.address_jp) {
+      const g = await gsi(r.address_jp, c); await sleep(400);
+      if (g) { r.lat = String(g.lat); r.lng = String(g.lng); r.coord_source = 'gsi'; filled++; viaGsi++; }
+      else missing.push(`${r.id}: not found by name in OpenStreetMap and the address "${r.address_jp}" was not found by the GSI geocoder: coordinates stay empty`);
+    }
     else if (!missing.some((m) => m.startsWith(r.id + ':'))) missing.push(`${r.id}: not found in OpenStreetMap (name "${r.name_jp || r.name_en}"): coordinates stay empty`);
   }
   if (!r.map_url) {
@@ -75,6 +97,6 @@ for (const r of csv.rows) {
   lines.push(H.map((h) => q2(r[h])).join(','));
 }
 fs.writeFileSync(outFile, '﻿' + H.map(q2).join(',') + '\n' + lines.filter(Boolean).join('\n') + '\n');
-console.log(`rows: ${csv.rows.length} | coordinates found in OpenStreetMap: ${filled} | written: ${outFile}`);
+console.log(`rows: ${csv.rows.length} | coordinates found: ${filled} (${viaGsi} by address, GSI) | written: ${outFile}`);
 missing.forEach((m) => console.log('  ' + m));
 console.log('Next: python docs\\gemini\\tools\\check_gemini_output.py venue ' + outFile);

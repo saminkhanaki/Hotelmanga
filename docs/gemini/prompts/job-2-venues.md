@@ -21,7 +21,7 @@ CLUSTER FOR THIS RUN: <PASTE e.g. c005>
 6. `status` is always `draft` where the column exists. A human checks everything later.
 7. Use only ids that I give you (cluster ids, hotel ids, anime ids, ticket target ids). Never create a new cluster id or hotel id.
 8. OUTPUT FORMAT: one single CSV table inside ONE code block, first line = the header exactly as given, nothing renamed, no column added or removed, no blank lines, no text inside the code block except the CSV. EVERY cell inside "double quotes" (links contain commas). No line breaks inside a cell. If a text needs a double quote, write it as two double quotes. Write UTF-8 (Japanese names are welcome).
-9. Maps link and coordinates: in THIS job leave `map_url` EMPTY and never write coordinates. Instead copy the Google Place ID (starts with `ChIJ`) of every place from your Maps tool into `google_place_id`; we keep the ID (Google allows storing Place IDs); the coordinates are found by a script in OpenStreetMap. If your tool gives no Place ID for a place, leave `google_place_id` empty and add the place's full street address in Japanese at the start of `source_note` ("Address: ..."). Never make up an ID.
+9. Maps link and coordinates: in THIS job leave `map_url` EMPTY and never write coordinates. Instead copy the Google Place ID (starts with `ChIJ`) of every place from your Maps tool into `google_place_id`; we keep the ID (Google allows storing Place IDs); the coordinates are found by a script in OpenStreetMap. If your tool gives no Place ID for a place, leave `google_place_id` empty and fill `address_jp`. Never make up an ID.
 10. After the code block write at most 5 plain lines: what you could not find or are unsure about. Nothing else.
 
 ## What to find (about 20 rows)
@@ -32,8 +32,8 @@ Only places within about 800 m of one of our hotels listed in the attached file 
 - 2 to 3 arcades or otaku shops
 Prefer places a foreign visitor can enter (English menu, picture menu, ticket machine). Mark `reservation_needed` honestly. Fewer good rows are better than padding with doubtful ones.
 
-## Columns (exact header, 27 columns, one row per place)
-`id,name_en,name_jp,kind,cluster_id,also_cluster_ids,google_place_id,osm_ref,lat,lng,coord_source,nearest_hotel_ids,walk_min_from_hotel,price_band,hours_note,closed_days,reservation_needed,reservation_url,solo_friendly,vegetarian_option,halal_note,anime_ids,why_pick,map_url,source_urls,source_note,status`
+## Columns (exact header, 28 columns, one row per place)
+`id,name_en,name_jp,kind,cluster_id,also_cluster_ids,google_place_id,osm_ref,lat,lng,coord_source,nearest_hotel_ids,walk_min_from_hotel,price_band,hours_note,closed_days,reservation_needed,reservation_url,solo_friendly,vegetarian_option,halal_note,anime_ids,why_pick,map_url,address_jp,source_urls,source_note,status`
 
 Fill / leave empty:
 - id: lowercase-hyphen slug, unique, e.g. `ichiran-shibuya`. REQUIRED
@@ -41,7 +41,8 @@ Fill / leave empty:
 - kind REQUIRED, exactly one of: ramen, conveyor-sushi, izakaya, street-food, restaurant, cafe, maid-cafe, themed-cafe, collab-cafe, bar, arcade, shop-otaku, konbini-pick
 - cluster_id REQUIRED: the cluster of this run. also_cluster_ids: leave empty unless the place clearly belongs to another cluster too (ids with `|`)
 - google_place_id: copy the ID (ChIJ...) your Maps tool returned for the place; if you did not actually receive one, LEAVE EMPTY (never construct one)
-- osm_ref, lat, lng, coord_source: LEAVE EMPTY (a script fills lat/lng from map_url)
+- osm_ref, lat, lng, coord_source: LEAVE EMPTY (a script fills them from OpenStreetMap or from the address)
+- address_jp REQUIRED when you saw it: the full postal address in Japanese exactly as printed on the venue's own page or a reliable listing (prefecture, city, ward, block and number, e.g. 京都府宇治市宇治蓮華21), no building name needed. Empty if you did not see it (never guess). A government geocoder turns it into coordinates
 - nearest_hotel_ids: ids from the attached file, separated by `|`; walk_min_from_hotel: minutes on foot from the first one, number only
 - price_band REQUIRED (venues keep it; only hotels lost it): budget = a normal meal or drink under about 1,500 yen per person, mid = about 1,500 to 4,000 yen, premium = above that. Judge by the menu prices you saw, not by the look of the place
 - hours_note REQUIRED: short, e.g. "evenings until late"; no exact hours

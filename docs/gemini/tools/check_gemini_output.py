@@ -22,7 +22,7 @@ REPO = os.path.dirname(os.path.dirname(ROOT))
 REF_PATH = os.path.join(ROOT, 'inputs', 'reference.json')
 
 COLS = {
-  'venue': 'id,name_en,name_jp,kind,cluster_id,also_cluster_ids,google_place_id,osm_ref,lat,lng,coord_source,nearest_hotel_ids,walk_min_from_hotel,price_band,hours_note,closed_days,reservation_needed,reservation_url,solo_friendly,vegetarian_option,halal_note,anime_ids,why_pick,map_url,source_urls,source_note,status',
+  'venue': 'id,name_en,name_jp,kind,cluster_id,also_cluster_ids,google_place_id,osm_ref,lat,lng,coord_source,nearest_hotel_ids,walk_min_from_hotel,price_band,hours_note,closed_days,reservation_needed,reservation_url,solo_friendly,vegetarian_option,halal_note,anime_ids,why_pick,map_url,address_jp,source_urls,source_note,status',
   'ticket': 'id,target_type,target_id,target_name,title,official_url,affiliate_url,sale_opens_rule,sells_out_risk,needs_passport_name,price_note,language_note,book_how_far_ahead,source_urls,source_note,last_checked,status',
   'transport': 'id,from_airport,to_area,mode,typical_minutes,cost_jpy_min,cost_jpy_max,howto_note,booking_url,late_night_note,luggage_note,source_urls,source_note,last_checked,status',
   'event': 'id,name,kind,anime_ids,parent_event_id,city,prefecture,venue,map_url,recurrence,start,end,typical_month,hours_note,closed_days,price_note,official_url,ticket_url,confirmed_for_year,notes,source_urls,source_note,status',

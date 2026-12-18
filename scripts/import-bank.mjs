@@ -103,7 +103,7 @@ function toVenue(r) {
   if (lat === null || lng === null) {
     const c = coordsFromLink(r.map_url);
     if (c) { lat = c.lat; lng = c.lng; coord_source = 'maps-link'; } else { lat = null; lng = null; coord_source = 'none'; add('WARN', r._row, 'lat/lng', 'no coordinates in the Maps link; the OSM script must fill them'); }
-  } else if (!['osm', 'maps-link'].includes(coord_source)) coord_source = 'maps-link';
+  } else if (!['osm', 'gsi', 'maps-link'].includes(coord_source)) coord_source = 'maps-link';
   if (lat !== null && !inJapan({ lat, lng })) add('ERROR', r._row, 'lat/lng', `(${lat}, ${lng}) is outside Japan`);
   if (lat !== null && clusterById.has(r.cluster_id)) {
     const cc = clusterById.get(r.cluster_id).centre, lim = clusterById.get(r.cluster_id).area === 'urban' || clusterById.get(r.cluster_id).mode === 'walk_transit' ? 8 : 70;
@@ -115,7 +115,7 @@ function toVenue(r) {
   const rec = {
     id, type: 'venue', country: 'JP', status, sources: sources(r, r.last_checked || TODAY), verified_by: null, verified_on: null, updated: TODAY,
     name_en: r.name_en, ...(r.name_jp ? { name_jp: r.name_jp } : {}), kind: r.kind, cluster_id: r.cluster_id,
-    ...(also.length ? { also_cluster_ids: also } : {}), google_place_id: r.google_place_id || null, ...(r.osm_ref ? { osm_ref: r.osm_ref } : {}),
+    ...(also.length ? { also_cluster_ids: also } : {}), google_place_id: r.google_place_id || null, ...(r.osm_ref ? { osm_ref: r.osm_ref } : {}), ...(r.address_jp ? { address_jp: r.address_jp } : {}),
     lat, lng, coord_source, nearest_hotel_ids: nearest, walk_min_from_hotel: int(r, 'walk_min_from_hotel'),
     price_band: r.price_band, hours_note: r.hours_note, ...(r.closed_days ? { closed_days: r.closed_days } : {}),
     reservation_needed: (r.reservation_needed || '').toLowerCase(), reservation_url: url(r, 'reservation_url'),
