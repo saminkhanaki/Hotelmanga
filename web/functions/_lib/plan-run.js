@@ -11,20 +11,6 @@ import { searchWebForGaps } from './web-search.js';
 import { classifyEdit, editOneDay, estimateRelayout, applyRelayout } from './plan-edit.js';
 
 const JPY_PER_USD = 150; // only used if the price API answers in dollars although yen was asked for; the pack says prices are approximate
-const MIN_ROOM_JPY = 6000; // below this the rate is flagged as unverified (it may be per person or per bed, or it may be a real cheap room)
-const MAX_ROOM_JPY = 600000;
-/** The live rate as yen per night, and whether it looks suspicious. A rate that is under the floor, over the ceiling, or under a third of the
- *  hotel's own stored range is KEPT but flagged `unverified` (it may be right: the owner checks such cases). Only a rate with no usable
- *  number or currency returns null. */
-export function checkedNightlyJpy(r, stored) {
-  const raw = Number(r?.per_night);
-  if (!(raw > 0)) return null;
-  const jpy = r.currency === 'JPY' ? raw : r.currency === 'USD' ? raw * JPY_PER_USD : null;
-  if (!jpy) return null;
-  const lo = Number(stored?.nightly_usd_min);
-  const unverified = jpy < MIN_ROOM_JPY || jpy > MAX_ROOM_JPY || (lo > 0 && jpy < (lo * JPY_PER_USD) / 3);
-  return { jpy: Math.round(jpy), unverified };
-}
 const isObj = (x) => x && typeof x === 'object' && !Array.isArray(x);
 
 export const writerOn = (env) => { const p = PROVIDERS.find((x) => x.kind === 'llm_chat'); return !!p && enabled(env, p); };
@@ -46,21 +32,19 @@ export async function fetchLivePrices(env, idx, matrix, brief, window) {
   const nights = Math.max(1, Math.min(3, window.nights));
   const checkout = new Date(Date.parse(checkin + 'T00:00:00Z') + nights * 86400000).toISOString().slice(0, 10);
   const adults = Math.max(1, brief.travellers.men + brief.travellers.women);
-  const live = {}; let priced = 0; let failed = 0; const unverified = [];
+  const live = {}; let priced = 0; let failed = 0;
   for (let i = 0; i < ids.length; i += 12) {
     const batch = ids.slice(i, i + 12).map((id) => byId.get(id)).filter(Boolean).map((h) => ({ id: h.id, name: h.name_en, prefecture: h.prefecture, agoda_hotel_id: h.agoda_hotel_id || null }));
     try {
       const res = await prov.run(env, { hotels: batch, checkin, checkout, adults, children: brief.travellers.child_ages.length, currency: 'JPY' });
       for (const [id, r] of Object.entries(res.prices || {})) {
         if (!r || r.available === false || !(r.per_night > 0)) continue;
-        const c = checkedNightlyJpy(r, byId.get(id));
-        if (!c) continue;
-        live[id] = c.jpy; priced++;
-        if (c.unverified) { unverified.push({ id, name: byId.get(id)?.name_en ?? id, nightly_jpy: c.jpy }); }
+        const jpy = r.currency === 'JPY' ? r.per_night : r.currency === 'USD' ? r.per_night * JPY_PER_USD : null;
+        if (jpy) { live[id] = Math.round(jpy); priced++; }
       }
     } catch { failed++; }
   }
-  return { live: priced ? live : null, asked: ids.length, priced, unverified, note: failed ? 'partial' : null };
+  return { live: priced ? live : null, asked: ids.length, priced, note: failed ? 'partial' : null };
 }
 
 async function packFor(env, idx, matrix, b) {
@@ -94,7 +78,7 @@ export async function prepare(b, { env, idx, matrix, json }) {
   const { pack, lp } = await packFor(env, idx, matrix, b);
   const gaps = findGaps(pack);
   return json({
-    gaps, missing: pack.missing, live: { asked: lp.asked, priced: lp.priced, unverified_prices: lp.unverified, available: !!lp.live, note: lp.note },
+    gaps, missing: pack.missing, live: { asked: lp.asked, priced: lp.priced, available: !!lp.live, note: lp.note },
     regions: pack.regions.map((r) => ({ id: r.id, name: r.hub_name, hotels: Object.values(r.hotels).reduce((n, x) => n + x.length, 0), places: r.places.length })),
     pack_tokens: packTokens(pack), writer: writerOn(env), days: b.window.nights + 1,
   });
@@ -104,7 +88,7 @@ export async function build(b, { env, idx, matrix, json, bad, request, deps = {}
   if (!writerOn(env) && !deps.call) return json({ error: 'not_configured', hint: 'The plan writer has no key yet.' }, 503);
   if (!deps.call && !(await turnstileOk(env, b.turnstile, request.headers.get('cf-connecting-ip')))) return json({ error: 'turnstile_failed' }, 403);
   const consent = cleanConsent(b.consent);
-  let { pack, lp } = await packFor(env, idx, matrix, b);
+  let { pack } = await packFor(env, idx, matrix, b);
   let web = null; let found = [];
   const call = deps.call;
   if (consent && canSearch(consent) && consent.gaps.length) {
@@ -115,7 +99,7 @@ export async function build(b, { env, idx, matrix, json, bad, request, deps = {}
   const r = await buildPlan(env, pack, { call, locale: b.brief.locale || 'en', bank });
   if (!r.plan) return json({ error: 'no_plan', errors: r.errors, usage: r.usage }, 502);
   return json({
-    ...shapePlanReply(r.plan, pack, bank, env, { unverified_prices: lp.unverified, rounds: r.rounds, errors: r.errors, usage: r.usage, model: r.model, web_places: found,
+    ...shapePlanReply(r.plan, pack, bank, env, { rounds: r.rounds, errors: r.errors, usage: r.usage, model: r.model, web_places: found,
       web_search: web ? { uses: web.log.uses, found: web.found, credits: web.log.credits } : null, left_out: consent && consent.stage === 'declined' ? consent.gaps : [] }),
   });
 }
@@ -145,7 +129,7 @@ export async function edit(b, { env, idx, matrix, json, bad, request, deps = {} 
   if (b.step !== 'apply') return bad('step must be classify or apply');
   if (!isObj(b.brief) || !isObj(b.window)) return bad('brief and window missing');
   if (!deps.call && !(await turnstileOk(env, b.turnstile, request.headers.get('cf-connecting-ip')))) return json({ error: 'turnstile_failed' }, 403);
-  let { pack, lp } = await packFor(env, idx, matrix, b);
+  let { pack } = await packFor(env, idx, matrix, b);
   const consent = cleanConsent(b.consent);
   if (consent && canSearch(consent) && Array.isArray(b.web_places)) { // places found earlier: re-added with the same URL-free checks
     const findings = b.web_places.slice(0, 8).filter((p) => isObj(p) && typeof p.name === 'string' && typeof p.region_id === 'string').map((p) => ({ name: p.name, region_id: p.region_id, anime_id: typeof p.anime_id === 'string' ? p.anime_id : undefined, why: 'found earlier', minutes: Number(p.minutes) || undefined }));
