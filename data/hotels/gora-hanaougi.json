@@ -1,0 +1,75 @@
+{
+  "id": "gora-hanaougi",
+  "type": "hotel",
+  "country": "JP",
+  "status": "verified",
+  "sources": [
+    {
+      "url": "https://www.agoda.com/gora-hanaogi/hotel/hakone-jp.html",
+      "supports": "Agoda: rooms/photos/rules | Maps: address/category/location | property site: pet/children rules",
+      "accessed": "2026-12-21"
+    },
+    {
+      "url": "https://www.google.com/maps/place/Gora+Hanaougi/@35.246046799999995,139.03678349999998,17z/data=!3m1!4b1!4m6!3m5!1s0x60199f5487964841:0x9d0706551313eb22!8m2!3d35.246046799999995!4d139.03678349999998!16s%2Fg%2F1w0h_nxc?hl=en",
+      "supports": "Agoda: rooms/photos/rules | Maps: address/category/location | property site: pet/children rules",
+      "accessed": "2026-12-21"
+    },
+    {
+      "url": "https://gorahanaougi.com/hanaougi/",
+      "supports": "Agoda: rooms/photos/rules | Maps: address/category/location | property site: pet/children rules",
+      "accessed": "2026-12-21"
+    }
+  ],
+  "verified_by": "Samin (delegated to Claude)",
+  "verified_on": "2026-12-21",
+  "updated": "2026-12-21",
+  "notes": "Check-in from 15:00 / check-out until 11:00 (Agoda). 3.22 km from centre. Agoda lists pets as not allowed. Agoda plan (2027-02-01): Japanese-style room with two beds and an open-air bath, 2nd floor [Japanese-western room] [Non-sm... (Max 2 adults); children allowed; extra bed required for children. Extra point: strong ryokan",
+  "name_en": "Gora Hanaougi",
+  "categories": [
+    "anime-pilgrimage",
+    "ryokan"
+  ],
+  "prefecture": "Kanagawa",
+  "city": "Hakone",
+  "lat": 35.246046799999995,
+  "lng": 139.03678349999998,
+  "coord_source": "maps-link",
+  "agoda_hotel_id": 15722138,
+  "guest_rating": {
+    "platform": "Agoda",
+    "score": 9.6,
+    "reviews": 67,
+    "source_url": "https://www.agoda.com/gora-hanaogi/hotel/hakone-jp.html"
+  },
+  "booking": {
+    "booking_url": null,
+    "agoda_url": "https://www.agoda.com/gora-hanaogi/hotel/hakone-jp.html",
+    "trip_url": null,
+    "hotels_url": null
+  },
+  "anime_ids": [
+    "neon-genesis-evangelion"
+  ],
+  "listed_on_stay": false,
+  "pet_friendly": false,
+  "allows_children": true,
+  "is_capsule": false,
+  "children_note": "Agoda lists children of any age as welcome. Property site lists a 3,300 yen facility fee per child from age 0 to preschool, without meals or bedding.",
+  "gender_policy": "mixed",
+  "cluster_scores": [
+    {
+      "cluster_id": "c018",
+      "extra_direct": false,
+      "extra_points": 3
+    }
+  ],
+  "base_score": {
+    "D": 33.4,
+    "C": 5.8,
+    "A": 14.7,
+    "F": 0,
+    "R": 11.9,
+    "total": 65.8,
+    "computed_on": "2026-12-21"
+  }
+}

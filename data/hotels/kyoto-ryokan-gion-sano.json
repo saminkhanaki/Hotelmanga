@@ -1,0 +1,74 @@
+{
+  "id": "kyoto-ryokan-gion-sano",
+  "type": "hotel",
+  "country": "JP",
+  "status": "verified",
+  "sources": [
+    {
+      "url": "https://www.agoda.com/kyoto-ryokan-gion-sano/hotel/kyoto-jp.html",
+      "supports": "Agoda: rooms/photos/house rules | Maps: address/category/location | hotel website: house rules",
+      "accessed": "2026-12-21"
+    },
+    {
+      "url": "https://www.google.com/maps/place/Kyoto+Ryokan+Gion+Sano/@35.001677799999996,135.7793108,17z/data=!3m1!4b1!4m6!3m5!1s0x600108c4bfe2a4ed:0xa9fc84591df79a64!8m2!3d35.001677799999996!4d135.7793108!16s%2Fg%2F1vxcw9wh?hl=en",
+      "supports": "Agoda: rooms/photos/house rules | Maps: address/category/location | hotel website: house rules",
+      "accessed": "2026-12-21"
+    },
+    {
+      "url": "https://kyounoyadogionsano.wixsite.com/gionsano",
+      "supports": "Agoda: rooms/photos/house rules | Maps: address/category/location | hotel website: house rules",
+      "accessed": "2026-12-21"
+    }
+  ],
+  "verified_by": "Samin (delegated to Claude)",
+  "verified_on": "2026-12-21",
+  "updated": "2026-12-21",
+  "notes": "Check-in from 13:00 / check-out until 10:30 (Agoda). 0.69 km from centre. Second source: hotel website checked. Agoda lists a smoke-free property. Extra point: ryokan",
+  "name_en": "Kyoto Ryokan Gion Sano",
+  "categories": [
+    "anime-pilgrimage",
+    "ryokan"
+  ],
+  "prefecture": "Kyoto",
+  "city": "Kyoto",
+  "lat": 35.001677799999996,
+  "lng": 135.7793108,
+  "coord_source": "maps-link",
+  "guest_rating": {
+    "platform": "Agoda",
+    "score": 9.4,
+    "reviews": 580,
+    "source_url": "https://www.agoda.com/kyoto-ryokan-gion-sano/hotel/kyoto-jp.html"
+  },
+  "booking": {
+    "booking_url": null,
+    "agoda_url": "https://www.agoda.com/kyoto-ryokan-gion-sano/hotel/kyoto-jp.html",
+    "trip_url": null,
+    "hotels_url": null
+  },
+  "anime_ids": [
+    "k-on"
+  ],
+  "listed_on_stay": false,
+  "pet_friendly": false,
+  "allows_children": true,
+  "is_capsule": false,
+  "children_note": "Agoda lists children of any age as welcome.",
+  "gender_policy": "mixed",
+  "cluster_scores": [
+    {
+      "cluster_id": "c016",
+      "extra_direct": false,
+      "extra_points": 2
+    }
+  ],
+  "base_score": {
+    "D": 32,
+    "C": 16.8,
+    "A": 10.5,
+    "F": 0,
+    "R": 14.6,
+    "total": 73.8,
+    "computed_on": "2026-12-21"
+  }
+}

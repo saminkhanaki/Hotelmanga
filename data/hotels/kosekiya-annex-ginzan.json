@@ -17,7 +17,7 @@
   ],
   "verified_by": "Samin",
   "verified_on": "2026-12-03",
-  "updated": "2026-12-05",
+  "updated": "2026-12-21",
   "name_en": "Kosekiya Annex",
   "name_jp": "古勢起屋別館",
   "categories": [
@@ -61,15 +61,20 @@
     }
   ],
   "notes": "No price line on the page: price band estimated from the hotel type on the page - check in 2-m4. Access (from page): JR Oishida Station — 35 min by shuttle (advance reservation required) Listing tagline from stay.html: Demon Slayer · Real Swordsmith Village Page tags: Demon Slayer, Spirited Away anime_ids and location_ids are filled in 2-m3 and 2-m6. [coords] Coordinates from OpenStreetMap; Google Maps agrees within 8 m (2-m4 check).",
+  "planner_hidden_reason": "No guest rating or review count (Samin 2026-12-17): hidden from the planner, still shown on the public site.",
+  "guest_rating": {
+    "platform": "Agoda",
+    "score": 8.8,
+    "reviews": 20,
+    "source_url": "https://www.agoda.com/kosekiya-bekkan/hotel/sendai-jp.html"
+  },
   "base_score": {
     "D": 27.5,
     "C": 1.5,
     "A": 20,
     "F": 0,
-    "R": 0,
-    "total": 49,
-    "computed_on": "2026-12-17"
-  },
-  "planner_eligible": false,
-  "planner_hidden_reason": "No guest rating or review count (Samin 2026-12-17): hidden from the planner, still shown on the public site."
+    "R": 7.3,
+    "total": 56.3,
+    "computed_on": "2026-12-21"
+  }
 }

@@ -22,7 +22,7 @@
   ],
   "verified_by": "Samin",
   "verified_on": "2026-12-03",
-  "updated": "2026-12-05",
+  "updated": "2026-12-21",
   "name_en": "Ryokan Niko",
   "name_jp": "旅館二幸",
   "categories": [
@@ -69,15 +69,20 @@
     }
   ],
   "notes": "Access (from page): Musashi-Koganei Station (JR Chuo Line) — 7 min walk · 28 min from Shinjuku Listing tagline from stay.html: Spirited Away · The Interior World Base Camp Page tags: Spirited Away anime_ids and location_ids are filled in 2-m3 and 2-m6. [coords] Coordinates from the GSI address search (building (go)); 12 m from the Google Maps position. City/address filled from the Google and GSI match for 旅館二幸 (2-m4).",
+  "planner_hidden_reason": "No guest rating or review count (Samin 2026-12-17): hidden from the planner, still shown on the public site.",
+  "guest_rating": {
+    "platform": "Agoda",
+    "score": 8.6,
+    "reviews": 82,
+    "source_url": "https://www.agoda.com/ryokan-niko/hotel/musashino-jp.html"
+  },
   "base_score": {
     "D": 31.7,
     "C": 2.6,
     "A": 6.8,
     "F": 0,
-    "R": 0,
-    "total": 41.1,
-    "computed_on": "2026-12-17"
-  },
-  "planner_eligible": false,
-  "planner_hidden_reason": "No guest rating or review count (Samin 2026-12-17): hidden from the planner, still shown on the public site."
+    "R": 7.8,
+    "total": 48.8,
+    "computed_on": "2026-12-21"
+  }
 }

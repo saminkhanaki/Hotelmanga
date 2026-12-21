@@ -17,7 +17,7 @@
   ],
   "verified_by": "Samin",
   "verified_on": "2026-12-03",
-  "updated": "2026-12-05",
+  "updated": "2026-12-21",
   "name_en": "Grand Chariot 135°",
   "name_jp": "グランシャリオ北斗七星135°",
   "categories": [
@@ -58,15 +58,20 @@
     }
   ],
   "notes": "No price line on the page: price band estimated from the hotel type on the page - check in 2-m4. Listing tagline from stay.html: Naruto · Demon Slayer · Nijigen no Mori Page tags: Awaji Island · Nijigen no Mori anime_ids and location_ids are filled in 2-m3 and 2-m6. [coords] Coordinates from OpenStreetMap; Google Maps agrees within 17 m (2-m4 check).",
+  "planner_hidden_reason": "No guest rating or review count (Samin 2026-12-17): hidden from the planner, still shown on the public site.",
+  "guest_rating": {
+    "platform": "Agoda",
+    "score": 9.2,
+    "reviews": 343,
+    "source_url": "https://www.agoda.com/grand-chariot-hokuto-shichisei-135/hotel/kobe-jp.html"
+  },
   "base_score": {
     "D": 34.7,
     "C": 1.5,
     "A": 18,
     "F": 0,
-    "R": 0,
-    "total": 54.2,
-    "computed_on": "2026-12-17"
-  },
-  "planner_eligible": false,
-  "planner_hidden_reason": "No guest rating or review count (Samin 2026-12-17): hidden from the planner, still shown on the public site."
+    "R": 13.7,
+    "total": 67.9,
+    "computed_on": "2026-12-21"
+  }
 }

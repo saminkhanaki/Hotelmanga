@@ -1,0 +1,71 @@
+{
+  "id": "ogikubo-tombo-hotel",
+  "type": "hotel",
+  "country": "JP",
+  "status": "verified",
+  "sources": [
+    {
+      "url": "https://www.agoda.com/ogikubo-tombo-hotel/hotel/tokyo-jp.html",
+      "supports": "Agoda: rooms/photos/rules | Maps: address/open status",
+      "accessed": "2026-12-21"
+    },
+    {
+      "url": "https://www.google.com/maps/place/OGIKUBO+TOMBO+HOTEL/@35.7053272,139.6183446,17z/data=!3m1!4b1!4m6!3m5!1s0x6018ed5a338e552b:0x9db50165b5acf03c!8m2!3d35.7053272!4d139.6183446!16s%2Fg%2F11xvg0zpwr?hl=en",
+      "supports": "Agoda: rooms/photos/rules | Maps: address/open status",
+      "accessed": "2026-12-21"
+    }
+  ],
+  "verified_by": "Samin (delegated to Claude)",
+  "verified_on": "2026-12-21",
+  "updated": "2026-12-21",
+  "notes": "Check-in from 15:00 / check-out until 11:00 (Agoda). 7.98 km from centre. Agoda lists pets as not allowed. Agoda plan: 1 Person in Female Dormitory (Max 1 adult); children allowed on plan; extra bed required for children. Extra point: capsule hotel",
+  "name_en": "Ogikubo Tombo Hotel",
+  "categories": [
+    "anime-pilgrimage",
+    "capsule-cyberpunk"
+  ],
+  "prefecture": "Tokyo",
+  "city": "Koganei",
+  "lat": 35.7053272,
+  "lng": 139.6183446,
+  "coord_source": "maps-link",
+  "agoda_hotel_id": 77188300,
+  "guest_rating": {
+    "platform": "Agoda",
+    "score": 8,
+    "reviews": 397,
+    "source_url": "https://www.agoda.com/ogikubo-tombo-hotel/hotel/tokyo-jp.html"
+  },
+  "booking": {
+    "booking_url": null,
+    "agoda_url": "https://www.agoda.com/ogikubo-tombo-hotel/hotel/tokyo-jp.html",
+    "trip_url": null,
+    "hotels_url": null
+  },
+  "anime_ids": [
+    "my-neighbor-totoro",
+    "spirited-away"
+  ],
+  "listed_on_stay": false,
+  "pet_friendly": false,
+  "allows_children": false,
+  "is_capsule": true,
+  "children_note": "treat as adults-only; confirm with property before booking children.",
+  "gender_policy": "mixed",
+  "cluster_scores": [
+    {
+      "cluster_id": "c021",
+      "extra_direct": false,
+      "extra_points": 2
+    }
+  ],
+  "base_score": {
+    "D": 24.7,
+    "C": 4,
+    "A": 11.9,
+    "F": 0,
+    "R": 7.3,
+    "total": 47.8,
+    "computed_on": "2026-12-21"
+  }
+}

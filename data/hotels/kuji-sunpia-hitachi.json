@@ -1,0 +1,73 @@
+{
+  "id": "kuji-sunpia-hitachi",
+  "type": "hotel",
+  "country": "JP",
+  "status": "verified",
+  "sources": [
+    {
+      "url": "https://www.agoda.com/kujisunpia-hitachi/hotel/hitachi-jp.html",
+      "supports": "Agoda: rooms/photos/house rules | Maps: address/category/location | hotel website: house rules",
+      "accessed": "2026-12-21"
+    },
+    {
+      "url": "https://www.google.com/maps/place/Kuji+Sunpia+Hitachi/@36.494709,140.61703,17z/data=!3m1!4b1!4m6!3m5!1s0x60222bc9def50317:0x85c38ee08ee835a0!8m2!3d36.494709!4d140.61703!16s%2Fg%2F122rd694?hl=en",
+      "supports": "Agoda: rooms/photos/house rules | Maps: address/category/location | hotel website: house rules",
+      "accessed": "2026-12-21"
+    },
+    {
+      "url": "https://www.kuji-sunpia-hitachi.com/",
+      "supports": "Agoda: rooms/photos/house rules | Maps: address/category/location | hotel website: house rules",
+      "accessed": "2026-12-21"
+    }
+  ],
+  "verified_by": "Samin (delegated to Claude)",
+  "verified_on": "2026-12-21",
+  "updated": "2026-12-21",
+  "notes": "Check-in from 15:00 / check-out until 10:00 (Agoda). 20.26 km from centre. Second source: hotel website checked. Extra point: ryokan",
+  "name_en": "Kuji Sunpia Hitachi",
+  "categories": [
+    "anime-pilgrimage",
+    "ryokan"
+  ],
+  "prefecture": "Ibaraki",
+  "city": "Oarai",
+  "lat": 36.494709,
+  "lng": 140.61703,
+  "coord_source": "maps-link",
+  "guest_rating": {
+    "platform": "Agoda",
+    "score": 7.8,
+    "reviews": 36,
+    "source_url": "https://www.agoda.com/kujisunpia-hitachi/hotel/hitachi-jp.html"
+  },
+  "booking": {
+    "booking_url": null,
+    "agoda_url": "https://www.agoda.com/kujisunpia-hitachi/hotel/hitachi-jp.html",
+    "trip_url": null,
+    "hotels_url": null
+  },
+  "anime_ids": [
+    "girls-und-panzer"
+  ],
+  "listed_on_stay": false,
+  "pet_friendly": false,
+  "is_capsule": false,
+  "children_note": "No children policy or age rule found on Agoda, the hotel website, Booking.com or Maps.",
+  "gender_policy": "mixed",
+  "cluster_scores": [
+    {
+      "cluster_id": "c013",
+      "extra_direct": false,
+      "extra_points": 2
+    }
+  ],
+  "base_score": {
+    "D": 24.9,
+    "C": 0,
+    "A": 0,
+    "F": 0,
+    "R": 5.4,
+    "total": 30.2,
+    "computed_on": "2026-12-21"
+  }
+}

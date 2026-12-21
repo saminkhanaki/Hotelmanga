@@ -1,0 +1,70 @@
+{
+  "id": "inn-yoshinoya",
+  "type": "hotel",
+  "country": "JP",
+  "status": "verified",
+  "sources": [
+    {
+      "url": "https://oyadoyoshinoya.jimdofree.com/",
+      "supports": "hotel page: room and bath photos plus facilities | Maps place page: address and category plus check-in and check-out times",
+      "accessed": "2026-12-21"
+    },
+    {
+      "url": "https://www.google.com/maps/place/Inn+Yoshinoya/@36.1439826,137.2616007,17z/data=!4m2!3m1!1s0x6002bada99bc343d:0x296e464ec9688dc5",
+      "supports": "hotel page: room and bath photos plus facilities | Maps place page: address and category plus check-in and check-out times",
+      "accessed": "2026-12-21"
+    }
+  ],
+  "verified_by": "Samin (delegated to Claude)",
+  "verified_on": "2026-12-21",
+  "updated": "2026-12-21",
+  "notes": "Check-in 15:00 / check-out 10:00. 0.24 km from centre. Extra point: strong ryokan",
+  "name_en": "Inn Yoshinoya",
+  "categories": [
+    "anime-pilgrimage",
+    "ryokan"
+  ],
+  "prefecture": "Gifu",
+  "city": "Takayama",
+  "lat": 36.1439826,
+  "lng": 137.2616007,
+  "coord_source": "maps-link",
+  "agoda_hotel_id": 296063,
+  "guest_rating": {
+    "platform": "Agoda",
+    "score": 9.4,
+    "reviews": 6085,
+    "source_url": "https://www.agoda.com/partners/partnersearch.aspx?hid=296063"
+  },
+  "booking": {
+    "booking_url": null,
+    "agoda_url": "https://www.agoda.com/partners/partnersearch.aspx?hid=296063",
+    "trip_url": null,
+    "hotels_url": null
+  },
+  "anime_ids": [
+    "hyouka"
+  ],
+  "listed_on_stay": false,
+  "pet_friendly": false,
+  "allows_children": true,
+  "is_capsule": false,
+  "children_note": "Maps lists the hotel as kid-friendly; no age or bed-sharing rule stated.",
+  "gender_policy": "mixed",
+  "cluster_scores": [
+    {
+      "cluster_id": "c002",
+      "extra_direct": false,
+      "extra_points": 3
+    }
+  ],
+  "base_score": {
+    "D": 34,
+    "C": 15,
+    "A": 12,
+    "F": 0,
+    "R": 14.6,
+    "total": 75.5,
+    "computed_on": "2026-12-21"
+  }
+}

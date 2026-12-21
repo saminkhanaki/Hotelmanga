@@ -1,0 +1,82 @@
+{
+  "id": "kouan-guesthouse-at-lake-motosu",
+  "type": "hotel",
+  "country": "JP",
+  "status": "verified",
+  "sources": [
+    {
+      "url": "https://www.agoda.com/kouan-at-lake-motosu/hotel/yamanashi-jp.html",
+      "supports": "Agoda property page: photos/rating/times/house rules | Maps place page: address/category/location/open status | property site: checked for pet/children rules and facilities | Booking.com: house rules/pet and child policy cross-check",
+      "accessed": "2026-12-21"
+    },
+    {
+      "url": "https://www.google.com/maps/place/Koan+Guesthouse+at+Lake+Motosu/@35.473554299999996,138.57338339999998,17z/data=!3m1!4b1!4m6!3m5!1s0x601be6160d3de9c3:0x6cc855c115716c2b!8m2!3d35.473554299999996!4d138.57338339999998!16s%2Fg%2F1vzqsb1v?hl=en",
+      "supports": "Agoda property page: photos/rating/times/house rules | Maps place page: address/category/location/open status | property site: checked for pet/children rules and facilities | Booking.com: house rules/pet and child policy cross-check",
+      "accessed": "2026-12-21"
+    },
+    {
+      "url": "http://kouan-motosuko.com/",
+      "supports": "Agoda property page: photos/rating/times/house rules | Maps place page: address/category/location/open status | property site: checked for pet/children rules and facilities | Booking.com: house rules/pet and child policy cross-check",
+      "accessed": "2026-12-21"
+    },
+    {
+      "url": "https://www.booking.com/hotel/jp/ben-qi-hu-pan-hao-an-shan-li-xian-fu-shi-wu-hu2.html",
+      "supports": "Agoda property page: photos/rating/times/house rules | Maps place page: address/category/location/open status | property site: checked for pet/children rules and facilities | Booking.com: house rules/pet and child policy cross-check",
+      "accessed": "2026-12-21"
+    }
+  ],
+  "verified_by": "Samin (delegated to Claude)",
+  "verified_on": "2026-12-21",
+  "updated": "2026-12-21",
+  "notes": "Check-in from 15:00 / check-out until 10:00 (Agoda). 4.96 km from centre. Agoda lists pets as not allowed. Booking.com lists pets as not allowed. Agoda plan check: Triple Room (Max 2 adults); children allowed on plan; extra bed required for children; plan terms mention Extra beds are dependent on the room you choose. Please check the individual room capacity for more details. Extra point: ordinary hotel",
+  "name_en": "Kouan Guesthouse at Lake Motosu",
+  "name_jp": "本栖湖畔 民宿 浩庵",
+  "categories": [
+    "anime-pilgrimage",
+    "general"
+  ],
+  "prefecture": "Yamanashi",
+  "city": "Minobu",
+  "lat": 35.473554299999996,
+  "lng": 138.57338339999998,
+  "coord_source": "maps-link",
+  "guest_rating": {
+    "platform": "Agoda",
+    "score": 8.9,
+    "reviews": 793,
+    "source_url": "https://www.agoda.com/kouan-at-lake-motosu/hotel/yamanashi-jp.html"
+  },
+  "booking": {
+    "booking_url": null,
+    "agoda_url": "https://www.agoda.com/kouan-at-lake-motosu/hotel/yamanashi-jp.html",
+    "trip_url": null,
+    "hotels_url": null
+  },
+  "anime_ids": [
+    "attack-on-titan",
+    "laid-back-camp",
+    "naruto"
+  ],
+  "listed_on_stay": false,
+  "pet_friendly": false,
+  "allows_children": true,
+  "is_capsule": false,
+  "children_note": "Agoda lists children of any age as welcome. Agoda adds: children aged 0-5 stay free when sharing existing bedding; an extra bed carries an additional charge. Booking.com lists children of all ages as welcome. children aged 12 and above are charged as adults. extra-bed/crib availability is mentioned. no age restriction for check-in.",
+  "gender_policy": "mixed",
+  "cluster_scores": [
+    {
+      "cluster_id": "c031",
+      "extra_direct": false,
+      "extra_points": 0
+    }
+  ],
+  "base_score": {
+    "D": 32.5,
+    "C": 1.5,
+    "A": 13,
+    "F": 0,
+    "R": 12.4,
+    "total": 59.5,
+    "computed_on": "2026-12-21"
+  }
+}
