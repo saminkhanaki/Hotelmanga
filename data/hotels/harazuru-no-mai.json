@@ -1,0 +1,75 @@
+{
+  "id": "harazuru-no-mai",
+  "type": "hotel",
+  "country": "JP",
+  "status": "verified",
+  "sources": [
+    {
+      "url": "https://www.agoda.com/h10290614/hotel/asakura-jp.html",
+      "supports": "Agoda: rooms/photos/rules | Maps: address/category/location | property site: pet/children rules",
+      "accessed": "2026-12-21"
+    },
+    {
+      "url": "https://www.google.com/maps/place/Harazuru+no+Mai/@33.351073899999996,130.780385,17z/data=!3m1!4b1!4m6!3m5!1s0x354173e89706b61d:0x5d1ea343bd1dbcc9!8m2!3d33.351073899999996!4d130.780385!16s%2Fg%2F11fm_m6kjf?hl=en",
+      "supports": "Agoda: rooms/photos/rules | Maps: address/category/location | property site: pet/children rules",
+      "accessed": "2026-12-21"
+    },
+    {
+      "url": "https://www.harazuru-mai.com/",
+      "supports": "Agoda: rooms/photos/rules | Maps: address/category/location | property site: pet/children rules",
+      "accessed": "2026-12-21"
+    }
+  ],
+  "verified_by": "Samin (delegated to Claude)",
+  "verified_on": "2026-12-21",
+  "updated": "2026-12-21",
+  "notes": "Check-in from 15:00 / check-out until 10:00 (Agoda). 17.63 km from centre. Agoda lists pets as not allowed. Agoda plan grid (2027-02-01): no bookable room plan. Extra point: unverified",
+  "name_en": "Harazuru No Mai",
+  "categories": [
+    "anime-pilgrimage",
+    "general"
+  ],
+  "prefecture": "Oita",
+  "city": "Hita",
+  "lat": 33.351073899999996,
+  "lng": 130.780385,
+  "coord_source": "maps-link",
+  "agoda_hotel_id": 10290614,
+  "guest_rating": {
+    "platform": "Agoda",
+    "score": 9.3,
+    "reviews": 15,
+    "source_url": "https://www.agoda.com/h10290614/hotel/asakura-jp.html"
+  },
+  "booking": {
+    "booking_url": null,
+    "agoda_url": "https://www.agoda.com/h10290614/hotel/asakura-jp.html",
+    "trip_url": null,
+    "hotels_url": null
+  },
+  "anime_ids": [
+    "attack-on-titan"
+  ],
+  "listed_on_stay": false,
+  "pet_friendly": false,
+  "allows_children": true,
+  "is_capsule": false,
+  "children_note": "Agoda lists children of any age as welcome.",
+  "gender_policy": "mixed",
+  "cluster_scores": [
+    {
+      "cluster_id": "c020",
+      "extra_direct": false,
+      "extra_points": 0
+    }
+  ],
+  "base_score": {
+    "D": 26.2,
+    "C": 0,
+    "A": 0,
+    "F": 0,
+    "R": 8,
+    "total": 34.1,
+    "computed_on": "2026-12-21"
+  }
+}

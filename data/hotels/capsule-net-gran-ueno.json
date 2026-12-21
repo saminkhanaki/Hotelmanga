@@ -22,7 +22,7 @@
   ],
   "verified_by": "Samin",
   "verified_on": "2026-12-03",
-  "updated": "2026-12-05",
+  "updated": "2026-12-21",
   "name_en": "Capsule Net Gran Ueno",
   "name_jp": "カプセルネットグランカスタマ上野店",
   "categories": [
@@ -90,15 +90,20 @@
   ],
   "notes": "Old Booking.com affiliate link (cancelled aid): https://tidd.ly/4sop1oA Access (from page): JR Ueno Station (Hirokoji Exit) 3 min walk; Keisei-Ueno Station 3 min walk Listing tagline from stay.html: 30,000 Manga Volumes · Public Bath · Death Note Base Page tags: Capsule / Cyberpunk, Ueno, Tokyo anime_ids and location_ids are filled in 2-m3 and 2-m6. [coords] Coordinates from the GSI address search (building (go)); 8 m from the Google Maps position.",
   "closed": true,
+  "planner_hidden_reason": "No guest rating or review count (Samin 2026-12-17): hidden from the planner, still shown on the public site.",
+  "guest_rating": {
+    "platform": "Agoda",
+    "score": 8.3,
+    "reviews": 436,
+    "source_url": "https://www.agoda.com/capsule-net-omotenashi-no-oyado_2/hotel/tokyo-jp.html"
+  },
   "base_score": {
     "D": 35.2,
     "C": 20.6,
-    "A": 12.7,
+    "A": 15.2,
     "F": 0,
-    "R": 0,
-    "total": 68.5,
-    "computed_on": "2026-12-17"
-  },
-  "planner_eligible": false,
-  "planner_hidden_reason": "No guest rating or review count (Samin 2026-12-17): hidden from the planner, still shown on the public site."
+    "R": 8.3,
+    "total": 79.4,
+    "computed_on": "2026-12-21"
+  }
 }

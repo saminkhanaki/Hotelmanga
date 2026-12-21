@@ -1,0 +1,66 @@
+{
+  "id": "super-hotel-premier-tokyo-eki-yaesu-chuo-guchi",
+  "type": "hotel",
+  "country": "JP",
+  "status": "verified",
+  "sources": [
+    {
+      "url": "https://www.google.com/maps/place/Super+Hotel+Premier+Tokyo-eki+Yaesu+Chuo-guchi/data=!4m10!3m9!1s0x60188bfcdc512057:0x2778d1f2fe278cd7!5m2!4m1!1i2!8m2!3d35.6792894!4d139.7698372!16s%2Fg%2F12cp75_5r!19sChIJVyBR3PyLGGAR14wn_vLReCc?authuser=0",
+      "supports": "Google Maps place page: address, category, check-in and check-out times",
+      "accessed": "2026-12-21"
+    }
+  ],
+  "verified_by": "Samin (delegated to Claude)",
+  "verified_on": "2026-12-21",
+  "updated": "2026-12-21",
+  "notes": "Check-in 15:00. Check-out 11:00. Extra point: ordinary hotel",
+  "name_en": "Super Hotel Premier Tokyo-eki Yaesu Chuo-guchi",
+  "categories": [
+    "anime-pilgrimage",
+    "general"
+  ],
+  "prefecture": "Tokyo",
+  "city": "Bunkyo",
+  "lat": 35.6792894,
+  "lng": 139.7698372,
+  "coord_source": "maps-link",
+  "agoda_hotel_id": 444156,
+  "guest_rating": {
+    "platform": "Agoda",
+    "score": 8.9,
+    "reviews": 5883,
+    "source_url": "https://www.agoda.com/partners/partnersearch.aspx?hid=444156"
+  },
+  "booking": {
+    "booking_url": null,
+    "agoda_url": "https://www.agoda.com/partners/partnersearch.aspx?hid=444156",
+    "trip_url": null,
+    "hotels_url": null
+  },
+  "anime_ids": [
+    "death-note",
+    "suzume"
+  ],
+  "listed_on_stay": false,
+  "pet_friendly": false,
+  "allows_children": true,
+  "is_capsule": false,
+  "children_note": "All ages welcome; 6+ charged as adults; cribs/extra beds not available",
+  "gender_policy": "mixed",
+  "cluster_scores": [
+    {
+      "cluster_id": "c005",
+      "extra_direct": false,
+      "extra_points": 0
+    }
+  ],
+  "base_score": {
+    "D": 38.5,
+    "C": 23.6,
+    "A": 16.9,
+    "F": 0,
+    "R": 10.5,
+    "total": 89.6,
+    "computed_on": "2026-12-21"
+  }
+}

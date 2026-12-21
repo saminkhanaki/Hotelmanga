@@ -17,7 +17,7 @@
   ],
   "verified_by": "Samin",
   "verified_on": "2026-12-03",
-  "updated": "2026-12-05",
+  "updated": "2026-12-21",
   "name_en": "Anshin Oyado Nagoya Sakae",
   "name_jp": "安心お宿 名古屋栄店",
   "categories": [
@@ -65,15 +65,20 @@
     }
   ],
   "notes": "No price line on the page: price band estimated from the hotel type on the page - check in 2-m4. Access (from page): Sakae Station (Higashiyama/Meijo Lines) — 3-min walk from Exit 8 Listing tagline from stay.html: Demon Slayer · Butterfly Mansion Base Camp Page tags: Demon Slayer anime_ids and location_ids are filled in 2-m3 and 2-m6. [coords] Coordinates from OpenStreetMap; Google Maps agrees within 14 m (2-m4 check).",
+  "planner_hidden_reason": "No guest rating or review count (Samin 2026-12-17): hidden from the planner, still shown on the public site.",
+  "guest_rating": {
+    "platform": "Agoda",
+    "score": 8.7,
+    "reviews": 5001,
+    "source_url": "https://www.agoda.com/capsule-hotel-anshin-oyado-premium-nagoya-sakae/hotel/nagoya-jp.html"
+  },
   "base_score": {
     "D": 22.1,
     "C": 3.5,
     "A": 11.1,
     "F": 0,
-    "R": 0,
-    "total": 36.6,
-    "computed_on": "2026-12-17"
-  },
-  "planner_eligible": false,
-  "planner_hidden_reason": "No guest rating or review count (Samin 2026-12-17): hidden from the planner, still shown on the public site."
+    "R": 10.7,
+    "total": 47.3,
+    "computed_on": "2026-12-21"
+  }
 }

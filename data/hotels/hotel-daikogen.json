@@ -1,0 +1,76 @@
+{
+  "id": "hotel-daikogen",
+  "type": "hotel",
+  "country": "JP",
+  "status": "verified",
+  "sources": [
+    {
+      "url": "https://www.agoda.com/sujiyu-onsen-kujyu-iyashi-no-sato-hotel-dai-kogen/hotel/kokonoe-jp.html",
+      "supports": "Agoda: photos/rating/times/rules | Maps: address/category/location/status | official site: pet/children rules",
+      "accessed": "2026-12-21"
+    },
+    {
+      "url": "https://www.google.com/maps/place/%E4%B9%9D%E9%87%8D%E3%81%84%E3%82%84%E3%81%97%E3%81%AE%E9%87%8C+%E3%83%9B%E3%83%86%E3%83%AB%E5%A4%A7%E9%AB%98%E5%8E%9F/@33.11083,131.188303,17z/data=!3m1!4b1!4m6!3m5!1s0x3541368f23888c47:0xb179ccae6018fcce!8m2!3d33.11083!4d131.188303!16s%2Fg%2F1tf40qvg?hl=en",
+      "supports": "Agoda: photos/rating/times/rules | Maps: address/category/location/status | official site: pet/children rules",
+      "accessed": "2026-12-21"
+    },
+    {
+      "url": "http://daikogen.jp/",
+      "supports": "Agoda: photos/rating/times/rules | Maps: address/category/location/status | official site: pet/children rules",
+      "accessed": "2026-12-21"
+    }
+  ],
+  "verified_by": "Samin (delegated to Claude)",
+  "verified_on": "2026-12-21",
+  "updated": "2026-12-21",
+  "notes": "Check-in from 15:30 / check-out until 10:00 (Agoda). 11.67 km from centre. Agoda lists pets as not allowed. Agoda plan: Hotel-selected room, Western or Japanese-western room, Non-smoking (Room assigne (Max 2 adults); children allowed on plan; extra bed required for children. Booking.com blocked access; Trip.com property page not matched without a browser. Extra point: unverified",
+  "name_en": "Hotel Daikogen",
+  "categories": [
+    "anime-pilgrimage",
+    "general"
+  ],
+  "prefecture": "Oita",
+  "city": "Yufu",
+  "lat": 33.11083,
+  "lng": 131.188303,
+  "coord_source": "maps-link",
+  "agoda_hotel_id": 15395508,
+  "guest_rating": {
+    "platform": "Agoda",
+    "score": 8,
+    "reviews": 20,
+    "source_url": "https://www.agoda.com/sujiyu-onsen-kujyu-iyashi-no-sato-hotel-dai-kogen/hotel/kokonoe-jp.html"
+  },
+  "booking": {
+    "booking_url": null,
+    "agoda_url": "https://www.agoda.com/sujiyu-onsen-kujyu-iyashi-no-sato-hotel-dai-kogen/hotel/kokonoe-jp.html",
+    "trip_url": null,
+    "hotels_url": null
+  },
+  "anime_ids": [
+    "demon-slayer",
+    "suzume"
+  ],
+  "listed_on_stay": false,
+  "pet_friendly": false,
+  "allows_children": true,
+  "is_capsule": false,
+  "children_note": "Agoda lists children of any age as welcome.",
+  "gender_policy": "mixed",
+  "cluster_scores": [
+    {
+      "cluster_id": "c033",
+      "extra_direct": false,
+      "extra_points": 0
+    }
+  ],
+  "base_score": {
+    "D": 29.2,
+    "C": 0.8,
+    "A": 8,
+    "F": 0,
+    "R": 5.2,
+    "total": 43.2,
+    "computed_on": "2026-12-21"
+  }
+}

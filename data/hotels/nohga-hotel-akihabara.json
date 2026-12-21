@@ -17,7 +17,7 @@
   ],
   "verified_by": "Samin",
   "verified_on": "2026-12-03",
-  "updated": "2026-12-05",
+  "updated": "2026-12-21",
   "name_en": "Nohga Hotel Akihabara",
   "name_jp": "",
   "categories": [
@@ -74,15 +74,20 @@
     }
   ],
   "notes": "No price line on the page: price band estimated from the hotel type on the page - check in 2-m4. Access (from page): Suehirocho Station (Ginza Line) — 4 min walk · JR Akihabara — 6 min walk Listing tagline from stay.html: Electric Town · Premium Akihabara Base Page tags: Akihabara · Premium anime_ids and location_ids are filled in 2-m3 and 2-m6. [coords] Coordinates from OpenStreetMap; Google Maps agrees within 1 m (2-m4 check).",
+  "planner_hidden_reason": "No guest rating or review count (Samin 2026-12-17): hidden from the planner, still shown on the public site.",
+  "guest_rating": {
+    "platform": "Agoda",
+    "score": 9.2,
+    "reviews": 5292,
+    "source_url": "https://www.agoda.com/nohga-hotel-akihabara-tokyo/hotel/tokyo-jp.html"
+  },
   "base_score": {
     "D": 38.8,
     "C": 23.2,
     "A": 14.5,
     "F": 0,
-    "R": 0,
-    "total": 76.5,
-    "computed_on": "2026-12-17"
-  },
-  "planner_eligible": false,
-  "planner_hidden_reason": "No guest rating or review count (Samin 2026-12-17): hidden from the planner, still shown on the public site."
+    "R": 11.6,
+    "total": 88.1,
+    "computed_on": "2026-12-21"
+  }
 }

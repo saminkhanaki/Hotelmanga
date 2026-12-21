@@ -18,11 +18,16 @@
       "url": "https://www.hvf.jp/roppongi/",
       "supports": "Agoda: rooms/photos/house rules | Maps: address/category/location | hotel website: house rules",
       "accessed": "2026-12-17"
+    },
+    {
+      "url": "https://www.google.com/maps/place/Hotel+Villa+Fontaine+Grand+Tokyo-Roppongi/data=!4m10!3m9!1s0x60188b9b1acaa91f:0xaccff6505a460a47!5m2!4m1!1i2!8m2!3d35.66426!4d139.739098!16s%2Fg%2F1tf_n8_2!19sChIJH6nKGpuLGGARRwpGWlD2z6w?authuser=0",
+      "supports": "Google Maps place page: address, category, check-in and check-out times",
+      "accessed": "2026-12-21"
     }
   ],
-  "verified_by": "Samin",
-  "verified_on": "2026-12-17",
-  "updated": "2026-12-17",
+  "verified_by": "Samin (delegated to Claude)",
+  "verified_on": "2026-12-21",
+  "updated": "2026-12-21",
   "notes": "Check-in from 15:00 / check-out until 11:00 (Agoda). 1.61 km from centre. Second source: hotel website checked. Agoda lists a smoke-free property. Extra point: ordinary hotel",
   "name_en": "Hotel Villa Fontaine Grand Tokyo-Roppongi",
   "categories": [
@@ -59,11 +64,16 @@
   "pet_friendly": false,
   "allows_children": true,
   "is_capsule": false,
-  "children_note": "Agoda lists children of any age as welcome.",
+  "children_note": "Children of any age are welcome. Children 6 years and above will be charged as adults at this property. Cots and extra beds are not available at this property.",
   "gender_policy": "mixed",
   "cluster_scores": [
     {
       "cluster_id": "c015",
+      "extra_direct": false,
+      "extra_points": 0
+    },
+    {
+      "cluster_id": "c006",
       "extra_direct": false,
       "extra_points": 0
     }

@@ -17,7 +17,7 @@
   ],
   "verified_by": "Samin",
   "verified_on": "2026-12-03",
-  "updated": "2026-12-05",
+  "updated": "2026-12-21",
   "name_en": "Sekizenkan Ryokan",
   "name_jp": "",
   "categories": [
@@ -60,15 +60,20 @@
     }
   ],
   "notes": "Access (from page): Nakanojo Station (Agatsuma Line) — ~40 min by bus · Transfer at Takasaki (Shinkansen) Listing tagline from stay.html: Spirited Away · Real-Life Bathhouse Inspiration Page tags: Spirited Away anime_ids and location_ids are filled in 2-m3 and 2-m6. [coords] Coordinates from OpenStreetMap: the inn in OSM (積善館) (2-m4, 250 m rule).",
+  "planner_hidden_reason": "No guest rating or review count (Samin 2026-12-17): hidden from the planner, still shown on the public site.",
+  "guest_rating": {
+    "platform": "Agoda",
+    "score": 9.2,
+    "reviews": 965,
+    "source_url": "https://www.agoda.com/shima-onsen-mikiya-ryokan/hotel/nakanojo-jp.html"
+  },
   "base_score": {
     "D": 27.3,
     "C": 1.5,
     "A": 20,
     "F": 0,
-    "R": 0,
-    "total": 48.8,
-    "computed_on": "2026-12-17"
-  },
-  "planner_eligible": false,
-  "planner_hidden_reason": "No guest rating or review count (Samin 2026-12-17): hidden from the planner, still shown on the public site."
+    "R": 13.7,
+    "total": 62.5,
+    "computed_on": "2026-12-21"
+  }
 }
