@@ -1,0 +1,85 @@
+{
+  "id": "hotel-tamano",
+  "type": "hotel",
+  "country": "JP",
+  "status": "verified",
+  "sources": [
+    {
+      "url": "https://www.agoda.com/hotel-tamano-h2515570/hotel/nasushiobara-jp.html",
+      "supports": "Agoda property page: rooms, photos, rating, house rules and times|Maps place page: address, category, location and open status|property site: hotel information and policy pages|property site: pet and children rules|property site: pet and children rules",
+      "accessed": "2026-12-22"
+    },
+    {
+      "url": "https://www.google.com/maps/place/Hotel+Tamano/@36.8467292,139.9576717,17z/data=!3m1!4b1!4m6!3m5!1s0x601f7f69d226c11f:0xe5a3fc358e9b5d53!8m2!3d36.8467292!4d139.9576717!16s%2Fg%2F1tk6v__h?hl=en",
+      "supports": "Agoda property page: rooms, photos, rating, house rules and times|Maps place page: address, category, location and open status|property site: hotel information and policy pages|property site: pet and children rules|property site: pet and children rules",
+      "accessed": "2026-12-22"
+    },
+    {
+      "url": "https://www.hotel-tamano.com/",
+      "supports": "Agoda property page: rooms, photos, rating, house rules and times|Maps place page: address, category, location and open status|property site: hotel information and policy pages|property site: pet and children rules|property site: pet and children rules",
+      "accessed": "2026-12-22"
+    },
+    {
+      "url": "https://www.hotel-tamano.com/rooms/",
+      "supports": "Agoda property page: rooms, photos, rating, house rules and times|Maps place page: address, category, location and open status|property site: hotel information and policy pages|property site: pet and children rules|property site: pet and children rules",
+      "accessed": "2026-12-22"
+    },
+    {
+      "url": "https://www.hotel-tamano.com/facilities/",
+      "supports": "Agoda property page: rooms, photos, rating, house rules and times|Maps place page: address, category, location and open status|property site: hotel information and policy pages|property site: pet and children rules|property site: pet and children rules",
+      "accessed": "2026-12-22"
+    }
+  ],
+  "verified_by": "Samin (delegated to Claude)",
+  "verified_on": "2026-12-22",
+  "updated": "2026-12-22",
+  "notes": "Check-in from 16:00 / check-out until 10:00 (Agoda). 33.77 km from centre. Agoda lists pets as not allowed. Agoda plan check: 【Non-smoking】Single A (Semi-double bed) [Standard] [Single room] [Non-smoking] (Max 2 adults); children are accepted on the checked plan; children must use an extra bed on the checked plan. Agoda rating 7.1 from 66 reviews. Booking.com and Trip.com property pages did not return a usable matching page when checked. Photo evidence: Modern Japanese business hotel with Western-style lobby, restaurant, tiled bathhouse and exterior; no capsule, ryokan or manga features.. Extra point: ordinary hotel",
+  "name_en": "Hotel Tamano",
+  "categories": [
+    "anime-pilgrimage",
+    "general"
+  ],
+  "prefecture": "Ibaraki",
+  "city": "Daigo",
+  "lat": 36.8467292,
+  "lng": 139.9576717,
+  "coord_source": "maps-link",
+  "agoda_hotel_id": 91418357,
+  "guest_rating": {
+    "platform": "Agoda",
+    "score": 7,
+    "reviews": 69,
+    "source_url": "https://www.agoda.com/hotel-tamano-h2515570/hotel/nasushiobara-jp.html"
+  },
+  "booking": {
+    "booking_url": null,
+    "agoda_url": "https://www.agoda.com/hotel-tamano-h2515570/hotel/nasushiobara-jp.html",
+    "trip_url": null,
+    "hotels_url": null
+  },
+  "anime_ids": [
+    "girls-und-panzer"
+  ],
+  "listed_on_stay": false,
+  "pet_friendly": false,
+  "allows_children": true,
+  "is_capsule": false,
+  "children_note": "Agoda lists children of any age as welcome.",
+  "gender_policy": "mixed",
+  "cluster_scores": [
+    {
+      "cluster_id": "c046",
+      "extra_direct": false,
+      "extra_points": 0
+    }
+  ],
+  "base_score": {
+    "D": 24.2,
+    "C": 0,
+    "A": 0,
+    "F": 0,
+    "R": 3.4,
+    "total": 27.6,
+    "computed_on": "2026-12-22"
+  }
+}

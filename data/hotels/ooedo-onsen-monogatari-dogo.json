@@ -1,0 +1,75 @@
+{
+  "id": "ooedo-onsen-monogatari-dogo",
+  "type": "hotel",
+  "country": "JP",
+  "status": "verified",
+  "sources": [
+    {
+      "url": "https://www.agoda.com/ooedo-onsen-monogatari-dogo-h3088927/hotel/matsuyama-jp.html",
+      "supports": "Agoda: photos/rating/times/house rules | Maps: address/category/location/open status | property site: pet/children rules",
+      "accessed": "2026-12-22"
+    },
+    {
+      "url": "https://www.google.com/maps/place/Ooedo+Onsen+Monogatari+Dogo+Onsen/@33.849218,132.7907172,17z/data=!3m1!4b1!4m6!3m5!1s0x354fe67a29d9a61b:0x457a8a82507e97b8!8m2!3d33.849218!4d132.7907172!16s%2Fg%2F1q673ydym?hl=en",
+      "supports": "Agoda: photos/rating/times/house rules | Maps: address/category/location/open status | property site: pet/children rules",
+      "accessed": "2026-12-22"
+    },
+    {
+      "url": "https://www.ooedoonsen.jp/dogo/",
+      "supports": "Agoda: photos/rating/times/house rules | Maps: address/category/location/open status | property site: pet/children rules",
+      "accessed": "2026-12-22"
+    }
+  ],
+  "verified_by": "Samin (delegated to Claude)",
+  "verified_on": "2026-12-22",
+  "updated": "2026-12-22",
+  "notes": "Check-in from 15:00 / check-out until 11:00 (Agoda). 0.51 km from centre. Agoda lists pets as not allowed. Agoda plan: Standard Japanese Style Room with Indoor Bath - Non-Smoking (Max 2 adults); children allowed on plan; extra bed required for children. Policy: Agoda and property site checked. Extra point: ryokan",
+  "name_en": "Ooedo Onsen Monogatari Dogo",
+  "categories": [
+    "anime-pilgrimage",
+    "ryokan"
+  ],
+  "prefecture": "Ehime",
+  "city": "Matsuyama",
+  "lat": 33.849218,
+  "lng": 132.7907172,
+  "coord_source": "maps-link",
+  "agoda_hotel_id": 81018662,
+  "guest_rating": {
+    "platform": "Agoda",
+    "score": 7.6,
+    "reviews": 601,
+    "source_url": "https://www.agoda.com/ooedo-onsen-monogatari-dogo-h3088927/hotel/matsuyama-jp.html"
+  },
+  "booking": {
+    "booking_url": null,
+    "agoda_url": "https://www.agoda.com/ooedo-onsen-monogatari-dogo-h3088927/hotel/matsuyama-jp.html",
+    "trip_url": null,
+    "hotels_url": null
+  },
+  "anime_ids": [
+    "spirited-away"
+  ],
+  "listed_on_stay": false,
+  "pet_friendly": false,
+  "allows_children": true,
+  "is_capsule": false,
+  "children_note": "Agoda lists children of any age as welcome. Agoda adds: infants under 1 year stay free when sharing existing bedding; a cot or crib may be requested subject to availability; children aged 1 and older require an extra bed; an extra bed carries an additional charge. The property site adds that free child-stay conditions are mentioned; elementary-school-age conditions are mentioned; infant or pre-school conditions are mentioned.",
+  "gender_policy": "mixed",
+  "cluster_scores": [
+    {
+      "cluster_id": "c039",
+      "extra_direct": false,
+      "extra_points": 2
+    }
+  ],
+  "base_score": {
+    "D": 34.7,
+    "C": 3,
+    "A": 20,
+    "F": 0,
+    "R": 6.9,
+    "total": 64.6,
+    "computed_on": "2026-12-22"
+  }
+}
