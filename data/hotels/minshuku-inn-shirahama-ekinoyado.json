@@ -1,0 +1,73 @@
+{
+  "id": "minshuku-inn-shirahama-ekinoyado",
+  "type": "hotel",
+  "country": "JP",
+  "status": "verified",
+  "sources": [
+    {
+      "url": "https://www.agoda.com/minshuku-inn-shirahama-ekinoyado_2/hotel/wakayama-jp.html",
+      "supports": "Agoda: photos/rating/rules/times|Maps: address/location/open status|Booking: pet/child rules",
+      "accessed": "2026-12-22"
+    },
+    {
+      "url": "https://www.google.com/maps/place/Minshuku+Inn+Shirahama+Uminoyado/@33.6820642,135.34695729999999,17z/data=!3m1!4b1!4m6!3m5!1s0x6007a11cda7d763d:0xcad42278d6f8a256!8m2!3d33.6820642!4d135.34695729999999!16s%2Fg%2F11c0rh1b27?hl=en",
+      "supports": "Agoda: photos/rating/rules/times|Maps: address/location/open status|Booking: pet/child rules",
+      "accessed": "2026-12-22"
+    },
+    {
+      "url": "https://www.booking.com/hotel/jp/minshuku-inn-shirahama-ekinoyado.html",
+      "supports": "Agoda: photos/rating/rules/times|Maps: address/location/open status|Booking: pet/child rules",
+      "accessed": "2026-12-22"
+    }
+  ],
+  "verified_by": "Samin (delegated to Claude)",
+  "verified_on": "2026-12-22",
+  "updated": "2026-12-22",
+  "notes": "Check-in from 15:00 / check-out until 10:00 (Agoda). 3.79 km from centre. Agoda and Booking.com state pets are not allowed. Agoda plan: Economy Twin Room - 101 (Max 2 adults); children accepted; extra bed required. Booking.com checked; Trip.com unmatched. No usable official site on Maps. Extra point: ryokan",
+  "name_en": "Minshuku Inn Shirahama Ekinoyado",
+  "categories": [
+    "anime-pilgrimage",
+    "ryokan"
+  ],
+  "prefecture": "Wakayama",
+  "city": "Shirahama",
+  "lat": 33.6820642,
+  "lng": 135.34695729999999,
+  "coord_source": "maps-link",
+  "agoda_hotel_id": 15636580,
+  "guest_rating": {
+    "platform": "Agoda",
+    "score": 8.8,
+    "reviews": 93,
+    "source_url": "https://www.agoda.com/minshuku-inn-shirahama-ekinoyado_2/hotel/wakayama-jp.html"
+  },
+  "booking": {
+    "booking_url": null,
+    "agoda_url": "https://www.agoda.com/minshuku-inn-shirahama-ekinoyado_2/hotel/wakayama-jp.html",
+    "trip_url": null,
+    "hotels_url": null
+  },
+  "anime_ids": [],
+  "listed_on_stay": false,
+  "pet_friendly": false,
+  "allows_children": true,
+  "is_capsule": false,
+  "children_note": "Agoda lists children of any age as welcome. Booking.com lists cribs and extra beds as unavailable. Booking.com fine print: The fine print Must-know information for guests at this property See availability Guests with children must inform the property at time of booking,",
+  "gender_policy": "mixed",
+  "cluster_scores": [
+    {
+      "cluster_id": "c057",
+      "extra_direct": false,
+      "extra_points": 2
+    }
+  ],
+  "base_score": {
+    "D": 33.1,
+    "C": 1.1,
+    "A": 20,
+    "F": 0,
+    "R": 10.1,
+    "total": 64.3,
+    "computed_on": "2026-12-22"
+  }
+}

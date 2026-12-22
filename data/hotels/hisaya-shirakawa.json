@@ -21,8 +21,8 @@
     }
   ],
   "verified_by": "Samin (delegated to Claude)",
-  "verified_on": "2026-12-21",
-  "updated": "2026-12-21",
+  "verified_on": "2026-12-22",
+  "updated": "2026-12-22",
   "notes": "Check-in from 16:00 / check-out until 12:00 (Agoda). 0.64 km from centre. Second source: Booking.com states children are not allowed, minimum check-in age 18, pets not allowed, adults only, non-smoking. Agoda lists a smoke-free property. Extra point: capsule hotel",
   "name_en": "Hisaya Shirakawa",
   "categories": [
@@ -59,6 +59,11 @@
   "cluster_scores": [
     {
       "cluster_id": "c016",
+      "extra_direct": false,
+      "extra_points": 2
+    },
+    {
+      "cluster_id": "c064",
       "extra_direct": false,
       "extra_points": 2
     }

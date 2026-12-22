@@ -1,0 +1,78 @@
+{
+  "id": "next-chapter-guesthouse-kito",
+  "type": "hotel",
+  "country": "JP",
+  "status": "verified",
+  "sources": [
+    {
+      "url": "https://www.agoda.com/next-chapter-guesthouse-kito/hotel/kamikatsu-jp.html",
+      "supports": "Agoda: rooms/photos/rating/rules/times|Maps: address/category/location/open status|property site: hotel info and policies|Booking.com: house rules/pet/child rules",
+      "accessed": "2026-12-22"
+    },
+    {
+      "url": "https://www.google.com/maps/place/NEXT+CHAPTER/@33.7708022,134.202291,17z/data=!3m1!4b1!4m6!3m5!1s0x3552454ce39d1c0b:0xd3abe757e28a91cc!8m2!3d33.7708022!4d134.202291!16s%2Fg%2F11smgcwh28?hl=en",
+      "supports": "Agoda: rooms/photos/rating/rules/times|Maps: address/category/location/open status|property site: hotel info and policies|Booking.com: house rules/pet/child rules",
+      "accessed": "2026-12-22"
+    },
+    {
+      "url": "https://en.nextchapterkito.com/",
+      "supports": "Agoda: rooms/photos/rating/rules/times|Maps: address/category/location/open status|property site: hotel info and policies|Booking.com: house rules/pet/child rules",
+      "accessed": "2026-12-22"
+    },
+    {
+      "url": "https://www.booking.com/hotel/jp/next-chapter-guesthouse-kito.html?lang=en-us",
+      "supports": "Agoda: rooms/photos/rating/rules/times|Maps: address/category/location/open status|property site: hotel info and policies|Booking.com: house rules/pet/child rules",
+      "accessed": "2026-12-22"
+    }
+  ],
+  "verified_by": "Samin (delegated to Claude)",
+  "verified_on": "2026-12-22",
+  "updated": "2026-12-22",
+  "notes": "Check-in from 15:00 / check-out until 11:00 (Agoda). 35.82 km from centre. Agoda lists pets as not allowed. Booking.com also states pets are not allowed. Agoda plan check: Double Room with Mountain View (Max 2 adults); children are accepted on the checked plan; children must use an extra bed on the checked plan. Booking.com checked; Trip.com unmatched. Extra point: design theme",
+  "name_en": "Next Chapter - Guesthouse - Kito",
+  "categories": [
+    "anime-pilgrimage",
+    "character-themed"
+  ],
+  "prefecture": "Tokushima",
+  "city": "Miyoshi",
+  "lat": 33.7708022,
+  "lng": 134.202291,
+  "coord_source": "maps-link",
+  "agoda_hotel_id": 34294836,
+  "guest_rating": {
+    "platform": "Agoda",
+    "score": 9.3,
+    "reviews": 155,
+    "source_url": "https://www.agoda.com/next-chapter-guesthouse-kito/hotel/kamikatsu-jp.html"
+  },
+  "booking": {
+    "booking_url": null,
+    "agoda_url": "https://www.agoda.com/next-chapter-guesthouse-kito/hotel/kamikatsu-jp.html",
+    "trip_url": null,
+    "hotels_url": null
+  },
+  "anime_ids": [],
+  "listed_on_stay": false,
+  "pet_friendly": false,
+  "allows_children": true,
+  "is_capsule": false,
+  "children_note": "Agoda lists children of any age as welcome. Agoda adds: children aged 0-2 stay free when sharing existing bedding; extra beds may be requested from the property with possible extra charges. Booking.com states children aged 3 and above are charged as adults. Booking.com lists cribs and extra beds as unavailable.",
+  "gender_policy": "mixed",
+  "cluster_scores": [
+    {
+      "cluster_id": "c051",
+      "extra_direct": false,
+      "extra_points": 1
+    }
+  ],
+  "base_score": {
+    "D": 17.1,
+    "C": 0,
+    "A": 0,
+    "F": 0,
+    "R": 13,
+    "total": 30.1,
+    "computed_on": "2026-12-22"
+  }
+}

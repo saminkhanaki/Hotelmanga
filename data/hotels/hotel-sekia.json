@@ -1,0 +1,76 @@
+{
+  "id": "hotel-sekia",
+  "type": "hotel",
+  "country": "JP",
+  "status": "verified",
+  "sources": [
+    {
+      "url": "https://www.agoda.com/hotel-sekia-h19981976/hotel/kumamoto-jp.html",
+      "supports": "Agoda: photos/rating/rules|Maps: address/location/status|site: hotel info/policies/FAQ",
+      "accessed": "2026-12-22"
+    },
+    {
+      "url": "https://www.google.com/maps/place/Hotel+Sekia/@33.0600336,130.51208019999999,17z/data=!3m1!4b1!4m6!3m5!1s0x35405233447d7aab:0x5343fdd59cb3da63!8m2!3d33.0600336!4d130.51208019999999!16s%2Fg%2F1th19gyj?hl=en",
+      "supports": "Agoda: photos/rating/rules|Maps: address/location/status|site: hotel info/policies/FAQ",
+      "accessed": "2026-12-22"
+    },
+    {
+      "url": "https://www.sekiahills.co.jp/",
+      "supports": "Agoda: photos/rating/rules|Maps: address/location/status|site: hotel info/policies/FAQ",
+      "accessed": "2026-12-22"
+    }
+  ],
+  "verified_by": "Samin (delegated to Claude)",
+  "verified_on": "2026-12-22",
+  "updated": "2026-12-22",
+  "notes": "Check-in from 15:00 / check-out until 10:00 (Agoda). 13.37 km from centre. Pets not allowed (Agoda). Plan check: Standard Triple room, Mountain view, Non-smoking (Western-style triple room (ext (Max 2 adults); children accepted; children aged 0-3 stay free on a checked plan; extra bed required for children. Booking.com and Trip.com unmatched. Extra point: ryokan",
+  "name_en": "Hotel Sekia",
+  "name_jp": "ホテルセキア リゾート",
+  "categories": [
+    "anime-pilgrimage",
+    "ryokan"
+  ],
+  "prefecture": "Fukuoka",
+  "city": "Chikugo",
+  "lat": 33.0600336,
+  "lng": 130.51208019999999,
+  "coord_source": "maps-link",
+  "agoda_hotel_id": 2517773,
+  "guest_rating": {
+    "platform": "Agoda",
+    "score": 7.3,
+    "reviews": 118,
+    "source_url": "https://www.agoda.com/hotel-sekia-h19981976/hotel/kumamoto-jp.html"
+  },
+  "booking": {
+    "booking_url": null,
+    "agoda_url": "https://www.agoda.com/hotel-sekia-h19981976/hotel/kumamoto-jp.html",
+    "trip_url": null,
+    "hotels_url": null
+  },
+  "anime_ids": [
+    "demon-slayer"
+  ],
+  "listed_on_stay": false,
+  "pet_friendly": false,
+  "allows_children": true,
+  "is_capsule": false,
+  "children_note": "Agoda: children of any age welcome. Agoda: extra beds depend on room and may cost extra; children up to age 3 stay free when sharing an existing bed; cots are not available; extra beds are not available.",
+  "gender_policy": "mixed",
+  "cluster_scores": [
+    {
+      "cluster_id": "c071",
+      "extra_direct": false,
+      "extra_points": 2
+    }
+  ],
+  "base_score": {
+    "D": 28.3,
+    "C": 0,
+    "A": 0,
+    "F": 0,
+    "R": 4.9,
+    "total": 33.2,
+    "computed_on": "2026-12-22"
+  }
+}

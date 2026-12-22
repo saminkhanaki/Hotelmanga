@@ -1,0 +1,86 @@
+{
+  "id": "fufu-kyoto",
+  "type": "hotel",
+  "country": "JP",
+  "status": "verified",
+  "sources": [
+    {
+      "url": "https://www.agoda.com/fufu-kyoto-h24279726/hotel/kyoto-jp.html",
+      "supports": "Agoda: photos/rating/rules|Maps: address/open status|site: hotel info|site: policy rules|Booking: rules",
+      "accessed": "2026-12-22"
+    },
+    {
+      "url": "https://www.google.com/maps/place/FUFU+KYOTO/@35.0116225,135.7863592,17z/data=!3m1!4b1!4m6!3m5!1s0x60010988ac4ed839:0xb6a7a167328a79c1!8m2!3d35.0116225!4d135.7863592!16s%2Fg%2F11llcmmgpd?hl=en",
+      "supports": "Agoda: photos/rating/rules|Maps: address/open status|site: hotel info|site: policy rules|Booking: rules",
+      "accessed": "2026-12-22"
+    },
+    {
+      "url": "https://www.fufukyoto.jp/",
+      "supports": "Agoda: photos/rating/rules|Maps: address/open status|site: hotel info|site: policy rules|Booking: rules",
+      "accessed": "2026-12-22"
+    },
+    {
+      "url": "https://www.fufukyoto.jp/room/",
+      "supports": "Agoda: photos/rating/rules|Maps: address/open status|site: hotel info|site: policy rules|Booking: rules",
+      "accessed": "2026-12-22"
+    },
+    {
+      "url": "https://www.booking.com/hotel/jp/fufu-kyoto.html",
+      "supports": "Agoda: photos/rating/rules|Maps: address/open status|site: hotel info|site: policy rules|Booking: rules",
+      "accessed": "2026-12-22"
+    }
+  ],
+  "verified_by": "Samin (delegated to Claude)",
+  "verified_on": "2026-12-22",
+  "updated": "2026-12-22",
+  "notes": "Check-in from 15:00 / check-out until 11:00 (Agoda). 4.31 km from centre. Agoda lists pets as not allowed. Booking.com also states pets are not allowed. Agoda plan: Comfort Twin-Non-Smoking (Max 2 adults); Booking.com checked; Trip.com unmatched. Property site checked. Extra point: ryokan|design theme",
+  "name_en": "Fufu Kyoto",
+  "categories": [
+    "anime-pilgrimage",
+    "ryokan",
+    "character-themed"
+  ],
+  "prefecture": "Kyoto",
+  "city": "Kyoto",
+  "lat": 35.0116225,
+  "lng": 135.7863592,
+  "coord_source": "maps-link",
+  "agoda_hotel_id": 24279726,
+  "guest_rating": {
+    "platform": "Agoda",
+    "score": 9,
+    "reviews": 200,
+    "source_url": "https://www.agoda.com/fufu-kyoto-h24279726/hotel/kyoto-jp.html"
+  },
+  "booking": {
+    "booking_url": null,
+    "agoda_url": "https://www.agoda.com/fufu-kyoto-h24279726/hotel/kyoto-jp.html",
+    "trip_url": null,
+    "hotels_url": null
+  },
+  "anime_ids": [
+    "k-on"
+  ],
+  "listed_on_stay": false,
+  "pet_friendly": false,
+  "allows_children": true,
+  "is_capsule": false,
+  "children_note": "Agoda lists children of any age as welcome. The property site mentions co-sleeping (bed-sharing) rules. The property site mentions free or reduced rates for young children.",
+  "gender_policy": "mixed",
+  "cluster_scores": [
+    {
+      "cluster_id": "c064",
+      "extra_direct": false,
+      "extra_points": 3
+    }
+  ],
+  "base_score": {
+    "D": 32.1,
+    "C": 15.7,
+    "A": 15.1,
+    "F": 0,
+    "R": 12.3,
+    "total": 75.3,
+    "computed_on": "2026-12-22"
+  }
+}

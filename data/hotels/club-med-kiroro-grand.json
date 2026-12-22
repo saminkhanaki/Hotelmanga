@@ -1,0 +1,78 @@
+{
+  "id": "club-med-kiroro-grand",
+  "type": "hotel",
+  "country": "JP",
+  "status": "verified",
+  "sources": [
+    {
+      "url": "https://www.agoda.com/club-med-kiroro-grand/hotel/otaru-jp.html",
+      "supports": "Agoda: photos/rating/rules|Maps: address/open status|site: hotel info|site: policy rules",
+      "accessed": "2026-12-22"
+    },
+    {
+      "url": "https://www.google.com/maps/place/Club+Med+Kiroro+Grand/@43.0752266,140.9829455,17z/data=!3m1!4b1!4m6!3m5!1s0x5f0adde19837975b:0x21b161d2de3c10d0!8m2!3d43.0752266!4d140.9829455!16s%2Fg%2F11sd70tjmb?hl=en",
+      "supports": "Agoda: photos/rating/rules|Maps: address/open status|site: hotel info|site: policy rules",
+      "accessed": "2026-12-22"
+    },
+    {
+      "url": "https://www.clubmed.com.tr/r/kiroro-grand/w",
+      "supports": "Agoda: photos/rating/rules|Maps: address/open status|site: hotel info|site: policy rules",
+      "accessed": "2026-12-22"
+    },
+    {
+      "url": "https://www.clubmed.com.tr/faq",
+      "supports": "Agoda: photos/rating/rules|Maps: address/open status|site: hotel info|site: policy rules",
+      "accessed": "2026-12-22"
+    }
+  ],
+  "verified_by": "Samin (delegated to Claude)",
+  "verified_on": "2026-12-22",
+  "updated": "2026-12-22",
+  "notes": "Check-in from 15:00 / check-out until 10:00 (Agoda). 14.23 km from centre. Agoda lists pets as not allowed. Agoda plan: no bookable plan returned. Booking.com and Trip.com unmatched. Property site checked. Extra point: design theme",
+  "name_en": "Club Med Kiroro Grand",
+  "categories": [
+    "anime-pilgrimage",
+    "character-themed"
+  ],
+  "prefecture": "Hokkaido",
+  "city": "Otaru",
+  "lat": 43.0752266,
+  "lng": 140.9829455,
+  "coord_source": "maps-link",
+  "agoda_hotel_id": 40307368,
+  "guest_rating": {
+    "platform": "Agoda",
+    "score": 8.5,
+    "reviews": 48,
+    "source_url": "https://www.agoda.com/club-med-kiroro-grand/hotel/otaru-jp.html"
+  },
+  "booking": {
+    "booking_url": null,
+    "agoda_url": "https://www.agoda.com/club-med-kiroro-grand/hotel/otaru-jp.html",
+    "trip_url": null,
+    "hotels_url": null
+  },
+  "anime_ids": [],
+  "listed_on_stay": false,
+  "pet_friendly": false,
+  "allows_children": true,
+  "is_capsule": false,
+  "children_note": "Agoda lists children of any age as welcome.",
+  "gender_policy": "mixed",
+  "cluster_scores": [
+    {
+      "cluster_id": "c061",
+      "extra_direct": false,
+      "extra_points": 1
+    }
+  ],
+  "base_score": {
+    "D": 27.9,
+    "C": 0,
+    "A": 0,
+    "F": 0,
+    "R": 7.9,
+    "total": 35.8,
+    "computed_on": "2026-12-22"
+  }
+}

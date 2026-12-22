@@ -1,0 +1,75 @@
+{
+  "id": "ukiwa-guest-house",
+  "type": "hotel",
+  "country": "JP",
+  "status": "verified",
+  "sources": [
+    {
+      "url": "https://www.agoda.com/ukiwa-guest-house/hotel/izu-jp.html",
+      "supports": "Agoda: photos/rating/rules/times|Maps: address/location/open status|Booking: pet/child rules",
+      "accessed": "2026-12-22"
+    },
+    {
+      "url": "https://www.google.com/maps/place/Ukiwa+Guest+House/@34.6835188,138.9511897,17z/data=!3m1!4b1!4m6!3m5!1s0x601759c7b6dec2d7:0x3cb49fde9fa4847a!8m2!3d34.6835188!4d138.9511897!16s%2Fg%2F11ywrgvpb_?hl=en",
+      "supports": "Agoda: photos/rating/rules/times|Maps: address/location/open status|Booking: pet/child rules",
+      "accessed": "2026-12-22"
+    },
+    {
+      "url": "https://www.booking.com/hotel/jp/ukiwa-guest-house.html",
+      "supports": "Agoda: photos/rating/rules/times|Maps: address/location/open status|Booking: pet/child rules",
+      "accessed": "2026-12-22"
+    }
+  ],
+  "verified_by": "Samin (delegated to Claude)",
+  "verified_on": "2026-12-22",
+  "updated": "2026-12-22",
+  "notes": "Check-in from 15:00 / check-out until 10:00 (Agoda). 56.04 km from centre. Agoda lists pets as not allowed. Booking.com also states pets are not allowed. Agoda plan check: Triple Room with Shared Bathroom (Max 2 adults); children are accepted on the checked plan; children must use an extra bed on the checked plan. Booking.com checked; Trip.com unmatched. No usable official site on Maps. Extra point: strong ryokan",
+  "name_en": "Ukiwa Guest House",
+  "categories": [
+    "anime-pilgrimage",
+    "ryokan"
+  ],
+  "prefecture": "Tokyo",
+  "city": "Oshima",
+  "lat": 34.6835188,
+  "lng": 138.9511897,
+  "coord_source": "maps-link",
+  "agoda_hotel_id": 84526876,
+  "guest_rating": {
+    "platform": "Agoda",
+    "score": 9.6,
+    "reviews": 146,
+    "source_url": "https://www.agoda.com/ukiwa-guest-house/hotel/izu-jp.html"
+  },
+  "booking": {
+    "booking_url": null,
+    "agoda_url": "https://www.agoda.com/ukiwa-guest-house/hotel/izu-jp.html",
+    "trip_url": null,
+    "hotels_url": null
+  },
+  "anime_ids": [
+    "weathering-with-you"
+  ],
+  "listed_on_stay": false,
+  "pet_friendly": false,
+  "allows_children": true,
+  "is_capsule": false,
+  "children_note": "Agoda lists children of any age as welcome. Booking.com lists cribs and extra beds as unavailable.",
+  "gender_policy": "mixed",
+  "cluster_scores": [
+    {
+      "cluster_id": "c055",
+      "extra_direct": false,
+      "extra_points": 3
+    }
+  ],
+  "base_score": {
+    "D": 9,
+    "C": 0,
+    "A": 0,
+    "F": 0,
+    "R": 11.6,
+    "total": 20.5,
+    "computed_on": "2026-12-22"
+  }
+}

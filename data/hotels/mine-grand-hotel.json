@@ -1,0 +1,76 @@
+{
+  "id": "mine-grand-hotel",
+  "type": "hotel",
+  "country": "JP",
+  "status": "verified",
+  "sources": [
+    {
+      "url": "https://www.agoda.com/mine-grand-hotel_2/hotel/yamaguchi-jp.html",
+      "supports": "Agoda: photos/rating/rules|Maps: address/location/status|Trip: pet/child rules",
+      "accessed": "2026-12-22"
+    },
+    {
+      "url": "https://www.google.com/maps/place/Mine+Grand+Hotel/@34.166389099999996,131.2089894,17z/data=!3m1!4b1!4m6!3m5!1s0x35437c9869f823bd:0xd26a17392053f84e!8m2!3d34.166389099999996!4d131.2089894!16s%2Fg%2F1tr79ljg?hl=en",
+      "supports": "Agoda: photos/rating/rules|Maps: address/location/status|Trip: pet/child rules",
+      "accessed": "2026-12-22"
+    },
+    {
+      "url": "https://www.trip.com/hotels/mine-hotel-detail-8064659/mine-grand-hotel",
+      "supports": "Agoda: photos/rating/rules|Maps: address/location/status|Trip: pet/child rules",
+      "accessed": "2026-12-22"
+    }
+  ],
+  "verified_by": "Samin (delegated to Claude)",
+  "verified_on": "2026-12-22",
+  "updated": "2026-12-22",
+  "notes": "Check-in from 16:00 / check-out until 10:00 (Agoda). 22.84 km from centre. Pets not allowed (Agoda). Trip.com: no pets. Plan check: Semi Double - Smoking - WiFi (Max 2 adults); children accepted; extra bed required for children. Trip.com checked; Booking.com unmatched. Official property site not checked because Maps listed no usable site (fetch failed). Extra point: ryokan",
+  "name_en": "Mine Grand Hotel",
+  "name_jp": "美祢グランドホテル",
+  "categories": [
+    "anime-pilgrimage",
+    "ryokan"
+  ],
+  "prefecture": "Yamaguchi",
+  "city": "Ube",
+  "lat": 34.166389099999996,
+  "lng": 131.2089894,
+  "coord_source": "maps-link",
+  "agoda_hotel_id": 98979158,
+  "guest_rating": {
+    "platform": "Agoda",
+    "score": 7.4,
+    "reviews": 44,
+    "source_url": "https://www.agoda.com/mine-grand-hotel_2/hotel/yamaguchi-jp.html"
+  },
+  "booking": {
+    "booking_url": null,
+    "agoda_url": "https://www.agoda.com/mine-grand-hotel_2/hotel/yamaguchi-jp.html",
+    "trip_url": null,
+    "hotels_url": null
+  },
+  "anime_ids": [
+    "neon-genesis-evangelion"
+  ],
+  "listed_on_stay": false,
+  "pet_friendly": false,
+  "allows_children": true,
+  "is_capsule": false,
+  "children_note": "Agoda: children of any age welcome. Agoda: extra beds may be available on request and may cost extra. Trip.com: contact hotel for crib/extra-bed rules.",
+  "gender_policy": "mixed",
+  "cluster_scores": [
+    {
+      "cluster_id": "c069",
+      "extra_direct": false,
+      "extra_points": 2
+    }
+  ],
+  "base_score": {
+    "D": 23.6,
+    "C": 0,
+    "A": 0,
+    "F": 0,
+    "R": 4.4,
+    "total": 27.9,
+    "computed_on": "2026-12-22"
+  }
+}

@@ -18,11 +18,26 @@
       "url": "https://www.sanshien.jp/",
       "supports": "Agoda: rooms/photos/rules | Maps: address/open status | property site: pet/children",
       "accessed": "2026-12-21"
+    },
+    {
+      "url": "https://www.sanshien.jp/hotspring/",
+      "supports": "Agoda: photos/rating/rules/times|Maps: address/location/open status|site: hotel info/policies|site: pet/child rules|site: pet/child rules|Trip: pet/child rules",
+      "accessed": "2026-12-22"
+    },
+    {
+      "url": "https://www.sanshien.jp/facility/",
+      "supports": "Agoda: photos/rating/rules/times|Maps: address/location/open status|site: hotel info/policies|site: pet/child rules|site: pet/child rules|Trip: pet/child rules",
+      "accessed": "2026-12-22"
+    },
+    {
+      "url": "https://www.trip.com/hotels/tottori-hotel-detail-17452381/shikanocho-kokuminshukusha-sanshien",
+      "supports": "Agoda: photos/rating/rules/times|Maps: address/location/open status|site: hotel info/policies|site: pet/child rules|site: pet/child rules|Trip: pet/child rules",
+      "accessed": "2026-12-22"
     }
   ],
   "verified_by": "Samin (delegated to Claude)",
-  "verified_on": "2026-12-21",
-  "updated": "2026-12-21",
+  "verified_on": "2026-12-22",
+  "updated": "2026-12-22",
   "notes": "Check-in from 15:00 / check-out until 10:00 (Agoda). 16.35 km from centre. Agoda lists pets as not allowed. Agoda plan check: no bookable plan. Extra point: strong ryokan",
   "name_en": "Sanshien",
   "categories": [
@@ -59,6 +74,11 @@
       "cluster_id": "c023",
       "extra_direct": false,
       "extra_points": 3
+    },
+    {
+      "cluster_id": "c058",
+      "extra_direct": false,
+      "extra_points": 3
     }
   ],
   "base_score": {
@@ -69,5 +89,6 @@
     "R": 10.3,
     "total": 37.1,
     "computed_on": "2026-12-21"
-  }
+  },
+  "agoda_hotel_id": 9078082
 }

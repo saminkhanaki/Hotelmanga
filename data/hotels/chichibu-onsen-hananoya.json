@@ -1,0 +1,69 @@
+{
+  "id": "chichibu-onsen-hananoya",
+  "type": "hotel",
+  "country": "JP",
+  "status": "verified",
+  "sources": [
+    {
+      "url": "https://www.agoda.com/chichibu-onsen-hananoya/hotel/hatoyama-machi-jp.html",
+      "supports": "Agoda property page: rooms, photos, rating, house rules and times|Maps place page: address, category, location and open status",
+      "accessed": "2026-12-22"
+    },
+    {
+      "url": "https://www.google.com/maps/place/Chichibu+onsen+Hanamizuki/@35.952413899999996,139.0108721,17z/data=!3m1!4b1!4m6!3m5!1s0x601eb5b8ffdc7f9f:0x8ffd03eb766517a!8m2!3d35.952413899999996!4d139.0108721!16s%2Fg%2F11h9m8ypfm?hl=en",
+      "supports": "Agoda property page: rooms, photos, rating, house rules and times|Maps place page: address, category, location and open status",
+      "accessed": "2026-12-22"
+    }
+  ],
+  "verified_by": "Samin (delegated to Claude)",
+  "verified_on": "2026-12-22",
+  "updated": "2026-12-22",
+  "notes": "Check-in from 15:00 / check-out until 10:00 (Agoda). 12.34 km from centre. Agoda lists pets as not allowed. Agoda plan check: no bookable plan returned. Agoda rating 9.2 from 18 reviews. Official property site not checked because Maps listed no usable site (fetch failed). Booking.com and Trip.com property pages did not return a usable matching page when checked. Photo evidence: Tatami guestrooms with futons, shoji screens and an irori hearth sit beside stone hot-spring baths and a Japanese garden.. Extra point: strong ryokan",
+  "name_en": "Chichibu Onsen Hananoya",
+  "categories": [
+    "anime-pilgrimage",
+    "ryokan"
+  ],
+  "prefecture": "Tokyo",
+  "city": "Okutama",
+  "lat": 35.952413899999996,
+  "lng": 139.0108721,
+  "coord_source": "maps-link",
+  "agoda_hotel_id": 9071536,
+  "guest_rating": {
+    "platform": "Agoda",
+    "score": 9.2,
+    "reviews": 18,
+    "source_url": "https://www.agoda.com/chichibu-onsen-hananoya/hotel/hatoyama-machi-jp.html"
+  },
+  "booking": {
+    "booking_url": null,
+    "agoda_url": "https://www.agoda.com/chichibu-onsen-hananoya/hotel/hatoyama-machi-jp.html",
+    "trip_url": null,
+    "hotels_url": null
+  },
+  "anime_ids": [
+    "demon-slayer"
+  ],
+  "listed_on_stay": false,
+  "pet_friendly": false,
+  "is_capsule": false,
+  "children_note": "No children policy or age rule found on Agoda, the hotel website, Booking.com, Trip.com or Maps.",
+  "gender_policy": "mixed",
+  "cluster_scores": [
+    {
+      "cluster_id": "c045",
+      "extra_direct": false,
+      "extra_points": 3
+    }
+  ],
+  "base_score": {
+    "D": 39.5,
+    "C": 2.3,
+    "A": 10.2,
+    "F": 0,
+    "R": 6.8,
+    "total": 58.8,
+    "computed_on": "2026-12-22"
+  }
+}

@@ -1,0 +1,76 @@
+{
+  "id": "free-dolphin",
+  "type": "hotel",
+  "country": "JP",
+  "status": "verified",
+  "sources": [
+    {
+      "url": "https://www.agoda.com/free-dolphin/hotel/hakone-jp.html",
+      "supports": "Agoda: photos/rating/rules/times|Maps: address/location/open status|Booking: pet/child rules",
+      "accessed": "2026-12-22"
+    },
+    {
+      "url": "https://www.google.com/maps/place/%E3%82%A4%E3%83%AB%E3%82%AB%E3%83%95%E3%83%AA%E3%83%BC+%E6%B5%B7%E8%B1%9A%E8%87%AA%E7%94%B1+Free+dolphin/@34.6759047,138.96156209999998,17z/data=!3m1!4b1!4m6!3m5!1s0x60175f946a9de045:0x4400be63d7577a25!8m2!3d34.6759047!4d138.96156209999998!16s%2Fg%2F11r4mstkkb?hl=en",
+      "supports": "Agoda: photos/rating/rules/times|Maps: address/location/open status|Booking: pet/child rules",
+      "accessed": "2026-12-22"
+    },
+    {
+      "url": "https://www.booking.com/hotel/jp/hai-tun-zi-you-irukahuri-free-dolphin.html",
+      "supports": "Agoda: photos/rating/rules/times|Maps: address/location/open status|Booking: pet/child rules",
+      "accessed": "2026-12-22"
+    }
+  ],
+  "verified_by": "Samin (delegated to Claude)",
+  "verified_on": "2026-12-22",
+  "updated": "2026-12-22",
+  "notes": "Check-in from 15:00 / check-out until 10:00 (Agoda). 54.96 km from centre. Agoda lists pets as not allowed. Booking.com also states pets are not allowed. Agoda plan check: Family Room with Shared Bathroom (Max 2 adults); children are accepted on the checked plan; children must use an extra bed on the checked plan. Booking.com checked; Trip.com unmatched. No usable official site on Maps. Extra point: ordinary hotel",
+  "name_en": "海豚自由 イルカフリー Free dolphin",
+  "name_jp": "海豚自由 イルカフリー",
+  "categories": [
+    "anime-pilgrimage",
+    "general"
+  ],
+  "prefecture": "Tokyo",
+  "city": "Oshima",
+  "lat": 34.6759047,
+  "lng": 138.96156209999998,
+  "coord_source": "maps-link",
+  "agoda_hotel_id": 23130778,
+  "guest_rating": {
+    "platform": "Agoda",
+    "score": 7.2,
+    "reviews": 145,
+    "source_url": "https://www.agoda.com/free-dolphin/hotel/hakone-jp.html"
+  },
+  "booking": {
+    "booking_url": null,
+    "agoda_url": "https://www.agoda.com/free-dolphin/hotel/hakone-jp.html",
+    "trip_url": null,
+    "hotels_url": null
+  },
+  "anime_ids": [
+    "weathering-with-you"
+  ],
+  "listed_on_stay": false,
+  "pet_friendly": false,
+  "allows_children": true,
+  "is_capsule": false,
+  "children_note": "Agoda lists children of any age as welcome. Booking.com lists cribs and extra beds as unavailable.",
+  "gender_policy": "mixed",
+  "cluster_scores": [
+    {
+      "cluster_id": "c055",
+      "extra_direct": false,
+      "extra_points": 0
+    }
+  ],
+  "base_score": {
+    "D": 9.7,
+    "C": 0,
+    "A": 0,
+    "F": 0,
+    "R": 4,
+    "total": 13.6,
+    "computed_on": "2026-12-22"
+  }
+}

@@ -18,11 +18,16 @@
       "url": "https://kyounoyadogionsano.wixsite.com/gionsano",
       "supports": "Agoda: rooms/photos/house rules | Maps: address/category/location | hotel website: house rules",
       "accessed": "2026-12-21"
+    },
+    {
+      "url": "https://kyounoyadogionsano.wixsite.com/gionsano/blank-1",
+      "supports": "Agoda: photos/rating/rules|Maps: address/open status|site: hotel info|site: policy rules",
+      "accessed": "2026-12-22"
     }
   ],
   "verified_by": "Samin (delegated to Claude)",
-  "verified_on": "2026-12-21",
-  "updated": "2026-12-21",
+  "verified_on": "2026-12-22",
+  "updated": "2026-12-22",
   "notes": "Check-in from 13:00 / check-out until 10:30 (Agoda). 0.69 km from centre. Second source: hotel website checked. Agoda lists a smoke-free property. Extra point: ryokan",
   "name_en": "Kyoto Ryokan Gion Sano",
   "categories": [
@@ -60,6 +65,11 @@
       "cluster_id": "c016",
       "extra_direct": false,
       "extra_points": 2
+    },
+    {
+      "cluster_id": "c064",
+      "extra_direct": false,
+      "extra_points": 3
     }
   ],
   "base_score": {
@@ -70,5 +80,6 @@
     "R": 14.6,
     "total": 73.8,
     "computed_on": "2026-12-21"
-  }
+  },
+  "agoda_hotel_id": 489780
 }
