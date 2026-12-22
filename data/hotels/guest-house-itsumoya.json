@@ -1,0 +1,75 @@
+{
+  "id": "guest-house-itsumoya",
+  "type": "hotel",
+  "country": "JP",
+  "status": "verified",
+  "sources": [
+    {
+      "url": "https://www.agoda.com/guest-house-itsumoya/hotel/hiroshima-jp.html",
+      "supports": "Agoda: photos/rating/times/house rules | Maps: address/category/location/open status | property site: pet/children rules",
+      "accessed": "2026-12-22"
+    },
+    {
+      "url": "https://www.google.com/maps/place/Itsumoya/@34.3000755,132.322843,17z/data=!3m1!4b1!4m6!3m5!1s0x355ab0b1228b056b:0x1d087701105a0b30!8m2!3d34.3000755!4d132.322843!16s%2Fg%2F1tdb6phw?hl=en",
+      "supports": "Agoda: photos/rating/times/house rules | Maps: address/category/location/open status | property site: pet/children rules",
+      "accessed": "2026-12-22"
+    },
+    {
+      "url": "http://www.itsumoya.jp/",
+      "supports": "Agoda: photos/rating/times/house rules | Maps: address/category/location/open status | property site: pet/children rules",
+      "accessed": "2026-12-22"
+    }
+  ],
+  "verified_by": "Samin (delegated to Claude)",
+  "verified_on": "2026-12-22",
+  "updated": "2026-12-22",
+  "notes": "Check-in from 15:00 / check-out until 11:00 (Agoda). 2.63 km from centre. Agoda lists pets as not allowed. Agoda plan check: no bookable plan returned. Policy: Agoda and property site checked. Extra point: strong ryokan",
+  "name_en": "Guest House Itsumoya",
+  "categories": [
+    "anime-pilgrimage",
+    "ryokan"
+  ],
+  "prefecture": "Hiroshima",
+  "city": "Hatsukaichi",
+  "lat": 34.3000755,
+  "lng": 132.322843,
+  "coord_source": "maps-link",
+  "agoda_hotel_id": 862587,
+  "guest_rating": {
+    "platform": "Agoda",
+    "score": 9.7,
+    "reviews": 184,
+    "source_url": "https://www.agoda.com/guest-house-itsumoya/hotel/hiroshima-jp.html"
+  },
+  "booking": {
+    "booking_url": null,
+    "agoda_url": "https://www.agoda.com/guest-house-itsumoya/hotel/hiroshima-jp.html",
+    "trip_url": null,
+    "hotels_url": null
+  },
+  "anime_ids": [
+    "slam-dunk"
+  ],
+  "listed_on_stay": false,
+  "pet_friendly": false,
+  "allows_children": true,
+  "is_capsule": false,
+  "children_note": "Agoda lists children of any age as welcome.",
+  "gender_policy": "mixed",
+  "cluster_scores": [
+    {
+      "cluster_id": "c037",
+      "extra_direct": false,
+      "extra_points": 3
+    }
+  ],
+  "base_score": {
+    "D": 33.7,
+    "C": 1.5,
+    "A": 20,
+    "F": 0,
+    "R": 14.2,
+    "total": 69.4,
+    "computed_on": "2026-12-22"
+  }
+}

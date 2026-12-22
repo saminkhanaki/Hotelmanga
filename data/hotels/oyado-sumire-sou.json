@@ -1,0 +1,75 @@
+{
+  "id": "oyado-sumire-sou",
+  "type": "hotel",
+  "country": "JP",
+  "status": "verified",
+  "sources": [
+    {
+      "url": "https://www.agoda.com/oyado-sumire-sou/hotel/takayama-jp.html",
+      "supports": "Agoda: photos/rating/times/house rules | Maps: address/category/location/open status | property site: pet/children rules",
+      "accessed": "2026-12-22"
+    },
+    {
+      "url": "https://www.google.com/maps/place/Sumile-so/@36.0854992,137.250365,17z/data=!3m1!4b1!4m6!3m5!1s0x6002bbd27ba9e0f5:0x3ad56eb96eef79e8!8m2!3d36.0854992!4d137.250365!16s%2Fg%2F1td0gf4p?hl=en",
+      "supports": "Agoda: photos/rating/times/house rules | Maps: address/category/location/open status | property site: pet/children rules",
+      "accessed": "2026-12-22"
+    },
+    {
+      "url": "https://sumireso.com/",
+      "supports": "Agoda: photos/rating/times/house rules | Maps: address/category/location/open status | property site: pet/children rules",
+      "accessed": "2026-12-22"
+    }
+  ],
+  "verified_by": "Samin (delegated to Claude)",
+  "verified_on": "2026-12-22",
+  "updated": "2026-12-22",
+  "notes": "Check-in from 15:30 / check-out until 10:00 (Agoda). 0.20 km from centre. Agoda lists pets as not allowed. Agoda plan: Japanese-Style Room 6 Tatami Mats (Max 2 adults); children allowed on plan; extra bed required for children. Policy: Agoda and property site checked. Extra point: strong ryokan",
+  "name_en": "Oyado Sumire-Sou",
+  "categories": [
+    "anime-pilgrimage",
+    "ryokan"
+  ],
+  "prefecture": "Gifu",
+  "city": "Takayama",
+  "lat": 36.0854992,
+  "lng": 137.250365,
+  "coord_source": "maps-link",
+  "agoda_hotel_id": 1030875,
+  "guest_rating": {
+    "platform": "Agoda",
+    "score": 9,
+    "reviews": 31,
+    "source_url": "https://www.agoda.com/oyado-sumire-sou/hotel/takayama-jp.html"
+  },
+  "booking": {
+    "booking_url": null,
+    "agoda_url": "https://www.agoda.com/oyado-sumire-sou/hotel/takayama-jp.html",
+    "trip_url": null,
+    "hotels_url": null
+  },
+  "anime_ids": [
+    "hyouka"
+  ],
+  "listed_on_stay": false,
+  "pet_friendly": false,
+  "allows_children": true,
+  "is_capsule": false,
+  "children_note": "Agoda lists children of any age as welcome. Agoda adds: infant aged 0-2 stay free when sharing existing bedding; a cot or crib may be requested subject to availability; children aged 3-5 require an extra bed; an extra bed carries an additional charge.",
+  "gender_policy": "mixed",
+  "cluster_scores": [
+    {
+      "cluster_id": "c041",
+      "extra_direct": false,
+      "extra_points": 3
+    }
+  ],
+  "base_score": {
+    "D": 34.1,
+    "C": 5.8,
+    "A": 19.3,
+    "F": 0,
+    "R": 8.7,
+    "total": 67.9,
+    "computed_on": "2026-12-22"
+  }
+}

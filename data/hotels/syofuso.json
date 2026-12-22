@@ -1,0 +1,75 @@
+{
+  "id": "syofuso",
+  "type": "hotel",
+  "country": "JP",
+  "status": "verified",
+  "sources": [
+    {
+      "url": "https://www.agoda.com/syofuso-h28849666/hotel/shin-onsen-jp.html",
+      "supports": "Agoda: rooms/photos/rules | Maps: address/open status | property site: pet/children",
+      "accessed": "2026-12-22"
+    },
+    {
+      "url": "https://www.google.com/maps/place/SyoFuSo/@35.624203,134.4520889,17z/data=!3m1!4b1!4m6!3m5!1s0x5ffe2c4a7f39cfb3:0x947d9a308b867427!8m2!3d35.624203!4d134.4520889!16s%2Fg%2F1tdsjn06?hl=en",
+      "supports": "Agoda: rooms/photos/rules | Maps: address/open status | property site: pet/children",
+      "accessed": "2026-12-22"
+    },
+    {
+      "url": "https://syofuso.com/",
+      "supports": "Agoda: rooms/photos/rules | Maps: address/open status | property site: pet/children",
+      "accessed": "2026-12-22"
+    }
+  ],
+  "verified_by": "Samin (delegated to Claude)",
+  "verified_on": "2026-12-22",
+  "updated": "2026-12-22",
+  "notes": "Check-in from 15:00 / check-out until 10:00 (Agoda). 23.83 km from centre. Agoda lists pets as not allowed. Agoda plan check: no bookable plan. Extra point: strong ryokan",
+  "name_en": "Syofuso",
+  "categories": [
+    "anime-pilgrimage",
+    "ryokan"
+  ],
+  "prefecture": "Tottori",
+  "city": "Tottori",
+  "lat": 35.624203,
+  "lng": 134.4520889,
+  "coord_source": "maps-link",
+  "agoda_hotel_id": 13580271,
+  "guest_rating": {
+    "platform": "Agoda",
+    "score": 9.2,
+    "reviews": 51,
+    "source_url": "https://www.agoda.com/syofuso-h28849666/hotel/shin-onsen-jp.html"
+  },
+  "booking": {
+    "booking_url": null,
+    "agoda_url": "https://www.agoda.com/syofuso-h28849666/hotel/shin-onsen-jp.html",
+    "trip_url": null,
+    "hotels_url": null
+  },
+  "anime_ids": [
+    "detective-conan"
+  ],
+  "listed_on_stay": false,
+  "pet_friendly": false,
+  "allows_children": false,
+  "is_capsule": false,
+  "children_note": "Agoda states that children are not allowed at this property.",
+  "gender_policy": "mixed",
+  "cluster_scores": [
+    {
+      "cluster_id": "c023",
+      "extra_direct": false,
+      "extra_points": 3
+    }
+  ],
+  "base_score": {
+    "D": 23.1,
+    "C": 0,
+    "A": 0,
+    "F": 0,
+    "R": 10.3,
+    "total": 33.4,
+    "computed_on": "2026-12-22"
+  }
+}

@@ -1,0 +1,81 @@
+{
+  "id": "shofuso-ryokan",
+  "type": "hotel",
+  "country": "JP",
+  "status": "verified",
+  "sources": [
+    {
+      "url": "https://www.agoda.com/shofuso-ryokan/hotel/kurayoshi-jp.html",
+      "supports": "Agoda property page: photos/rating/times/house rules | Maps place page: address/category/location/open status | property site: checked for pet/children rules and facilities | property pet-plan page: pet suite and pet conditions",
+      "accessed": "2026-12-22"
+    },
+    {
+      "url": "https://www.google.com/maps/place/SyoFuSo+Inn/@35.431211999999995,133.817431,17z/data=!3m1!4b1!4m6!3m5!1s0x3555d8efd6a11fbb:0xcf4bc37276cf8d6a!8m2!3d35.431211999999995!4d133.817431!16s%2Fg%2F1tgbyltl?hl=en",
+      "supports": "Agoda property page: photos/rating/times/house rules | Maps place page: address/category/location/open status | property site: checked for pet/children rules and facilities | property pet-plan page: pet suite and pet conditions",
+      "accessed": "2026-12-22"
+    },
+    {
+      "url": "https://www.sirakabe.jp/",
+      "supports": "Agoda property page: photos/rating/times/house rules | Maps place page: address/category/location/open status | property site: checked for pet/children rules and facilities | property pet-plan page: pet suite and pet conditions",
+      "accessed": "2026-12-22"
+    },
+    {
+      "url": "https://www.sirakabe.jp/%E3%81%94%E5%AE%BF%E6%B3%8A%E3%83%97%E3%83%A9%E3%83%B3/%E3%83%9A%E3%83%83%E3%83%88%E5%90%8C%E5%AE%BF%E3%83%97%E3%83%A9%E3%83%B3/",
+      "supports": "Agoda property page: photos/rating/times/house rules | Maps place page: address/category/location/open status | property site: checked for pet/children rules and facilities | property pet-plan page: pet suite and pet conditions",
+      "accessed": "2026-12-22"
+    }
+  ],
+  "verified_by": "Samin (delegated to Claude)",
+  "verified_on": "2026-12-22",
+  "updated": "2026-12-22",
+  "notes": "Check-in from 16:00 / check-out until 10:00 (Agoda). 5.88 km from centre. The property site offers a pet-stay plan in a pet-only suite room: one small or medium dog is included and each additional dog from the second costs JPY 2,000 with advance notice; dogs must be trained, are allowed only in the dedicated room and not on tatami/futon, must be held or caged outside the room, and cannot be left alone in the room. Agoda lists pets as not allowed; the property-site pet plan is used. Agoda plan check: no bookable plan returned. Extra point: ryokan",
+  "name_en": "Shofuso Ryokan",
+  "categories": [
+    "anime-pilgrimage",
+    "ryokan"
+  ],
+  "prefecture": "Tottori",
+  "city": "Hokuei",
+  "lat": 35.431211999999995,
+  "lng": 133.817431,
+  "coord_source": "maps-link",
+  "agoda_hotel_id": 907588,
+  "guest_rating": {
+    "platform": "Agoda",
+    "score": 9.8,
+    "reviews": 358,
+    "source_url": "https://www.agoda.com/shofuso-ryokan/hotel/kurayoshi-jp.html"
+  },
+  "booking": {
+    "booking_url": null,
+    "agoda_url": "https://www.agoda.com/shofuso-ryokan/hotel/kurayoshi-jp.html",
+    "trip_url": null,
+    "hotels_url": null
+  },
+  "anime_ids": [
+    "detective-conan",
+    "spirited-away"
+  ],
+  "listed_on_stay": false,
+  "pet_friendly": true,
+  "allows_children": true,
+  "is_capsule": false,
+  "children_note": "Agoda states children older than 13 years are welcome; no child rate, extra-bed or bed-sharing rule was found on the property site, Booking.com, Trip.com or Maps.",
+  "gender_policy": "mixed",
+  "cluster_scores": [
+    {
+      "cluster_id": "c029",
+      "extra_direct": false,
+      "extra_points": 2
+    }
+  ],
+  "base_score": {
+    "D": 32.1,
+    "C": 2.1,
+    "A": 8,
+    "F": 0,
+    "R": 15,
+    "total": 57.2,
+    "computed_on": "2026-12-22"
+  }
+}
