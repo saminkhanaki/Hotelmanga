@@ -26605,6 +26605,10 @@
      "distance_km": 7.1
     },
     {
+     "hotel_id": "wakashio-ryokan",
+     "distance_km": 7.1
+    },
+    {
      "hotel_id": "hotel-taiheiyo",
      "distance_km": 8.8
     },
@@ -29918,6 +29922,10 @@
     {
      "hotel_id": "hamasaka-onsen-totoya",
      "distance_km": 65.3
+    },
+    {
+     "hotel_id": "naniwa-ryokan-okuizumo",
+     "distance_km": 67.1
     },
     {
      "hotel_id": "san-in-yumura-onsen-hashimotoya-ryokan",
@@ -55478,6 +55486,10 @@
      "distance_km": 88.5
     },
     {
+     "hotel_id": "wakashio-ryokan",
+     "distance_km": 88.7
+    },
+    {
      "hotel_id": "grand-mercure-awaji-island-resort-spa",
      "distance_km": 89.7
     },
@@ -57045,6 +57057,10 @@
      "distance_km": 83.6
     },
     {
+     "hotel_id": "wakashio-ryokan",
+     "distance_km": 84.3
+    },
+    {
      "hotel_id": "awaji-island-uzushio-onsen-umemaru",
      "distance_km": 84.6
     },
@@ -58303,6 +58319,10 @@
      "distance_km": 11
     },
     {
+     "hotel_id": "sankosou-nukabira",
+     "distance_km": 11.1
+    },
+    {
      "hotel_id": "kamishihoro-hotel",
      "distance_km": 15.2
     },
@@ -58894,6 +58914,10 @@
     {
      "hotel_id": "naruto-kaigetsu",
      "distance_km": 92.9
+    },
+    {
+     "hotel_id": "wakashio-ryokan",
+     "distance_km": 93.7
     },
     {
      "hotel_id": "hotel-anaga",
@@ -59536,6 +59560,10 @@
      "distance_km": 98.6
     },
     {
+     "hotel_id": "naniwa-ryokan-okuizumo",
+     "distance_km": 98.6
+    },
+    {
      "hotel_id": "the-gran-resort-elegante-awajishima",
      "distance_km": 98.7
     },
@@ -59772,6 +59800,10 @@
     {
      "hotel_id": "seaside-kancho-ryokan",
      "distance_km": 45.2
+    },
+    {
+     "hotel_id": "wakashio-ryokan",
+     "distance_km": 45.3
     },
     {
      "hotel_id": "awaji-island-uzushio-onsen-umemaru",
@@ -61782,6 +61814,10 @@
     {
      "hotel_id": "takayanagi-ryokan",
      "distance_km": 85.8
+    },
+    {
+     "hotel_id": "naniwa-ryokan-okuizumo",
+     "distance_km": 85.9
     },
     {
      "hotel_id": "hotel-az-ehime-iyo",
@@ -71955,6 +71991,10 @@
      "distance_km": 85.8
     },
     {
+     "hotel_id": "wakashio-ryokan",
+     "distance_km": 86.1
+    },
+    {
      "hotel_id": "the-agnes-hotel-tokushima",
      "distance_km": 86.3
     },
@@ -72029,6 +72069,10 @@
     {
      "hotel_id": "hotel-az-tokushima-komatsushima",
      "distance_km": 96.1
+    },
+    {
+     "hotel_id": "naniwa-ryokan-okuizumo",
+     "distance_km": 96.2
     },
     {
      "hotel_id": "chachacha-awaji",
@@ -146849,6 +146893,32 @@
     "mode": "car_taxi"
    }
   ],
+  "naniwa-ryokan-okuizumo": [
+   {
+    "cluster_id": "c029",
+    "role": "home",
+    "distance_km": 67.1,
+    "mode": "car_taxi"
+   },
+   {
+    "cluster_id": "c060",
+    "role": "reachable",
+    "distance_km": 85.9,
+    "mode": "car_taxi"
+   },
+   {
+    "cluster_id": "c072",
+    "role": "reachable",
+    "distance_km": 96.2,
+    "mode": "car_taxi"
+   },
+   {
+    "cluster_id": "c058",
+    "role": "reachable",
+    "distance_km": 98.6,
+    "mode": "car_taxi"
+   }
+  ],
   "nanki-shirahama-marriott-hotel": [
    {
     "cluster_id": "c057",
@@ -162389,6 +162459,14 @@
     "cluster_id": "c029",
     "role": "home",
     "distance_km": 67.6,
+    "mode": "car_taxi"
+   }
+  ],
+  "sankosou-nukabira": [
+   {
+    "cluster_id": "c056",
+    "role": "home",
+    "distance_km": 11.1,
     "mode": "car_taxi"
    }
   ],
@@ -183273,6 +183351,44 @@
     "cluster_id": "c033",
     "role": "reachable",
     "distance_km": 77.5,
+    "mode": "car_taxi"
+   }
+  ],
+  "wakashio-ryokan": [
+   {
+    "cluster_id": "c024",
+    "role": "home",
+    "distance_km": 7.1,
+    "mode": "car_taxi"
+   },
+   {
+    "cluster_id": "c059",
+    "role": "home",
+    "distance_km": 45.3,
+    "mode": "car_taxi"
+   },
+   {
+    "cluster_id": "c054",
+    "role": "reachable",
+    "distance_km": 84.3,
+    "mode": "car_taxi"
+   },
+   {
+    "cluster_id": "c072",
+    "role": "reachable",
+    "distance_km": 86.1,
+    "mode": "car_taxi"
+   },
+   {
+    "cluster_id": "c051",
+    "role": "reachable",
+    "distance_km": 88.7,
+    "mode": "car_taxi"
+   },
+   {
+    "cluster_id": "c057",
+    "role": "reachable",
+    "distance_km": 93.7,
     "mode": "car_taxi"
    }
   ],

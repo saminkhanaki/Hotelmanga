@@ -4267,6 +4267,46 @@
    "source": "osrm-foot"
   },
   {
+   "hotel_id": "naniwa-ryokan-okuizumo",
+   "location_id": "beika-shopping-street",
+   "minutes_walk": 1136,
+   "walk_m": 90873,
+   "straight_m": 69902,
+   "source": "estimate"
+  },
+  {
+   "hotel_id": "naniwa-ryokan-okuizumo",
+   "location_id": "conan-bridge",
+   "minutes_walk": 1135,
+   "walk_m": 90831,
+   "straight_m": 69870,
+   "source": "estimate"
+  },
+  {
+   "hotel_id": "naniwa-ryokan-okuizumo",
+   "location_id": "conan-station",
+   "minutes_walk": 1131,
+   "walk_m": 90446,
+   "straight_m": 69574,
+   "source": "estimate"
+  },
+  {
+   "hotel_id": "naniwa-ryokan-okuizumo",
+   "location_id": "detective-conan-conan-dori-yura",
+   "minutes_walk": 1136,
+   "walk_m": 90845,
+   "straight_m": 69881,
+   "source": "estimate"
+  },
+  {
+   "hotel_id": "naniwa-ryokan-okuizumo",
+   "location_id": "spirited-away-genroku-ryokan-aburaya",
+   "minutes_walk": 949,
+   "walk_m": 75903,
+   "straight_m": 58387,
+   "source": "estimate"
+  },
+  {
    "hotel_id": "nara-hotel",
    "location_id": "arashiyama-bamboo-grove",
    "minutes_walk": 656,
@@ -6904,6 +6944,30 @@
    "minutes_walk": 23,
    "walk_m": 1867,
    "straight_m": 1436,
+   "source": "estimate"
+  },
+  {
+   "hotel_id": "wakashio-ryokan",
+   "location_id": "naruto-park-senzen-dai",
+   "minutes_walk": 79,
+   "walk_m": 6284,
+   "straight_m": 4834,
+   "source": "estimate"
+  },
+  {
+   "hotel_id": "wakashio-ryokan",
+   "location_id": "naruto-station",
+   "minutes_walk": 192,
+   "walk_m": 15354,
+   "straight_m": 11811,
+   "source": "estimate"
+  },
+  {
+   "hotel_id": "wakashio-ryokan",
+   "location_id": "naruto-whirlpool-walk",
+   "minutes_walk": 78,
+   "walk_m": 6257,
+   "straight_m": 4813,
    "source": "estimate"
   },
   {

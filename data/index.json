@@ -5,9 +5,9 @@
  "counts": {
   "anime": 25,
   "locations": 245,
-  "hotels": 2558,
+  "hotels": 2561,
   "events": 45,
-  "walk_pairs": 881,
+  "walk_pairs": 889,
   "clusters": 75,
   "venues": 0,
   "tickets": 0,
@@ -60,7 +60,7 @@
     "title_en": "Detective Conan (Case Closed)",
     "title_jp": "名探偵コナン",
     "location_count": 8,
-    "hotel_count": 106,
+    "hotel_count": 107,
     "event_count": 1
    },
    {
@@ -132,7 +132,7 @@
     "title_en": "Naruto",
     "title_jp": "NARUTO -ナルト-",
     "location_count": 7,
-    "hotel_count": 1114,
+    "hotel_count": 1116,
     "event_count": 1
    },
    {
@@ -188,7 +188,7 @@
     "title_en": "Spirited Away",
     "title_jp": "千と千尋の神隠し",
     "location_count": 12,
-    "hotel_count": 1323,
+    "hotel_count": 1325,
     "event_count": 3
    },
    {
@@ -196,7 +196,7 @@
     "title_en": "Suzume",
     "title_jp": "すずめの戸締まり",
     "location_count": 10,
-    "hotel_count": 938,
+    "hotel_count": 940,
     "event_count": 0
    },
    {
@@ -219,7 +219,7 @@
   "hotel_categories": [
    {
     "id": "anime-pilgrimage",
-    "count": 2511
+    "count": 2513
    },
    {
     "id": "general",
@@ -227,7 +227,7 @@
    },
    {
     "id": "ryokan",
-    "count": 932
+    "count": 935
    },
    {
     "id": "character-themed",
@@ -253,7 +253,7 @@
   "hotel_interests": [
    {
     "id": "traditional-culture",
-    "count": 13
+    "count": 16
    }
   ],
   "location_interests": [
@@ -317,7 +317,7 @@
    },
    {
     "id": "Hokkaido",
-    "count": 112
+    "count": 113
    },
    {
     "id": "Oita",
@@ -385,7 +385,7 @@
    },
    {
     "id": "Hyogo",
-    "count": 53
+    "count": 54
    },
    {
     "id": "Aichi",
@@ -437,6 +437,10 @@
    },
    {
     "id": "Niigata",
+    "count": 1
+   },
+   {
+    "id": "Shimane",
     "count": 1
    }
   ],
@@ -530,6 +534,14 @@
     "event_count": 0
    },
    {
+    "id": "Hokkaido/Kamishihoro",
+    "prefecture": "Hokkaido",
+    "city": "Kamishihoro",
+    "hotel_count": 39,
+    "location_count": 1,
+    "event_count": 0
+   },
+   {
     "id": "Hokkaido/Otaru",
     "prefecture": "Hokkaido",
     "city": "Otaru",
@@ -573,14 +585,6 @@
     "id": "Gunma/Shibukawa",
     "prefecture": "Gunma",
     "city": "Shibukawa",
-    "hotel_count": 38,
-    "location_count": 1,
-    "event_count": 0
-   },
-   {
-    "id": "Hokkaido/Kamishihoro",
-    "prefecture": "Hokkaido",
-    "city": "Kamishihoro",
     "hotel_count": 38,
     "location_count": 1,
     "event_count": 0
@@ -1034,6 +1038,14 @@
     "event_count": 0
    },
    {
+    "id": "Hyogo/Minamiawaji",
+    "prefecture": "Hyogo",
+    "city": "Minamiawaji",
+    "hotel_count": 8,
+    "location_count": 0,
+    "event_count": 0
+   },
+   {
     "id": "Tokyo/Chiyoda",
     "prefecture": "Tokyo",
     "city": "Chiyoda",
@@ -1062,14 +1074,6 @@
     "prefecture": "Yamanashi",
     "city": "Kōfu",
     "hotel_count": 8,
-    "location_count": 0,
-    "event_count": 0
-   },
-   {
-    "id": "Hyogo/Minamiawaji",
-    "prefecture": "Hyogo",
-    "city": "Minamiawaji",
-    "hotel_count": 7,
     "location_count": 0,
     "event_count": 0
    },
@@ -1741,6 +1745,14 @@
     "id": "Saitama/Moroyama",
     "prefecture": "Saitama",
     "city": "Moroyama",
+    "hotel_count": 1,
+    "location_count": 0,
+    "event_count": 0
+   },
+   {
+    "id": "Shimane/Okuizumo",
+    "prefecture": "Shimane",
+    "city": "Okuizumo",
     "hotel_count": 1,
     "location_count": 0,
     "event_count": 0
@@ -28544,6 +28556,10 @@
      "distance_km": 7.1
     },
     {
+     "hotel_id": "wakashio-ryokan",
+     "distance_km": 7.1
+    },
+    {
      "hotel_id": "hotel-taiheiyo",
      "distance_km": 8.8
     },
@@ -31857,6 +31873,10 @@
     {
      "hotel_id": "hamasaka-onsen-totoya",
      "distance_km": 65.3
+    },
+    {
+     "hotel_id": "naniwa-ryokan-okuizumo",
+     "distance_km": 67.1
     },
     {
      "hotel_id": "san-in-yumura-onsen-hashimotoya-ryokan",
@@ -57417,6 +57437,10 @@
      "distance_km": 88.5
     },
     {
+     "hotel_id": "wakashio-ryokan",
+     "distance_km": 88.7
+    },
+    {
      "hotel_id": "grand-mercure-awaji-island-resort-spa",
      "distance_km": 89.7
     },
@@ -58984,6 +59008,10 @@
      "distance_km": 83.6
     },
     {
+     "hotel_id": "wakashio-ryokan",
+     "distance_km": 84.3
+    },
+    {
      "hotel_id": "awaji-island-uzushio-onsen-umemaru",
      "distance_km": 84.6
     },
@@ -60242,6 +60270,10 @@
      "distance_km": 11
     },
     {
+     "hotel_id": "sankosou-nukabira",
+     "distance_km": 11.1
+    },
+    {
      "hotel_id": "kamishihoro-hotel",
      "distance_km": 15.2
     },
@@ -60833,6 +60865,10 @@
     {
      "hotel_id": "naruto-kaigetsu",
      "distance_km": 92.9
+    },
+    {
+     "hotel_id": "wakashio-ryokan",
+     "distance_km": 93.7
     },
     {
      "hotel_id": "hotel-anaga",
@@ -61475,6 +61511,10 @@
      "distance_km": 98.6
     },
     {
+     "hotel_id": "naniwa-ryokan-okuizumo",
+     "distance_km": 98.6
+    },
+    {
      "hotel_id": "the-gran-resort-elegante-awajishima",
      "distance_km": 98.7
     },
@@ -61711,6 +61751,10 @@
     {
      "hotel_id": "seaside-kancho-ryokan",
      "distance_km": 45.2
+    },
+    {
+     "hotel_id": "wakashio-ryokan",
+     "distance_km": 45.3
     },
     {
      "hotel_id": "awaji-island-uzushio-onsen-umemaru",
@@ -63721,6 +63765,10 @@
     {
      "hotel_id": "takayanagi-ryokan",
      "distance_km": 85.8
+    },
+    {
+     "hotel_id": "naniwa-ryokan-okuizumo",
+     "distance_km": 85.9
     },
     {
      "hotel_id": "hotel-az-ehime-iyo",
@@ -73894,6 +73942,10 @@
      "distance_km": 85.8
     },
     {
+     "hotel_id": "wakashio-ryokan",
+     "distance_km": 86.1
+    },
+    {
      "hotel_id": "the-agnes-hotel-tokushima",
      "distance_km": 86.3
     },
@@ -73968,6 +74020,10 @@
     {
      "hotel_id": "hotel-az-tokushima-komatsushima",
      "distance_km": 96.1
+    },
+    {
+     "hotel_id": "naniwa-ryokan-okuizumo",
+     "distance_km": 96.2
     },
     {
      "hotel_id": "chachacha-awaji",
@@ -80240,6 +80296,7 @@
     "mansuirou-ryokan",
     "misasa-royal-hotel",
     "nagi-kurashiki-hotel-lounge",
+    "naniwa-ryokan-okuizumo",
     "nishino",
     "okutsu-hot-spring-komeyaclub-okutsu",
     "onsenryokan-marumo",
@@ -84886,6 +84943,7 @@
     "nagi-unoport-2",
     "nagomi-kyoto-okazaki",
     "nakano-world-hotel",
+    "naniwa-ryokan-okuizumo",
     "nanki-shirahama-marriott-hotel",
     "nara-hotel",
     "naruto-grand-hotel",
@@ -85216,6 +85274,7 @@
     "villa-sacra",
     "vineyard-vista-enzan",
     "waka-heian-shirakawa-hotel",
+    "wakashio-ryokan",
     "wakayama-urban-hotel-wakayama-station",
     "wakihonjin",
     "wan-wan-paradise-nara-ikoma",
@@ -88429,6 +88488,7 @@
     "nagataki",
     "nagi-kurashiki-hotel-lounge",
     "nakano-world-hotel",
+    "naniwa-ryokan-okuizumo",
     "natural-farm-city-noen-hotel",
     "natural-hot-spring-onomichi-minato-kan",
     "natural-hot-spring-spa-dormy-inn-express-kakegawa",
@@ -88609,6 +88669,7 @@
     "sanco-inn-numazu-ekimae",
     "saneatu-no-yado-izumiso",
     "sankin-ryokan",
+    "sankosou-nukabira",
     "sannouzan-onsen-zuisenkyo",
     "sanshien",
     "sansuiso",
@@ -89520,6 +89581,7 @@
     "nagi-unoport-2",
     "nagisatei-taroan",
     "nakano-world-hotel",
+    "naniwa-ryokan-okuizumo",
     "naruto-grand-hotel",
     "naruto-kaigetsu",
     "natural-hot-spring-onomichi-minato-kan",
@@ -89820,6 +89882,7 @@
     "via-inn-iidabashi-korakuen-jr-west-group",
     "view-hotel-heisei",
     "wakariki-ryokan",
+    "wakashio-ryokan",
     "walking-pilgrimage-hotel-tokiwa-ryokan",
     "waraku",
     "washington-r-b-hotel-otsukaeki-kitaguchi",
@@ -91550,7 +91613,7 @@
    "cluster_ids": [
     "c029"
    ],
-   "cluster_hotel_count": 106,
+   "cluster_hotel_count": 107,
    "events": []
   },
   {
@@ -91921,7 +91984,7 @@
    "cluster_ids": [
     "c029"
    ],
-   "cluster_hotel_count": 106,
+   "cluster_hotel_count": 107,
    "events": []
   },
   {
@@ -91948,7 +92011,7 @@
    "cluster_ids": [
     "c029"
    ],
-   "cluster_hotel_count": 106,
+   "cluster_hotel_count": 107,
    "events": []
   },
   {
@@ -92201,7 +92264,7 @@
    "cluster_ids": [
     "c029"
    ],
-   "cluster_hotel_count": 106,
+   "cluster_hotel_count": 107,
    "events": []
   },
   {
@@ -93032,7 +93095,7 @@
    "cluster_ids": [
     "c029"
    ],
-   "cluster_hotel_count": 106,
+   "cluster_hotel_count": 107,
    "events": []
   },
   {
@@ -94224,7 +94287,7 @@
    "cluster_ids": [
     "c051"
    ],
-   "cluster_hotel_count": 194,
+   "cluster_hotel_count": 195,
    "events": []
   },
   {
@@ -95600,7 +95663,7 @@
    "cluster_ids": [
     "c054"
    ],
-   "cluster_hotel_count": 379,
+   "cluster_hotel_count": 380,
    "events": []
   },
   {
@@ -95709,7 +95772,7 @@
    "cluster_ids": [
     "c072"
    ],
-   "cluster_hotel_count": 188,
+   "cluster_hotel_count": 190,
    "events": []
   },
   {
@@ -95912,7 +95975,7 @@
    "cluster_ids": [
     "c056"
    ],
-   "cluster_hotel_count": 39,
+   "cluster_hotel_count": 40,
    "events": []
   },
   {
@@ -96581,7 +96644,7 @@
    "cluster_ids": [
     "c057"
    ],
-   "cluster_hotel_count": 112,
+   "cluster_hotel_count": 113,
    "events": []
   },
   {
@@ -96712,7 +96775,7 @@
    "cluster_ids": [
     "c058"
    ],
-   "cluster_hotel_count": 153,
+   "cluster_hotel_count": 154,
    "events": []
   },
   {
@@ -96756,7 +96819,7 @@
    "cluster_ids": [
     "c024"
    ],
-   "cluster_hotel_count": 229,
+   "cluster_hotel_count": 230,
    "events": []
   },
   {
@@ -96783,7 +96846,7 @@
    "cluster_ids": [
     "c024"
    ],
-   "cluster_hotel_count": 229,
+   "cluster_hotel_count": 230,
    "events": []
   },
   {
@@ -96827,7 +96890,7 @@
    "cluster_ids": [
     "c024"
    ],
-   "cluster_hotel_count": 229,
+   "cluster_hotel_count": 230,
    "events": []
   },
   {
@@ -96996,7 +97059,7 @@
    "cluster_ids": [
     "c059"
    ],
-   "cluster_hotel_count": 364,
+   "cluster_hotel_count": 365,
    "events": []
   },
   {
@@ -97662,7 +97725,7 @@
    "cluster_ids": [
     "c060"
    ],
-   "cluster_hotel_count": 197,
+   "cluster_hotel_count": 198,
    "events": []
   },
   {
@@ -100214,7 +100277,7 @@
    "cluster_ids": [
     "c029"
    ],
-   "cluster_hotel_count": 106,
+   "cluster_hotel_count": 107,
    "events": []
   },
   {
@@ -102263,7 +102326,7 @@
    "cluster_ids": [
     "c072"
    ],
-   "cluster_hotel_count": 188,
+   "cluster_hotel_count": 190,
    "events": []
   },
   {
@@ -282162,6 +282225,84 @@
    "gender_policy": "mixed"
   },
   {
+   "id": "naniwa-ryokan-okuizumo",
+   "name_en": "Naniwa Ryokan",
+   "name_jp": "浪花旅館",
+   "page": "stay/naniwa-ryokan-okuizumo.html",
+   "listed_on_stay": true,
+   "categories": [
+    "anime-pilgrimage",
+    "ryokan"
+   ],
+   "interests": [
+    "traditional-culture"
+   ],
+   "prefecture": "Shimane",
+   "city": "Okuizumo",
+   "neighbourhood": null,
+   "lat": 35.178056,
+   "lng": 133.092093,
+   "price_note": "From ¥5,500 per person/night (breakfast ¥1,100 additional) / From ¥5,500 per person/night; breakfast ¥1,100 additional",
+   "amenities": [
+    "restaurant",
+    "breakfast",
+    "parking",
+    "laundry"
+   ],
+   "guest_rating": null,
+   "base_score": {
+    "D": 1.5,
+    "C": 0,
+    "A": 0,
+    "F": 0,
+    "R": 0,
+    "total": 1.5,
+    "computed_on": "2026-12-17"
+   },
+   "anime_ids": [],
+   "nearby_anime_ids": [],
+   "clusters": [
+    {
+     "cluster_id": "c029",
+     "role": "home",
+     "distance_km": 67.1,
+     "mode": "car_taxi"
+    },
+    {
+     "cluster_id": "c060",
+     "role": "reachable",
+     "distance_km": 85.9,
+     "mode": "car_taxi"
+    },
+    {
+     "cluster_id": "c072",
+     "role": "reachable",
+     "distance_km": 96.2,
+     "mode": "car_taxi"
+    },
+    {
+     "cluster_id": "c058",
+     "role": "reachable",
+     "distance_km": 98.6,
+     "mode": "car_taxi"
+    }
+   ],
+   "cluster_anime_ids": [
+    "detective-conan",
+    "naruto",
+    "spirited-away",
+    "suzume"
+   ],
+   "locations": [],
+   "booking": {
+    "booking_url": null,
+    "agoda_url": null,
+    "trip_url": null,
+    "hotels_url": null
+   },
+   "planner_eligible": false
+  },
+  {
    "id": "nanki-shirahama-marriott-hotel",
    "name_en": "Nanki-Shirahama Marriott Hotel",
    "name_jp": null,
@@ -321204,6 +321345,63 @@
    "children_note": "No children policy or age rule found on Agoda, the hotel website, Booking.com, Trip.com or Maps.",
    "is_capsule": false,
    "gender_policy": "mixed"
+  },
+  {
+   "id": "sankosou-nukabira",
+   "name_en": "Sankosou",
+   "name_jp": "山の旅籠山湖荘 Sankosou",
+   "page": "stay/sankosou-nukabira.html",
+   "listed_on_stay": true,
+   "categories": [
+    "anime-pilgrimage",
+    "ryokan"
+   ],
+   "interests": [
+    "traditional-culture"
+   ],
+   "prefecture": "Hokkaido",
+   "city": "Kamishihoro",
+   "neighbourhood": "Nukabira Onsen",
+   "lat": 43.36602,
+   "lng": 143.190887,
+   "price_note": "Price not stated on the page; band estimated from the hotel type.",
+   "amenities": [
+    "onsen",
+    "restaurant",
+    "breakfast",
+    "parking"
+   ],
+   "guest_rating": null,
+   "base_score": {
+    "D": 29.4,
+    "C": 0.1,
+    "A": 18,
+    "F": 0,
+    "R": 0,
+    "total": 47.5,
+    "computed_on": "2026-12-17"
+   },
+   "anime_ids": [],
+   "nearby_anime_ids": [],
+   "clusters": [
+    {
+     "cluster_id": "c056",
+     "role": "home",
+     "distance_km": 11.1,
+     "mode": "car_taxi"
+    }
+   ],
+   "cluster_anime_ids": [
+    "spirited-away"
+   ],
+   "locations": [],
+   "booking": {
+    "booking_url": null,
+    "agoda_url": null,
+    "trip_url": null,
+    "hotels_url": null
+   },
+   "planner_eligible": false
   },
   {
    "id": "sannouzan-onsen-zuisenkyo",
@@ -371508,6 +371706,93 @@
    "children_note": "Agoda: children of any age welcome. Agoda: extra beds may be available on request and may cost extra. Booking.com: cribs/extra beds unavailable. Trip.com: extra-bed/crib rules vary by room.",
    "is_capsule": false,
    "gender_policy": "mixed"
+  },
+  {
+   "id": "wakashio-ryokan",
+   "name_en": "Wakashio Ryokan (Katsugyo Ryori Ryokan Wakashio)",
+   "name_jp": "活魚料理旅館 若潮 / 旅館 若潮",
+   "page": "stay/wakashio-ryokan.html",
+   "listed_on_stay": false,
+   "categories": [
+    "ryokan"
+   ],
+   "interests": [
+    "traditional-culture"
+   ],
+   "prefecture": "Hyogo",
+   "city": "Minamiawaji",
+   "neighbourhood": null,
+   "lat": 34.272881,
+   "lng": 134.669876,
+   "price_note": "¥38,500–¥42,900 per person/night (dinner + breakfast); seasonal plan variations / ¥38,500–¥42,900 / person per night (dinner and breakfast included; seasonal plans vary)",
+   "amenities": [
+    "onsen",
+    "restaurant",
+    "breakfast",
+    "shuttle"
+   ],
+   "guest_rating": null,
+   "base_score": {
+    "D": 31.4,
+    "C": 1.9,
+    "A": 11.3,
+    "F": 0,
+    "R": 0,
+    "total": 44.7,
+    "computed_on": "2026-12-17"
+   },
+   "anime_ids": [],
+   "nearby_anime_ids": [],
+   "clusters": [
+    {
+     "cluster_id": "c024",
+     "role": "home",
+     "distance_km": 7.1,
+     "mode": "car_taxi"
+    },
+    {
+     "cluster_id": "c059",
+     "role": "home",
+     "distance_km": 45.3,
+     "mode": "car_taxi"
+    },
+    {
+     "cluster_id": "c054",
+     "role": "reachable",
+     "distance_km": 84.3,
+     "mode": "car_taxi"
+    },
+    {
+     "cluster_id": "c072",
+     "role": "reachable",
+     "distance_km": 86.1,
+     "mode": "car_taxi"
+    },
+    {
+     "cluster_id": "c051",
+     "role": "reachable",
+     "distance_km": 88.7,
+     "mode": "car_taxi"
+    },
+    {
+     "cluster_id": "c057",
+     "role": "reachable",
+     "distance_km": 93.7,
+     "mode": "car_taxi"
+    }
+   ],
+   "cluster_anime_ids": [
+    "naruto",
+    "suzume"
+   ],
+   "locations": [],
+   "booking": {
+    "booking_url": null,
+    "agoda_url": null,
+    "trip_url": null,
+    "hotels_url": null
+   },
+   "planner_eligible": false
   },
   {
    "id": "wakayama-urban-hotel-wakayama-station",
