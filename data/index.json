@@ -5,7 +5,7 @@
  "counts": {
   "anime": 25,
   "locations": 245,
-  "hotels": 2675,
+  "hotels": 2678,
   "events": 45,
   "walk_pairs": 889,
   "clusters": 75,
@@ -108,7 +108,7 @@
     "title_en": "Love Live! Sunshine!!",
     "title_jp": "ラブライブ！サンシャイン!!",
     "location_count": 11,
-    "hotel_count": 81,
+    "hotel_count": 82,
     "event_count": 3
    },
    {
@@ -188,7 +188,7 @@
     "title_en": "Spirited Away",
     "title_jp": "千と千尋の神隠し",
     "location_count": 12,
-    "hotel_count": 1377,
+    "hotel_count": 1378,
     "event_count": 3
    },
    {
@@ -196,7 +196,7 @@
     "title_en": "Suzume",
     "title_jp": "すずめの戸締まり",
     "location_count": 10,
-    "hotel_count": 985,
+    "hotel_count": 986,
     "event_count": 0
    },
    {
@@ -219,15 +219,15 @@
   "hotel_categories": [
    {
     "id": "anime-pilgrimage",
-    "count": 2627
+    "count": 2630
    },
    {
     "id": "general",
-    "count": 1401
+    "count": 1402
    },
    {
     "id": "ryokan",
-    "count": 1006
+    "count": 1007
    },
    {
     "id": "character-themed",
@@ -239,7 +239,7 @@
    },
    {
     "id": "manga-sleepover",
-    "count": 64
+    "count": 65
    },
    {
     "id": "otaku-districts",
@@ -316,12 +316,12 @@
     "count": 171
    },
    {
-    "id": "Oita",
-    "count": 115
+    "id": "Hokkaido",
+    "count": 116
    },
    {
-    "id": "Hokkaido",
-    "count": 114
+    "id": "Oita",
+    "count": 115
    },
    {
     "id": "Shizuoka",
@@ -417,7 +417,7 @@
    },
    {
     "id": "Iwate",
-    "count": 27
+    "count": 28
    },
    {
     "id": "Nara",
@@ -526,6 +526,14 @@
     "event_count": 0
    },
    {
+    "id": "Hokkaido/Kamishihoro",
+    "prefecture": "Hokkaido",
+    "city": "Kamishihoro",
+    "hotel_count": 40,
+    "location_count": 1,
+    "event_count": 0
+   },
+   {
     "id": "Hokkaido/Otaru",
     "prefecture": "Hokkaido",
     "city": "Otaru",
@@ -556,14 +564,6 @@
     "hotel_count": 39,
     "location_count": 2,
     "event_count": 1
-   },
-   {
-    "id": "Hokkaido/Kamishihoro",
-    "prefecture": "Hokkaido",
-    "city": "Kamishihoro",
-    "hotel_count": 39,
-    "location_count": 1,
-    "event_count": 0
    },
    {
     "id": "Hyogo/Awaji",
@@ -769,7 +769,7 @@
     "id": "Hokkaido/Hakodate",
     "prefecture": "Hokkaido",
     "city": "Hakodate",
-    "hotel_count": 31,
+    "hotel_count": 32,
     "location_count": 1,
     "event_count": 0
    },
@@ -822,6 +822,14 @@
     "event_count": 0
    },
    {
+    "id": "Iwate/Yamada",
+    "prefecture": "Iwate",
+    "city": "Yamada",
+    "hotel_count": 26,
+    "location_count": 2,
+    "event_count": 0
+   },
+   {
     "id": "Nagano/Iida",
     "prefecture": "Nagano",
     "city": "Iida",
@@ -835,14 +843,6 @@
     "city": "Okutama",
     "hotel_count": 27,
     "location_count": 1,
-    "event_count": 0
-   },
-   {
-    "id": "Iwate/Yamada",
-    "prefecture": "Iwate",
-    "city": "Yamada",
-    "hotel_count": 25,
-    "location_count": 2,
     "event_count": 0
    },
    {
@@ -51145,6 +51145,10 @@
      "distance_km": 20.8
     },
     {
+     "hotel_id": "hotel-kamaishi-hills-riverside",
+     "distance_km": 21
+    },
+    {
      "hotel_id": "hotel-art-city",
      "distance_km": 21.2
     },
@@ -56546,6 +56550,10 @@
    "home_hotels": [
     {
      "hotel_id": "hakodate-motomachi-hotel",
+     "distance_km": 0.4
+    },
+    {
+     "hotel_id": "motomachi-hotel-annex-kaikoan",
      "distance_km": 0.4
     },
     {
@@ -62376,6 +62384,10 @@
     {
      "hotel_id": "kamishihoro-hotel",
      "distance_km": 15.2
+    },
+    {
+     "hotel_id": "yuyado-kuttari-onsen-lake-inn",
+     "distance_km": 21.5
     },
     {
      "hotel_id": "sahoro-resort-hotel",
@@ -70526,6 +70538,10 @@
     {
      "hotel_id": "aeria-tono-main-building",
      "distance_km": 57.2
+    },
+    {
+     "hotel_id": "hotel-kamaishi-hills-riverside",
+     "distance_km": 57.7
     },
     {
      "hotel_id": "hotel-crown-hills-kamaishi-bbh-hotel-group",
@@ -85480,6 +85496,7 @@
     "la-vista-hakodate-bay-kyoritsu-resort",
     "minshuku-hagoromoso",
     "minshuku-ryokan-nagashima",
+    "motomachi-hotel-annex-kaikoan",
     "new-hakkei-en",
     "numazu-grand-hotel",
     "numazu-rider-house-shinchan",
@@ -92184,7 +92201,8 @@
     "yunosato-hayama",
     "yuraku",
     "yurui-no-yado-keizan-ryokan",
-    "yuttarino-sato-inaka"
+    "yuttarino-sato-inaka",
+    "yuyado-kuttari-onsen-lake-inn"
    ],
    "event_ids": [
     "2027-ghibli-park-exhibition-yokosuka",
@@ -92562,6 +92580,7 @@
     "hotel-jal-city-haneda-tokyo",
     "hotel-jal-city-haneda-tokyo-west-wing",
     "hotel-kakuin-naruto",
+    "hotel-kamaishi-hills-riverside",
     "hotel-katsuyama-premier",
     "hotel-kazahaya",
     "hotel-keihan-asakusa",
@@ -96503,7 +96522,7 @@
    "cluster_ids": [
     "c047"
    ],
-   "cluster_hotel_count": 31,
+   "cluster_hotel_count": 32,
    "events": []
   },
   {
@@ -99264,7 +99283,7 @@
    "cluster_ids": [
     "c056"
    ],
-   "cluster_hotel_count": 40,
+   "cluster_hotel_count": 41,
    "events": []
   },
   {
@@ -101070,7 +101089,7 @@
    "cluster_ids": [
     "c043"
    ],
-   "cluster_hotel_count": 44,
+   "cluster_hotel_count": 45,
    "events": []
   },
   {
@@ -103893,7 +103912,7 @@
    "cluster_ids": [
     "c066"
    ],
-   "cluster_hotel_count": 55,
+   "cluster_hotel_count": 56,
    "events": []
   },
   {
@@ -103920,7 +103939,7 @@
    "cluster_ids": [
     "c043"
    ],
-   "cluster_hotel_count": 44,
+   "cluster_hotel_count": 45,
    "events": []
   },
   {
@@ -205419,6 +205438,78 @@
    "gender_policy": "mixed"
   },
   {
+   "id": "hotel-kamaishi-hills-riverside",
+   "name_en": "Hotel Kamaishi Hills Riverside",
+   "name_jp": null,
+   "page": null,
+   "listed_on_stay": false,
+   "categories": [
+    "anime-pilgrimage",
+    "manga-sleepover"
+   ],
+   "interests": [],
+   "prefecture": "Iwate",
+   "city": "Yamada",
+   "neighbourhood": null,
+   "lat": 39.273435,
+   "lng": 141.875325,
+   "price_note": null,
+   "amenities": [],
+   "guest_rating": {
+    "platform": "Agoda",
+    "score": 7.8,
+    "reviews": 90,
+    "source_url": "https://www.agoda.com/5-hotelmarue/hotel/kamaishi-jp.html"
+   },
+   "base_score": {
+    "D": 24.5,
+    "C": 0,
+    "A": 0,
+    "F": 0,
+    "R": 6.5,
+    "total": 30.9,
+    "computed_on": "2026-12-22"
+   },
+   "anime_ids": [
+    "suzume"
+   ],
+   "nearby_anime_ids": [],
+   "clusters": [
+    {
+     "cluster_id": "c043",
+     "role": "home",
+     "distance_km": 21,
+     "mode": "car_taxi",
+     "mood_user": null,
+     "mood_claude": null,
+     "extra_points": 3,
+     "extra_direct": false
+    },
+    {
+     "cluster_id": "c066",
+     "role": "home",
+     "distance_km": 57.7,
+     "mode": "car_taxi"
+    }
+   ],
+   "cluster_anime_ids": [
+    "suzume"
+   ],
+   "locations": [],
+   "booking": {
+    "booking_url": null,
+    "agoda_url": "https://www.agoda.com/5-hotelmarue/hotel/kamaishi-jp.html",
+    "trip_url": null,
+    "hotels_url": null
+   },
+   "agoda_hotel_id": 27761106,
+   "pet_friendly": false,
+   "allows_children": true,
+   "children_note": "Agoda lists children of any age as welcome.",
+   "is_capsule": false,
+   "gender_policy": "mixed"
+  },
+  {
    "id": "hotel-kanze",
    "name_en": "Hotel Kanze",
    "name_jp": null,
@@ -290432,6 +290523,72 @@
    "pet_friendly": false,
    "allows_children": true,
    "children_note": "Agoda lists children of any age as welcome.",
+   "is_capsule": false,
+   "gender_policy": "mixed"
+  },
+  {
+   "id": "motomachi-hotel-annex-kaikoan",
+   "name_en": "Motomachi Hotel Annex Kaikoan",
+   "name_jp": null,
+   "page": null,
+   "listed_on_stay": false,
+   "categories": [
+    "anime-pilgrimage",
+    "ryokan"
+   ],
+   "interests": [],
+   "prefecture": "Hokkaido",
+   "city": "Hakodate",
+   "neighbourhood": null,
+   "lat": 41.7682103,
+   "lng": 140.7114029,
+   "price_note": null,
+   "amenities": [],
+   "guest_rating": {
+    "platform": "Agoda",
+    "score": 7.7,
+    "reviews": 417,
+    "source_url": "https://www.agoda.com/h78044551/hotel/hakodate-jp.html"
+   },
+   "base_score": {
+    "D": 34.8,
+    "C": 1.5,
+    "A": 8,
+    "F": 0,
+    "R": 7.3,
+    "total": 51.6,
+    "computed_on": "2026-12-22"
+   },
+   "anime_ids": [
+    "love-live-sunshine"
+   ],
+   "nearby_anime_ids": [],
+   "clusters": [
+    {
+     "cluster_id": "c047",
+     "role": "home",
+     "distance_km": 0.4,
+     "mode": "car_taxi",
+     "mood_user": null,
+     "mood_claude": null,
+     "extra_points": 2,
+     "extra_direct": false
+    }
+   ],
+   "cluster_anime_ids": [
+    "love-live-sunshine"
+   ],
+   "locations": [],
+   "booking": {
+    "booking_url": null,
+    "agoda_url": "https://www.agoda.com/h78044551/hotel/hakodate-jp.html",
+    "trip_url": null,
+    "hotels_url": null
+   },
+   "agoda_hotel_id": 78448133,
+   "pet_friendly": false,
+   "allows_children": true,
+   "children_note": "Agoda lists children of any age as welcome. Agoda adds: infants under 1 year stay free when sharing existing bedding; cot or crib availability depends on the room; children aged 1 must use an extra bed; extra beds may be requested from the property with possible extra charges.",
    "is_capsule": false,
    "gender_policy": "mixed"
   },
@@ -398480,6 +398637,72 @@
    "pet_friendly": false,
    "allows_children": true,
    "children_note": "Agoda lists children of any age as welcome. Booking.com: Booking.com lists children of all ages as welcome. children aged 12 and above are charged as adults.",
+   "is_capsule": false,
+   "gender_policy": "mixed"
+  },
+  {
+   "id": "yuyado-kuttari-onsen-lake-inn",
+   "name_en": "Yuyado Kuttari Onsen Lake Inn",
+   "name_jp": null,
+   "page": null,
+   "listed_on_stay": false,
+   "categories": [
+    "anime-pilgrimage",
+    "general"
+   ],
+   "interests": [],
+   "prefecture": "Hokkaido",
+   "city": "Kamishihoro",
+   "neighbourhood": null,
+   "lat": 43.1603199,
+   "lng": 142.9095865,
+   "price_note": null,
+   "amenities": [],
+   "guest_rating": {
+    "platform": "Agoda",
+    "score": 7.9,
+    "reviews": 107,
+    "source_url": "https://www.agoda.com/yuyado-kuttari-onsen-lake-inn-h11973725/hotel/tokachi-jp.html"
+   },
+   "base_score": {
+    "D": 24.2,
+    "C": 0,
+    "A": 0,
+    "F": 0,
+    "R": 7,
+    "total": 31.3,
+    "computed_on": "2026-12-22"
+   },
+   "anime_ids": [
+    "spirited-away"
+   ],
+   "nearby_anime_ids": [],
+   "clusters": [
+    {
+     "cluster_id": "c056",
+     "role": "home",
+     "distance_km": 21.5,
+     "mode": "car_taxi",
+     "mood_user": null,
+     "mood_claude": null,
+     "extra_points": 0,
+     "extra_direct": false
+    }
+   ],
+   "cluster_anime_ids": [
+    "spirited-away"
+   ],
+   "locations": [],
+   "booking": {
+    "booking_url": null,
+    "agoda_url": "https://www.agoda.com/yuyado-kuttari-onsen-lake-inn-h11973725/hotel/tokachi-jp.html",
+    "trip_url": null,
+    "hotels_url": null
+   },
+   "agoda_hotel_id": 81357655,
+   "pet_friendly": false,
+   "allows_children": true,
+   "children_note": "Agoda lists children of any age as welcome. The property site mentions co-sleeping (bed-sharing) rules. The property site mentions extra-bed information. The property site mentions free or reduced rates for young children. The property site gives child age bands or child rates.",
    "is_capsule": false,
    "gender_policy": "mixed"
   },

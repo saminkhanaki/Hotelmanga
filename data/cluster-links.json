@@ -49194,6 +49194,10 @@
      "distance_km": 20.8
     },
     {
+     "hotel_id": "hotel-kamaishi-hills-riverside",
+     "distance_km": 21
+    },
+    {
      "hotel_id": "hotel-art-city",
      "distance_km": 21.2
     },
@@ -54595,6 +54599,10 @@
    "home_hotels": [
     {
      "hotel_id": "hakodate-motomachi-hotel",
+     "distance_km": 0.4
+    },
+    {
+     "hotel_id": "motomachi-hotel-annex-kaikoan",
      "distance_km": 0.4
     },
     {
@@ -60425,6 +60433,10 @@
     {
      "hotel_id": "kamishihoro-hotel",
      "distance_km": 15.2
+    },
+    {
+     "hotel_id": "yuyado-kuttari-onsen-lake-inn",
+     "distance_km": 21.5
     },
     {
      "hotel_id": "sahoro-resort-hotel",
@@ -68575,6 +68587,10 @@
     {
      "hotel_id": "aeria-tono-main-building",
      "distance_km": 57.2
+    },
+    {
+     "hotel_id": "hotel-kamaishi-hills-riverside",
+     "distance_km": 57.7
     },
     {
      "hotel_id": "hotel-crown-hills-kamaishi-bbh-hotel-group",
@@ -117525,6 +117541,20 @@
     "mode": "car_taxi"
    }
   ],
+  "hotel-kamaishi-hills-riverside": [
+   {
+    "cluster_id": "c043",
+    "role": "home",
+    "distance_km": 21,
+    "mode": "car_taxi"
+   },
+   {
+    "cluster_id": "c066",
+    "role": "home",
+    "distance_km": 57.7,
+    "mode": "car_taxi"
+   }
+  ],
   "hotel-kanze": [
    {
     "cluster_id": "c049",
@@ -151444,6 +151474,14 @@
     "cluster_id": "c062",
     "role": "reachable",
     "distance_km": 97,
+    "mode": "car_taxi"
+   }
+  ],
+  "motomachi-hotel-annex-kaikoan": [
+   {
+    "cluster_id": "c047",
+    "role": "home",
+    "distance_km": 0.4,
     "mode": "car_taxi"
    }
   ],
@@ -195007,6 +195045,14 @@
     "cluster_id": "c070",
     "role": "reachable",
     "distance_km": 92.5,
+    "mode": "car_taxi"
+   }
+  ],
+  "yuyado-kuttari-onsen-lake-inn": [
+   {
+    "cluster_id": "c056",
+    "role": "home",
+    "distance_km": 21.5,
     "mode": "car_taxi"
    }
   ],
