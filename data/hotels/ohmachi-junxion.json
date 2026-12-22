@@ -8,11 +8,26 @@
       "url": "https://www.google.com/maps/place/Ohmachi+Junxion/data=!4m10!3m9!1s0x601845dcb5eb8967:0xc2df0e54ac06172c!5m2!4m1!1i2!8m2!3d35.3149453!4d139.5522247!16s%2Fg%2F11dzdfhs8j!19sChIJZ4nrtdxFGGARLBcGrFQO38I?authuser=0",
       "supports": "Google Maps place page: address, category, check-in and check-out times",
       "accessed": "2026-12-21"
+    },
+    {
+      "url": "https://www.ohmachi-junxion.com/",
+      "supports": "hotel site: rooms and policies | Maps: address, category, rating and times | Booking.com: house rules",
+      "accessed": "2026-12-22"
+    },
+    {
+      "url": "https://www.google.com/maps/place/Ohmachi+Junxion/@35.3149453,139.55222469999998,17z/data=!4m2!3m1!1s0x601845dcb5eb8967:0xc2df0e54ac06172c",
+      "supports": "hotel site: rooms and policies | Maps: address, category, rating and times | Booking.com: house rules",
+      "accessed": "2026-12-22"
+    },
+    {
+      "url": "https://www.booking.com/hotel/jp/ohmachi-junxion.en-gb.html",
+      "supports": "hotel site: rooms and policies | Maps: address, category, rating and times | Booking.com: house rules",
+      "accessed": "2026-12-22"
     }
   ],
   "verified_by": "Samin (delegated to Claude)",
-  "verified_on": "2026-12-21",
-  "updated": "2026-12-21",
+  "verified_on": "2026-12-22",
+  "updated": "2026-12-22",
   "notes": "Check-in 16:00. Check-out 11:00. Extra point: ordinary hotel",
   "name_en": "Ohmachi Junxion",
   "categories": [
@@ -42,15 +57,20 @@
   ],
   "listed_on_stay": false,
   "pet_friendly": true,
-  "allows_children": true,
-  "is_capsule": false,
-  "children_note": "Children of all ages are welcome; cribs and extra beds not available",
+  "allows_children": null,
+  "is_capsule": true,
+  "children_note": "No children policy or age rule found on Maps, the hotel website or Booking.com.",
   "gender_policy": "mixed",
   "cluster_scores": [
     {
       "cluster_id": "c008",
       "extra_direct": false,
       "extra_points": 0
+    },
+    {
+      "cluster_id": "c010",
+      "extra_direct": false,
+      "extra_points": 2
     }
   ],
   "base_score": {
