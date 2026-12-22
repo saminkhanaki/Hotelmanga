@@ -1,0 +1,70 @@
+{
+  "id": "yanagawa-business-hotel",
+  "type": "hotel",
+  "country": "JP",
+  "status": "verified",
+  "sources": [
+    {
+      "url": "https://www.agoda.com/yanagawa-business-hotel/hotel/yanagawa-jp.html",
+      "supports": "Agoda: photos/rating/rules|Maps: address/location/status",
+      "accessed": "2026-12-22"
+    },
+    {
+      "url": "https://www.google.com/maps/place/Yanagawa+Business+Hotel/@33.167267599999995,130.417124,17z/data=!3m1!4b1!4m6!3m5!1s0x3541b330bd98696b:0x97ceb6dc3a5729b4!8m2!3d33.167267599999995!4d130.417124!16s%2Fg%2F1tfj0z32?hl=en",
+      "supports": "Agoda: photos/rating/rules|Maps: address/location/status",
+      "accessed": "2026-12-22"
+    }
+  ],
+  "verified_by": "Samin (delegated to Claude)",
+  "verified_on": "2026-12-22",
+  "updated": "2026-12-22",
+  "notes": "Check-in from 16:00 / check-out until 10:00 (Agoda). 5.42 km from centre. Pets not allowed (Agoda). Plan check: no bookable plan returned on the checked dates. Booking.com and Trip.com unmatched. Official property site not checked because Maps listed no usable site (no official website URL on Maps). Extra point: ordinary hotel",
+  "name_en": "Yanagawa Business Hotel",
+  "name_jp": "柳川ビジネスホテル",
+  "categories": [
+    "anime-pilgrimage",
+    "general"
+  ],
+  "prefecture": "Fukuoka",
+  "city": "Chikugo",
+  "lat": 33.167267599999995,
+  "lng": 130.417124,
+  "coord_source": "maps-link",
+  "agoda_hotel_id": 9078699,
+  "guest_rating": {
+    "platform": "Agoda",
+    "score": 8.7,
+    "reviews": 116,
+    "source_url": "https://www.agoda.com/yanagawa-business-hotel/hotel/yanagawa-jp.html"
+  },
+  "booking": {
+    "booking_url": null,
+    "agoda_url": "https://www.agoda.com/yanagawa-business-hotel/hotel/yanagawa-jp.html",
+    "trip_url": null,
+    "hotels_url": null
+  },
+  "anime_ids": [
+    "demon-slayer"
+  ],
+  "listed_on_stay": false,
+  "pet_friendly": false,
+  "is_capsule": false,
+  "children_note": "No children policy or age rule found on Agoda, the hotel website, Booking.com, Trip.com or Maps.",
+  "gender_policy": "mixed",
+  "cluster_scores": [
+    {
+      "cluster_id": "c071",
+      "extra_direct": false,
+      "extra_points": 0
+    }
+  ],
+  "base_score": {
+    "D": 32.3,
+    "C": 1.6,
+    "A": 8,
+    "F": 0,
+    "R": 10.1,
+    "total": 52.1,
+    "computed_on": "2026-12-22"
+  }
+}

@@ -13,11 +13,16 @@
       "url": "https://www.google.com/maps/place/%E3%82%B9%E3%83%9E%E3%82%A4%E3%83%AB%E3%83%9B%E3%83%86%E3%83%AB%E3%83%97%E3%83%AC%E3%83%9F%E3%82%A2%E3%83%A0%E9%B3%A5%E5%8F%96/@35.4909191,134.2313677,17z/data=!3m1!4b1!4m6!3m5!1s0x35558f28a1e4c987:0xdc6a9d41226f9042!8m2!3d35.4909191!4d134.2313677!16s%2Fg%2F11p1_rm66d?hl=en",
       "supports": "Agoda property page: photos/rating/times/house rules | Maps place page: address/category/location/open status",
       "accessed": "2026-12-17"
+    },
+    {
+      "url": "https://www.booking.com/hotel/jp/sumairuhoterupuremiamuniao-qu.html",
+      "supports": "Agoda: photos/rating/rules/times|Maps: address/location/open status|Booking: pet/child rules",
+      "accessed": "2026-12-22"
     }
   ],
-  "verified_by": "Samin",
-  "verified_on": "2026-12-17",
-  "updated": "2026-12-17",
+  "verified_by": "Samin (delegated to Claude)",
+  "verified_on": "2026-12-22",
+  "updated": "2026-12-22",
   "notes": "Check-in from 15:00 / check-out until 11:00 (Agoda). 43.45 km from centre. Agoda lists pets as not allowed. Agoda plan check: Double Room (Max 2 adults); children allowed on plan; extra bed required for children. Check-in from 15:00 / check-out until 11:00 (Agoda). 5.43 km from centre. Agoda lists pets as not allowed. Agoda plan: Double Room (Max 2 adults); children allowed on plan; extra bed required for children. Extra point: design theme; ordinary hotel",
   "name_en": "スマイルホテルプレミアム鳥取",
   "name_jp": "スマイルホテルプレミアム鳥取",
@@ -61,6 +66,11 @@
     },
     {
       "cluster_id": "c023",
+      "extra_direct": false,
+      "extra_points": 0
+    },
+    {
+      "cluster_id": "c058",
       "extra_direct": false,
       "extra_points": 0
     }

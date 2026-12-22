@@ -18,11 +18,16 @@
       "url": "https://kyohotel.jp/hotel/mshotel-sanjowakoku/",
       "supports": "Agoda: rooms/photos/house rules | Maps: address/category/location | hotel website: house rules",
       "accessed": "2026-12-21"
+    },
+    {
+      "url": "https://kyohotel.jp/faq/",
+      "supports": "Agoda: photos/rating/rules|Maps: address/open status|site: hotel info|site: policy rules",
+      "accessed": "2026-12-22"
     }
   ],
   "verified_by": "Samin (delegated to Claude)",
-  "verified_on": "2026-12-21",
-  "updated": "2026-12-21",
+  "verified_on": "2026-12-22",
+  "updated": "2026-12-22",
   "notes": "Check-in from 16:00 / check-out until 10:00 (Agoda). 1.01 km from centre. Second source: hotel website checked. Agoda lists a smoke-free property. Extra point: ordinary hotel",
   "name_en": "M's Hotel Sanjo Wakoku",
   "categories": [
@@ -59,6 +64,11 @@
   "cluster_scores": [
     {
       "cluster_id": "c016",
+      "extra_direct": false,
+      "extra_points": 0
+    },
+    {
+      "cluster_id": "c064",
       "extra_direct": false,
       "extra_points": 0
     }

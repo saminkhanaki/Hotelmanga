@@ -23,11 +23,16 @@
       "url": "https://www.booking.com/hotel/jp/ben-qi-hu-pan-hao-an-shan-li-xian-fu-shi-wu-hu2.html",
       "supports": "Agoda property page: photos/rating/times/house rules | Maps place page: address/category/location/open status | property site: checked for pet/children rules and facilities | Booking.com: house rules/pet and child policy cross-check",
       "accessed": "2026-12-21"
+    },
+    {
+      "url": "http://kouan-motosuko.com/faq/index.html",
+      "supports": "Agoda: photos/rating/rules|Maps: address/open status|site: hotel info|site: policy rules|Booking: rules",
+      "accessed": "2026-12-22"
     }
   ],
   "verified_by": "Samin (delegated to Claude)",
-  "verified_on": "2026-12-21",
-  "updated": "2026-12-21",
+  "verified_on": "2026-12-22",
+  "updated": "2026-12-22",
   "notes": "Check-in from 15:00 / check-out until 10:00 (Agoda). 4.96 km from centre. Agoda lists pets as not allowed. Booking.com lists pets as not allowed. Agoda plan check: Triple Room (Max 2 adults); children allowed on plan; extra bed required for children; plan terms mention Extra beds are dependent on the room you choose. Please check the individual room capacity for more details. Extra point: ordinary hotel",
   "name_en": "Kouan Guesthouse at Lake Motosu",
   "name_jp": "本栖湖畔 民宿 浩庵",
@@ -68,6 +73,16 @@
       "cluster_id": "c031",
       "extra_direct": false,
       "extra_points": 0
+    },
+    {
+      "cluster_id": "c062",
+      "extra_direct": false,
+      "extra_points": 0
+    },
+    {
+      "cluster_id": "c063",
+      "extra_direct": false,
+      "extra_points": 0
     }
   ],
   "base_score": {
@@ -78,5 +93,6 @@
     "R": 12.4,
     "total": 59.5,
     "computed_on": "2026-12-21"
-  }
+  },
+  "agoda_hotel_id": 52162179
 }

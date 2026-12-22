@@ -1,0 +1,74 @@
+{
+  "id": "pension-montebello",
+  "type": "hotel",
+  "country": "JP",
+  "status": "verified",
+  "sources": [
+    {
+      "url": "https://www.agoda.com/pension-montebero/hotel/mibu-jp.html",
+      "supports": "Agoda: photos/rating/times/house rules | Maps: address/category/location/open status | property site: pet/children rules",
+      "accessed": "2026-12-22"
+    },
+    {
+      "url": "https://www.google.com/maps/place/Pension+Montebello/@36.7763439,139.61222229999998,17z/data=!3m1!4b1!4m6!3m5!1s0x601fa14b9ce33d7f:0xeeef46420524eca0!8m2!3d36.7763439!4d139.61222229999998!16s%2Fg%2F1td00l8l?hl=en",
+      "supports": "Agoda: photos/rating/times/house rules | Maps: address/category/location/open status | property site: pet/children rules",
+      "accessed": "2026-12-22"
+    },
+    {
+      "url": "http://www.monte.jp/",
+      "supports": "Agoda: photos/rating/times/house rules | Maps: address/category/location/open status | property site: pet/children rules",
+      "accessed": "2026-12-22"
+    }
+  ],
+  "verified_by": "Samin (delegated to Claude)",
+  "verified_on": "2026-12-22",
+  "updated": "2026-12-22",
+  "notes": "Check-in from 15:00 / check-out until 10:00 (Agoda). 10.62 km from centre. Agoda lists pets as not allowed. Agoda plan check: no bookable plan returned. Policy: Agoda and property site checked. Extra point: ordinary hotel",
+  "name_en": "Pension Montebello",
+  "categories": [
+    "anime-pilgrimage",
+    "general"
+  ],
+  "prefecture": "Tochigi",
+  "city": "Nikko",
+  "lat": 36.7763439,
+  "lng": 139.61222229999998,
+  "coord_source": "maps-link",
+  "agoda_hotel_id": 9074135,
+  "guest_rating": {
+    "platform": "Agoda",
+    "score": 7.6,
+    "reviews": 33,
+    "source_url": "https://www.agoda.com/pension-montebero/hotel/mibu-jp.html"
+  },
+  "booking": {
+    "booking_url": null,
+    "agoda_url": "https://www.agoda.com/pension-montebero/hotel/mibu-jp.html",
+    "trip_url": null,
+    "hotels_url": null
+  },
+  "anime_ids": [
+    "demon-slayer"
+  ],
+  "listed_on_stay": false,
+  "pet_friendly": false,
+  "is_capsule": false,
+  "children_note": "No children policy or age rule found on Agoda, the hotel website, Booking.com, Trip.com or Maps.",
+  "gender_policy": "mixed",
+  "cluster_scores": [
+    {
+      "cluster_id": "c044",
+      "extra_direct": false,
+      "extra_points": 0
+    }
+  ],
+  "base_score": {
+    "D": 29.7,
+    "C": 0.2,
+    "A": 8,
+    "F": 0,
+    "R": 4.7,
+    "total": 42.6,
+    "computed_on": "2026-12-22"
+  }
+}

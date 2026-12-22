@@ -1,0 +1,85 @@
+{
+  "id": "bettei-himawari-japanese-traditional-cottages",
+  "type": "hotel",
+  "country": "JP",
+  "status": "verified",
+  "sources": [
+    {
+      "url": "https://www.agoda.com/bettei-himawari/hotel/tochigi-jp.html",
+      "supports": "Agoda property page: rooms, photos, rating, house rules and times|Maps place page: address, category, location and open status|property site: hotel information and policy pages|property site: pet and children rules|property site: pet and children rules",
+      "accessed": "2026-12-22"
+    },
+    {
+      "url": "https://www.google.com/maps/place/Bettei+Himawari/@36.742114,139.63075279999998,17z/data=!3m1!4b1!4m6!3m5!1s0x601fa095699ce62b:0x857456b7dfcda940!8m2!3d36.742114!4d139.63075279999998!16s%2Fg%2F1thffk2d?hl=en",
+      "supports": "Agoda property page: rooms, photos, rating, house rules and times|Maps place page: address, category, location and open status|property site: hotel information and policy pages|property site: pet and children rules|property site: pet and children rules",
+      "accessed": "2026-12-22"
+    },
+    {
+      "url": "https://himawari-nikko.jp/",
+      "supports": "Agoda property page: rooms, photos, rating, house rules and times|Maps place page: address, category, location and open status|property site: hotel information and policy pages|property site: pet and children rules|property site: pet and children rules",
+      "accessed": "2026-12-22"
+    },
+    {
+      "url": "https://himawari-nikko.jp/faq",
+      "supports": "Agoda property page: rooms, photos, rating, house rules and times|Maps place page: address, category, location and open status|property site: hotel information and policy pages|property site: pet and children rules|property site: pet and children rules",
+      "accessed": "2026-12-22"
+    },
+    {
+      "url": "https://himawari-nikko.jp/room",
+      "supports": "Agoda property page: rooms, photos, rating, house rules and times|Maps place page: address, category, location and open status|property site: hotel information and policy pages|property site: pet and children rules|property site: pet and children rules",
+      "accessed": "2026-12-22"
+    }
+  ],
+  "verified_by": "Samin (delegated to Claude)",
+  "verified_on": "2026-12-22",
+  "updated": "2026-12-22",
+  "notes": "Check-in from 15:00 / check-out until 11:00 (Agoda). 11.77 km from centre. Agoda lists pets as not allowed. Agoda plan check: Theater Double Room - Classic Building (Max 2 adults); children are accepted on the checked plan; children must use an extra bed on the checked plan. Agoda rating 10.0 from 1173 reviews. Booking.com and Trip.com property pages did not return a usable matching page when checked. Photo evidence: Traditional Japanese cottage buildings with wooden veranda corridors, landscaped gardens, and indoor/outdoor wooden and stone baths.. Extra point: strong ryokan",
+  "name_en": "Bettei Himawari Japanese Traditional Cottages",
+  "categories": [
+    "anime-pilgrimage",
+    "ryokan"
+  ],
+  "prefecture": "Tochigi",
+  "city": "Nikko",
+  "lat": 36.742114,
+  "lng": 139.63075279999998,
+  "coord_source": "maps-link",
+  "agoda_hotel_id": 4534108,
+  "guest_rating": {
+    "platform": "Agoda",
+    "score": 10,
+    "reviews": 1173,
+    "source_url": "https://www.agoda.com/bettei-himawari/hotel/tochigi-jp.html"
+  },
+  "booking": {
+    "booking_url": null,
+    "agoda_url": "https://www.agoda.com/bettei-himawari/hotel/tochigi-jp.html",
+    "trip_url": null,
+    "hotels_url": null
+  },
+  "anime_ids": [
+    "demon-slayer"
+  ],
+  "listed_on_stay": false,
+  "pet_friendly": false,
+  "allows_children": true,
+  "is_capsule": false,
+  "children_note": "Agoda lists children of any age as welcome.",
+  "gender_policy": "mixed",
+  "cluster_scores": [
+    {
+      "cluster_id": "c044",
+      "extra_direct": false,
+      "extra_points": 3
+    }
+  ],
+  "base_score": {
+    "D": 29.1,
+    "C": 0,
+    "A": 20,
+    "F": 0,
+    "R": 15,
+    "total": 64.1,
+    "computed_on": "2026-12-22"
+  }
+}

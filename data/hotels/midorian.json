@@ -1,0 +1,70 @@
+{
+  "id": "midorian",
+  "type": "hotel",
+  "country": "JP",
+  "status": "verified",
+  "sources": [
+    {
+      "url": "https://www.agoda.com/midorian/hotel/nikko-jp.html",
+      "supports": "Agoda property page: rooms, photos, rating, house rules and times|Maps place page: address, category, location and open status",
+      "accessed": "2026-12-22"
+    },
+    {
+      "url": "https://www.google.com/maps/place/Midorian+Guest+House/@36.7592807,139.5824879,17z/data=!3m1!4b1!4m6!3m5!1s0x601fa6ecc4943bcb:0x6ec8603b243d20bb!8m2!3d36.7592807!4d139.5824879!16s%2Fg%2F11g01v8l8f?hl=en",
+      "supports": "Agoda property page: rooms, photos, rating, house rules and times|Maps place page: address, category, location and open status",
+      "accessed": "2026-12-22"
+    }
+  ],
+  "verified_by": "Samin (delegated to Claude)",
+  "verified_on": "2026-12-22",
+  "updated": "2026-12-22",
+  "notes": "Check-in from 16:00 / check-out until 11:00 (Agoda). 13.86 km from centre. Agoda lists pets as not allowed. Agoda plan check: Vacation Home (Max 2 adults); children are accepted on the checked plan; children must use an extra bed on the checked plan. Agoda rating 9.7 from 188 reviews. Official property site not checked because Maps listed no usable site (no official website URL on Maps). Booking.com and Trip.com property pages did not return a usable matching page when checked. Photo evidence: Traditional wooden cottage with tatami-and-shoji rooms, low tables, garden, and wooden bunk beds.. Extra point: strong ryokan",
+  "name_en": "Midorian",
+  "categories": [
+    "anime-pilgrimage",
+    "ryokan"
+  ],
+  "prefecture": "Tochigi",
+  "city": "Nikko",
+  "lat": 36.7592807,
+  "lng": 139.5824879,
+  "coord_source": "maps-link",
+  "agoda_hotel_id": 25455211,
+  "guest_rating": {
+    "platform": "Agoda",
+    "score": 9.7,
+    "reviews": 188,
+    "source_url": "https://www.agoda.com/midorian/hotel/nikko-jp.html"
+  },
+  "booking": {
+    "booking_url": null,
+    "agoda_url": "https://www.agoda.com/midorian/hotel/nikko-jp.html",
+    "trip_url": null,
+    "hotels_url": null
+  },
+  "anime_ids": [
+    "demon-slayer"
+  ],
+  "listed_on_stay": false,
+  "pet_friendly": false,
+  "allows_children": true,
+  "is_capsule": false,
+  "children_note": "Agoda lists children of any age as welcome. Agoda adds: children aged 0-2 stay free when sharing existing bedding; cot or crib availability depends on the room; children aged 3-5 must use an extra bed; extra beds may be requested from the property with possible extra charges.",
+  "gender_policy": "mixed",
+  "cluster_scores": [
+    {
+      "cluster_id": "c044",
+      "extra_direct": false,
+      "extra_points": 3
+    }
+  ],
+  "base_score": {
+    "D": 28.1,
+    "C": 0,
+    "A": 0,
+    "F": 0,
+    "R": 14.3,
+    "total": 42.3,
+    "computed_on": "2026-12-22"
+  }
+}
