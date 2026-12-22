@@ -1,0 +1,62 @@
+{
+  "id": "guest-house-sun-sui",
+  "type": "hotel",
+  "country": "JP",
+  "status": "verified",
+  "sources": [
+    {
+      "url": "https://www.google.com/maps/place/%E3%82%B2%E3%82%B9%E3%83%88%E3%83%8F%E3%82%A6%E3%82%B9+SUN-SUI%E9%8E%8C%E5%80%89/data=!4m10!3m9!1s0x601845f65ac7d8ef:0xb753ed5b76631b9f!5m2!4m1!1i2!8m2!3d35.307505!4d139.5326203!16s%2Fg%2F11w44sdxk2!19sChIJ79jHWvZFGGARnxtjdlvtU7c?authuser=0",
+      "supports": "Google Maps place page: address and location",
+      "accessed": "2026-12-22"
+    }
+  ],
+  "verified_by": "Samin (delegated to Claude)",
+  "verified_on": "2026-12-22",
+  "updated": "2026-12-22",
+  "notes": "Pet, children and check-in policy not checked.",
+  "name_en": "Guest House Sun-Sui",
+  "name_jp": "鎌倉",
+  "categories": [
+    "anime-pilgrimage",
+    "general"
+  ],
+  "prefecture": "Kanagawa",
+  "city": "Kamakura",
+  "lat": 35.307505,
+  "lng": 139.5326203,
+  "coord_source": "maps-link",
+  "agoda_hotel_id": 59042063,
+  "guest_rating": {
+    "platform": "Agoda",
+    "score": 8.9,
+    "reviews": 337,
+    "source_url": "https://www.agoda.com/partners/partnersearch.aspx?hid=59042063"
+  },
+  "booking": {
+    "booking_url": null,
+    "agoda_url": "https://www.agoda.com/partners/partnersearch.aspx?hid=59042063",
+    "trip_url": null,
+    "hotels_url": null
+  },
+  "anime_ids": [
+    "slam-dunk"
+  ],
+  "listed_on_stay": false,
+  "is_capsule": false,
+  "gender_policy": "mixed",
+  "cluster_scores": [
+    {
+      "cluster_id": "c008",
+      "extra_direct": false
+    }
+  ],
+  "base_score": {
+    "D": 33.7,
+    "C": 11.4,
+    "A": 9.5,
+    "F": 0,
+    "R": 12.4,
+    "total": 67,
+    "computed_on": "2026-12-22"
+  }
+}
