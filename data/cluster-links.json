@@ -9232,6 +9232,10 @@
      "distance_km": 0.4
     },
     {
+     "hotel_id": "machi-jyu",
+     "distance_km": 0.4
+    },
+    {
      "hotel_id": "hotel-76783103",
      "distance_km": 0.5
     },
@@ -23306,6 +23310,10 @@
      "distance_km": 85.8
     },
     {
+     "hotel_id": "machi-jyu",
+     "distance_km": 85.8
+    },
+    {
      "hotel_id": "manga-art-hotel-tokyo",
      "distance_km": 85.8
     },
@@ -32769,6 +32777,10 @@
      "distance_km": 52.1
     },
     {
+     "hotel_id": "machi-jyu",
+     "distance_km": 52.1
+    },
+    {
      "hotel_id": "ryokan-hiyoshi",
      "distance_km": 52.1
     },
@@ -35893,6 +35905,10 @@
     },
     {
      "hotel_id": "hotel-38114383",
+     "distance_km": 70.2
+    },
+    {
+     "hotel_id": "machi-jyu",
      "distance_km": 70.2
     },
     {
@@ -40567,6 +40583,10 @@
      "distance_km": 38.4
     },
     {
+     "hotel_id": "machi-jyu",
+     "distance_km": 38.7
+    },
+    {
      "hotel_id": "numero-uno-tokyo",
      "distance_km": 38.8
     },
@@ -42496,6 +42516,10 @@
     },
     {
      "hotel_id": "blue-in-green",
+     "distance_km": 87.1
+    },
+    {
+     "hotel_id": "machi-jyu",
      "distance_km": 87.1
     },
     {
@@ -48037,6 +48061,10 @@
      "distance_km": 85
     },
     {
+     "hotel_id": "machi-jyu",
+     "distance_km": 85.3
+    },
+    {
      "hotel_id": "natural-farm-city-noen-hotel",
      "distance_km": 85.6
     },
@@ -51403,6 +51431,10 @@
     },
     {
      "hotel_id": "hataraco-living-chichibu-satellite",
+     "distance_km": 20.2
+    },
+    {
+     "hotel_id": "machi-jyu",
      "distance_km": 20.2
     },
     {
@@ -57102,6 +57134,10 @@
     {
      "hotel_id": "natural-farm-city-noen-hotel",
      "distance_km": 57.1
+    },
+    {
+     "hotel_id": "machi-jyu",
+     "distance_km": 57.2
     },
     {
      "hotel_id": "hataraco-living-chichibu-satellite",
@@ -67134,6 +67170,10 @@
     },
     {
      "hotel_id": "hotel-route-inn",
+     "distance_km": 54.8
+    },
+    {
+     "hotel_id": "machi-jyu",
      "distance_km": 54.8
     },
     {
@@ -149890,6 +149930,68 @@
     "cluster_id": "c054",
     "role": "reachable",
     "distance_km": 90.3,
+    "mode": "car_taxi"
+   }
+  ],
+  "machi-jyu": [
+   {
+    "cluster_id": "c011",
+    "role": "home",
+    "distance_km": 0.4,
+    "mode": "car_taxi"
+   },
+   {
+    "cluster_id": "c045",
+    "role": "home",
+    "distance_km": 20.2,
+    "mode": "car_taxi"
+   },
+   {
+    "cluster_id": "c035",
+    "role": "home",
+    "distance_km": 38.7,
+    "mode": "car_taxi"
+   },
+   {
+    "cluster_id": "c030",
+    "role": "home",
+    "distance_km": 52.1,
+    "mode": "car_taxi"
+   },
+   {
+    "cluster_id": "c063",
+    "role": "home",
+    "distance_km": 54.8,
+    "mode": "car_taxi"
+   },
+   {
+    "cluster_id": "c050",
+    "role": "home",
+    "distance_km": 57.2,
+    "mode": "car_taxi"
+   },
+   {
+    "cluster_id": "c031",
+    "role": "reachable",
+    "distance_km": 70.2,
+    "mode": "car_taxi"
+   },
+   {
+    "cluster_id": "c040",
+    "role": "reachable",
+    "distance_km": 85.3,
+    "mode": "car_taxi"
+   },
+   {
+    "cluster_id": "c018",
+    "role": "reachable",
+    "distance_km": 85.8,
+    "mode": "car_taxi"
+   },
+   {
+    "cluster_id": "c036",
+    "role": "reachable",
+    "distance_km": 87.1,
     "mode": "car_taxi"
    }
   ],

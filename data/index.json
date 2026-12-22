@@ -5,7 +5,7 @@
  "counts": {
   "anime": 25,
   "locations": 245,
-  "hotels": 2720,
+  "hotels": 2721,
   "events": 45,
   "walk_pairs": 889,
   "clusters": 75,
@@ -20,7 +20,7 @@
     "title_en": "Anohana: The Flower We Saw That Day",
     "title_jp": "あの日見た花の名前を僕達はまだ知らない。",
     "location_count": 6,
-    "hotel_count": 893,
+    "hotel_count": 894,
     "event_count": 2
    },
    {
@@ -28,7 +28,7 @@
     "title_en": "Attack on Titan",
     "title_jp": "進撃の巨人",
     "location_count": 5,
-    "hotel_count": 868,
+    "hotel_count": 869,
     "event_count": 1
    },
    {
@@ -52,7 +52,7 @@
     "title_en": "Demon Slayer: Kimetsu no Yaiba",
     "title_jp": "鬼滅の刃",
     "location_count": 16,
-    "hotel_count": 1590,
+    "hotel_count": 1591,
     "event_count": 3
    },
    {
@@ -100,7 +100,7 @@
     "title_en": "Laid-Back Camp",
     "title_jp": "ゆるキャン△",
     "location_count": 5,
-    "hotel_count": 698,
+    "hotel_count": 699,
     "event_count": 1
    },
    {
@@ -116,7 +116,7 @@
     "title_en": "Lucky Star",
     "title_jp": "らき☆すた",
     "location_count": 5,
-    "hotel_count": 817,
+    "hotel_count": 818,
     "event_count": 1
    },
    {
@@ -124,7 +124,7 @@
     "title_en": "My Neighbor Totoro",
     "title_jp": "となりのトトロ",
     "location_count": 4,
-    "hotel_count": 868,
+    "hotel_count": 869,
     "event_count": 1
    },
    {
@@ -132,7 +132,7 @@
     "title_en": "Naruto",
     "title_jp": "NARUTO -ナルト-",
     "location_count": 7,
-    "hotel_count": 1185,
+    "hotel_count": 1186,
     "event_count": 1
    },
    {
@@ -140,7 +140,7 @@
     "title_en": "Neon Genesis Evangelion",
     "title_jp": "新世紀エヴァンゲリオン",
     "location_count": 6,
-    "hotel_count": 1045,
+    "hotel_count": 1046,
     "event_count": 3
    },
    {
@@ -188,7 +188,7 @@
     "title_en": "Spirited Away",
     "title_jp": "千と千尋の神隠し",
     "location_count": 12,
-    "hotel_count": 1403,
+    "hotel_count": 1404,
     "event_count": 3
    },
    {
@@ -219,11 +219,11 @@
   "hotel_categories": [
    {
     "id": "anime-pilgrimage",
-    "count": 2672
+    "count": 2673
    },
    {
     "id": "general",
-    "count": 1426
+    "count": 1427
    },
    {
     "id": "ryokan",
@@ -360,12 +360,12 @@
     "count": 75
    },
    {
-    "id": "Tottori",
+    "id": "Saitama",
     "count": 74
    },
    {
-    "id": "Saitama",
-    "count": 73
+    "id": "Tottori",
+    "count": 74
    },
    {
     "id": "Gunma",
@@ -854,20 +854,20 @@
     "event_count": 1
    },
    {
+    "id": "Saitama/Chichibu",
+    "prefecture": "Saitama",
+    "city": "Chichibu",
+    "hotel_count": 19,
+    "location_count": 6,
+    "event_count": 3
+   },
+   {
     "id": "Okayama/Nagi",
     "prefecture": "Okayama",
     "city": "Nagi",
     "hotel_count": 23,
     "location_count": 1,
     "event_count": 0
-   },
-   {
-    "id": "Saitama/Chichibu",
-    "prefecture": "Saitama",
-    "city": "Chichibu",
-    "hotel_count": 18,
-    "location_count": 6,
-    "event_count": 3
    },
    {
     "id": "Tokyo/Setagaya",
@@ -11180,6 +11180,10 @@
     },
     {
      "hotel_id": "hataraco-living-chichibu-satellite",
+     "distance_km": 0.4
+    },
+    {
+     "hotel_id": "machi-jyu",
      "distance_km": 0.4
     },
     {
@@ -25257,6 +25261,10 @@
      "distance_km": 85.8
     },
     {
+     "hotel_id": "machi-jyu",
+     "distance_km": 85.8
+    },
+    {
      "hotel_id": "manga-art-hotel-tokyo",
      "distance_km": 85.8
     },
@@ -34720,6 +34728,10 @@
      "distance_km": 52.1
     },
     {
+     "hotel_id": "machi-jyu",
+     "distance_km": 52.1
+    },
+    {
      "hotel_id": "ryokan-hiyoshi",
      "distance_km": 52.1
     },
@@ -37844,6 +37856,10 @@
     },
     {
      "hotel_id": "hotel-38114383",
+     "distance_km": 70.2
+    },
+    {
+     "hotel_id": "machi-jyu",
      "distance_km": 70.2
     },
     {
@@ -42518,6 +42534,10 @@
      "distance_km": 38.4
     },
     {
+     "hotel_id": "machi-jyu",
+     "distance_km": 38.7
+    },
+    {
      "hotel_id": "numero-uno-tokyo",
      "distance_km": 38.8
     },
@@ -44447,6 +44467,10 @@
     },
     {
      "hotel_id": "blue-in-green",
+     "distance_km": 87.1
+    },
+    {
+     "hotel_id": "machi-jyu",
      "distance_km": 87.1
     },
     {
@@ -49988,6 +50012,10 @@
      "distance_km": 85
     },
     {
+     "hotel_id": "machi-jyu",
+     "distance_km": 85.3
+    },
+    {
      "hotel_id": "natural-farm-city-noen-hotel",
      "distance_km": 85.6
     },
@@ -53354,6 +53382,10 @@
     },
     {
      "hotel_id": "hataraco-living-chichibu-satellite",
+     "distance_km": 20.2
+    },
+    {
+     "hotel_id": "machi-jyu",
      "distance_km": 20.2
     },
     {
@@ -59053,6 +59085,10 @@
     {
      "hotel_id": "natural-farm-city-noen-hotel",
      "distance_km": 57.1
+    },
+    {
+     "hotel_id": "machi-jyu",
+     "distance_km": 57.2
     },
     {
      "hotel_id": "hataraco-living-chichibu-satellite",
@@ -69085,6 +69121,10 @@
     },
     {
      "hotel_id": "hotel-route-inn",
+     "distance_km": 54.8
+    },
+    {
+     "hotel_id": "machi-jyu",
      "distance_km": 54.8
     },
     {
@@ -80744,6 +80784,7 @@
     "livemax-resort-kusatsu-onsen",
     "luana-shibuya",
     "lucky-hostel",
+    "machi-jyu",
     "maebashi-hotel-cinquante",
     "manga-art-hotel-tokyo",
     "manza-kogen-hotel",
@@ -81630,6 +81671,7 @@
     "livemax-resort-izu-shimoda",
     "luana-shibuya",
     "lucky-hostel",
+    "machi-jyu",
     "magokoro-guesthouse-iida",
     "magome-chaya",
     "marroad-inn-hachioji",
@@ -83834,6 +83876,7 @@
     "luana-shibuya",
     "lucky-hostel",
     "m-s-hotel-sanjo-wakoku",
+    "machi-jyu",
     "machiyado-matsumura",
     "maebashi-hotel-cinquante",
     "maison-fushimi",
@@ -86532,6 +86575,7 @@
     "livemax-resort-kusatsu-onsen",
     "luana-shibuya",
     "lucky-hostel",
+    "machi-jyu",
     "machi-yard",
     "maebashi-hotel-cinquante",
     "magokoro-guesthouse-iida",
@@ -87434,6 +87478,7 @@
     "livemax-resort-kinugawa",
     "luana-shibuya",
     "lucky-hostel",
+    "machi-jyu",
     "maebashi-hotel-cinquante",
     "manga-art-hotel-tokyo",
     "marroad-inn-hachioji",
@@ -88326,6 +88371,7 @@
     "livemax-resort-hakone-sengokuhara",
     "luana-shibuya",
     "lucky-hostel",
+    "machi-jyu",
     "maebashi-hotel-cinquante",
     "manga-art-hotel-tokyo",
     "marroad-inn-hachioji",
@@ -89411,6 +89457,7 @@
     "luana-shibuya",
     "lucky-hostel",
     "m-s-hotel-sanjo-wakoku",
+    "machi-jyu",
     "machiyado-matsumura",
     "magokoro-guesthouse-iida",
     "magome-chaya",
@@ -90510,6 +90557,7 @@
     "livemax-resort-miyahamaonsen-ocean",
     "luana-shibuya",
     "lucky-hostel",
+    "machi-jyu",
     "magokoro-guesthouse-iida",
     "manga-art-hotel-tokyo",
     "marroad-inn-hachioji",
@@ -93157,6 +93205,7 @@
     "livemax-resort-miyahamaonsen-ocean",
     "luana-shibuya",
     "lucky-hostel",
+    "machi-jyu",
     "machi-yard",
     "maebashi-hotel-cinquante",
     "magokoro-guesthouse-iida",
@@ -96437,7 +96486,7 @@
    "cluster_ids": [
     "c011"
    ],
-   "cluster_hotel_count": 893,
+   "cluster_hotel_count": 894,
    "events": [
     "anohana-15th-anniversary-stamp-rally-chichibu",
     "chichibu-night-festival",
@@ -96669,7 +96718,7 @@
    "cluster_ids": [
     "c011"
    ],
-   "cluster_hotel_count": 893,
+   "cluster_hotel_count": 894,
    "events": [
     "anohana-15th-anniversary-stamp-rally-chichibu",
     "chichibu-night-festival",
@@ -96923,7 +96972,7 @@
    "cluster_ids": [
     "c030"
    ],
-   "cluster_hotel_count": 817,
+   "cluster_hotel_count": 818,
    "events": [
     "ashikaga-flower-park-lightup"
    ]
@@ -96979,7 +97028,7 @@
    "cluster_ids": [
     "c036"
    ],
-   "cluster_hotel_count": 177,
+   "cluster_hotel_count": 178,
    "events": [
     "shirane-jinja-matsuri"
    ]
@@ -97065,7 +97114,7 @@
    "cluster_ids": [
     "c045"
    ],
-   "cluster_hotel_count": 901,
+   "cluster_hotel_count": 902,
    "events": []
   },
   {
@@ -97511,7 +97560,7 @@
    "cluster_ids": [
     "c031"
    ],
-   "cluster_hotel_count": 607,
+   "cluster_hotel_count": 608,
    "events": []
   },
   {
@@ -97614,7 +97663,7 @@
    "cluster_ids": [
     "c031"
    ],
-   "cluster_hotel_count": 607,
+   "cluster_hotel_count": 608,
    "events": []
   },
   {
@@ -98095,7 +98144,7 @@
    "cluster_ids": [
     "c018"
    ],
-   "cluster_hotel_count": 855,
+   "cluster_hotel_count": 856,
    "events": []
   },
   {
@@ -98122,7 +98171,7 @@
    "cluster_ids": [
     "c040"
    ],
-   "cluster_hotel_count": 848,
+   "cluster_hotel_count": 849,
    "events": []
   },
   {
@@ -98148,7 +98197,7 @@
    "cluster_ids": [
     "c040"
    ],
-   "cluster_hotel_count": 848,
+   "cluster_hotel_count": 849,
    "events": []
   },
   {
@@ -98370,7 +98419,7 @@
    "cluster_ids": [
     "c011"
    ],
-   "cluster_hotel_count": 893,
+   "cluster_hotel_count": 894,
    "events": [
     "anohana-15th-anniversary-stamp-rally-chichibu",
     "chichibu-night-festival",
@@ -98401,7 +98450,7 @@
    "cluster_ids": [
     "c011"
    ],
-   "cluster_hotel_count": 893,
+   "cluster_hotel_count": 894,
    "events": [
     "anohana-15th-anniversary-stamp-rally-chichibu",
     "chichibu-night-festival",
@@ -98977,7 +99026,7 @@
    "cluster_ids": [
     "c050"
    ],
-   "cluster_hotel_count": 304,
+   "cluster_hotel_count": 305,
    "events": []
   },
   {
@@ -99116,7 +99165,7 @@
    "cluster_ids": [
     "c031"
    ],
-   "cluster_hotel_count": 607,
+   "cluster_hotel_count": 608,
    "events": []
   },
   {
@@ -100464,7 +100513,7 @@
    "cluster_ids": [
     "c035"
    ],
-   "cluster_hotel_count": 868,
+   "cluster_hotel_count": 869,
    "events": []
   },
   {
@@ -100572,7 +100621,7 @@
    "cluster_ids": [
     "c030"
    ],
-   "cluster_hotel_count": 817,
+   "cluster_hotel_count": 818,
    "events": [
     "lucky-star-sunomiya-stamp-rally"
    ]
@@ -100680,7 +100729,7 @@
    "cluster_ids": [
     "c035"
    ],
-   "cluster_hotel_count": 868,
+   "cluster_hotel_count": 869,
    "events": []
   },
   {
@@ -100785,7 +100834,7 @@
    "cluster_ids": [
     "c018"
    ],
-   "cluster_hotel_count": 855,
+   "cluster_hotel_count": 856,
    "events": []
   },
   {
@@ -101603,7 +101652,7 @@
    "cluster_ids": [
     "c031"
    ],
-   "cluster_hotel_count": 607,
+   "cluster_hotel_count": 608,
    "events": []
   },
   {
@@ -102109,7 +102158,7 @@
    "cluster_ids": [
     "c036"
    ],
-   "cluster_hotel_count": 177,
+   "cluster_hotel_count": 178,
    "events": []
   },
   {
@@ -102549,7 +102598,7 @@
    "cluster_ids": [
     "c011"
    ],
-   "cluster_hotel_count": 893,
+   "cluster_hotel_count": 894,
    "events": [
     "anohana-15th-anniversary-stamp-rally-chichibu",
     "chichibu-night-festival",
@@ -102808,7 +102857,7 @@
    "cluster_ids": [
     "c018"
    ],
-   "cluster_hotel_count": 855,
+   "cluster_hotel_count": 856,
    "events": []
   },
   {
@@ -103223,7 +103272,7 @@
    "cluster_ids": [
     "c030"
    ],
-   "cluster_hotel_count": 817,
+   "cluster_hotel_count": 818,
    "events": [
     "lucky-star-sunomiya-stamp-rally"
    ]
@@ -103817,7 +103866,7 @@
    "cluster_ids": [
     "c031"
    ],
-   "cluster_hotel_count": 607,
+   "cluster_hotel_count": 608,
    "events": []
   },
   {
@@ -104605,7 +104654,7 @@
    "cluster_ids": [
     "c063"
    ],
-   "cluster_hotel_count": 447,
+   "cluster_hotel_count": 448,
    "events": []
   },
   {
@@ -104703,7 +104752,7 @@
    "cluster_ids": [
     "c031"
    ],
-   "cluster_hotel_count": 607,
+   "cluster_hotel_count": 608,
    "events": []
   },
   {
@@ -105177,7 +105226,7 @@
    "cluster_ids": [
     "c036"
    ],
-   "cluster_hotel_count": 177,
+   "cluster_hotel_count": 178,
    "events": []
   },
   {
@@ -105594,7 +105643,7 @@
    "cluster_ids": [
     "c035"
    ],
-   "cluster_hotel_count": 868,
+   "cluster_hotel_count": 869,
    "events": []
   },
   {
@@ -106260,7 +106309,7 @@
    "cluster_ids": [
     "c011"
    ],
-   "cluster_hotel_count": 893,
+   "cluster_hotel_count": 894,
    "events": [
     "anohana-15th-anniversary-stamp-rally-chichibu",
     "chichibu-night-festival",
@@ -106380,7 +106429,7 @@
    "cluster_ids": [
     "c018"
    ],
-   "cluster_hotel_count": 855,
+   "cluster_hotel_count": 856,
    "events": []
   },
   {
@@ -106407,7 +106456,7 @@
    "cluster_ids": [
     "c035"
    ],
-   "cluster_hotel_count": 868,
+   "cluster_hotel_count": 869,
    "events": []
   },
   {
@@ -107094,7 +107143,7 @@
    "cluster_ids": [
     "c030"
    ],
-   "cluster_hotel_count": 817,
+   "cluster_hotel_count": 818,
    "events": [
     "lucky-star-sunomiya-stamp-rally"
    ]
@@ -107123,7 +107172,7 @@
    "cluster_ids": [
     "c030"
    ],
-   "cluster_hotel_count": 817,
+   "cluster_hotel_count": 818,
    "events": [
     "lucky-star-sunomiya-stamp-rally"
    ]
@@ -107152,7 +107201,7 @@
    "cluster_ids": [
     "c030"
    ],
-   "cluster_hotel_count": 817,
+   "cluster_hotel_count": 818,
    "events": [
     "lucky-star-sunomiya-stamp-rally"
    ]
@@ -284449,6 +284498,131 @@
    "pet_friendly": false,
    "allows_children": true,
    "children_note": "Agoda lists children of any age as welcome.",
+   "is_capsule": false,
+   "gender_policy": "mixed"
+  },
+  {
+   "id": "machi-jyu",
+   "name_en": "Machi Jyu",
+   "name_jp": "町住客室 秩父宿",
+   "page": null,
+   "listed_on_stay": false,
+   "categories": [
+    "anime-pilgrimage",
+    "general"
+   ],
+   "interests": [],
+   "prefecture": "Saitama",
+   "city": "Chichibu",
+   "neighbourhood": null,
+   "lat": 35.999785599999996,
+   "lng": 139.08110059999998,
+   "price_note": null,
+   "amenities": [],
+   "guest_rating": {
+    "platform": "Agoda",
+    "score": 9.3,
+    "reviews": 282,
+    "source_url": "https://www.agoda.com/partners/partnersearch.aspx?hid=47415629"
+   },
+   "base_score": {
+    "D": 34.8,
+    "C": 8.6,
+    "A": 16,
+    "F": 0,
+    "R": 14.1,
+    "total": 73.5,
+    "computed_on": "2026-12-22"
+   },
+   "anime_ids": [
+    "anohana"
+   ],
+   "nearby_anime_ids": [],
+   "clusters": [
+    {
+     "cluster_id": "c011",
+     "role": "home",
+     "distance_km": 0.4,
+     "mode": "car_taxi",
+     "mood_user": null,
+     "mood_claude": null,
+     "extra_points": 0,
+     "extra_direct": false
+    },
+    {
+     "cluster_id": "c045",
+     "role": "home",
+     "distance_km": 20.2,
+     "mode": "car_taxi"
+    },
+    {
+     "cluster_id": "c035",
+     "role": "home",
+     "distance_km": 38.7,
+     "mode": "car_taxi"
+    },
+    {
+     "cluster_id": "c030",
+     "role": "home",
+     "distance_km": 52.1,
+     "mode": "car_taxi"
+    },
+    {
+     "cluster_id": "c063",
+     "role": "home",
+     "distance_km": 54.8,
+     "mode": "car_taxi"
+    },
+    {
+     "cluster_id": "c050",
+     "role": "home",
+     "distance_km": 57.2,
+     "mode": "car_taxi"
+    },
+    {
+     "cluster_id": "c031",
+     "role": "reachable",
+     "distance_km": 70.2,
+     "mode": "car_taxi"
+    },
+    {
+     "cluster_id": "c040",
+     "role": "reachable",
+     "distance_km": 85.3,
+     "mode": "car_taxi"
+    },
+    {
+     "cluster_id": "c018",
+     "role": "reachable",
+     "distance_km": 85.8,
+     "mode": "car_taxi"
+    },
+    {
+     "cluster_id": "c036",
+     "role": "reachable",
+     "distance_km": 87.1,
+     "mode": "car_taxi"
+    }
+   ],
+   "cluster_anime_ids": [
+    "anohana",
+    "attack-on-titan",
+    "demon-slayer",
+    "laid-back-camp",
+    "lucky-star",
+    "my-neighbor-totoro",
+    "naruto",
+    "neon-genesis-evangelion",
+    "spirited-away"
+   ],
+   "locations": [],
+   "booking": {
+    "booking_url": null,
+    "agoda_url": "https://www.agoda.com/partners/partnersearch.aspx?hid=47415629",
+    "trip_url": null,
+    "hotels_url": null
+   },
+   "agoda_hotel_id": 47415629,
    "is_capsule": false,
    "gender_policy": "mixed"
   },
