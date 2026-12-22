@@ -24521,6 +24521,10 @@
      "distance_km": 8.1
     },
     {
+     "hotel_id": "okuamagase-onsen-ohana",
+     "distance_km": 10.8
+    },
+    {
      "hotel_id": "tsuetate-kanko-hotel-hizenya",
      "distance_km": 13
     },
@@ -28939,6 +28943,10 @@
      "distance_km": 63.9
     },
     {
+     "hotel_id": "okuamagase-onsen-ohana",
+     "distance_km": 63.9
+    },
+    {
      "hotel_id": "ryokan-sauna-yorozuya-hita",
      "distance_km": 63.9
     },
@@ -29929,6 +29937,10 @@
     {
      "hotel_id": "yunohira-onsen-ryokan-kamiyanagiya",
      "distance_km": 42.8
+    },
+    {
+     "hotel_id": "okuamagase-onsen-ohana",
+     "distance_km": 43
     },
     {
      "hotel_id": "yunohira-onsen-ryokan-yamashiroya",
@@ -37074,6 +37086,10 @@
     },
     {
      "hotel_id": "hanare-yado-yamasaki",
+     "distance_km": 18.1
+    },
+    {
+     "hotel_id": "okuamagase-onsen-ohana",
      "distance_km": 18.1
     },
     {
@@ -71832,6 +71848,10 @@
      "distance_km": 79.7
     },
     {
+     "hotel_id": "okuamagase-onsen-ohana",
+     "distance_km": 79.8
+    },
+    {
      "hotel_id": "ryokan-hatago-konokura",
      "distance_km": 80.4
     },
@@ -72453,6 +72473,10 @@
     {
      "hotel_id": "yamakawa-onsen-kosugian",
      "distance_km": 39.7
+    },
+    {
+     "hotel_id": "okuamagase-onsen-ohana",
+     "distance_km": 40.2
     },
     {
      "hotel_id": "kurokawa-onsen-iyashi-no-sato-kiyashiki",
@@ -73594,6 +73618,10 @@
     {
      "hotel_id": "teriha-spa-resort",
      "distance_km": 54.5
+    },
+    {
+     "hotel_id": "okuamagase-onsen-ohana",
+     "distance_km": 55.8
     },
     {
      "hotel_id": "aso-uchinomaki-onsen-yumeoiso",
@@ -155341,6 +155369,50 @@
     "cluster_id": "c054",
     "role": "reachable",
     "distance_km": 90.2,
+    "mode": "car_taxi"
+   }
+  ],
+  "okuamagase-onsen-ohana": [
+   {
+    "cluster_id": "c020",
+    "role": "home",
+    "distance_km": 10.8,
+    "mode": "car_taxi"
+   },
+   {
+    "cluster_id": "c033",
+    "role": "home",
+    "distance_km": 18.1,
+    "mode": "car_taxi"
+   },
+   {
+    "cluster_id": "c070",
+    "role": "home",
+    "distance_km": 40.2,
+    "mode": "car_taxi"
+   },
+   {
+    "cluster_id": "c028",
+    "role": "home",
+    "distance_km": 43,
+    "mode": "car_taxi"
+   },
+   {
+    "cluster_id": "c071",
+    "role": "home",
+    "distance_km": 55.8,
+    "mode": "car_taxi"
+   },
+   {
+    "cluster_id": "c026",
+    "role": "home",
+    "distance_km": 63.9,
+    "mode": "car_taxi"
+   },
+   {
+    "cluster_id": "c069",
+    "role": "reachable",
+    "distance_km": 79.8,
     "mode": "car_taxi"
    }
   ],

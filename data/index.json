@@ -5,7 +5,7 @@
  "counts": {
   "anime": 25,
   "locations": 245,
-  "hotels": 2679,
+  "hotels": 2680,
   "events": 45,
   "walk_pairs": 889,
   "clusters": 75,
@@ -28,7 +28,7 @@
     "title_en": "Attack on Titan",
     "title_jp": "進撃の巨人",
     "location_count": 5,
-    "hotel_count": 852,
+    "hotel_count": 853,
     "event_count": 1
    },
    {
@@ -52,7 +52,7 @@
     "title_en": "Demon Slayer: Kimetsu no Yaiba",
     "title_jp": "鬼滅の刃",
     "location_count": 16,
-    "hotel_count": 1562,
+    "hotel_count": 1563,
     "event_count": 3
    },
    {
@@ -140,7 +140,7 @@
     "title_en": "Neon Genesis Evangelion",
     "title_jp": "新世紀エヴァンゲリオン",
     "location_count": 6,
-    "hotel_count": 1027,
+    "hotel_count": 1028,
     "event_count": 3
    },
    {
@@ -148,7 +148,7 @@
     "title_en": "One Piece",
     "title_jp": "ONE PIECE",
     "location_count": 8,
-    "hotel_count": 230,
+    "hotel_count": 231,
     "event_count": 1
    },
    {
@@ -196,7 +196,7 @@
     "title_en": "Suzume",
     "title_jp": "すずめの戸締まり",
     "location_count": 10,
-    "hotel_count": 987,
+    "hotel_count": 988,
     "event_count": 0
    },
    {
@@ -219,7 +219,7 @@
   "hotel_categories": [
    {
     "id": "anime-pilgrimage",
-    "count": 2631
+    "count": 2632
    },
    {
     "id": "general",
@@ -227,7 +227,7 @@
    },
    {
     "id": "ryokan",
-    "count": 1007
+    "count": 1008
    },
    {
     "id": "character-themed",
@@ -316,11 +316,11 @@
     "count": 171
    },
    {
-    "id": "Hokkaido",
-    "count": 116
+    "id": "Oita",
+    "count": 117
    },
    {
-    "id": "Oita",
+    "id": "Hokkaido",
     "count": 116
    },
    {
@@ -750,6 +750,14 @@
     "event_count": 1
    },
    {
+    "id": "Oita/Hita",
+    "prefecture": "Oita",
+    "city": "Hita",
+    "hotel_count": 30,
+    "location_count": 4,
+    "event_count": 1
+   },
+   {
     "id": "Tokyo/Bunkyo",
     "prefecture": "Tokyo",
     "city": "Bunkyo",
@@ -772,14 +780,6 @@
     "hotel_count": 32,
     "location_count": 1,
     "event_count": 0
-   },
-   {
-    "id": "Oita/Hita",
-    "prefecture": "Oita",
-    "city": "Hita",
-    "hotel_count": 29,
-    "location_count": 4,
-    "event_count": 1
    },
    {
     "id": "Kumamoto/Kumamoto",
@@ -26472,6 +26472,10 @@
      "distance_km": 8.1
     },
     {
+     "hotel_id": "okuamagase-onsen-ohana",
+     "distance_km": 10.8
+    },
+    {
      "hotel_id": "tsuetate-kanko-hotel-hizenya",
      "distance_km": 13
     },
@@ -30890,6 +30894,10 @@
      "distance_km": 63.9
     },
     {
+     "hotel_id": "okuamagase-onsen-ohana",
+     "distance_km": 63.9
+    },
+    {
      "hotel_id": "ryokan-sauna-yorozuya-hita",
      "distance_km": 63.9
     },
@@ -31880,6 +31888,10 @@
     {
      "hotel_id": "yunohira-onsen-ryokan-kamiyanagiya",
      "distance_km": 42.8
+    },
+    {
+     "hotel_id": "okuamagase-onsen-ohana",
+     "distance_km": 43
     },
     {
      "hotel_id": "yunohira-onsen-ryokan-yamashiroya",
@@ -39025,6 +39037,10 @@
     },
     {
      "hotel_id": "hanare-yado-yamasaki",
+     "distance_km": 18.1
+    },
+    {
+     "hotel_id": "okuamagase-onsen-ohana",
      "distance_km": 18.1
     },
     {
@@ -73783,6 +73799,10 @@
      "distance_km": 79.7
     },
     {
+     "hotel_id": "okuamagase-onsen-ohana",
+     "distance_km": 79.8
+    },
+    {
      "hotel_id": "ryokan-hatago-konokura",
      "distance_km": 80.4
     },
@@ -74404,6 +74424,10 @@
     {
      "hotel_id": "yamakawa-onsen-kosugian",
      "distance_km": 39.7
+    },
+    {
+     "hotel_id": "okuamagase-onsen-ohana",
+     "distance_km": 40.2
     },
     {
      "hotel_id": "kurokawa-onsen-iyashi-no-sato-kiyashiki",
@@ -75545,6 +75569,10 @@
     {
      "hotel_id": "teriha-spa-resort",
      "distance_km": 54.5
+    },
+    {
+     "hotel_id": "okuamagase-onsen-ohana",
+     "distance_km": 55.8
     },
     {
      "hotel_id": "aso-uchinomaki-onsen-yumeoiso",
@@ -80398,6 +80426,7 @@
     "ohmachi-junxion",
     "oigawa-railway-kawane-onsen-hotel",
     "oiso-prince-hotel",
+    "okuamagase-onsen-ohana",
     "okubo-hotel-hawaii",
     "okuhita-onsen-umehibiki",
     "omoloso-hostel",
@@ -82629,6 +82658,7 @@
     "ohmachi-junxion",
     "oiso-prince-hotel",
     "oki-s-inn",
+    "okuamagase-onsen-ohana",
     "okubo-hotel-hawaii",
     "okuhita-onsen-umehibiki",
     "okuikaho-ryotei-kaichoro-ryokan",
@@ -89143,6 +89173,7 @@
     "ohmachi-junxion",
     "oigawa-railway-kawane-onsen-hotel",
     "oiso-prince-hotel",
+    "okuamagase-onsen-ohana",
     "okubo-hotel-hawaii",
     "okuhita-onsen-umehibiki",
     "olympic-inn-azabu",
@@ -89655,6 +89686,7 @@
     "mikuma-hotel",
     "minami-aso-luna-observatory-auberge-mori-no-atelier",
     "morizane-onsen-yasuragi-no-sato-yamakuni",
+    "okuamagase-onsen-ohana",
     "okuhita-onsen-umehibiki",
     "omoloso-hostel",
     "onsen-yado-hamayu-nagi",
@@ -92907,6 +92939,7 @@
     "ofunato-plaza-hotel",
     "ogal-inn",
     "ogikubo-tombo-hotel",
+    "okuamagase-onsen-ohana",
     "okubo-hotel-hawaii",
     "okuhita-onsen-umehibiki",
     "okutsu-hot-spring-komeyaclub-okutsu",
@@ -94767,7 +94800,7 @@
    "cluster_ids": [
     "c020"
    ],
-   "cluster_hotel_count": 258,
+   "cluster_hotel_count": 259,
    "events": [
     "shingeki-no-hita-stamp-rally"
    ]
@@ -94979,7 +95012,7 @@
    "cluster_ids": [
     "c070"
    ],
-   "cluster_hotel_count": 249,
+   "cluster_hotel_count": 250,
    "events": []
   },
   {
@@ -95071,7 +95104,7 @@
    "cluster_ids": [
     "c026"
    ],
-   "cluster_hotel_count": 230,
+   "cluster_hotel_count": 231,
    "events": []
   },
   {
@@ -95098,7 +95131,7 @@
    "cluster_ids": [
     "c033"
    ],
-   "cluster_hotel_count": 255,
+   "cluster_hotel_count": 256,
    "events": []
   },
   {
@@ -95298,7 +95331,7 @@
    "cluster_ids": [
     "c026"
    ],
-   "cluster_hotel_count": 230,
+   "cluster_hotel_count": 231,
    "events": []
   },
   {
@@ -95524,7 +95557,7 @@
    "cluster_ids": [
     "c071"
    ],
-   "cluster_hotel_count": 239,
+   "cluster_hotel_count": 240,
    "events": []
   },
   {
@@ -95578,7 +95611,7 @@
    "cluster_ids": [
     "c070"
    ],
-   "cluster_hotel_count": 249,
+   "cluster_hotel_count": 250,
    "events": []
   },
   {
@@ -96055,7 +96088,7 @@
    "cluster_ids": [
     "c028"
    ],
-   "cluster_hotel_count": 229,
+   "cluster_hotel_count": 230,
    "events": []
   },
   {
@@ -97816,7 +97849,7 @@
    "cluster_ids": [
     "c026"
    ],
-   "cluster_hotel_count": 230,
+   "cluster_hotel_count": 231,
    "events": []
   },
   {
@@ -98977,7 +99010,7 @@
    "cluster_ids": [
     "c069"
    ],
-   "cluster_hotel_count": 188,
+   "cluster_hotel_count": 189,
    "events": [
     "ube-machijuu-evangelion"
    ]
@@ -99086,7 +99119,7 @@
    "cluster_ids": [
     "c026"
    ],
-   "cluster_hotel_count": 230,
+   "cluster_hotel_count": 231,
    "events": []
   },
   {
@@ -99139,7 +99172,7 @@
    "cluster_ids": [
     "c033"
    ],
-   "cluster_hotel_count": 255,
+   "cluster_hotel_count": 256,
    "events": []
   },
   {
@@ -99343,7 +99376,7 @@
    "cluster_ids": [
     "c020"
    ],
-   "cluster_hotel_count": 258,
+   "cluster_hotel_count": 259,
    "events": [
     "shingeki-no-hita-stamp-rally"
    ]
@@ -99558,7 +99591,7 @@
    "cluster_ids": [
     "c026"
    ],
-   "cluster_hotel_count": 230,
+   "cluster_hotel_count": 231,
    "events": []
   },
   {
@@ -101093,7 +101126,7 @@
    "cluster_ids": [
     "c020"
    ],
-   "cluster_hotel_count": 258,
+   "cluster_hotel_count": 259,
    "events": [
     "shingeki-no-hita-stamp-rally"
    ]
@@ -101566,7 +101599,7 @@
    "cluster_ids": [
     "c026"
    ],
-   "cluster_hotel_count": 230,
+   "cluster_hotel_count": 231,
    "events": []
   },
   {
@@ -102826,7 +102859,7 @@
    "cluster_ids": [
     "c020"
    ],
-   "cluster_hotel_count": 258,
+   "cluster_hotel_count": 259,
    "events": [
     "shingeki-no-hita-stamp-rally"
    ]
@@ -103889,7 +103922,7 @@
    "cluster_ids": [
     "c028"
    ],
-   "cluster_hotel_count": 229,
+   "cluster_hotel_count": 230,
    "events": [
     "kurokawa-onsen-kanshasai"
    ]
@@ -103999,7 +104032,7 @@
    "cluster_ids": [
     "c033"
    ],
-   "cluster_hotel_count": 255,
+   "cluster_hotel_count": 256,
    "events": []
   },
   {
@@ -105139,7 +105172,7 @@
    "cluster_ids": [
     "c069"
    ],
-   "cluster_hotel_count": 188,
+   "cluster_hotel_count": 189,
    "events": [
     "ube-machijuu-evangelion"
    ]
@@ -105456,7 +105489,7 @@
    "cluster_ids": [
     "c028"
    ],
-   "cluster_hotel_count": 229,
+   "cluster_hotel_count": 230,
    "events": []
   },
   {
@@ -105746,7 +105779,7 @@
    "cluster_ids": [
     "c071"
    ],
-   "cluster_hotel_count": 239,
+   "cluster_hotel_count": 240,
    "events": []
   },
   {
@@ -105936,7 +105969,7 @@
    "cluster_ids": [
     "c033"
    ],
-   "cluster_hotel_count": 255,
+   "cluster_hotel_count": 256,
    "events": []
   }
  ],
@@ -299876,6 +299909,112 @@
    "pet_friendly": false,
    "allows_children": false,
    "children_note": "Agoda house rules state that children are not allowed at this property. Agoda adds: cots are not available; extra beds are not available.",
+   "is_capsule": false,
+   "gender_policy": "mixed"
+  },
+  {
+   "id": "okuamagase-onsen-ohana",
+   "name_en": "Okuamagase Onsen Ohana",
+   "name_jp": null,
+   "page": null,
+   "listed_on_stay": false,
+   "categories": [
+    "anime-pilgrimage",
+    "ryokan"
+   ],
+   "interests": [],
+   "prefecture": "Oita",
+   "city": "Hita",
+   "neighbourhood": null,
+   "lat": 33.2648856,
+   "lng": 131.0653443,
+   "price_note": null,
+   "amenities": [],
+   "guest_rating": {
+    "platform": "Agoda",
+    "score": 9,
+    "reviews": 91,
+    "source_url": "https://www.agoda.com/h94606318/hotel/hita-jp.html"
+   },
+   "base_score": {
+    "D": 29.6,
+    "C": 1,
+    "A": 8,
+    "F": 0,
+    "R": 10.8,
+    "total": 49.4,
+    "computed_on": "2026-12-22"
+   },
+   "anime_ids": [
+    "attack-on-titan"
+   ],
+   "nearby_anime_ids": [],
+   "clusters": [
+    {
+     "cluster_id": "c020",
+     "role": "home",
+     "distance_km": 10.8,
+     "mode": "car_taxi",
+     "mood_user": null,
+     "mood_claude": null,
+     "extra_points": 3,
+     "extra_direct": false
+    },
+    {
+     "cluster_id": "c033",
+     "role": "home",
+     "distance_km": 18.1,
+     "mode": "car_taxi"
+    },
+    {
+     "cluster_id": "c070",
+     "role": "home",
+     "distance_km": 40.2,
+     "mode": "car_taxi"
+    },
+    {
+     "cluster_id": "c028",
+     "role": "home",
+     "distance_km": 43,
+     "mode": "car_taxi"
+    },
+    {
+     "cluster_id": "c071",
+     "role": "home",
+     "distance_km": 55.8,
+     "mode": "car_taxi"
+    },
+    {
+     "cluster_id": "c026",
+     "role": "home",
+     "distance_km": 63.9,
+     "mode": "car_taxi"
+    },
+    {
+     "cluster_id": "c069",
+     "role": "reachable",
+     "distance_km": 79.8,
+     "mode": "car_taxi"
+    }
+   ],
+   "cluster_anime_ids": [
+    "attack-on-titan",
+    "demon-slayer",
+    "neon-genesis-evangelion",
+    "one-piece",
+    "suzume"
+   ],
+   "locations": [],
+   "booking": {
+    "booking_url": null,
+    "agoda_url": "https://www.agoda.com/h94606318/hotel/hita-jp.html",
+    "trip_url": null,
+    "hotels_url": null
+   },
+   "agoda_hotel_id": 94662046,
+   "pet_friendly": false,
+   "allows_children": true,
+   "children_note": "Agoda lists children of any age as welcome.",
    "is_capsule": false,
    "gender_policy": "mixed"
   },
