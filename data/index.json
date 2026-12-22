@@ -5,7 +5,7 @@
  "counts": {
   "anime": 25,
   "locations": 245,
-  "hotels": 2721,
+  "hotels": 2730,
   "events": 45,
   "walk_pairs": 889,
   "clusters": 75,
@@ -20,7 +20,7 @@
     "title_en": "Anohana: The Flower We Saw That Day",
     "title_jp": "あの日見た花の名前を僕達はまだ知らない。",
     "location_count": 6,
-    "hotel_count": 894,
+    "hotel_count": 899,
     "event_count": 2
    },
    {
@@ -28,7 +28,7 @@
     "title_en": "Attack on Titan",
     "title_jp": "進撃の巨人",
     "location_count": 5,
-    "hotel_count": 869,
+    "hotel_count": 873,
     "event_count": 1
    },
    {
@@ -36,7 +36,7 @@
     "title_en": "Bocchi the Rock!",
     "title_jp": "ぼっち・ざ・ろっく！",
     "location_count": 5,
-    "hotel_count": 417,
+    "hotel_count": 419,
     "event_count": 1
    },
    {
@@ -44,7 +44,7 @@
     "title_en": "Death Note",
     "title_jp": "デスノート",
     "location_count": 7,
-    "hotel_count": 400,
+    "hotel_count": 402,
     "event_count": 0
    },
    {
@@ -52,7 +52,7 @@
     "title_en": "Demon Slayer: Kimetsu no Yaiba",
     "title_jp": "鬼滅の刃",
     "location_count": 16,
-    "hotel_count": 1591,
+    "hotel_count": 1597,
     "event_count": 3
    },
    {
@@ -68,7 +68,7 @@
     "title_en": "Girls und Panzer",
     "title_jp": "ガールズ&パンツァー",
     "location_count": 8,
-    "hotel_count": 303,
+    "hotel_count": 304,
     "event_count": 2
    },
    {
@@ -84,7 +84,7 @@
     "title_en": "Jujutsu Kaisen",
     "title_jp": "呪術廻戦",
     "location_count": 5,
-    "hotel_count": 400,
+    "hotel_count": 402,
     "event_count": 1
    },
    {
@@ -92,7 +92,7 @@
     "title_en": "K-On!",
     "title_jp": "けいおん！",
     "location_count": 5,
-    "hotel_count": 329,
+    "hotel_count": 330,
     "event_count": 1
    },
    {
@@ -100,7 +100,7 @@
     "title_en": "Laid-Back Camp",
     "title_jp": "ゆるキャン△",
     "location_count": 5,
-    "hotel_count": 699,
+    "hotel_count": 703,
     "event_count": 1
    },
    {
@@ -116,7 +116,7 @@
     "title_en": "Lucky Star",
     "title_jp": "らき☆すた",
     "location_count": 5,
-    "hotel_count": 818,
+    "hotel_count": 821,
     "event_count": 1
    },
    {
@@ -124,7 +124,7 @@
     "title_en": "My Neighbor Totoro",
     "title_jp": "となりのトトロ",
     "location_count": 4,
-    "hotel_count": 869,
+    "hotel_count": 873,
     "event_count": 1
    },
    {
@@ -132,7 +132,7 @@
     "title_en": "Naruto",
     "title_jp": "NARUTO -ナルト-",
     "location_count": 7,
-    "hotel_count": 1186,
+    "hotel_count": 1191,
     "event_count": 1
    },
    {
@@ -140,7 +140,7 @@
     "title_en": "Neon Genesis Evangelion",
     "title_jp": "新世紀エヴァンゲリオン",
     "location_count": 6,
-    "hotel_count": 1046,
+    "hotel_count": 1050,
     "event_count": 3
    },
    {
@@ -164,7 +164,7 @@
     "title_en": "Sailor Moon",
     "title_jp": "美少女戦士セーラームーン",
     "location_count": 6,
-    "hotel_count": 402,
+    "hotel_count": 403,
     "event_count": 0
    },
    {
@@ -172,7 +172,7 @@
     "title_en": "Slam Dunk",
     "title_jp": "SLAM DUNK",
     "location_count": 11,
-    "hotel_count": 240,
+    "hotel_count": 242,
     "event_count": 1
    },
    {
@@ -188,7 +188,7 @@
     "title_en": "Spirited Away",
     "title_jp": "千と千尋の神隠し",
     "location_count": 12,
-    "hotel_count": 1404,
+    "hotel_count": 1411,
     "event_count": 3
    },
    {
@@ -196,7 +196,7 @@
     "title_en": "Suzume",
     "title_jp": "すずめの戸締まり",
     "location_count": 10,
-    "hotel_count": 1004,
+    "hotel_count": 1008,
     "event_count": 0
    },
    {
@@ -204,7 +204,7 @@
     "title_en": "Weathering With You",
     "title_jp": "天気の子",
     "location_count": 8,
-    "hotel_count": 489,
+    "hotel_count": 491,
     "event_count": 1
    },
    {
@@ -212,18 +212,18 @@
     "title_en": "Your Name.",
     "title_jp": "君の名は。",
     "location_count": 7,
-    "hotel_count": 600,
+    "hotel_count": 602,
     "event_count": 1
    }
   ],
   "hotel_categories": [
    {
     "id": "anime-pilgrimage",
-    "count": 2673
+    "count": 2682
    },
    {
     "id": "general",
-    "count": 1427
+    "count": 1435
    },
    {
     "id": "ryokan",
@@ -235,7 +235,7 @@
    },
    {
     "id": "capsule-cyberpunk",
-    "count": 92
+    "count": 93
    },
    {
     "id": "manga-sleepover",
@@ -301,7 +301,7 @@
   "prefectures": [
    {
     "id": "Tokyo",
-    "count": 534
+    "count": 536
    },
    {
     "id": "Kyoto",
@@ -309,7 +309,7 @@
    },
    {
     "id": "Kanagawa",
-    "count": 225
+    "count": 227
    },
    {
     "id": "Gifu",
@@ -333,7 +333,7 @@
    },
    {
     "id": "Tochigi",
-    "count": 84
+    "count": 85
    },
    {
     "id": "Kumamoto",
@@ -349,11 +349,11 @@
    },
    {
     "id": "Hiroshima",
-    "count": 78
+    "count": 79
    },
    {
     "id": "Ehime",
-    "count": 75
+    "count": 77
    },
    {
     "id": "Tokushima",
@@ -421,7 +421,7 @@
    },
    {
     "id": "Nara",
-    "count": 8
+    "count": 9
    },
    {
     "id": "Osaka",
@@ -465,7 +465,7 @@
     "id": "Kanagawa/Hakone",
     "prefecture": "Kanagawa",
     "city": "Hakone",
-    "hotel_count": 83,
+    "hotel_count": 85,
     "location_count": 6,
     "event_count": 0
    },
@@ -473,7 +473,7 @@
     "id": "Tochigi/Nikko",
     "prefecture": "Tochigi",
     "city": "Nikko",
-    "hotel_count": 73,
+    "hotel_count": 74,
     "location_count": 1,
     "event_count": 0
    },
@@ -558,6 +558,14 @@
     "event_count": 0
    },
    {
+    "id": "Tokyo/Shibuya",
+    "prefecture": "Tokyo",
+    "city": "Shibuya",
+    "hotel_count": 35,
+    "location_count": 6,
+    "event_count": 0
+   },
+   {
     "id": "Yamaguchi/Ube",
     "prefecture": "Yamaguchi",
     "city": "Ube",
@@ -595,14 +603,6 @@
     "city": "Oshima",
     "hotel_count": 39,
     "location_count": 1,
-    "event_count": 0
-   },
-   {
-    "id": "Tokyo/Shibuya",
-    "prefecture": "Tokyo",
-    "city": "Shibuya",
-    "hotel_count": 34,
-    "location_count": 6,
     "event_count": 0
    },
    {
@@ -1142,6 +1142,14 @@
     "event_count": 0
    },
    {
+    "id": "Nara/Ikoma",
+    "prefecture": "Nara",
+    "city": "Ikoma",
+    "hotel_count": 5,
+    "location_count": 0,
+    "event_count": 0
+   },
+   {
     "id": "Saitama/Shiki",
     "prefecture": "Saitama",
     "city": "Shiki",
@@ -1227,14 +1235,6 @@
     "city": "Takamori",
     "hotel_count": 3,
     "location_count": 1,
-    "event_count": 0
-   },
-   {
-    "id": "Nara/Ikoma",
-    "prefecture": "Nara",
-    "city": "Ikoma",
-    "hotel_count": 4,
-    "location_count": 0,
     "event_count": 0
    },
    {
@@ -1414,6 +1414,14 @@
     "event_count": 0
    },
    {
+    "id": "Hiroshima/Hiroshima",
+    "prefecture": "Hiroshima",
+    "city": "Hiroshima",
+    "hotel_count": 1,
+    "location_count": 1,
+    "event_count": 0
+   },
+   {
     "id": "Kagawa/Takamatsu",
     "prefecture": "Kagawa",
     "city": "Takamatsu",
@@ -1510,6 +1518,22 @@
     "event_count": 0
    },
    {
+    "id": "Ehime/Uchiko",
+    "prefecture": "Ehime",
+    "city": "Uchiko",
+    "hotel_count": 1,
+    "location_count": 0,
+    "event_count": 0
+   },
+   {
+    "id": "Ehime/Uwajima",
+    "prefecture": "Ehime",
+    "city": "Uwajima",
+    "hotel_count": 1,
+    "location_count": 0,
+    "event_count": 0
+   },
+   {
     "id": "Ehime/Yawatahama",
     "prefecture": "Ehime",
     "city": "Yawatahama",
@@ -1548,14 +1572,6 @@
     "hotel_count": 0,
     "location_count": 1,
     "event_count": 1
-   },
-   {
-    "id": "Hiroshima/Hiroshima",
-    "prefecture": "Hiroshima",
-    "city": "Hiroshima",
-    "hotel_count": 0,
-    "location_count": 1,
-    "event_count": 0
    },
    {
     "id": "Hiroshima/Otake",
@@ -1859,6 +1875,14 @@
     "city": "Nakano",
     "hotel_count": 0,
     "location_count": 1,
+    "event_count": 0
+   },
+   {
+    "id": "Tokyo/Nerima",
+    "prefecture": "Tokyo",
+    "city": "Nerima",
+    "hotel_count": 1,
+    "location_count": 0,
     "event_count": 0
    },
    {
@@ -4735,6 +4759,10 @@
      "distance_km": 15.9
     },
     {
+     "hotel_id": "art-hotels-shibuya",
+     "distance_km": 16
+    },
+    {
      "hotel_id": "hotel-indigo-tokyo-shibuya-by-ihg",
      "distance_km": 16.1
     },
@@ -6114,6 +6142,10 @@
      "distance_km": 10.5
     },
     {
+     "hotel_id": "art-hotels-shibuya",
+     "distance_km": 10.6
+    },
+    {
      "hotel_id": "flexstay-inn-shirogane",
      "distance_km": 10.7
     },
@@ -6492,6 +6524,10 @@
     {
      "hotel_id": "keio-plaza-hotel-tokyo",
      "distance_km": 3.4
+    },
+    {
+     "hotel_id": "art-hotels-shibuya",
+     "distance_km": 3.5
     },
     {
      "hotel_id": "imano-tokyo-hostel",
@@ -7928,6 +7964,10 @@
      "distance_km": 22.3
     },
     {
+     "hotel_id": "oizumi-gakuen-villa",
+     "distance_km": 22.3
+    },
+    {
      "hotel_id": "chofu-creston-hotel",
      "distance_km": 22.4
     },
@@ -8090,6 +8130,10 @@
     {
      "hotel_id": "wabi-sabi-hostel-shinjuku-west",
      "distance_km": 4.5
+    },
+    {
+     "hotel_id": "art-hotels-shibuya",
+     "distance_km": 4.6
     },
     {
      "hotel_id": "shibuya-excel-hotel-tokyu",
@@ -9415,6 +9459,10 @@
     },
     {
      "hotel_id": "kaminarimon-ryokan",
+     "distance_km": 19.7
+    },
+    {
+     "hotel_id": "oizumi-gakuen-villa",
      "distance_km": 19.7
     },
     {
@@ -11687,6 +11735,10 @@
      "distance_km": 51.3
     },
     {
+     "hotel_id": "oizumi-gakuen-villa",
+     "distance_km": 52
+    },
+    {
      "hotel_id": "toyoko-inn-tokyo-keio-sen-higashi-fuchu-eki-kita-guchi",
      "distance_km": 52
     },
@@ -12317,6 +12369,10 @@
     {
      "hotel_id": "sakura-hotel-hatagaya",
      "distance_km": 64.4
+    },
+    {
+     "hotel_id": "art-hotels-shibuya",
+     "distance_km": 64.5
     },
     {
      "hotel_id": "hilton-tokyo",
@@ -14097,6 +14153,10 @@
      "distance_km": 84.2
     },
     {
+     "hotel_id": "sengokubara-cocon",
+     "distance_km": 84.2
+    },
+    {
      "hotel_id": "hakone-gora-byakudan",
      "distance_km": 84.3
     },
@@ -14267,6 +14327,10 @@
     {
      "hotel_id": "yoshiike-ryokan",
      "distance_km": 85.6
+    },
+    {
+     "hotel_id": "guesthouse-azito",
+     "distance_km": 85.7
     },
     {
      "hotel_id": "hakoneyumoto-onsen-yaeikan",
@@ -14627,6 +14691,10 @@
     {
      "hotel_id": "nikko-station-hotel-ii",
      "distance_km": 95.7
+    },
+    {
+     "hotel_id": "hotel-famitic-nikko",
+     "distance_km": 95.8
     },
     {
      "hotel_id": "nikko-park-lodge-tobu-station",
@@ -15962,6 +16030,10 @@
      "distance_km": 10.1
     },
     {
+     "hotel_id": "art-hotels-shibuya",
+     "distance_km": 10.2
+    },
+    {
      "hotel_id": "sogihostel-beehive",
      "distance_km": 10.2
     },
@@ -17176,6 +17248,10 @@
     {
      "hotel_id": "wan-wan-paradise-premier-shiobara",
      "distance_km": 98.1
+    },
+    {
+     "hotel_id": "hotel-famitic-nikko",
+     "distance_km": 98.2
     },
     {
      "hotel_id": "nikko-pension-logette-sanbois",
@@ -19138,6 +19214,10 @@
     {
      "hotel_id": "tokyo-guesthouse-hive",
      "distance_km": 9.2
+    },
+    {
+     "hotel_id": "art-hotels-shibuya",
+     "distance_km": 9.3
     },
     {
      "hotel_id": "hotel-mystays-iidabashi",
@@ -22024,6 +22104,10 @@
      "distance_km": 10.7
     },
     {
+     "hotel_id": "art-hotels-shibuya",
+     "distance_km": 10.7
+    },
+    {
      "hotel_id": "comfort-inn-tokyo-roppongi",
      "distance_km": 10.7
     },
@@ -22452,6 +22536,10 @@
     {
      "hotel_id": "tokyu-stay-yoga",
      "distance_km": 22.3
+    },
+    {
+     "hotel_id": "oizumi-gakuen-villa",
+     "distance_km": 22.8
     }
    ]
   },
@@ -22497,6 +22585,10 @@
     {
      "hotel_id": "hotel-green-plaza-hakone",
      "distance_km": 1.7
+    },
+    {
+     "hotel_id": "sengokubara-cocon",
+     "distance_km": 1.9
     },
     {
      "hotel_id": "the-prince-hakone-lake-ashinoko",
@@ -22769,6 +22861,10 @@
     {
      "hotel_id": "hakoneyumoto-onsen-yaeikan",
      "distance_km": 8.5
+    },
+    {
+     "hotel_id": "guesthouse-azito",
+     "distance_km": 8.6
     },
     {
      "hotel_id": "hakone-airu",
@@ -24269,6 +24365,10 @@
      "distance_km": 77.8
     },
     {
+     "hotel_id": "oizumi-gakuen-villa",
+     "distance_km": 77.8
+    },
+    {
      "hotel_id": "himalaya-cloud-hotel",
      "distance_km": 77.9
     },
@@ -24407,6 +24507,10 @@
     {
      "hotel_id": "court-residence-tokyo-nakano",
      "distance_km": 79.3
+    },
+    {
+     "hotel_id": "art-hotels-shibuya",
+     "distance_km": 79.4
     },
     {
      "hotel_id": "trunk-hotel",
@@ -28022,6 +28126,10 @@
      "distance_km": 10.4
     },
     {
+     "hotel_id": "oizumi-gakuen-villa",
+     "distance_km": 10.4
+    },
+    {
      "hotel_id": "hotel-sentpia",
      "distance_km": 10.5
     },
@@ -28222,6 +28330,10 @@
     {
      "hotel_id": "apa-hotel-resort-nishishinjuku-gochome-ekimae-tower",
      "distance_km": 20.9
+    },
+    {
+     "hotel_id": "art-hotels-shibuya",
+     "distance_km": 21.2
     },
     {
      "hotel_id": "tokyu-stay-nishi-shinjuku",
@@ -33708,6 +33820,10 @@
      "distance_km": 42.5
     },
     {
+     "hotel_id": "oizumi-gakuen-villa",
+     "distance_km": 42.7
+    },
+    {
      "hotel_id": "toyoko-inn-tokyo-seibu-ikebukuro-sen-higashi-kurume-eki-nishi-guchi",
      "distance_km": 42.8
     },
@@ -34578,6 +34694,10 @@
     {
      "hotel_id": "hotel-resol-akihabara",
      "distance_km": 50.3
+    },
+    {
+     "hotel_id": "art-hotels-shibuya",
+     "distance_km": 50.4
     },
     {
      "hotel_id": "jr-east-hotel-mets-kokubunji",
@@ -35762,6 +35882,10 @@
     {
      "hotel_id": "nikko-station-hotel-ii",
      "distance_km": 68
+    },
+    {
+     "hotel_id": "hotel-famitic-nikko",
+     "distance_km": 68.1
     },
     {
      "hotel_id": "nikko-guesthouse-sumica",
@@ -37113,6 +37237,10 @@
      "distance_km": 43.1
     },
     {
+     "hotel_id": "sengokubara-cocon",
+     "distance_km": 43.2
+    },
+    {
      "hotel_id": "hakone-onsen-sanso-nakamura",
      "distance_km": 43.3
     },
@@ -37467,6 +37595,10 @@
     {
      "hotel_id": "kisenso",
      "distance_km": 51.8
+    },
+    {
+     "hotel_id": "guesthouse-azito",
+     "distance_km": 51.9
     },
     {
      "hotel_id": "hakone-airu",
@@ -38523,6 +38655,10 @@
      "distance_km": 90.9
     },
     {
+     "hotel_id": "oizumi-gakuen-villa",
+     "distance_km": 90.9
+    },
+    {
      "hotel_id": "hostel-yui-an",
      "distance_km": 91.1
     },
@@ -38961,6 +39097,10 @@
     {
      "hotel_id": "sake-kura-hotel-kawasaki-syuku",
      "distance_km": 97.9
+    },
+    {
+     "hotel_id": "art-hotels-shibuya",
+     "distance_km": 98.2
     },
     {
      "hotel_id": "dormy-inn-express-meguro-aobadai",
@@ -40551,6 +40691,10 @@
      "distance_km": 3.7
     },
     {
+     "hotel_id": "natomi",
+     "distance_km": 5
+    },
+    {
      "hotel_id": "business-hotel-miyako",
      "distance_km": 5.2
     },
@@ -40802,6 +40946,10 @@
      "distance_km": 17
     },
     {
+     "hotel_id": "oizumi-gakuen-villa",
+     "distance_km": 17.6
+    },
+    {
      "hotel_id": "chofu-creston-hotel",
      "distance_km": 18.3
     },
@@ -41020,6 +41168,10 @@
     {
      "hotel_id": "hotel-trend-omiya",
      "distance_km": 28.2
+    },
+    {
+     "hotel_id": "art-hotels-shibuya",
+     "distance_km": 28.4
     },
     {
      "hotel_id": "tokyu-stay-nishi-shinjuku",
@@ -43210,6 +43362,10 @@
      "distance_km": 63.1
     },
     {
+     "hotel_id": "guesthouse-azito",
+     "distance_km": 63.2
+    },
+    {
      "hotel_id": "hakone-shiunso",
      "distance_km": 63.2
     },
@@ -43483,6 +43639,10 @@
     },
     {
      "hotel_id": "hotel-kasugai",
+     "distance_km": 65.9
+    },
+    {
+     "hotel_id": "sengokubara-cocon",
      "distance_km": 65.9
     },
     {
@@ -44658,6 +44818,10 @@
      "distance_km": 90.8
     },
     {
+     "hotel_id": "hotel-famitic-nikko",
+     "distance_km": 90.9
+    },
+    {
      "hotel_id": "nikko-park-lodge-tobu-station",
      "distance_km": 91
     },
@@ -44952,6 +45116,10 @@
     {
      "hotel_id": "hotel-livemax-hiroshima-funairi-machi-riverside",
      "distance_km": 12.8
+    },
+    {
+     "hotel_id": "sejour-inn-capsule",
+     "distance_km": 12.9
     },
     {
      "hotel_id": "sejour-fujita-hotel",
@@ -45416,6 +45584,10 @@
      "distance_km": 89.7
     },
     {
+     "hotel_id": "hostel-tatami-bar-uchikobare",
+     "distance_km": 90.5
+    },
+    {
      "hotel_id": "super-hotel-ehime-ozu-inter",
      "distance_km": 90.8
     },
@@ -45512,6 +45684,10 @@
      "distance_km": 12.6
     },
     {
+     "hotel_id": "hostel-tatami-bar-uchikobare",
+     "distance_km": 12.7
+    },
+    {
      "hotel_id": "yado-popeye-futami",
      "distance_km": 19.2
     },
@@ -45530,6 +45706,10 @@
     {
      "hotel_id": "uwajima-oriental-hotel",
      "distance_km": 35.1
+    },
+    {
+     "hotel_id": "dear-u-uwajima-guest-house-cafe",
+     "distance_km": 35.2
     },
     {
      "hotel_id": "hotel-coral-uwajima",
@@ -45880,6 +46060,10 @@
     {
      "hotel_id": "takanobashi-hotel",
      "distance_km": 93.9
+    },
+    {
+     "hotel_id": "sejour-inn-capsule",
+     "distance_km": 94.6
     },
     {
      "hotel_id": "hotel-livemax-hiroshima-funairi-machi-riverside",
@@ -46281,6 +46465,10 @@
      "distance_km": 25.4
     },
     {
+     "hotel_id": "hostel-tatami-bar-uchikobare",
+     "distance_km": 35.2
+    },
+    {
      "hotel_id": "hotel-az-ehime-uchiko-ten",
      "distance_km": 35.7
     },
@@ -46445,6 +46633,10 @@
      "distance_km": 67.6
     },
     {
+     "hotel_id": "sejour-inn-capsule",
+     "distance_km": 67.6
+    },
+    {
      "hotel_id": "miyahama-grand-hotel",
      "distance_km": 67.7
     },
@@ -46549,6 +46741,10 @@
     {
      "hotel_id": "uwajima-oriental-hotel",
      "distance_km": 72.3
+    },
+    {
+     "hotel_id": "dear-u-uwajima-guest-house-cafe",
+     "distance_km": 72.4
     },
     {
      "hotel_id": "guesthouse-yadocurly",
@@ -46768,6 +46964,10 @@
     {
      "hotel_id": "yoshiike-ryokan",
      "distance_km": 0.4
+    },
+    {
+     "hotel_id": "guesthouse-azito",
+     "distance_km": 0.5
     },
     {
      "hotel_id": "hakone-airu",
@@ -47051,6 +47251,10 @@
     },
     {
      "hotel_id": "miyabi-sengokuhara-onsen-ryokan",
+     "distance_km": 9.7
+    },
+    {
+     "hotel_id": "sengokubara-cocon",
      "distance_km": 9.7
     },
     {
@@ -48600,6 +48804,10 @@
      "distance_km": 71.9
     },
     {
+     "hotel_id": "oizumi-gakuen-villa",
+     "distance_km": 72
+    },
+    {
      "hotel_id": "shibuya-tokyu-rei-hotel",
      "distance_km": 72.1
     },
@@ -48662,6 +48870,10 @@
     {
      "hotel_id": "trunk-hotel",
      "distance_km": 72.5
+    },
+    {
+     "hotel_id": "art-hotels-shibuya",
+     "distance_km": 72.6
     },
     {
      "hotel_id": "miyako-city-tokyo-takanawa",
@@ -50676,6 +50888,10 @@
      "distance_km": 5.1
     },
     {
+     "hotel_id": "art-hotels-shibuya",
+     "distance_km": 5.2
+    },
+    {
      "hotel_id": "hotel-rose-garden-shinjuku",
      "distance_km": 5.2
     },
@@ -51215,6 +51431,10 @@
     },
     {
      "hotel_id": "hotel-kizankan",
+     "distance_km": 13.7
+    },
+    {
+     "hotel_id": "oizumi-gakuen-villa",
      "distance_km": 13.7
     },
     {
@@ -52483,6 +52703,10 @@
     {
      "hotel_id": "nikko-station-hotel-ii",
      "distance_km": 12.1
+    },
+    {
+     "hotel_id": "hotel-famitic-nikko",
+     "distance_km": 12.2
     },
     {
      "hotel_id": "shelter-garden-nikko",
@@ -53989,6 +54213,10 @@
      "distance_km": 57.7
     },
     {
+     "hotel_id": "oizumi-gakuen-villa",
+     "distance_km": 58.1
+    },
+    {
      "hotel_id": "richmond-hotel-tokyo-musashino",
      "distance_km": 58.1
     },
@@ -54265,6 +54493,10 @@
      "distance_km": 67.9
     },
     {
+     "hotel_id": "sengokubara-cocon",
+     "distance_km": 67.9
+    },
+    {
      "hotel_id": "wabi-sabi-hostel-shinjuku-west",
      "distance_km": 68
     },
@@ -54435,6 +54667,10 @@
     {
      "hotel_id": "mikawaya-ryokan",
      "distance_km": 69.4
+    },
+    {
+     "hotel_id": "art-hotels-shibuya",
+     "distance_km": 69.5
     },
     {
      "hotel_id": "hotel-sunlife-garden",
@@ -54728,6 +54964,10 @@
     },
     {
      "hotel_id": "good-diner-inn-copain",
+     "distance_km": 71.1
+    },
+    {
+     "hotel_id": "guesthouse-azito",
      "distance_km": 71.1
     },
     {
@@ -57437,6 +57677,10 @@
      "distance_km": 63.3
     },
     {
+     "hotel_id": "hotel-famitic-nikko",
+     "distance_km": 63.4
+    },
+    {
      "hotel_id": "nikko-park-lodge-mountain-side",
      "distance_km": 63.4
     },
@@ -59297,6 +59541,10 @@
     {
      "hotel_id": "nikko-tokinoyuu-hotel",
      "distance_km": 67.6
+    },
+    {
+     "hotel_id": "hotel-famitic-nikko",
+     "distance_km": 68.2
     },
     {
      "hotel_id": "stay-nikko-guesthouse",
@@ -61784,6 +62032,10 @@
     {
      "hotel_id": "takio-5-guesthouse",
      "distance_km": 50.5
+    },
+    {
+     "hotel_id": "natomi",
+     "distance_km": 51.4
     },
     {
      "hotel_id": "quintessa-osaka-shinsaibashi",
@@ -65285,6 +65537,10 @@
      "distance_km": 64.8
     },
     {
+     "hotel_id": "natomi",
+     "distance_km": 65.6
+    },
+    {
      "hotel_id": "koyasan-saizenin",
      "distance_km": 66.4
     },
@@ -66861,6 +67117,10 @@
      "distance_km": 69.1
     },
     {
+     "hotel_id": "sejour-inn-capsule",
+     "distance_km": 69.1
+    },
+    {
      "hotel_id": "business-hotel-awa-ikeda-eleven-2",
      "distance_km": 69.2
     },
@@ -68410,6 +68670,10 @@
      "distance_km": 93
     },
     {
+     "hotel_id": "sengokubara-cocon",
+     "distance_km": 93
+    },
+    {
      "hotel_id": "hotel-kagetsuen",
      "distance_km": 93.3
     },
@@ -69514,6 +69778,10 @@
      "distance_km": 81.7
     },
     {
+     "hotel_id": "sengokubara-cocon",
+     "distance_km": 81.8
+    },
+    {
      "hotel_id": "hotel-kagetsuen",
      "distance_km": 82.2
     },
@@ -70022,6 +70290,10 @@
      "distance_km": 88.8
     },
     {
+     "hotel_id": "guesthouse-azito",
+     "distance_km": 88.8
+    },
+    {
      "hotel_id": "hakone-airu",
      "distance_km": 88.8
     },
@@ -70384,6 +70656,10 @@
     {
      "hotel_id": "hotel-sunlife-garden",
      "distance_km": 97.8
+    },
+    {
+     "hotel_id": "oizumi-gakuen-villa",
+     "distance_km": 97.9
     },
     {
      "hotel_id": "awashima-hotel",
@@ -73196,6 +73472,10 @@
     {
      "hotel_id": "shiroyama-ryokan",
      "distance_km": 76
+    },
+    {
+     "hotel_id": "natomi",
+     "distance_km": 76.6
     },
     {
      "hotel_id": "fairfield-by-marriott-gifu-seiryu-satoyama-park",
@@ -76330,6 +76610,10 @@
     {
      "hotel_id": "mine-grand-hotel",
      "distance_km": 99.4
+    },
+    {
+     "hotel_id": "dear-u-uwajima-guest-house-cafe",
+     "distance_km": 100
     },
     {
      "hotel_id": "uwajima-oriental-hotel",
@@ -80293,6 +80577,7 @@
     "apa-hotel-ueno-eki-minami",
     "aqa-art",
     "art-hotel-nippori-lungwood",
+    "art-hotels-shibuya",
     "asakusa-central-hotel",
     "asakusa-kaminarimon-takenoyado",
     "asakusa-kokono-club-hotel",
@@ -80432,6 +80717,7 @@
     "guest-house-sonomama",
     "guest-house-sun-sui",
     "guest-house-yukari",
+    "guesthouse-azito",
     "guesthouse-curry-village",
     "guesthouse-face-to-face",
     "guesthouse-hakone-lumi",
@@ -80528,6 +80814,7 @@
     "hotel-emisia-tokyo-tachikawa",
     "hotel-en-michi",
     "hotel-euro-city",
+    "hotel-famitic-nikko",
     "hotel-gajoen-tokyo",
     "hotel-galaxy-pod-hon-kawagoe",
     "hotel-ginza-daiei",
@@ -80848,6 +81135,7 @@
     "ogikubo-tombo-hotel",
     "ohmachi-junxion",
     "oiso-prince-hotel",
+    "oizumi-gakuen-villa",
     "okubo-hotel-hawaii",
     "okuikaho-ryotei-kaichoro-ryokan",
     "okunoin-hotel-tokugawa",
@@ -80942,6 +81230,7 @@
     "saunaland-asakusa",
     "seikansou",
     "sekizenkan-ryokan",
+    "sengokubara-cocon",
     "senkyoro-ryokan",
     "sequence-miyashita-park",
     "sequence-suidobashi",
@@ -81187,6 +81476,7 @@
     "apartment-hotel-yaezaki",
     "aqa-art",
     "ark-hotel-kumamotojyo-mae",
+    "art-hotels-shibuya",
     "asia-hotel-kawaguchiko",
     "aso-oogi-onsen-oogiso",
     "aso-uchinomaki-onsen-sozankyo",
@@ -81315,6 +81605,7 @@
     "guest-house-sonomama",
     "guest-house-sun-sui",
     "guest-house-yukari",
+    "guesthouse-azito",
     "guesthouse-curry-village",
     "guesthouse-face-to-face",
     "guesthouse-hakone-lumi",
@@ -81714,6 +82005,7 @@
     "ohmachi-junxion",
     "oigawa-railway-kawane-onsen-hotel",
     "oiso-prince-hotel",
+    "oizumi-gakuen-villa",
     "okuamagase-onsen-ohana",
     "okubo-hotel-hawaii",
     "okuhita-onsen-umehibiki",
@@ -81819,6 +82111,7 @@
     "seitenkaku",
     "sekitaitei-ishida",
     "sekiya-resort-bettei-haruki",
+    "sengokubara-cocon",
     "senkyoro-ryokan",
     "sequence-miyashita-park",
     "shibahara-onsen-yanagiya-ryokan",
@@ -82094,6 +82387,7 @@
     "apa-hotel-tokyo-itabashi-ekimae",
     "apa-hotel-ueno-eki-minami",
     "art-hotel-nippori-lungwood",
+    "art-hotels-shibuya",
     "asakusa-central-hotel",
     "asakusa-kaminarimon-takenoyado",
     "asakusa-kokono-club-hotel",
@@ -82318,6 +82612,7 @@
     "oakwood-hotel-apartments-azabu-tokyo",
     "ochanomizu-inn",
     "ogikubo-tombo-hotel",
+    "oizumi-gakuen-villa",
     "okubo-hotel-hawaii",
     "olympic-inn-azabu",
     "omo3-asakusa-by-hoshino-resorts",
@@ -82539,6 +82834,7 @@
     "apa-hotel-tokyo-itabashi-ekimae",
     "apa-hotel-ueno-eki-minami",
     "art-hotel-nippori-lungwood",
+    "art-hotels-shibuya",
     "asakusa-central-hotel",
     "asakusa-kaminarimon-takenoyado",
     "asakusa-kokono-club-hotel",
@@ -82752,6 +83048,7 @@
     "oakwood-hotel-apartments-azabu-tokyo",
     "ochanomizu-inn",
     "ogikubo-tombo-hotel",
+    "oizumi-gakuen-villa",
     "okubo-hotel-hawaii",
     "olympic-inn-azabu",
     "omo3-asakusa-by-hoshino-resorts",
@@ -83017,6 +83314,7 @@
     "ariston-hotel-kyoto-jujo",
     "ark-hotel-kumamotojyo-mae",
     "art-hotel-nippori-lungwood",
+    "art-hotels-shibuya",
     "asakusa-central-hotel",
     "asakusa-kaminarimon-takenoyado",
     "asakusa-kokono-club-hotel",
@@ -83140,6 +83438,7 @@
     "daiwa-roynet-hotel-nishishinjuku-premier",
     "daiwa-roynet-hotel-numazu",
     "daiwa-roynet-hotel-shimbashi",
+    "dear-u-uwajima-guest-house-cafe",
     "diamond-hakone-society",
     "do-c-ebisu",
     "dogrun-resort-yufuin-garden-hotel",
@@ -83254,6 +83553,7 @@
     "guest-house-sun-sui",
     "guest-house-umeya",
     "guest-house-yukari",
+    "guesthouse-azito",
     "guesthouse-bon",
     "guesthouse-curry-village",
     "guesthouse-face-to-face",
@@ -83417,6 +83717,7 @@
     "hotel-en-michi",
     "hotel-euro-city",
     "hotel-excellence-enmachi-station",
+    "hotel-famitic-nikko",
     "hotel-gajoen-tokyo",
     "hotel-galaxy-pod-hon-kawagoe",
     "hotel-ginza-daiei",
@@ -83985,6 +84286,7 @@
     "ohito-hotel",
     "ohmachi-junxion",
     "oiso-prince-hotel",
+    "oizumi-gakuen-villa",
     "oki-s-inn",
     "okuamagase-onsen-ohana",
     "okubo-hotel-hawaii",
@@ -84179,6 +84481,7 @@
     "seitenkaku",
     "sekiya-resort-bettei-haruki",
     "sekizenkan-ryokan",
+    "sengokubara-cocon",
     "senkyoro-ryokan",
     "sequence-miyashita-park",
     "sequence-suidobashi",
@@ -84793,6 +85096,7 @@
     "hotel-crystal-palace",
     "hotel-edoya",
     "hotel-euro-city",
+    "hotel-famitic-nikko",
     "hotel-gracery-asakusa",
     "hotel-graphy-nezu",
     "hotel-green-core-1",
@@ -85401,6 +85705,7 @@
     "apa-hotel-tokyo-itabashi-ekimae",
     "apa-hotel-ueno-eki-minami",
     "art-hotel-nippori-lungwood",
+    "art-hotels-shibuya",
     "asakusa-central-hotel",
     "asakusa-kaminarimon-takenoyado",
     "asakusa-kokono-club-hotel",
@@ -85614,6 +85919,7 @@
     "oakwood-hotel-apartments-azabu-tokyo",
     "ochanomizu-inn",
     "ogikubo-tombo-hotel",
+    "oizumi-gakuen-villa",
     "okubo-hotel-hawaii",
     "olympic-inn-azabu",
     "omo3-asakusa-by-hoshino-resorts",
@@ -86013,6 +86319,7 @@
     "nagomi-kyoto-okazaki",
     "nagoya-guest-house-otohaya-bessou",
     "nara-hotel",
+    "natomi",
     "natural-hot-spring-hotel-livemax-premium-nagoya-marunouchi",
     "node-hotel",
     "oki-s-inn",
@@ -86168,6 +86475,7 @@
     "apa-hotel-shonan-tsujido-ekimae",
     "apa-hotel-tkp-keikyu-kawasaki-ekimae",
     "aqa-art",
+    "art-hotels-shibuya",
     "asia-hotel-kawaguchiko",
     "awashima-hotel",
     "ayameya-ryokan",
@@ -86265,6 +86573,7 @@
     "guest-house-sonomama",
     "guest-house-sun-sui",
     "guest-house-yukari",
+    "guesthouse-azito",
     "guesthouse-curry-village",
     "guesthouse-face-to-face",
     "guesthouse-hakone-lumi",
@@ -86621,6 +86930,7 @@
     "ohmachi-junxion",
     "oigawa-railway-kawane-onsen-hotel",
     "oiso-prince-hotel",
+    "oizumi-gakuen-villa",
     "okubo-hotel-hawaii",
     "okuikaho-ryotei-kaichoro-ryokan",
     "omori",
@@ -86690,6 +87000,7 @@
     "seikansou",
     "sekitaitei-ishida",
     "sekizenkan-ryokan",
+    "sengokubara-cocon",
     "senkyoro-ryokan",
     "sequence-miyashita-park",
     "shibahara-onsen-yanagiya-ryokan",
@@ -87050,6 +87361,7 @@
     "apa-hotel-ueno-eki-minami",
     "aqa-art",
     "art-hotel-nippori-lungwood",
+    "art-hotels-shibuya",
     "asakusa-central-hotel",
     "asakusa-kaminarimon-takenoyado",
     "asakusa-kokono-club-hotel",
@@ -87243,6 +87555,7 @@
     "hotel-emisia-tokyo-tachikawa",
     "hotel-en-michi",
     "hotel-euro-city",
+    "hotel-famitic-nikko",
     "hotel-gajoen-tokyo",
     "hotel-galaxy-pod-hon-kawagoe",
     "hotel-ginza-daiei",
@@ -87549,6 +87862,7 @@
     "ogikubo-tombo-hotel",
     "ohmachi-junxion",
     "oiso-prince-hotel",
+    "oizumi-gakuen-villa",
     "okubo-hotel-hawaii",
     "okuikaho-ryotei-kaichoro-ryokan",
     "okunoin-hotel-tokugawa",
@@ -87889,6 +88203,7 @@
     "apa-hotel-ueno-eki-minami",
     "aqa-art",
     "art-hotel-nippori-lungwood",
+    "art-hotels-shibuya",
     "asakusa-central-hotel",
     "asakusa-kaminarimon-takenoyado",
     "asakusa-kokono-club-hotel",
@@ -88022,6 +88337,7 @@
     "guest-house-sonomama",
     "guest-house-sun-sui",
     "guest-house-yukari",
+    "guesthouse-azito",
     "guesthouse-curry-village",
     "guesthouse-face-to-face",
     "guesthouse-hakone-lumi",
@@ -88425,6 +88741,7 @@
     "ohito-hotel",
     "ohmachi-junxion",
     "oiso-prince-hotel",
+    "oizumi-gakuen-villa",
     "okubo-hotel-hawaii",
     "okuikaho-ryotei-kaichoro-ryokan",
     "olympic-inn-azabu",
@@ -88516,6 +88833,7 @@
     "sanyoso",
     "saunaland-asakusa",
     "seikansou",
+    "sengokubara-cocon",
     "senkyoro-ryokan",
     "sequence-miyashita-park",
     "sequence-suidobashi",
@@ -88775,6 +89093,7 @@
     "aqa-art",
     "arashiyama-hot-spring-arashiyama-benkei-ryokan",
     "ariston-hotel-kyoto-jujo",
+    "art-hotels-shibuya",
     "asan-kotonami",
     "asanoyado-annex",
     "asia-hotel-kawaguchiko",
@@ -88957,6 +89276,7 @@
     "guest-house-umeya",
     "guest-house-yukari",
     "guesthouse",
+    "guesthouse-azito",
     "guesthouse-bon",
     "guesthouse-boro-ya",
     "guesthouse-curry-village",
@@ -89513,6 +89833,7 @@
     "nara-hotel",
     "naruto-grand-hotel",
     "naruto-kaigetsu",
+    "natomi",
     "natural-farm-city-noen-hotel",
     "natural-hot-spring-spa-dormy-inn-express-kakegawa",
     "natural-spa-auberge-gen-hakone-gora",
@@ -89534,6 +89855,7 @@
     "ohmachi-junxion",
     "oigawa-railway-kawane-onsen-hotel",
     "oiso-prince-hotel",
+    "oizumi-gakuen-villa",
     "oki-s-inn",
     "okubo-hotel-hawaii",
     "okutsu-hot-spring-komeyaclub-okutsu",
@@ -89660,6 +89982,7 @@
     "seiki-kyoto-station",
     "seiryuso",
     "sekitaitei-ishida",
+    "sengokubara-cocon",
     "senkyoro-ryokan",
     "sennentei",
     "sequence-miyashita-park",
@@ -90005,6 +90328,7 @@
     "apartment-hotel-yaezaki",
     "aqa-art",
     "art-hotel-nippori-lungwood",
+    "art-hotels-shibuya",
     "asakusa-central-hotel",
     "asakusa-kaminarimon-takenoyado",
     "asakusa-kokono-club-hotel",
@@ -90170,6 +90494,7 @@
     "guest-house-sonomama",
     "guest-house-sun-sui",
     "guest-house-yukari",
+    "guesthouse-azito",
     "guesthouse-curry-village",
     "guesthouse-face-to-face",
     "guesthouse-hakone-lumi",
@@ -90618,6 +90943,7 @@
     "ohmachi-junxion",
     "oigawa-railway-kawane-onsen-hotel",
     "oiso-prince-hotel",
+    "oizumi-gakuen-villa",
     "okuamagase-onsen-ohana",
     "okubo-hotel-hawaii",
     "okuhita-onsen-umehibiki",
@@ -90747,6 +91073,7 @@
     "seitenkaku",
     "sekitei",
     "sekiya-resort-bettei-haruki",
+    "sengokubara-cocon",
     "senkyoro-ryokan",
     "sequence-miyashita-park",
     "sequence-suidobashi",
@@ -91426,6 +91753,7 @@
     "apa-hotel-tokyo-itabashi-ekimae",
     "apa-hotel-ueno-eki-minami",
     "art-hotel-nippori-lungwood",
+    "art-hotels-shibuya",
     "asakusa-central-hotel",
     "asakusa-kaminarimon-takenoyado",
     "asakusa-kokono-club-hotel",
@@ -91885,6 +92213,7 @@
     "hanayuzuki",
     "harbor-plaza-hotel",
     "hayama-umino-hotel",
+    "hostel-tatami-bar-uchikobare",
     "hotel-1399168",
     "hotel-14347958",
     "hotel-16365040",
@@ -92013,6 +92342,7 @@
     "sardine-lullaby",
     "seaside-hostel-lighthouse",
     "sejour-fujita-hotel",
+    "sejour-inn-capsule",
     "sekitei",
     "share-house-amigos",
     "shonan-crystal-hotel",
@@ -92428,6 +92758,7 @@
     "apartment-hotel-yaezaki",
     "arbor-onomichi",
     "art-hotel-nippori-lungwood",
+    "art-hotels-shibuya",
     "asahidake-onsen-hotel-deer-valley",
     "asahidake-onsen-yumoto-yukomansou",
     "asakusa-central-hotel",
@@ -92540,6 +92871,7 @@
     "daiwa-roynet-hotel-nishishinjuku-premier",
     "daiwa-roynet-hotel-numazu",
     "daiwa-roynet-hotel-shimbashi",
+    "dear-u-uwajima-guest-house-cafe",
     "diamond-hakone-society",
     "do-c-ebisu",
     "dogo-onsen-dogo-grand-hotel",
@@ -92721,6 +93053,7 @@
     "hoshino-resorts-kai-sengokuhara",
     "hostel-53",
     "hostel-chapter-two-tokyo",
+    "hostel-tatami-bar-uchikobare",
     "hostel-yui-an",
     "hotel",
     "hotel-1-2-3-kurashiki",
@@ -92784,6 +93117,7 @@
     "hotel-emisia-tokyo-tachikawa",
     "hotel-en-michi",
     "hotel-euro-city",
+    "hotel-famitic-nikko",
     "hotel-fork-knife-miyajima",
     "hotel-frontier-yonago",
     "hotel-fukinomori",
@@ -93305,6 +93639,7 @@
     "ogikubo-tombo-hotel",
     "ohito-hotel",
     "oigawa-railway-kawane-onsen-hotel",
+    "oizumi-gakuen-villa",
     "okubo-hotel-hawaii",
     "okuikaho-ryotei-kaichoro-ryokan",
     "okunoin-hotel-tokugawa",
@@ -93464,10 +93799,12 @@
     "seaside-hostel-lighthouse",
     "seiryuso",
     "sejour-fujita-hotel",
+    "sejour-inn-capsule",
     "sekitaitei-ishida",
     "sekitei",
     "sekiya-resort-bettei-haruki",
     "sekizenkan-ryokan",
+    "sengokubara-cocon",
     "senkyoro-ryokan",
     "sennentei",
     "sequence-miyashita-park",
@@ -93865,6 +94202,7 @@
     "arbor-onomichi",
     "ark-hotel-kumamotojyo-mae",
     "art-hotel-nippori-lungwood",
+    "art-hotels-shibuya",
     "asakusa-central-hotel",
     "asakusa-kaminarimon-takenoyado",
     "asakusa-kokono-club-hotel",
@@ -93956,6 +94294,7 @@
     "daiwa-roynet-hotel-nishishinjuku-premier",
     "daiwa-roynet-hotel-shimbashi",
     "daiwa-roynet-hotel-tokushima-ekimae",
+    "dear-u-uwajima-guest-house-cafe",
     "denim-hostel-float",
     "denim-yado-ken",
     "diamond-setouchi-marine-hotel",
@@ -94077,6 +94416,7 @@
     "hostel-mojiko-cabin",
     "hostel-oe",
     "hostel-paq-tokushima",
+    "hostel-tatami-bar-uchikobare",
     "hotel",
     "hotel-1-2-3-kurashiki",
     "hotel-1266101",
@@ -94576,6 +94916,7 @@
     "seiryuso",
     "seitenkaku",
     "sejour-fujita-hotel",
+    "sejour-inn-capsule",
     "sekitei",
     "sekiya-resort-bettei-haruki",
     "sequence-miyashita-park",
@@ -94876,6 +95217,7 @@
     "apa-hotel-tokyo-itabashi-ekimae",
     "apa-hotel-ueno-eki-minami",
     "art-hotel-nippori-lungwood",
+    "art-hotels-shibuya",
     "asakusa-central-hotel",
     "asakusa-kaminarimon-takenoyado",
     "asakusa-kokono-club-hotel",
@@ -95146,6 +95488,7 @@
     "ochanomizu-inn",
     "ogikubo-tombo-hotel",
     "ohito-hotel",
+    "oizumi-gakuen-villa",
     "okubo-hotel-hawaii",
     "olympic-inn-azabu",
     "omo3-asakusa-by-hoshino-resorts",
@@ -95396,6 +95739,7 @@
     "apa-hotel-tokyo-itabashi-ekimae",
     "apa-hotel-ueno-eki-minami",
     "art-hotel-nippori-lungwood",
+    "art-hotels-shibuya",
     "asakusa-central-hotel",
     "asakusa-kaminarimon-takenoyado",
     "asakusa-kokono-club-hotel",
@@ -95729,6 +96073,7 @@
     "oakwood-hotel-apartments-azabu-tokyo",
     "ochanomizu-inn",
     "ogikubo-tombo-hotel",
+    "oizumi-gakuen-villa",
     "okubo-hotel-hawaii",
     "olympic-inn-azabu",
     "omo3-asakusa-by-hoshino-resorts",
@@ -96066,7 +96411,7 @@
    "cluster_ids": [
     "c005"
    ],
-   "cluster_hotel_count": 359,
+   "cluster_hotel_count": 360,
    "events": []
   },
   {
@@ -96093,7 +96438,7 @@
    "cluster_ids": [
     "c013"
    ],
-   "cluster_hotel_count": 281,
+   "cluster_hotel_count": 282,
    "events": [
     "2026-gup-aquaworld-oarai",
     "oarai-ankou-matsuri"
@@ -96187,7 +96532,7 @@
    "cluster_ids": [
     "c012"
    ],
-   "cluster_hotel_count": 380,
+   "cluster_hotel_count": 381,
    "events": []
   },
   {
@@ -96303,7 +96648,7 @@
    "cluster_ids": [
     "c004"
    ],
-   "cluster_hotel_count": 353,
+   "cluster_hotel_count": 354,
    "events": []
   },
   {
@@ -96459,7 +96804,7 @@
    "cluster_ids": [
     "c015"
    ],
-   "cluster_hotel_count": 402,
+   "cluster_hotel_count": 403,
    "events": []
   },
   {
@@ -96486,7 +96831,7 @@
    "cluster_ids": [
     "c011"
    ],
-   "cluster_hotel_count": 894,
+   "cluster_hotel_count": 899,
    "events": [
     "anohana-15th-anniversary-stamp-rally-chichibu",
     "chichibu-night-festival",
@@ -96542,7 +96887,7 @@
    "cluster_ids": [
     "c070"
    ],
-   "cluster_hotel_count": 252,
+   "cluster_hotel_count": 253,
    "events": []
   },
   {
@@ -96607,7 +96952,7 @@
    "cluster_ids": [
     "c006"
    ],
-   "cluster_hotel_count": 400,
+   "cluster_hotel_count": 402,
    "events": []
   },
   {
@@ -96718,7 +97063,7 @@
    "cluster_ids": [
     "c011"
    ],
-   "cluster_hotel_count": 894,
+   "cluster_hotel_count": 899,
    "events": [
     "anohana-15th-anniversary-stamp-rally-chichibu",
     "chichibu-night-festival",
@@ -96834,7 +97179,7 @@
    "cluster_ids": [
     "c012"
    ],
-   "cluster_hotel_count": 380,
+   "cluster_hotel_count": 381,
    "events": []
   },
   {
@@ -96972,7 +97317,7 @@
    "cluster_ids": [
     "c030"
    ],
-   "cluster_hotel_count": 818,
+   "cluster_hotel_count": 821,
    "events": [
     "ashikaga-flower-park-lightup"
    ]
@@ -97001,7 +97346,7 @@
    "cluster_ids": [
     "c044"
    ],
-   "cluster_hotel_count": 240,
+   "cluster_hotel_count": 241,
    "events": []
   },
   {
@@ -97028,7 +97373,7 @@
    "cluster_ids": [
     "c036"
    ],
-   "cluster_hotel_count": 178,
+   "cluster_hotel_count": 179,
    "events": [
     "shirane-jinja-matsuri"
    ]
@@ -97114,7 +97459,7 @@
    "cluster_ids": [
     "c045"
    ],
-   "cluster_hotel_count": 902,
+   "cluster_hotel_count": 906,
    "events": []
   },
   {
@@ -97141,7 +97486,7 @@
    "cluster_ids": [
     "c070"
    ],
-   "cluster_hotel_count": 252,
+   "cluster_hotel_count": 253,
    "events": []
   },
   {
@@ -97284,7 +97629,7 @@
    "cluster_ids": [
     "c039"
    ],
-   "cluster_hotel_count": 166,
+   "cluster_hotel_count": 169,
    "events": []
   },
   {
@@ -97345,7 +97690,7 @@
    "cluster_ids": [
     "c039"
    ],
-   "cluster_hotel_count": 166,
+   "cluster_hotel_count": 169,
    "events": []
   },
   {
@@ -97440,7 +97785,7 @@
    "cluster_ids": [
     "c007"
    ],
-   "cluster_hotel_count": 417,
+   "cluster_hotel_count": 419,
    "events": [
     "shimokitazawa-curry-festival"
    ]
@@ -97486,7 +97831,7 @@
    "cluster_ids": [
     "c034"
    ],
-   "cluster_hotel_count": 10,
+   "cluster_hotel_count": 11,
    "events": [
     "animejapan"
    ]
@@ -97533,7 +97878,7 @@
    "cluster_ids": [
     "c021"
    ],
-   "cluster_hotel_count": 117,
+   "cluster_hotel_count": 119,
    "events": []
   },
   {
@@ -97560,7 +97905,7 @@
    "cluster_ids": [
     "c031"
    ],
-   "cluster_hotel_count": 608,
+   "cluster_hotel_count": 612,
    "events": []
   },
   {
@@ -97663,7 +98008,7 @@
    "cluster_ids": [
     "c031"
    ],
-   "cluster_hotel_count": 608,
+   "cluster_hotel_count": 612,
    "events": []
   },
   {
@@ -97807,7 +98152,7 @@
    "cluster_ids": [
     "c005"
    ],
-   "cluster_hotel_count": 359,
+   "cluster_hotel_count": 360,
    "events": []
   },
   {
@@ -97859,7 +98204,7 @@
    "cluster_ids": [
     "c021"
    ],
-   "cluster_hotel_count": 117,
+   "cluster_hotel_count": 119,
    "events": []
   },
   {
@@ -97942,7 +98287,7 @@
    "cluster_ids": [
     "c013"
    ],
-   "cluster_hotel_count": 281,
+   "cluster_hotel_count": 282,
    "events": [
     "2026-gup-aquaworld-oarai",
     "oarai-ankou-matsuri"
@@ -97972,7 +98317,7 @@
    "cluster_ids": [
     "c046"
    ],
-   "cluster_hotel_count": 179,
+   "cluster_hotel_count": 180,
    "events": []
   },
   {
@@ -98061,7 +98406,7 @@
    "cluster_ids": [
     "c007"
    ],
-   "cluster_hotel_count": 417,
+   "cluster_hotel_count": 419,
    "events": [
     "shimokitazawa-curry-festival"
    ]
@@ -98144,7 +98489,7 @@
    "cluster_ids": [
     "c018"
    ],
-   "cluster_hotel_count": 856,
+   "cluster_hotel_count": 860,
    "events": []
   },
   {
@@ -98171,7 +98516,7 @@
    "cluster_ids": [
     "c040"
    ],
-   "cluster_hotel_count": 849,
+   "cluster_hotel_count": 853,
    "events": []
   },
   {
@@ -98197,7 +98542,7 @@
    "cluster_ids": [
     "c040"
    ],
-   "cluster_hotel_count": 849,
+   "cluster_hotel_count": 853,
    "events": []
   },
   {
@@ -98419,7 +98764,7 @@
    "cluster_ids": [
     "c011"
    ],
-   "cluster_hotel_count": 894,
+   "cluster_hotel_count": 899,
    "events": [
     "anohana-15th-anniversary-stamp-rally-chichibu",
     "chichibu-night-festival",
@@ -98450,7 +98795,7 @@
    "cluster_ids": [
     "c011"
    ],
-   "cluster_hotel_count": 894,
+   "cluster_hotel_count": 899,
    "events": [
     "anohana-15th-anniversary-stamp-rally-chichibu",
     "chichibu-night-festival",
@@ -99026,7 +99371,7 @@
    "cluster_ids": [
     "c050"
    ],
-   "cluster_hotel_count": 305,
+   "cluster_hotel_count": 306,
    "events": []
   },
   {
@@ -99165,7 +99510,7 @@
    "cluster_ids": [
     "c031"
    ],
-   "cluster_hotel_count": 608,
+   "cluster_hotel_count": 612,
    "events": []
   },
   {
@@ -99352,7 +99697,7 @@
    "cluster_ids": [
     "c005"
    ],
-   "cluster_hotel_count": 359,
+   "cluster_hotel_count": 360,
    "events": []
   },
   {
@@ -99549,7 +99894,7 @@
    "cluster_ids": [
     "c005"
    ],
-   "cluster_hotel_count": 359,
+   "cluster_hotel_count": 360,
    "events": [
     "2026-jujutsu-kaisen-final-exhibition-shinjuku"
    ]
@@ -99943,7 +100288,7 @@
    "cluster_ids": [
     "c004"
    ],
-   "cluster_hotel_count": 353,
+   "cluster_hotel_count": 354,
    "events": []
   },
   {
@@ -100059,7 +100404,7 @@
    "cluster_ids": [
     "c004"
    ],
-   "cluster_hotel_count": 353,
+   "cluster_hotel_count": 354,
    "events": []
   },
   {
@@ -100188,7 +100533,7 @@
    "cluster_ids": [
     "c015"
    ],
-   "cluster_hotel_count": 402,
+   "cluster_hotel_count": 403,
    "events": []
   },
   {
@@ -100408,7 +100753,7 @@
    "cluster_ids": [
     "c006"
    ],
-   "cluster_hotel_count": 400,
+   "cluster_hotel_count": 402,
    "events": [
     "2026-jujutsu-kaisen-final-exhibition-shinjuku"
    ]
@@ -100437,7 +100782,7 @@
    "cluster_ids": [
     "c042"
    ],
-   "cluster_hotel_count": 377,
+   "cluster_hotel_count": 379,
    "events": [
     "kisho-jinja-reitaisai"
    ]
@@ -100513,7 +100858,7 @@
    "cluster_ids": [
     "c035"
    ],
-   "cluster_hotel_count": 869,
+   "cluster_hotel_count": 873,
    "events": []
   },
   {
@@ -100567,7 +100912,7 @@
    "cluster_ids": [
     "c054"
    ],
-   "cluster_hotel_count": 402,
+   "cluster_hotel_count": 403,
    "events": []
   },
   {
@@ -100621,7 +100966,7 @@
    "cluster_ids": [
     "c030"
    ],
-   "cluster_hotel_count": 818,
+   "cluster_hotel_count": 821,
    "events": [
     "lucky-star-sunomiya-stamp-rally"
    ]
@@ -100729,7 +101074,7 @@
    "cluster_ids": [
     "c035"
    ],
-   "cluster_hotel_count": 869,
+   "cluster_hotel_count": 873,
    "events": []
   },
   {
@@ -100834,7 +101179,7 @@
    "cluster_ids": [
     "c018"
    ],
-   "cluster_hotel_count": 856,
+   "cluster_hotel_count": 860,
    "events": []
   },
   {
@@ -101165,7 +101510,7 @@
    "cluster_ids": [
     "c015"
    ],
-   "cluster_hotel_count": 402,
+   "cluster_hotel_count": 403,
    "events": []
   },
   {
@@ -101249,7 +101594,7 @@
    "cluster_ids": [
     "c006"
    ],
-   "cluster_hotel_count": 400,
+   "cluster_hotel_count": 402,
    "events": []
   },
   {
@@ -101301,7 +101646,7 @@
    "cluster_ids": [
     "c015"
    ],
-   "cluster_hotel_count": 402,
+   "cluster_hotel_count": 403,
    "events": []
   },
   {
@@ -101327,7 +101672,7 @@
    "cluster_ids": [
     "c037"
    ],
-   "cluster_hotel_count": 157,
+   "cluster_hotel_count": 159,
    "events": []
   },
   {
@@ -101434,7 +101779,7 @@
    "cluster_ids": [
     "c021"
    ],
-   "cluster_hotel_count": 117,
+   "cluster_hotel_count": 119,
    "events": []
   },
   {
@@ -101522,7 +101867,7 @@
    "cluster_ids": [
     "c042"
    ],
-   "cluster_hotel_count": 377,
+   "cluster_hotel_count": 379,
    "events": []
   },
   {
@@ -101607,7 +101952,7 @@
    "cluster_ids": [
     "c034"
    ],
-   "cluster_hotel_count": 10,
+   "cluster_hotel_count": 11,
    "events": []
   },
   {
@@ -101652,7 +101997,7 @@
    "cluster_ids": [
     "c031"
    ],
-   "cluster_hotel_count": 608,
+   "cluster_hotel_count": 612,
    "events": []
   },
   {
@@ -101842,7 +102187,7 @@
    "cluster_ids": [
     "c006"
    ],
-   "cluster_hotel_count": 400,
+   "cluster_hotel_count": 402,
    "events": []
   },
   {
@@ -101918,7 +102263,7 @@
    "cluster_ids": [
     "c012"
    ],
-   "cluster_hotel_count": 380,
+   "cluster_hotel_count": 381,
    "events": []
   },
   {
@@ -101963,7 +102308,7 @@
    "cluster_ids": [
     "c059"
    ],
-   "cluster_hotel_count": 386,
+   "cluster_hotel_count": 387,
    "events": []
   },
   {
@@ -102158,7 +102503,7 @@
    "cluster_ids": [
     "c036"
    ],
-   "cluster_hotel_count": 178,
+   "cluster_hotel_count": 179,
    "events": []
   },
   {
@@ -102247,7 +102592,7 @@
    "cluster_ids": [
     "c017"
    ],
-   "cluster_hotel_count": 361,
+   "cluster_hotel_count": 363,
    "events": []
   },
   {
@@ -102336,7 +102681,7 @@
    "cluster_ids": [
     "c013"
    ],
-   "cluster_hotel_count": 281,
+   "cluster_hotel_count": 282,
    "events": [
     "2026-gup-aquaworld-oarai",
     "oarai-ankou-matsuri"
@@ -102366,7 +102711,7 @@
    "cluster_ids": [
     "c013"
    ],
-   "cluster_hotel_count": 281,
+   "cluster_hotel_count": 282,
    "events": [
     "2026-gup-aquaworld-oarai",
     "oarai-ankou-matsuri"
@@ -102396,7 +102741,7 @@
    "cluster_ids": [
     "c013"
    ],
-   "cluster_hotel_count": 281,
+   "cluster_hotel_count": 282,
    "events": [
     "2026-gup-aquaworld-oarai",
     "oarai-ankou-matsuri"
@@ -102426,7 +102771,7 @@
    "cluster_ids": [
     "c013"
    ],
-   "cluster_hotel_count": 281,
+   "cluster_hotel_count": 282,
    "events": [
     "2026-gup-aquaworld-oarai",
     "oarai-ankou-matsuri"
@@ -102542,7 +102887,7 @@
    "cluster_ids": [
     "c005"
    ],
-   "cluster_hotel_count": 359,
+   "cluster_hotel_count": 360,
    "events": []
   },
   {
@@ -102598,7 +102943,7 @@
    "cluster_ids": [
     "c011"
    ],
-   "cluster_hotel_count": 894,
+   "cluster_hotel_count": 899,
    "events": [
     "anohana-15th-anniversary-stamp-rally-chichibu",
     "chichibu-night-festival",
@@ -102629,7 +102974,7 @@
    "cluster_ids": [
     "c060"
    ],
-   "cluster_hotel_count": 214,
+   "cluster_hotel_count": 215,
    "events": []
   },
   {
@@ -102711,7 +103056,7 @@
    "cluster_ids": [
     "c034"
    ],
-   "cluster_hotel_count": 10,
+   "cluster_hotel_count": 11,
    "events": [
     "animejapan"
    ]
@@ -102857,7 +103202,7 @@
    "cluster_ids": [
     "c018"
    ],
-   "cluster_hotel_count": 856,
+   "cluster_hotel_count": 860,
    "events": []
   },
   {
@@ -102882,7 +103227,7 @@
    "cluster_ids": [
     "c038"
    ],
-   "cluster_hotel_count": 138,
+   "cluster_hotel_count": 141,
    "events": []
   },
   {
@@ -102957,7 +103302,7 @@
    "cluster_ids": [
     "c004"
    ],
-   "cluster_hotel_count": 353,
+   "cluster_hotel_count": 354,
    "events": []
   },
   {
@@ -102984,7 +103329,7 @@
    "cluster_ids": [
     "c013"
    ],
-   "cluster_hotel_count": 281,
+   "cluster_hotel_count": 282,
    "events": [
     "2026-gup-aquaworld-oarai",
     "oarai-ankou-matsuri"
@@ -103245,7 +103590,7 @@
    "cluster_ids": [
     "c004"
    ],
-   "cluster_hotel_count": 353,
+   "cluster_hotel_count": 354,
    "events": []
   },
   {
@@ -103272,7 +103617,7 @@
    "cluster_ids": [
     "c030"
    ],
-   "cluster_hotel_count": 818,
+   "cluster_hotel_count": 821,
    "events": [
     "lucky-star-sunomiya-stamp-rally"
    ]
@@ -103371,7 +103716,7 @@
    "cluster_ids": [
     "c015"
    ],
-   "cluster_hotel_count": 402,
+   "cluster_hotel_count": 403,
    "events": []
   },
   {
@@ -103437,7 +103782,7 @@
    "cluster_ids": [
     "c015"
    ],
-   "cluster_hotel_count": 402,
+   "cluster_hotel_count": 403,
    "events": []
   },
   {
@@ -103517,7 +103862,7 @@
    "cluster_ids": [
     "c006"
    ],
-   "cluster_hotel_count": 400,
+   "cluster_hotel_count": 402,
    "events": []
   },
   {
@@ -103597,7 +103942,7 @@
    "cluster_ids": [
     "c006"
    ],
-   "cluster_hotel_count": 400,
+   "cluster_hotel_count": 402,
    "events": []
   },
   {
@@ -103679,7 +104024,7 @@
    "cluster_ids": [
     "c006"
    ],
-   "cluster_hotel_count": 400,
+   "cluster_hotel_count": 402,
    "events": []
   },
   {
@@ -103759,7 +104104,7 @@
    "cluster_ids": [
     "c006"
    ],
-   "cluster_hotel_count": 400,
+   "cluster_hotel_count": 402,
    "events": []
   },
   {
@@ -103866,7 +104211,7 @@
    "cluster_ids": [
     "c031"
    ],
-   "cluster_hotel_count": 608,
+   "cluster_hotel_count": 612,
    "events": []
   },
   {
@@ -103893,7 +104238,7 @@
    "cluster_ids": [
     "c062"
    ],
-   "cluster_hotel_count": 302,
+   "cluster_hotel_count": 303,
    "events": [
     "shimoguri-shimotsuki-matsuri"
    ]
@@ -103990,7 +104335,7 @@
    "cluster_ids": [
     "c007"
    ],
-   "cluster_hotel_count": 417,
+   "cluster_hotel_count": 419,
    "events": [
     "shimokitazawa-curry-festival"
    ]
@@ -104087,7 +104432,7 @@
    "cluster_ids": [
     "c007"
    ],
-   "cluster_hotel_count": 417,
+   "cluster_hotel_count": 419,
    "events": [
     "shimokitazawa-curry-festival"
    ]
@@ -104184,7 +104529,7 @@
    "cluster_ids": [
     "c007"
    ],
-   "cluster_hotel_count": 417,
+   "cluster_hotel_count": 419,
    "events": [
     "shimokitazawa-curry-festival"
    ]
@@ -104266,7 +104611,7 @@
    "cluster_ids": [
     "c007"
    ],
-   "cluster_hotel_count": 417,
+   "cluster_hotel_count": 419,
    "events": [
     "shimokitazawa-curry-festival"
    ]
@@ -104295,7 +104640,7 @@
    "cluster_ids": [
     "c038"
    ],
-   "cluster_hotel_count": 138,
+   "cluster_hotel_count": 141,
    "events": []
   },
   {
@@ -104360,7 +104705,7 @@
    "cluster_ids": [
     "c006"
    ],
-   "cluster_hotel_count": 400,
+   "cluster_hotel_count": 402,
    "events": [
     "2026-jujutsu-kaisen-final-exhibition-shinjuku"
    ]
@@ -104507,7 +104852,7 @@
    "cluster_ids": [
     "c006"
    ],
-   "cluster_hotel_count": 400,
+   "cluster_hotel_count": 402,
    "events": [
     "2026-jujutsu-kaisen-final-exhibition-shinjuku"
    ]
@@ -104625,7 +104970,7 @@
    "cluster_ids": [
     "c006"
    ],
-   "cluster_hotel_count": 400,
+   "cluster_hotel_count": 402,
    "events": [
     "2026-jujutsu-kaisen-final-exhibition-shinjuku"
    ]
@@ -104654,7 +104999,7 @@
    "cluster_ids": [
     "c063"
    ],
-   "cluster_hotel_count": 448,
+   "cluster_hotel_count": 451,
    "events": []
   },
   {
@@ -104752,7 +105097,7 @@
    "cluster_ids": [
     "c031"
    ],
-   "cluster_hotel_count": 608,
+   "cluster_hotel_count": 612,
    "events": []
   },
   {
@@ -104836,7 +105181,7 @@
    "cluster_ids": [
     "c037"
    ],
-   "cluster_hotel_count": 157,
+   "cluster_hotel_count": 159,
    "events": []
   },
   {
@@ -105004,7 +105349,7 @@
    "cluster_ids": [
     "c037"
    ],
-   "cluster_hotel_count": 157,
+   "cluster_hotel_count": 159,
    "events": []
   },
   {
@@ -105226,7 +105571,7 @@
    "cluster_ids": [
     "c036"
    ],
-   "cluster_hotel_count": 178,
+   "cluster_hotel_count": 179,
    "events": []
   },
   {
@@ -105308,7 +105653,7 @@
    "cluster_ids": [
     "c006"
    ],
-   "cluster_hotel_count": 400,
+   "cluster_hotel_count": 402,
    "events": [
     "2026-jujutsu-kaisen-final-exhibition-shinjuku"
    ]
@@ -105425,7 +105770,7 @@
    "cluster_ids": [
     "c004"
    ],
-   "cluster_hotel_count": 353,
+   "cluster_hotel_count": 354,
    "events": []
   },
   {
@@ -105481,7 +105826,7 @@
    "cluster_ids": [
     "c017"
    ],
-   "cluster_hotel_count": 361,
+   "cluster_hotel_count": 363,
    "events": []
   },
   {
@@ -105589,7 +105934,7 @@
    "cluster_ids": [
     "c017"
    ],
-   "cluster_hotel_count": 361,
+   "cluster_hotel_count": 363,
    "events": []
   },
   {
@@ -105616,7 +105961,7 @@
    "cluster_ids": [
     "c015"
    ],
-   "cluster_hotel_count": 402,
+   "cluster_hotel_count": 403,
    "events": []
   },
   {
@@ -105643,7 +105988,7 @@
    "cluster_ids": [
     "c035"
    ],
-   "cluster_hotel_count": 869,
+   "cluster_hotel_count": 873,
    "events": []
   },
   {
@@ -106282,7 +106627,7 @@
    "cluster_ids": [
     "c006"
    ],
-   "cluster_hotel_count": 400,
+   "cluster_hotel_count": 402,
    "events": []
   },
   {
@@ -106309,7 +106654,7 @@
    "cluster_ids": [
     "c011"
    ],
-   "cluster_hotel_count": 894,
+   "cluster_hotel_count": 899,
    "events": [
     "anohana-15th-anniversary-stamp-rally-chichibu",
     "chichibu-night-festival",
@@ -106402,7 +106747,7 @@
    "cluster_ids": [
     "c034"
    ],
-   "cluster_hotel_count": 10,
+   "cluster_hotel_count": 11,
    "events": []
   },
   {
@@ -106429,7 +106774,7 @@
    "cluster_ids": [
     "c018"
    ],
-   "cluster_hotel_count": 856,
+   "cluster_hotel_count": 860,
    "events": []
   },
   {
@@ -106456,7 +106801,7 @@
    "cluster_ids": [
     "c035"
    ],
-   "cluster_hotel_count": 869,
+   "cluster_hotel_count": 873,
    "events": []
   },
   {
@@ -106548,7 +106893,7 @@
    "cluster_ids": [
     "c015"
    ],
-   "cluster_hotel_count": 402,
+   "cluster_hotel_count": 403,
    "events": []
   },
   {
@@ -106575,7 +106920,7 @@
    "cluster_ids": [
     "c067"
    ],
-   "cluster_hotel_count": 329,
+   "cluster_hotel_count": 330,
    "events": []
   },
   {
@@ -106650,7 +106995,7 @@
    "cluster_ids": [
     "c012"
    ],
-   "cluster_hotel_count": 380,
+   "cluster_hotel_count": 381,
    "events": []
   },
   {
@@ -106877,7 +107222,7 @@
    "cluster_ids": [
     "c005"
    ],
-   "cluster_hotel_count": 359,
+   "cluster_hotel_count": 360,
    "events": []
   },
   {
@@ -106992,7 +107337,7 @@
    "cluster_ids": [
     "c004"
    ],
-   "cluster_hotel_count": 353,
+   "cluster_hotel_count": 354,
    "events": []
   },
   {
@@ -107114,7 +107459,7 @@
    "cluster_ids": [
     "c007"
    ],
-   "cluster_hotel_count": 417,
+   "cluster_hotel_count": 419,
    "events": [
     "shimokitazawa-curry-festival"
    ]
@@ -107143,7 +107488,7 @@
    "cluster_ids": [
     "c030"
    ],
-   "cluster_hotel_count": 818,
+   "cluster_hotel_count": 821,
    "events": [
     "lucky-star-sunomiya-stamp-rally"
    ]
@@ -107172,7 +107517,7 @@
    "cluster_ids": [
     "c030"
    ],
-   "cluster_hotel_count": 818,
+   "cluster_hotel_count": 821,
    "events": [
     "lucky-star-sunomiya-stamp-rally"
    ]
@@ -107201,7 +107546,7 @@
    "cluster_ids": [
     "c030"
    ],
-   "cluster_hotel_count": 818,
+   "cluster_hotel_count": 821,
    "events": [
     "lucky-star-sunomiya-stamp-rally"
    ]
@@ -107335,7 +107680,7 @@
    "cluster_ids": [
     "c017"
    ],
-   "cluster_hotel_count": 361,
+   "cluster_hotel_count": 363,
    "events": []
   },
   {
@@ -107470,7 +107815,7 @@
    "cluster_ids": [
     "c038"
    ],
-   "cluster_hotel_count": 138,
+   "cluster_hotel_count": 141,
    "events": []
   },
   {
@@ -123149,6 +123494,175 @@
    "pet_friendly": false,
    "allows_children": true,
    "children_note": "All ages welcome; <1 yr extra bed free on request; no cribs",
+   "is_capsule": false,
+   "gender_policy": "mixed"
+  },
+  {
+   "id": "art-hotels-shibuya",
+   "name_en": "ART HOTELS SHIBUYA",
+   "name_jp": null,
+   "page": null,
+   "listed_on_stay": false,
+   "categories": [
+    "anime-pilgrimage",
+    "general"
+   ],
+   "interests": [],
+   "prefecture": "Tokyo",
+   "city": "Shibuya",
+   "neighbourhood": null,
+   "lat": 35.6835235,
+   "lng": 139.6841069,
+   "price_note": null,
+   "amenities": [],
+   "guest_rating": {
+    "platform": "Agoda",
+    "score": 8.7,
+    "reviews": 1910,
+    "source_url": "https://www.agoda.com/partners/partnersearch.aspx?hid=35040447"
+   },
+   "base_score": {
+    "D": 31.7,
+    "C": 22.4,
+    "A": 10.6,
+    "F": 0,
+    "R": 9.8,
+    "total": 74.5,
+    "computed_on": "2026-12-22"
+   },
+   "anime_ids": [
+    "weathering-with-you"
+   ],
+   "nearby_anime_ids": [],
+   "clusters": [
+    {
+     "cluster_id": "c006",
+     "role": "home",
+     "distance_km": 3.5,
+     "mode": "walk_transit"
+    },
+    {
+     "cluster_id": "c007",
+     "role": "home",
+     "distance_km": 4.6,
+     "mode": "walk_transit"
+    },
+    {
+     "cluster_id": "c042",
+     "role": "home",
+     "distance_km": 5.2,
+     "mode": "walk_transit",
+     "mood_user": null,
+     "mood_claude": null,
+     "extra_points": 0,
+     "extra_direct": false
+    },
+    {
+     "cluster_id": "c015",
+     "role": "home",
+     "distance_km": 9.3,
+     "mode": "walk_transit"
+    },
+    {
+     "cluster_id": "c012",
+     "role": "home",
+     "distance_km": 10.2,
+     "mode": "walk_transit"
+    },
+    {
+     "cluster_id": "c005",
+     "role": "home",
+     "distance_km": 10.6,
+     "mode": "walk_transit"
+    },
+    {
+     "cluster_id": "c017",
+     "role": "home",
+     "distance_km": 10.7,
+     "mode": "walk_transit"
+    },
+    {
+     "cluster_id": "c035",
+     "role": "home",
+     "distance_km": 28.4,
+     "mode": "car_taxi"
+    },
+    {
+     "cluster_id": "c030",
+     "role": "home",
+     "distance_km": 50.4,
+     "mode": "car_taxi"
+    },
+    {
+     "cluster_id": "c011",
+     "role": "home",
+     "distance_km": 64.5,
+     "mode": "car_taxi"
+    },
+    {
+     "cluster_id": "c045",
+     "role": "home",
+     "distance_km": 69.5,
+     "mode": "car_taxi"
+    },
+    {
+     "cluster_id": "c004",
+     "role": "reachable",
+     "distance_km": 16,
+     "mode": "walk_transit"
+    },
+    {
+     "cluster_id": "c021",
+     "role": "reachable",
+     "distance_km": 21.2,
+     "mode": "walk_transit"
+    },
+    {
+     "cluster_id": "c040",
+     "role": "reachable",
+     "distance_km": 72.6,
+     "mode": "car_taxi"
+    },
+    {
+     "cluster_id": "c018",
+     "role": "reachable",
+     "distance_km": 79.4,
+     "mode": "car_taxi"
+    },
+    {
+     "cluster_id": "c031",
+     "role": "reachable",
+     "distance_km": 98.2,
+     "mode": "car_taxi"
+    }
+   ],
+   "cluster_anime_ids": [
+    "anohana",
+    "attack-on-titan",
+    "bocchi-the-rock",
+    "death-note",
+    "demon-slayer",
+    "jujutsu-kaisen",
+    "laid-back-camp",
+    "lucky-star",
+    "my-neighbor-totoro",
+    "naruto",
+    "neon-genesis-evangelion",
+    "sailor-moon",
+    "spirited-away",
+    "suzume",
+    "weathering-with-you",
+    "your-name"
+   ],
+   "locations": [],
+   "booking": {
+    "booking_url": null,
+    "agoda_url": "https://www.agoda.com/partners/partnersearch.aspx?hid=35040447",
+    "trip_url": null,
+    "hotels_url": null
+   },
+   "agoda_hotel_id": 35040447,
+   "children_note": "Child policy unclear, sources disagree: the official FAQ only allows co-sleeping for children under 3, Booking.com says over 10, Trip.com says no children. Do not trust the Agoda family tag; ask the hotel before booking with a child.",
    "is_capsule": false,
    "gender_policy": "mixed"
   },
@@ -146913,6 +147427,86 @@
    "gender_policy": "mixed"
   },
   {
+   "id": "dear-u-uwajima-guest-house-cafe",
+   "name_en": "Dear U Uwajima Guest House & Cafe",
+   "name_jp": null,
+   "page": null,
+   "listed_on_stay": false,
+   "categories": [
+    "anime-pilgrimage",
+    "general"
+   ],
+   "interests": [],
+   "prefecture": "Ehime",
+   "city": "Uwajima",
+   "neighbourhood": null,
+   "lat": 33.2264812,
+   "lng": 132.56560059999998,
+   "price_note": null,
+   "amenities": [],
+   "guest_rating": {
+    "platform": "Agoda",
+    "score": 8.7,
+    "reviews": 1046,
+    "source_url": "https://www.agoda.com/partners/partnersearch.aspx?hid=34481801"
+   },
+   "base_score": {
+    "D": 17.4,
+    "C": 0,
+    "A": 0,
+    "F": 0,
+    "R": 11.6,
+    "total": 29,
+    "computed_on": "2026-12-22"
+   },
+   "anime_ids": [
+    "spirited-away",
+    "suzume"
+   ],
+   "nearby_anime_ids": [],
+   "clusters": [
+    {
+     "cluster_id": "c038",
+     "role": "home",
+     "distance_km": 35.2,
+     "mode": "car_taxi",
+     "mood_user": null,
+     "mood_claude": null,
+     "extra_points": 0,
+     "extra_direct": false
+    },
+    {
+     "cluster_id": "c039",
+     "role": "reachable",
+     "distance_km": 72.4,
+     "mode": "car_taxi"
+    },
+    {
+     "cluster_id": "c070",
+     "role": "reachable",
+     "distance_km": 100,
+     "mode": "car_taxi"
+    }
+   ],
+   "cluster_anime_ids": [
+    "demon-slayer",
+    "spirited-away",
+    "suzume"
+   ],
+   "locations": [],
+   "booking": {
+    "booking_url": null,
+    "agoda_url": "https://www.agoda.com/partners/partnersearch.aspx?hid=34481801",
+    "trip_url": null,
+    "hotels_url": null
+   },
+   "agoda_hotel_id": 34481801,
+   "allows_children": true,
+   "children_note": "Children accepted. Families should book the private family room (sleeps up to 5); the women-only dorm takes women with preschool children; no cribs or extra beds (Booking.com).",
+   "is_capsule": false,
+   "gender_policy": "mixed"
+  },
+  {
    "id": "denim-hostel-float",
    "name_en": "DENIM HOSTEL float",
    "name_jp": null,
@@ -170587,6 +171181,113 @@
    "gender_policy": "mixed"
   },
   {
+   "id": "guesthouse-azito",
+   "name_en": "Guesthouse Azito",
+   "name_jp": null,
+   "page": null,
+   "listed_on_stay": false,
+   "categories": [
+    "anime-pilgrimage",
+    "general"
+   ],
+   "interests": [],
+   "prefecture": "Kanagawa",
+   "city": "Hakone",
+   "neighbourhood": null,
+   "lat": 35.2295021,
+   "lng": 139.1017259,
+   "price_note": null,
+   "amenities": [],
+   "guest_rating": {
+    "platform": "Agoda",
+    "score": 8.8,
+    "reviews": 3997,
+    "source_url": "https://www.agoda.com/partners/partnersearch.aspx?hid=930418"
+   },
+   "base_score": {
+    "D": 34.8,
+    "C": 4.7,
+    "A": 13.5,
+    "F": 0,
+    "R": 12,
+    "total": 64.9,
+    "computed_on": "2026-12-22"
+   },
+   "anime_ids": [
+    "neon-genesis-evangelion"
+   ],
+   "nearby_anime_ids": [],
+   "clusters": [
+    {
+     "cluster_id": "c040",
+     "role": "home",
+     "distance_km": 0.5,
+     "mode": "car_taxi",
+     "mood_user": null,
+     "mood_claude": null,
+     "extra_points": 0,
+     "extra_direct": false
+    },
+    {
+     "cluster_id": "c018",
+     "role": "home",
+     "distance_km": 8.6,
+     "mode": "car_taxi"
+    },
+    {
+     "cluster_id": "c031",
+     "role": "home",
+     "distance_km": 51.9,
+     "mode": "car_taxi"
+    },
+    {
+     "cluster_id": "c035",
+     "role": "home",
+     "distance_km": 63.2,
+     "mode": "car_taxi"
+    },
+    {
+     "cluster_id": "c045",
+     "role": "reachable",
+     "distance_km": 71.1,
+     "mode": "car_taxi"
+    },
+    {
+     "cluster_id": "c011",
+     "role": "reachable",
+     "distance_km": 85.7,
+     "mode": "car_taxi"
+    },
+    {
+     "cluster_id": "c063",
+     "role": "reachable",
+     "distance_km": 88.8,
+     "mode": "car_taxi"
+    }
+   ],
+   "cluster_anime_ids": [
+    "anohana",
+    "attack-on-titan",
+    "demon-slayer",
+    "laid-back-camp",
+    "my-neighbor-totoro",
+    "naruto",
+    "neon-genesis-evangelion"
+   ],
+   "locations": [],
+   "booking": {
+    "booking_url": null,
+    "agoda_url": "https://www.agoda.com/partners/partnersearch.aspx?hid=930418",
+    "trip_url": null,
+    "hotels_url": null
+   },
+   "agoda_hotel_id": 930418,
+   "allows_children": true,
+   "children_note": "Children 6 and over only (5 and under not accepted). No cribs or extra beds; child fees may apply; guests under 18 travelling alone need parental consent.",
+   "is_capsule": false,
+   "gender_policy": "mixed"
+  },
+  {
    "id": "guesthouse-bon",
    "name_en": "Guesthouse Bon",
    "name_jp": null,
@@ -189530,6 +190231,86 @@
    "gender_policy": "mixed"
   },
   {
+   "id": "hostel-tatami-bar-uchikobare",
+   "name_en": "Hostel & Tatami Bar Uchikobare",
+   "name_jp": null,
+   "page": null,
+   "listed_on_stay": false,
+   "categories": [
+    "anime-pilgrimage",
+    "general"
+   ],
+   "interests": [],
+   "prefecture": "Ehime",
+   "city": "Uchiko",
+   "neighbourhood": null,
+   "lat": 33.5543115,
+   "lng": 132.6533816,
+   "price_note": null,
+   "amenities": [],
+   "guest_rating": {
+    "platform": "Agoda",
+    "score": 9.2,
+    "reviews": 558,
+    "source_url": "https://www.agoda.com/partners/partnersearch.aspx?hid=3580052"
+   },
+   "base_score": {
+    "D": 28.6,
+    "C": 0.1,
+    "A": 8,
+    "F": 0,
+    "R": 13.7,
+    "total": 50.5,
+    "computed_on": "2026-12-22"
+   },
+   "anime_ids": [
+    "spirited-away",
+    "suzume"
+   ],
+   "nearby_anime_ids": [],
+   "clusters": [
+    {
+     "cluster_id": "c038",
+     "role": "home",
+     "distance_km": 12.7,
+     "mode": "car_taxi",
+     "mood_user": null,
+     "mood_claude": null,
+     "extra_points": 0,
+     "extra_direct": false
+    },
+    {
+     "cluster_id": "c039",
+     "role": "home",
+     "distance_km": 35.2,
+     "mode": "car_taxi"
+    },
+    {
+     "cluster_id": "c037",
+     "role": "reachable",
+     "distance_km": 90.5,
+     "mode": "car_taxi"
+    }
+   ],
+   "cluster_anime_ids": [
+    "slam-dunk",
+    "spirited-away",
+    "suzume"
+   ],
+   "locations": [],
+   "booking": {
+    "booking_url": null,
+    "agoda_url": "https://www.agoda.com/partners/partnersearch.aspx?hid=3580052",
+    "trip_url": null,
+    "hotels_url": null
+   },
+   "agoda_hotel_id": 3580052,
+   "allows_children": true,
+   "children_note": "Elementary-school age (about 6/7) and up only, with a guardian. Preschoolers are not accepted. Child rate about 50% for elementary age, 100% for 13-16; 16+ may stay alone.",
+   "is_capsule": false,
+   "gender_policy": "mixed"
+  },
+  {
    "id": "hostel-wasabi-nagoya-ekimae",
    "name_en": "Hostel Wasabi Nagoya Ekimae",
    "name_jp": null,
@@ -202212,6 +202993,111 @@
    "pet_friendly": false,
    "allows_children": true,
    "children_note": "Agoda lists children of any age as welcome.",
+   "is_capsule": false,
+   "gender_policy": "mixed"
+  },
+  {
+   "id": "hotel-famitic-nikko",
+   "name_en": "Hotel Famitic Nikko",
+   "name_jp": null,
+   "page": null,
+   "listed_on_stay": false,
+   "categories": [
+    "anime-pilgrimage",
+    "general"
+   ],
+   "interests": [],
+   "prefecture": "Tochigi",
+   "city": "Nikko",
+   "neighbourhood": null,
+   "lat": 36.747795599999996,
+   "lng": 139.6169504,
+   "price_note": null,
+   "amenities": [],
+   "guest_rating": {
+    "platform": "Agoda",
+    "score": 8.5,
+    "reviews": 2319,
+    "source_url": "https://www.agoda.com/partners/partnersearch.aspx?hid=4635947"
+   },
+   "base_score": {
+    "D": 28.9,
+    "C": 0,
+    "A": 0,
+    "F": 0,
+    "R": 10.7,
+    "total": 39.6,
+    "computed_on": "2026-12-22"
+   },
+   "anime_ids": [
+    "demon-slayer"
+   ],
+   "nearby_anime_ids": [],
+   "clusters": [
+    {
+     "cluster_id": "c044",
+     "role": "home",
+     "distance_km": 12.2,
+     "mode": "car_taxi",
+     "mood_user": null,
+     "mood_claude": null,
+     "extra_points": 0,
+     "extra_direct": false
+    },
+    {
+     "cluster_id": "c046",
+     "role": "home",
+     "distance_km": 63.4,
+     "mode": "car_taxi"
+    },
+    {
+     "cluster_id": "c030",
+     "role": "home",
+     "distance_km": 68.1,
+     "mode": "car_taxi"
+    },
+    {
+     "cluster_id": "c050",
+     "role": "home",
+     "distance_km": 68.2,
+     "mode": "car_taxi"
+    },
+    {
+     "cluster_id": "c036",
+     "role": "reachable",
+     "distance_km": 90.9,
+     "mode": "car_taxi"
+    },
+    {
+     "cluster_id": "c011",
+     "role": "reachable",
+     "distance_km": 95.8,
+     "mode": "car_taxi"
+    },
+    {
+     "cluster_id": "c013",
+     "role": "reachable",
+     "distance_km": 98.2,
+     "mode": "car_taxi"
+    }
+   ],
+   "cluster_anime_ids": [
+    "anohana",
+    "demon-slayer",
+    "girls-und-panzer",
+    "lucky-star",
+    "spirited-away"
+   ],
+   "locations": [],
+   "booking": {
+    "booking_url": null,
+    "agoda_url": "https://www.agoda.com/partners/partnersearch.aspx?hid=4635947",
+    "trip_url": null,
+    "hotels_url": null
+   },
+   "agoda_hotel_id": 4635947,
+   "allows_children": true,
+   "children_note": "Children of all ages accepted (Trip.com, Klook, Booking.com, Agoda). Booking.com charges children 8+ as adults; Agoda lists a JPY 2,160 co-sleeping fee for ages 0-3. No cribs or extra beds.",
    "is_capsule": false,
    "gender_policy": "mixed"
   },
@@ -254282,7 +255168,11 @@
      "cluster_id": "c041",
      "role": "home",
      "distance_km": 9.2,
-     "mode": "walk_transit"
+     "mode": "walk_transit",
+     "mood_user": null,
+     "mood_claude": null,
+     "extra_points": 0,
+     "extra_direct": false
     },
     {
      "cluster_id": "c009",
@@ -254327,7 +255217,7 @@
    "agoda_hotel_id": 1163240,
    "pet_friendly": false,
    "allows_children": true,
-   "children_note": "Agoda: all ages welcome. Agoda band Infant 0-0: free using existing bedding; cot may cost, subject to availability.; Agoda band Children 1-0 : Stay for free if using existing bedding.;",
+   "children_note": "Children of all ages accepted, but children 6 and under cannot use dormitory rooms (private room needed). No child discount: every guest pays the adult rate. No cribs or extra beds.",
    "is_capsule": false,
    "gender_policy": "mixed"
   },
@@ -298438,6 +299328,90 @@
    "gender_policy": "mixed"
   },
   {
+   "id": "natomi",
+   "name_en": "natomi Guesthouse",
+   "name_jp": "natomi宿",
+   "page": null,
+   "listed_on_stay": false,
+   "categories": [
+    "anime-pilgrimage",
+    "general"
+   ],
+   "interests": [],
+   "prefecture": "Nara",
+   "city": "Ikoma",
+   "neighbourhood": null,
+   "lat": 34.664291999999996,
+   "lng": 135.7103222,
+   "price_note": null,
+   "amenities": [],
+   "guest_rating": {
+    "platform": "Agoda",
+    "score": 9.5,
+    "reviews": 62,
+    "source_url": "https://www.agoda.com/partners/partnersearch.aspx?hid=70972032"
+   },
+   "base_score": {
+    "D": 20.5,
+    "C": 0,
+    "A": 0,
+    "F": 0,
+    "R": 11.7,
+    "total": 32.2,
+    "computed_on": "2026-12-22"
+   },
+   "anime_ids": [
+    "naruto"
+   ],
+   "nearby_anime_ids": [],
+   "clusters": [
+    {
+     "cluster_id": "c034",
+     "role": "home",
+     "distance_km": 5,
+     "mode": "walk_transit",
+     "mood_user": null,
+     "mood_claude": null,
+     "extra_points": 0,
+     "extra_direct": false
+    },
+    {
+     "cluster_id": "c054",
+     "role": "home",
+     "distance_km": 51.4,
+     "mode": "car_taxi"
+    },
+    {
+     "cluster_id": "c059",
+     "role": "home",
+     "distance_km": 65.6,
+     "mode": "car_taxi"
+    },
+    {
+     "cluster_id": "c067",
+     "role": "reachable",
+     "distance_km": 76.6,
+     "mode": "car_taxi"
+    }
+   ],
+   "cluster_anime_ids": [
+    "k-on",
+    "naruto"
+   ],
+   "locations": [],
+   "booking": {
+    "booking_url": null,
+    "agoda_url": "https://www.agoda.com/partners/partnersearch.aspx?hid=70972032",
+    "trip_url": null,
+    "hotels_url": null
+   },
+   "agoda_hotel_id": 70972032,
+   "allows_children": true,
+   "children_note": "Elementary-school age and up are accepted for a normal stay. Preschool children are accepted only with the whole-house plan (all 3 rooms, booked directly).",
+   "is_capsule": false,
+   "gender_policy": "mixed"
+  },
+  {
    "id": "natural-farm-city-noen-hotel",
    "name_en": "Natural Farm City Noen Hotel",
    "name_jp": "ナチュラルファームシティ農園ホテル",
@@ -304059,7 +305033,11 @@
      "cluster_id": "c042",
      "role": "home",
      "distance_km": 5.4,
-     "mode": "walk_transit"
+     "mode": "walk_transit",
+     "mood_user": null,
+     "mood_claude": null,
+     "extra_points": 0,
+     "extra_direct": false
     },
     {
      "cluster_id": "c007",
@@ -304178,7 +305156,7 @@
    "agoda_hotel_id": 77188300,
    "pet_friendly": false,
    "allows_children": false,
-   "children_note": "treat as adults-only; confirm with property before booking children.",
+   "children_note": "Treat as adults only (18+): Trip.com states guests 18-99; the Agoda and Expedia \"children welcome\" looks generic. No official site found. Confirm directly before booking a child.",
    "is_capsule": true,
    "gender_policy": "mixed"
   },
@@ -304663,6 +305641,156 @@
    "pet_friendly": false,
    "allows_children": true,
    "children_note": "Agoda: children of any age welcome. Agoda: extra beds/cots may be available on request and may cost extra. Booking.com: cribs/extra beds unavailable. Booking.com fine print: Please note that children under the age of 12 have limited access to spa facilities. Trip.com: For all room types, cribs and extra beds cannot be added.",
+   "is_capsule": false,
+   "gender_policy": "mixed"
+  },
+  {
+   "id": "oizumi-gakuen-villa",
+   "name_en": "Oizumi Gakuen Villa",
+   "name_jp": "アニメーションの起源地にある大泉学園ヴィラ",
+   "page": null,
+   "listed_on_stay": false,
+   "categories": [
+    "anime-pilgrimage",
+    "general"
+   ],
+   "interests": [],
+   "prefecture": "Tokyo",
+   "city": "Nerima",
+   "neighbourhood": null,
+   "lat": 35.7543729,
+   "lng": 139.57597099999998,
+   "price_note": null,
+   "amenities": [],
+   "guest_rating": {
+    "platform": "Agoda",
+    "score": 7,
+    "reviews": 54,
+    "source_url": "https://www.agoda.com/partners/partnersearch.aspx?hid=36407959"
+   },
+   "base_score": {
+    "D": 6.1,
+    "C": 0.4,
+    "A": 16.9,
+    "F": 0,
+    "R": 2.8,
+    "total": 26.1,
+    "computed_on": "2026-12-22"
+   },
+   "anime_ids": [
+    "my-neighbor-totoro",
+    "spirited-away"
+   ],
+   "nearby_anime_ids": [],
+   "clusters": [
+    {
+     "cluster_id": "c021",
+     "role": "home",
+     "distance_km": 10.4,
+     "mode": "walk_transit",
+     "mood_user": null,
+     "mood_claude": null,
+     "extra_points": 0,
+     "extra_direct": false
+    },
+    {
+     "cluster_id": "c035",
+     "role": "home",
+     "distance_km": 17.6,
+     "mode": "car_taxi"
+    },
+    {
+     "cluster_id": "c030",
+     "role": "home",
+     "distance_km": 42.7,
+     "mode": "car_taxi"
+    },
+    {
+     "cluster_id": "c011",
+     "role": "home",
+     "distance_km": 52,
+     "mode": "car_taxi"
+    },
+    {
+     "cluster_id": "c045",
+     "role": "home",
+     "distance_km": 58.1,
+     "mode": "car_taxi"
+    },
+    {
+     "cluster_id": "c042",
+     "role": "reachable",
+     "distance_km": 13.7,
+     "mode": "walk_transit"
+    },
+    {
+     "cluster_id": "c007",
+     "role": "reachable",
+     "distance_km": 19.7,
+     "mode": "walk_transit"
+    },
+    {
+     "cluster_id": "c006",
+     "role": "reachable",
+     "distance_km": 22.3,
+     "mode": "walk_transit"
+    },
+    {
+     "cluster_id": "c017",
+     "role": "reachable",
+     "distance_km": 22.8,
+     "mode": "walk_transit"
+    },
+    {
+     "cluster_id": "c040",
+     "role": "reachable",
+     "distance_km": 72,
+     "mode": "car_taxi"
+    },
+    {
+     "cluster_id": "c018",
+     "role": "reachable",
+     "distance_km": 77.8,
+     "mode": "car_taxi"
+    },
+    {
+     "cluster_id": "c031",
+     "role": "reachable",
+     "distance_km": 90.9,
+     "mode": "car_taxi"
+    },
+    {
+     "cluster_id": "c063",
+     "role": "reachable",
+     "distance_km": 97.9,
+     "mode": "car_taxi"
+    }
+   ],
+   "cluster_anime_ids": [
+    "anohana",
+    "attack-on-titan",
+    "bocchi-the-rock",
+    "death-note",
+    "demon-slayer",
+    "jujutsu-kaisen",
+    "laid-back-camp",
+    "lucky-star",
+    "my-neighbor-totoro",
+    "naruto",
+    "neon-genesis-evangelion",
+    "spirited-away",
+    "weathering-with-you",
+    "your-name"
+   ],
+   "locations": [],
+   "booking": {
+    "booking_url": null,
+    "agoda_url": "https://www.agoda.com/partners/partnersearch.aspx?hid=36407959",
+    "trip_url": null,
+    "hotels_url": null
+   },
+   "agoda_hotel_id": 36407959,
+   "children_note": "Minimum age is inconsistent: Agoda and one Booking.com listing say 7+, Trip.com says 12+, another Booking.com listing and TRIPTO say all ages. Confirm with the property before booking with a child. English name is not official (Agoda shows only the Japanese name).",
    "is_capsule": false,
    "gender_policy": "mixed"
   },
@@ -317859,7 +318987,11 @@
      "cluster_id": "c041",
      "role": "home",
      "distance_km": 8.9,
-     "mode": "walk_transit"
+     "mode": "walk_transit",
+     "mood_user": null,
+     "mood_claude": null,
+     "extra_points": 0,
+     "extra_direct": false
     },
     {
      "cluster_id": "c009",
@@ -317900,7 +319032,7 @@
    "agoda_hotel_id": 399464,
    "pet_friendly": false,
    "allows_children": true,
-   "children_note": "Maps lists the hotel as kid-friendly; no age or bed-sharing rule stated.",
+   "children_note": "Children accepted. Children 6 and under cannot use dormitory rooms (private room needed). Half price for ages 0-6 only when booked on the official site; no cribs or extra beds.",
    "is_capsule": false,
    "gender_policy": "mixed"
   },
@@ -341607,6 +342739,91 @@
    "gender_policy": "mixed"
   },
   {
+   "id": "sejour-inn-capsule",
+   "name_en": "Sejour Inn Capsule",
+   "name_jp": null,
+   "page": null,
+   "listed_on_stay": false,
+   "categories": [
+    "anime-pilgrimage",
+    "capsule-cyberpunk"
+   ],
+   "interests": [],
+   "prefecture": "Hiroshima",
+   "city": "Hiroshima",
+   "neighbourhood": null,
+   "lat": 34.3896647,
+   "lng": 132.44550519999999,
+   "price_note": null,
+   "amenities": [],
+   "guest_rating": {
+    "platform": "Agoda",
+    "score": 8.6,
+    "reviews": 1643,
+    "source_url": "https://www.agoda.com/partners/partnersearch.aspx?hid=34005402"
+   },
+   "base_score": {
+    "D": 28.6,
+    "C": 0.7,
+    "A": 18,
+    "F": 0,
+    "R": 11.1,
+    "total": 58.4,
+    "computed_on": "2026-12-22"
+   },
+   "anime_ids": [
+    "slam-dunk"
+   ],
+   "nearby_anime_ids": [],
+   "clusters": [
+    {
+     "cluster_id": "c037",
+     "role": "home",
+     "distance_km": 12.9,
+     "mode": "car_taxi",
+     "mood_user": null,
+     "mood_claude": null,
+     "extra_points": 0,
+     "extra_direct": false
+    },
+    {
+     "cluster_id": "c039",
+     "role": "home",
+     "distance_km": 67.6,
+     "mode": "car_taxi"
+    },
+    {
+     "cluster_id": "c060",
+     "role": "home",
+     "distance_km": 69.1,
+     "mode": "car_taxi"
+    },
+    {
+     "cluster_id": "c038",
+     "role": "reachable",
+     "distance_km": 94.6,
+     "mode": "car_taxi"
+    }
+   ],
+   "cluster_anime_ids": [
+    "slam-dunk",
+    "spirited-away",
+    "suzume"
+   ],
+   "locations": [],
+   "booking": {
+    "booking_url": null,
+    "agoda_url": "https://www.agoda.com/partners/partnersearch.aspx?hid=34005402",
+    "trip_url": null,
+    "hotels_url": null
+   },
+   "agoda_hotel_id": 34005402,
+   "allows_children": false,
+   "children_note": "Adults only in practice (18+): Booking.com, Trip.com, Expedia and Planet of Hotels say children are not allowed; Agoda lists yes, which is the outlier. Single capsule occupancy, no cribs or extra beds.",
+   "is_capsule": true,
+   "gender_policy": "mixed"
+  },
+  {
    "id": "sekitaitei-ishida",
    "name_en": "Sekitaitei Ishida",
    "name_jp": "石苔亭いしだ",
@@ -342115,6 +343332,120 @@
    "pet_friendly": false,
    "allows_children": true,
    "children_note": "Agoda: all ages welcome. Agoda: extra beds on request may cost.",
+   "is_capsule": false,
+   "gender_policy": "mixed"
+  },
+  {
+   "id": "sengokubara-cocon",
+   "name_en": "Sengokubara COCON",
+   "name_jp": null,
+   "page": null,
+   "listed_on_stay": false,
+   "categories": [
+    "anime-pilgrimage",
+    "general"
+   ],
+   "interests": [],
+   "prefecture": "Kanagawa",
+   "city": "Hakone",
+   "neighbourhood": null,
+   "lat": 35.246566099999995,
+   "lng": 138.99853539999998,
+   "price_note": null,
+   "amenities": [],
+   "guest_rating": {
+    "platform": "Agoda",
+    "score": 9.8,
+    "reviews": 91,
+    "source_url": "https://www.agoda.com/partners/partnersearch.aspx?hid=89548446"
+   },
+   "base_score": {
+    "D": 34,
+    "C": 5.6,
+    "A": 13.3,
+    "F": 0,
+    "R": 12.6,
+    "total": 65.5,
+    "computed_on": "2026-12-22"
+   },
+   "anime_ids": [
+    "neon-genesis-evangelion"
+   ],
+   "nearby_anime_ids": [],
+   "clusters": [
+    {
+     "cluster_id": "c018",
+     "role": "home",
+     "distance_km": 1.9,
+     "mode": "car_taxi",
+     "mood_user": null,
+     "mood_claude": null,
+     "extra_points": 0,
+     "extra_direct": false
+    },
+    {
+     "cluster_id": "c040",
+     "role": "home",
+     "distance_km": 9.7,
+     "mode": "car_taxi"
+    },
+    {
+     "cluster_id": "c031",
+     "role": "home",
+     "distance_km": 43.2,
+     "mode": "car_taxi"
+    },
+    {
+     "cluster_id": "c035",
+     "role": "home",
+     "distance_km": 65.9,
+     "mode": "car_taxi"
+    },
+    {
+     "cluster_id": "c045",
+     "role": "home",
+     "distance_km": 67.9,
+     "mode": "car_taxi"
+    },
+    {
+     "cluster_id": "c063",
+     "role": "reachable",
+     "distance_km": 81.8,
+     "mode": "car_taxi"
+    },
+    {
+     "cluster_id": "c011",
+     "role": "reachable",
+     "distance_km": 84.2,
+     "mode": "car_taxi"
+    },
+    {
+     "cluster_id": "c062",
+     "role": "reachable",
+     "distance_km": 93,
+     "mode": "car_taxi"
+    }
+   ],
+   "cluster_anime_ids": [
+    "anohana",
+    "attack-on-titan",
+    "demon-slayer",
+    "laid-back-camp",
+    "my-neighbor-totoro",
+    "naruto",
+    "neon-genesis-evangelion",
+    "spirited-away"
+   ],
+   "locations": [],
+   "booking": {
+    "booking_url": null,
+    "agoda_url": "https://www.agoda.com/partners/partnersearch.aspx?hid=89548446",
+    "trip_url": null,
+    "hotels_url": null
+   },
+   "agoda_hotel_id": 89548446,
+   "allows_children": true,
+   "children_note": "Normally children 6 and over only: the official site does not accept preschool children (5 and under) except on Family Days and for a whole-house charter. Agoda says any age; Booking.com says no children, and both are wrong for the standard rule.",
    "is_capsule": false,
    "gender_policy": "mixed"
   },
@@ -375221,7 +376552,11 @@
      "cluster_id": "c029",
      "role": "home",
      "distance_km": 12.7,
-     "mode": "car_taxi"
+     "mode": "car_taxi",
+     "mood_user": null,
+     "mood_claude": null,
+     "extra_points": 0,
+     "extra_direct": false
     },
     {
      "cluster_id": "c023",
@@ -375266,7 +376601,7 @@
    "agoda_hotel_id": 1239339,
    "pet_friendly": true,
    "allows_children": true,
-   "children_note": "Pets only in the dedicated 10-tatami Western room (1 room per day, small/medium dogs, dedicated dog plan, vaccination certificate); other rooms no pets. Child fees apply.",
+   "children_note": "Children accepted with age-based rates (official FAQ): elementary school 50% of the adult rate, ages 4-6 JPY 2,200, ages 0-3 free if co-sleeping without a futon. Booking.com saying no children is wrong. Pets only in the dedicated 10-tatami Western room (1 room per day, small/medium dogs, dedicated dog plan, vaccination certificate); other rooms no pets.",
    "is_capsule": false,
    "gender_policy": "mixed"
   },

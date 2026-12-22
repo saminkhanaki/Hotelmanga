@@ -1,0 +1,68 @@
+{
+  "id": "hostel-tatami-bar-uchikobare",
+  "type": "hotel",
+  "country": "JP",
+  "status": "verified",
+  "sources": [
+    {
+      "url": "https://www.google.com/maps/place/UCHIKOBARE+Guest+house/@33.5543115,132.6533816,17z/data=!3m1!4b1!4m6!3m5!1s0x354f85b6b1494663:0xd150094226abeb45!8m2!3d33.5543115!4d132.6533816!16s%2Fg%2F11f1vwf1r_?hl=en",
+      "supports": "Google Maps place page: address and location | Agoda: rating and reviews (live page checked 2026-12-22) | children policy research 2026-12-22",
+      "accessed": "2026-12-22"
+    },
+    {
+      "url": "https://www.agoda.com/partners/partnersearch.aspx?hid=3580052",
+      "supports": "Google Maps place page: address and location | Agoda: rating and reviews (live page checked 2026-12-22) | children policy research 2026-12-22",
+      "accessed": "2026-12-22"
+    }
+  ],
+  "verified_by": "Samin (delegated to Claude)",
+  "verified_on": "2026-12-22",
+  "updated": "2026-12-22",
+  "name_en": "Hostel & Tatami Bar Uchikobare",
+  "categories": [
+    "anime-pilgrimage",
+    "general"
+  ],
+  "prefecture": "Ehime",
+  "city": "Uchiko",
+  "lat": 33.5543115,
+  "lng": 132.6533816,
+  "coord_source": "maps-link",
+  "agoda_hotel_id": 3580052,
+  "guest_rating": {
+    "platform": "Agoda",
+    "score": 9.2,
+    "reviews": 558,
+    "source_url": "https://www.agoda.com/partners/partnersearch.aspx?hid=3580052"
+  },
+  "booking": {
+    "booking_url": null,
+    "agoda_url": "https://www.agoda.com/partners/partnersearch.aspx?hid=3580052",
+    "trip_url": null,
+    "hotels_url": null
+  },
+  "anime_ids": [
+    "spirited-away",
+    "suzume"
+  ],
+  "listed_on_stay": false,
+  "allows_children": true,
+  "is_capsule": false,
+  "children_note": "Elementary-school age (about 6/7) and up only, with a guardian. Preschoolers are not accepted. Child rate about 50% for elementary age, 100% for 13-16; 16+ may stay alone.",
+  "gender_policy": "mixed",
+  "cluster_scores": [
+    {
+      "cluster_id": "c038",
+      "extra_direct": false
+    }
+  ],
+  "base_score": {
+    "D": 28.6,
+    "C": 0.1,
+    "A": 8,
+    "F": 0,
+    "R": 13.7,
+    "total": 50.5,
+    "computed_on": "2026-12-22"
+  }
+}

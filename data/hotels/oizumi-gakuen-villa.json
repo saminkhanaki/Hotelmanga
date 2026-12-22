@@ -1,0 +1,73 @@
+{
+  "id": "oizumi-gakuen-villa",
+  "type": "hotel",
+  "country": "JP",
+  "status": "verified",
+  "sources": [
+    {
+      "url": "https://www.google.com/maps/place/%E5%A4%A7%E6%B3%89%E5%AD%A6%E5%9C%92%E3%83%B4%E3%82%A3%E3%83%A9/@35.7543729,139.57597099999998,17z/data=!3m1!4b1!4m6!3m5!1s0x6018ef001befc64b:0xf0363366bee20c61!8m2!3d35.7543729!4d139.57597099999998!16s%2Fg%2F11y3sg14md?hl=en",
+      "supports": "Google Maps place page: address and location | Agoda: rating and reviews (live page checked 2026-12-22) | children policy research 2026-12-22",
+      "accessed": "2026-12-22"
+    },
+    {
+      "url": "https://www.agoda.com/partners/partnersearch.aspx?hid=36407959",
+      "supports": "Google Maps place page: address and location | Agoda: rating and reviews (live page checked 2026-12-22) | children policy research 2026-12-22",
+      "accessed": "2026-12-22"
+    },
+    {
+      "url": "https://tripto.jp/facilities/1188",
+      "supports": "Google Maps place page: address and location | Agoda: rating and reviews (live page checked 2026-12-22) | children policy research 2026-12-22",
+      "accessed": "2026-12-22"
+    }
+  ],
+  "verified_by": "Samin (delegated to Claude)",
+  "verified_on": "2026-12-22",
+  "updated": "2026-12-22",
+  "name_en": "Oizumi Gakuen Villa",
+  "name_jp": "アニメーションの起源地にある大泉学園ヴィラ",
+  "categories": [
+    "anime-pilgrimage",
+    "general"
+  ],
+  "prefecture": "Tokyo",
+  "city": "Nerima",
+  "lat": 35.7543729,
+  "lng": 139.57597099999998,
+  "coord_source": "maps-link",
+  "agoda_hotel_id": 36407959,
+  "guest_rating": {
+    "platform": "Agoda",
+    "score": 7,
+    "reviews": 54,
+    "source_url": "https://www.agoda.com/partners/partnersearch.aspx?hid=36407959"
+  },
+  "booking": {
+    "booking_url": null,
+    "agoda_url": "https://www.agoda.com/partners/partnersearch.aspx?hid=36407959",
+    "trip_url": null,
+    "hotels_url": null
+  },
+  "anime_ids": [
+    "my-neighbor-totoro",
+    "spirited-away"
+  ],
+  "listed_on_stay": false,
+  "is_capsule": false,
+  "children_note": "Minimum age is inconsistent: Agoda and one Booking.com listing say 7+, Trip.com says 12+, another Booking.com listing and TRIPTO say all ages. Confirm with the property before booking with a child. English name is not official (Agoda shows only the Japanese name).",
+  "gender_policy": "mixed",
+  "cluster_scores": [
+    {
+      "cluster_id": "c021",
+      "extra_direct": false
+    }
+  ],
+  "base_score": {
+    "D": 6.1,
+    "C": 0.4,
+    "A": 16.9,
+    "F": 0,
+    "R": 2.8,
+    "total": 26.1,
+    "computed_on": "2026-12-22"
+  }
+}
