@@ -51161,7 +51161,7 @@
      "distance_km": 20.8
     },
     {
-     "hotel_id": "hotel-marue",
+     "hotel_id": "hotel-kamaishi-hills-riverside",
      "distance_km": 21
     },
     {
@@ -56569,7 +56569,7 @@
      "distance_km": 0.4
     },
     {
-     "hotel_id": "kaikouan",
+     "hotel_id": "motomachi-hotel-annex-kaikoan",
      "distance_km": 0.4
     },
     {
@@ -70556,7 +70556,7 @@
      "distance_km": 57.2
     },
     {
-     "hotel_id": "hotel-marue",
+     "hotel_id": "hotel-kamaishi-hills-riverside",
      "distance_km": 57.7
     },
     {
@@ -85515,7 +85515,6 @@
     "izu-nagaoka-hotel-tenbou",
     "izu-nagaoka-onsen-keikyu-hotel",
     "jr-inn-hakodate",
-    "kaikouan",
     "kameya-ean",
     "kinjo-kan",
     "kkr-numazu-hamayu",
@@ -85527,6 +85526,7 @@
     "la-vista-hakodate-bay-kyoritsu-resort",
     "minshuku-hagoromoso",
     "minshuku-ryokan-nagashima",
+    "motomachi-hotel-annex-kaikoan",
     "new-hakkei-en",
     "numazu-grand-hotel",
     "numazu-rider-house-shinchan",
@@ -92613,6 +92613,7 @@
     "hotel-jal-city-haneda-tokyo",
     "hotel-jal-city-haneda-tokyo-west-wing",
     "hotel-kakuin-naruto",
+    "hotel-kamaishi-hills-riverside",
     "hotel-katsuyama-premier",
     "hotel-kazahaya",
     "hotel-keihan-asakusa",
@@ -92628,7 +92629,6 @@
     "hotel-livemax-resort-sanuki-shionoe-onsen",
     "hotel-livemax-tokyo-otsuka-ekimae",
     "hotel-marital-sousei",
-    "hotel-marue",
     "hotel-matsunoka-ichinoseki",
     "hotel-matsuyama-hills-bbh-hotel-group",
     "hotel-metropolitan-edmont",
@@ -205577,6 +205577,78 @@
    "gender_policy": "mixed"
   },
   {
+   "id": "hotel-kamaishi-hills-riverside",
+   "name_en": "Hotel Kamaishi Hills Riverside",
+   "name_jp": null,
+   "page": null,
+   "listed_on_stay": false,
+   "categories": [
+    "anime-pilgrimage",
+    "manga-sleepover"
+   ],
+   "interests": [],
+   "prefecture": "Iwate",
+   "city": "Yamada",
+   "neighbourhood": null,
+   "lat": 39.273435,
+   "lng": 141.875325,
+   "price_note": null,
+   "amenities": [],
+   "guest_rating": {
+    "platform": "Agoda",
+    "score": 7.8,
+    "reviews": 90,
+    "source_url": "https://www.agoda.com/5-hotelmarue/hotel/kamaishi-jp.html"
+   },
+   "base_score": {
+    "D": 24.5,
+    "C": 0,
+    "A": 0,
+    "F": 0,
+    "R": 6.5,
+    "total": 30.9,
+    "computed_on": "2026-12-22"
+   },
+   "anime_ids": [
+    "suzume"
+   ],
+   "nearby_anime_ids": [],
+   "clusters": [
+    {
+     "cluster_id": "c043",
+     "role": "home",
+     "distance_km": 21,
+     "mode": "car_taxi",
+     "mood_user": null,
+     "mood_claude": null,
+     "extra_points": 3,
+     "extra_direct": false
+    },
+    {
+     "cluster_id": "c066",
+     "role": "home",
+     "distance_km": 57.7,
+     "mode": "car_taxi"
+    }
+   ],
+   "cluster_anime_ids": [
+    "suzume"
+   ],
+   "locations": [],
+   "booking": {
+    "booking_url": null,
+    "agoda_url": "https://www.agoda.com/5-hotelmarue/hotel/kamaishi-jp.html",
+    "trip_url": null,
+    "hotels_url": null
+   },
+   "agoda_hotel_id": 27761106,
+   "pet_friendly": false,
+   "allows_children": true,
+   "children_note": "Agoda lists children of any age as welcome.",
+   "is_capsule": false,
+   "gender_policy": "mixed"
+  },
+  {
    "id": "hotel-kanze",
    "name_en": "Hotel Kanze",
    "name_jp": null,
@@ -211529,78 +211601,6 @@
    "pet_friendly": false,
    "allows_children": true,
    "children_note": "Agoda lists children of any age as welcome. Agoda adds: children aged 0-2 stay free when sharing existing bedding; extra beds may be requested from the property with possible extra charges. The property site mentions extra-bed information.",
-   "is_capsule": false,
-   "gender_policy": "mixed"
-  },
-  {
-   "id": "hotel-marue",
-   "name_en": "Hotel Marue",
-   "name_jp": null,
-   "page": null,
-   "listed_on_stay": false,
-   "categories": [
-    "anime-pilgrimage",
-    "manga-sleepover"
-   ],
-   "interests": [],
-   "prefecture": "Iwate",
-   "city": "Yamada",
-   "neighbourhood": null,
-   "lat": 39.273435,
-   "lng": 141.875325,
-   "price_note": null,
-   "amenities": [],
-   "guest_rating": {
-    "platform": "Agoda",
-    "score": 7.8,
-    "reviews": 90,
-    "source_url": "https://www.agoda.com/5-hotelmarue/hotel/kamaishi-jp.html"
-   },
-   "base_score": {
-    "D": 24.5,
-    "C": 0,
-    "A": 0,
-    "F": 0,
-    "R": 6.5,
-    "total": 30.9,
-    "computed_on": "2026-12-22"
-   },
-   "anime_ids": [
-    "suzume"
-   ],
-   "nearby_anime_ids": [],
-   "clusters": [
-    {
-     "cluster_id": "c043",
-     "role": "home",
-     "distance_km": 21,
-     "mode": "car_taxi",
-     "mood_user": null,
-     "mood_claude": null,
-     "extra_points": 3,
-     "extra_direct": false
-    },
-    {
-     "cluster_id": "c066",
-     "role": "home",
-     "distance_km": 57.7,
-     "mode": "car_taxi"
-    }
-   ],
-   "cluster_anime_ids": [
-    "suzume"
-   ],
-   "locations": [],
-   "booking": {
-    "booking_url": null,
-    "agoda_url": "https://www.agoda.com/5-hotelmarue/hotel/kamaishi-jp.html",
-    "trip_url": null,
-    "hotels_url": null
-   },
-   "agoda_hotel_id": 27761106,
-   "pet_friendly": false,
-   "allows_children": true,
-   "children_note": "Agoda lists children of any age as welcome.",
    "is_capsule": false,
    "gender_policy": "mixed"
   },
@@ -251442,72 +251442,6 @@
    "gender_policy": "mixed"
   },
   {
-   "id": "kaikouan",
-   "name_en": "Kaikouan",
-   "name_jp": null,
-   "page": null,
-   "listed_on_stay": false,
-   "categories": [
-    "anime-pilgrimage",
-    "ryokan"
-   ],
-   "interests": [],
-   "prefecture": "Hokkaido",
-   "city": "Hakodate",
-   "neighbourhood": null,
-   "lat": 41.7682103,
-   "lng": 140.7114029,
-   "price_note": null,
-   "amenities": [],
-   "guest_rating": {
-    "platform": "Agoda",
-    "score": 7.7,
-    "reviews": 417,
-    "source_url": "https://www.agoda.com/h78044551/hotel/hakodate-jp.html"
-   },
-   "base_score": {
-    "D": 34.8,
-    "C": 1.5,
-    "A": 8,
-    "F": 0,
-    "R": 7.3,
-    "total": 51.6,
-    "computed_on": "2026-12-22"
-   },
-   "anime_ids": [
-    "love-live-sunshine"
-   ],
-   "nearby_anime_ids": [],
-   "clusters": [
-    {
-     "cluster_id": "c047",
-     "role": "home",
-     "distance_km": 0.4,
-     "mode": "car_taxi",
-     "mood_user": null,
-     "mood_claude": null,
-     "extra_points": 2,
-     "extra_direct": false
-    }
-   ],
-   "cluster_anime_ids": [
-    "love-live-sunshine"
-   ],
-   "locations": [],
-   "booking": {
-    "booking_url": null,
-    "agoda_url": "https://www.agoda.com/h78044551/hotel/hakodate-jp.html",
-    "trip_url": null,
-    "hotels_url": null
-   },
-   "agoda_hotel_id": 78448133,
-   "pet_friendly": false,
-   "allows_children": true,
-   "children_note": "Agoda lists children of any age as welcome. Agoda adds: infants under 1 year stay free when sharing existing bedding; cot or crib availability depends on the room; children aged 1 must use an extra bed; extra beds may be requested from the property with possible extra charges.",
-   "is_capsule": false,
-   "gender_policy": "mixed"
-  },
-  {
    "id": "kainoa-guesthouse",
    "name_en": "Kainoa Guesthouse",
    "name_jp": null,
@@ -290728,6 +290662,72 @@
    "pet_friendly": false,
    "allows_children": true,
    "children_note": "Agoda lists children of any age as welcome.",
+   "is_capsule": false,
+   "gender_policy": "mixed"
+  },
+  {
+   "id": "motomachi-hotel-annex-kaikoan",
+   "name_en": "Motomachi Hotel Annex 'Kaikoan'",
+   "name_jp": null,
+   "page": null,
+   "listed_on_stay": false,
+   "categories": [
+    "anime-pilgrimage",
+    "ryokan"
+   ],
+   "interests": [],
+   "prefecture": "Hokkaido",
+   "city": "Hakodate",
+   "neighbourhood": null,
+   "lat": 41.7682103,
+   "lng": 140.7114029,
+   "price_note": null,
+   "amenities": [],
+   "guest_rating": {
+    "platform": "Agoda",
+    "score": 7.7,
+    "reviews": 417,
+    "source_url": "https://www.agoda.com/h78044551/hotel/hakodate-jp.html"
+   },
+   "base_score": {
+    "D": 34.8,
+    "C": 1.5,
+    "A": 8,
+    "F": 0,
+    "R": 7.3,
+    "total": 51.6,
+    "computed_on": "2026-12-22"
+   },
+   "anime_ids": [
+    "love-live-sunshine"
+   ],
+   "nearby_anime_ids": [],
+   "clusters": [
+    {
+     "cluster_id": "c047",
+     "role": "home",
+     "distance_km": 0.4,
+     "mode": "car_taxi",
+     "mood_user": null,
+     "mood_claude": null,
+     "extra_points": 2,
+     "extra_direct": false
+    }
+   ],
+   "cluster_anime_ids": [
+    "love-live-sunshine"
+   ],
+   "locations": [],
+   "booking": {
+    "booking_url": null,
+    "agoda_url": "https://www.agoda.com/h78044551/hotel/hakodate-jp.html",
+    "trip_url": null,
+    "hotels_url": null
+   },
+   "agoda_hotel_id": 78448133,
+   "pet_friendly": false,
+   "allows_children": true,
+   "children_note": "Agoda lists children of any age as welcome. Agoda adds: infants under 1 year stay free when sharing existing bedding; cot or crib availability depends on the room; children aged 1 must use an extra bed; extra beds may be requested from the property with possible extra charges.",
    "is_capsule": false,
    "gender_policy": "mixed"
   },

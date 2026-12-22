@@ -49210,7 +49210,7 @@
      "distance_km": 20.8
     },
     {
-     "hotel_id": "hotel-marue",
+     "hotel_id": "hotel-kamaishi-hills-riverside",
      "distance_km": 21
     },
     {
@@ -54618,7 +54618,7 @@
      "distance_km": 0.4
     },
     {
-     "hotel_id": "kaikouan",
+     "hotel_id": "motomachi-hotel-annex-kaikoan",
      "distance_km": 0.4
     },
     {
@@ -68605,7 +68605,7 @@
      "distance_km": 57.2
     },
     {
-     "hotel_id": "hotel-marue",
+     "hotel_id": "hotel-kamaishi-hills-riverside",
      "distance_km": 57.7
     },
     {
@@ -117613,6 +117613,20 @@
     "mode": "car_taxi"
    }
   ],
+  "hotel-kamaishi-hills-riverside": [
+   {
+    "cluster_id": "c043",
+    "role": "home",
+    "distance_km": 21,
+    "mode": "car_taxi"
+   },
+   {
+    "cluster_id": "c066",
+    "role": "home",
+    "distance_km": 57.7,
+    "mode": "car_taxi"
+   }
+  ],
   "hotel-kanze": [
    {
     "cluster_id": "c049",
@@ -120062,20 +120076,6 @@
     "cluster_id": "c031",
     "role": "reachable",
     "distance_km": 94.6,
-    "mode": "car_taxi"
-   }
-  ],
-  "hotel-marue": [
-   {
-    "cluster_id": "c043",
-    "role": "home",
-    "distance_km": 21,
-    "mode": "car_taxi"
-   },
-   {
-    "cluster_id": "c066",
-    "role": "home",
-    "distance_km": 57.7,
     "mode": "car_taxi"
    }
   ],
@@ -135939,14 +135939,6 @@
     "mode": "car_taxi"
    }
   ],
-  "kaikouan": [
-   {
-    "cluster_id": "c047",
-    "role": "home",
-    "distance_km": 0.4,
-    "mode": "car_taxi"
-   }
-  ],
   "kainoa-guesthouse": [
    {
     "cluster_id": "c017",
@@ -151554,6 +151546,14 @@
     "cluster_id": "c062",
     "role": "reachable",
     "distance_km": 97,
+    "mode": "car_taxi"
+   }
+  ],
+  "motomachi-hotel-annex-kaikoan": [
+   {
+    "cluster_id": "c047",
+    "role": "home",
+    "distance_km": 0.4,
     "mode": "car_taxi"
    }
   ],
