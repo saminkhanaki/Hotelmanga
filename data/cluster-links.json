@@ -24585,6 +24585,10 @@
      "distance_km": 22.4
     },
     {
+     "hotel_id": "hikosan-hotel-nagomi",
+     "distance_km": 23.6
+    },
+    {
      "hotel_id": "oyado-hanabou",
      "distance_km": 27.2
     },
@@ -29209,6 +29213,10 @@
      "distance_km": 82.5
     },
     {
+     "hotel_id": "hikosan-hotel-nagomi",
+     "distance_km": 82.6
+    },
+    {
      "hotel_id": "daimaru-besso",
      "distance_km": 83.4
     },
@@ -30401,6 +30409,10 @@
     {
      "hotel_id": "hostel-ilfaro-kurume",
      "distance_km": 69.5
+    },
+    {
+     "hotel_id": "hikosan-hotel-nagomi",
+     "distance_km": 69.6
     },
     {
      "hotel_id": "kurume-washington-hotel-plaza",
@@ -37355,6 +37367,10 @@
     {
      "hotel_id": "kiyonoya",
      "distance_km": 44.2
+    },
+    {
+     "hotel_id": "hikosan-hotel-nagomi",
+     "distance_km": 44.7
     },
     {
      "hotel_id": "ryokan-toyotomi",
@@ -49194,6 +49210,10 @@
      "distance_km": 20.8
     },
     {
+     "hotel_id": "hotel-marue",
+     "distance_km": 21
+    },
+    {
      "hotel_id": "hotel-art-city",
      "distance_km": 21.2
     },
@@ -54595,6 +54615,10 @@
    "home_hotels": [
     {
      "hotel_id": "hakodate-motomachi-hotel",
+     "distance_km": 0.4
+    },
+    {
+     "hotel_id": "kaikouan",
      "distance_km": 0.4
     },
     {
@@ -60425,6 +60449,10 @@
     {
      "hotel_id": "kamishihoro-hotel",
      "distance_km": 15.2
+    },
+    {
+     "hotel_id": "yuyado-kuttari-onsen-lake-inn",
+     "distance_km": 21.5
     },
     {
      "hotel_id": "sahoro-resort-hotel",
@@ -68577,6 +68605,10 @@
      "distance_km": 57.2
     },
     {
+     "hotel_id": "hotel-marue",
+     "distance_km": 57.7
+    },
+    {
      "hotel_id": "hotel-crown-hills-kamaishi-bbh-hotel-group",
      "distance_km": 58
     },
@@ -71478,6 +71510,10 @@
      "distance_km": 29.2
     },
     {
+     "hotel_id": "hikosan-hotel-nagomi",
+     "distance_km": 61.7
+    },
+    {
      "hotel_id": "morizane-onsen-yasuragi-no-sato-yamakuni",
      "distance_km": 65.8
     }
@@ -72591,6 +72627,10 @@
      "distance_km": 57.1
     },
     {
+     "hotel_id": "hikosan-hotel-nagomi",
+     "distance_km": 58.3
+    },
+    {
      "hotel_id": "kyukamura-minami-aso",
      "distance_km": 60.7
     },
@@ -73546,6 +73586,10 @@
     {
      "hotel_id": "seitenkaku",
      "distance_km": 52.5
+    },
+    {
+     "hotel_id": "hikosan-hotel-nagomi",
+     "distance_km": 53.4
     },
     {
      "hotel_id": "teriha-spa-resort",
@@ -107873,6 +107917,50 @@
     "mode": "car_taxi"
    }
   ],
+  "hikosan-hotel-nagomi": [
+   {
+    "cluster_id": "c020",
+    "role": "home",
+    "distance_km": 23.6,
+    "mode": "car_taxi"
+   },
+   {
+    "cluster_id": "c033",
+    "role": "home",
+    "distance_km": 44.7,
+    "mode": "car_taxi"
+   },
+   {
+    "cluster_id": "c071",
+    "role": "home",
+    "distance_km": 53.4,
+    "mode": "car_taxi"
+   },
+   {
+    "cluster_id": "c070",
+    "role": "home",
+    "distance_km": 58.3,
+    "mode": "car_taxi"
+   },
+   {
+    "cluster_id": "c069",
+    "role": "home",
+    "distance_km": 61.7,
+    "mode": "car_taxi"
+   },
+   {
+    "cluster_id": "c028",
+    "role": "home",
+    "distance_km": 69.6,
+    "mode": "car_taxi"
+   },
+   {
+    "cluster_id": "c026",
+    "role": "reachable",
+    "distance_km": 82.6,
+    "mode": "car_taxi"
+   }
+  ],
   "hills-sunpia-yamagata": [
    {
     "cluster_id": "c075",
@@ -119974,6 +120062,20 @@
     "cluster_id": "c031",
     "role": "reachable",
     "distance_km": 94.6,
+    "mode": "car_taxi"
+   }
+  ],
+  "hotel-marue": [
+   {
+    "cluster_id": "c043",
+    "role": "home",
+    "distance_km": 21,
+    "mode": "car_taxi"
+   },
+   {
+    "cluster_id": "c066",
+    "role": "home",
+    "distance_km": 57.7,
     "mode": "car_taxi"
    }
   ],
@@ -135834,6 +135936,14 @@
     "cluster_id": "c058",
     "role": "reachable",
     "distance_km": 82.7,
+    "mode": "car_taxi"
+   }
+  ],
+  "kaikouan": [
+   {
+    "cluster_id": "c047",
+    "role": "home",
+    "distance_km": 0.4,
     "mode": "car_taxi"
    }
   ],
@@ -195007,6 +195117,14 @@
     "cluster_id": "c070",
     "role": "reachable",
     "distance_km": 92.5,
+    "mode": "car_taxi"
+   }
+  ],
+  "yuyado-kuttari-onsen-lake-inn": [
+   {
+    "cluster_id": "c056",
+    "role": "home",
+    "distance_km": 21.5,
     "mode": "car_taxi"
    }
   ],
