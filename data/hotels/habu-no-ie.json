@@ -1,0 +1,90 @@
+{
+  "id": "habu-no-ie",
+  "type": "hotel",
+  "country": "JP",
+  "status": "verified",
+  "sources": [
+    {
+      "url": "https://www.agoda.com/100/hotel/hakone-jp.html",
+      "supports": "Agoda: photos/rating/rules/times|Maps: address/location/open status|site: hotel info/policies|site: pet/child rules|site: pet/child rules|Booking: pet/child rules",
+      "accessed": "2026-12-22"
+    },
+    {
+      "url": "https://www.google.com/maps/place/Habu+no+Ie/@34.6877472,139.4416647,17z/data=!3m1!4b1!4m6!3m5!1s0x60179d2bee36fd1d:0xaf15859c9c61cbbe!8m2!3d34.6877472!4d139.4416647!16s%2Fg%2F11lkmrzsr0?hl=en",
+      "supports": "Agoda: photos/rating/rules/times|Maps: address/location/open status|site: hotel info/policies|site: pet/child rules|site: pet/child rules|Booking: pet/child rules",
+      "accessed": "2026-12-22"
+    },
+    {
+      "url": "https://habunoie.com/",
+      "supports": "Agoda: photos/rating/rules/times|Maps: address/location/open status|site: hotel info/policies|site: pet/child rules|site: pet/child rules|Booking: pet/child rules",
+      "accessed": "2026-12-22"
+    },
+    {
+      "url": "https://habunoie.com/facility.html",
+      "supports": "Agoda: photos/rating/rules/times|Maps: address/location/open status|site: hotel info/policies|site: pet/child rules|site: pet/child rules|Booking: pet/child rules",
+      "accessed": "2026-12-22"
+    },
+    {
+      "url": "https://habunoie.com/plan.html",
+      "supports": "Agoda: photos/rating/rules/times|Maps: address/location/open status|site: hotel info/policies|site: pet/child rules|site: pet/child rules|Booking: pet/child rules",
+      "accessed": "2026-12-22"
+    },
+    {
+      "url": "https://www.booking.com/hotel/jp/zhu-100nian-nosu-habunojia.html",
+      "supports": "Agoda: photos/rating/rules/times|Maps: address/location/open status|site: hotel info/policies|site: pet/child rules|site: pet/child rules|Booking: pet/child rules",
+      "accessed": "2026-12-22"
+    }
+  ],
+  "verified_by": "Samin (delegated to Claude)",
+  "verified_on": "2026-12-22",
+  "updated": "2026-12-22",
+  "notes": "Check-in from 14:00 / check-out until 11:00 (Agoda). 60.86 km from centre. Booking.com lists pets as allowed with no extra charge, and the property site's facility list includes pet OK; species, size, number and vaccination rules were not stated on the opened pages. Agoda plan check: Twin Room - Disability Access (Max 2 adults); children are accepted on the checked plan; children must use an extra bed on the checked plan. Booking.com checked; Trip.com unmatched. Extra point: strong ryokan",
+  "name_en": "Habu no Ie",
+  "categories": [
+    "anime-pilgrimage",
+    "ryokan"
+  ],
+  "prefecture": "Tokyo",
+  "city": "Oshima",
+  "lat": 34.6877472,
+  "lng": 139.4416647,
+  "coord_source": "maps-link",
+  "agoda_hotel_id": 16952865,
+  "guest_rating": {
+    "platform": "Agoda",
+    "score": 9.5,
+    "reviews": 174,
+    "source_url": "https://www.agoda.com/100/hotel/hakone-jp.html"
+  },
+  "booking": {
+    "booking_url": null,
+    "agoda_url": "https://www.agoda.com/100/hotel/hakone-jp.html",
+    "trip_url": null,
+    "hotels_url": null
+  },
+  "anime_ids": [
+    "weathering-with-you"
+  ],
+  "listed_on_stay": false,
+  "pet_friendly": true,
+  "allows_children": true,
+  "is_capsule": false,
+  "children_note": "Agoda lists children of any age as welcome. Agoda adds: cots are not available; extra beds are not available. The property site gives child age bands or child rates. Booking.com lists cribs and extra beds as unavailable.",
+  "gender_policy": "mixed",
+  "cluster_scores": [
+    {
+      "cluster_id": "c055",
+      "extra_direct": false,
+      "extra_points": 3
+    }
+  ],
+  "base_score": {
+    "D": 5.9,
+    "C": 0,
+    "A": 0,
+    "F": 0,
+    "R": 11.9,
+    "total": 17.8,
+    "computed_on": "2026-12-22"
+  }
+}

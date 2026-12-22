@@ -1,0 +1,70 @@
+{
+  "id": "yanagawa-guesthouse-ikoi",
+  "type": "hotel",
+  "country": "JP",
+  "status": "verified",
+  "sources": [
+    {
+      "url": "https://www.agoda.com/ikoi/hotel/yanagawa-jp.html",
+      "supports": "Agoda: photos/rating/rules|Maps: address/location/status",
+      "accessed": "2026-12-22"
+    },
+    {
+      "url": "https://www.google.com/maps/place/%E6%9F%B3%E5%B7%9D%E3%82%B2%E3%82%B9%E3%83%88%E3%83%8F%E3%82%A6%E3%82%B9+%E6%86%A9%28IKOI%29/@33.1649173,130.4022268,17z/data=!3m1!4b1!4m6!3m5!1s0x3541b3e11584b641:0x5b6917003c3deaeb!8m2!3d33.1649173!4d130.4022268!16s%2Fg%2F11k9shst3f?hl=en",
+      "supports": "Agoda: photos/rating/rules|Maps: address/location/status",
+      "accessed": "2026-12-22"
+    }
+  ],
+  "verified_by": "Samin (delegated to Claude)",
+  "verified_on": "2026-12-22",
+  "updated": "2026-12-22",
+  "notes": "Check-in from 14:30 / check-out until 10:00 (Agoda). 6.84 km from centre. Agoda lists pets as allowed; species, size, number, fee and vaccination conditions were not stated on the opened Agoda page, and no matching Booking.com, Trip.com or property-site policy page was found. Plan check: Double or Twin Room (Max 2 adults); children accepted; extra bed required for children. Booking.com and Trip.com unmatched. Official property site not checked because Maps listed no usable site (Maps website is a booking portal, not an official site). Extra point: ryokan",
+  "name_en": "Yanagawa Guesthouse Ikoi",
+  "categories": [
+    "anime-pilgrimage",
+    "ryokan"
+  ],
+  "prefecture": "Fukuoka",
+  "city": "Chikugo",
+  "lat": 33.1649173,
+  "lng": 130.4022268,
+  "coord_source": "maps-link",
+  "agoda_hotel_id": 38368363,
+  "guest_rating": {
+    "platform": "Agoda",
+    "score": 9.4,
+    "reviews": 40,
+    "source_url": "https://www.agoda.com/ikoi/hotel/yanagawa-jp.html"
+  },
+  "booking": {
+    "booking_url": null,
+    "agoda_url": "https://www.agoda.com/ikoi/hotel/yanagawa-jp.html",
+    "trip_url": null,
+    "hotels_url": null
+  },
+  "anime_ids": [
+    "demon-slayer"
+  ],
+  "listed_on_stay": false,
+  "pet_friendly": true,
+  "allows_children": true,
+  "is_capsule": false,
+  "children_note": "Agoda: children of any age welcome. Agoda: extra beds may be available on request and may cost extra.",
+  "gender_policy": "mixed",
+  "cluster_scores": [
+    {
+      "cluster_id": "c071",
+      "extra_direct": false,
+      "extra_points": 2
+    }
+  ],
+  "base_score": {
+    "D": 31.6,
+    "C": 1.4,
+    "A": 20,
+    "F": 0,
+    "R": 10.4,
+    "total": 63.4,
+    "computed_on": "2026-12-22"
+  }
+}
