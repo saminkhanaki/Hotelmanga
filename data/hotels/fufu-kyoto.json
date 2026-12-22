@@ -65,13 +65,18 @@
   "pet_friendly": false,
   "allows_children": true,
   "is_capsule": false,
-  "children_note": "Agoda lists children of any age as welcome. The property site mentions co-sleeping (bed-sharing) rules. The property site mentions free or reduced rates for young children.",
+  "children_note": "Agoda lists children of any age as welcome.",
   "gender_policy": "mixed",
   "cluster_scores": [
     {
       "cluster_id": "c064",
       "extra_direct": false,
       "extra_points": 3
+    },
+    {
+      "cluster_id": "c016",
+      "extra_direct": false,
+      "extra_points": 2
     }
   ],
   "base_score": {

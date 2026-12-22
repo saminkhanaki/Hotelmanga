@@ -1,0 +1,75 @@
+{
+  "id": "syugojin-onsen",
+  "type": "hotel",
+  "country": "JP",
+  "status": "verified",
+  "sources": [
+    {
+      "url": "https://www.agoda.com/shugojin-onsen/hotel/kumamoto-jp.html",
+      "supports": "Agoda: rooms/photos/rules | Maps: address/category/location | property site: pet/children rules",
+      "accessed": "2026-12-22"
+    },
+    {
+      "url": "https://www.google.com/maps/place/Shugojin+Onsen/@33.1509935,131.1263209,17z/data=!3m1!4b1!4m6!3m5!1s0x354137860275768b:0xc086761eeb532e1f!8m2!3d33.1509935!4d131.1263209!16s%2Fg%2F1vvr3__v?hl=en",
+      "supports": "Agoda: rooms/photos/rules | Maps: address/category/location | property site: pet/children rules",
+      "accessed": "2026-12-22"
+    },
+    {
+      "url": "https://syugojin-onsen.com/",
+      "supports": "Agoda: rooms/photos/rules | Maps: address/category/location | property site: pet/children rules",
+      "accessed": "2026-12-22"
+    }
+  ],
+  "verified_by": "Samin (delegated to Claude)",
+  "verified_on": "2026-12-22",
+  "updated": "2026-12-22",
+  "notes": "Check-in from 15:00 / check-out until 10:00 (Agoda). 21.85 km from centre. Agoda lists pets as not allowed; property site agrees. Agoda plan grid (2027-02-01): no bookable room plan. Extra point: ryokan",
+  "name_en": "syugojin onsen",
+  "categories": [
+    "anime-pilgrimage",
+    "ryokan"
+  ],
+  "prefecture": "Oita",
+  "city": "Hita",
+  "lat": 33.1509935,
+  "lng": 131.1263209,
+  "coord_source": "maps-link",
+  "agoda_hotel_id": 39553442,
+  "guest_rating": {
+    "platform": "Agoda",
+    "score": 8.4,
+    "reviews": 18,
+    "source_url": "https://www.agoda.com/shugojin-onsen/hotel/kumamoto-jp.html"
+  },
+  "booking": {
+    "booking_url": null,
+    "agoda_url": "https://www.agoda.com/shugojin-onsen/hotel/kumamoto-jp.html",
+    "trip_url": null,
+    "hotels_url": null
+  },
+  "anime_ids": [
+    "attack-on-titan"
+  ],
+  "listed_on_stay": false,
+  "pet_friendly": false,
+  "allows_children": true,
+  "is_capsule": false,
+  "children_note": "Agoda lists children of any age as welcome. Agoda adds: infants aged 0-2 yrs stay free with existing bedding; cot/crib on request subject to availability; children aged 3-12 yrs need an extra bed; extra beds may cost more. Property site says age 0 is free and from age 1 lodging and bath fees apply.",
+  "gender_policy": "mixed",
+  "cluster_scores": [
+    {
+      "cluster_id": "c020",
+      "extra_direct": false,
+      "extra_points": 2
+    }
+  ],
+  "base_score": {
+    "D": 28.7,
+    "C": 0.5,
+    "A": 20,
+    "F": 0,
+    "R": 6.1,
+    "total": 55.3,
+    "computed_on": "2026-12-22"
+  }
+}

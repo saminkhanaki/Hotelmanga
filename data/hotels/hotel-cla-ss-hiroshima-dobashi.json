@@ -1,0 +1,75 @@
+{
+  "id": "hotel-cla-ss-hiroshima-dobashi",
+  "type": "hotel",
+  "country": "JP",
+  "status": "verified",
+  "sources": [
+    {
+      "url": "https://www.agoda.com/hotel-cla-ss-hiroshima-dobashi/hotel/hiroshima-jp.html",
+      "supports": "Agoda: photos/rating/times/house rules | Maps: address/category/location/open status | property site: pet/children rules",
+      "accessed": "2026-12-22"
+    },
+    {
+      "url": "https://www.google.com/maps/place/HOTEL+CLA-SS+HIROSHIMA-DOBASHI/@34.3949664,132.444916,17z/data=!3m1!4b1!4m6!3m5!1s0x355aa337b1f88bcb:0xf4bc6913fe7fdc87!8m2!3d34.3949664!4d132.444916!16s%2Fg%2F11m378xn4q?hl=en",
+      "supports": "Agoda: photos/rating/times/house rules | Maps: address/category/location/open status | property site: pet/children rules",
+      "accessed": "2026-12-22"
+    },
+    {
+      "url": "https://hotelclass-dobashi.com/",
+      "supports": "Agoda: photos/rating/times/house rules | Maps: address/category/location/open status | property site: pet/children rules",
+      "accessed": "2026-12-22"
+    }
+  ],
+  "verified_by": "Samin (delegated to Claude)",
+  "verified_on": "2026-12-22",
+  "updated": "2026-12-22",
+  "notes": "Check-in from 15:00 / check-out until 11:00 (Maps). 13.17 km from centre. Agoda lists pets as not allowed. Agoda plan: Superior Fourth Room (Max 2 adults); children allowed on plan; extra bed required for children. Policy: Agoda and property site checked. Extra point: ordinary hotel",
+  "name_en": "HOTEL CLA-SS HIROSHIMA DOBASHI",
+  "categories": [
+    "anime-pilgrimage",
+    "general"
+  ],
+  "prefecture": "Hiroshima",
+  "city": "Hatsukaichi",
+  "lat": 34.3949664,
+  "lng": 132.444916,
+  "coord_source": "maps-link",
+  "agoda_hotel_id": 86289776,
+  "guest_rating": {
+    "platform": "Agoda",
+    "score": 8.8,
+    "reviews": 294,
+    "source_url": "https://www.agoda.com/hotel-cla-ss-hiroshima-dobashi/hotel/hiroshima-jp.html"
+  },
+  "booking": {
+    "booking_url": null,
+    "agoda_url": "https://www.agoda.com/hotel-cla-ss-hiroshima-dobashi/hotel/hiroshima-jp.html",
+    "trip_url": null,
+    "hotels_url": null
+  },
+  "anime_ids": [
+    "slam-dunk"
+  ],
+  "listed_on_stay": false,
+  "pet_friendly": false,
+  "allows_children": true,
+  "is_capsule": false,
+  "children_note": "Agoda lists children of any age as welcome.",
+  "gender_policy": "mixed",
+  "cluster_scores": [
+    {
+      "cluster_id": "c037",
+      "extra_direct": false,
+      "extra_points": 0
+    }
+  ],
+  "base_score": {
+    "D": 28.4,
+    "C": 0.8,
+    "A": 20,
+    "F": 0,
+    "R": 12,
+    "total": 61.2,
+    "computed_on": "2026-12-22"
+  }
+}

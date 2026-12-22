@@ -69,11 +69,16 @@
   "pet_friendly": false,
   "allows_children": true,
   "is_capsule": false,
-  "children_note": "Agoda lists children of any age as welcome. Trip.com: Extra bed and crib policies may vary according to room type. Please refer to the room type details for more information.",
+  "children_note": "Agoda lists children of any age as welcome.",
   "gender_policy": "mixed",
   "cluster_scores": [
     {
       "cluster_id": "c058",
+      "extra_direct": false,
+      "extra_points": 3
+    },
+    {
+      "cluster_id": "c023",
       "extra_direct": false,
       "extra_points": 3
     }
