@@ -1,0 +1,10 @@
+﻿cluster,hotel,agoda_link,agoda_id,agoda_rating_live,agoda_reviews_live,reason
+c001,Guest House Locokokoro,https://www.agoda.com/guest-house-locokokoro_3/hotel/kyoto-jp.html,5700250,none,none,Live page has no rating and no reviews → fails gate; needs Google-based exception or drop
+c001,Toyoko Inn JR Uji-eki Minami-guchi,https://www.agoda.com/toyoko-inn-jr-uji-eki-minami-guchi/hotel/uji-jp.html,98829228,none,none,Live page has no rating and no reviews
+c003,Shiosai (Izu Mitohama Kokusai Ryokan Shiosai),https://www.agoda.com/izu-mitohama-kokusai-ryokan-shiosai/hotel/gotemba-jp.html,29300022,none,none,Live page has no rating and no reviews
+c008,Kamakura Cocon Hotel,https://www.agoda.com/kamakura-cocon/hotel/kamakura-jp.html,100427603,none,none,Live page has no rating and no reviews
+c011,Yuyado Hanaizumi,https://www.agoda.com/yuyado-hanaizumi/hotel/chichibu-jp.html,91336648,none,none,Live page has no rating and no reviews
+c010,Inn By The Sea Kamakura (women's guesthouse),https://www.agoda.com/inn-by-the-sea-kamakura-h12379544/hotel/kamakura-jp.html,12379544,none,none,Live page has no rating and no reviews (new link from your file; id differs from the 62771093 in the recheck column)
+c006/c007,Yadokan,https://www.agoda.com/yadokan_4/hotel/tokyo-jp.html,15774475,none,none,"Live page (Daita, Setagaya) has no rating and no reviews"
+c002,Daruma Guest House,https://www.agoda.com/guest-house-daruma/hotel/toyama-jp.html,9075689,none,none,"Live page (Sowamachi, Takayama) has no rating and no reviews"
+c048,駅舎泊ラッセルイン,https://www.agoda.com/h90367247/hotel/aomori-jp.html,90367247,7.0,18,"Live 7.0/18 passes the gate (your sheet: 7.1/29). No English name in your sheet or on Agoda, and you said earlier to drop it: needs a decision/English name"

@@ -766,6 +766,14 @@
     "event_count": 0
    },
    {
+    "id": "Tokyo/Bunkyo",
+    "prefecture": "Tokyo",
+    "city": "Bunkyo",
+    "hotel_count": 32,
+    "location_count": 3,
+    "event_count": 0
+   },
+   {
     "id": "Oita/Hita",
     "prefecture": "Oita",
     "city": "Hita",
@@ -774,27 +782,11 @@
     "event_count": 1
    },
    {
-    "id": "Tokyo/Bunkyo",
-    "prefecture": "Tokyo",
-    "city": "Bunkyo",
-    "hotel_count": 31,
-    "location_count": 3,
-    "event_count": 0
-   },
-   {
     "id": "Kumamoto/Kumamoto",
     "prefecture": "Kumamoto",
     "city": "Kumamoto",
     "hotel_count": 30,
     "location_count": 3,
-    "event_count": 0
-   },
-   {
-    "id": "Tokyo/Toshima",
-    "prefecture": "Tokyo",
-    "city": "Toshima",
-    "hotel_count": 30,
-    "location_count": 2,
     "event_count": 0
    },
    {
@@ -812,6 +804,14 @@
     "hotel_count": 19,
     "location_count": 12,
     "event_count": 2
+   },
+   {
+    "id": "Tokyo/Toshima",
+    "prefecture": "Tokyo",
+    "city": "Toshima",
+    "hotel_count": 29,
+    "location_count": 2,
+    "event_count": 0
    },
    {
     "id": "Miyagi/Kesennuma",
@@ -252192,8 +252192,8 @@
    "amenities": [],
    "guest_rating": {
     "platform": "Agoda",
-    "score": 8.9,
-    "reviews": 39,
+    "score": 8.8,
+    "reviews": 56,
     "source_url": "https://www.agoda.com/japanese-style-hotel-isomura/hotel/ishinomaki-jp.html"
    },
    "base_score": {
@@ -252201,9 +252201,9 @@
     "C": 0.4,
     "A": 8,
     "F": 0,
-    "R": 8.8,
-    "total": 47.5,
-    "computed_on": "2026-12-18"
+    "R": 9.2,
+    "total": 47.9,
+    "computed_on": "2026-12-23"
    },
    "anime_ids": [
     "suzume"
@@ -329615,7 +329615,7 @@
    ],
    "interests": [],
    "prefecture": "Tokyo",
-   "city": "Toshima",
+   "city": "Bunkyo",
    "neighbourhood": null,
    "lat": 35.7111646,
    "lng": 139.7562417,
