@@ -17,7 +17,7 @@
   ],
   "verified_by": "Samin",
   "verified_on": "2026-12-03",
-  "updated": "2026-12-05",
+  "updated": "2026-12-23",
   "name_en": "Yasuda Ryokan",
   "name_jp": "安田屋旅館",
   "categories": [
@@ -80,16 +80,20 @@
       "source_and_licence": "Existing image of our own site; licence to be confirmed in Part 5."
     }
   ],
-  "notes": "Listing tagline from stay.html: Love Live! Sunshine!! · Chika's Real Home Page tags: Love Live! Sunshine!! anime_ids and location_ids are filled in 2-m3 and 2-m6. [coords] Coordinates from OpenStreetMap; Google Maps agrees within 17 m (2-m4 check).",
+  "notes": "Listing tagline from stay.html: Love Live! Sunshine!! · Chika's Real Home Page tags: Love Live! Sunshine!! anime_ids and location_ids are filled in 2-m3 and 2-m6. [coords] Coordinates from OpenStreetMap; Google Maps agrees within 17 m (2-m4 check). Guest rating: Google Maps 4.5 of 5 with 622 reviews (Agoda has no rating), entered by Samin in the removed_no_rating sheet; stored on the 10-point scale (x2).",
+  "guest_rating": {
+    "platform": "Google",
+    "score": 9,
+    "reviews": 622,
+    "source_url": "https://www.google.com/maps/place/Yasudaya+Inn/@35.020424,138.897573,17z/data=!3m1!4b1!4m6!3m5!1s0x6019926b1e3c698b:0xdf383756addb489c!8m2!3d35.020424!4d138.897573!16s%2Fg%2F11f69_jvwy?hl=en"
+  },
   "base_score": {
     "D": 32.2,
     "C": 8.7,
     "A": 8,
     "F": 0,
-    "R": 0,
-    "total": 48.9,
-    "computed_on": "2026-12-17"
-  },
-  "planner_eligible": false,
-  "planner_hidden_reason": "No guest rating or review count (Samin 2026-12-17): hidden from the planner, still shown on the public site."
+    "R": 12.9,
+    "total": 61.8,
+    "computed_on": "2026-12-23"
+  }
 }

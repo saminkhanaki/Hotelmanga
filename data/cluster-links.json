@@ -1,5 +1,5 @@
 {
- "generated_on": "2026-12-22",
+ "generated_on": "2026-12-23",
  "generator": "scripts/cluster-links.mjs",
  "note": "Hotel <-> cluster links. distance_km = road-equivalent distance from the hotel to the cluster CENTRE (straight x road factor of the cluster area). mode: walk_transit (urban) or car_taxi (non-urban). Source of the numbers: hotel-rules.json (cluster_links).",
  "rules": {
