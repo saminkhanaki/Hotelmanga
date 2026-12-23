@@ -53,7 +53,7 @@
   "listed_on_stay": false,
   "allows_children": true,
   "is_capsule": false,
-  "children_note": "Elementary-school age and up are accepted for a normal stay. Preschool children are accepted only with the whole-house plan (all 3 rooms, booked directly).",
+  "children_note": "Elementary-school age and up are accepted for a normal stay. Preschool children are accepted only with the whole-house plan (all 3 rooms, booked directly). Booking.com says older than 6 and Agoda says minimum age 6, so confirm for a 6-year-old. Pets are not allowed.",
   "gender_policy": "mixed",
   "cluster_scores": [
     {
@@ -69,5 +69,7 @@
     "R": 11.7,
     "total": 32.2,
     "computed_on": "2026-12-22"
-  }
+  },
+  "pet_friendly": false,
+  "notes": "Pets and children rechecked 2026-12-23."
 }

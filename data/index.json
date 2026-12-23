@@ -1,5 +1,5 @@
 {
- "generated_on": "2026-12-22",
+ "generated_on": "2026-12-23",
  "generator": "scripts/build-index.mjs",
  "note": "Only verified records. The planner reads this file; it never reads data/*.json at runtime.",
  "counts": {
@@ -123662,7 +123662,8 @@
     "hotels_url": null
    },
    "agoda_hotel_id": 35040447,
-   "children_note": "Child policy unclear, sources disagree: the official FAQ only allows co-sleeping for children under 3, Booking.com says over 10, Trip.com says no children. Do not trust the Agoda family tag; ask the hotel before booking with a child.",
+   "pet_friendly": true,
+   "children_note": "Child policy unclear, sources disagree: the official FAQ only allows co-sleeping for children under 3, Booking.com says over 10, Trip.com says no children. Do not trust the Agoda family tag; ask the hotel before booking with a child. Pets: dogs are allowed on request for a fee (Booking.com, Trip.com, Agoda and the operator agree); confirm size and room conditions.",
    "is_capsule": false,
    "gender_policy": "mixed"
   },
@@ -147501,6 +147502,7 @@
     "hotels_url": null
    },
    "agoda_hotel_id": 34481801,
+   "pet_friendly": false,
    "allows_children": true,
    "children_note": "Children accepted. Families should book the private family room (sleeps up to 5); the women-only dorm takes women with preschool children; no cribs or extra beds (Booking.com).",
    "is_capsule": false,
@@ -171282,6 +171284,7 @@
     "hotels_url": null
    },
    "agoda_hotel_id": 930418,
+   "pet_friendly": false,
    "allows_children": true,
    "children_note": "Children 6 and over only (5 and under not accepted). No cribs or extra beds; child fees may apply; guests under 18 travelling alone need parental consent.",
    "is_capsule": false,
@@ -190305,6 +190308,7 @@
     "hotels_url": null
    },
    "agoda_hotel_id": 3580052,
+   "pet_friendly": false,
    "allows_children": true,
    "children_note": "Elementary-school age (about 6/7) and up only, with a guardian. Preschoolers are not accepted. Child rate about 50% for elementary age, 100% for 13-16; 16+ may stay alone.",
    "is_capsule": false,
@@ -203096,6 +203100,7 @@
     "hotels_url": null
    },
    "agoda_hotel_id": 4635947,
+   "pet_friendly": false,
    "allows_children": true,
    "children_note": "Children of all ages accepted (Trip.com, Klook, Booking.com, Agoda). Booking.com charges children 8+ as adults; Agoda lists a JPY 2,160 co-sleeping fee for ages 0-3. No cribs or extra beds.",
    "is_capsule": false,
@@ -299406,8 +299411,9 @@
     "hotels_url": null
    },
    "agoda_hotel_id": 70972032,
+   "pet_friendly": false,
    "allows_children": true,
-   "children_note": "Elementary-school age and up are accepted for a normal stay. Preschool children are accepted only with the whole-house plan (all 3 rooms, booked directly).",
+   "children_note": "Elementary-school age and up are accepted for a normal stay. Preschool children are accepted only with the whole-house plan (all 3 rooms, booked directly). Booking.com says older than 6 and Agoda says minimum age 6, so confirm for a 6-year-old. Pets are not allowed.",
    "is_capsule": false,
    "gender_policy": "mixed"
   },
@@ -305790,6 +305796,7 @@
     "hotels_url": null
    },
    "agoda_hotel_id": 36407959,
+   "pet_friendly": false,
    "children_note": "Minimum age is inconsistent: Agoda and one Booking.com listing say 7+, Trip.com says 12+, another Booking.com listing and TRIPTO say all ages. Confirm with the property before booking with a child. English name is not official (Agoda shows only the Japanese name).",
    "is_capsule": false,
    "gender_policy": "mixed"
@@ -342818,6 +342825,7 @@
     "hotels_url": null
    },
    "agoda_hotel_id": 34005402,
+   "pet_friendly": false,
    "allows_children": false,
    "children_note": "Adults only in practice (18+): Booking.com, Trip.com, Expedia and Planet of Hotels say children are not allowed; Agoda lists yes, which is the outlier. Single capsule occupancy, no cribs or extra beds.",
    "is_capsule": true,
@@ -343444,8 +343452,9 @@
     "hotels_url": null
    },
    "agoda_hotel_id": 89548446,
+   "pet_friendly": false,
    "allows_children": true,
-   "children_note": "Normally children 6 and over only: the official site does not accept preschool children (5 and under) except on Family Days and for a whole-house charter. Agoda says any age; Booking.com says no children, and both are wrong for the standard rule.",
+   "children_note": "Normally children 6 and over only: the official site does not accept preschool children (5 and under) except on Family Days and for a whole-house charter. Agoda says any age; Booking.com says no children, and both are wrong for the standard rule. Pets are not allowed.",
    "is_capsule": false,
    "gender_policy": "mixed"
   },
