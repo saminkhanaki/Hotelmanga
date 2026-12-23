@@ -13,11 +13,21 @@
       "url": "https://www.google.com/maps/place/Quality+Hostel+K's+House+Takayama/@36.140511,137.254114,17z/data=!4m2!3m1!1s0x6002bad81084bf09:0x45f0071145712443",
       "supports": "hotel page: room and bath photos plus facilities | Maps place page: address and category plus check-in and check-out times",
       "accessed": "2026-12-17"
+    },
+    {
+      "url": "https://www.google.com/maps/place/Quality+Hostel+K%27s+House+Takayama/@36.140511,137.254114,17z/data=!3m1!4b1!4m6!3m5!1s0x6002bad81084bf09:0x45f0071145712443!8m2!3d36.140511!4d137.254114!16s%2Fg%2F1hg447qvr?hl=en",
+      "supports": "Google Maps place page | children policy research 2026-12-22",
+      "accessed": "2026-12-22"
+    },
+    {
+      "url": "https://kshouse.jp/takayama-e/room.html",
+      "supports": "Google Maps place page | children policy research 2026-12-22",
+      "accessed": "2026-12-22"
     }
   ],
-  "verified_by": "Samin",
-  "verified_on": "2026-12-17",
-  "updated": "2026-12-17",
+  "verified_by": "Samin (delegated to Claude)",
+  "verified_on": "2026-12-22",
+  "updated": "2026-12-22",
   "notes": "Check-in 15:00 / check-out 11:00. 0.58 km from centre. Extra point: ordinary hotel",
   "name_en": "Quality Hostel K's House Takayama",
   "categories": [
@@ -49,13 +59,17 @@
   "pet_friendly": false,
   "allows_children": true,
   "is_capsule": false,
-  "children_note": "Maps lists the hotel as kid-friendly; no age or bed-sharing rule stated.",
+  "children_note": "Children accepted. Children 6 and under cannot use dormitory rooms (private room needed). Half price for ages 0-6 only when booked on the official site; no cribs or extra beds.",
   "gender_policy": "mixed",
   "cluster_scores": [
     {
       "cluster_id": "c002",
       "extra_direct": false,
       "extra_points": 0
+    },
+    {
+      "cluster_id": "c041",
+      "extra_direct": false
     }
   ],
   "base_score": {

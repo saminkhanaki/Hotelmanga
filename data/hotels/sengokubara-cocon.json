@@ -1,0 +1,74 @@
+{
+  "id": "sengokubara-cocon",
+  "type": "hotel",
+  "country": "JP",
+  "status": "verified",
+  "sources": [
+    {
+      "url": "https://www.google.com/maps/place/Sengokuhara+Cocon/@35.246566099999995,138.99853539999998,17z/data=!3m1!4b1!4m6!3m5!1s0x60199f2aa3e2efe9:0xb3fac23d495e47cc!8m2!3d35.246566099999995!4d138.99853539999998!16s%2Fg%2F11t_j188rz?hl=en",
+      "supports": "Google Maps place page: address and location | Agoda: rating and reviews (live page checked 2026-12-22) | children policy research 2026-12-22",
+      "accessed": "2026-12-22"
+    },
+    {
+      "url": "https://www.agoda.com/partners/partnersearch.aspx?hid=89548446",
+      "supports": "Google Maps place page: address and location | Agoda: rating and reviews (live page checked 2026-12-22) | children policy research 2026-12-22",
+      "accessed": "2026-12-22"
+    },
+    {
+      "url": "https://sengokubara-cocon.jp/faq",
+      "supports": "Google Maps place page: address and location | Agoda: rating and reviews (live page checked 2026-12-22) | children policy research 2026-12-22",
+      "accessed": "2026-12-22"
+    }
+  ],
+  "verified_by": "Samin (delegated to Claude)",
+  "verified_on": "2026-12-22",
+  "updated": "2026-12-22",
+  "name_en": "Sengokubara COCON",
+  "categories": [
+    "anime-pilgrimage",
+    "general"
+  ],
+  "prefecture": "Kanagawa",
+  "city": "Hakone",
+  "lat": 35.246566099999995,
+  "lng": 138.99853539999998,
+  "coord_source": "maps-link",
+  "agoda_hotel_id": 89548446,
+  "guest_rating": {
+    "platform": "Agoda",
+    "score": 9.8,
+    "reviews": 91,
+    "source_url": "https://www.agoda.com/partners/partnersearch.aspx?hid=89548446"
+  },
+  "booking": {
+    "booking_url": null,
+    "agoda_url": "https://www.agoda.com/partners/partnersearch.aspx?hid=89548446",
+    "trip_url": null,
+    "hotels_url": null
+  },
+  "anime_ids": [
+    "neon-genesis-evangelion"
+  ],
+  "listed_on_stay": false,
+  "allows_children": true,
+  "is_capsule": false,
+  "children_note": "Normally children 6 and over only: the official site does not accept preschool children (5 and under) except on Family Days and for a whole-house charter. Agoda says any age; Booking.com says no children, and both are wrong for the standard rule. Pets are not allowed.",
+  "gender_policy": "mixed",
+  "cluster_scores": [
+    {
+      "cluster_id": "c018",
+      "extra_direct": false
+    }
+  ],
+  "base_score": {
+    "D": 34,
+    "C": 5.6,
+    "A": 13.3,
+    "F": 0,
+    "R": 12.6,
+    "total": 65.5,
+    "computed_on": "2026-12-22"
+  },
+  "pet_friendly": false,
+  "notes": "Pets and children rechecked 2026-12-23."
+}

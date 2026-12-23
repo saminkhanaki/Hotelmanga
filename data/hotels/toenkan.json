@@ -33,6 +33,11 @@
       "url": "https://www.trip.com/hotels/misasa-hotel-detail-6995211/toenkan",
       "supports": "Agoda: photos/rating/rules/times|Maps: address/location/open status|site: hotel info/policies|site: pet/child rules|site: pet/child rules|Trip: pet/child rules",
       "accessed": "2026-12-22"
+    },
+    {
+      "url": "https://misasa-to-en.jp/faq",
+      "supports": "Google Maps place page | children policy research 2026-12-22",
+      "accessed": "2026-12-22"
     }
   ],
   "verified_by": "Samin (delegated to Claude)",
@@ -69,7 +74,7 @@
   "pet_friendly": true,
   "allows_children": true,
   "is_capsule": false,
-  "children_note": "Pets only in the dedicated 10-tatami Western room (1 room per day, small/medium dogs, dedicated dog plan, vaccination certificate); other rooms no pets. Child fees apply.",
+  "children_note": "Children accepted with age-based rates (official FAQ): elementary school 50% of the adult rate, ages 4-6 JPY 2,200, ages 0-3 free if co-sleeping without a futon. Booking.com saying no children is wrong. Pets only in the dedicated 10-tatami Western room (1 room per day, small/medium dogs, dedicated dog plan, vaccination certificate); other rooms no pets.",
   "gender_policy": "mixed",
   "cluster_scores": [
     {
@@ -81,6 +86,10 @@
       "cluster_id": "c058",
       "extra_direct": false,
       "extra_points": 3
+    },
+    {
+      "cluster_id": "c029",
+      "extra_direct": false
     }
   ],
   "base_score": {
