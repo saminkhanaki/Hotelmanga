@@ -169,6 +169,22 @@
         "null"
       ],
       "pattern": "^https?://\\S+$"
+    },
+    "hours_note": {
+      "type": "string",
+      "description": "Opening hours of the event or spot, in our own words (added 2026-12-18)."
+    },
+    "closed_days": {
+      "type": "string"
+    },
+    "price_note": {
+      "type": "string",
+      "description": "Admission as a short note, not a live price."
+    },
+    "parent_event_id": {
+      "type": "string",
+      "pattern": "^[a-z0-9]+(-[a-z0-9]+)*$",
+      "description": "A single spot of a bigger event (for example one stamp-rally spot): the id of the parent event."
     }
   }
 }
