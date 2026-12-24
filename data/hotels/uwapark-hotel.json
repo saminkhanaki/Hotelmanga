@@ -1,0 +1,76 @@
+{
+  "id": "uwapark-hotel",
+  "type": "hotel",
+  "country": "JP",
+  "status": "verified",
+  "sources": [
+    {
+      "url": "https://www.agoda.com/h13560554/hotel/seiyo-jp.html",
+      "supports": "Agoda: photos/rating/times/house rules | Maps: address/category/location/open status | property site: pet/children rules",
+      "accessed": "2026-12-24"
+    },
+    {
+      "url": "https://www.google.com/maps/place/Uwa+Park+Hotel/@33.383984,132.504304,17z/data=!3m1!4b1!4m6!3m5!1s0x354586504d42baa1:0xe26d207f1de0f903!8m2!3d33.383984!4d132.504304!16s%2Fg%2F1tdqxj56?hl=en",
+      "supports": "Agoda: photos/rating/times/house rules | Maps: address/category/location/open status | property site: pet/children rules",
+      "accessed": "2026-12-24"
+    },
+    {
+      "url": "https://uwapark.com/",
+      "supports": "Agoda: photos/rating/times/house rules | Maps: address/category/location/open status | property site: pet/children rules",
+      "accessed": "2026-12-24"
+    }
+  ],
+  "verified_by": "Samin (delegated to Claude)",
+  "verified_on": "2026-12-24",
+  "updated": "2026-12-24",
+  "notes": "Check-in from 16:00 / check-out until 11:00 (Agoda). 17.45 km from centre. Agoda lists pets as allowed, described as allowed on request; species, size, number and fee were not stated on the opened Agoda page. Agoda plan: Single Room - Non-Smoking (Max 1 adult); children allowed on plan; extra bed required for children. Policy: Agoda and property site checked. Agoda live recheck 2026-12-24: 7.7/222 reviews. Extra point: unverified",
+  "name_en": "Uwapark Hotel",
+  "categories": [
+    "anime-pilgrimage",
+    "general"
+  ],
+  "prefecture": "Ehime",
+  "city": "Ozu",
+  "lat": 33.383984,
+  "lng": 132.504304,
+  "coord_source": "maps-link",
+  "agoda_hotel_id": 30740400,
+  "guest_rating": {
+    "platform": "Agoda",
+    "score": 7.7,
+    "reviews": 222,
+    "source_url": "https://www.agoda.com/h13560554/hotel/seiyo-jp.html"
+  },
+  "booking": {
+    "booking_url": null,
+    "agoda_url": "https://www.agoda.com/h13560554/hotel/seiyo-jp.html",
+    "trip_url": null,
+    "hotels_url": null
+  },
+  "anime_ids": [
+    "spirited-away",
+    "suzume"
+  ],
+  "listed_on_stay": false,
+  "pet_friendly": true,
+  "allows_children": true,
+  "is_capsule": false,
+  "children_note": "Agoda lists children of any age as welcome. Agoda adds: infants under 1 year stay free when sharing existing bedding; a cot or crib may be requested subject to availability; children aged 1 and older require an extra bed; an extra bed carries an additional charge.",
+  "gender_policy": "mixed",
+  "cluster_scores": [
+    {
+      "cluster_id": "c038",
+      "extra_direct": false,
+      "extra_points": 0
+    }
+  ],
+  "base_score": {
+    "D": 26.3,
+    "C": 0,
+    "A": 20,
+    "F": 0,
+    "R": 7.1,
+    "total": 53.4,
+    "computed_on": "2026-12-24"
+  }
+}

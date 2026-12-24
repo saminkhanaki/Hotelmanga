@@ -1,0 +1,70 @@
+{
+  "id": "kabutoya-ryokan",
+  "type": "hotel",
+  "country": "JP",
+  "status": "verified",
+  "sources": [
+    {
+      "url": "https://www.agoda.com/kabutoya-ryokan-h36274390/hotel/okutama-jp.html",
+      "supports": "Agoda property page: rooms, photos, rating, house rules and times|Maps place page: address, category, location and open status",
+      "accessed": "2026-12-24"
+    },
+    {
+      "url": "https://www.google.com/maps/place/Kabutoya+Inn/@35.729464899999996,139.0412414,17z/data=!3m1!4b1!4m6!3m5!1s0x60193bc280d25555:0x322e60a13aeb6136!8m2!3d35.729464899999996!4d139.0412414!16s%2Fg%2F1td7213_?hl=en",
+      "supports": "Agoda property page: rooms, photos, rating, house rules and times|Maps place page: address, category, location and open status",
+      "accessed": "2026-12-24"
+    }
+  ],
+  "verified_by": "Samin (delegated to Claude)",
+  "verified_on": "2026-12-24",
+  "updated": "2026-12-24",
+  "notes": "Check-in from 15:00 / check-out until 10:00 (Agoda). 16.54 km from centre. Agoda lists pets as not allowed. Agoda plan check: Japanese room, Smoking/non-smoking not specified (Main building: A 300-year-old (Max 2 adults); children are accepted on the checked plan; children must use an extra bed on the checked plan. Agoda rating 7.9 from 240 reviews. Official property site not checked because Maps listed no usable site (fetch failed). Booking.com and Trip.com property pages did not return a usable matching page when checked. Photo evidence: Thatched historic ryokan with tatami and shoji rooms, irori hearth, futon, kaiseki tray, and forest-view bath; no capsules or manga.. Agoda live recheck 2026-12-24: 7.9/240 reviews. Extra point: strong ryokan",
+  "name_en": "Kabutoya Ryokan",
+  "categories": [
+    "anime-pilgrimage",
+    "ryokan"
+  ],
+  "prefecture": "Tokyo",
+  "city": "Okutama",
+  "lat": 35.729464899999996,
+  "lng": 139.0412414,
+  "coord_source": "maps-link",
+  "agoda_hotel_id": 16724504,
+  "guest_rating": {
+    "platform": "Agoda",
+    "score": 7.9,
+    "reviews": 240,
+    "source_url": "https://www.agoda.com/kabutoya-ryokan-h36274390/hotel/okutama-jp.html"
+  },
+  "booking": {
+    "booking_url": null,
+    "agoda_url": "https://www.agoda.com/kabutoya-ryokan-h36274390/hotel/okutama-jp.html",
+    "trip_url": null,
+    "hotels_url": null
+  },
+  "anime_ids": [
+    "demon-slayer"
+  ],
+  "listed_on_stay": false,
+  "pet_friendly": false,
+  "allows_children": true,
+  "is_capsule": false,
+  "children_note": "Agoda lists children of any age as welcome.",
+  "gender_policy": "mixed",
+  "cluster_scores": [
+    {
+      "cluster_id": "c045",
+      "extra_direct": false,
+      "extra_points": 3
+    }
+  ],
+  "base_score": {
+    "D": 34.4,
+    "C": 0,
+    "A": 0,
+    "F": 0,
+    "R": 6.8,
+    "total": 41.2,
+    "computed_on": "2026-12-24"
+  }
+}

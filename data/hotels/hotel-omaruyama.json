@@ -1,0 +1,70 @@
+{
+  "id": "hotel-omaruyama",
+  "type": "hotel",
+  "country": "JP",
+  "status": "verified",
+  "sources": [
+    {
+      "url": "https://www.agoda.com/omaruyama-hotel-h26041706/hotel/utsunomiya-jp.html",
+      "supports": "Agoda property page: rooms, photos, rating, house rules and times|Maps place page: address, category, location and open status",
+      "accessed": "2026-12-24"
+    },
+    {
+      "url": "https://www.google.com/maps/place/Hotel+Omaruyama/@36.719766,140.01613129999998,17z/data=!3m1!4b1!4m6!3m5!1s0x601f62a1b259e319:0x689c032fc8110d35!8m2!3d36.719766!4d140.01613129999998!16s%2Fg%2F1td3lpnx?hl=en",
+      "supports": "Agoda property page: rooms, photos, rating, house rules and times|Maps place page: address, category, location and open status",
+      "accessed": "2026-12-24"
+    }
+  ],
+  "verified_by": "Samin (delegated to Claude)",
+  "verified_on": "2026-12-24",
+  "updated": "2026-12-24",
+  "notes": "Check-in from 15:00 / check-out until 10:00 (Agoda). 28.46 km from centre. Agoda lists pets as not allowed. Agoda plan check: Japanese room, Non-smoking (Max 2 adults); children are accepted on the checked plan; children must use an extra bed on the checked plan. Agoda rating 8.6 from 17 reviews. Official property site not checked because Maps listed no usable site (no official website URL on Maps). Booking.com and Trip.com property pages did not return a usable matching page when checked. Photo evidence: Modern hotel exterior, dark-tiled baths/sauna and a lobby with circular wall art.. Agoda live recheck 2026-12-24: 8.6/19 reviews. Extra point: ordinary hotel",
+  "name_en": "Hotel Omaruyama",
+  "categories": [
+    "anime-pilgrimage",
+    "general"
+  ],
+  "prefecture": "Ibaraki",
+  "city": "Daigo",
+  "lat": 36.719766,
+  "lng": 140.01613129999998,
+  "coord_source": "maps-link",
+  "agoda_hotel_id": 64523155,
+  "guest_rating": {
+    "platform": "Agoda",
+    "score": 8.6,
+    "reviews": 19,
+    "source_url": "https://www.agoda.com/omaruyama-hotel-h26041706/hotel/utsunomiya-jp.html"
+  },
+  "booking": {
+    "booking_url": null,
+    "agoda_url": "https://www.agoda.com/omaruyama-hotel-h26041706/hotel/utsunomiya-jp.html",
+    "trip_url": null,
+    "hotels_url": null
+  },
+  "anime_ids": [
+    "girls-und-panzer"
+  ],
+  "listed_on_stay": false,
+  "pet_friendly": false,
+  "allows_children": true,
+  "is_capsule": false,
+  "children_note": "Agoda lists children of any age as welcome. Agoda adds: children aged 0-2 stay free when sharing existing bedding; extra beds may be requested from the property with possible extra charges.",
+  "gender_policy": "mixed",
+  "cluster_scores": [
+    {
+      "cluster_id": "c046",
+      "extra_direct": false,
+      "extra_points": 0
+    }
+  ],
+  "base_score": {
+    "D": 20.8,
+    "C": 0,
+    "A": 0,
+    "F": 0,
+    "R": 6.7,
+    "total": 27.4,
+    "computed_on": "2026-12-24"
+  }
+}
