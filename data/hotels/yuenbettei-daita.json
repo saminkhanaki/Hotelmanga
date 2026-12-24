@@ -1,0 +1,75 @@
+{
+  "id": "yuenbettei-daita",
+  "type": "hotel",
+  "country": "JP",
+  "status": "verified",
+  "sources": [
+    {
+      "url": "https://www.uds-hotels.com/yuenbettei/daita/",
+      "supports": "official site and Q&A | Google Maps place page: address, category, check-in and check-out times",
+      "accessed": "2026-12-24"
+    },
+    {
+      "url": "https://www.uds-hotels.com/yuenbettei/daita/qa/",
+      "supports": "official site and Q&A | Google Maps place page: address, category, check-in and check-out times",
+      "accessed": "2026-12-24"
+    },
+    {
+      "url": "https://www.google.com/maps/place/yuenbettei+daita/data=!4m10!3m9!1s0x6018f3ea7b6ad1f9:0x120a9757dc7e9741!5m2!4m1!1i2!8m2!3d35.6584547!4d139.6621886!16s%2Fg%2F11j5q1j6v_!19sChIJ-dFqe-rzGGARQZd-3FeXChI?authuser=0",
+      "supports": "official site and Q&A | Google Maps place page: address, category, check-in and check-out times",
+      "accessed": "2026-12-24"
+    }
+  ],
+  "verified_by": "Samin (delegated to Claude)",
+  "verified_on": "2026-12-24",
+  "updated": "2026-12-24",
+  "notes": "Check-in 15:00. Check-out 11:00. Agoda live recheck 2026-12-24: page live, no Agoda rating; Google Maps 4.5 of 5 with 571 reviews (x2 = 9). Extra point: ryokan Guest rating: Google Maps 4.5 of 5 with 571 reviews (Agoda page live but has no rating, checked 2026-12-24); stored on the 10-point scale (x2); use approved by Samin 2026-12-24.",
+  "name_en": "yuenbettei daita",
+  "categories": [
+    "anime-pilgrimage",
+    "ryokan"
+  ],
+  "prefecture": "Tokyo",
+  "city": "Setagaya",
+  "lat": 35.6584547,
+  "lng": 139.6621886,
+  "coord_source": "maps-link",
+  "agoda_hotel_id": 15964684,
+  "booking": {
+    "booking_url": null,
+    "agoda_url": "https://www.agoda.com/onsen-ryokan-yuen-bettei-daita/hotel/tokyo-jp.html",
+    "trip_url": null,
+    "hotels_url": null
+  },
+  "anime_ids": [
+    "bocchi-the-rock"
+  ],
+  "listed_on_stay": false,
+  "pet_friendly": false,
+  "allows_children": true,
+  "is_capsule": false,
+  "children_note": "no policy found",
+  "gender_policy": "mixed",
+  "cluster_scores": [
+    {
+      "cluster_id": "c007",
+      "extra_direct": false,
+      "extra_points": 2
+    }
+  ],
+  "guest_rating": {
+    "platform": "Google",
+    "score": 9,
+    "reviews": 571,
+    "source_url": "https://www.google.com/maps/place/yuenbettei+daita/data=!4m10!3m9!1s0x6018f3ea7b6ad1f9:0x120a9757dc7e9741!5m2!4m1!1i2!8m2!3d35.6584547!4d139.6621886!16s%2Fg%2F11j5q1j6v_!19sChIJ-dFqe-rzGGARQZd-3FeXChI?authuser=0"
+  },
+  "base_score": {
+    "D": 43,
+    "C": 17,
+    "A": 6.2,
+    "F": 0,
+    "R": 10.9,
+    "total": 77.1,
+    "computed_on": "2026-12-24"
+  }
+}
