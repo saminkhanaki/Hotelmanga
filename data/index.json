@@ -5,7 +5,7 @@
  "counts": {
   "anime": 25,
   "locations": 245,
-  "hotels": 2802,
+  "hotels": 2803,
   "events": 45,
   "walk_pairs": 889,
   "clusters": 75,
@@ -172,7 +172,7 @@
     "title_en": "Slam Dunk",
     "title_jp": "SLAM DUNK",
     "location_count": 11,
-    "hotel_count": 253,
+    "hotel_count": 254,
     "event_count": 1
    },
    {
@@ -188,7 +188,7 @@
     "title_en": "Spirited Away",
     "title_jp": "千と千尋の神隠し",
     "location_count": 12,
-    "hotel_count": 1447,
+    "hotel_count": 1448,
     "event_count": 3
    },
    {
@@ -196,7 +196,7 @@
     "title_en": "Suzume",
     "title_jp": "すずめの戸締まり",
     "location_count": 10,
-    "hotel_count": 1030,
+    "hotel_count": 1031,
     "event_count": 0
    },
    {
@@ -219,11 +219,11 @@
   "hotel_categories": [
    {
     "id": "anime-pilgrimage",
-    "count": 2754
+    "count": 2755
    },
    {
     "id": "general",
-    "count": 1476
+    "count": 1477
    },
    {
     "id": "ryokan",
@@ -340,12 +340,12 @@
     "count": 87
    },
    {
-    "id": "Hiroshima",
+    "id": "Ehime",
     "count": 84
    },
    {
-    "id": "Ehime",
-    "count": 83
+    "id": "Hiroshima",
+    "count": 84
    },
    {
     "id": "Nagano",
@@ -670,6 +670,14 @@
     "event_count": 0
    },
    {
+    "id": "Ehime/Matsuyama",
+    "prefecture": "Ehime",
+    "city": "Matsuyama",
+    "hotel_count": 38,
+    "location_count": 2,
+    "event_count": 0
+   },
+   {
     "id": "Gunma/Shibukawa",
     "prefecture": "Gunma",
     "city": "Shibukawa",
@@ -699,14 +707,6 @@
     "city": "Miyoshi",
     "hotel_count": 39,
     "location_count": 1,
-    "event_count": 0
-   },
-   {
-    "id": "Ehime/Matsuyama",
-    "prefecture": "Ehime",
-    "city": "Matsuyama",
-    "hotel_count": 37,
-    "location_count": 2,
     "event_count": 0
    },
    {
@@ -45866,6 +45866,10 @@
      "distance_km": 66.8
     },
     {
+     "hotel_id": "hotel-dogo-yaya",
+     "distance_km": 66.8
+    },
+    {
      "hotel_id": "bettei-oborozukiyo",
      "distance_km": 66.9
     },
@@ -46612,6 +46616,10 @@
      "distance_km": 42.7
     },
     {
+     "hotel_id": "hotel-dogo-yaya",
+     "distance_km": 42.7
+    },
+    {
      "hotel_id": "hotel-eco-dogo",
      "distance_km": 42.7
     },
@@ -47054,6 +47062,10 @@
     },
     {
      "hotel_id": "dougoya",
+     "distance_km": 0.3
+    },
+    {
+     "hotel_id": "hotel-dogo-yaya",
      "distance_km": 0.3
     },
     {
@@ -62061,6 +62073,10 @@
      "distance_km": 97.1
     },
     {
+     "hotel_id": "hotel-dogo-yaya",
+     "distance_km": 97.1
+    },
+    {
      "hotel_id": "hotel-yachiyo",
      "distance_km": 97.1
     },
@@ -68496,6 +68512,10 @@
     },
     {
      "hotel_id": "cinnamon-guest-house-dogo",
+     "distance_km": 72.8
+    },
+    {
+     "hotel_id": "hotel-dogo-yaya",
      "distance_km": 72.8
     },
     {
@@ -93998,6 +94018,7 @@
     "hotel-cla-ss-hiroshima-dobashi",
     "hotel-crown-hills-matsuyama-bbh-hotel-group",
     "hotel-cycle",
+    "hotel-dogo-yaya",
     "hotel-eco-dogo",
     "hotel-fork-knife-miyajima",
     "hotel-hiroshima-sunplaza",
@@ -94897,6 +94918,7 @@
     "hotel-cycle",
     "hotel-daiheigen",
     "hotel-day-by-day",
+    "hotel-dogo-yaya",
     "hotel-eco-dogo",
     "hotel-edoya",
     "hotel-eleven-in-front-of-awa-ikeda-station",
@@ -96280,6 +96302,7 @@
     "hotel-cultia-dazaifu",
     "hotel-cycle",
     "hotel-daikogen",
+    "hotel-dogo-yaya",
     "hotel-eco-dogo",
     "hotel-edoya",
     "hotel-eleven-in-front-of-awa-ikeda-station",
@@ -99487,7 +99510,7 @@
    "cluster_ids": [
     "c039"
    ],
-   "cluster_hotel_count": 181,
+   "cluster_hotel_count": 182,
    "events": []
   },
   {
@@ -99548,7 +99571,7 @@
    "cluster_ids": [
     "c039"
    ],
-   "cluster_hotel_count": 181,
+   "cluster_hotel_count": 182,
    "events": []
   },
   {
@@ -101394,7 +101417,7 @@
    "cluster_ids": [
     "c051"
    ],
-   "cluster_hotel_count": 215,
+   "cluster_hotel_count": 216,
    "events": []
   },
   {
@@ -103538,7 +103561,7 @@
    "cluster_ids": [
     "c037"
    ],
-   "cluster_hotel_count": 167,
+   "cluster_hotel_count": 168,
    "events": []
   },
   {
@@ -104848,7 +104871,7 @@
    "cluster_ids": [
     "c060"
    ],
-   "cluster_hotel_count": 226,
+   "cluster_hotel_count": 227,
    "events": []
   },
   {
@@ -105101,7 +105124,7 @@
    "cluster_ids": [
     "c038"
    ],
-   "cluster_hotel_count": 152,
+   "cluster_hotel_count": 153,
    "events": []
   },
   {
@@ -106514,7 +106537,7 @@
    "cluster_ids": [
     "c038"
    ],
-   "cluster_hotel_count": 152,
+   "cluster_hotel_count": 153,
    "events": []
   },
   {
@@ -107055,7 +107078,7 @@
    "cluster_ids": [
     "c037"
    ],
-   "cluster_hotel_count": 167,
+   "cluster_hotel_count": 168,
    "events": []
   },
   {
@@ -107223,7 +107246,7 @@
    "cluster_ids": [
     "c037"
    ],
-   "cluster_hotel_count": 167,
+   "cluster_hotel_count": 168,
    "events": []
   },
   {
@@ -109693,7 +109716,7 @@
    "cluster_ids": [
     "c038"
    ],
-   "cluster_hotel_count": 152,
+   "cluster_hotel_count": 153,
    "events": []
   },
   {
@@ -205160,6 +205183,90 @@
    "pet_friendly": false,
    "allows_children": false,
    "children_note": "Agoda states that children are not allowed at this property. Booking.com lists children as not allowed. Booking.com lists cribs and extra beds as unavailable.",
+   "is_capsule": false,
+   "gender_policy": "mixed"
+  },
+  {
+   "id": "hotel-dogo-yaya",
+   "name_en": "Hotel Dogo Yaya",
+   "name_jp": null,
+   "page": null,
+   "listed_on_stay": false,
+   "categories": [
+    "anime-pilgrimage",
+    "general"
+   ],
+   "interests": [],
+   "prefecture": "Ehime",
+   "city": "Matsuyama",
+   "neighbourhood": null,
+   "lat": 33.853123,
+   "lng": 132.784215,
+   "price_note": null,
+   "amenities": [],
+   "guest_rating": {
+    "platform": "Google",
+    "score": 8.8,
+    "reviews": 1082,
+    "source_url": "https://www.google.com/maps/place/Hotel+Dogo+Yaya/@33.853123,132.784215,17z/data=!3m1!4b1!4m6!3m5!1s0x354fe5d6441ae8b1:0x7ba762c05438da3e!8m2!3d33.853123!4d132.784215!16s%2Fg%2F1v27s90c?hl=en"
+   },
+   "base_score": {
+    "D": 34.9,
+    "C": 3,
+    "A": 8,
+    "F": 0,
+    "R": 12,
+    "total": 57.9,
+    "computed_on": "2026-12-24"
+   },
+   "anime_ids": [
+    "spirited-away"
+   ],
+   "nearby_anime_ids": [],
+   "clusters": [
+    {
+     "cluster_id": "c039",
+     "role": "home",
+     "distance_km": 0.3,
+     "mode": "car_taxi",
+     "mood_user": null,
+     "mood_claude": null,
+     "extra_points": 0,
+     "extra_direct": false
+    },
+    {
+     "cluster_id": "c038",
+     "role": "home",
+     "distance_km": 42.7,
+     "mode": "car_taxi"
+    },
+    {
+     "cluster_id": "c037",
+     "role": "home",
+     "distance_km": 66.8,
+     "mode": "car_taxi"
+    },
+    {
+     "cluster_id": "c060",
+     "role": "reachable",
+     "distance_km": 72.8,
+     "mode": "car_taxi"
+    },
+    {
+     "cluster_id": "c051",
+     "role": "reachable",
+     "distance_km": 97.1,
+     "mode": "car_taxi"
+    }
+   ],
+   "cluster_anime_ids": [
+    "slam-dunk",
+    "spirited-away",
+    "suzume"
+   ],
+   "locations": [],
+   "booking": null,
+   "children_note": "No children policy or age rule checked.",
    "is_capsule": false,
    "gender_policy": "mixed"
   },

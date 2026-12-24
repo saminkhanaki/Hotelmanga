@@ -43891,6 +43891,10 @@
      "distance_km": 66.8
     },
     {
+     "hotel_id": "hotel-dogo-yaya",
+     "distance_km": 66.8
+    },
+    {
      "hotel_id": "bettei-oborozukiyo",
      "distance_km": 66.9
     },
@@ -44637,6 +44641,10 @@
      "distance_km": 42.7
     },
     {
+     "hotel_id": "hotel-dogo-yaya",
+     "distance_km": 42.7
+    },
+    {
      "hotel_id": "hotel-eco-dogo",
      "distance_km": 42.7
     },
@@ -45079,6 +45087,10 @@
     },
     {
      "hotel_id": "dougoya",
+     "distance_km": 0.3
+    },
+    {
+     "hotel_id": "hotel-dogo-yaya",
      "distance_km": 0.3
     },
     {
@@ -60086,6 +60098,10 @@
      "distance_km": 97.1
     },
     {
+     "hotel_id": "hotel-dogo-yaya",
+     "distance_km": 97.1
+    },
+    {
      "hotel_id": "hotel-yachiyo",
      "distance_km": 97.1
     },
@@ -66521,6 +66537,10 @@
     },
     {
      "hotel_id": "cinnamon-guest-house-dogo",
+     "distance_km": 72.8
+    },
+    {
+     "hotel_id": "hotel-dogo-yaya",
      "distance_km": 72.8
     },
     {
@@ -118778,6 +118798,38 @@
     "cluster_id": "c068",
     "role": "reachable",
     "distance_km": 97.6,
+    "mode": "car_taxi"
+   }
+  ],
+  "hotel-dogo-yaya": [
+   {
+    "cluster_id": "c039",
+    "role": "home",
+    "distance_km": 0.3,
+    "mode": "car_taxi"
+   },
+   {
+    "cluster_id": "c038",
+    "role": "home",
+    "distance_km": 42.7,
+    "mode": "car_taxi"
+   },
+   {
+    "cluster_id": "c037",
+    "role": "home",
+    "distance_km": 66.8,
+    "mode": "car_taxi"
+   },
+   {
+    "cluster_id": "c060",
+    "role": "reachable",
+    "distance_km": 72.8,
+    "mode": "car_taxi"
+   },
+   {
+    "cluster_id": "c051",
+    "role": "reachable",
+    "distance_km": 97.1,
     "mode": "car_taxi"
    }
   ],
