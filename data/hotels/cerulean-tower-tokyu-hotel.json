@@ -1,0 +1,66 @@
+{
+  "id": "cerulean-tower-tokyu-hotel",
+  "type": "hotel",
+  "country": "JP",
+  "status": "verified",
+  "sources": [
+    {
+      "url": "https://www.google.com/maps/place/Cerulean+Tower+Tokyu+Hotel/data=!4m10!3m9!1s0x60188b57053fff8b:0x8993dd3eac5ddf34!5m2!4m1!1i2!8m2!3d35.656409!4d139.699354!16s%2Fg%2F1tj9c17r!19sChIJi_8_BVeLGGARNN9drD7dk4k?authuser=0",
+      "supports": "Agoda page and Google Maps place page: same address and coordinates",
+      "accessed": "2026-12-24"
+    }
+  ],
+  "verified_by": "Samin (delegated to Claude)",
+  "verified_on": "2026-12-24",
+  "updated": "2026-12-24",
+  "notes": "Agoda match confirmed (same hotel by name, address and coordinates; 2026-12-24 review). Agoda page shows no usable rating; Google Maps 4.2 of 5 with 4723 reviews (x2 = 8.4); use approved by Samin 2026-12-24. Extra point: ordinary hotel",
+  "name_en": "Cerulean Tower Tokyu Hotel",
+  "categories": [
+    "anime-pilgrimage",
+    "general"
+  ],
+  "prefecture": "Tokyo",
+  "city": "Shibuya",
+  "lat": 35.656409,
+  "lng": 139.699354,
+  "coord_source": "maps-link",
+  "agoda_hotel_id": 92290653,
+  "booking": {
+    "booking_url": null,
+    "agoda_url": "https://www.agoda.com/partners/partnersearch.aspx?hid=92290653",
+    "trip_url": null,
+    "hotels_url": null
+  },
+  "anime_ids": [
+    "death-note",
+    "jujutsu-kaisen",
+    "weathering-with-you",
+    "your-name"
+  ],
+  "listed_on_stay": false,
+  "is_capsule": false,
+  "children_note": "No children policy or age rule checked.",
+  "gender_policy": "mixed",
+  "cluster_scores": [
+    {
+      "cluster_id": "c006",
+      "extra_direct": false,
+      "extra_points": 0
+    }
+  ],
+  "guest_rating": {
+    "platform": "Google",
+    "score": 8.4,
+    "reviews": 4723,
+    "source_url": "https://www.google.com/maps/place/Cerulean+Tower+Tokyu+Hotel/data=!4m10!3m9!1s0x60188b57053fff8b:0x8993dd3eac5ddf34!5m2!4m1!1i2!8m2!3d35.656409!4d139.699354!16s%2Fg%2F1tj9c17r!19sChIJi_8_BVeLGGARNN9drD7dk4k?authuser=0"
+  },
+  "base_score": {
+    "D": 34,
+    "C": 25,
+    "A": 16.9,
+    "F": 0,
+    "R": 8.7,
+    "total": 84.7,
+    "computed_on": "2026-12-24"
+  }
+}
