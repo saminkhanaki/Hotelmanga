@@ -1,0 +1,57 @@
+{
+  "id": "ryokan-omuraya",
+  "type": "hotel",
+  "country": "JP",
+  "status": "verified",
+  "sources": [
+    {
+      "url": "https://www.google.com/maps/place/Ryokan+Omuraya/@36.2362797,137.1896994,17z/data=!4m2!3m1!1s0x6002a0e5dfcce783:0x223a6db67bce3588",
+      "supports": "Google Maps place page: address and coordinates",
+      "accessed": "2026-12-24"
+    }
+  ],
+  "verified_by": "Samin (delegated to Claude)",
+  "verified_on": "2026-12-24",
+  "updated": "2026-12-24",
+  "notes": "Google Maps 3.9 of 5 with 37 reviews (x2 = 7.8); no live Agoda page found; Google x2 rule approved by Samin 2026-12-24. Extra point: ryokan",
+  "name_en": "Ryokan Omuraya",
+  "name_jp": "大村屋旅館",
+  "categories": [
+    "anime-pilgrimage",
+    "ryokan"
+  ],
+  "prefecture": "Gifu",
+  "city": "Hida",
+  "lat": 36.2362797,
+  "lng": 137.1896994,
+  "coord_source": "maps-link",
+  "anime_ids": [
+    "your-name"
+  ],
+  "listed_on_stay": false,
+  "is_capsule": false,
+  "children_note": "No children policy or age rule found on Maps or Booking.com.",
+  "gender_policy": "mixed",
+  "cluster_scores": [
+    {
+      "cluster_id": "c009",
+      "extra_direct": false,
+      "extra_points": 2
+    }
+  ],
+  "guest_rating": {
+    "platform": "Google",
+    "score": 7.8,
+    "reviews": 37,
+    "source_url": "https://www.google.com/maps/place/Ryokan+Omuraya/@36.2362797,137.1896994,17z/data=!4m2!3m1!1s0x6002a0e5dfcce783:0x223a6db67bce3588"
+  },
+  "base_score": {
+    "D": 34.9,
+    "C": 5,
+    "A": 12,
+    "F": 0,
+    "R": 5.4,
+    "total": 57.3,
+    "computed_on": "2026-12-24"
+  }
+}
