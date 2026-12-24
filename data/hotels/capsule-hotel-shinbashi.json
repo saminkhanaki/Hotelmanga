@@ -1,0 +1,59 @@
+{
+  "id": "capsule-hotel-shinbashi",
+  "type": "hotel",
+  "country": "JP",
+  "status": "verified",
+  "sources": [
+    {
+      "url": "https://www.google.com/maps/place/Capsule+hotel+Shinbashi/@35.665818699999996,139.7573017,17z/data=!4m2!3m1!1s0x60188bea26039a75:0xc6e742a72dc2e149",
+      "supports": "Google Maps place page: address and coordinates",
+      "accessed": "2026-12-24"
+    }
+  ],
+  "verified_by": "Samin (delegated to Claude)",
+  "verified_on": "2026-12-24",
+  "updated": "2026-12-24",
+  "notes": "Google Maps 3.6 of 5 with 38 reviews (x2 = 7.2); no live Agoda page found; Google x2 rule approved by Samin 2026-12-24. Agoda has a different hotel (Capsule Inn Shimbashi) at 3-21-3 Shinbashi; not this one. Extra point: capsule",
+  "name_en": "Capsule hotel Shinbashi",
+  "name_jp": "カプセルホテル新橋",
+  "categories": [
+    "anime-pilgrimage",
+    "capsule-cyberpunk"
+  ],
+  "prefecture": "Tokyo",
+  "city": "Chuo",
+  "lat": 35.665818699999996,
+  "lng": 139.7573017,
+  "coord_source": "maps-link",
+  "anime_ids": [
+    "death-note",
+    "suzume",
+    "weathering-with-you"
+  ],
+  "listed_on_stay": false,
+  "is_capsule": true,
+  "children_note": "No children policy or age rule found on Maps, the hotel website or Booking.com.",
+  "gender_policy": "mixed",
+  "cluster_scores": [
+    {
+      "cluster_id": "c012",
+      "extra_direct": false,
+      "extra_points": 2
+    }
+  ],
+  "guest_rating": {
+    "platform": "Google",
+    "score": 7.2,
+    "reviews": 38,
+    "source_url": "https://www.google.com/maps/place/Capsule+hotel+Shinbashi/@35.665818699999996,139.7573017,17z/data=!4m2!3m1!1s0x60188bea26039a75:0xc6e742a72dc2e149"
+  },
+  "base_score": {
+    "D": 39.5,
+    "C": 24.2,
+    "A": 11.3,
+    "F": 0,
+    "R": 3.1,
+    "total": 78,
+    "computed_on": "2026-12-24"
+  }
+}

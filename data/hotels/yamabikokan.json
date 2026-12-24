@@ -1,0 +1,57 @@
+{
+  "id": "yamabikokan",
+  "type": "hotel",
+  "country": "JP",
+  "status": "verified",
+  "sources": [
+    {
+      "url": "https://www.google.com/maps/place/Yamabikokan/@36.24684,137.0601858,17z/data=!4m2!3m1!1s0x5ff874fbffdcebc1:0x3a312d90dfe41527",
+      "supports": "Google Maps place page: address and coordinates",
+      "accessed": "2026-12-24"
+    }
+  ],
+  "verified_by": "Samin (delegated to Claude)",
+  "verified_on": "2026-12-24",
+  "updated": "2026-12-24",
+  "notes": "Google Maps 4.3 of 5 with 36 reviews (x2 = 8.6); no live Agoda page found; Google x2 rule approved by Samin 2026-12-24. Extra point: ordinary hotel",
+  "name_en": "Yamabikokan",
+  "name_jp": "やまびこ館",
+  "categories": [
+    "anime-pilgrimage",
+    "general"
+  ],
+  "prefecture": "Gifu",
+  "city": "Hida",
+  "lat": 36.24684,
+  "lng": 137.0601858,
+  "coord_source": "maps-link",
+  "anime_ids": [
+    "your-name"
+  ],
+  "listed_on_stay": false,
+  "is_capsule": false,
+  "children_note": "No children policy or age rule found on Maps, the hotel website or Booking.com.",
+  "gender_policy": "mixed",
+  "cluster_scores": [
+    {
+      "cluster_id": "c009",
+      "extra_direct": false,
+      "extra_points": 0
+    }
+  ],
+  "guest_rating": {
+    "platform": "Google",
+    "score": 8.6,
+    "reviews": 36,
+    "source_url": "https://www.google.com/maps/place/Yamabikokan/@36.24684,137.0601858,17z/data=!4m2!3m1!1s0x5ff874fbffdcebc1:0x3a312d90dfe41527"
+  },
+  "base_score": {
+    "D": 32.1,
+    "C": 0.6,
+    "A": 20,
+    "F": 0,
+    "R": 7.8,
+    "total": 60.4,
+    "computed_on": "2026-12-24"
+  }
+}
