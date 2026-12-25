@@ -1,0 +1,54 @@
+{
+  "id": "nesta-resort-kobe",
+  "type": "hotel",
+  "country": "JP",
+  "status": "verified",
+  "sources": [
+    {
+      "url": "https://maps.app.goo.gl/jMriMxKnnqVDUjoN9",
+      "supports": "Google Maps place link supplied by the owner: location, name and guest rating",
+      "accessed": "2026-12-25"
+    }
+  ],
+  "verified_by": "Samin",
+  "verified_on": "2026-12-25",
+  "updated": "2026-12-25",
+  "notes": "Added 2026-12-25 from the owner's Attack on Titan list: seasonal collaboration rooms (themed hotel, seasonal = 3). Google rating 3.8/5 (4,541 reviews) x2. Extra point (2026-12-25 rules: Direct 10, Inspired 8, permanent themed 5, seasonal themed 3, cap 9 otherwise): Google rating 3.8/5 (4,541 reviews) x2.",
+  "name_en": "Nesta Resort Kobe",
+  "name_jp": "ネスタリゾート神戸",
+  "categories": [
+    "anime-pilgrimage",
+    "character-themed"
+  ],
+  "prefecture": "Hyogo",
+  "city": "Kobe",
+  "lat": 34.8158428,
+  "lng": 135.0590639,
+  "coord_source": "maps-link",
+  "guest_rating": {
+    "platform": "Google",
+    "score": 7.6,
+    "reviews": 4541,
+    "source_url": "https://maps.app.goo.gl/jMriMxKnnqVDUjoN9"
+  },
+  "booking": {
+    "booking_url": null,
+    "agoda_url": null,
+    "trip_url": null,
+    "hotels_url": null
+  },
+  "anime_ids": [
+    "attack-on-titan"
+  ],
+  "listed_on_stay": false,
+  "base_score": {
+    "D": 21.4,
+    "C": 0,
+    "A": 0,
+    "F": 0,
+    "R": 6.9,
+    "total": 28.2,
+    "computed_on": "2026-12-25"
+  },
+  "cluster_scores": []
+}

@@ -1,0 +1,68 @@
+{
+  "id": "costa-resort-hanno",
+  "type": "hotel",
+  "country": "JP",
+  "status": "verified",
+  "sources": [
+    {
+      "url": "https://maps.app.goo.gl/MsoAVBXPDo45Zj7W7",
+      "supports": "Google Maps place link supplied by the owner: location, name and guest rating",
+      "accessed": "2026-12-25"
+    },
+    {
+      "url": "https://www.booking.com/hotel/jp/hoterukosutarizotofan-neng.html",
+      "supports": "Booking.com guest rating (7.5 from 209 reviews)",
+      "accessed": "2026-12-25"
+    }
+  ],
+  "verified_by": "Samin",
+  "verified_on": "2026-12-25",
+  "updated": "2026-12-25",
+  "notes": "Added 2026-12-25 from the owner's Anohana list (Direct pilgrimage). Renamed Hotel Stera Resort Hanno (formerly Costa Resort). Booking.com rating used because Google shows only 7 reviews (2.9) and no Agoda score was found. Extra point (2026-12-25 rules: Direct 10, Inspired 8, permanent themed 5, seasonal themed 3, cap 9 otherwise): Renamed Hotel Stera Resort Hanno (formerly Costa Resort).",
+  "name_en": "Costa Resort Hanno (Hotel Stera Resort Hanno)",
+  "name_jp": "ステラリゾート飯能",
+  "categories": [
+    "anime-pilgrimage",
+    "general"
+  ],
+  "prefecture": "Saitama",
+  "city": "Hanno",
+  "lat": 35.8538272,
+  "lng": 139.3214313,
+  "coord_source": "maps-link",
+  "guest_rating": {
+    "platform": "Booking.com",
+    "score": 7.5,
+    "reviews": 209,
+    "source_url": "https://www.booking.com/hotel/jp/hoterukosutarizotofan-neng.html"
+  },
+  "booking": {
+    "booking_url": null,
+    "agoda_url": null,
+    "trip_url": null,
+    "hotels_url": null
+  },
+  "anime_ids": [
+    "anohana"
+  ],
+  "listed_on_stay": false,
+  "allows_children": false,
+  "children_note": "Booking.com lists the property as adult only.",
+  "is_capsule": false,
+  "base_score": {
+    "D": 28.7,
+    "C": 0.2,
+    "A": 10,
+    "F": 0,
+    "R": 6.2,
+    "total": 45.1,
+    "computed_on": "2026-12-25"
+  },
+  "cluster_scores": [
+    {
+      "cluster_id": "c011",
+      "extra_direct": true,
+      "extra_points": 9
+    }
+  ]
+}

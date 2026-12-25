@@ -27,12 +27,13 @@
   ],
   "verified_by": "Samin",
   "verified_on": "2026-12-17",
-  "updated": "2026-12-17",
-  "notes": "Check-in from 15:00 / check-out until 11:00 (Agoda). 4.03 km from centre. Agoda lists pets as not allowed. Agoda plan (2027-02-01): Double Room - Non-Smoking (Max 2 adults); children allowed; extra bed required for children. Extra point: ordinary hotel",
+  "updated": "2026-12-25",
+  "notes": "Check-in from 15:00 / check-out until 11:00 (Agoda). 4.03 km from centre. Agoda lists pets as not allowed. Agoda plan (2027-02-01): Double Room - Non-Smoking (Max 2 adults); children allowed; extra bed required for children. Extra point (2026-12-25 rules: Direct 10, Inspired 8, permanent themed 5, seasonal themed 3, cap 9 otherwise): permanent themed rooms (Attack on Titan, 7 rooms) = 5.",
   "name_en": "Hotel Socia",
   "categories": [
     "anime-pilgrimage",
-    "general"
+    "general",
+    "character-themed"
   ],
   "prefecture": "Oita",
   "city": "Hita",
@@ -65,7 +66,7 @@
     {
       "cluster_id": "c020",
       "extra_direct": false,
-      "extra_points": 0
+      "extra_points": 5
     }
   ],
   "base_score": {

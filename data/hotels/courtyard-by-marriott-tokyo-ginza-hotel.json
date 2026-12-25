@@ -17,8 +17,8 @@
   ],
   "verified_by": "Samin",
   "verified_on": "2026-12-17",
-  "updated": "2026-12-17",
-  "notes": "Check-in 15:00 / check-out 12:00 (Booking.com). 0.90 km from centre. Extra point: ordinary hotel",
+  "updated": "2026-12-25",
+  "notes": "Check-in 15:00 / check-out 12:00 (Booking.com). 0.90 km from centre. Extra point (2026-12-25 rules: Direct 10, Inspired 8, permanent themed 5, seasonal themed 3, cap 9 otherwise): direct pilgrimage hotel (Jujutsu Kaisen) = 10.",
   "name_en": "Courtyard by Marriott Tokyo Ginza Hotel",
   "name_jp": "コートヤード・マリオット銀座東武ホテル",
   "categories": [
@@ -45,6 +45,7 @@
   },
   "anime_ids": [
     "death-note",
+    "jujutsu-kaisen",
     "suzume",
     "weathering-with-you"
   ],
@@ -56,9 +57,19 @@
   "gender_policy": "mixed",
   "cluster_scores": [
     {
+      "cluster_id": "c006",
+      "extra_direct": true,
+      "extra_points": 9
+    },
+    {
       "cluster_id": "c012",
       "extra_direct": false,
       "extra_points": 0
+    },
+    {
+      "cluster_id": "c015",
+      "extra_direct": true,
+      "extra_points": 9
     }
   ],
   "base_score": {

@@ -13,13 +13,18 @@
       "url": "https://www.openstreetmap.org/way/1159002379",
       "supports": "Coordinates: OpenStreetMap object \"Imperial Hotel Tokyo\" (© OpenStreetMap contributors, ODbL).",
       "accessed": "2026-12-02"
+    },
+    {
+      "url": "https://maps.app.goo.gl/7pzS6oyZfjfsXcFo7",
+      "supports": "Google Maps place link supplied by the owner: guest rating 4.5/5 (13034 reviews) x2",
+      "accessed": "2026-12-25"
     }
   ],
   "verified_by": "Samin",
   "verified_on": "2026-12-03",
-  "updated": "2026-12-05",
+  "updated": "2026-12-25",
   "name_en": "Imperial Hotel Tokyo",
-  "name_jp": "",
+  "name_jp": "帝国ホテル 東京",
   "categories": [
     "anime-pilgrimage"
   ],
@@ -35,7 +40,9 @@
     "restaurant",
     "pool"
   ],
-  "anime_ids": [],
+  "anime_ids": [
+    "death-note"
+  ],
   "location_ids": [
     {
       "id": "asahi-inari-shrine-ginza",
@@ -77,16 +84,42 @@
       "source_and_licence": "Existing image of our own site; licence to be confirmed in Part 5."
     }
   ],
-  "notes": "Listing tagline from stay.html: Death Note · Hibiya Park · NPA Kasumigaseki Page tags: Death Note anime_ids and location_ids are filled in 2-m3 and 2-m6. [coords] Coordinates from OpenStreetMap; Google Maps agrees within 116 m (2-m4 check).",
+  "notes": "Listing tagline from stay.html: Death Note · Hibiya Park · NPA Kasumigaseki Page tags: Death Note anime_ids and location_ids are filled in 2-m3 and 2-m6. [coords] Coordinates from OpenStreetMap; Google Maps agrees within 116 m (2-m4 check). Extra point (2026-12-25 rules: Direct 10, Inspired 8, permanent themed 5, seasonal themed 3, cap 9 otherwise): direct pilgrimage hotel (Death Note) = 10.",
+  "guest_rating": {
+    "platform": "Google",
+    "score": 9,
+    "reviews": 13034,
+    "source_url": "https://maps.app.goo.gl/7pzS6oyZfjfsXcFo7"
+  },
   "base_score": {
     "D": 43.4,
     "C": 25.2,
-    "A": 13.5,
+    "A": 13.3,
     "F": 0,
-    "R": 0,
-    "total": 82.1,
-    "computed_on": "2026-12-17"
+    "R": 10.9,
+    "total": 92.8,
+    "computed_on": "2026-12-25"
   },
-  "planner_eligible": false,
-  "planner_hidden_reason": "No guest rating or review count (Samin 2026-12-17): hidden from the planner, still shown on the public site."
+  "cluster_scores": [
+    {
+      "cluster_id": "c005",
+      "extra_direct": true,
+      "extra_points": 9
+    },
+    {
+      "cluster_id": "c006",
+      "extra_direct": true,
+      "extra_points": 9
+    },
+    {
+      "cluster_id": "c012",
+      "extra_direct": true,
+      "extra_points": 9
+    },
+    {
+      "cluster_id": "c015",
+      "extra_direct": true,
+      "extra_points": 9
+    }
+  ]
 }

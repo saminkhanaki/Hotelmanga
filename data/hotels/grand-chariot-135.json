@@ -13,11 +13,16 @@
       "url": "https://www.openstreetmap.org/way/1323124982",
       "supports": "Coordinates: OpenStreetMap object \"Grand Chariot Hokutoshichisei 135°\" (© OpenStreetMap contributors, ODbL).",
       "accessed": "2026-12-02"
+    },
+    {
+      "url": "https://maps.app.goo.gl/q4ePUV8r3SNdELGN6",
+      "supports": "Google Maps place link supplied by the owner: guest rating 4.5/5 (251 reviews) x2",
+      "accessed": "2026-12-25"
     }
   ],
   "verified_by": "Samin",
   "verified_on": "2026-12-03",
-  "updated": "2026-12-05",
+  "updated": "2026-12-25",
   "name_en": "Grand Chariot 135°",
   "name_jp": "グランシャリオ北斗七星135°",
   "categories": [
@@ -35,7 +40,9 @@
   "amenities": [
     "breakfast"
   ],
-  "anime_ids": [],
+  "anime_ids": [
+    "demon-slayer"
+  ],
   "location_ids": [
     {
       "id": "nijigen-no-mori-naruto",
@@ -57,16 +64,27 @@
       "source_and_licence": "Existing image of our own site; licence to be confirmed in Part 5."
     }
   ],
-  "notes": "No price line on the page: price band estimated from the hotel type on the page - check in 2-m4. Listing tagline from stay.html: Naruto · Demon Slayer · Nijigen no Mori Page tags: Awaji Island · Nijigen no Mori anime_ids and location_ids are filled in 2-m3 and 2-m6. [coords] Coordinates from OpenStreetMap; Google Maps agrees within 17 m (2-m4 check).",
+  "notes": "No price line on the page: price band estimated from the hotel type on the page - check in 2-m4. Listing tagline from stay.html: Naruto · Demon Slayer · Nijigen no Mori Page tags: Awaji Island · Nijigen no Mori anime_ids and location_ids are filled in 2-m3 and 2-m6. [coords] Coordinates from OpenStreetMap; Google Maps agrees within 17 m (2-m4 check). Extra point (2026-12-25 rules: Direct 10, Inspired 8, permanent themed 5, seasonal themed 3, cap 9 otherwise): official collaboration stays (Demon Slayer), treated as seasonal collaboration = 3.",
+  "guest_rating": {
+    "platform": "Google",
+    "score": 9,
+    "reviews": 251,
+    "source_url": "https://maps.app.goo.gl/q4ePUV8r3SNdELGN6"
+  },
   "base_score": {
     "D": 34.7,
     "C": 1.5,
     "A": 18,
     "F": 0,
-    "R": 0,
-    "total": 54.2,
-    "computed_on": "2026-12-17"
+    "R": 12.8,
+    "total": 67,
+    "computed_on": "2026-12-25"
   },
-  "planner_eligible": false,
-  "planner_hidden_reason": "No guest rating or review count (Samin 2026-12-17): hidden from the planner, still shown on the public site."
+  "cluster_scores": [
+    {
+      "cluster_id": "c059",
+      "extra_direct": false,
+      "extra_points": 3
+    }
+  ]
 }

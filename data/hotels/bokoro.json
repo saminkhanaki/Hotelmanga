@@ -1,0 +1,65 @@
+{
+  "id": "bokoro",
+  "type": "hotel",
+  "country": "JP",
+  "status": "verified",
+  "sources": [
+    {
+      "url": "https://maps.app.goo.gl/dc26T2fPSyrPpzR19",
+      "supports": "Google Maps place link supplied by the owner: location, name and guest rating",
+      "accessed": "2026-12-25"
+    }
+  ],
+  "verified_by": "Samin",
+  "verified_on": "2026-12-25",
+  "updated": "2026-12-25",
+  "notes": "Added 2026-12-25 from the owner's Detective Conan list (Direct). Google rating 4.2/5 (1,382 reviews) x2. Extra point (2026-12-25 rules: Direct 10, Inspired 8, permanent themed 5, seasonal themed 3, cap 9 otherwise): Google rating 4.2/5 (1,382 reviews) x2.",
+  "name_en": "Bokoro",
+  "name_jp": "望湖楼",
+  "categories": [
+    "anime-pilgrimage",
+    "general"
+  ],
+  "prefecture": "Tottori",
+  "city": "Yurihama",
+  "lat": 35.4774628,
+  "lng": 133.8850898,
+  "coord_source": "maps-link",
+  "guest_rating": {
+    "platform": "Google",
+    "score": 8.4,
+    "reviews": 1382,
+    "source_url": "https://maps.app.goo.gl/dc26T2fPSyrPpzR19"
+  },
+  "booking": {
+    "booking_url": null,
+    "agoda_url": null,
+    "trip_url": null,
+    "hotels_url": null
+  },
+  "anime_ids": [
+    "detective-conan"
+  ],
+  "listed_on_stay": false,
+  "base_score": {
+    "D": 28.8,
+    "C": 0.3,
+    "A": 20,
+    "F": 0,
+    "R": 10.3,
+    "total": 59.4,
+    "computed_on": "2026-12-25"
+  },
+  "cluster_scores": [
+    {
+      "cluster_id": "c023",
+      "extra_direct": true,
+      "extra_points": 9
+    },
+    {
+      "cluster_id": "c029",
+      "extra_direct": true,
+      "extra_points": 9
+    }
+  ]
+}

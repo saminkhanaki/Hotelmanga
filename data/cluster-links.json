@@ -1,5 +1,5 @@
 {
- "generated_on": "2026-12-17",
+ "generated_on": "2026-12-25",
  "generator": "scripts/cluster-links.mjs",
  "note": "Hotel <-> cluster links. distance_km = road-equivalent distance from the hotel to the cluster CENTRE (straight x road factor of the cluster area). mode: walk_transit (urban) or car_taxi (non-urban). Source of the numbers: hotel-rules.json (cluster_links).",
  "rules": {
@@ -1670,6 +1670,10 @@
      "distance_km": 10
     },
     {
+     "hotel_id": "hotel-new-otani-tokyo-the-main",
+     "distance_km": 10
+    },
+    {
      "hotel_id": "super-hotel-tokyo-otsuka",
      "distance_km": 10
     },
@@ -1712,6 +1716,10 @@
     {
      "hotel_id": "the-okura-tokyo",
      "distance_km": 10.4
+    },
+    {
+     "hotel_id": "ana-intercontinental-tokyo",
+     "distance_km": 10.5
     },
     {
      "hotel_id": "henn-na-hotel-tokyo-hamamatsucho",
@@ -1984,6 +1992,10 @@
      "distance_km": 15.9
     },
     {
+     "hotel_id": "cerulean-tower-tokyu-hotel",
+     "distance_km": 16.1
+    },
+    {
      "hotel_id": "trunk",
      "distance_km": 16.1
     },
@@ -2252,6 +2264,10 @@
     },
     {
      "hotel_id": "far-east-village-hotel-tokyo-asakusa",
+     "distance_km": 4.9
+    },
+    {
+     "hotel_id": "hotel-new-otani-tokyo-the-main",
      "distance_km": 4.9
     },
     {
@@ -2619,6 +2635,10 @@
      "distance_km": 6.1
     },
     {
+     "hotel_id": "ana-intercontinental-tokyo",
+     "distance_km": 6.2
+    },
+    {
      "hotel_id": "anshin-oyado-tokyo-man-shimbashi",
      "distance_km": 6.2
     },
@@ -2943,6 +2963,10 @@
      "distance_km": 11
     },
     {
+     "hotel_id": "cerulean-tower-tokyu-hotel",
+     "distance_km": 11.1
+    },
+    {
      "hotel_id": "shibuya-hotel-en",
      "distance_km": 11.1
     },
@@ -3075,6 +3099,10 @@
      "distance_km": 2.9
     },
     {
+     "hotel_id": "cerulean-tower-tokyu-hotel",
+     "distance_km": 2.9
+    },
+    {
      "hotel_id": "hotel",
      "distance_km": 3
     },
@@ -3135,6 +3163,10 @@
      "distance_km": 3.9
     },
     {
+     "hotel_id": "hotel-new-otani-tokyo-the-main",
+     "distance_km": 3.9
+    },
+    {
      "hotel_id": "sotetsu-fresa-inn-tokyo-roppongi",
      "distance_km": 3.9
     },
@@ -3181,6 +3213,10 @@
     {
      "hotel_id": "hotel-villa-fontaine-grand-tokyo-roppongi",
      "distance_km": 4.6
+    },
+    {
+     "hotel_id": "ana-intercontinental-tokyo",
+     "distance_km": 4.7
     },
     {
      "hotel_id": "mustard-hotel-shimokitazawa",
@@ -4089,6 +4125,10 @@
      "distance_km": 4.4
     },
     {
+     "hotel_id": "cerulean-tower-tokyu-hotel",
+     "distance_km": 4.7
+    },
+    {
      "hotel_id": "shibuya-excel-hotel-tokyu",
      "distance_km": 4.7
     },
@@ -4229,6 +4269,10 @@
      "distance_km": 10
     },
     {
+     "hotel_id": "hotel-new-otani-tokyo-the-main",
+     "distance_km": 10
+    },
+    {
      "hotel_id": "hotel-villa-fontaine-grand-tokyo-roppongi",
      "distance_km": 10.1
     },
@@ -4239,6 +4283,10 @@
     {
      "hotel_id": "henn-na-hotel",
      "distance_km": 10.2
+    },
+    {
+     "hotel_id": "ana-intercontinental-tokyo",
+     "distance_km": 10.4
     },
     {
      "hotel_id": "apa-hotel-shinagawa-sengakuji-eki-mae",
@@ -5574,6 +5622,10 @@
     {
      "hotel_id": "shiroyamakan-shirakawa-go",
      "distance_km": 25.7
+    },
+    {
+     "hotel_id": "sanso-yunosato",
+     "distance_km": 33
     }
    ],
    "reachable_hotels": []
@@ -5916,6 +5968,10 @@
     {
      "hotel_id": "hotel-select-inn-saitama-moroyama",
      "distance_km": 21
+    },
+    {
+     "hotel_id": "costa-resort-hanno",
+     "distance_km": 26.8
     },
     {
      "hotel_id": "hotel-heritage-hanno-sta",
@@ -6598,6 +6654,10 @@
      "distance_km": 67.2
     },
     {
+     "hotel_id": "cerulean-tower-tokyu-hotel",
+     "distance_km": 67.3
+    },
+    {
      "hotel_id": "hotel-b4t-tabata",
      "distance_km": 67.5
     },
@@ -6639,6 +6699,10 @@
     },
     {
      "hotel_id": "annex-katsutaro-ryokan",
+     "distance_km": 68.4
+    },
+    {
+     "hotel_id": "hotel-new-otani-tokyo-the-main",
      "distance_km": 68.4
     },
     {
@@ -6736,6 +6800,10 @@
     {
      "hotel_id": "apa-hotel-roppongi-six",
      "distance_km": 69.5
+    },
+    {
+     "hotel_id": "ana-intercontinental-tokyo",
+     "distance_km": 69.7
     },
     {
      "hotel_id": "hotel-edoya",
@@ -7362,6 +7430,10 @@
     {
      "hotel_id": "yokohama-minatomirai-manyo-club",
      "distance_km": 78.5
+    },
+    {
+     "hotel_id": "hotel-new-grand",
+     "distance_km": 80.1
     },
     {
      "hotel_id": "shima-onsen-toshimaya",
@@ -8057,6 +8129,10 @@
      "distance_km": 2.5
     },
     {
+     "hotel_id": "ana-intercontinental-tokyo",
+     "distance_km": 2.6
+    },
+    {
      "hotel_id": "hotel-mystays-premier-hamamatsucho",
      "distance_km": 2.6
     },
@@ -8114,6 +8190,10 @@
     },
     {
      "hotel_id": "book-hotel-jimbocho",
+     "distance_km": 3.5
+    },
+    {
+     "hotel_id": "hotel-new-otani-tokyo-the-main",
      "distance_km": 3.5
     },
     {
@@ -8581,6 +8661,10 @@
      "distance_km": 8.6
     },
     {
+     "hotel_id": "cerulean-tower-tokyu-hotel",
+     "distance_km": 8.6
+    },
+    {
      "hotel_id": "shinjuku-prince-hotel",
      "distance_km": 8.6
     },
@@ -8827,12 +8911,24 @@
    ],
    "home_hotels": [
     {
+     "hotel_id": "oarai-no-nedoko",
+     "distance_km": 0.2
+    },
+    {
      "hotel_id": "ryokan-sakanaya-honten",
      "distance_km": 0.2
     },
     {
      "hotel_id": "oarai-hotel",
      "distance_km": 1.1
+    },
+    {
+     "hotel_id": "oarai-seaside-hotel",
+     "distance_km": 1.1
+    },
+    {
+     "hotel_id": "satoumitei-kinparo-main-residence",
+     "distance_km": 1.2
     },
     {
      "hotel_id": "hotel-2177053",
@@ -10319,6 +10415,10 @@
      "distance_km": 3
     },
     {
+     "hotel_id": "ana-intercontinental-tokyo",
+     "distance_km": 3.1
+    },
+    {
      "hotel_id": "tavinos-hamamatsucho",
      "distance_km": 3.3
     },
@@ -10471,6 +10571,10 @@
      "distance_km": 5
     },
     {
+     "hotel_id": "hotel-new-otani-tokyo-the-main",
+     "distance_km": 5.2
+    },
+    {
      "hotel_id": "solaria-nishitetsu-hotel",
      "distance_km": 5.2
     },
@@ -10497,6 +10601,10 @@
     {
      "hotel_id": "the-tokyo-edition-ginza",
      "distance_km": 5.4
+    },
+    {
+     "hotel_id": "cerulean-tower-tokyu-hotel",
+     "distance_km": 5.5
     },
     {
      "hotel_id": "sequence-miyashita-park",
@@ -12227,6 +12335,10 @@
      "distance_km": 7.9
     },
     {
+     "hotel_id": "hotel-new-otani-tokyo-the-main",
+     "distance_km": 7.9
+    },
+    {
      "hotel_id": "hotel-plus-hostel-tokyo-asakusa-1",
      "distance_km": 7.9
     },
@@ -12365,6 +12477,10 @@
     {
      "hotel_id": "the-royal-park-canvas-ginza-corridor",
      "distance_km": 9.8
+    },
+    {
+     "hotel_id": "ana-intercontinental-tokyo",
+     "distance_km": 9.9
     },
     {
      "hotel_id": "hotel-monterey-ginza",
@@ -12667,6 +12783,10 @@
     {
      "hotel_id": "fairmont-tokyo",
      "distance_km": 13
+    },
+    {
+     "hotel_id": "cerulean-tower-tokyu-hotel",
+     "distance_km": 13.2
     },
     {
      "hotel_id": "apa-hotel-mita-ekimae",
@@ -13458,6 +13578,10 @@
      "distance_km": 62.9
     },
     {
+     "hotel_id": "hotel-new-grand",
+     "distance_km": 63
+    },
+    {
      "hotel_id": "hotel-route-inn-court-kofu",
      "distance_km": 63.4
     },
@@ -13632,6 +13756,10 @@
      "distance_km": 74.6
     },
     {
+     "hotel_id": "costa-resort-hanno",
+     "distance_km": 74.9
+    },
+    {
      "hotel_id": "toyoko-inn-tokyo-seibu-ikebukuro-sen-higashi-kurume-eki-nishi-guchi",
      "distance_km": 75.7
     },
@@ -13678,6 +13806,10 @@
     {
      "hotel_id": "sakura-hotel-hatagaya",
      "distance_km": 78.3
+    },
+    {
+     "hotel_id": "cerulean-tower-tokyu-hotel",
+     "distance_km": 78.6
     },
     {
      "hotel_id": "shibuya-hotel-en",
@@ -13904,6 +14036,10 @@
      "distance_km": 82.3
     },
     {
+     "hotel_id": "ana-intercontinental-tokyo",
+     "distance_km": 82.4
+    },
+    {
      "hotel_id": "hotel-villa-fontaine-tokyo-hamamatsucho",
      "distance_km": 82.4
     },
@@ -13938,6 +14074,10 @@
     {
      "hotel_id": "the-okura-tokyo",
      "distance_km": 82.6
+    },
+    {
+     "hotel_id": "hotel-new-otani-tokyo-the-main",
+     "distance_km": 82.7
     },
     {
      "hotel_id": "henn-na-hotel-tokyo-hamamatsucho",
@@ -16945,6 +17085,10 @@
      "distance_km": 30.1
     },
     {
+     "hotel_id": "bokoro",
+     "distance_km": 30.3
+    },
+    {
      "hotel_id": "izanro-iwasaki",
      "distance_km": 31.9
     },
@@ -17268,6 +17412,10 @@
     }
    ],
    "reachable_hotels": [
+    {
+     "hotel_id": "nesta-resort-kobe",
+     "distance_km": 77.3
+    },
     {
      "hotel_id": "quintessa-osaka-shinsaibashi",
      "distance_km": 94.9
@@ -18542,6 +18690,10 @@
      "distance_km": 10.3
     },
     {
+     "hotel_id": "bokoro",
+     "distance_km": 12.3
+    },
+    {
      "hotel_id": "sennentei",
      "distance_km": 12.5
     },
@@ -18937,6 +19089,10 @@
     {
      "hotel_id": "tokorozawa-park-hotel",
      "distance_km": 41.8
+    },
+    {
+     "hotel_id": "costa-resort-hanno",
+     "distance_km": 42.2
     },
     {
      "hotel_id": "hotel-heritage-hanno-sta",
@@ -19507,6 +19663,10 @@
      "distance_km": 51.2
     },
     {
+     "hotel_id": "hotel-new-otani-tokyo-the-main",
+     "distance_km": 51.3
+    },
+    {
      "hotel_id": "kario-sasazuka",
      "distance_km": 51.3
     },
@@ -19669,6 +19829,10 @@
     {
      "hotel_id": "jr-east-hotel-mets-tachikawa",
      "distance_km": 52.7
+    },
+    {
+     "hotel_id": "ana-intercontinental-tokyo",
+     "distance_km": 52.8
     },
     {
      "hotel_id": "ginza-bellevue-hotel",
@@ -19925,6 +20089,10 @@
     {
      "hotel_id": "mitsui-garden-hotel-roppongi-tokyo-premier",
      "distance_km": 53.4
+    },
+    {
+     "hotel_id": "cerulean-tower-tokyu-hotel",
+     "distance_km": 53.5
     },
     {
      "hotel_id": "hotel-1899-tokyo",
@@ -20197,6 +20365,10 @@
      "distance_km": 76.5
     },
     {
+     "hotel_id": "hotel-new-grand",
+     "distance_km": 76.8
+    },
+    {
      "hotel_id": "hotel-the-west-hills-mito",
      "distance_km": 78.6
     },
@@ -20305,6 +20477,10 @@
      "distance_km": 86.5
     },
     {
+     "hotel_id": "oarai-no-nedoko",
+     "distance_km": 86.7
+    },
+    {
      "hotel_id": "sotetsu-fresa-inn-kamakura-ofuna-kasamaguchi",
      "distance_km": 87.3
     },
@@ -20315,6 +20491,14 @@
     {
      "hotel_id": "oarai-hotel",
      "distance_km": 87.6
+    },
+    {
+     "hotel_id": "oarai-seaside-hotel",
+     "distance_km": 87.7
+    },
+    {
+     "hotel_id": "satoumitei-kinparo-main-residence",
+     "distance_km": 87.7
     },
     {
      "hotel_id": "hotel-2177053",
@@ -21142,6 +21326,10 @@
      "distance_km": 74.7
     },
     {
+     "hotel_id": "costa-resort-hanno",
+     "distance_km": 74.9
+    },
+    {
      "hotel_id": "sorano-hotel",
      "distance_km": 75
     },
@@ -21534,6 +21722,10 @@
      "distance_km": 92.8
     },
     {
+     "hotel_id": "hotel-new-grand",
+     "distance_km": 92.9
+    },
+    {
      "hotel_id": "business-hotel-kyodo",
      "distance_km": 93.2
     },
@@ -21576,6 +21768,10 @@
     {
      "hotel_id": "park-hyatt-tokyo",
      "distance_km": 98.8
+    },
+    {
+     "hotel_id": "cerulean-tower-tokyu-hotel",
+     "distance_km": 98.9
     },
     {
      "hotel_id": "shibuya-excel-hotel-tokyu",
@@ -22493,6 +22689,10 @@
      "distance_km": 12.6
     },
     {
+     "hotel_id": "costa-resort-hanno",
+     "distance_km": 12.7
+    },
+    {
      "hotel_id": "wild-cherry-blossom-hostel-tokyo-koganei",
      "distance_km": 12.8
     },
@@ -22713,6 +22913,10 @@
      "distance_km": 30.6
     },
     {
+     "hotel_id": "cerulean-tower-tokyu-hotel",
+     "distance_km": 30.6
+    },
+    {
      "hotel_id": "dormy-inn-ikebukuro-hot-spring",
      "distance_km": 30.6
     },
@@ -22833,6 +23037,10 @@
      "distance_km": 32.8
     },
     {
+     "hotel_id": "hotel-new-otani-tokyo-the-main",
+     "distance_km": 32.8
+    },
+    {
      "hotel_id": "apa-hotel-komagome-ekimae",
      "distance_km": 32.9
     },
@@ -22918,6 +23126,10 @@
     },
     {
      "hotel_id": "9h-nine-hours-suidobashi",
+     "distance_km": 33.8
+    },
+    {
+     "hotel_id": "ana-intercontinental-tokyo",
      "distance_km": 33.8
     },
     {
@@ -23643,6 +23855,10 @@
     {
      "hotel_id": "shibahara-onsen-yanagiya-ryokan",
      "distance_km": 41.7
+    },
+    {
+     "hotel_id": "hotel-new-grand",
+     "distance_km": 41.8
     },
     {
      "hotel_id": "toyoko-inn-kasukabe-eki-nishi-guchi",
@@ -25407,6 +25623,10 @@
      "distance_km": 54.5
     },
     {
+     "hotel_id": "hotel-new-grand",
+     "distance_km": 54.8
+    },
+    {
      "hotel_id": "tabist-hotel-nizi-fuefuki-misaka",
      "distance_km": 56.5
     },
@@ -25669,12 +25889,20 @@
      "distance_km": 71.4
     },
     {
+     "hotel_id": "cerulean-tower-tokyu-hotel",
+     "distance_km": 71.6
+    },
+    {
      "hotel_id": "sakura-hotel-hatagaya",
      "distance_km": 71.6
     },
     {
      "hotel_id": "shibuya-hotel-en",
      "distance_km": 71.6
+    },
+    {
+     "hotel_id": "costa-resort-hanno",
+     "distance_km": 71.8
     },
     {
      "hotel_id": "shibuya-excel-hotel-tokyu",
@@ -25889,6 +26117,10 @@
      "distance_km": 75.2
     },
     {
+     "hotel_id": "ana-intercontinental-tokyo",
+     "distance_km": 75.3
+    },
+    {
      "hotel_id": "fairmont-tokyo",
      "distance_km": 75.3
     },
@@ -25934,6 +26166,10 @@
     },
     {
      "hotel_id": "hotel-mystays-premier-hamamatsucho",
+     "distance_km": 75.8
+    },
+    {
+     "hotel_id": "hotel-new-otani-tokyo-the-main",
      "distance_km": 75.8
     },
     {
@@ -27141,6 +27377,10 @@
      "distance_km": 9.9
     },
     {
+     "hotel_id": "cerulean-tower-tokyu-hotel",
+     "distance_km": 10.1
+    },
+    {
      "hotel_id": "business-hotel-kyodo",
      "distance_km": 10.2
     },
@@ -27202,6 +27442,10 @@
     },
     {
      "hotel_id": "hotel-graphy-shibuya",
+     "distance_km": 11.1
+    },
+    {
+     "hotel_id": "hotel-new-otani-tokyo-the-main",
      "distance_km": 11.1
     },
     {
@@ -27293,6 +27537,10 @@
     {
      "hotel_id": "sequence-suidobashi",
      "distance_km": 12.8
+    },
+    {
+     "hotel_id": "ana-intercontinental-tokyo",
+     "distance_km": 12.9
     },
     {
      "hotel_id": "apa-hotel-komagome-ekimae",
@@ -28366,11 +28614,23 @@
      "distance_km": 95.1
     },
     {
+     "hotel_id": "oarai-no-nedoko",
+     "distance_km": 95.4
+    },
+    {
      "hotel_id": "oarai-park-hotel",
      "distance_km": 95.4
     },
     {
      "hotel_id": "oarai-hotel",
+     "distance_km": 96.2
+    },
+    {
+     "hotel_id": "oarai-seaside-hotel",
+     "distance_km": 96.2
+    },
+    {
+     "hotel_id": "satoumitei-kinparo-main-residence",
      "distance_km": 96.2
     },
     {
@@ -28486,6 +28746,10 @@
     {
      "hotel_id": "hotel-heritage-hanno-sta",
      "distance_km": 33.9
+    },
+    {
+     "hotel_id": "costa-resort-hanno",
+     "distance_km": 34
     },
     {
      "hotel_id": "hotel-select-inn-saitama-moroyama",
@@ -29154,6 +29418,10 @@
      "distance_km": 71.6
     },
     {
+     "hotel_id": "cerulean-tower-tokyu-hotel",
+     "distance_km": 71.7
+    },
+    {
      "hotel_id": "sequence-miyashita-park",
      "distance_km": 71.7
     },
@@ -29294,6 +29562,10 @@
      "distance_km": 73.9
     },
     {
+     "hotel_id": "hotel-new-otani-tokyo-the-main",
+     "distance_km": 73.9
+    },
+    {
      "hotel_id": "via-inn-iidabashi-korakuen-jr-west-group",
      "distance_km": 74
     },
@@ -29384,6 +29656,10 @@
     {
      "hotel_id": "hotel-villa-fontaine-grand-tokyo-roppongi",
      "distance_km": 74.8
+    },
+    {
+     "hotel_id": "ana-intercontinental-tokyo",
+     "distance_km": 74.9
     },
     {
      "hotel_id": "hotel-b4t-tabata",
@@ -30046,6 +30322,10 @@
      "distance_km": 78.4
     },
     {
+     "hotel_id": "hotel-new-grand",
+     "distance_km": 78.4
+    },
+    {
      "hotel_id": "iwamotoro-honkan",
      "distance_km": 78.4
     },
@@ -30688,6 +30968,18 @@
      "distance_km": 56
     },
     {
+     "hotel_id": "oarai-no-nedoko",
+     "distance_km": 56.2
+    },
+    {
+     "hotel_id": "oarai-seaside-hotel",
+     "distance_km": 56.6
+    },
+    {
+     "hotel_id": "satoumitei-kinparo-main-residence",
+     "distance_km": 56.6
+    },
+    {
      "hotel_id": "oarai-hotel",
      "distance_km": 56.7
     },
@@ -31306,6 +31598,10 @@
      "distance_km": 78.7
     },
     {
+     "hotel_id": "costa-resort-hanno",
+     "distance_km": 80.1
+    },
+    {
      "hotel_id": "hotel-heritage-hanno-sta",
      "distance_km": 80.3
     },
@@ -31792,6 +32088,10 @@
      "distance_km": 18.3
     },
     {
+     "hotel_id": "hotel-new-grand",
+     "distance_km": 18.4
+    },
+    {
      "hotel_id": "pullman-tokyo-tamachi",
      "distance_km": 18.6
     },
@@ -31858,6 +32158,10 @@
     {
      "hotel_id": "sotetsu-fresa-inn-daimon",
      "distance_km": 20.3
+    },
+    {
+     "hotel_id": "cerulean-tower-tokyu-hotel",
+     "distance_km": 20.4
     },
     {
      "hotel_id": "tavinos-hamamatsucho",
@@ -31974,6 +32278,10 @@
     {
      "hotel_id": "candeo-hotels-tokyo-shimbashi",
      "distance_km": 22.1
+    },
+    {
+     "hotel_id": "ana-intercontinental-tokyo",
+     "distance_km": 22.2
     },
     {
      "hotel_id": "apa-hotel-shimbashi-toranomon",
@@ -32290,6 +32598,10 @@
     {
      "hotel_id": "grand-mercure-awaji-island-resort-spa",
      "distance_km": 81.4
+    },
+    {
+     "hotel_id": "nesta-resort-kobe",
+     "distance_km": 82.4
     },
     {
      "hotel_id": "uu-inn-kyoto",
@@ -33516,6 +33828,10 @@
      "distance_km": 47.2
     },
     {
+     "hotel_id": "bokoro",
+     "distance_km": 47.3
+    },
+    {
      "hotel_id": "akashiya",
      "distance_km": 50.8
     },
@@ -33582,6 +33898,10 @@
      "distance_km": 83.4
     },
     {
+     "hotel_id": "nesta-resort-kobe",
+     "distance_km": 87.6
+    },
+    {
      "hotel_id": "webase-takamatsu",
      "distance_km": 87.8
     },
@@ -33642,6 +33962,10 @@
     {
      "hotel_id": "fairfield-by-marriott-hyogo-awaji-higashiura",
      "distance_km": 4.2
+    },
+    {
+     "hotel_id": "nesta-resort-kobe",
+     "distance_km": 27.3
     },
     {
      "hotel_id": "yumekaiyu-awajishima-sumoto-onsen",
@@ -35019,6 +35343,10 @@
      "distance_km": 98.5
     },
     {
+     "hotel_id": "sanso-yunosato",
+     "distance_km": 99
+    },
+    {
      "hotel_id": "hotel-mystays-nagoya-sakae",
      "distance_km": 99.8
     },
@@ -35277,6 +35605,10 @@
     {
      "hotel_id": "hotel-heritage-hanno-sta",
      "distance_km": 74.1
+    },
+    {
+     "hotel_id": "costa-resort-hanno",
+     "distance_km": 74.2
     },
     {
      "hotel_id": "plaza-inn-hamura",
@@ -35733,6 +36065,10 @@
     {
      "hotel_id": "marroad-inn-tokyo",
      "distance_km": 92.5
+    },
+    {
+     "hotel_id": "sanso-yunosato",
+     "distance_km": 92.6
     },
     {
      "hotel_id": "wild-cherry-blossom-hostel-tokyo-koganei",
@@ -37585,6 +37921,10 @@
     {
      "hotel_id": "hotel-amanogawa-shirabiso",
      "distance_km": 42.3
+    },
+    {
+     "hotel_id": "sanso-yunosato",
+     "distance_km": 68.5
     },
     {
      "hotel_id": "futarishizuka-hakuun",
@@ -39765,6 +40105,10 @@
     {
      "hotel_id": "tabino-hotel-hida-takayama",
      "distance_km": 28.3
+    },
+    {
+     "hotel_id": "sanso-yunosato",
+     "distance_km": 49.6
     }
    ],
    "reachable_hotels": []
@@ -40037,6 +40381,10 @@
     {
      "hotel_id": "shiroyamakan-shirakawa-go",
      "distance_km": 56.5
+    },
+    {
+     "hotel_id": "sanso-yunosato",
+     "distance_km": 61.6
     },
     {
      "hotel_id": "ayakichiguesthouse",
@@ -41179,6 +41527,98 @@
     "cluster_id": "c018",
     "role": "reachable",
     "distance_km": 84.3,
+    "mode": "car_taxi"
+   }
+  ],
+  "ana-intercontinental-tokyo": [
+   {
+    "cluster_id": "c012",
+    "role": "home",
+    "distance_km": 2.6,
+    "mode": "walk_transit"
+   },
+   {
+    "cluster_id": "c015",
+    "role": "home",
+    "distance_km": 3.1,
+    "mode": "walk_transit"
+   },
+   {
+    "cluster_id": "c006",
+    "role": "home",
+    "distance_km": 4.7,
+    "mode": "walk_transit"
+   },
+   {
+    "cluster_id": "c005",
+    "role": "home",
+    "distance_km": 6.2,
+    "mode": "walk_transit"
+   },
+   {
+    "cluster_id": "c017",
+    "role": "home",
+    "distance_km": 9.9,
+    "mode": "walk_transit"
+   },
+   {
+    "cluster_id": "c007",
+    "role": "home",
+    "distance_km": 10.4,
+    "mode": "walk_transit"
+   },
+   {
+    "cluster_id": "c004",
+    "role": "home",
+    "distance_km": 10.5,
+    "mode": "walk_transit"
+   },
+   {
+    "cluster_id": "c035",
+    "role": "home",
+    "distance_km": 33.8,
+    "mode": "car_taxi"
+   },
+   {
+    "cluster_id": "c030",
+    "role": "home",
+    "distance_km": 52.8,
+    "mode": "car_taxi"
+   },
+   {
+    "cluster_id": "c011",
+    "role": "home",
+    "distance_km": 69.7,
+    "mode": "car_taxi"
+   },
+   {
+    "cluster_id": "c042",
+    "role": "reachable",
+    "distance_km": 12.9,
+    "mode": "walk_transit"
+   },
+   {
+    "cluster_id": "c053",
+    "role": "reachable",
+    "distance_km": 22.2,
+    "mode": "walk_transit"
+   },
+   {
+    "cluster_id": "c045",
+    "role": "reachable",
+    "distance_km": 74.9,
+    "mode": "car_taxi"
+   },
+   {
+    "cluster_id": "c040",
+    "role": "reachable",
+    "distance_km": 75.3,
+    "mode": "car_taxi"
+   },
+   {
+    "cluster_id": "c018",
+    "role": "reachable",
+    "distance_km": 82.4,
     "mode": "car_taxi"
    }
   ],
@@ -45646,6 +46086,26 @@
     "mode": "car_taxi"
    }
   ],
+  "bokoro": [
+   {
+    "cluster_id": "c029",
+    "role": "home",
+    "distance_km": 12.3,
+    "mode": "car_taxi"
+   },
+   {
+    "cluster_id": "c023",
+    "role": "home",
+    "distance_km": 30.3,
+    "mode": "car_taxi"
+   },
+   {
+    "cluster_id": "c058",
+    "role": "home",
+    "distance_km": 47.3,
+    "mode": "car_taxi"
+   }
+  ],
   "book-and-bed-tokyo": [
    {
     "cluster_id": "c006",
@@ -47248,6 +47708,104 @@
     "mode": "car_taxi"
    }
   ],
+  "cerulean-tower-tokyu-hotel": [
+   {
+    "cluster_id": "c006",
+    "role": "home",
+    "distance_km": 2.9,
+    "mode": "walk_transit"
+   },
+   {
+    "cluster_id": "c007",
+    "role": "home",
+    "distance_km": 4.7,
+    "mode": "walk_transit"
+   },
+   {
+    "cluster_id": "c015",
+    "role": "home",
+    "distance_km": 5.5,
+    "mode": "walk_transit"
+   },
+   {
+    "cluster_id": "c012",
+    "role": "home",
+    "distance_km": 8.6,
+    "mode": "walk_transit"
+   },
+   {
+    "cluster_id": "c042",
+    "role": "home",
+    "distance_km": 10.1,
+    "mode": "walk_transit"
+   },
+   {
+    "cluster_id": "c005",
+    "role": "home",
+    "distance_km": 11.1,
+    "mode": "walk_transit"
+   },
+   {
+    "cluster_id": "c035",
+    "role": "home",
+    "distance_km": 30.6,
+    "mode": "car_taxi"
+   },
+   {
+    "cluster_id": "c030",
+    "role": "home",
+    "distance_km": 53.5,
+    "mode": "car_taxi"
+   },
+   {
+    "cluster_id": "c011",
+    "role": "home",
+    "distance_km": 67.3,
+    "mode": "car_taxi"
+   },
+   {
+    "cluster_id": "c017",
+    "role": "reachable",
+    "distance_km": 13.2,
+    "mode": "walk_transit"
+   },
+   {
+    "cluster_id": "c004",
+    "role": "reachable",
+    "distance_km": 16.1,
+    "mode": "walk_transit"
+   },
+   {
+    "cluster_id": "c053",
+    "role": "reachable",
+    "distance_km": 20.4,
+    "mode": "walk_transit"
+   },
+   {
+    "cluster_id": "c040",
+    "role": "reachable",
+    "distance_km": 71.6,
+    "mode": "car_taxi"
+   },
+   {
+    "cluster_id": "c045",
+    "role": "reachable",
+    "distance_km": 71.7,
+    "mode": "car_taxi"
+   },
+   {
+    "cluster_id": "c018",
+    "role": "reachable",
+    "distance_km": 78.6,
+    "mode": "car_taxi"
+   },
+   {
+    "cluster_id": "c031",
+    "role": "reachable",
+    "distance_km": 98.9,
+    "mode": "car_taxi"
+   }
+  ],
   "chaharu-dogo-onsen": [
    {
     "cluster_id": "c039",
@@ -48137,6 +48695,62 @@
     "cluster_id": "c054",
     "role": "reachable",
     "distance_km": 90.6,
+    "mode": "car_taxi"
+   }
+  ],
+  "costa-resort-hanno": [
+   {
+    "cluster_id": "c035",
+    "role": "home",
+    "distance_km": 12.7,
+    "mode": "car_taxi"
+   },
+   {
+    "cluster_id": "c011",
+    "role": "home",
+    "distance_km": 26.8,
+    "mode": "car_taxi"
+   },
+   {
+    "cluster_id": "c045",
+    "role": "home",
+    "distance_km": 34,
+    "mode": "car_taxi"
+   },
+   {
+    "cluster_id": "c030",
+    "role": "home",
+    "distance_km": 42.2,
+    "mode": "car_taxi"
+   },
+   {
+    "cluster_id": "c040",
+    "role": "reachable",
+    "distance_km": 71.8,
+    "mode": "car_taxi"
+   },
+   {
+    "cluster_id": "c063",
+    "role": "reachable",
+    "distance_km": 74.2,
+    "mode": "car_taxi"
+   },
+   {
+    "cluster_id": "c018",
+    "role": "reachable",
+    "distance_km": 74.9,
+    "mode": "car_taxi"
+   },
+   {
+    "cluster_id": "c031",
+    "role": "reachable",
+    "distance_km": 74.9,
+    "mode": "car_taxi"
+   },
+   {
+    "cluster_id": "c050",
+    "role": "reachable",
+    "distance_km": 80.1,
     "mode": "car_taxi"
    }
   ],
@@ -63142,6 +63756,56 @@
     "mode": "car_taxi"
    }
   ],
+  "hotel-new-grand": [
+   {
+    "cluster_id": "c035",
+    "role": "home",
+    "distance_km": 41.8,
+    "mode": "car_taxi"
+   },
+   {
+    "cluster_id": "c040",
+    "role": "home",
+    "distance_km": 54.8,
+    "mode": "car_taxi"
+   },
+   {
+    "cluster_id": "c018",
+    "role": "home",
+    "distance_km": 63,
+    "mode": "car_taxi"
+   },
+   {
+    "cluster_id": "c053",
+    "role": "reachable",
+    "distance_km": 18.4,
+    "mode": "walk_transit"
+   },
+   {
+    "cluster_id": "c030",
+    "role": "reachable",
+    "distance_km": 76.8,
+    "mode": "car_taxi"
+   },
+   {
+    "cluster_id": "c045",
+    "role": "reachable",
+    "distance_km": 78.4,
+    "mode": "car_taxi"
+   },
+   {
+    "cluster_id": "c011",
+    "role": "reachable",
+    "distance_km": 80.1,
+    "mode": "car_taxi"
+   },
+   {
+    "cluster_id": "c031",
+    "role": "reachable",
+    "distance_km": 92.9,
+    "mode": "car_taxi"
+   }
+  ],
   "hotel-new-hakuaki": [
    {
     "cluster_id": "c013",
@@ -63165,6 +63829,92 @@
     "cluster_id": "c044",
     "role": "reachable",
     "distance_km": 94.8,
+    "mode": "car_taxi"
+   }
+  ],
+  "hotel-new-otani-tokyo-the-main": [
+   {
+    "cluster_id": "c012",
+    "role": "home",
+    "distance_km": 3.5,
+    "mode": "walk_transit"
+   },
+   {
+    "cluster_id": "c006",
+    "role": "home",
+    "distance_km": 3.9,
+    "mode": "walk_transit"
+   },
+   {
+    "cluster_id": "c005",
+    "role": "home",
+    "distance_km": 4.9,
+    "mode": "walk_transit"
+   },
+   {
+    "cluster_id": "c015",
+    "role": "home",
+    "distance_km": 5.2,
+    "mode": "walk_transit"
+   },
+   {
+    "cluster_id": "c017",
+    "role": "home",
+    "distance_km": 7.9,
+    "mode": "walk_transit"
+   },
+   {
+    "cluster_id": "c004",
+    "role": "home",
+    "distance_km": 10,
+    "mode": "walk_transit"
+   },
+   {
+    "cluster_id": "c007",
+    "role": "home",
+    "distance_km": 10,
+    "mode": "walk_transit"
+   },
+   {
+    "cluster_id": "c042",
+    "role": "home",
+    "distance_km": 11.1,
+    "mode": "walk_transit"
+   },
+   {
+    "cluster_id": "c035",
+    "role": "home",
+    "distance_km": 32.8,
+    "mode": "car_taxi"
+   },
+   {
+    "cluster_id": "c030",
+    "role": "home",
+    "distance_km": 51.3,
+    "mode": "car_taxi"
+   },
+   {
+    "cluster_id": "c011",
+    "role": "home",
+    "distance_km": 68.4,
+    "mode": "car_taxi"
+   },
+   {
+    "cluster_id": "c045",
+    "role": "reachable",
+    "distance_km": 73.9,
+    "mode": "car_taxi"
+   },
+   {
+    "cluster_id": "c040",
+    "role": "reachable",
+    "distance_km": 75.8,
+    "mode": "car_taxi"
+   },
+   {
+    "cluster_id": "c018",
+    "role": "reachable",
+    "distance_km": 82.7,
     "mode": "car_taxi"
    }
   ],
@@ -77914,6 +78664,32 @@
     "mode": "car_taxi"
    }
   ],
+  "nesta-resort-kobe": [
+   {
+    "cluster_id": "c059",
+    "role": "home",
+    "distance_km": 27.3,
+    "mode": "car_taxi"
+   },
+   {
+    "cluster_id": "c024",
+    "role": "reachable",
+    "distance_km": 77.3,
+    "mode": "car_taxi"
+   },
+   {
+    "cluster_id": "c054",
+    "role": "reachable",
+    "distance_km": 82.4,
+    "mode": "car_taxi"
+   },
+   {
+    "cluster_id": "c058",
+    "role": "reachable",
+    "distance_km": 87.6,
+    "mode": "car_taxi"
+   }
+  ],
   "new-hakkei-en": [
    {
     "cluster_id": "c003",
@@ -78535,6 +79311,32 @@
     "mode": "car_taxi"
    }
   ],
+  "oarai-no-nedoko": [
+   {
+    "cluster_id": "c013",
+    "role": "home",
+    "distance_km": 0.2,
+    "mode": "car_taxi"
+   },
+   {
+    "cluster_id": "c046",
+    "role": "home",
+    "distance_km": 56.2,
+    "mode": "car_taxi"
+   },
+   {
+    "cluster_id": "c030",
+    "role": "reachable",
+    "distance_km": 86.7,
+    "mode": "car_taxi"
+   },
+   {
+    "cluster_id": "c044",
+    "role": "reachable",
+    "distance_km": 95.4,
+    "mode": "car_taxi"
+   }
+  ],
   "oarai-park-hotel": [
    {
     "cluster_id": "c013",
@@ -78558,6 +79360,32 @@
     "cluster_id": "c044",
     "role": "reachable",
     "distance_km": 95.4,
+    "mode": "car_taxi"
+   }
+  ],
+  "oarai-seaside-hotel": [
+   {
+    "cluster_id": "c013",
+    "role": "home",
+    "distance_km": 1.1,
+    "mode": "car_taxi"
+   },
+   {
+    "cluster_id": "c046",
+    "role": "home",
+    "distance_km": 56.6,
+    "mode": "car_taxi"
+   },
+   {
+    "cluster_id": "c030",
+    "role": "reachable",
+    "distance_km": 87.7,
+    "mode": "car_taxi"
+   },
+   {
+    "cluster_id": "c044",
+    "role": "reachable",
+    "distance_km": 96.2,
     "mode": "car_taxi"
    }
   ],
@@ -85709,6 +86537,44 @@
     "mode": "car_taxi"
    }
   ],
+  "sanso-yunosato": [
+   {
+    "cluster_id": "c009",
+    "role": "home",
+    "distance_km": 33,
+    "mode": "car_taxi"
+   },
+   {
+    "cluster_id": "c073",
+    "role": "home",
+    "distance_km": 49.6,
+    "mode": "car_taxi"
+   },
+   {
+    "cluster_id": "c074",
+    "role": "home",
+    "distance_km": 61.6,
+    "mode": "car_taxi"
+   },
+   {
+    "cluster_id": "c068",
+    "role": "home",
+    "distance_km": 68.5,
+    "mode": "car_taxi"
+   },
+   {
+    "cluster_id": "c063",
+    "role": "reachable",
+    "distance_km": 92.6,
+    "mode": "car_taxi"
+   },
+   {
+    "cluster_id": "c062",
+    "role": "reachable",
+    "distance_km": 99,
+    "mode": "car_taxi"
+   }
+  ],
   "sansou-tensui-hotel": [
    {
     "cluster_id": "c020",
@@ -85818,6 +86684,32 @@
     "cluster_id": "c063",
     "role": "reachable",
     "distance_km": 99.3,
+    "mode": "car_taxi"
+   }
+  ],
+  "satoumitei-kinparo-main-residence": [
+   {
+    "cluster_id": "c013",
+    "role": "home",
+    "distance_km": 1.2,
+    "mode": "car_taxi"
+   },
+   {
+    "cluster_id": "c046",
+    "role": "home",
+    "distance_km": 56.6,
+    "mode": "car_taxi"
+   },
+   {
+    "cluster_id": "c030",
+    "role": "reachable",
+    "distance_km": 87.7,
+    "mode": "car_taxi"
+   },
+   {
+    "cluster_id": "c044",
+    "role": "reachable",
+    "distance_km": 96.2,
     "mode": "car_taxi"
    }
   ],

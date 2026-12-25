@@ -1,0 +1,67 @@
+{
+  "id": "oarai-no-nedoko",
+  "type": "hotel",
+  "country": "JP",
+  "status": "verified",
+  "sources": [
+    {
+      "url": "https://maps.app.goo.gl/3J4tn5LGN28pJBJr9",
+      "supports": "Google Maps place link supplied by the owner: location, name and guest rating",
+      "accessed": "2026-12-25"
+    }
+  ],
+  "verified_by": "Samin",
+  "verified_on": "2026-12-25",
+  "updated": "2026-12-25",
+  "notes": "Added 2026-12-25 from the owner's Girls und Panzer list: permanent themed hotel (5). Capsule hotel. Google rating 3.5/5 (74 reviews) x2 = 7.0, exactly at the gate. Extra point (2026-12-25 rules: Direct 10, Inspired 8, permanent themed 5, seasonal themed 3, cap 9 otherwise): Capsule hotel.",
+  "name_en": "Oarai-no-Nedoko",
+  "name_jp": "おおあらいの寝床",
+  "categories": [
+    "anime-pilgrimage",
+    "capsule-cyberpunk",
+    "character-themed"
+  ],
+  "prefecture": "Ibaraki",
+  "city": "Oarai",
+  "lat": 36.3139192,
+  "lng": 140.577031,
+  "coord_source": "maps-link",
+  "guest_rating": {
+    "platform": "Google",
+    "score": 7,
+    "reviews": 74,
+    "source_url": "https://maps.app.goo.gl/3J4tn5LGN28pJBJr9"
+  },
+  "booking": {
+    "booking_url": null,
+    "agoda_url": null,
+    "trip_url": null,
+    "hotels_url": null
+  },
+  "anime_ids": [
+    "girls-und-panzer"
+  ],
+  "listed_on_stay": false,
+  "is_capsule": true,
+  "base_score": {
+    "D": 34.9,
+    "C": 10,
+    "A": 18,
+    "F": 0,
+    "R": 3.5,
+    "total": 66.3,
+    "computed_on": "2026-12-25"
+  },
+  "cluster_scores": [
+    {
+      "cluster_id": "c013",
+      "extra_direct": false,
+      "extra_points": 5
+    },
+    {
+      "cluster_id": "c046",
+      "extra_direct": false,
+      "extra_points": 5
+    }
+  ]
+}

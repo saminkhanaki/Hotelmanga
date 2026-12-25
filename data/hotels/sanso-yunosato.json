@@ -1,0 +1,60 @@
+{
+  "id": "sanso-yunosato",
+  "type": "hotel",
+  "country": "JP",
+  "status": "verified",
+  "sources": [
+    {
+      "url": "https://maps.app.goo.gl/xMEfbGzuf2BNM7mS8",
+      "supports": "Google Maps place link supplied by the owner: location, name and guest rating",
+      "accessed": "2026-12-25"
+    }
+  ],
+  "verified_by": "Samin",
+  "verified_on": "2026-12-25",
+  "updated": "2026-12-25",
+  "notes": "Added 2026-12-25 from the owner's Hyouka list (Direct). Google rating 4.2/5 (119 reviews) x2. Extra point (2026-12-25 rules: Direct 10, Inspired 8, permanent themed 5, seasonal themed 3, cap 9 otherwise): Google rating 4.2/5 (119 reviews) x2.",
+  "name_en": "Sanso Yunosato",
+  "name_jp": "山荘 湯乃里",
+  "categories": [
+    "anime-pilgrimage",
+    "general"
+  ],
+  "prefecture": "Gifu",
+  "city": "Takayama",
+  "lat": 36.1924816,
+  "lng": 137.5544663,
+  "coord_source": "maps-link",
+  "guest_rating": {
+    "platform": "Google",
+    "score": 8.4,
+    "reviews": 119,
+    "source_url": "https://maps.app.goo.gl/xMEfbGzuf2BNM7mS8"
+  },
+  "booking": {
+    "booking_url": null,
+    "agoda_url": null,
+    "trip_url": null,
+    "hotels_url": null
+  },
+  "anime_ids": [
+    "hyouka"
+  ],
+  "listed_on_stay": false,
+  "base_score": {
+    "D": 18.5,
+    "C": 0,
+    "A": 0,
+    "F": 0,
+    "R": 9.1,
+    "total": 27.5,
+    "computed_on": "2026-12-25"
+  },
+  "cluster_scores": [
+    {
+      "cluster_id": "c009",
+      "extra_direct": true,
+      "extra_points": 9
+    }
+  ]
+}

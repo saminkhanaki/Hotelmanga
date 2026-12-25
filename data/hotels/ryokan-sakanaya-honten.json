@@ -22,8 +22,8 @@
   ],
   "verified_by": "Samin",
   "verified_on": "2026-12-17",
-  "updated": "2026-12-17",
-  "notes": "Check-in from 15:00 / check-out until 10:00 (Agoda and hotel website). 0.15 km from centre. Second source: hotel website checked. Extra point: ryokan",
+  "updated": "2026-12-25",
+  "notes": "Check-in from 15:00 / check-out until 10:00 (Agoda and hotel website). 0.15 km from centre. Second source: hotel website checked. Extra point (2026-12-25 rules: Direct 10, Inspired 8, permanent themed 5, seasonal themed 3, cap 9 otherwise): direct pilgrimage hotel (Girls und Panzer) = 10.",
   "name_en": "Ryokan Sakanaya Honten",
   "categories": [
     "anime-pilgrimage",
@@ -59,8 +59,13 @@
   "cluster_scores": [
     {
       "cluster_id": "c013",
-      "extra_direct": false,
-      "extra_points": 2
+      "extra_direct": true,
+      "extra_points": 9
+    },
+    {
+      "cluster_id": "c046",
+      "extra_direct": true,
+      "extra_points": 9
     }
   ],
   "base_score": {

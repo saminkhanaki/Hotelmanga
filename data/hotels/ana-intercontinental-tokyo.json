@@ -1,0 +1,60 @@
+{
+  "id": "ana-intercontinental-tokyo",
+  "type": "hotel",
+  "country": "JP",
+  "status": "verified",
+  "sources": [
+    {
+      "url": "https://maps.app.goo.gl/gS5zwv2ugVmAF3bj6",
+      "supports": "Google Maps place link supplied by the owner: location, name and guest rating",
+      "accessed": "2026-12-25"
+    }
+  ],
+  "verified_by": "Samin",
+  "verified_on": "2026-12-25",
+  "updated": "2026-12-25",
+  "notes": "Added 2026-12-25 from the owner's Detective Conan list (Inspired = 8). Google rating 4.3/5 (10,866 reviews) x2. Extra point (2026-12-25 rules: Direct 10, Inspired 8, permanent themed 5, seasonal themed 3, cap 9 otherwise): Google rating 4.3/5 (10,866 reviews) x2.",
+  "name_en": "ANA InterContinental Tokyo",
+  "name_jp": "ANAインターコンチネンタルホテル東京",
+  "categories": [
+    "anime-pilgrimage",
+    "general"
+  ],
+  "prefecture": "Tokyo",
+  "city": "Minato",
+  "lat": 35.6682896,
+  "lng": 139.7408307,
+  "coord_source": "maps-link",
+  "guest_rating": {
+    "platform": "Google",
+    "score": 8.6,
+    "reviews": 10866,
+    "source_url": "https://maps.app.goo.gl/gS5zwv2ugVmAF3bj6"
+  },
+  "booking": {
+    "booking_url": null,
+    "agoda_url": null,
+    "trip_url": null,
+    "hotels_url": null
+  },
+  "anime_ids": [
+    "detective-conan"
+  ],
+  "listed_on_stay": false,
+  "base_score": {
+    "D": 35.2,
+    "C": 25.4,
+    "A": 13.3,
+    "F": 0,
+    "R": 9.4,
+    "total": 83.4,
+    "computed_on": "2026-12-25"
+  },
+  "cluster_scores": [
+    {
+      "cluster_id": "c012",
+      "extra_direct": false,
+      "extra_points": 8
+    }
+  ]
+}

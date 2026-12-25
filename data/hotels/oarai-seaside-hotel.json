@@ -1,0 +1,65 @@
+{
+  "id": "oarai-seaside-hotel",
+  "type": "hotel",
+  "country": "JP",
+  "status": "verified",
+  "sources": [
+    {
+      "url": "https://maps.app.goo.gl/qH1N4WUYc4kiogaGA",
+      "supports": "Google Maps place link supplied by the owner: location, name and guest rating",
+      "accessed": "2026-12-25"
+    }
+  ],
+  "verified_by": "Samin",
+  "verified_on": "2026-12-25",
+  "updated": "2026-12-25",
+  "notes": "Added 2026-12-25 from the owner's Girls und Panzer list (Direct). Google rating 4.3/5 (920 reviews) x2. Extra point (2026-12-25 rules: Direct 10, Inspired 8, permanent themed 5, seasonal themed 3, cap 9 otherwise): Google rating 4.3/5 (920 reviews) x2.",
+  "name_en": "Oarai Seaside Hotel",
+  "name_jp": "大洗シーサイドホテル",
+  "categories": [
+    "anime-pilgrimage",
+    "general"
+  ],
+  "prefecture": "Ibaraki",
+  "city": "Oarai",
+  "lat": 36.3141298,
+  "lng": 140.5879316,
+  "coord_source": "maps-link",
+  "guest_rating": {
+    "platform": "Google",
+    "score": 8.6,
+    "reviews": 920,
+    "source_url": "https://maps.app.goo.gl/qH1N4WUYc4kiogaGA"
+  },
+  "booking": {
+    "booking_url": null,
+    "agoda_url": null,
+    "trip_url": null,
+    "hotels_url": null
+  },
+  "anime_ids": [
+    "girls-und-panzer"
+  ],
+  "listed_on_stay": false,
+  "base_score": {
+    "D": 34.4,
+    "C": 9.5,
+    "A": 16,
+    "F": 0,
+    "R": 11.1,
+    "total": 71.1,
+    "computed_on": "2026-12-25"
+  },
+  "cluster_scores": [
+    {
+      "cluster_id": "c013",
+      "extra_direct": true,
+      "extra_points": 9
+    },
+    {
+      "cluster_id": "c046",
+      "extra_direct": true,
+      "extra_points": 9
+    }
+  ]
+}

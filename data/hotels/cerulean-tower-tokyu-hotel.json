@@ -1,0 +1,65 @@
+{
+  "id": "cerulean-tower-tokyu-hotel",
+  "type": "hotel",
+  "country": "JP",
+  "status": "verified",
+  "sources": [
+    {
+      "url": "https://maps.app.goo.gl/234PPNbwjx5qG1UM9",
+      "supports": "Google Maps place link supplied by the owner: location, name and guest rating",
+      "accessed": "2026-12-25"
+    }
+  ],
+  "verified_by": "Samin",
+  "verified_on": "2026-12-25",
+  "updated": "2026-12-25",
+  "notes": "Added 2026-12-25 from the owner's Jujutsu Kaisen list (Direct). Google rating 4.2/5 (4,724 reviews) x2. Extra point (2026-12-25 rules: Direct 10, Inspired 8, permanent themed 5, seasonal themed 3, cap 9 otherwise): Google rating 4.2/5 (4,724 reviews) x2.",
+  "name_en": "Cerulean Tower Tokyu Hotel",
+  "name_jp": "セルリアンタワー東急ホテル",
+  "categories": [
+    "anime-pilgrimage",
+    "general"
+  ],
+  "prefecture": "Tokyo",
+  "city": "Shibuya",
+  "lat": 35.6564093,
+  "lng": 139.6993541,
+  "coord_source": "maps-link",
+  "guest_rating": {
+    "platform": "Google",
+    "score": 8.4,
+    "reviews": 4724,
+    "source_url": "https://maps.app.goo.gl/234PPNbwjx5qG1UM9"
+  },
+  "booking": {
+    "booking_url": null,
+    "agoda_url": null,
+    "trip_url": null,
+    "hotels_url": null
+  },
+  "anime_ids": [
+    "jujutsu-kaisen"
+  ],
+  "listed_on_stay": false,
+  "base_score": {
+    "D": 34,
+    "C": 25,
+    "A": 16.9,
+    "F": 0,
+    "R": 8.7,
+    "total": 84.7,
+    "computed_on": "2026-12-25"
+  },
+  "cluster_scores": [
+    {
+      "cluster_id": "c006",
+      "extra_direct": true,
+      "extra_points": 9
+    },
+    {
+      "cluster_id": "c015",
+      "extra_direct": true,
+      "extra_points": 9
+    }
+  ]
+}

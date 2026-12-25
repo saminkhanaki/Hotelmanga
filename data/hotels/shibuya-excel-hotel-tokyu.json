@@ -27,12 +27,13 @@
   ],
   "verified_by": "Samin",
   "verified_on": "2026-12-17",
-  "updated": "2026-12-17",
-  "notes": "Check-in 14:00. Check-out 11:00. Extra point: anime location",
+  "updated": "2026-12-25",
+  "notes": "Check-in 14:00. Check-out 11:00. Extra point (2026-12-25 rules: Direct 10, Inspired 8, permanent themed 5, seasonal themed 3, cap 9 otherwise): seasonal collaboration rooms (Detective Conan, Jujutsu Kaisen) = 3.",
   "name_en": "Shibuya Excel Hotel Tokyu",
   "categories": [
     "anime-pilgrimage",
-    "general"
+    "general",
+    "character-themed"
   ],
   "prefecture": "Tokyo",
   "city": "Shibuya",
@@ -54,6 +55,7 @@
   },
   "anime_ids": [
     "death-note",
+    "detective-conan",
     "jujutsu-kaisen",
     "weathering-with-you",
     "your-name"
@@ -69,6 +71,11 @@
       "cluster_id": "c006",
       "extra_direct": true,
       "extra_points": 9
+    },
+    {
+      "cluster_id": "c015",
+      "extra_direct": false,
+      "extra_points": 3
     }
   ],
   "base_score": {
