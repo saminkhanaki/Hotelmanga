@@ -17,7 +17,7 @@
   ],
   "verified_by": "Samin",
   "verified_on": "2026-12-03",
-  "updated": "2026-12-05",
+  "updated": "2026-12-21",
   "name_en": "Book and Bed Tokyo Shinjuku",
   "name_jp": "",
   "categories": [
@@ -66,15 +66,20 @@
     }
   ],
   "notes": "Price band set to mid by hand (page price would give budget) - check in 2-m4. Access (from page): Seibu Shinjuku Station — steps away Listing tagline from stay.html: 泊まれる本屋 · The Bookstore You Sleep In Page tags: Shinjuku · Books anime_ids and location_ids are filled in 2-m3 and 2-m6. [coords] Coordinates from OpenStreetMap; Google Maps agrees within 13 m (2-m4 check).",
+  "planner_hidden_reason": "No guest rating or review count (Samin 2026-12-17): hidden from the planner, still shown on the public site.",
+  "guest_rating": {
+    "platform": "Agoda",
+    "score": 7.5,
+    "reviews": 4230,
+    "source_url": "https://www.agoda.com/book-and-bed-tokyo-shinjuku/hotel/tokyo-jp.html"
+  },
   "base_score": {
     "D": 30.6,
     "C": 23.7,
-    "A": 12.1,
+    "A": 15.8,
     "F": 0,
-    "R": 0,
-    "total": 66.4,
-    "computed_on": "2026-12-17"
-  },
-  "planner_eligible": false,
-  "planner_hidden_reason": "No guest rating or review count (Samin 2026-12-17): hidden from the planner, still shown on the public site."
+    "R": 5.4,
+    "total": 75.6,
+    "computed_on": "2026-12-21"
+  }
 }

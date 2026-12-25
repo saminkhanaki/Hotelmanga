@@ -1,0 +1,84 @@
+{
+  "id": "fujikyu-unjo-kaku",
+  "type": "hotel",
+  "country": "JP",
+  "status": "verified",
+  "sources": [
+    {
+      "url": "https://www.agoda.com/fujikyu-unjo-kaku/hotel/fujikawaguchiko-jp.html",
+      "supports": "Agoda: photos/rating/rules|Maps: address/open status|site: hotel info|site: policy rules|Trip: rules",
+      "accessed": "2026-12-22"
+    },
+    {
+      "url": "https://www.google.com/maps/place/Fujikyu+Unjokaku/@35.3939662,138.7326402,17z/data=!3m1!4b1!4m6!3m5!1s0x601962133e300001:0x57dc1f633eb9b63e!8m2!3d35.3939662!4d138.7326402!16s%2Fg%2F11b6hqgqk6?hl=en",
+      "supports": "Agoda: photos/rating/rules|Maps: address/open status|site: hotel info|site: policy rules|Trip: rules",
+      "accessed": "2026-12-22"
+    },
+    {
+      "url": "https://www.unjokaku.jp/",
+      "supports": "Agoda: photos/rating/rules|Maps: address/open status|site: hotel info|site: policy rules|Trip: rules",
+      "accessed": "2026-12-22"
+    },
+    {
+      "url": "https://www.unjokaku.jp/stay/index.html",
+      "supports": "Agoda: photos/rating/rules|Maps: address/open status|site: hotel info|site: policy rules|Trip: rules",
+      "accessed": "2026-12-22"
+    },
+    {
+      "url": "https://www.trip.com/hotels/narusawa-hotel-detail-21854583/fujikyu-unjo-kaku",
+      "supports": "Agoda: photos/rating/rules|Maps: address/open status|site: hotel info|site: policy rules|Trip: rules",
+      "accessed": "2026-12-22"
+    }
+  ],
+  "verified_by": "Samin (delegated to Claude)",
+  "verified_on": "2026-12-22",
+  "updated": "2026-12-22",
+  "notes": "Check-in from 15:00 / check-out until 08:00 (Agoda). 67.81 km from centre. Agoda house rules state that pets are not allowed. Service animals are welcome; ordinary pets are not. Agoda plan: no bookable plan returned. Trip.com checked; Booking.com unmatched. Property site checked. Extra point: capsule hotel",
+  "name_en": "Fujikyu Unjo-Kaku",
+  "categories": [
+    "anime-pilgrimage",
+    "capsule-cyberpunk"
+  ],
+  "prefecture": "Nagano",
+  "city": "Iida",
+  "lat": 35.3939662,
+  "lng": 138.7326402,
+  "coord_source": "maps-link",
+  "agoda_hotel_id": 4997802,
+  "guest_rating": {
+    "platform": "Agoda",
+    "score": 7,
+    "reviews": 35,
+    "source_url": "https://www.agoda.com/fujikyu-unjo-kaku/hotel/fujikawaguchiko-jp.html"
+  },
+  "booking": {
+    "booking_url": null,
+    "agoda_url": "https://www.agoda.com/fujikyu-unjo-kaku/hotel/fujikawaguchiko-jp.html",
+    "trip_url": null,
+    "hotels_url": null
+  },
+  "anime_ids": [
+    "spirited-away"
+  ],
+  "listed_on_stay": false,
+  "pet_friendly": false,
+  "is_capsule": true,
+  "children_note": "Capsule/hostel. Contact the hotel before booking any child; conservative 5+; preschoolers and cribs unlikely.",
+  "gender_policy": "mixed",
+  "cluster_scores": [
+    {
+      "cluster_id": "c062",
+      "extra_direct": false,
+      "extra_points": 2
+    }
+  ],
+  "base_score": {
+    "D": 27.8,
+    "C": 0.2,
+    "A": 18,
+    "F": 0,
+    "R": 3,
+    "total": 49,
+    "computed_on": "2026-12-22"
+  }
+}

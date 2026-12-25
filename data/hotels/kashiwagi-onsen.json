@@ -1,0 +1,68 @@
+{
+  "id": "kashiwagi-onsen",
+  "type": "hotel",
+  "country": "JP",
+  "status": "verified",
+  "sources": [
+    {
+      "url": "https://www.agoda.com/kashiwagi-onsen_2/hotel/aomori-jp.html",
+      "supports": "Agoda property page: rooms, photos, rating, house rules and times|Maps place page: address, category, location and open status",
+      "accessed": "2026-12-24"
+    },
+    {
+      "url": "https://www.google.com/maps/place/Kashiwagi+Onsen/@40.5798032,140.5597502,17z/data=!3m1!4b1!4m6!3m5!1s0x5f9b0300366b2059:0x234a976145d969b6!8m2!3d40.5798032!4d140.5597502!16s%2Fg%2F1tfzrrk_?hl=en",
+      "supports": "Agoda property page: rooms, photos, rating, house rules and times|Maps place page: address, category, location and open status",
+      "accessed": "2026-12-24"
+    }
+  ],
+  "verified_by": "Samin (delegated to Claude)",
+  "verified_on": "2026-12-24",
+  "updated": "2026-12-24",
+  "notes": "Check-in from 15:00 / check-out until 10:00 (Agoda). 8.70 km from centre. Agoda lists pets as not allowed. Agoda plan check: Japanese room, Non-smoking (Wi-Fi Installed [8 tatami]) (Max 2 adults); children are accepted on the checked plan; children must use an extra bed on the checked plan. Agoda rating 8.8 from 117 reviews. Official property site not checked because Maps listed no usable site (fetch failed). Booking.com and Trip.com property pages did not return a usable matching page when checked. Photo evidence: Tatami room with low table and indoor tiled onsen bath, plus an orange building exterior.. Agoda live recheck 2026-12-24: 8.8/118 reviews. Extra point: ryokan",
+  "name_en": "Kashiwagi Onsen",
+  "categories": [
+    "anime-pilgrimage",
+    "ryokan"
+  ],
+  "prefecture": "Aomori",
+  "city": "Hirosaki",
+  "lat": 40.5798032,
+  "lng": 140.5597502,
+  "coord_source": "maps-link",
+  "agoda_hotel_id": 15363132,
+  "guest_rating": {
+    "platform": "Agoda",
+    "score": 8.8,
+    "reviews": 118,
+    "source_url": "https://www.agoda.com/kashiwagi-onsen_2/hotel/aomori-jp.html"
+  },
+  "booking": {
+    "booking_url": null,
+    "agoda_url": "https://www.agoda.com/kashiwagi-onsen_2/hotel/aomori-jp.html",
+    "trip_url": null,
+    "hotels_url": null
+  },
+  "anime_ids": [],
+  "listed_on_stay": false,
+  "pet_friendly": false,
+  "allows_children": true,
+  "is_capsule": false,
+  "children_note": "Agoda lists children of any age as welcome.",
+  "gender_policy": "mixed",
+  "cluster_scores": [
+    {
+      "cluster_id": "c048",
+      "extra_direct": false,
+      "extra_points": 2
+    }
+  ],
+  "base_score": {
+    "D": 30.7,
+    "C": 0.4,
+    "A": 18,
+    "F": 0,
+    "R": 10.5,
+    "total": 59.6,
+    "computed_on": "2026-12-24"
+  }
+}

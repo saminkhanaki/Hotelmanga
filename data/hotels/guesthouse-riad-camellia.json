@@ -1,0 +1,73 @@
+{
+  "id": "guesthouse-riad-camellia",
+  "type": "hotel",
+  "country": "JP",
+  "status": "verified",
+  "sources": [
+    {
+      "url": "https://www.agoda.com/guesthouse-riad-camellia/hotel/mitoyo-shi-jp.html",
+      "supports": "Agoda: rooms/photos/rating/rules/times|Maps: address/category/location/open status|Booking.com: house rules/pet/child rules",
+      "accessed": "2026-12-22"
+    },
+    {
+      "url": "https://www.google.com/maps/place/Guesthouse+Riad+Camellia/@34.1820768,133.69464209999998,17z/data=!3m1!4b1!4m6!3m5!1s0x355179bf6a044e79:0x3d992d138a7796ab!8m2!3d34.1820768!4d133.69464209999998!16s%2Fg%2F11yyhnlb7b?hl=en",
+      "supports": "Agoda: rooms/photos/rating/rules/times|Maps: address/category/location/open status|Booking.com: house rules/pet/child rules",
+      "accessed": "2026-12-22"
+    },
+    {
+      "url": "https://www.booking.com/hotel/jp/riad-camellia.html?lang=en-us",
+      "supports": "Agoda: rooms/photos/rating/rules/times|Maps: address/category/location/open status|Booking.com: house rules/pet/child rules",
+      "accessed": "2026-12-22"
+    }
+  ],
+  "verified_by": "Samin (delegated to Claude)",
+  "verified_on": "2026-12-22",
+  "updated": "2026-12-22",
+  "notes": "Check-in from 16:00 / check-out until 10:00 (Agoda). 36.52 km from centre. Agoda says pets are not allowed, but Booking.com lists pets as allowed on request and charges may apply, and its property title describes the inn as pet-friendly; Booking.com wording is used and the conflict is recorded. Species, size, number, fee amount and vaccination rules were not stated on the opened Booking.com page. Agoda plan check: no bookable plan returned. Booking.com checked; Trip.com unmatched. Official property site not checked because Maps listed no usable site (no official website URL on Maps). Extra point: unverified",
+  "name_en": "Guesthouse Riad Camellia",
+  "categories": [
+    "anime-pilgrimage",
+    "general"
+  ],
+  "prefecture": "Tokushima",
+  "city": "Miyoshi",
+  "lat": 34.1820768,
+  "lng": 133.69464209999998,
+  "coord_source": "maps-link",
+  "agoda_hotel_id": 90301435,
+  "guest_rating": {
+    "platform": "Agoda",
+    "score": 8.3,
+    "reviews": 37,
+    "source_url": "https://www.agoda.com/guesthouse-riad-camellia/hotel/mitoyo-shi-jp.html"
+  },
+  "booking": {
+    "booking_url": null,
+    "agoda_url": "https://www.agoda.com/guesthouse-riad-camellia/hotel/mitoyo-shi-jp.html",
+    "trip_url": null,
+    "hotels_url": null
+  },
+  "anime_ids": [],
+  "listed_on_stay": false,
+  "pet_friendly": true,
+  "allows_children": true,
+  "is_capsule": false,
+  "children_note": "Agoda lists children of any age as welcome. Booking.com states children aged 12 and above are charged as adults. Booking.com lists cribs and extra beds as unavailable.",
+  "gender_policy": "mixed",
+  "cluster_scores": [
+    {
+      "cluster_id": "c051",
+      "extra_direct": false,
+      "extra_points": 0
+    }
+  ],
+  "base_score": {
+    "D": 16.7,
+    "C": 0,
+    "A": 0,
+    "F": 0,
+    "R": 6.9,
+    "total": 23.6,
+    "computed_on": "2026-12-22"
+  }
+}

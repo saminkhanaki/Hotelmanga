@@ -1,0 +1,70 @@
+{
+  "id": "dormy-inn-korakuen-hot-springs",
+  "type": "hotel",
+  "country": "JP",
+  "status": "verified",
+  "sources": [
+    {
+      "url": "https://www.agoda.com/dormy-inn-korakuen-hot-springs/hotel/tokyo-jp.html",
+      "supports": "Agoda: rooms/photos/rules | Maps: address/category/location",
+      "accessed": "2026-12-21"
+    },
+    {
+      "url": "https://www.google.com/maps/place/Dormy+inn+Korakuen/@35.7102235,139.7535211,17z/data=!3m1!4b1!4m6!3m5!1s0x60188d37789e4eff:0x77fd7919fbd7496a!8m2!3d35.7102235!4d139.7535211!16s%2Fg%2F11gh48bh70?hl=en",
+      "supports": "Agoda: rooms/photos/rules | Maps: address/category/location",
+      "accessed": "2026-12-21"
+    }
+  ],
+  "verified_by": "Samin (delegated to Claude)",
+  "verified_on": "2026-12-21",
+  "updated": "2026-12-21",
+  "notes": "Check-in from 15:00 / check-out until 11:00 (Agoda). 2.24 km from centre. Agoda lists pets as not allowed. Agoda plan (2027-02-01): Standard Double Room - Non-Smoking (Max 2 adults); children allowed; extra bed required for children. Extra point: capsule hotel",
+  "name_en": "Dormy Inn Korakuen Hot Springs",
+  "categories": [
+    "anime-pilgrimage",
+    "capsule-cyberpunk"
+  ],
+  "prefecture": "Tokyo",
+  "city": "Toshima",
+  "lat": 35.7102235,
+  "lng": 139.7535211,
+  "coord_source": "maps-link",
+  "agoda_hotel_id": 4891561,
+  "guest_rating": {
+    "platform": "Agoda",
+    "score": 8.9,
+    "reviews": 3248,
+    "source_url": "https://www.agoda.com/dormy-inn-korakuen-hot-springs/hotel/tokyo-jp.html"
+  },
+  "booking": {
+    "booking_url": null,
+    "agoda_url": "https://www.agoda.com/dormy-inn-korakuen-hot-springs/hotel/tokyo-jp.html",
+    "trip_url": null,
+    "hotels_url": null
+  },
+  "anime_ids": [
+    "weathering-with-you"
+  ],
+  "listed_on_stay": false,
+  "pet_friendly": false,
+  "allows_children": null,
+  "is_capsule": true,
+  "children_note": "book a regular room, not cabin, for children; one child per bed. Capsule/hostel type: child policy unreliable, left unknown (2026-12-21).",
+  "gender_policy": "mixed",
+  "cluster_scores": [
+    {
+      "cluster_id": "c017",
+      "extra_direct": false,
+      "extra_points": 2
+    }
+  ],
+  "base_score": {
+    "D": 39.5,
+    "C": 22.9,
+    "A": 15.2,
+    "F": 0,
+    "R": 10.5,
+    "total": 88.1,
+    "computed_on": "2026-12-21"
+  }
+}

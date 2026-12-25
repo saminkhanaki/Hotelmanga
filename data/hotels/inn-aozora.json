@@ -1,0 +1,85 @@
+{
+  "id": "inn-aozora",
+  "type": "hotel",
+  "country": "JP",
+  "status": "verified",
+  "sources": [
+    {
+      "url": "https://www.agoda.com/inn-aozora/hotel/hakodate-jp.html",
+      "supports": "Agoda property page: rooms, photos, rating, house rules and times|Maps place page: address, category, location and open status|property site: hotel information and policy pages|property site: pet and children rules|property site: pet and children rules",
+      "accessed": "2026-12-22"
+    },
+    {
+      "url": "https://www.google.com/maps/place/Inn+Aozora/@41.7746913,140.7284264,17z/data=!3m1!4b1!4m6!3m5!1s0x5f9ef3992f94cec1:0x8a7fb1fef21cc70f!8m2!3d41.7746913!4d140.7284264!16s%2Fg%2F1tm0bn2j?hl=en",
+      "supports": "Agoda property page: rooms, photos, rating, house rules and times|Maps place page: address, category, location and open status|property site: hotel information and policy pages|property site: pet and children rules|property site: pet and children rules",
+      "accessed": "2026-12-22"
+    },
+    {
+      "url": "https://rpm26power.wixsite.com/inn-aozora",
+      "supports": "Agoda property page: rooms, photos, rating, house rules and times|Maps place page: address, category, location and open status|property site: hotel information and policy pages|property site: pet and children rules|property site: pet and children rules",
+      "accessed": "2026-12-22"
+    },
+    {
+      "url": "https://rpm26power.wixsite.com/inn-aozora/%E6%B3%A8%E6%84%8F%E4%BA%8B%E9%A0%85",
+      "supports": "Agoda property page: rooms, photos, rating, house rules and times|Maps place page: address, category, location and open status|property site: hotel information and policy pages|property site: pet and children rules|property site: pet and children rules",
+      "accessed": "2026-12-22"
+    },
+    {
+      "url": "https://rpm26power.wixsite.com/inn-aozora/%E6%96%BD%E8%A8%AD%E5%9F%BA%E6%9C%AC%E6%83%85%E5%A0%B1",
+      "supports": "Agoda property page: rooms, photos, rating, house rules and times|Maps place page: address, category, location and open status|property site: hotel information and policy pages|property site: pet and children rules|property site: pet and children rules",
+      "accessed": "2026-12-22"
+    }
+  ],
+  "verified_by": "Samin (delegated to Claude)",
+  "verified_on": "2026-12-22",
+  "updated": "2026-12-22",
+  "notes": "Check-in from 15:00 / check-out until 10:00 (Agoda). 1.94 km from centre. Agoda lists pets as not allowed. Agoda plan check: no bookable plan returned. Agoda rating 9.0 from 30 reviews. Booking.com and Trip.com property pages did not return a usable matching page when checked. Photo evidence: Simple inn with homey common room and small bookshelf, twin bed rooms, and shared facilities.. Extra point: ordinary hotel",
+  "name_en": "Inn Aozora",
+  "categories": [
+    "anime-pilgrimage",
+    "general"
+  ],
+  "prefecture": "Hokkaido",
+  "city": "Hakodate",
+  "lat": 41.7746913,
+  "lng": 140.7284264,
+  "coord_source": "maps-link",
+  "agoda_hotel_id": 811861,
+  "guest_rating": {
+    "platform": "Agoda",
+    "score": 9,
+    "reviews": 30,
+    "source_url": "https://www.agoda.com/inn-aozora/hotel/hakodate-jp.html"
+  },
+  "booking": {
+    "booking_url": null,
+    "agoda_url": "https://www.agoda.com/inn-aozora/hotel/hakodate-jp.html",
+    "trip_url": null,
+    "hotels_url": null
+  },
+  "anime_ids": [
+    "love-live-sunshine"
+  ],
+  "listed_on_stay": false,
+  "pet_friendly": false,
+  "allows_children": true,
+  "is_capsule": false,
+  "children_note": "Agoda lists children of any age as welcome.",
+  "gender_policy": "mixed",
+  "cluster_scores": [
+    {
+      "cluster_id": "c047",
+      "extra_direct": false,
+      "extra_points": 0
+    }
+  ],
+  "base_score": {
+    "D": 34,
+    "C": 1.3,
+    "A": 20,
+    "F": 0,
+    "R": 8.6,
+    "total": 63.9,
+    "computed_on": "2026-12-22"
+  }
+}

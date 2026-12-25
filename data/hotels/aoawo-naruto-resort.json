@@ -17,7 +17,7 @@
   ],
   "verified_by": "Samin",
   "verified_on": "2026-12-03",
-  "updated": "2026-12-05",
+  "updated": "2026-12-21",
   "name_en": "AoAwo Naruto Resort",
   "name_jp": "アオアヲ ナルト リゾート",
   "categories": [
@@ -69,15 +69,20 @@
     }
   ],
   "notes": "Old Booking.com affiliate link (cancelled aid): https://tidd.ly/4sGeqps Nearby (from page): Naruto Whirlpools (~5 min by car); Otsuka Art Museum (adjacent); Ryozenji Temple / Shikoku 88 Pilgrimage Temple 1 (~10 min) Access (from page): JR Naruto Station (hotel shuttle ~15 min); Tokushima Airport (hotel shuttle ~25 min); Kosoku Naruto bus stop (shuttle ~10 min) Page tags: Naruto, Tokushima Official site on page: aoawo-naruto.com anime_ids and location_ids are filled in 2-m3 and 2-m6. [coords] Coordinates from OpenStreetMap: the hotel building in OSM (アオアヲナルトリゾート) (2-m4, 250 m rule).",
+  "planner_hidden_reason": "No guest rating or review count (Samin 2026-12-17): hidden from the planner, still shown on the public site.",
+  "guest_rating": {
+    "platform": "Agoda",
+    "score": 8.6,
+    "reviews": 1069,
+    "source_url": "https://www.agoda.com/aoawo-naruto-resort/hotel/naruto-jp.html"
+  },
   "base_score": {
     "D": 34.8,
     "C": 3.5,
     "A": 13.3,
     "F": 0,
-    "R": 0,
-    "total": 51.7,
-    "computed_on": "2026-12-17"
-  },
-  "planner_eligible": false,
-  "planner_hidden_reason": "No guest rating or review count (Samin 2026-12-17): hidden from the planner, still shown on the public site."
+    "R": 11.1,
+    "total": 62.8,
+    "computed_on": "2026-12-21"
+  }
 }

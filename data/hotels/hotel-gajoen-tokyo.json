@@ -17,7 +17,7 @@
   ],
   "verified_by": "Samin",
   "verified_on": "2026-12-03",
-  "updated": "2026-12-05",
+  "updated": "2026-12-21",
   "name_en": "Hotel Gajoen Tokyo",
   "name_jp": "",
   "categories": [
@@ -63,15 +63,20 @@
     }
   ],
   "notes": "Access (from page): Meguro Station — 5–6 min on foot Listing tagline from stay.html: Spirited Away · Palace of the Dragon God Page tags: Spirited Away anime_ids and location_ids are filled in 2-m3 and 2-m6. [coords] Coordinates from OpenStreetMap; Google Maps agrees within 6 m (2-m4 check).",
+  "planner_hidden_reason": "No guest rating or review count (Samin 2026-12-17): hidden from the planner, still shown on the public site.",
+  "guest_rating": {
+    "platform": "Agoda",
+    "score": 9.3,
+    "reviews": 100,
+    "source_url": "https://www.agoda.com/hotel-gajoen-tokyo/hotel/tokyo-jp.html"
+  },
   "base_score": {
     "D": 28.1,
     "C": 16.8,
-    "A": 14.7,
+    "A": 16.9,
     "F": 0,
-    "R": 0,
-    "total": 59.6,
-    "computed_on": "2026-12-17"
-  },
-  "planner_eligible": false,
-  "planner_hidden_reason": "No guest rating or review count (Samin 2026-12-17): hidden from the planner, still shown on the public site."
+    "R": 10.2,
+    "total": 72,
+    "computed_on": "2026-12-21"
+  }
 }

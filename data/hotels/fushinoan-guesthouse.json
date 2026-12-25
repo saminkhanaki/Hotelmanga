@@ -1,0 +1,75 @@
+{
+  "id": "fushinoan-guesthouse",
+  "type": "hotel",
+  "country": "JP",
+  "status": "verified",
+  "sources": [
+    {
+      "url": "https://www.agoda.com/h47415492/hotel/yamaguchi-jp.html",
+      "supports": "Agoda: photos/rating/rules|Maps: address/location/status|site: hotel info/policies/FAQ",
+      "accessed": "2026-12-22"
+    },
+    {
+      "url": "https://www.google.com/maps/place/%E3%82%B2%E3%82%B9%E3%83%88%E3%83%8F%E3%82%A6%E3%82%B9%E3%81%B5%E3%81%97%E3%81%AE%E5%BA%B5/@34.0897381,131.4082977,17z/data=!3m1!4b1!4m6!3m5!1s0x354485f646c36565:0xb8c9b5ff8159eee5!8m2!3d34.0897381!4d131.4082977!16s%2Fg%2F11t_t74d_f?hl=en",
+      "supports": "Agoda: photos/rating/rules|Maps: address/location/status|site: hotel info/policies/FAQ",
+      "accessed": "2026-12-22"
+    },
+    {
+      "url": "https://fushinoan.my.canva.site/",
+      "supports": "Agoda: photos/rating/rules|Maps: address/location/status|site: hotel info/policies/FAQ",
+      "accessed": "2026-12-22"
+    }
+  ],
+  "verified_by": "Samin (delegated to Claude)",
+  "verified_on": "2026-12-22",
+  "updated": "2026-12-22",
+  "notes": "Check-in from 16:00 / check-out until 11:00 (Agoda). 19.72 km from centre. Pets not allowed (Agoda). Plan check: Economy Double Room (Max 2 adults); children accepted; extra bed required for children. Booking.com and Trip.com unmatched. Extra point: strong ryokan",
+  "name_en": "Fushinoan Guesthouse",
+  "categories": [
+    "anime-pilgrimage",
+    "ryokan"
+  ],
+  "prefecture": "Yamaguchi",
+  "city": "Ube",
+  "lat": 34.0897381,
+  "lng": 131.4082977,
+  "coord_source": "maps-link",
+  "agoda_hotel_id": 47415492,
+  "guest_rating": {
+    "platform": "Agoda",
+    "score": 9.2,
+    "reviews": 66,
+    "source_url": "https://www.agoda.com/h47415492/hotel/yamaguchi-jp.html"
+  },
+  "booking": {
+    "booking_url": null,
+    "agoda_url": "https://www.agoda.com/h47415492/hotel/yamaguchi-jp.html",
+    "trip_url": null,
+    "hotels_url": null
+  },
+  "anime_ids": [
+    "neon-genesis-evangelion"
+  ],
+  "listed_on_stay": false,
+  "pet_friendly": false,
+  "allows_children": true,
+  "is_capsule": false,
+  "children_note": "Agoda: children of any age welcome. Agoda: extra beds are not available.",
+  "gender_policy": "mixed",
+  "cluster_scores": [
+    {
+      "cluster_id": "c069",
+      "extra_direct": false,
+      "extra_points": 3
+    }
+  ],
+  "base_score": {
+    "D": 25.1,
+    "C": 0,
+    "A": 0,
+    "F": 0,
+    "R": 10.8,
+    "total": 36,
+    "computed_on": "2026-12-22"
+  }
+}

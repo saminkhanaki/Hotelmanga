@@ -1,0 +1,71 @@
+{
+  "id": "yunohira-onsen-shukusai-gyouunsou",
+  "type": "hotel",
+  "country": "JP",
+  "status": "verified",
+  "sources": [
+    {
+      "url": "https://www.agoda.com/yunohira-onsen-shukusai-gyouunsou/hotel/yufu-jp.html",
+      "supports": "Agoda: photos/rating/times/rules | Maps: address/category/location/status",
+      "accessed": "2026-12-21"
+    },
+    {
+      "url": "https://www.google.com/maps/place/Shukusai+Gyouunsou/@33.192630799999996,131.3271331,17z/data=!3m1!4b1!4m6!3m5!1s0x3546b3a23f1bf0b7:0x388e423fafd939a2!8m2!3d33.192630799999996!4d131.3271331!16s%2Fg%2F11_1sj9j39?hl=en",
+      "supports": "Agoda: photos/rating/times/rules | Maps: address/category/location/status",
+      "accessed": "2026-12-21"
+    }
+  ],
+  "verified_by": "Samin (delegated to Claude)",
+  "verified_on": "2026-12-21",
+  "updated": "2026-12-21",
+  "notes": "Check-in from 15:00 / check-out until 10:00 (Agoda). 7.70 km from centre. Agoda lists pets as not allowed. Agoda plan check: no bookable plan returned. Booking.com blocked access; Trip.com property page not matched without a browser. Extra point: unverified",
+  "name_en": "Yunohira-Onsen Shukusai Gyouunsou",
+  "categories": [
+    "anime-pilgrimage",
+    "general"
+  ],
+  "prefecture": "Oita",
+  "city": "Yufu",
+  "lat": 33.192630799999996,
+  "lng": 131.3271331,
+  "coord_source": "maps-link",
+  "agoda_hotel_id": 2672976,
+  "guest_rating": {
+    "platform": "Agoda",
+    "score": 9.2,
+    "reviews": 21,
+    "source_url": "https://www.agoda.com/yunohira-onsen-shukusai-gyouunsou/hotel/yufu-jp.html"
+  },
+  "booking": {
+    "booking_url": null,
+    "agoda_url": "https://www.agoda.com/yunohira-onsen-shukusai-gyouunsou/hotel/yufu-jp.html",
+    "trip_url": null,
+    "hotels_url": null
+  },
+  "anime_ids": [
+    "demon-slayer",
+    "suzume"
+  ],
+  "listed_on_stay": false,
+  "pet_friendly": false,
+  "allows_children": true,
+  "is_capsule": false,
+  "children_note": "Agoda states children older than 12 years are welcome.",
+  "gender_policy": "mixed",
+  "cluster_scores": [
+    {
+      "cluster_id": "c033",
+      "extra_direct": false,
+      "extra_points": 0
+    }
+  ],
+  "base_score": {
+    "D": 31.1,
+    "C": 2,
+    "A": 15,
+    "F": 0,
+    "R": 8.4,
+    "total": 56.6,
+    "computed_on": "2026-12-21"
+  }
+}

@@ -1,0 +1,76 @@
+{
+  "id": "ryokan-kaikoukan",
+  "type": "hotel",
+  "country": "JP",
+  "status": "verified",
+  "sources": [
+    {
+      "url": "https://www.agoda.com/ryokan-kaikokan/hotel/ishinomaki-jp.html",
+      "supports": "Agoda: photos/rating/rules|Maps: address/location/status|site: hotel info/policies/FAQ",
+      "accessed": "2026-12-22"
+    },
+    {
+      "url": "https://www.google.com/maps/place/Ryokan+Kaikoukan/@38.870385899999995,141.5790768,17z/data=!3m1!4b1!4m6!3m5!1s0x5f88934ed1498049:0x36def4c4d1e532a8!8m2!3d38.870385899999995!4d141.5790768!16s%2Fg%2F1tdm3js4?hl=en",
+      "supports": "Agoda: photos/rating/rules|Maps: address/location/status|site: hotel info/policies/FAQ",
+      "accessed": "2026-12-22"
+    },
+    {
+      "url": "http://kesennuma-kaikoukan.com/",
+      "supports": "Agoda: photos/rating/rules|Maps: address/location/status|site: hotel info/policies/FAQ",
+      "accessed": "2026-12-22"
+    }
+  ],
+  "verified_by": "Samin (delegated to Claude)",
+  "verified_on": "2026-12-22",
+  "updated": "2026-12-22",
+  "notes": "Check-in from 15:00 / check-out until 10:00 (Agoda). 6.33 km from centre. Pets not allowed (Agoda). Plan check: no bookable plan returned on the checked dates. Booking.com and Trip.com unmatched. Extra point: unverified",
+  "name_en": "Ryokan Kaikoukan",
+  "name_jp": "旅館 海光館",
+  "categories": [
+    "anime-pilgrimage",
+    "general"
+  ],
+  "prefecture": "Miyagi",
+  "city": "Kesennuma",
+  "lat": 38.870385899999995,
+  "lng": 141.5790768,
+  "coord_source": "maps-link",
+  "agoda_hotel_id": 15436885,
+  "guest_rating": {
+    "platform": "Agoda",
+    "score": 9.9,
+    "reviews": 149,
+    "source_url": "https://www.agoda.com/ryokan-kaikokan/hotel/ishinomaki-jp.html"
+  },
+  "booking": {
+    "booking_url": null,
+    "agoda_url": "https://www.agoda.com/ryokan-kaikokan/hotel/ishinomaki-jp.html",
+    "trip_url": null,
+    "hotels_url": null
+  },
+  "anime_ids": [
+    "suzume"
+  ],
+  "listed_on_stay": false,
+  "pet_friendly": false,
+  "allows_children": true,
+  "is_capsule": false,
+  "children_note": "Agoda: children of any age welcome. Agoda: extra beds may be available on request and may cost extra.",
+  "gender_policy": "mixed",
+  "cluster_scores": [
+    {
+      "cluster_id": "c066",
+      "extra_direct": false,
+      "extra_points": 0
+    }
+  ],
+  "base_score": {
+    "D": 31.8,
+    "C": 0.7,
+    "A": 8,
+    "F": 0,
+    "R": 13.7,
+    "total": 54.3,
+    "computed_on": "2026-12-22"
+  }
+}

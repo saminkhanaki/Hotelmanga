@@ -1,0 +1,78 @@
+{
+  "id": "cat-cafe-stay-cultus-s-home",
+  "type": "hotel",
+  "country": "JP",
+  "status": "verified",
+  "sources": [
+    {
+      "url": "https://www.agoda.com/cat-cafe-stay-cultus-s-home/hotel/otaru-jp.html",
+      "supports": "Agoda: photos/rating/rules|Maps: address/open status|site: hotel info|site: policy rules",
+      "accessed": "2026-12-22"
+    },
+    {
+      "url": "https://www.google.com/maps/place/Cat+Cafe+%26+Stay+Cultus%27s+Home/@43.2013037,140.98568749999998,17z/data=!3m1!4b1!4m6!3m5!1s0x5f0ae1d4d66a6013:0x8b87b110ba19eab2!8m2!3d43.2013037!4d140.98568749999998!16s%2Fg%2F11g0sql2zx?hl=en",
+      "supports": "Agoda: photos/rating/rules|Maps: address/open status|site: hotel info|site: policy rules",
+      "accessed": "2026-12-22"
+    },
+    {
+      "url": "https://cultushome.jimdofree.com/",
+      "supports": "Agoda: photos/rating/rules|Maps: address/open status|site: hotel info|site: policy rules",
+      "accessed": "2026-12-22"
+    },
+    {
+      "url": "https://cultushome.jimdofree.com/stay/",
+      "supports": "Agoda: photos/rating/rules|Maps: address/open status|site: hotel info|site: policy rules",
+      "accessed": "2026-12-22"
+    }
+  ],
+  "verified_by": "Samin (delegated to Claude)",
+  "verified_on": "2026-12-22",
+  "updated": "2026-12-22",
+  "notes": "Check-in from 16:00 / check-out until 10:00 (Agoda). 1.31 km from centre. Agoda lists pets as not allowed. Agoda plan: Japanese-Style Twin Room with Shared Bathroom and Toilet including Cat Cafe. Booking.com and Trip.com unmatched. Property site checked. Extra point: themed hotel",
+  "name_en": "Cat Cafe & Stay Cultus's Home",
+  "categories": [
+    "anime-pilgrimage",
+    "character-themed"
+  ],
+  "prefecture": "Hokkaido",
+  "city": "Otaru",
+  "lat": 43.2013037,
+  "lng": 140.98568749999998,
+  "coord_source": "maps-link",
+  "agoda_hotel_id": 6684841,
+  "guest_rating": {
+    "platform": "Agoda",
+    "score": 8.6,
+    "reviews": 59,
+    "source_url": "https://www.agoda.com/cat-cafe-stay-cultus-s-home/hotel/otaru-jp.html"
+  },
+  "booking": {
+    "booking_url": null,
+    "agoda_url": "https://www.agoda.com/cat-cafe-stay-cultus-s-home/hotel/otaru-jp.html",
+    "trip_url": null,
+    "hotels_url": null
+  },
+  "anime_ids": [],
+  "listed_on_stay": false,
+  "pet_friendly": false,
+  "allows_children": true,
+  "is_capsule": false,
+  "children_note": "Agoda lists children of any age as welcome.",
+  "gender_policy": "mixed",
+  "cluster_scores": [
+    {
+      "cluster_id": "c061",
+      "extra_direct": false,
+      "extra_points": 2
+    }
+  ],
+  "base_score": {
+    "D": 34.3,
+    "C": 1.4,
+    "A": 4,
+    "F": 0,
+    "R": 8.6,
+    "total": 48.3,
+    "computed_on": "2026-12-22"
+  }
+}

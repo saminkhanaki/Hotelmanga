@@ -1,0 +1,78 @@
+{
+  "id": "takaraya",
+  "type": "hotel",
+  "country": "JP",
+  "status": "verified",
+  "sources": [
+    {
+      "url": "https://www.agoda.com/takaraya/hotel/kotohira-jp.html",
+      "supports": "Agoda: rooms/photos/rating/rules/times|Maps: address/category/location/open status|Booking.com: house rules/pet/child rules|Trip.com: pet/child rules",
+      "accessed": "2026-12-22"
+    },
+    {
+      "url": "https://www.google.com/maps/place/Takaraya/@34.1909662,133.816828,17z/data=!3m1!4b1!4m6!3m5!1s0x3553d643a21eac71:0x8a05120aa71af59d!8m2!3d34.1909662!4d133.816828!16s%2Fg%2F1tf67wqy?hl=en",
+      "supports": "Agoda: rooms/photos/rating/rules/times|Maps: address/category/location/open status|Booking.com: house rules/pet/child rules|Trip.com: pet/child rules",
+      "accessed": "2026-12-22"
+    },
+    {
+      "url": "https://www.booking.com/hotel/jp/takaraya-kotohira5.html?lang=en-us",
+      "supports": "Agoda: rooms/photos/rating/rules/times|Maps: address/category/location/open status|Booking.com: house rules/pet/child rules|Trip.com: pet/child rules",
+      "accessed": "2026-12-22"
+    },
+    {
+      "url": "https://www.trip.com/hotels/kotohira-hotel-detail-3289266/takaraya",
+      "supports": "Agoda: rooms/photos/rating/rules/times|Maps: address/category/location/open status|Booking.com: house rules/pet/child rules|Trip.com: pet/child rules",
+      "accessed": "2026-12-22"
+    }
+  ],
+  "verified_by": "Samin (delegated to Claude)",
+  "verified_on": "2026-12-22",
+  "updated": "2026-12-22",
+  "notes": "Check-in from 15:00 / check-out until 10:00 (Agoda). 35.17 km from centre. Agoda lists pets as not allowed. Booking.com also states pets are not allowed. Trip.com also states pets are not allowed. Agoda plan check: Twin Room with Shared Bathroom - Non-Smoking (Max 2 adults); children are accepted on the checked plan; children must use an extra bed on the checked plan. Booking.com and Trip.com checked. Official property site not checked because Maps listed no usable site (no official website URL on Maps). Extra point: ryokan",
+  "name_en": "Takaraya",
+  "categories": [
+    "anime-pilgrimage",
+    "ryokan"
+  ],
+  "prefecture": "Tokushima",
+  "city": "Miyoshi",
+  "lat": 34.1909662,
+  "lng": 133.816828,
+  "coord_source": "maps-link",
+  "agoda_hotel_id": 811535,
+  "guest_rating": {
+    "platform": "Agoda",
+    "score": 7,
+    "reviews": 63,
+    "source_url": "https://www.agoda.com/takaraya/hotel/kotohira-jp.html"
+  },
+  "booking": {
+    "booking_url": null,
+    "agoda_url": "https://www.agoda.com/takaraya/hotel/kotohira-jp.html",
+    "trip_url": null,
+    "hotels_url": null
+  },
+  "anime_ids": [],
+  "listed_on_stay": false,
+  "pet_friendly": false,
+  "allows_children": true,
+  "is_capsule": false,
+  "children_note": "Agoda lists children of any age as welcome. Booking.com lists cribs and extra beds as unavailable. Trip.com: For all room types, cribs and extra beds cannot be added.",
+  "gender_policy": "mixed",
+  "cluster_scores": [
+    {
+      "cluster_id": "c051",
+      "extra_direct": false,
+      "extra_points": 2
+    }
+  ],
+  "base_score": {
+    "D": 17.4,
+    "C": 0,
+    "A": 0,
+    "F": 0,
+    "R": 3.4,
+    "total": 20.8,
+    "computed_on": "2026-12-22"
+  }
+}

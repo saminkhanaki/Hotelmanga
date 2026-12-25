@@ -1,0 +1,76 @@
+{
+  "id": "ryokan-hostel-gion",
+  "type": "hotel",
+  "country": "JP",
+  "status": "verified",
+  "sources": [
+    {
+      "url": "https://www.agoda.com/ryokan-hostel-gion/hotel/kyoto-jp.html",
+      "supports": "Agoda: rooms/photos/house rules | Maps: address/category/location | hotel website: house rules",
+      "accessed": "2026-12-21"
+    },
+    {
+      "url": "https://www.google.com/maps/place/Ryokan+Hostel+Gion/@35.0067599,135.7743849,17z/data=!3m1!4b1!4m6!3m5!1s0x6001094b61d48705:0xf6b9be23bcf61eb0!8m2!3d35.0067599!4d135.7743849!16s%2Fg%2F11g1kltvx7?hl=en",
+      "supports": "Agoda: rooms/photos/house rules | Maps: address/category/location | hotel website: house rules",
+      "accessed": "2026-12-21"
+    },
+    {
+      "url": "https://www.ryokanhostel.com/",
+      "supports": "Agoda: rooms/photos/house rules | Maps: address/category/location | hotel website: house rules",
+      "accessed": "2026-12-21"
+    }
+  ],
+  "verified_by": "Samin (delegated to Claude)",
+  "verified_on": "2026-12-21",
+  "updated": "2026-12-21",
+  "notes": "Check-in from 16:00 / check-out until 10:00 (Agoda). 0.99 km from centre. Second source: hotel website checked. Agoda lists a smoke-free property. Extra point: capsule hotel|ryokan",
+  "name_en": "Ryokan Hostel Gion",
+  "categories": [
+    "anime-pilgrimage",
+    "capsule-cyberpunk",
+    "ryokan"
+  ],
+  "prefecture": "Kyoto",
+  "city": "Kyoto",
+  "lat": 35.0067599,
+  "lng": 135.7743849,
+  "coord_source": "maps-link",
+  "agoda_hotel_id": 5647320,
+  "guest_rating": {
+    "platform": "Agoda",
+    "score": 9.2,
+    "reviews": 630,
+    "source_url": "https://www.agoda.com/ryokan-hostel-gion/hotel/kyoto-jp.html"
+  },
+  "booking": {
+    "booking_url": null,
+    "agoda_url": "https://www.agoda.com/ryokan-hostel-gion/hotel/kyoto-jp.html",
+    "trip_url": null,
+    "hotels_url": null
+  },
+  "anime_ids": [
+    "k-on"
+  ],
+  "listed_on_stay": false,
+  "pet_friendly": false,
+  "allows_children": null,
+  "is_capsule": true,
+  "children_note": "book private room for under-18s; confirm co-sleeping capacity. Capsule/hostel type: child policy unreliable, left unknown (2026-12-21).",
+  "gender_policy": "mixed",
+  "cluster_scores": [
+    {
+      "cluster_id": "c016",
+      "extra_direct": false,
+      "extra_points": 4
+    }
+  ],
+  "base_score": {
+    "D": 30.7,
+    "C": 17.3,
+    "A": 18.7,
+    "F": 0,
+    "R": 13.7,
+    "total": 80.4,
+    "computed_on": "2026-12-21"
+  }
+}

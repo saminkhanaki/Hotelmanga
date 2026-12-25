@@ -8,11 +8,16 @@
       "url": "https://www.google.com/maps/place/Itomori/@36.1438655,137.2548477,17z/data=!4m2!3m1!1s0x6002bad64c0c0277:0xa6745350fc1d264b",
       "supports": "Maps place page: address and category plus check-in and check-out times",
       "accessed": "2026-12-17"
+    },
+    {
+      "url": "https://www.booking.com/hotel/jp/mi-shou-ya-itomori-miyabi.en-gb.html",
+      "supports": "Maps: address, category, rating and times | Booking.com: house rules",
+      "accessed": "2026-12-22"
     }
   ],
-  "verified_by": "Samin",
-  "verified_on": "2026-12-17",
-  "updated": "2026-12-17",
+  "verified_by": "Samin (delegated to Claude)",
+  "verified_on": "2026-12-22",
+  "updated": "2026-12-22",
   "notes": "Check-in 15:00 / check-out 12:00. 0.37 km from centre. Extra point: ryokan",
   "name_en": "Itomori",
   "categories": [
@@ -44,13 +49,18 @@
   "pet_friendly": false,
   "allows_children": true,
   "is_capsule": false,
-  "children_note": "Booking.com lists children of any age as welcome.",
+  "children_note": "Booking.com lists children of any age as welcome. Children aged 6 and over are charged as adults; no cots or extra beds.",
   "gender_policy": "mixed",
   "cluster_scores": [
     {
       "cluster_id": "c002",
       "extra_direct": false,
       "extra_points": 2
+    },
+    {
+      "cluster_id": "c009",
+      "extra_direct": false,
+      "extra_points": 0
     }
   ],
   "base_score": {

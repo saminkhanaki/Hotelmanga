@@ -1,0 +1,76 @@
+{
+  "id": "club-wyndham-shirakabaso-shigakogen",
+  "type": "hotel",
+  "country": "JP",
+  "status": "verified",
+  "sources": [
+    {
+      "url": "https://www.agoda.com/hotel-shirakabaso-shigakogen/hotel/nagano-jp.html",
+      "supports": "Agoda: photos/rating/times/rules | Maps: address/category/location/status | official site: pet/children rules",
+      "accessed": "2026-12-21"
+    },
+    {
+      "url": "https://www.google.com/maps/place/Club+Wyndham+Shirakabaso+ShigaKogen/@36.717866,138.4914,17z/data=!3m1!4b1!4m6!3m5!1s0x601df497666aaaab:0xddfb5cdcd062ce5c!8m2!3d36.717866!4d138.4914!16s%2Fg%2F1tgz5ksm?hl=en",
+      "supports": "Agoda: photos/rating/times/rules | Maps: address/category/location/status | official site: pet/children rules",
+      "accessed": "2026-12-21"
+    },
+    {
+      "url": "https://www.shirakaba.co.jp/",
+      "supports": "Agoda: photos/rating/times/rules | Maps: address/category/location/status | official site: pet/children rules",
+      "accessed": "2026-12-21"
+    }
+  ],
+  "verified_by": "Samin (delegated to Claude)",
+  "verified_on": "2026-12-21",
+  "updated": "2026-12-21",
+  "notes": "Check-in from 15:00 / check-out until 10:00 (Agoda). 10.59 km from centre. Agoda lists pets as not allowed. Service animals are welcome; ordinary pets are not. Agoda plan: Japanese-Style Standard Room - Non-Smoking (Max 2 adults); children allowed on plan; extra bed required for children. Booking.com blocked access; Trip.com property page not matched without a browser. Extra point: unverified",
+  "name_en": "Club Wyndham Shirakabaso Shigakogen",
+  "categories": [
+    "anime-pilgrimage",
+    "general"
+  ],
+  "prefecture": "Gunma",
+  "city": "Kusatsu",
+  "lat": 36.717866,
+  "lng": 138.4914,
+  "coord_source": "maps-link",
+  "agoda_hotel_id": 1061597,
+  "guest_rating": {
+    "platform": "Agoda",
+    "score": 8.9,
+    "reviews": 104,
+    "source_url": "https://www.agoda.com/hotel-shirakabaso-shigakogen/hotel/nagano-jp.html"
+  },
+  "booking": {
+    "booking_url": null,
+    "agoda_url": "https://www.agoda.com/hotel-shirakabaso-shigakogen/hotel/nagano-jp.html",
+    "trip_url": null,
+    "hotels_url": null
+  },
+  "anime_ids": [
+    "demon-slayer",
+    "spirited-away"
+  ],
+  "listed_on_stay": false,
+  "pet_friendly": false,
+  "allows_children": true,
+  "is_capsule": false,
+  "children_note": "Agoda lists children of any age as welcome. Agoda adds: children aged 0-2 require an extra bed; an extra bed carries an additional charge.",
+  "gender_policy": "mixed",
+  "cluster_scores": [
+    {
+      "cluster_id": "c036",
+      "extra_direct": false,
+      "extra_points": 0
+    }
+  ],
+  "base_score": {
+    "D": 29.7,
+    "C": 0.8,
+    "A": 20,
+    "F": 0,
+    "R": 10.7,
+    "total": 61.2,
+    "computed_on": "2026-12-21"
+  }
+}

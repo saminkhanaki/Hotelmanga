@@ -18,11 +18,16 @@
       "url": "https://kshouse.jp/takayama-oasis-e/index.html",
       "supports": "Agoda: ID/rating/reviews/rules|Maps: location/status|site: policies",
       "accessed": "2026-12-18"
+    },
+    {
+      "url": "https://kshouse.jp/takayama-oasis-e/faq.html",
+      "supports": "Google Maps place page | children policy research 2026-12-22",
+      "accessed": "2026-12-22"
     }
   ],
-  "verified_by": "Samin",
-  "verified_on": "2026-12-18",
-  "updated": "2026-12-18",
+  "verified_by": "Samin (delegated to Claude)",
+  "verified_on": "2026-12-22",
+  "updated": "2026-12-22",
   "notes": "Check-in from 15:00 / out 11:00 (Agoda). 26.59 km from centre. Pets not allowed (Agoda). Plan: kids ok; age 0 free on plan; extra bed needed. Booking.com/Trip.com unmatched. Extra point: ryokan",
   "name_en": "K's House Takayama Oasis - Quality Hostel",
   "name_jp": "クオリティホステル ケイズハウス高山オアシス 高山",
@@ -55,13 +60,17 @@
   "pet_friendly": false,
   "allows_children": true,
   "is_capsule": false,
-  "children_note": "Agoda: all ages welcome. Agoda band Infant 0-0: free using existing bedding; cot may cost, subject to availability.; Agoda band Children 1-0 : Stay for free if using existing bedding.;",
+  "children_note": "Children of all ages accepted, but children 6 and under cannot use dormitory rooms (private room needed). No child discount: every guest pays the adult rate. No cribs or extra beds.",
   "gender_policy": "mixed",
   "cluster_scores": [
     {
       "cluster_id": "c073",
       "extra_direct": false,
       "extra_points": 2
+    },
+    {
+      "cluster_id": "c041",
+      "extra_direct": false
     }
   ],
   "base_score": {

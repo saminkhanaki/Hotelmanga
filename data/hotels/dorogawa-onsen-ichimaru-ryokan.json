@@ -1,0 +1,83 @@
+{
+  "id": "dorogawa-onsen-ichimaru-ryokan",
+  "type": "hotel",
+  "country": "JP",
+  "status": "verified",
+  "sources": [
+    {
+      "url": "https://www.agoda.com/dorogawa-onsen-ichimaru-ryokan-h31665105/hotel/yoshino-jp.html",
+      "supports": "Agoda: photos/rating/rules/times|Maps: address/location/open status|site: hotel info/policies|site: pet/child rules|site: pet/child rules",
+      "accessed": "2026-12-24"
+    },
+    {
+      "url": "https://www.google.com/maps/place/Dorogawa+Onsen+Ichimaru+Ryokan/@34.268527999999996,135.8782196,17z/data=!3m1!4b1!4m6!3m5!1s0x6006c04703b98e73:0x9016eab89c256931!8m2!3d34.268527999999996!4d135.8782196!16s%2Fg%2F11zy0tffqv?hl=en",
+      "supports": "Agoda: photos/rating/rules/times|Maps: address/location/open status|site: hotel info/policies|site: pet/child rules|site: pet/child rules",
+      "accessed": "2026-12-24"
+    },
+    {
+      "url": "https://ichimaru-ryokan.com/",
+      "supports": "Agoda: photos/rating/rules/times|Maps: address/location/open status|site: hotel info/policies|site: pet/child rules|site: pet/child rules",
+      "accessed": "2026-12-24"
+    },
+    {
+      "url": "https://ichimaru-ryokan.com/peripheralinformation",
+      "supports": "Agoda: photos/rating/rules/times|Maps: address/location/open status|site: hotel info/policies|site: pet/child rules|site: pet/child rules",
+      "accessed": "2026-12-24"
+    },
+    {
+      "url": "https://ichimaru-ryokan.com/stay",
+      "supports": "Agoda: photos/rating/rules/times|Maps: address/location/open status|site: hotel info/policies|site: pet/child rules|site: pet/child rules",
+      "accessed": "2026-12-24"
+    }
+  ],
+  "verified_by": "Samin (delegated to Claude)",
+  "verified_on": "2026-12-24",
+  "updated": "2026-12-24",
+  "notes": "Check-in from 15:00 / check-out until 10:00 (Agoda). 27.75 km from centre. Agoda lists pets as not allowed. Agoda plan check: no bookable plan returned. Booking.com and Trip.com unmatched. Agoda live recheck 2026-12-24: 9.0/21 reviews. Extra point: strong ryokan",
+  "name_en": "Dorogawa Onsen Ichimaru Ryokan",
+  "categories": [
+    "anime-pilgrimage",
+    "ryokan"
+  ],
+  "prefecture": "Wakayama",
+  "city": "Koya",
+  "lat": 34.268527999999996,
+  "lng": 135.8782196,
+  "coord_source": "maps-link",
+  "agoda_hotel_id": 32266773,
+  "guest_rating": {
+    "platform": "Agoda",
+    "score": 9,
+    "reviews": 21,
+    "source_url": "https://www.agoda.com/dorogawa-onsen-ichimaru-ryokan-h31665105/hotel/yoshino-jp.html"
+  },
+  "booking": {
+    "booking_url": null,
+    "agoda_url": "https://www.agoda.com/dorogawa-onsen-ichimaru-ryokan-h31665105/hotel/yoshino-jp.html",
+    "trip_url": null,
+    "hotels_url": null
+  },
+  "anime_ids": [],
+  "listed_on_stay": false,
+  "pet_friendly": false,
+  "allows_children": true,
+  "is_capsule": false,
+  "children_note": "Agoda lists children of any age as welcome.",
+  "gender_policy": "mixed",
+  "cluster_scores": [
+    {
+      "cluster_id": "c054",
+      "extra_direct": false,
+      "extra_points": 3
+    }
+  ],
+  "base_score": {
+    "D": 21.1,
+    "C": 0,
+    "A": 0,
+    "F": 0,
+    "R": 7.9,
+    "total": 29,
+    "computed_on": "2026-12-24"
+  }
+}

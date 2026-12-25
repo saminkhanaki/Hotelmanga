@@ -1,0 +1,75 @@
+{
+  "id": "yamaichi-bekkan",
+  "type": "hotel",
+  "country": "JP",
+  "status": "verified",
+  "sources": [
+    {
+      "url": "https://www.agoda.com/yamaichi-bekkan-h9928405/hotel/hiroshima-jp.html",
+      "supports": "Agoda: photos/rating/times/house rules | Maps: address/category/location/open status | property site: pet/children rules",
+      "accessed": "2026-12-24"
+    },
+    {
+      "url": "https://www.google.com/maps/place/Yamaichi+Bekkan/@34.3013859,132.3227787,17z/data=!3m1!4b1!4m6!3m5!1s0x355ab0b03b8d9a9f:0xb6f25121ac2bec84!8m2!3d34.3013859!4d132.3227787!16s%2Fg%2F1tklnd15?hl=en",
+      "supports": "Agoda: photos/rating/times/house rules | Maps: address/category/location/open status | property site: pet/children rules",
+      "accessed": "2026-12-24"
+    },
+    {
+      "url": "https://yamaichibekkan.com/",
+      "supports": "Agoda: photos/rating/times/house rules | Maps: address/category/location/open status | property site: pet/children rules",
+      "accessed": "2026-12-24"
+    }
+  ],
+  "verified_by": "Samin (delegated to Claude)",
+  "verified_on": "2026-12-24",
+  "updated": "2026-12-24",
+  "notes": "Check-in from 15:00 / check-out until 10:00 (Agoda). 2.50 km from centre. Agoda house rules state that pets are not allowed. Agoda plan check: no bookable plan returned. Policy: Agoda and property site checked. Agoda live recheck 2026-12-24: 9.5/1605 reviews. Extra point: unverified",
+  "name_en": "Yamaichi Bekkan",
+  "categories": [
+    "anime-pilgrimage",
+    "general"
+  ],
+  "prefecture": "Hiroshima",
+  "city": "Hatsukaichi",
+  "lat": 34.3013859,
+  "lng": 132.3227787,
+  "coord_source": "maps-link",
+  "agoda_hotel_id": 812262,
+  "guest_rating": {
+    "platform": "Agoda",
+    "score": 9.5,
+    "reviews": 1605,
+    "source_url": "https://www.agoda.com/yamaichi-bekkan-h9928405/hotel/hiroshima-jp.html"
+  },
+  "booking": {
+    "booking_url": null,
+    "agoda_url": "https://www.agoda.com/yamaichi-bekkan-h9928405/hotel/hiroshima-jp.html",
+    "trip_url": null,
+    "hotels_url": null
+  },
+  "anime_ids": [
+    "slam-dunk"
+  ],
+  "listed_on_stay": false,
+  "pet_friendly": false,
+  "allows_children": true,
+  "is_capsule": false,
+  "children_note": "The property site publishes child rates (children under 12 JPY 6,200 with breakfast only; a children's lunch plate plan JPY 11,500) and asks guests to contact the inn directly for child bookings. Agoda house rules list a minimum guest age of 18 and children not allowed; the property-site child-rate rule is used.",
+  "gender_policy": "mixed",
+  "cluster_scores": [
+    {
+      "cluster_id": "c037",
+      "extra_direct": false,
+      "extra_points": 0
+    }
+  ],
+  "base_score": {
+    "D": 33.8,
+    "C": 1.5,
+    "A": 8,
+    "F": 0,
+    "R": 15,
+    "total": 58.2,
+    "computed_on": "2026-12-24"
+  }
+}

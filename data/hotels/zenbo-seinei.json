@@ -1,0 +1,76 @@
+{
+  "id": "zenbo-seinei",
+  "type": "hotel",
+  "country": "JP",
+  "status": "verified",
+  "sources": [
+    {
+      "url": "https://www.agoda.com/h33906953/hotel/kobe-jp.html",
+      "supports": "Agoda: photos/rating/rules/times|Maps: address/location/open status|Booking: pet/child rules",
+      "accessed": "2026-12-22"
+    },
+    {
+      "url": "https://www.google.com/maps/place/Zenbo+Seinei/@34.5787864,134.98547779999998,17z/data=!3m1!4b1!4m6!3m5!1s0x3554d3e9a62b1815:0x17d06f41954980ed!8m2!3d34.5787864!4d134.98547779999998!16s%2Fg%2F11sn_5qspc?hl=en",
+      "supports": "Agoda: photos/rating/rules/times|Maps: address/location/open status|Booking: pet/child rules",
+      "accessed": "2026-12-22"
+    },
+    {
+      "url": "https://www.booking.com/hotel/jp/shan-fang-jing-zhu-dan-lu-shi2.html",
+      "supports": "Agoda: photos/rating/rules/times|Maps: address/location/open status|Booking: pet/child rules",
+      "accessed": "2026-12-22"
+    }
+  ],
+  "verified_by": "Samin (delegated to Claude)",
+  "verified_on": "2026-12-22",
+  "updated": "2026-12-22",
+  "notes": "Check-in from 14:30 / check-out until 10:00 (Agoda). 1.59 km from centre. Agoda and Booking.com state pets are not allowed. Agoda plan: Standard Twin Room with Shared Bathroom (Max 2 adults); property rule bars children.. Booking.com checked; Trip.com unmatched. No usable official site on Maps. Extra point: design theme",
+  "name_en": "禅坊 靖寧 Zenbo Seinei",
+  "name_jp": "禅坊 靖寧",
+  "categories": [
+    "anime-pilgrimage",
+    "character-themed"
+  ],
+  "prefecture": "Hyogo",
+  "city": "Awaji",
+  "lat": 34.5787864,
+  "lng": 134.98547779999998,
+  "coord_source": "maps-link",
+  "agoda_hotel_id": 33906953,
+  "guest_rating": {
+    "platform": "Agoda",
+    "score": 9.2,
+    "reviews": 82,
+    "source_url": "https://www.agoda.com/h33906953/hotel/kobe-jp.html"
+  },
+  "booking": {
+    "booking_url": null,
+    "agoda_url": "https://www.agoda.com/h33906953/hotel/kobe-jp.html",
+    "trip_url": null,
+    "hotels_url": null
+  },
+  "anime_ids": [
+    "naruto"
+  ],
+  "listed_on_stay": false,
+  "pet_friendly": false,
+  "allows_children": false,
+  "is_capsule": false,
+  "children_note": "Agoda states that children are not allowed at this property. Booking.com lists children as not allowed. Booking.com lists cribs and extra beds as unavailable.",
+  "gender_policy": "mixed",
+  "cluster_scores": [
+    {
+      "cluster_id": "c059",
+      "extra_direct": false,
+      "extra_points": 1
+    }
+  ],
+  "base_score": {
+    "D": 34.2,
+    "C": 1.4,
+    "A": 18,
+    "F": 0,
+    "R": 11.3,
+    "total": 64.9,
+    "computed_on": "2026-12-22"
+  }
+}

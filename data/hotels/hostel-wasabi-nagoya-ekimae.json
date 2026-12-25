@@ -1,0 +1,81 @@
+{
+  "id": "hostel-wasabi-nagoya-ekimae",
+  "type": "hotel",
+  "country": "JP",
+  "status": "verified",
+  "sources": [
+    {
+      "url": "https://www.agoda.com/hostel-wasabi-nagoya-ekimae/hotel/nagoya-jp.html",
+      "supports": "Agoda: photos/rating/times/rules | Maps: address/category/location/open status | property site: pet/children rules | Booking.com: policy cross-check",
+      "accessed": "2026-12-21"
+    },
+    {
+      "url": "https://www.google.com/maps/place/Hostel+Wasabi+Nagoya+Ekimae/@35.1687724,136.8799717,17z/data=!3m1!4b1!4m6!3m5!1s0x600376e6f58c857b:0xfce1199a94f8d357!8m2!3d35.1687724!4d136.8799717!16s%2Fg%2F11bwh8jn2r?hl=en",
+      "supports": "Agoda: photos/rating/times/rules | Maps: address/category/location/open status | property site: pet/children rules | Booking.com: policy cross-check",
+      "accessed": "2026-12-21"
+    },
+    {
+      "url": "https://guesthousejp.com/nagoya/",
+      "supports": "Agoda: photos/rating/times/rules | Maps: address/category/location/open status | property site: pet/children rules | Booking.com: policy cross-check",
+      "accessed": "2026-12-21"
+    },
+    {
+      "url": "https://www.booking.com/hotel/jp/guesthouse-wasabi.html",
+      "supports": "Agoda: photos/rating/times/rules | Maps: address/category/location/open status | property site: pet/children rules | Booking.com: policy cross-check",
+      "accessed": "2026-12-21"
+    }
+  ],
+  "verified_by": "Samin (delegated to Claude)",
+  "verified_on": "2026-12-21",
+  "updated": "2026-12-21",
+  "notes": "Check-in from 15:00 / check-out until 10:00 (Agoda). 5.75 km from centre. The property site states that pets are not accepted for stays. Booking.com: Booking.com lists pets as not allowed. Agoda plan: Mixed Dormitory Room (Max 2 adults); no children on this plan; extra bed required. Extra point: capsule hotel|manga",
+  "name_en": "Hostel Wasabi Nagoya Ekimae",
+  "categories": [
+    "anime-pilgrimage",
+    "capsule-cyberpunk",
+    "manga-sleepover"
+  ],
+  "prefecture": "Aichi",
+  "city": "Nagoya",
+  "lat": 35.1687724,
+  "lng": 136.8799717,
+  "coord_source": "maps-link",
+  "agoda_hotel_id": 937265,
+  "guest_rating": {
+    "platform": "Agoda",
+    "score": 8.4,
+    "reviews": 6654,
+    "source_url": "https://www.agoda.com/hostel-wasabi-nagoya-ekimae/hotel/nagoya-jp.html"
+  },
+  "booking": {
+    "booking_url": null,
+    "agoda_url": "https://www.agoda.com/hostel-wasabi-nagoya-ekimae/hotel/nagoya-jp.html",
+    "trip_url": null,
+    "hotels_url": null
+  },
+  "anime_ids": [
+    "princess-mononoke"
+  ],
+  "listed_on_stay": false,
+  "pet_friendly": false,
+  "allows_children": false,
+  "is_capsule": true,
+  "children_note": "confirm exact age; conservative 6+; book private room if available.",
+  "gender_policy": "mixed",
+  "cluster_scores": [
+    {
+      "cluster_id": "c027",
+      "extra_direct": false,
+      "extra_points": 5
+    }
+  ],
+  "base_score": {
+    "D": 11.3,
+    "C": 3.4,
+    "A": 11.1,
+    "F": 0,
+    "R": 9.5,
+    "total": 35.2,
+    "computed_on": "2026-12-21"
+  }
+}

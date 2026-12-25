@@ -1,0 +1,85 @@
+{
+  "id": "motomachi-hotel-annex-kaikoan",
+  "type": "hotel",
+  "country": "JP",
+  "status": "verified",
+  "sources": [
+    {
+      "url": "https://www.agoda.com/h78044551/hotel/hakodate-jp.html",
+      "supports": "Agoda property page: rooms, photos, rating, house rules and times|Maps place page: address, category, location and open status|property site: hotel information and policy pages|property site: pet and children rules|property site: pet and children rules",
+      "accessed": "2026-12-22"
+    },
+    {
+      "url": "https://www.google.com/maps/place/%E9%96%8B%E6%B8%AF%E5%BA%B5/@41.7682103,140.7114029,17z/data=!3m1!4b1!4m6!3m5!1s0x5f9ef31969dbd791:0x35be2c3d94c05084!8m2!3d41.7682103!4d140.7114029!16s%2Fg%2F11ghs1yrwb?hl=en",
+      "supports": "Agoda property page: rooms, photos, rating, house rules and times|Maps place page: address, category, location and open status|property site: hotel information and policy pages|property site: pet and children rules|property site: pet and children rules",
+      "accessed": "2026-12-22"
+    },
+    {
+      "url": "https://www.hakodate-motomachihotel.com/",
+      "supports": "Agoda property page: rooms, photos, rating, house rules and times|Maps place page: address, category, location and open status|property site: hotel information and policy pages|property site: pet and children rules|property site: pet and children rules",
+      "accessed": "2026-12-22"
+    },
+    {
+      "url": "https://www.hakodate-motomachihotel.com/roomrate",
+      "supports": "Agoda property page: rooms, photos, rating, house rules and times|Maps place page: address, category, location and open status|property site: hotel information and policy pages|property site: pet and children rules|property site: pet and children rules",
+      "accessed": "2026-12-22"
+    },
+    {
+      "url": "https://www.hakodate-motomachihotel.com/access",
+      "supports": "Agoda property page: rooms, photos, rating, house rules and times|Maps place page: address, category, location and open status|property site: hotel information and policy pages|property site: pet and children rules|property site: pet and children rules",
+      "accessed": "2026-12-22"
+    }
+  ],
+  "verified_by": "Samin (delegated to Claude)",
+  "verified_on": "2026-12-22",
+  "updated": "2026-12-22",
+  "notes": "Check-in and check-out times could not be confirmed on Agoda, the hotel website, Booking.com, Trip.com or Maps. 0.41 km from centre. Agoda lists pets as not allowed. Agoda plan check: Room for 4 People (Max 4 adults); children are accepted on the checked plan; children must use an extra bed on the checked plan. Agoda rating 7.7 from 405 reviews. Booking.com and Trip.com property pages did not return a usable matching page when checked. Photo evidence: A historic tiled-roof wooden building exterior and rooms with shoji-style lattice windows plus ordinary beds are visible.. Extra point: ryokan",
+  "name_en": "Motomachi Hotel Annex 'Kaikoan'",
+  "categories": [
+    "anime-pilgrimage",
+    "ryokan"
+  ],
+  "prefecture": "Hokkaido",
+  "city": "Hakodate",
+  "lat": 41.7682103,
+  "lng": 140.7114029,
+  "coord_source": "maps-link",
+  "agoda_hotel_id": 78448133,
+  "guest_rating": {
+    "platform": "Agoda",
+    "score": 7.7,
+    "reviews": 417,
+    "source_url": "https://www.agoda.com/h78044551/hotel/hakodate-jp.html"
+  },
+  "booking": {
+    "booking_url": null,
+    "agoda_url": "https://www.agoda.com/h78044551/hotel/hakodate-jp.html",
+    "trip_url": null,
+    "hotels_url": null
+  },
+  "anime_ids": [
+    "love-live-sunshine"
+  ],
+  "listed_on_stay": false,
+  "pet_friendly": false,
+  "allows_children": true,
+  "is_capsule": false,
+  "children_note": "Agoda lists children of any age as welcome. Agoda adds: infants under 1 year stay free when sharing existing bedding; cot or crib availability depends on the room; children aged 1 must use an extra bed; extra beds may be requested from the property with possible extra charges.",
+  "gender_policy": "mixed",
+  "cluster_scores": [
+    {
+      "cluster_id": "c047",
+      "extra_direct": false,
+      "extra_points": 2
+    }
+  ],
+  "base_score": {
+    "D": 34.8,
+    "C": 1.5,
+    "A": 8,
+    "F": 0,
+    "R": 7.3,
+    "total": 51.6,
+    "computed_on": "2026-12-22"
+  }
+}

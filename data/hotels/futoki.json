@@ -1,0 +1,80 @@
+{
+  "id": "futoki",
+  "type": "hotel",
+  "country": "JP",
+  "status": "verified",
+  "sources": [
+    {
+      "url": "https://www.agoda.com/futoki-h69405721/hotel/shibukawa-jp.html",
+      "supports": "Agoda: rooms/photos/rating/rules/times|Maps: address/category/location/open status|property site: hotel info and policies|Trip.com: pet/child rules",
+      "accessed": "2026-12-24"
+    },
+    {
+      "url": "https://www.google.com/maps/place/F%C5%ABtoki/@36.496114999999996,138.91671549999998,17z/data=!3m1!4b1!4m6!3m5!1s0x601e630d072a3a09:0xabc027439698e1ce!8m2!3d36.496114999999996!4d138.91671549999998!16s%2Fg%2F11w9w17rkz?hl=en",
+      "supports": "Agoda: rooms/photos/rating/rules/times|Maps: address/category/location/open status|property site: hotel info and policies|Trip.com: pet/child rules",
+      "accessed": "2026-12-24"
+    },
+    {
+      "url": "https://www.futoki.com/",
+      "supports": "Agoda: rooms/photos/rating/rules/times|Maps: address/category/location/open status|property site: hotel info and policies|Trip.com: pet/child rules",
+      "accessed": "2026-12-24"
+    },
+    {
+      "url": "https://www.trip.com/hotels/shibukawa-hotel-detail-124799663/futoki",
+      "supports": "Agoda: rooms/photos/rating/rules/times|Maps: address/category/location/open status|property site: hotel info and policies|Trip.com: pet/child rules",
+      "accessed": "2026-12-24"
+    }
+  ],
+  "verified_by": "Samin (delegated to Claude)",
+  "verified_on": "2026-12-24",
+  "updated": "2026-12-24",
+  "notes": "Check-in from 15:00 / check-out until 10:00 (Agoda). 0.23 km from centre. Agoda lists pets as not allowed. Agoda plan check: no bookable plan returned. Trip.com checked; Booking.com unmatched. Agoda live recheck 2026-12-24: 8.8/80 reviews. Extra point: ryokan",
+  "name_en": "Futoki",
+  "categories": [
+    "anime-pilgrimage",
+    "ryokan"
+  ],
+  "prefecture": "Gunma",
+  "city": "Shibukawa",
+  "lat": 36.496114999999996,
+  "lng": 138.91671549999998,
+  "coord_source": "maps-link",
+  "agoda_hotel_id": 64265535,
+  "guest_rating": {
+    "platform": "Agoda",
+    "score": 8.8,
+    "reviews": 80,
+    "source_url": "https://www.agoda.com/futoki-h69405721/hotel/shibukawa-jp.html"
+  },
+  "booking": {
+    "booking_url": null,
+    "agoda_url": "https://www.agoda.com/futoki-h69405721/hotel/shibukawa-jp.html",
+    "trip_url": null,
+    "hotels_url": null
+  },
+  "anime_ids": [
+    "spirited-away"
+  ],
+  "listed_on_stay": false,
+  "pet_friendly": false,
+  "allows_children": true,
+  "is_capsule": false,
+  "children_note": "Agoda lists children of any age as welcome.",
+  "gender_policy": "mixed",
+  "cluster_scores": [
+    {
+      "cluster_id": "c050",
+      "extra_direct": false,
+      "extra_points": 2
+    }
+  ],
+  "base_score": {
+    "D": 34.9,
+    "C": 1.5,
+    "A": 8,
+    "F": 0,
+    "R": 9.8,
+    "total": 54.2,
+    "computed_on": "2026-12-24"
+  }
+}
