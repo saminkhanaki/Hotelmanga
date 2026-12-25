@@ -1,0 +1,78 @@
+{
+  "id": "yumeno-onsen",
+  "type": "hotel",
+  "country": "JP",
+  "status": "verified",
+  "sources": [
+    {
+      "url": "https://www.agoda.com/yumeno-onsen/hotel/kochi-jp.html",
+      "supports": "Agoda: rooms/photos/rating/rules/times|Maps: address/category/location/open status|Booking.com: house rules/pet/child rules|Trip.com: pet/child rules",
+      "accessed": "2026-12-18"
+    },
+    {
+      "url": "https://www.google.com/maps/place/Yume+no+Onsen/@33.625281199999996,133.7194447,17z/data=!3m1!4b1!4m6!3m5!1s0x3551fea5fbda59cb:0xfe5d838db8834b2d!8m2!3d33.625281199999996!4d133.7194447!16s%2Fg%2F1tdnc1n5?hl=en",
+      "supports": "Agoda: rooms/photos/rating/rules/times|Maps: address/category/location/open status|Booking.com: house rules/pet/child rules|Trip.com: pet/child rules",
+      "accessed": "2026-12-18"
+    },
+    {
+      "url": "https://www.booking.com/hotel/jp/yumeno-onsen.html?lang=en-us",
+      "supports": "Agoda: rooms/photos/rating/rules/times|Maps: address/category/location/open status|Booking.com: house rules/pet/child rules|Trip.com: pet/child rules",
+      "accessed": "2026-12-18"
+    },
+    {
+      "url": "https://www.trip.com/hotels/kami-1-hotel-detail-14261127/yumeno-onsen",
+      "supports": "Agoda: rooms/photos/rating/rules/times|Maps: address/category/location/open status|Booking.com: house rules/pet/child rules|Trip.com: pet/child rules",
+      "accessed": "2026-12-18"
+    }
+  ],
+  "verified_by": "Samin",
+  "verified_on": "2026-12-18",
+  "updated": "2026-12-18",
+  "notes": "Check-in from 15:00 / check-out until 10:00 (Agoda). 29.78 km from centre. Agoda lists pets as not allowed. Booking.com also states pets are not allowed. Trip.com also states pets are not allowed. Agoda plan check: Japanese-Style Quadruple Room with Private Toilet (Max 2 adults); children are accepted on the checked plan; children must use an extra bed on the checked plan. Booking.com and Trip.com checked. Official property site not checked because Maps listed no usable site (Maps website is a booking portal, not an official site). Extra point: ryokan",
+  "name_en": "Yumeno Onsen",
+  "categories": [
+    "anime-pilgrimage",
+    "ryokan"
+  ],
+  "prefecture": "Tokushima",
+  "city": "Miyoshi",
+  "lat": 33.625281199999996,
+  "lng": 133.7194447,
+  "coord_source": "maps-link",
+  "agoda_hotel_id": 4061892,
+  "guest_rating": {
+    "platform": "Agoda",
+    "score": 7.8,
+    "reviews": 17,
+    "source_url": "https://www.agoda.com/yumeno-onsen/hotel/kochi-jp.html"
+  },
+  "booking": {
+    "booking_url": null,
+    "agoda_url": "https://www.agoda.com/yumeno-onsen/hotel/kochi-jp.html",
+    "trip_url": null,
+    "hotels_url": null
+  },
+  "anime_ids": [],
+  "listed_on_stay": false,
+  "pet_friendly": false,
+  "allows_children": true,
+  "is_capsule": false,
+  "children_note": "Agoda lists children of any age as welcome. Booking.com lists cribs and extra beds as unavailable. Trip.com: Extra bed and crib policies may vary according to room type. Please refer to the room type details for more information.",
+  "gender_policy": "mixed",
+  "cluster_scores": [
+    {
+      "cluster_id": "c051",
+      "extra_direct": false,
+      "extra_points": 2
+    }
+  ],
+  "base_score": {
+    "D": 20.1,
+    "C": 0,
+    "A": 0,
+    "F": 0,
+    "R": 4.5,
+    "total": 24.6,
+    "computed_on": "2026-12-18"
+  }
+}

@@ -1,0 +1,79 @@
+{
+  "id": "ryokan-onomichi-nishiyama",
+  "type": "hotel",
+  "country": "JP",
+  "status": "verified",
+  "sources": [
+    {
+      "url": "https://www.agoda.com/nishiyama-bekkan_2/hotel/hiroshima-jp.html",
+      "supports": "Agoda: photos/rating/rules/times|Maps: address/location/open status|Booking: pet/child rules|Trip: pet/child rules",
+      "accessed": "2026-12-18"
+    },
+    {
+      "url": "https://www.google.com/maps/place/Ryokan+Nishiyama/@34.4161199,133.2319718,17z/data=!3m1!4b1!4m6!3m5!1s0x3551010c634d9327:0x25433d1bb635bcc0!8m2!3d34.4161199!4d133.2319718!16s%2Fg%2F11sjj__prg?hl=en",
+      "supports": "Agoda: photos/rating/rules/times|Maps: address/location/open status|Booking: pet/child rules|Trip: pet/child rules",
+      "accessed": "2026-12-18"
+    },
+    {
+      "url": "https://www.booking.com/hotel/jp/ryokanwei-dao-xi-shan.html",
+      "supports": "Agoda: photos/rating/rules/times|Maps: address/location/open status|Booking: pet/child rules|Trip: pet/child rules",
+      "accessed": "2026-12-18"
+    },
+    {
+      "url": "https://www.trip.com/hotels/onomichi-hotel-detail-6401831/nishiyama-bekkan",
+      "supports": "Agoda: photos/rating/rules/times|Maps: address/location/open status|Booking: pet/child rules|Trip: pet/child rules",
+      "accessed": "2026-12-18"
+    }
+  ],
+  "verified_by": "Samin",
+  "verified_on": "2026-12-18",
+  "updated": "2026-12-18",
+  "notes": "Check-in from 15:00 / check-out until 11:00 (Agoda). 3.12 km from centre. Agoda, Booking.com and Trip.com state pets are not allowed. Agoda plan: Standard Room (Max 2 adults); some checked plans exclude children.; extra bed required.. Booking.com and Trip.com checked. No usable official site on Maps. Extra point: strong ryokan|design theme",
+  "name_en": "Ryokan Onomichi Nishiyama",
+  "categories": [
+    "anime-pilgrimage",
+    "ryokan",
+    "character-themed"
+  ],
+  "prefecture": "Hiroshima",
+  "city": "Onomichi",
+  "lat": 34.4161199,
+  "lng": 133.2319718,
+  "coord_source": "maps-link",
+  "agoda_hotel_id": 39797404,
+  "guest_rating": {
+    "platform": "Agoda",
+    "score": 8.9,
+    "reviews": 34,
+    "source_url": "https://www.agoda.com/nishiyama-bekkan_2/hotel/hiroshima-jp.html"
+  },
+  "booking": {
+    "booking_url": null,
+    "agoda_url": "https://www.agoda.com/nishiyama-bekkan_2/hotel/hiroshima-jp.html",
+    "trip_url": null,
+    "hotels_url": null
+  },
+  "anime_ids": [],
+  "listed_on_stay": false,
+  "pet_friendly": false,
+  "allows_children": true,
+  "is_capsule": false,
+  "children_note": "Agoda lists children of any age as welcome. Agoda adds: infants under 1 year stay free when sharing existing bedding; cot or crib availability depends on the room; children aged 1 must use an extra bed; extra beds may be requested from the property with possible extra charges.",
+  "gender_policy": "mixed",
+  "cluster_scores": [
+    {
+      "cluster_id": "c060",
+      "extra_direct": false,
+      "extra_points": 4
+    }
+  ],
+  "base_score": {
+    "D": 33.4,
+    "C": 1.2,
+    "A": 4,
+    "F": 0,
+    "R": 8.5,
+    "total": 47.1,
+    "computed_on": "2026-12-18"
+  }
+}

@@ -18,11 +18,16 @@
       "url": "https://www.rihga.co.jp/tokyo",
       "supports": "Agoda: rooms/photos/rules | Maps: address/category/location | property site: pet/children rules",
       "accessed": "2026-12-17"
+    },
+    {
+      "url": "https://www.google.com/maps/place/Rihga+Royal+Hotel+Tokyo/data=!4m10!3m9!1s0x60188d04a51fc6f1:0xf38eacb5018d7da0!5m2!4m1!1i2!8m2!3d35.7103643!4d139.7224664!16s%2Fg%2F11ghnft811!19sChIJ8cYfpQSNGGARoH2NAbWsjvM?authuser=0",
+      "supports": "Google Maps place page: address, category, check-in and check-out times",
+      "accessed": "2026-12-21"
     }
   ],
-  "verified_by": "Samin",
-  "verified_on": "2026-12-17",
-  "updated": "2026-12-17",
+  "verified_by": "Samin (delegated to Claude)",
+  "verified_on": "2026-12-21",
+  "updated": "2026-12-21",
   "notes": "Check-in from 15:00 / check-out until 11:00 (Agoda). 2.57 km from centre. Agoda lists pets as not allowed. Service animals welcome (Agoda); ordinary pets not allowed. Agoda plan (2027-02-01): Standard Double Room Non Smoking (Max 2 adults); children allowed; extra bed required for children. Extra point: ordinary hotel",
   "name_en": "RIHGA Royal Hotel Tokyo",
   "categories": [
@@ -54,11 +59,16 @@
   "pet_friendly": false,
   "allows_children": true,
   "is_capsule": false,
-  "children_note": "Agoda lists children of any age as welcome.",
+  "children_note": "Children of all ages welcome; 7+ charged as adults; no cribs/extra beds",
   "gender_policy": "mixed",
   "cluster_scores": [
     {
       "cluster_id": "c017",
+      "extra_direct": false,
+      "extra_points": 0
+    },
+    {
+      "cluster_id": "c007",
       "extra_direct": false,
       "extra_points": 0
     }

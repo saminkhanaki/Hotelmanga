@@ -1,0 +1,77 @@
+{
+  "id": "temple-hotel-shimanobo",
+  "type": "hotel",
+  "country": "JP",
+  "status": "verified",
+  "sources": [
+    {
+      "url": "https://www.agoda.com/temple-hotel/hotel/minobu-jp.html",
+      "supports": "Agoda property page: photos/rating/times/house rules | Maps place page: address/category/location/open status | property site: checked for pet/children rules and facilities",
+      "accessed": "2026-12-22"
+    },
+    {
+      "url": "https://www.google.com/maps/place/%E8%BA%AB%E5%BB%B6%E5%B1%B1%E6%9C%80%E5%8F%A4%E3%81%AE%E5%AE%BF%E5%9D%8A+%E5%BF%97%E6%91%A9%E6%88%BF+%E2%94%83Minobu+Mountain+-+The+Oldest+Temple+Stay+Hotel-+A+Genuine+Experience/@35.378217,138.42603699999998,17z/data=!3m1!4b1!4m6!3m5!1s0x601beaec340b5ad3:0xbc9b03224078fb48!8m2!3d35.378217!4d138.42603699999998!16s%2Fg%2F11df0r2jy0?hl=en",
+      "supports": "Agoda property page: photos/rating/times/house rules | Maps place page: address/category/location/open status | property site: checked for pet/children rules and facilities",
+      "accessed": "2026-12-22"
+    },
+    {
+      "url": "https://www.shimanobo.com/",
+      "supports": "Agoda property page: photos/rating/times/house rules | Maps place page: address/category/location/open status | property site: checked for pet/children rules and facilities",
+      "accessed": "2026-12-22"
+    }
+  ],
+  "verified_by": "Samin (delegated to Claude)",
+  "verified_on": "2026-12-22",
+  "updated": "2026-12-22",
+  "notes": "Check-in from 15:00 / check-out until 10:00 (Agoda). 21.80 km from centre. Agoda lists pets as not allowed. Agoda plan check: Japanese-Style Room (Max 2 adults); children allowed on plan; extra bed required for children. Extra point: strong ryokan",
+  "name_en": "Temple Hotel Shimanobo",
+  "categories": [
+    "anime-pilgrimage",
+    "ryokan"
+  ],
+  "prefecture": "Yamanashi",
+  "city": "Minobu",
+  "lat": 35.378217,
+  "lng": 138.42603699999998,
+  "coord_source": "maps-link",
+  "agoda_hotel_id": 31258905,
+  "guest_rating": {
+    "platform": "Agoda",
+    "score": 9.8,
+    "reviews": 52,
+    "source_url": "https://www.agoda.com/temple-hotel/hotel/minobu-jp.html"
+  },
+  "booking": {
+    "booking_url": null,
+    "agoda_url": "https://www.agoda.com/temple-hotel/hotel/minobu-jp.html",
+    "trip_url": null,
+    "hotels_url": null
+  },
+  "anime_ids": [
+    "attack-on-titan",
+    "laid-back-camp",
+    "naruto"
+  ],
+  "listed_on_stay": false,
+  "pet_friendly": false,
+  "allows_children": true,
+  "is_capsule": false,
+  "children_note": "Agoda lists children of any age as welcome.",
+  "gender_policy": "mixed",
+  "cluster_scores": [
+    {
+      "cluster_id": "c031",
+      "extra_direct": false,
+      "extra_points": 3
+    }
+  ],
+  "base_score": {
+    "D": 24.1,
+    "C": 1.5,
+    "A": 8,
+    "F": 0,
+    "R": 11.3,
+    "total": 44.9,
+    "computed_on": "2026-12-22"
+  }
+}

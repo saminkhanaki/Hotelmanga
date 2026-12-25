@@ -23,11 +23,26 @@
       "url": "https://www.booking.com/hotel/jp/apa-tottori-ekimae.html",
       "supports": "Agoda property page: photos/rating/times/house rules | Maps place page: address/category/location/open status | property site: checked for pet/children rules and facilities | Booking.com: house rules/pet and child policy cross-check",
       "accessed": "2026-12-17"
+    },
+    {
+      "url": "https://www.apahotel.com/hotel/chushikoku/tottori/tottori-ekimae-minami/roomtype/",
+      "supports": "Agoda: photos/rating/rules/times|Maps: address/location/open status|site: hotel info/policies|site: pet/child rules|site: pet/child rules|Booking: pet/child rules|Trip: pet/child rules",
+      "accessed": "2026-12-18"
+    },
+    {
+      "url": "https://www.apahotel.com/customer/",
+      "supports": "Agoda: photos/rating/rules/times|Maps: address/location/open status|site: hotel info/policies|site: pet/child rules|site: pet/child rules|Booking: pet/child rules|Trip: pet/child rules",
+      "accessed": "2026-12-18"
+    },
+    {
+      "url": "https://www.trip.com/hotels/tottori-hotel-detail-21145164/apa-hotel-tottori-ekimae-minami",
+      "supports": "Agoda: photos/rating/rules/times|Maps: address/location/open status|site: hotel info/policies|site: pet/child rules|site: pet/child rules|Booking: pet/child rules|Trip: pet/child rules",
+      "accessed": "2026-12-18"
     }
   ],
   "verified_by": "Samin",
-  "verified_on": "2026-12-17",
-  "updated": "2026-12-17",
+  "verified_on": "2026-12-18",
+  "updated": "2026-12-18",
   "notes": "Check-in from 15:00 / check-out until 10:00 (Agoda). 43.06 km from centre. Agoda lists pets as not allowed. Booking.com lists pets as not allowed. Agoda plan check: Double Smoking (Max 2 adults); children allowed on plan; extra bed required for children; plan terms mention Extra beds are dependent on the room you choose. Please check the individual room capacity for more details. Check-in from 15:00 / check-out until 10:00 (Agoda). 5.19 km from centre. Agoda lists pets as not allowed. Agoda plan: Double Smoking (Max 2 adults); children allowed on plan; extra bed required for children. Extra point: ordinary hotel",
   "name_en": "APA Hotel Tottori Ekimae Minami",
   "categories": [
@@ -60,7 +75,7 @@
   "pet_friendly": false,
   "allows_children": true,
   "is_capsule": false,
-  "children_note": "Agoda lists children of any age as welcome. Agoda adds: infants under 1 year stay free when sharing existing bedding; a cot or crib may be requested subject to availability; children aged 1-5 require an extra bed; an extra bed carries an additional charge. The property site also includes family or child information.",
+  "children_note": "Agoda lists children of any age as welcome (infants under 1 stay free sharing existing bedding; children aged 1-5 require an extra bed at a charge); Booking.com and Trip.com list children as welcome, with Booking.com charging ages 6 and above as adults.",
   "gender_policy": "mixed",
   "cluster_scores": [
     {
@@ -70,6 +85,11 @@
     },
     {
       "cluster_id": "c023",
+      "extra_direct": false,
+      "extra_points": 0
+    },
+    {
+      "cluster_id": "c058",
       "extra_direct": false,
       "extra_points": 0
     }

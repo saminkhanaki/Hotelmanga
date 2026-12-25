@@ -1,0 +1,73 @@
+{
+  "id": "gessen",
+  "type": "hotel",
+  "country": "JP",
+  "status": "verified",
+  "sources": [
+    {
+      "url": "https://www.agoda.com/gessen-h9071156/hotel/iida-jp.html",
+      "supports": "Agoda: photos/rating/rules|Maps: address/location/status|site: hotel info/policies/FAQ",
+      "accessed": "2026-12-18"
+    },
+    {
+      "url": "https://www.google.com/maps/place/Gessen/@35.4451141,137.6629333,17z/data=!3m1!4b1!4m6!3m5!1s0x601ca4e4671111f9:0x3cde58bb62390115!8m2!3d35.4451141!4d137.6629333!16s%2Fg%2F1hhjlzt80?hl=en",
+      "supports": "Agoda: photos/rating/rules|Maps: address/location/status|site: hotel info/policies/FAQ",
+      "accessed": "2026-12-18"
+    },
+    {
+      "url": "http://gessen.jp/",
+      "supports": "Agoda: photos/rating/rules|Maps: address/location/status|site: hotel info/policies/FAQ",
+      "accessed": "2026-12-18"
+    }
+  ],
+  "verified_by": "Samin",
+  "verified_on": "2026-12-18",
+  "updated": "2026-12-18",
+  "notes": "Check-in from 15:00 / check-out until 10:00 (Agoda). 15.89 km from centre. Pets not allowed (Agoda). Plan check: no bookable plan returned on the checked dates. Booking.com and Trip.com unmatched. Extra point: strong ryokan",
+  "name_en": "Gessen",
+  "name_jp": "野熊の庄 月川",
+  "categories": [
+    "anime-pilgrimage",
+    "ryokan"
+  ],
+  "prefecture": "Nagano",
+  "city": "Nagano",
+  "lat": 35.4451141,
+  "lng": 137.6629333,
+  "coord_source": "maps-link",
+  "agoda_hotel_id": 9071156,
+  "guest_rating": {
+    "platform": "Agoda",
+    "score": 8.4,
+    "reviews": 22,
+    "source_url": "https://www.agoda.com/gessen-h9071156/hotel/iida-jp.html"
+  },
+  "booking": {
+    "booking_url": null,
+    "agoda_url": "https://www.agoda.com/gessen-h9071156/hotel/iida-jp.html",
+    "trip_url": null,
+    "hotels_url": null
+  },
+  "anime_ids": [],
+  "listed_on_stay": false,
+  "pet_friendly": false,
+  "is_capsule": false,
+  "children_note": "No children policy or age rule found on Agoda, the hotel website, Booking.com, Trip.com or Maps.",
+  "gender_policy": "mixed",
+  "cluster_scores": [
+    {
+      "cluster_id": "c068",
+      "extra_direct": false,
+      "extra_points": 3
+    }
+  ],
+  "base_score": {
+    "D": 27.1,
+    "C": 0,
+    "A": 0,
+    "F": 0,
+    "R": 6.4,
+    "total": 33.4,
+    "computed_on": "2026-12-18"
+  }
+}

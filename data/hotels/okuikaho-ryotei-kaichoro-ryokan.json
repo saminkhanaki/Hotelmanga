@@ -1,0 +1,75 @@
+{
+  "id": "okuikaho-ryotei-kaichoro-ryokan",
+  "type": "hotel",
+  "country": "JP",
+  "status": "verified",
+  "sources": [
+    {
+      "url": "https://www.agoda.com/okuikaho-ryotei-kaichoro-ryokan/hotel/shibukawa-jp.html",
+      "supports": "Agoda: rooms/photos/rating/rules/times|Maps: address/category/location/open status|Booking.com: house rules/pet/child rules",
+      "accessed": "2026-12-22"
+    },
+    {
+      "url": "https://www.google.com/maps/place/Kaichoro/@36.496266299999995,138.9149661,17z/data=!3m1!4b1!4m6!3m5!1s0x601e637a2b47abf3:0x4656e99dd123c30d!8m2!3d36.496266299999995!4d138.9149661!16s%2Fg%2F1tykvgfd?hl=en",
+      "supports": "Agoda: rooms/photos/rating/rules/times|Maps: address/category/location/open status|Booking.com: house rules/pet/child rules",
+      "accessed": "2026-12-22"
+    },
+    {
+      "url": "https://www.booking.com/hotel/jp/kaichoro.html?lang=en-us",
+      "supports": "Agoda: rooms/photos/rating/rules/times|Maps: address/category/location/open status|Booking.com: house rules/pet/child rules",
+      "accessed": "2026-12-22"
+    }
+  ],
+  "verified_by": "Samin (delegated to Claude)",
+  "verified_on": "2026-12-22",
+  "updated": "2026-12-22",
+  "notes": "Check-in from 15:00 / check-out until 11:30 (Agoda). 0.37 km from centre. Agoda lists pets as not allowed. Booking.com also states pets are not allowed. Agoda plan check: no bookable plan returned. Booking.com checked; Trip.com unmatched. Official property site not checked because Maps listed no usable site (fetch failed). Extra point: strong ryokan",
+  "name_en": "Okuikaho Ryotei Kaichoro Ryokan",
+  "categories": [
+    "anime-pilgrimage",
+    "ryokan"
+  ],
+  "prefecture": "Gunma",
+  "city": "Shibukawa",
+  "lat": 36.496266299999995,
+  "lng": 138.9149661,
+  "coord_source": "maps-link",
+  "agoda_hotel_id": 304221,
+  "guest_rating": {
+    "platform": "Agoda",
+    "score": 9.4,
+    "reviews": 27,
+    "source_url": "https://www.agoda.com/okuikaho-ryotei-kaichoro-ryokan/hotel/shibukawa-jp.html"
+  },
+  "booking": {
+    "booking_url": null,
+    "agoda_url": "https://www.agoda.com/okuikaho-ryotei-kaichoro-ryokan/hotel/shibukawa-jp.html",
+    "trip_url": null,
+    "hotels_url": null
+  },
+  "anime_ids": [
+    "spirited-away"
+  ],
+  "listed_on_stay": false,
+  "pet_friendly": false,
+  "allows_children": true,
+  "is_capsule": false,
+  "children_note": "Agoda lists children of any age as welcome. Booking.com lists children as not allowed. Booking.com lists cribs and extra beds as unavailable.",
+  "gender_policy": "mixed",
+  "cluster_scores": [
+    {
+      "cluster_id": "c050",
+      "extra_direct": false,
+      "extra_points": 3
+    }
+  ],
+  "base_score": {
+    "D": 34.8,
+    "C": 1.5,
+    "A": 8,
+    "F": 0,
+    "R": 9.5,
+    "total": 53.8,
+    "computed_on": "2026-12-22"
+  }
+}

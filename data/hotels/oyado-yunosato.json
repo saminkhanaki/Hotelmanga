@@ -1,0 +1,76 @@
+{
+  "id": "oyado-yunosato",
+  "type": "hotel",
+  "country": "JP",
+  "status": "verified",
+  "sources": [
+    {
+      "url": "https://www.agoda.com/oyado-yunosato-h10591880/hotel/shirakawago-jp.html",
+      "supports": "Agoda: ID/rating/reviews/rules|Maps: location/status|site: policies",
+      "accessed": "2026-12-22"
+    },
+    {
+      "url": "https://www.google.com/maps/place/Oyado+Yunosato/@36.1683236,136.9051015,17z/data=!3m1!4b1!4m6!3m5!1s0x5ff878f959fe5df7:0x1903489cb9f1beba!8m2!3d36.1683236!4d136.9051015!16s%2Fg%2F1wrgk05r?hl=en",
+      "supports": "Agoda: ID/rating/reviews/rules|Maps: location/status|site: policies",
+      "accessed": "2026-12-22"
+    },
+    {
+      "url": "https://oyadoyunosato.com/",
+      "supports": "Agoda: ID/rating/reviews/rules|Maps: location/status|site: policies",
+      "accessed": "2026-12-22"
+    }
+  ],
+  "verified_by": "Samin (delegated to Claude)",
+  "verified_on": "2026-12-22",
+  "updated": "2026-12-22",
+  "notes": "Check-in from 15:00 / out 10:00 (Agoda). 16.04 km from centre. Pets not allowed (Agoda). Plan: kids ok; extra bed needed. Booking.com/Trip.com unmatched. Extra point: ryokan",
+  "name_en": "Oyado Yunosato",
+  "name_jp": "お宿 湯の里",
+  "categories": [
+    "anime-pilgrimage",
+    "ryokan"
+  ],
+  "prefecture": "Gifu",
+  "city": "Hida",
+  "lat": 36.1683236,
+  "lng": 136.9051015,
+  "coord_source": "maps-link",
+  "agoda_hotel_id": 47266548,
+  "guest_rating": {
+    "platform": "Agoda",
+    "score": 8,
+    "reviews": 25,
+    "source_url": "https://www.agoda.com/oyado-yunosato-h10591880/hotel/shirakawago-jp.html"
+  },
+  "booking": {
+    "booking_url": null,
+    "agoda_url": "https://www.agoda.com/oyado-yunosato-h10591880/hotel/shirakawago-jp.html",
+    "trip_url": null,
+    "hotels_url": null
+  },
+  "anime_ids": [
+    "your-name"
+  ],
+  "listed_on_stay": false,
+  "pet_friendly": false,
+  "allows_children": true,
+  "is_capsule": false,
+  "children_note": "Agoda: all ages welcome. Agoda: extra beds on request may cost.",
+  "gender_policy": "mixed",
+  "cluster_scores": [
+    {
+      "cluster_id": "c073",
+      "extra_direct": false,
+      "extra_points": 2
+    }
+  ],
+  "base_score": {
+    "D": 27,
+    "C": 0.3,
+    "A": 20,
+    "F": 0,
+    "R": 5.5,
+    "total": 52.7,
+    "computed_on": "2026-12-22"
+  }
+}

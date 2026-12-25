@@ -15,9 +15,9 @@
       "accessed": "2026-12-17"
     }
   ],
-  "verified_by": "Samin",
-  "verified_on": "2026-12-17",
-  "updated": "2026-12-17",
+  "verified_by": "Samin (delegated to Claude)",
+  "verified_on": "2026-12-21",
+  "updated": "2026-12-21",
   "notes": "Check-in 15:00 / check-out 10:00 (Maps). 11.83 km from centre. Pet policy not found on Maps, the hotel website or Booking.com. Extra point: strong ryokan",
   "name_en": "Antique Inn Sumiyoshi",
   "name_jp": "寿美吉旅館",
@@ -30,7 +30,7 @@
   "lat": 36.146023299999996,
   "lng": 137.25703009999998,
   "coord_source": "maps-link",
-  "agoda_hotel_id": 47619138,
+  "agoda_hotel_id": 522444,
   "guest_rating": {
     "platform": "Agoda",
     "score": 9.5,
@@ -48,11 +48,16 @@
   ],
   "listed_on_stay": false,
   "is_capsule": false,
-  "children_note": "No children policy or age rule found on Maps, the hotel website or Booking.com.",
+  "children_note": "Maps lists the hotel as kid-friendly; no age or bed-sharing rule stated.",
   "gender_policy": "mixed",
   "cluster_scores": [
     {
       "cluster_id": "c009",
+      "extra_direct": false,
+      "extra_points": 3
+    },
+    {
+      "cluster_id": "c002",
       "extra_direct": false,
       "extra_points": 3
     }
@@ -65,5 +70,7 @@
     "R": 15,
     "total": 75.6,
     "computed_on": "2026-12-17"
-  }
+  },
+  "pet_friendly": false,
+  "allows_children": true
 }

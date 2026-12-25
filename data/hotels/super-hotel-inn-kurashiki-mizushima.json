@@ -1,0 +1,76 @@
+{
+  "id": "super-hotel-inn-kurashiki-mizushima",
+  "type": "hotel",
+  "country": "JP",
+  "status": "verified",
+  "sources": [
+    {
+      "url": "https://www.agoda.com/super-hotel-inn-kurashiki-mizushima/hotel/kurashiki-jp.html",
+      "supports": "Agoda: ID/rating/reviews/rules|Maps: location/status|site: policies",
+      "accessed": "2026-12-18"
+    },
+    {
+      "url": "https://www.google.com/maps/place/Super+Hotel+Inn+Kurashiki+Mizushima/@34.539073,133.7431844,17z/data=!3m1!4b1!4m6!3m5!1s0x355159b0a5f780f1:0xcd470fae0a488709!8m2!3d34.539073!4d133.7431844!16s%2Fg%2F1tj50dfx?hl=en",
+      "supports": "Agoda: ID/rating/reviews/rules|Maps: location/status|site: policies",
+      "accessed": "2026-12-18"
+    },
+    {
+      "url": "https://www.superhotel.co.jp/s_hotels/kurasiki/",
+      "supports": "Agoda: ID/rating/reviews/rules|Maps: location/status|site: policies",
+      "accessed": "2026-12-18"
+    }
+  ],
+  "verified_by": "Samin",
+  "verified_on": "2026-12-18",
+  "updated": "2026-12-18",
+  "notes": "Check-in from 15:00 / out 10:00 (Agoda). 3.93 km from centre. Pets not allowed (Agoda). Plan: kids ok; age 0 free on plan; extra bed needed. Booking.com/Trip.com unmatched. Extra point: ordinary hotel",
+  "name_en": "Super Hotel Inn Kurashiki Mizushima",
+  "name_jp": "スーパーホテル",
+  "categories": [
+    "anime-pilgrimage",
+    "general"
+  ],
+  "prefecture": "Okayama",
+  "city": "Kurashiki",
+  "lat": 34.539073,
+  "lng": 133.7431844,
+  "coord_source": "maps-link",
+  "agoda_hotel_id": 4426447,
+  "guest_rating": {
+    "platform": "Agoda",
+    "score": 7.3,
+    "reviews": 108,
+    "source_url": "https://www.agoda.com/super-hotel-inn-kurashiki-mizushima/hotel/kurashiki-jp.html"
+  },
+  "booking": {
+    "booking_url": null,
+    "agoda_url": "https://www.agoda.com/super-hotel-inn-kurashiki-mizushima/hotel/kurashiki-jp.html",
+    "trip_url": null,
+    "hotels_url": null
+  },
+  "anime_ids": [
+    "suzume"
+  ],
+  "listed_on_stay": false,
+  "pet_friendly": false,
+  "allows_children": true,
+  "is_capsule": false,
+  "children_note": "Agoda: all ages welcome. Agoda band Infant 0-0: free using existing bedding; cot may cost, subject to availability.; Agoda band Children 1-6 : Must use an extra bed; ages 1-6 adult rate;",
+  "gender_policy": "mixed",
+  "cluster_scores": [
+    {
+      "cluster_id": "c072",
+      "extra_direct": false,
+      "extra_points": 0
+    }
+  ],
+  "base_score": {
+    "D": 33,
+    "C": 0.7,
+    "A": 20,
+    "F": 0,
+    "R": 4.8,
+    "total": 58.5,
+    "computed_on": "2026-12-18"
+  }
+}

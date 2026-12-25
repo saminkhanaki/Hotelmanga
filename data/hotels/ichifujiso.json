@@ -1,0 +1,75 @@
+{
+  "id": "ichifujiso",
+  "type": "hotel",
+  "country": "JP",
+  "status": "verified",
+  "sources": [
+    {
+      "url": "https://www.agoda.com/ichifujiso/hotel/mount-fuji-jp.html",
+      "supports": "Agoda: photos/rating/rules|Maps: address/open status|Booking: rules",
+      "accessed": "2026-12-18"
+    },
+    {
+      "url": "https://www.google.com/maps/place/Ichifujiso/@35.5034413,138.76678049999998,17z/data=!3m1!4b1!4m6!3m5!1s0x60195e2ed8426ddf:0x9374581e8043db58!8m2!3d35.5034413!4d138.76678049999998!16s%2Fg%2F1td72147?hl=en",
+      "supports": "Agoda: photos/rating/rules|Maps: address/open status|Booking: rules",
+      "accessed": "2026-12-18"
+    },
+    {
+      "url": "https://www.booking.com/hotel/jp/ichifujisou.html",
+      "supports": "Agoda: photos/rating/rules|Maps: address/open status|Booking: rules",
+      "accessed": "2026-12-18"
+    }
+  ],
+  "verified_by": "Samin",
+  "verified_on": "2026-12-18",
+  "updated": "2026-12-18",
+  "notes": "Check-in from 15:00 / check-out until 10:00 (Agoda). 46.37 km from centre. Agoda lists pets as not allowed. Booking.com also states pets are not allowed. Agoda plan: Japanese-Style Room with Shared Bathroom (Max 2 adults); Booking.com checked; Trip.com unmatched. No usable official site on Maps. Extra point: ryokan",
+  "name_en": "Ichifujiso",
+  "categories": [
+    "anime-pilgrimage",
+    "ryokan"
+  ],
+  "prefecture": "Yamanashi",
+  "city": "Hokuto",
+  "lat": 35.5034413,
+  "lng": 138.76678049999998,
+  "coord_source": "maps-link",
+  "agoda_hotel_id": 811659,
+  "guest_rating": {
+    "platform": "Agoda",
+    "score": 8.7,
+    "reviews": 175,
+    "source_url": "https://www.agoda.com/ichifujiso/hotel/mount-fuji-jp.html"
+  },
+  "booking": {
+    "booking_url": null,
+    "agoda_url": "https://www.agoda.com/ichifujiso/hotel/mount-fuji-jp.html",
+    "trip_url": null,
+    "hotels_url": null
+  },
+  "anime_ids": [
+    "laid-back-camp"
+  ],
+  "listed_on_stay": false,
+  "pet_friendly": false,
+  "allows_children": false,
+  "is_capsule": false,
+  "children_note": "Agoda states that children are not allowed at this property. Booking.com lists children as not allowed. Booking.com lists cribs and extra beds as unavailable.",
+  "gender_policy": "mixed",
+  "cluster_scores": [
+    {
+      "cluster_id": "c063",
+      "extra_direct": false,
+      "extra_points": 2
+    }
+  ],
+  "base_score": {
+    "D": 28.5,
+    "C": 2.6,
+    "A": 8,
+    "F": 0,
+    "R": 10.9,
+    "total": 50,
+    "computed_on": "2026-12-18"
+  }
+}

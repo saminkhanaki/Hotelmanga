@@ -1,0 +1,86 @@
+{
+  "id": "sannouzan-onsen-zuisenkyo",
+  "type": "hotel",
+  "country": "JP",
+  "status": "verified",
+  "sources": [
+    {
+      "url": "https://www.agoda.com/sannouzan-onsen-zuisenkyo_2/hotel/ichinoseki-jp.html",
+      "supports": "Agoda: photos/rating/rules|Maps: address/location/status|site: hotel info/policies/FAQ|Booking: pet/child rules|Trip: pet/child rules",
+      "accessed": "2026-12-18"
+    },
+    {
+      "url": "https://www.google.com/maps/place/Zuisenkyo/@38.9772137,140.9261115,17z/data=!3m1!4b1!4m6!3m5!1s0x5f88d4ec0e3fbf45:0x5d52ad9462783f7b!8m2!3d38.9772137!4d140.9261115!16s%2Fg%2F1w3w2vtx?hl=en",
+      "supports": "Agoda: photos/rating/rules|Maps: address/location/status|site: hotel info/policies/FAQ|Booking: pet/child rules|Trip: pet/child rules",
+      "accessed": "2026-12-18"
+    },
+    {
+      "url": "https://zuisenkyo.com/",
+      "supports": "Agoda: photos/rating/rules|Maps: address/location/status|site: hotel info/policies/FAQ|Booking: pet/child rules|Trip: pet/child rules",
+      "accessed": "2026-12-18"
+    },
+    {
+      "url": "https://www.booking.com/hotel/jp/yabitsu-onsen-zuisenkaku.html",
+      "supports": "Agoda: photos/rating/rules|Maps: address/location/status|site: hotel info/policies/FAQ|Booking: pet/child rules|Trip: pet/child rules",
+      "accessed": "2026-12-18"
+    },
+    {
+      "url": "https://www.trip.com/hotels/ichinoseki-hotel-detail-5616254/sannouzan-onsen-zuisenkyo",
+      "supports": "Agoda: photos/rating/rules|Maps: address/location/status|site: hotel info/policies/FAQ|Booking: pet/child rules|Trip: pet/child rules",
+      "accessed": "2026-12-18"
+    }
+  ],
+  "verified_by": "Samin",
+  "verified_on": "2026-12-18",
+  "updated": "2026-12-18",
+  "notes": "Check-in from 15:00 / check-out until 10:00 (Agoda). 58.02 km from centre. Pets not allowed (Agoda). Booking.com: no pets. Trip.com: no pets. Plan check: Japanese-style Room (Max 2 adults); children not accepted on checked plan; children aged 0-12 stay free on a checked plan; extra bed required for children. Booking.com and Trip.com checked. Extra point: strong ryokan",
+  "name_en": "Sannouzan Onsen Zuisenkyo",
+  "name_jp": "山王山温泉 瑞泉郷",
+  "categories": [
+    "anime-pilgrimage",
+    "ryokan"
+  ],
+  "prefecture": "Miyagi",
+  "city": "Kesennuma",
+  "lat": 38.9772137,
+  "lng": 140.9261115,
+  "coord_source": "maps-link",
+  "agoda_hotel_id": 1258335,
+  "guest_rating": {
+    "platform": "Agoda",
+    "score": 7.8,
+    "reviews": 170,
+    "source_url": "https://www.agoda.com/sannouzan-onsen-zuisenkyo_2/hotel/ichinoseki-jp.html"
+  },
+  "booking": {
+    "booking_url": null,
+    "agoda_url": "https://www.agoda.com/sannouzan-onsen-zuisenkyo_2/hotel/ichinoseki-jp.html",
+    "trip_url": null,
+    "hotels_url": null
+  },
+  "anime_ids": [
+    "suzume"
+  ],
+  "listed_on_stay": false,
+  "pet_friendly": false,
+  "allows_children": true,
+  "is_capsule": false,
+  "children_note": "Agoda: children of any age welcome. Agoda: extra beds/cots may be available on request and may cost extra. Booking.com: cribs/extra beds unavailable. Trip.com: extra-bed rules vary by room; contact hotel for cribs.",
+  "gender_policy": "mixed",
+  "cluster_scores": [
+    {
+      "cluster_id": "c066",
+      "extra_direct": false,
+      "extra_points": 3
+    }
+  ],
+  "base_score": {
+    "D": 6,
+    "C": 0,
+    "A": 0,
+    "F": 0,
+    "R": 7.2,
+    "total": 13.2,
+    "computed_on": "2026-12-18"
+  }
+}

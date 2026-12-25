@@ -1,0 +1,81 @@
+{
+  "id": "iyashi-no-yado-iroha",
+  "type": "hotel",
+  "country": "JP",
+  "status": "verified",
+  "sources": [
+    {
+      "url": "https://www.agoda.com/ryokan-iroha/hotel/beppu-jp.html",
+      "supports": "Agoda: photos/rating/rules|Maps: address/location/status|site: hotel info/policies/FAQ|Booking: pet/child rules",
+      "accessed": "2026-12-18"
+    },
+    {
+      "url": "https://www.google.com/maps/place/Iroha/@33.317365699999996,131.47644069999998,17z/data=!3m1!4b1!4m6!3m5!1s0x3546a7a20eba0e57:0xae093e8aa060b92!8m2!3d33.317365699999996!4d131.47644069999998!16s%2Fg%2F1hc60483s?hl=en",
+      "supports": "Agoda: photos/rating/rules|Maps: address/location/status|site: hotel info/policies/FAQ|Booking: pet/child rules",
+      "accessed": "2026-12-18"
+    },
+    {
+      "url": "https://gloria-g.com/iroha/",
+      "supports": "Agoda: photos/rating/rules|Maps: address/location/status|site: hotel info/policies/FAQ|Booking: pet/child rules",
+      "accessed": "2026-12-18"
+    },
+    {
+      "url": "https://www.booking.com/hotel/jp/iyashi-no-yado-iroha.html",
+      "supports": "Agoda: photos/rating/rules|Maps: address/location/status|site: hotel info/policies/FAQ|Booking: pet/child rules",
+      "accessed": "2026-12-18"
+    }
+  ],
+  "verified_by": "Samin",
+  "verified_on": "2026-12-18",
+  "updated": "2026-12-18",
+  "notes": "Check-in from 15:00 / check-out until 12:00 (Agoda). 2.18 km from centre. Agoda and Booking.com state pets are not allowed; the property FAQ says pets cannot enter the inn or the parking area. Plan check: Detached 40 sqm Japanese Western, Semi Open-Air Bath - Non-Smoking (Max 2 adults); children accepted; children aged 0-5 stay free on a checked plan; extra bed required for children. Booking.com checked; Trip.com unmatched. Extra point: ryokan",
+  "name_en": "Iyashi no Yado Iroha",
+  "name_jp": "癒しの宿 彩葉",
+  "categories": [
+    "anime-pilgrimage",
+    "ryokan"
+  ],
+  "prefecture": "Oita",
+  "city": "Beppu",
+  "lat": 33.317365699999996,
+  "lng": 131.47644069999998,
+  "coord_source": "maps-link",
+  "agoda_hotel_id": 5034986,
+  "guest_rating": {
+    "platform": "Agoda",
+    "score": 9.5,
+    "reviews": 360,
+    "source_url": "https://www.agoda.com/ryokan-iroha/hotel/beppu-jp.html"
+  },
+  "booking": {
+    "booking_url": null,
+    "agoda_url": "https://www.agoda.com/ryokan-iroha/hotel/beppu-jp.html",
+    "trip_url": null,
+    "hotels_url": null
+  },
+  "anime_ids": [
+    "demon-slayer"
+  ],
+  "listed_on_stay": false,
+  "pet_friendly": false,
+  "allows_children": true,
+  "is_capsule": false,
+  "children_note": "Agoda: children of any age welcome. Agoda: extra beds/cots may be available on request and may cost extra. Booking.com charges ages 13+ as adults. Booking.com: cribs/extra beds unavailable.",
+  "gender_policy": "mixed",
+  "cluster_scores": [
+    {
+      "cluster_id": "c070",
+      "extra_direct": false,
+      "extra_points": 2
+    }
+  ],
+  "base_score": {
+    "D": 33.9,
+    "C": 2.2,
+    "A": 20,
+    "F": 0,
+    "R": 15,
+    "total": 71.1,
+    "computed_on": "2026-12-18"
+  }
+}

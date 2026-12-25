@@ -1,0 +1,85 @@
+{
+  "id": "route-inn-grantia-dazaifu",
+  "type": "hotel",
+  "country": "JP",
+  "status": "verified",
+  "sources": [
+    {
+      "url": "https://www.agoda.com/route-inn-grantia-dazaifu/hotel/fukuoka-jp.html",
+      "supports": "Agoda: rooms/photos/rating/rules/times|Maps: address/category/location/open status|property site: hotel info and policies|Booking.com: house rules/pet/child rules|Trip.com: pet/child rules",
+      "accessed": "2026-12-18"
+    },
+    {
+      "url": "https://www.google.com/maps/place/Route+Inn+Grantia+Dazaifu/@33.5247062,130.526871,17z/data=!3m1!4b1!4m6!3m5!1s0x35419ba6bda70ae5:0x9bf161299eecde03!8m2!3d33.5247062!4d130.526871!16s%2Fg%2F12vrgzyv5?hl=en",
+      "supports": "Agoda: rooms/photos/rating/rules/times|Maps: address/category/location/open status|property site: hotel info and policies|Booking.com: house rules/pet/child rules|Trip.com: pet/child rules",
+      "accessed": "2026-12-18"
+    },
+    {
+      "url": "https://www.hotel-grantia.co.jp/dazaifu/",
+      "supports": "Agoda: rooms/photos/rating/rules/times|Maps: address/category/location/open status|property site: hotel info and policies|Booking.com: house rules/pet/child rules|Trip.com: pet/child rules",
+      "accessed": "2026-12-18"
+    },
+    {
+      "url": "https://www.booking.com/hotel/jp/grantia-dazaifu.html?lang=en-us",
+      "supports": "Agoda: rooms/photos/rating/rules/times|Maps: address/category/location/open status|property site: hotel info and policies|Booking.com: house rules/pet/child rules|Trip.com: pet/child rules",
+      "accessed": "2026-12-18"
+    },
+    {
+      "url": "https://www.trip.com/hotels/dazaifu-hotel-detail-705346/route-inn-grantia-dazaifu",
+      "supports": "Agoda: rooms/photos/rating/rules/times|Maps: address/category/location/open status|property site: hotel info and policies|Booking.com: house rules/pet/child rules|Trip.com: pet/child rules",
+      "accessed": "2026-12-18"
+    }
+  ],
+  "verified_by": "Samin",
+  "verified_on": "2026-12-18",
+  "updated": "2026-12-18",
+  "notes": "Check-in from 15:00 / check-out until 10:00 (Agoda). 2.41 km from centre. Agoda lists pets as not allowed. Booking.com also states pets are not allowed. Trip.com also states pets are not allowed. Agoda plan check: Semi Double Room - Smoking (Max 2 adults); children are accepted on the checked plan; children must use an extra bed on the checked plan. Booking.com and Trip.com checked. Extra point: ryokan",
+  "name_en": "Route Inn Grantia Dazaifu",
+  "categories": [
+    "anime-pilgrimage",
+    "ryokan"
+  ],
+  "prefecture": "Fukuoka",
+  "city": "Dazaifu",
+  "lat": 33.5247062,
+  "lng": 130.526871,
+  "coord_source": "maps-link",
+  "agoda_hotel_id": 241086,
+  "guest_rating": {
+    "platform": "Agoda",
+    "score": 7.8,
+    "reviews": 1155,
+    "source_url": "https://www.agoda.com/route-inn-grantia-dazaifu/hotel/fukuoka-jp.html"
+  },
+  "booking": {
+    "booking_url": null,
+    "agoda_url": "https://www.agoda.com/route-inn-grantia-dazaifu/hotel/fukuoka-jp.html",
+    "trip_url": null,
+    "hotels_url": null
+  },
+  "anime_ids": [
+    "demon-slayer"
+  ],
+  "listed_on_stay": false,
+  "pet_friendly": false,
+  "allows_children": true,
+  "is_capsule": false,
+  "children_note": "Agoda lists children of any age as welcome. Agoda adds: infants under 1 year stay free when sharing existing bedding; cot or crib availability depends on the room; children aged 1 must use an extra bed; extra beds may be requested from the property with possible extra charges. The property site mentions co-sleeping (bed-sharing) rules. The property site gives child age bands or child rates. The property site mentions age or child conditions for baths or dining facilities. Booking.com states children aged 6 and above are charged as adults. Booking.com lists cribs and extra beds as unavailable. Trip.com: Extra bed and crib policies may vary according to room type. Please refer to the room...",
+  "gender_policy": "mixed",
+  "cluster_scores": [
+    {
+      "cluster_id": "c052",
+      "extra_direct": false,
+      "extra_points": 2
+    }
+  ],
+  "base_score": {
+    "D": 24.4,
+    "C": 1.1,
+    "A": 20,
+    "F": 0,
+    "R": 7.7,
+    "total": 53.2,
+    "computed_on": "2026-12-18"
+  }
+}

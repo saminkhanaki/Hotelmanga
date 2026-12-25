@@ -1,0 +1,83 @@
+{
+  "id": "relabo-medical-spa-stay",
+  "type": "hotel",
+  "country": "JP",
+  "status": "verified",
+  "sources": [
+    {
+      "url": "https://www.agoda.com/relabo-medical-spa-stay/hotel/aomori-jp.html",
+      "supports": "Agoda property page: rooms, photos, rating, house rules and times|Maps place page: address, category, location and open status|property site: hotel information and policy pages|property site: pet and children rules|property site: pet and children rules",
+      "accessed": "2026-12-18"
+    },
+    {
+      "url": "https://www.google.com/maps/place/ReLabo+Medical+Spa+%26+Stay/@40.828832,140.7345622,17z/data=!3m1!4b1!4m6!3m5!1s0x5f9b9f0001c06a07:0x7f4f9e94ae2de56c!8m2!3d40.828832!4d140.7345622!16s%2Fg%2F11y6dgcnn9?hl=en",
+      "supports": "Agoda property page: rooms, photos, rating, house rules and times|Maps place page: address, category, location and open status|property site: hotel information and policy pages|property site: pet and children rules|property site: pet and children rules",
+      "accessed": "2026-12-18"
+    },
+    {
+      "url": "https://relabo.com/",
+      "supports": "Agoda property page: rooms, photos, rating, house rules and times|Maps place page: address, category, location and open status|property site: hotel information and policy pages|property site: pet and children rules|property site: pet and children rules",
+      "accessed": "2026-12-18"
+    },
+    {
+      "url": "https://relabo.com/rooms/",
+      "supports": "Agoda property page: rooms, photos, rating, house rules and times|Maps place page: address, category, location and open status|property site: hotel information and policy pages|property site: pet and children rules|property site: pet and children rules",
+      "accessed": "2026-12-18"
+    },
+    {
+      "url": "https://relabo.com/rooms/creative_room.php",
+      "supports": "Agoda property page: rooms, photos, rating, house rules and times|Maps place page: address, category, location and open status|property site: hotel information and policy pages|property site: pet and children rules|property site: pet and children rules",
+      "accessed": "2026-12-18"
+    }
+  ],
+  "verified_by": "Samin",
+  "verified_on": "2026-12-18",
+  "updated": "2026-12-18",
+  "notes": "Check-in from 15:00 / check-out until 11:00 (Agoda). 33.53 km from centre. Agoda lists pets as not allowed. Agoda plan check: Standard Cozy Double (Max 2 adults); children are accepted on the checked plan; children must use an extra bed on the checked plan. Agoda rating 9.4 from 3951 reviews. Booking.com and Trip.com property pages did not return a usable matching page when checked. Photo evidence: Sleek dark-wood design hotel with ocean-view bed suite, indoor/private baths, and a modern restaurant and lobby are visible.. Extra point: design theme",
+  "name_en": "ReLabo-Medical Spa&Stay-",
+  "categories": [
+    "anime-pilgrimage",
+    "character-themed"
+  ],
+  "prefecture": "Aomori",
+  "city": "Hirosaki",
+  "lat": 40.828832,
+  "lng": 140.7345622,
+  "coord_source": "maps-link",
+  "agoda_hotel_id": 54319939,
+  "guest_rating": {
+    "platform": "Agoda",
+    "score": 9.5,
+    "reviews": 1633,
+    "source_url": "https://www.agoda.com/relabo-medical-spa-stay/hotel/aomori-jp.html"
+  },
+  "booking": {
+    "booking_url": null,
+    "agoda_url": "https://www.agoda.com/relabo-medical-spa-stay/hotel/aomori-jp.html",
+    "trip_url": null,
+    "hotels_url": null
+  },
+  "anime_ids": [],
+  "listed_on_stay": false,
+  "pet_friendly": false,
+  "allows_children": true,
+  "is_capsule": false,
+  "children_note": "Agoda lists children of any age as welcome.",
+  "gender_policy": "mixed",
+  "cluster_scores": [
+    {
+      "cluster_id": "c048",
+      "extra_direct": false,
+      "extra_points": 1
+    }
+  ],
+  "base_score": {
+    "D": 18.2,
+    "C": 0,
+    "A": 0,
+    "F": 0,
+    "R": 15,
+    "total": 33.2,
+    "computed_on": "2026-12-18"
+  }
+}

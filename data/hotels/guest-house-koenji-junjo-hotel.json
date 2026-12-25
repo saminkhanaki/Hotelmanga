@@ -1,0 +1,75 @@
+{
+  "id": "guest-house-koenji-junjo-hotel",
+  "type": "hotel",
+  "country": "JP",
+  "status": "verified",
+  "sources": [
+    {
+      "url": "https://www.agoda.com/koenji-junjo-hotel_2/hotel/tokyo-jp.html",
+      "supports": "Agoda: photos/rating/times/house rules | Maps: address/category/location/open status | property site: pet/children rules",
+      "accessed": "2026-12-18"
+    },
+    {
+      "url": "https://www.google.com/maps/place/Koenji+Junjo+Hotel/@35.705262999999995,139.6530779,17z/data=!3m1!4b1!4m6!3m5!1s0x6018f2862db353c5:0x3a14874cfb1f719a!8m2!3d35.705262999999995!4d139.6530779!16s%2Fg%2F11f3twykdd?hl=en",
+      "supports": "Agoda: photos/rating/times/house rules | Maps: address/category/location/open status | property site: pet/children rules",
+      "accessed": "2026-12-18"
+    },
+    {
+      "url": "https://koenji-junjo-hotel.com/",
+      "supports": "Agoda: photos/rating/times/house rules | Maps: address/category/location/open status | property site: pet/children rules",
+      "accessed": "2026-12-18"
+    }
+  ],
+  "verified_by": "Samin",
+  "verified_on": "2026-12-18",
+  "updated": "2026-12-18",
+  "notes": "Check-in from 15:00 / check-out until 12:00 (Agoda). 0.51 km from centre. Agoda lists pets as not allowed. Agoda plan: Triple Room - Non-Smoking (Max 2 adults); children allowed on plan; extra bed required for children. Policy: Agoda and property site checked. Extra point: ordinary hotel",
+  "name_en": "Guest House Koenji Junjo Hotel",
+  "categories": [
+    "anime-pilgrimage",
+    "general"
+  ],
+  "prefecture": "Tokyo",
+  "city": "Suginami",
+  "lat": 35.705262999999995,
+  "lng": 139.6530779,
+  "coord_source": "maps-link",
+  "agoda_hotel_id": 4424090,
+  "guest_rating": {
+    "platform": "Agoda",
+    "score": 8.6,
+    "reviews": 307,
+    "source_url": "https://www.agoda.com/koenji-junjo-hotel_2/hotel/tokyo-jp.html"
+  },
+  "booking": {
+    "booking_url": null,
+    "agoda_url": "https://www.agoda.com/koenji-junjo-hotel_2/hotel/tokyo-jp.html",
+    "trip_url": null,
+    "hotels_url": null
+  },
+  "anime_ids": [
+    "weathering-with-you"
+  ],
+  "listed_on_stay": false,
+  "pet_friendly": false,
+  "allows_children": true,
+  "is_capsule": false,
+  "children_note": "Agoda states children older than 3 years are welcome.",
+  "gender_policy": "mixed",
+  "cluster_scores": [
+    {
+      "cluster_id": "c042",
+      "extra_direct": false,
+      "extra_points": 0
+    }
+  ],
+  "base_score": {
+    "D": 42.1,
+    "C": 10.1,
+    "A": 11.2,
+    "F": 0,
+    "R": 9.4,
+    "total": 72.9,
+    "computed_on": "2026-12-18"
+  }
+}

@@ -1,0 +1,81 @@
+{
+  "id": "kurashiki-station-hotel",
+  "type": "hotel",
+  "country": "JP",
+  "status": "verified",
+  "sources": [
+    {
+      "url": "https://www.agoda.com/kurashiki-station-hotel/hotel/kurashiki-jp.html",
+      "supports": "Agoda: ID/rating/reviews/rules|Maps: location/status|site: policies|Booking: policies",
+      "accessed": "2026-12-18"
+    },
+    {
+      "url": "https://www.google.com/maps/place/Kurashiki+Station+Hotel/@34.600131499999996,133.7676457,17z/data=!3m1!4b1!4m6!3m5!1s0x35515646b017d0bb:0x74224523af7efec5!8m2!3d34.600131499999996!4d133.7676457!16s%2Fg%2F11bc892b9_?hl=en",
+      "supports": "Agoda: ID/rating/reviews/rules|Maps: location/status|site: policies|Booking: policies",
+      "accessed": "2026-12-18"
+    },
+    {
+      "url": "https://www.kurashiki-sh.co.jp/",
+      "supports": "Agoda: ID/rating/reviews/rules|Maps: location/status|site: policies|Booking: policies",
+      "accessed": "2026-12-18"
+    },
+    {
+      "url": "https://www.booking.com/hotel/jp/kurashiki-station.html",
+      "supports": "Agoda: ID/rating/reviews/rules|Maps: location/status|site: policies|Booking: policies",
+      "accessed": "2026-12-18"
+    }
+  ],
+  "verified_by": "Samin",
+  "verified_on": "2026-12-18",
+  "updated": "2026-12-18",
+  "notes": "Check-in from 15:00 / out 10:00 (Agoda). 8.55 km from centre. Pets not allowed (Agoda). Booking: no pets. Plan: some plans exclude kids; age 0 free on plan; extra bed needed. Booking.com checked; Trip.com unmatched. Extra point: ordinary hotel",
+  "name_en": "Kurashiki Station Hotel",
+  "name_jp": "倉敷ステーションホテル",
+  "categories": [
+    "anime-pilgrimage",
+    "general"
+  ],
+  "prefecture": "Okayama",
+  "city": "Kurashiki",
+  "lat": 34.600131499999996,
+  "lng": 133.7676457,
+  "coord_source": "maps-link",
+  "agoda_hotel_id": 517560,
+  "guest_rating": {
+    "platform": "Agoda",
+    "score": 7.4,
+    "reviews": 1623,
+    "source_url": "https://www.agoda.com/kurashiki-station-hotel/hotel/kurashiki-jp.html"
+  },
+  "booking": {
+    "booking_url": null,
+    "agoda_url": "https://www.agoda.com/kurashiki-station-hotel/hotel/kurashiki-jp.html",
+    "trip_url": null,
+    "hotels_url": null
+  },
+  "anime_ids": [
+    "suzume"
+  ],
+  "listed_on_stay": false,
+  "pet_friendly": false,
+  "allows_children": true,
+  "is_capsule": false,
+  "children_note": "Agoda: all ages welcome. The property FAQ says infants may co-sleep at no extra charge.",
+  "gender_policy": "mixed",
+  "cluster_scores": [
+    {
+      "cluster_id": "c072",
+      "extra_direct": false,
+      "extra_points": 0
+    }
+  ],
+  "base_score": {
+    "D": 30.7,
+    "C": 1.5,
+    "A": 20,
+    "F": 0,
+    "R": 6,
+    "total": 58.2,
+    "computed_on": "2026-12-18"
+  }
+}

@@ -1,0 +1,75 @@
+{
+  "id": "jodogahama-park-hotel",
+  "type": "hotel",
+  "country": "JP",
+  "status": "verified",
+  "sources": [
+    {
+      "url": "https://www.agoda.com/jodogahama-park-hotel_2/hotel/miyako-jp.html",
+      "supports": "Agoda: photos/rating/times/house rules | Maps: address/category/location/open status | property site: pet/children rules",
+      "accessed": "2026-12-18"
+    },
+    {
+      "url": "https://www.google.com/maps/place/The+Park+Hotel+Jodogahama/@39.6496931,141.97846579999998,17z/data=!3m1!4b1!4m6!3m5!1s0x5f85cb5b370611fd:0x7006d55bc0cd770b!8m2!3d39.6496931!4d141.97846579999998!16s%2Fg%2F1tcvbq3n?hl=en",
+      "supports": "Agoda: photos/rating/times/house rules | Maps: address/category/location/open status | property site: pet/children rules",
+      "accessed": "2026-12-18"
+    },
+    {
+      "url": "https://www.jodo-ph.jp/",
+      "supports": "Agoda: photos/rating/times/house rules | Maps: address/category/location/open status | property site: pet/children rules",
+      "accessed": "2026-12-18"
+    }
+  ],
+  "verified_by": "Samin",
+  "verified_on": "2026-12-18",
+  "updated": "2026-12-18",
+  "notes": "Check-in from 15:00 / check-out until 10:00 (Agoda). 22.11 km from centre. The property site advertises dedicated dog stay rooms with a private dog run and asks that dogs remain in the room during buffet meals; Agoda lists pets as allowed on request. Dog size, number and fee were not stated on the opened pages. Agoda plan: Japanese-Style Room 10 Tatami Pine Forest Side (Max 2 adults); children allowed on plan; extra bed required for children. Policy: Agoda and property site checked. Extra point: ryokan",
+  "name_en": "Jodogahama Park Hotel",
+  "categories": [
+    "anime-pilgrimage",
+    "ryokan"
+  ],
+  "prefecture": "Iwate",
+  "city": "Yamada",
+  "lat": 39.6496931,
+  "lng": 141.97846579999998,
+  "coord_source": "maps-link",
+  "agoda_hotel_id": 35530088,
+  "guest_rating": {
+    "platform": "Agoda",
+    "score": 8.9,
+    "reviews": 301,
+    "source_url": "https://www.agoda.com/jodogahama-park-hotel_2/hotel/miyako-jp.html"
+  },
+  "booking": {
+    "booking_url": null,
+    "agoda_url": "https://www.agoda.com/jodogahama-park-hotel_2/hotel/miyako-jp.html",
+    "trip_url": null,
+    "hotels_url": null
+  },
+  "anime_ids": [
+    "suzume"
+  ],
+  "listed_on_stay": false,
+  "pet_friendly": true,
+  "allows_children": true,
+  "is_capsule": false,
+  "children_note": "Agoda lists children of any age as welcome.",
+  "gender_policy": "mixed",
+  "cluster_scores": [
+    {
+      "cluster_id": "c043",
+      "extra_direct": false,
+      "extra_points": 2
+    }
+  ],
+  "base_score": {
+    "D": 23.9,
+    "C": 0,
+    "A": 0,
+    "F": 0,
+    "R": 12.4,
+    "total": 36.4,
+    "computed_on": "2026-12-18"
+  }
+}

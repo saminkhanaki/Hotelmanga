@@ -1,0 +1,75 @@
+{
+  "id": "nest-hotel-matsuyama",
+  "type": "hotel",
+  "country": "JP",
+  "status": "verified",
+  "sources": [
+    {
+      "url": "https://www.agoda.com/nest-hotel-matsuyama/hotel/matsuyama-jp.html",
+      "supports": "Agoda: photos/rating/times/house rules | Maps: address/category/location/open status | property site: pet/children rules",
+      "accessed": "2026-12-18"
+    },
+    {
+      "url": "https://www.google.com/maps/place/nest+Hotel+Matsuyama/@33.839840599999995,132.7748045,17z/data=!3m1!4b1!4m6!3m5!1s0x354fe5ef481e9827:0xf32e689136afccc7!8m2!3d33.839840599999995!4d132.7748045!16s%2Fg%2F11b7vycjxq?hl=en",
+      "supports": "Agoda: photos/rating/times/house rules | Maps: address/category/location/open status | property site: pet/children rules",
+      "accessed": "2026-12-18"
+    },
+    {
+      "url": "https://matsuyama.nesthotel.co.jp/sp/",
+      "supports": "Agoda: photos/rating/times/house rules | Maps: address/category/location/open status | property site: pet/children rules",
+      "accessed": "2026-12-18"
+    }
+  ],
+  "verified_by": "Samin",
+  "verified_on": "2026-12-18",
+  "updated": "2026-12-18",
+  "notes": "Check-in from 15:00 / check-out until 11:00 (Agoda). 1.62 km from centre. Agoda lists pets as not allowed. Service animals are welcome; ordinary pets are not. Agoda plan check: no bookable plan returned. Policy: Agoda and property site checked. Extra point: ordinary hotel",
+  "name_en": "Nest Hotel Matsuyama",
+  "categories": [
+    "anime-pilgrimage",
+    "general"
+  ],
+  "prefecture": "Ehime",
+  "city": "Matsuyama",
+  "lat": 33.839840599999995,
+  "lng": 132.7748045,
+  "coord_source": "maps-link",
+  "agoda_hotel_id": 868101,
+  "guest_rating": {
+    "platform": "Agoda",
+    "score": 8.1,
+    "reviews": 7022,
+    "source_url": "https://www.agoda.com/nest-hotel-matsuyama/hotel/matsuyama-jp.html"
+  },
+  "booking": {
+    "booking_url": null,
+    "agoda_url": "https://www.agoda.com/nest-hotel-matsuyama/hotel/matsuyama-jp.html",
+    "trip_url": null,
+    "hotels_url": null
+  },
+  "anime_ids": [
+    "spirited-away"
+  ],
+  "listed_on_stay": false,
+  "pet_friendly": false,
+  "allows_children": true,
+  "is_capsule": false,
+  "children_note": "Agoda lists children of any age as welcome.",
+  "gender_policy": "mixed",
+  "cluster_scores": [
+    {
+      "cluster_id": "c039",
+      "extra_direct": false,
+      "extra_points": 0
+    }
+  ],
+  "base_score": {
+    "D": 34.2,
+    "C": 2.7,
+    "A": 8,
+    "F": 0,
+    "R": 9,
+    "total": 53.9,
+    "computed_on": "2026-12-18"
+  }
+}

@@ -1,0 +1,85 @@
+{
+  "id": "shiroiya-hotel",
+  "type": "hotel",
+  "country": "JP",
+  "status": "verified",
+  "sources": [
+    {
+      "url": "https://www.agoda.com/shiroiya-hotel/hotel/kusatsu-jp.html",
+      "supports": "Agoda: rooms/photos/rating/rules/times|Maps: address/category/location/open status|property site: hotel info and policies|Booking.com: house rules/pet/child rules|Trip.com: pet/child rules",
+      "accessed": "2026-12-18"
+    },
+    {
+      "url": "https://www.google.com/maps/place/Shiroiya+Hotel/@36.3901718,139.0700525,17z/data=!3m1!4b1!4m6!3m5!1s0x601ef31c94abb599:0x99ecc39988fa39f7!8m2!3d36.3901718!4d139.0700525!16s%2Fg%2F11f3xhdc8k?hl=en",
+      "supports": "Agoda: rooms/photos/rating/rules/times|Maps: address/category/location/open status|property site: hotel info and policies|Booking.com: house rules/pet/child rules|Trip.com: pet/child rules",
+      "accessed": "2026-12-18"
+    },
+    {
+      "url": "https://www.shiroiya.com/",
+      "supports": "Agoda: rooms/photos/rating/rules/times|Maps: address/category/location/open status|property site: hotel info and policies|Booking.com: house rules/pet/child rules|Trip.com: pet/child rules",
+      "accessed": "2026-12-18"
+    },
+    {
+      "url": "https://www.booking.com/hotel/jp/shiroiya.html?lang=en-us",
+      "supports": "Agoda: rooms/photos/rating/rules/times|Maps: address/category/location/open status|property site: hotel info and policies|Booking.com: house rules/pet/child rules|Trip.com: pet/child rules",
+      "accessed": "2026-12-18"
+    },
+    {
+      "url": "https://www.trip.com/hotels/maebashi-hotel-detail-71939713/shiroiya-hotel",
+      "supports": "Agoda: rooms/photos/rating/rules/times|Maps: address/category/location/open status|property site: hotel info and policies|Booking.com: house rules/pet/child rules|Trip.com: pet/child rules",
+      "accessed": "2026-12-18"
+    }
+  ],
+  "verified_by": "Samin",
+  "verified_on": "2026-12-18",
+  "updated": "2026-12-18",
+  "notes": "Check-in from 15:00 / check-out until 11:00 (Agoda). 18.00 km from centre. The property site states pets are not accepted for stays; the property-site rule is used. Booking.com also states pets are not allowed. Trip.com also states pets are not allowed. Agoda plan check: Superior (Max 2 adults); the property rule bars children so plan child flags are not used. Booking.com and Trip.com checked. Extra point: design theme",
+  "name_en": "Shiroiya Hotel",
+  "categories": [
+    "anime-pilgrimage",
+    "character-themed"
+  ],
+  "prefecture": "Gunma",
+  "city": "Shibukawa",
+  "lat": 36.3901718,
+  "lng": 139.0700525,
+  "coord_source": "maps-link",
+  "agoda_hotel_id": 61734544,
+  "guest_rating": {
+    "platform": "Agoda",
+    "score": 9.3,
+    "reviews": 47,
+    "source_url": "https://www.agoda.com/shiroiya-hotel/hotel/kusatsu-jp.html"
+  },
+  "booking": {
+    "booking_url": null,
+    "agoda_url": "https://www.agoda.com/shiroiya-hotel/hotel/kusatsu-jp.html",
+    "trip_url": null,
+    "hotels_url": null
+  },
+  "anime_ids": [
+    "spirited-away"
+  ],
+  "listed_on_stay": false,
+  "pet_friendly": false,
+  "allows_children": false,
+  "is_capsule": false,
+  "children_note": "Agoda states that children are not allowed at this property. The property site mentions co-sleeping (bed-sharing) rules. The property site mentions crib or baby-bed information. The property site gives child age bands or child rates. Booking.com lists children as not allowed. Booking.com lists cribs and extra beds as unavailable. Booking.com fine print: The fine print Must-know information for guests at this property See availability Children aged 12 and under are not allowed in the restaurant. Trip.com lists children as not permitted to stay. Trip.com: Extra bed and crib policies may vary according to room type. Please refer to the room type details for more information.",
+  "gender_policy": "mixed",
+  "cluster_scores": [
+    {
+      "cluster_id": "c050",
+      "extra_direct": false,
+      "extra_points": 1
+    }
+  ],
+  "base_score": {
+    "D": 26,
+    "C": 0,
+    "A": 0,
+    "F": 0,
+    "R": 10.4,
+    "total": 36.4,
+    "computed_on": "2026-12-18"
+  }
+}

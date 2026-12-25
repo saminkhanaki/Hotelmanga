@@ -17,7 +17,7 @@
   ],
   "verified_by": "Samin",
   "verified_on": "2026-12-03",
-  "updated": "2026-12-05",
+  "updated": "2026-12-21",
   "name_en": "Rekishi-no-Yado Kanaguya",
   "name_jp": "",
   "categories": [
@@ -62,15 +62,20 @@
     }
   ],
   "notes": "Nearby (from page): Jigokudani Snow Monkey Park (40–60 min walk) · Shiga Kogen highlands · Zenkoji Temple (Nagano City) Listing tagline from stay.html: Spirited Away · The Labyrinthine Corridors Page tags: Spirited Away anime_ids and location_ids are filled in 2-m3 and 2-m6. [coords] Coordinates from OpenStreetMap; Google Maps agrees within 22 m (2-m4 check).",
+  "planner_hidden_reason": "No guest rating or review count (Samin 2026-12-17): hidden from the planner, still shown on the public site.",
+  "guest_rating": {
+    "platform": "Agoda",
+    "score": 8.9,
+    "reviews": 57,
+    "source_url": "https://www.agoda.com/rekishi-no-yado-kanaguya_2/hotel/nagano-jp.html"
+  },
   "base_score": {
     "D": 26.9,
     "C": 1.5,
     "A": 8,
     "F": 0,
-    "R": 0,
-    "total": 36.4,
-    "computed_on": "2026-12-17"
-  },
-  "planner_eligible": false,
-  "planner_hidden_reason": "No guest rating or review count (Samin 2026-12-17): hidden from the planner, still shown on the public site."
+    "R": 9.5,
+    "total": 46,
+    "computed_on": "2026-12-21"
+  }
 }

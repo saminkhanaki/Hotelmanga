@@ -1,0 +1,69 @@
+{
+  "id": "hotel-famitic-nikko",
+  "type": "hotel",
+  "country": "JP",
+  "status": "verified",
+  "sources": [
+    {
+      "url": "https://www.google.com/maps/place/Hotel+Famitic+Nikko+Station/@36.747795599999996,139.6169504,17z/data=!3m1!4b1!4m6!3m5!1s0x601fa0d1d275f7ff:0x7ef654b49fb172a7!8m2!3d36.747795599999996!4d139.6169504!16s%2Fg%2F11f4wsx6xh?hl=en",
+      "supports": "Google Maps place page: address and location | Agoda: rating and reviews (live page checked 2026-12-22) | children policy research 2026-12-22",
+      "accessed": "2026-12-22"
+    },
+    {
+      "url": "https://www.agoda.com/partners/partnersearch.aspx?hid=4635947",
+      "supports": "Google Maps place page: address and location | Agoda: rating and reviews (live page checked 2026-12-22) | children policy research 2026-12-22",
+      "accessed": "2026-12-22"
+    }
+  ],
+  "verified_by": "Samin (delegated to Claude)",
+  "verified_on": "2026-12-22",
+  "updated": "2026-12-22",
+  "name_en": "Hotel Famitic Nikko",
+  "categories": [
+    "anime-pilgrimage",
+    "general"
+  ],
+  "prefecture": "Tochigi",
+  "city": "Nikko",
+  "lat": 36.747795599999996,
+  "lng": 139.6169504,
+  "coord_source": "maps-link",
+  "agoda_hotel_id": 4635947,
+  "guest_rating": {
+    "platform": "Agoda",
+    "score": 8.5,
+    "reviews": 2319,
+    "source_url": "https://www.agoda.com/partners/partnersearch.aspx?hid=4635947"
+  },
+  "booking": {
+    "booking_url": null,
+    "agoda_url": "https://www.agoda.com/partners/partnersearch.aspx?hid=4635947",
+    "trip_url": null,
+    "hotels_url": null
+  },
+  "anime_ids": [
+    "demon-slayer"
+  ],
+  "listed_on_stay": false,
+  "allows_children": true,
+  "is_capsule": false,
+  "children_note": "Children of all ages accepted (Trip.com, Klook, Booking.com, Agoda). Booking.com charges children 8+ as adults; Agoda lists a JPY 2,160 co-sleeping fee for ages 0-3. No cribs or extra beds.",
+  "gender_policy": "mixed",
+  "cluster_scores": [
+    {
+      "cluster_id": "c044",
+      "extra_direct": false
+    }
+  ],
+  "base_score": {
+    "D": 28.9,
+    "C": 0,
+    "A": 0,
+    "F": 0,
+    "R": 10.7,
+    "total": 39.6,
+    "computed_on": "2026-12-22"
+  },
+  "pet_friendly": false,
+  "notes": "Pets and children rechecked 2026-12-23."
+}

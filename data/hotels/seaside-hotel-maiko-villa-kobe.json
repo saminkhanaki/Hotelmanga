@@ -1,0 +1,95 @@
+{
+  "id": "seaside-hotel-maiko-villa-kobe",
+  "type": "hotel",
+  "country": "JP",
+  "status": "verified",
+  "sources": [
+    {
+      "url": "https://www.agoda.com/seaside-hotel-maiko-villa-kobe/hotel/kobe-jp.html",
+      "supports": "Agoda: photos/rating/rules/times|Maps: address/location/open status|site: hotel info/policies|site: pet/child rules|site: pet/child rules|Booking: pet/child rules|Trip: pet/child rules",
+      "accessed": "2026-12-18"
+    },
+    {
+      "url": "https://www.google.com/maps/place/Seaside+Hotel+Maiko+Villa+Kobe/@34.6317605,135.0387774,17z/data=!3m1!4b1!4m6!3m5!1s0x600083cae66559d3:0xd24512fd14c9afc8!8m2!3d34.6317605!4d135.0387774!16s%2Fg%2F12176gy9?hl=en",
+      "supports": "Agoda: photos/rating/rules/times|Maps: address/location/open status|site: hotel info/policies|site: pet/child rules|site: pet/child rules|Booking: pet/child rules|Trip: pet/child rules",
+      "accessed": "2026-12-18"
+    },
+    {
+      "url": "https://maikovilla.co.jp/",
+      "supports": "Agoda: photos/rating/rules/times|Maps: address/location/open status|site: hotel info/policies|site: pet/child rules|site: pet/child rules|Booking: pet/child rules|Trip: pet/child rules",
+      "accessed": "2026-12-18"
+    },
+    {
+      "url": "https://maikovilla.co.jp/room/comfortfloor/",
+      "supports": "Agoda: photos/rating/rules/times|Maps: address/location/open status|site: hotel info/policies|site: pet/child rules|site: pet/child rules|Booking: pet/child rules|Trip: pet/child rules",
+      "accessed": "2026-12-18"
+    },
+    {
+      "url": "https://maikovilla.co.jp/facilities/",
+      "supports": "Agoda: photos/rating/rules/times|Maps: address/location/open status|site: hotel info/policies|site: pet/child rules|site: pet/child rules|Booking: pet/child rules|Trip: pet/child rules",
+      "accessed": "2026-12-18"
+    },
+    {
+      "url": "https://www.booking.com/hotel/jp/seaside-maiko-villa-kobe.html",
+      "supports": "Agoda: photos/rating/rules/times|Maps: address/location/open status|site: hotel info/policies|site: pet/child rules|site: pet/child rules|Booking: pet/child rules|Trip: pet/child rules",
+      "accessed": "2026-12-18"
+    },
+    {
+      "url": "https://www.trip.com/hotels/kobe-hotel-detail-2804070/seaside-hotel-maiko-villa-kobe",
+      "supports": "Agoda: photos/rating/rules/times|Maps: address/location/open status|site: hotel info/policies|site: pet/child rules|site: pet/child rules|Booking: pet/child rules|Trip: pet/child rules",
+      "accessed": "2026-12-18"
+    }
+  ],
+  "verified_by": "Samin",
+  "verified_on": "2026-12-18",
+  "updated": "2026-12-18",
+  "notes": "Check-in from 15:00 / check-out until 11:00 (Agoda). 7.16 km from centre. Agoda lists pets as not allowed. Service animals are welcome; ordinary pets are not. Booking.com also states pets are not allowed. Trip.com also states pets are not allowed. Agoda plan: Main Building Standard Triple - Ocean View, Non-Smoking (Max 3 adults); children accepted; extra bed required. Booking.com and Trip.com checked. Extra point: ordinary hotel",
+  "name_en": "Seaside Hotel Maiko Villa Kobe",
+  "categories": [
+    "anime-pilgrimage",
+    "general"
+  ],
+  "prefecture": "Hyogo",
+  "city": "Awaji",
+  "lat": 34.6317605,
+  "lng": 135.0387774,
+  "coord_source": "maps-link",
+  "agoda_hotel_id": 104129,
+  "guest_rating": {
+    "platform": "Agoda",
+    "score": 8.6,
+    "reviews": 3001,
+    "source_url": "https://www.agoda.com/seaside-hotel-maiko-villa-kobe/hotel/kobe-jp.html"
+  },
+  "booking": {
+    "booking_url": null,
+    "agoda_url": "https://www.agoda.com/seaside-hotel-maiko-villa-kobe/hotel/kobe-jp.html",
+    "trip_url": null,
+    "hotels_url": null
+  },
+  "anime_ids": [
+    "naruto"
+  ],
+  "listed_on_stay": false,
+  "pet_friendly": false,
+  "allows_children": true,
+  "is_capsule": false,
+  "children_note": "Agoda states children older than 12 years are welcome. The property site mentions co-sleeping (bed-sharing) rules. The property site mentions free or reduced rates for young children. The property site gives child age bands or child rates.",
+  "gender_policy": "mixed",
+  "cluster_scores": [
+    {
+      "cluster_id": "c059",
+      "extra_direct": false,
+      "extra_points": 0
+    }
+  ],
+  "base_score": {
+    "D": 31.4,
+    "C": 0.6,
+    "A": 20,
+    "F": 0,
+    "R": 11.1,
+    "total": 63.2,
+    "computed_on": "2026-12-18"
+  }
+}

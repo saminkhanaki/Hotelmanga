@@ -1,0 +1,85 @@
+{
+  "id": "hotel-route-inn-yaita",
+  "type": "hotel",
+  "country": "JP",
+  "status": "verified",
+  "sources": [
+    {
+      "url": "https://www.agoda.com/hotel-route-inn-yaita/hotel/nasushiobara-jp.html",
+      "supports": "Agoda property page: rooms, photos, rating, house rules and times|Maps place page: address, category, location and open status|property site: hotel information and policy pages|property site: pet and children rules|property site: pet and children rules",
+      "accessed": "2026-12-18"
+    },
+    {
+      "url": "https://www.google.com/maps/place/Hotel+Route+Inn+Yaita/@36.8025911,139.9420753,17z/data=!3m1!4b1!4m6!3m5!1s0x601f7ecea0cce6ed:0x10fe76f82ad928f4!8m2!3d36.8025911!4d139.9420753!16s%2Fg%2F11b7zty8n4?hl=en",
+      "supports": "Agoda property page: rooms, photos, rating, house rules and times|Maps place page: address, category, location and open status|property site: hotel information and policy pages|property site: pet and children rules|property site: pet and children rules",
+      "accessed": "2026-12-18"
+    },
+    {
+      "url": "https://www.route-inn.co.jp/hotel_list/tochigi/index_hotel_id_629/",
+      "supports": "Agoda property page: rooms, photos, rating, house rules and times|Maps place page: address, category, location and open status|property site: hotel information and policy pages|property site: pet and children rules|property site: pet and children rules",
+      "accessed": "2026-12-18"
+    },
+    {
+      "url": "https://www.route-inn.co.jp/faq/",
+      "supports": "Agoda property page: rooms, photos, rating, house rules and times|Maps place page: address, category, location and open status|property site: hotel information and policy pages|property site: pet and children rules|property site: pet and children rules",
+      "accessed": "2026-12-18"
+    },
+    {
+      "url": "https://www.route-inn.co.jp/stay/stay_travel.php",
+      "supports": "Agoda property page: rooms, photos, rating, house rules and times|Maps place page: address, category, location and open status|property site: hotel information and policy pages|property site: pet and children rules|property site: pet and children rules",
+      "accessed": "2026-12-18"
+    }
+  ],
+  "verified_by": "Samin",
+  "verified_on": "2026-12-18",
+  "updated": "2026-12-18",
+  "notes": "Check-in from 15:00 / check-out until 10:00 (Agoda). 34.41 km from centre. The property site states pets are not accepted for stays; the property-site rule is used. Agoda plan check: Comfort Single Room - Non-Smoking (Max 1 adult); children are not accepted on the checked plans; children must use an extra bed on the checked plan. Agoda rating 8.2 from 220 reviews. Booking.com and Trip.com property pages did not return a usable matching page when checked. Photo evidence: Exterior, lobby, restaurant and front desk views only, showing modern Western-style hotel with no pods, tatami or manga.. Extra point: ordinary hotel",
+  "name_en": "Hotel Route Inn Yaita",
+  "categories": [
+    "anime-pilgrimage",
+    "general"
+  ],
+  "prefecture": "Ibaraki",
+  "city": "Daigo",
+  "lat": 36.8025911,
+  "lng": 139.9420753,
+  "coord_source": "maps-link",
+  "agoda_hotel_id": 936714,
+  "guest_rating": {
+    "platform": "Agoda",
+    "score": 8.2,
+    "reviews": 183,
+    "source_url": "https://www.agoda.com/hotel-route-inn-yaita/hotel/nasushiobara-jp.html"
+  },
+  "booking": {
+    "booking_url": null,
+    "agoda_url": "https://www.agoda.com/hotel-route-inn-yaita/hotel/nasushiobara-jp.html",
+    "trip_url": null,
+    "hotels_url": null
+  },
+  "anime_ids": [
+    "girls-und-panzer"
+  ],
+  "listed_on_stay": false,
+  "pet_friendly": false,
+  "allows_children": true,
+  "is_capsule": false,
+  "children_note": "Agoda lists children of any age as welcome. Agoda adds: infants under 1 year stay free when sharing existing bedding; cot or crib availability depends on the room; children aged 1 stay free when sharing existing bedding; extra beds may be requested from the property with possible extra charges. The property site mentions co-sleeping (bed-sharing) rules. The property site mentions free or reduced rates for young children. The property site gives child age bands or child rates.",
+  "gender_policy": "mixed",
+  "cluster_scores": [
+    {
+      "cluster_id": "c046",
+      "extra_direct": false,
+      "extra_points": 0
+    }
+  ],
+  "base_score": {
+    "D": 24.9,
+    "C": 0,
+    "A": 0,
+    "F": 0,
+    "R": 8.9,
+    "total": 33.8,
+    "computed_on": "2026-12-18"
+  }
+}

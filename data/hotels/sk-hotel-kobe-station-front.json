@@ -1,0 +1,90 @@
+{
+  "id": "sk-hotel-kobe-station-front",
+  "type": "hotel",
+  "country": "JP",
+  "status": "verified",
+  "sources": [
+    {
+      "url": "https://www.agoda.com/sk-hotel/hotel/kobe-jp.html",
+      "supports": "Agoda: photos/rating/rules/times|Maps: address/location/open status|site: hotel info/policies|site: pet/child rules|site: pet/child rules|Booking: pet/child rules",
+      "accessed": "2026-12-18"
+    },
+    {
+      "url": "https://www.google.com/maps/place/SK+HOTEL+%E7%A5%9E%E6%88%B8%E9%A7%85%E5%89%8D/@34.679598299999995,135.1758444,17z/data=!3m1!4b1!4m6!3m5!1s0x60008f1c6e3c5c99:0x83535c0037537ded!8m2!3d34.679598299999995!4d135.1758444!16s%2Fg%2F11tx1ldlq8?hl=en",
+      "supports": "Agoda: photos/rating/rules/times|Maps: address/location/open status|site: hotel info/policies|site: pet/child rules|site: pet/child rules|Booking: pet/child rules",
+      "accessed": "2026-12-18"
+    },
+    {
+      "url": "https://skhotel-group.com/kobe-st/",
+      "supports": "Agoda: photos/rating/rules/times|Maps: address/location/open status|site: hotel info/policies|site: pet/child rules|site: pet/child rules|Booking: pet/child rules",
+      "accessed": "2026-12-18"
+    },
+    {
+      "url": "https://skhotel-group.com/kobe-st/faq/",
+      "supports": "Agoda: photos/rating/rules/times|Maps: address/location/open status|site: hotel info/policies|site: pet/child rules|site: pet/child rules|Booking: pet/child rules",
+      "accessed": "2026-12-18"
+    },
+    {
+      "url": "https://skhotel-group.com/kobe-st/access/",
+      "supports": "Agoda: photos/rating/rules/times|Maps: address/location/open status|site: hotel info/policies|site: pet/child rules|site: pet/child rules|Booking: pet/child rules",
+      "accessed": "2026-12-18"
+    },
+    {
+      "url": "https://www.booking.com/hotel/jp/sk-shen-hu-yi-qian.html",
+      "supports": "Agoda: photos/rating/rules/times|Maps: address/location/open status|site: hotel info/policies|site: pet/child rules|site: pet/child rules|Booking: pet/child rules",
+      "accessed": "2026-12-18"
+    }
+  ],
+  "verified_by": "Samin",
+  "verified_on": "2026-12-18",
+  "updated": "2026-12-18",
+  "notes": "Check-in from 15:00 / check-out until 11:00 (Agoda). 19.71 km from centre. Agoda lists pets as not allowed. Service animals are welcome; ordinary pets are not. Booking.com also states pets are not allowed. Agoda plan: Deluxe Twin room, Non-smoking (Max 2 adults); some checked plans exclude children.; extra bed required.. Booking.com checked; Trip.com unmatched. Extra point: ordinary hotel",
+  "name_en": "SK Hotel Kobe Station Front",
+  "categories": [
+    "anime-pilgrimage",
+    "general"
+  ],
+  "prefecture": "Hyogo",
+  "city": "Awaji",
+  "lat": 34.679598299999995,
+  "lng": 135.1758444,
+  "coord_source": "maps-link",
+  "agoda_hotel_id": 38265042,
+  "guest_rating": {
+    "platform": "Agoda",
+    "score": 9,
+    "reviews": 3221,
+    "source_url": "https://www.agoda.com/sk-hotel/hotel/kobe-jp.html"
+  },
+  "booking": {
+    "booking_url": null,
+    "agoda_url": "https://www.agoda.com/sk-hotel/hotel/kobe-jp.html",
+    "trip_url": null,
+    "hotels_url": null
+  },
+  "anime_ids": [
+    "naruto"
+  ],
+  "listed_on_stay": false,
+  "pet_friendly": false,
+  "allows_children": true,
+  "is_capsule": false,
+  "children_note": "Agoda lists children of any age as welcome. Agoda adds: infants under 1 year stay free when sharing existing bedding; cot or crib availability depends on the room; children aged 1 must use an extra bed; extra beds may be requested from the property with possible extra charges.",
+  "gender_policy": "mixed",
+  "cluster_scores": [
+    {
+      "cluster_id": "c059",
+      "extra_direct": false,
+      "extra_points": 0
+    }
+  ],
+  "base_score": {
+    "D": 25.1,
+    "C": 0,
+    "A": 0,
+    "F": 0,
+    "R": 12.9,
+    "total": 38,
+    "computed_on": "2026-12-18"
+  }
+}

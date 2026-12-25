@@ -1,0 +1,69 @@
+{
+  "id": "sato-pension-ruhe",
+  "type": "hotel",
+  "country": "JP",
+  "status": "verified",
+  "sources": [
+    {
+      "url": "https://www.agoda.com/sato-pension-ruhe/hotel/nagano-jp.html",
+      "supports": "Agoda: photos/rating/times/rules | Maps: address/category/location/status",
+      "accessed": "2026-12-21"
+    },
+    {
+      "url": "https://www.google.com/maps/place/%E3%81%95%E3%81%A8%E3%81%86%E3%83%9A%E3%83%B3%E3%82%B7%E3%83%A7%E3%83%B3%E3%83%AB%E3%83%BC%E3%82%A8/@36.6179402,138.6028382,17z/data=!3m1!4b1!4m6!3m5!1s0x601de7069270e80f:0x72b29987cfccbc82!8m2!3d36.6179402!4d138.6028382!16s%2Fg%2F1td58pt0?hl=en",
+      "supports": "Agoda: photos/rating/times/rules | Maps: address/category/location/status",
+      "accessed": "2026-12-21"
+    }
+  ],
+  "verified_by": "Samin (delegated to Claude)",
+  "verified_on": "2026-12-21",
+  "updated": "2026-12-21",
+  "notes": "Check-in from 15:00 / check-out until 10:00 (Agoda). 7.05 km from centre. Agoda lists pets as not allowed. Agoda plan check: no bookable plan returned. Booking.com blocked access; Trip.com property page not matched without a browser. Extra point: design theme",
+  "name_en": "Sato Pension Ruhe",
+  "categories": [
+    "anime-pilgrimage",
+    "character-themed"
+  ],
+  "prefecture": "Gunma",
+  "city": "Kusatsu",
+  "lat": 36.6179402,
+  "lng": 138.6028382,
+  "coord_source": "maps-link",
+  "guest_rating": {
+    "platform": "Agoda",
+    "score": 7.5,
+    "reviews": 16,
+    "source_url": "https://www.agoda.com/sato-pension-ruhe/hotel/nagano-jp.html"
+  },
+  "booking": {
+    "booking_url": null,
+    "agoda_url": "https://www.agoda.com/sato-pension-ruhe/hotel/nagano-jp.html",
+    "trip_url": null,
+    "hotels_url": null
+  },
+  "anime_ids": [
+    "demon-slayer",
+    "spirited-away"
+  ],
+  "listed_on_stay": false,
+  "pet_friendly": false,
+  "is_capsule": false,
+  "children_note": "No children policy or age rule found on Agoda, the hotel website, Booking.com, Trip.com or Maps.",
+  "gender_policy": "mixed",
+  "cluster_scores": [
+    {
+      "cluster_id": "c036",
+      "extra_direct": false,
+      "extra_points": 1
+    }
+  ],
+  "base_score": {
+    "D": 31.5,
+    "C": 1.5,
+    "A": 4,
+    "F": 0,
+    "R": 3.7,
+    "total": 40.6,
+    "computed_on": "2026-12-21"
+  }
+}

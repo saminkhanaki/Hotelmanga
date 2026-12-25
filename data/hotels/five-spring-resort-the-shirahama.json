@@ -1,0 +1,93 @@
+{
+  "id": "five-spring-resort-the-shirahama",
+  "type": "hotel",
+  "country": "JP",
+  "status": "verified",
+  "sources": [
+    {
+      "url": "https://www.agoda.com/five-spring-resort-the-shirahama/hotel/shirahama-jp.html",
+      "supports": "Agoda: photos/rating/rules/times|Maps: address/location/open status|site: hotel info/policies|site: pet/child rules|site: pet/child rules|Booking: pet/child rules|Trip: pet/child rules",
+      "accessed": "2026-12-24"
+    },
+    {
+      "url": "https://www.google.com/maps/place/FIVE+SPRING+RESORT+THE+SHIRAHAMA/@33.6927397,135.3467324,17z/data=!3m1!4b1!4m6!3m5!1s0x6007a1df9d00399b:0xbcae3fff7f332468!8m2!3d33.6927397!4d135.3467324!16s%2Fg%2F11l27q6gkn?hl=en",
+      "supports": "Agoda: photos/rating/rules/times|Maps: address/location/open status|site: hotel info/policies|site: pet/child rules|site: pet/child rules|Booking: pet/child rules|Trip: pet/child rules",
+      "accessed": "2026-12-24"
+    },
+    {
+      "url": "https://fivehotel-shirahama.com/",
+      "supports": "Agoda: photos/rating/rules/times|Maps: address/location/open status|site: hotel info/policies|site: pet/child rules|site: pet/child rules|Booking: pet/child rules|Trip: pet/child rules",
+      "accessed": "2026-12-24"
+    },
+    {
+      "url": "https://fivehotel-shirahama.com/room/",
+      "supports": "Agoda: photos/rating/rules/times|Maps: address/location/open status|site: hotel info/policies|site: pet/child rules|site: pet/child rules|Booking: pet/child rules|Trip: pet/child rules",
+      "accessed": "2026-12-24"
+    },
+    {
+      "url": "https://fivehotel-shirahama.com/facilities/",
+      "supports": "Agoda: photos/rating/rules/times|Maps: address/location/open status|site: hotel info/policies|site: pet/child rules|site: pet/child rules|Booking: pet/child rules|Trip: pet/child rules",
+      "accessed": "2026-12-24"
+    },
+    {
+      "url": "https://www.booking.com/hotel/jp/five-spring-resort-the-shirahama.html",
+      "supports": "Agoda: photos/rating/rules/times|Maps: address/location/open status|site: hotel info/policies|site: pet/child rules|site: pet/child rules|Booking: pet/child rules|Trip: pet/child rules",
+      "accessed": "2026-12-24"
+    },
+    {
+      "url": "https://www.trip.com/hotels/shirahama-hotel-detail-122361942/five-spring-resort-the-shirahama",
+      "supports": "Agoda: photos/rating/rules/times|Maps: address/location/open status|site: hotel info/policies|site: pet/child rules|site: pet/child rules|Booking: pet/child rules|Trip: pet/child rules",
+      "accessed": "2026-12-24"
+    }
+  ],
+  "verified_by": "Samin (delegated to Claude)",
+  "verified_on": "2026-12-24",
+  "updated": "2026-12-24",
+  "notes": "Check-in from 15:00 / check-out until 11:00 (Agoda). 4.19 km from centre. Agoda, Booking.com and Trip.com state pets are not allowed. Agoda plan: Suite Suite room, Ocean view, Non-smoking ([Great Bear 2nd Floor]With Hot Spring (Max 2 adults); children accepted; extra bed required. Booking.com and Trip.com checked. Agoda live recheck 2026-12-24: 8.7/25 reviews. Extra point: design theme",
+  "name_en": "FIVE SPRING RESORT THE SHIRAHAMA",
+  "categories": [
+    "anime-pilgrimage",
+    "character-themed"
+  ],
+  "prefecture": "Wakayama",
+  "city": "Shirahama",
+  "lat": 33.6927397,
+  "lng": 135.3467324,
+  "coord_source": "maps-link",
+  "agoda_hotel_id": 55193623,
+  "guest_rating": {
+    "platform": "Agoda",
+    "score": 8.7,
+    "reviews": 25,
+    "source_url": "https://www.agoda.com/five-spring-resort-the-shirahama/hotel/shirahama-jp.html"
+  },
+  "booking": {
+    "booking_url": null,
+    "agoda_url": "https://www.agoda.com/five-spring-resort-the-shirahama/hotel/shirahama-jp.html",
+    "trip_url": null,
+    "hotels_url": null
+  },
+  "anime_ids": [],
+  "listed_on_stay": false,
+  "pet_friendly": false,
+  "allows_children": true,
+  "is_capsule": false,
+  "children_note": "Agoda lists children of any age as welcome. Agoda adds: children aged 0-2 stay free when sharing existing bedding; extra beds may be requested from the property with possible extra charges. The property site mentions co-sleeping (bed-sharing) rules.",
+  "gender_policy": "mixed",
+  "cluster_scores": [
+    {
+      "cluster_id": "c057",
+      "extra_direct": false,
+      "extra_points": 1
+    }
+  ],
+  "base_score": {
+    "D": 32.9,
+    "C": 1,
+    "A": 4,
+    "F": 0,
+    "R": 7.4,
+    "total": 45.3,
+    "computed_on": "2026-12-24"
+  }
+}

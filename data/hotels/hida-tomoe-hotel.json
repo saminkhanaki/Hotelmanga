@@ -13,11 +13,26 @@
       "url": "https://www.google.com/maps/place/Hida+Tomoe+Hotel/@36.2357553,137.18891399999998,17z/data=!4m2!3m1!1s0x6002a0e5c3d73df5:0xee9b31b7885ce5e",
       "supports": "hotel site: rooms and policies | Maps: address, category, rating and times",
       "accessed": "2026-12-17"
+    },
+    {
+      "url": "https://www.agoda.com/hida-tomoe-hotel-h15370787/hotel/takayama-jp.html",
+      "supports": "Agoda: ID/rating/reviews/rules|Maps: location/status|site: policies",
+      "accessed": "2026-12-22"
+    },
+    {
+      "url": "https://www.google.com/maps/place/Hida+Tomoe+Hotel/@36.2357553,137.18891399999998,17z/data=!3m1!4b1!4m6!3m5!1s0x6002a0e5c3d73df5:0xee9b31b7885ce5e!8m2!3d36.2357553!4d137.18891399999998!16s%2Fg%2F1tjl5tzv?hl=en",
+      "supports": "Agoda: ID/rating/reviews/rules|Maps: location/status|site: policies",
+      "accessed": "2026-12-22"
+    },
+    {
+      "url": "https://www.tomoe-jp.com/",
+      "supports": "Agoda: ID/rating/reviews/rules|Maps: location/status|site: policies",
+      "accessed": "2026-12-22"
     }
   ],
-  "verified_by": "Samin",
-  "verified_on": "2026-12-17",
-  "updated": "2026-12-17",
+  "verified_by": "Samin (delegated to Claude)",
+  "verified_on": "2026-12-22",
+  "updated": "2026-12-22",
   "notes": "Check-in 15:00 / check-out 10:00 (Maps). 0.31 km from centre. Pet policy not found on Maps, the hotel website or Booking.com. Extra point: ordinary hotel",
   "name_en": "Hida Tomoe Hotel",
   "name_jp": "飛騨ともえホテル",
@@ -48,11 +63,16 @@
   ],
   "listed_on_stay": false,
   "is_capsule": false,
-  "children_note": "No children policy or age rule found on Maps, the hotel website or Booking.com.",
+  "children_note": "All ages per Agoda; elementary co-sleeping possible per JTB; confirm bedding and child fees.",
   "gender_policy": "mixed",
   "cluster_scores": [
     {
       "cluster_id": "c009",
+      "extra_direct": false,
+      "extra_points": 0
+    },
+    {
+      "cluster_id": "c073",
       "extra_direct": false,
       "extra_points": 0
     }
@@ -65,5 +85,7 @@
     "R": 10.3,
     "total": 66.2,
     "computed_on": "2026-12-17"
-  }
+  },
+  "pet_friendly": false,
+  "allows_children": true
 }

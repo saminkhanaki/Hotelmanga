@@ -18,11 +18,16 @@
       "url": "https://gpfranca.com/",
       "supports": "Agoda: rooms/photos/house rules | Maps: address/category/location | hotel website: house rules",
       "accessed": "2026-12-17"
+    },
+    {
+      "url": "https://gpfranca.com/rooms/",
+      "supports": "Agoda: photos/rating/rules|Maps: address/open status|site: hotel info|site: policy rules",
+      "accessed": "2026-12-18"
     }
   ],
   "verified_by": "Samin",
-  "verified_on": "2026-12-17",
-  "updated": "2026-12-17",
+  "verified_on": "2026-12-18",
+  "updated": "2026-12-18",
   "notes": "Check-in from 15:00 / check-out until 10:00 (Agoda). 1.00 km from centre. Second source: hotel website checked. Agoda lists a smoke-free property. Extra point: manga",
   "name_en": "Giappo franca Kyoto",
   "categories": [
@@ -61,6 +66,11 @@
       "cluster_id": "c016",
       "extra_direct": false,
       "extra_points": 3
+    },
+    {
+      "cluster_id": "c064",
+      "extra_direct": false,
+      "extra_points": 4
     }
   ],
   "base_score": {

@@ -18,11 +18,26 @@
       "url": "https://www.booking.com/hotel/jp/iwatakan.en-gb.html",
       "supports": "hotel site: rooms and policies | Maps: address, category, rating and times | Booking.com: house rules",
       "accessed": "2026-12-17"
+    },
+    {
+      "url": "https://www.agoda.com/minshuku-iwatakan/hotel/takayama-jp.html",
+      "supports": "Agoda: ID/rating/reviews/rules|Maps: location/status|site: policies",
+      "accessed": "2026-12-18"
+    },
+    {
+      "url": "https://www.google.com/maps/place/Minshuku+Iwatakan/@36.1523146,137.2568972,17z/data=!3m1!4b1!4m6!3m5!1s0x6002a52b3ff404cd:0xdb7b67e0eb5c89ca!8m2!3d36.1523146!4d137.2568972!16s%2Fg%2F1tf57t6x?hl=en",
+      "supports": "Agoda: ID/rating/reviews/rules|Maps: location/status|site: policies",
+      "accessed": "2026-12-18"
+    },
+    {
+      "url": "https://iwatakan.com/",
+      "supports": "Agoda: ID/rating/reviews/rules|Maps: location/status|site: policies",
+      "accessed": "2026-12-18"
     }
   ],
   "verified_by": "Samin",
-  "verified_on": "2026-12-17",
-  "updated": "2026-12-17",
+  "verified_on": "2026-12-18",
+  "updated": "2026-12-18",
   "notes": "Check-in 15:00 / check-out 10:00 (Booking.com). 11.22 km from centre. House rules: non-smoking. Extra point: strong ryokan",
   "name_en": "Minshuku Iwatakan",
   "name_jp": "民宿 岩田館",
@@ -55,11 +70,16 @@
   "pet_friendly": false,
   "allows_children": true,
   "is_capsule": false,
-  "children_note": "Booking.com lists children of any age as welcome. No cots or extra beds.",
+  "children_note": "Agoda: all ages welcome. Agoda: extra beds on request may cost.",
   "gender_policy": "mixed",
   "cluster_scores": [
     {
       "cluster_id": "c009",
+      "extra_direct": false,
+      "extra_points": 3
+    },
+    {
+      "cluster_id": "c073",
       "extra_direct": false,
       "extra_points": 3
     }

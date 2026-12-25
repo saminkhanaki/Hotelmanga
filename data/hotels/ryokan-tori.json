@@ -13,11 +13,16 @@
       "url": "https://www.google.com/maps/place/Ryokan+Tori/@35.0281484,135.7426779,17z/data=!3m1!4b1!4m6!3m5!1s0x600107e7d575464b:0x49fdc63652676f83!8m2!3d35.0281484!4d135.7426779!16s%2Fg%2F11cs0p_cr3?hl=en",
       "supports": "Agoda: rooms/photos/rules | Maps: address/category/location",
       "accessed": "2026-12-17"
+    },
+    {
+      "url": "https://www.booking.com/hotel/jp/tori.html",
+      "supports": "Agoda: photos/rating/rules|Maps: address/open status|Booking: rules",
+      "accessed": "2026-12-18"
     }
   ],
   "verified_by": "Samin",
-  "verified_on": "2026-12-17",
-  "updated": "2026-12-17",
+  "verified_on": "2026-12-18",
+  "updated": "2026-12-18",
   "notes": "Check-in from 16:00 / check-out until 10:30 (Agoda). 3.27 km from centre. Agoda lists pets as not allowed. Agoda plan (2027-02-01): Economy Japanese Style Room (Max 2 adults). Extra point: ryokan",
   "name_en": "Ryokan Tori",
   "categories": [
@@ -49,13 +54,18 @@
   "pet_friendly": false,
   "allows_children": false,
   "is_capsule": false,
-  "children_note": "Agoda states that children are not allowed at this property. Minimum guest age is 18.",
+  "children_note": "Agoda states that children are not allowed at this property. Booking.com lists children as not allowed. Booking.com lists cribs and extra beds as unavailable.",
   "gender_policy": "mixed",
   "cluster_scores": [
     {
       "cluster_id": "c019",
       "extra_direct": false,
       "extra_points": 2
+    },
+    {
+      "cluster_id": "c064",
+      "extra_direct": false,
+      "extra_points": 3
     }
   ],
   "base_score": {

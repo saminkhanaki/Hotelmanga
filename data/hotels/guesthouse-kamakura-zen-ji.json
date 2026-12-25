@@ -8,11 +8,16 @@
       "url": "https://www.google.com/maps/place/Guesthouse+Kamakura+ZEN-JI/@35.3079227,139.5328747,17z/data=!4m2!3m1!1s0x601845f7527108ab:0xb2a79fe9219a4c0b",
       "supports": "Maps: address, category, rating and times",
       "accessed": "2026-12-17"
+    },
+    {
+      "url": "https://www.google.com/maps/place/Guesthouse+Kamakura+ZEN-JI/data=!4m10!3m9!1s0x601845f7527108ab:0xb2a79fe9219a4c0b!5m2!4m1!1i2!8m2!3d35.3079227!4d139.5328747!16s%2Fg%2F11dxryms0n!19sChIJqwhxUvdFGGARC0yaIemfp7I?authuser=0",
+      "supports": "Google Maps place page: address and location",
+      "accessed": "2026-12-22"
     }
   ],
-  "verified_by": "Samin",
-  "verified_on": "2026-12-17",
-  "updated": "2026-12-17",
+  "verified_by": "Samin (delegated to Claude)",
+  "verified_on": "2026-12-22",
+  "updated": "2026-12-22",
   "notes": "Check-in 15:00 / check-out 10:00 (Maps). 3.76 km from centre. Pet policy not found on Maps or Booking.com. Extra point: ryokan",
   "name_en": "Guesthouse Kamakura ZEN-JI",
   "name_jp": "ゲストハウス鎌倉",
@@ -50,6 +55,10 @@
       "cluster_id": "c010",
       "extra_direct": false,
       "extra_points": 2
+    },
+    {
+      "cluster_id": "c008",
+      "extra_direct": false
     }
   ],
   "base_score": {

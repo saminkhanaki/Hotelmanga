@@ -1,0 +1,75 @@
+{
+  "id": "hanayuzuki",
+  "type": "hotel",
+  "country": "JP",
+  "status": "verified",
+  "sources": [
+    {
+      "url": "https://www.agoda.com/dogo-onsen-dogo-hanayuzuki/hotel/matsuyama-jp.html",
+      "supports": "Agoda: photos/rating/times/house rules | Maps: address/category/location/open status | property site: pet/children rules",
+      "accessed": "2026-12-18"
+    },
+    {
+      "url": "https://www.google.com/maps/place/Hanayuzuki/@33.8530608,132.7870724,17z/data=!3m1!4b1!4m6!3m5!1s0x354fe678c7812da7:0xfa3eff3642c06f25!8m2!3d33.8530608!4d132.7870724!16s%2Fg%2F1tpppsbg?hl=en",
+      "supports": "Agoda: photos/rating/times/house rules | Maps: address/category/location/open status | property site: pet/children rules",
+      "accessed": "2026-12-18"
+    },
+    {
+      "url": "https://www.hotel-hanayuzuki.jp:443/",
+      "supports": "Agoda: photos/rating/times/house rules | Maps: address/category/location/open status | property site: pet/children rules",
+      "accessed": "2026-12-18"
+    }
+  ],
+  "verified_by": "Samin",
+  "verified_on": "2026-12-18",
+  "updated": "2026-12-18",
+  "notes": "Check-in from 15:00 / check-out until 10:00 (Agoda). 0.24 km from centre. Agoda lists pets as not allowed. Agoda plan: Twin Room with Tatami Area - Nonsmoking - Breakfast Included (Max 2 adults); children allowed on plan; extra bed required for children. Policy: Agoda and property site checked. Extra point: strong ryokan",
+  "name_en": "Hanayuzuki",
+  "categories": [
+    "anime-pilgrimage",
+    "ryokan"
+  ],
+  "prefecture": "Ehime",
+  "city": "Matsuyama",
+  "lat": 33.8530608,
+  "lng": 132.7870724,
+  "coord_source": "maps-link",
+  "agoda_hotel_id": 862831,
+  "guest_rating": {
+    "platform": "Agoda",
+    "score": 8.2,
+    "reviews": 66,
+    "source_url": "https://www.agoda.com/dogo-onsen-dogo-hanayuzuki/hotel/matsuyama-jp.html"
+  },
+  "booking": {
+    "booking_url": null,
+    "agoda_url": "https://www.agoda.com/dogo-onsen-dogo-hanayuzuki/hotel/matsuyama-jp.html",
+    "trip_url": null,
+    "hotels_url": null
+  },
+  "anime_ids": [
+    "spirited-away"
+  ],
+  "listed_on_stay": false,
+  "pet_friendly": false,
+  "allows_children": true,
+  "is_capsule": false,
+  "children_note": "Agoda lists a minimum guest age of 12 years.",
+  "gender_policy": "mixed",
+  "cluster_scores": [
+    {
+      "cluster_id": "c039",
+      "extra_direct": false,
+      "extra_points": 3
+    }
+  ],
+  "base_score": {
+    "D": 34.9,
+    "C": 3,
+    "A": 20,
+    "F": 0,
+    "R": 7.4,
+    "total": 65.3,
+    "computed_on": "2026-12-18"
+  }
+}

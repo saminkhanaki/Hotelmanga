@@ -1,0 +1,81 @@
+{
+  "id": "royal-park-hotel-kurashiki",
+  "type": "hotel",
+  "country": "JP",
+  "status": "verified",
+  "sources": [
+    {
+      "url": "https://www.agoda.com/h16350898/hotel/okayama-jp.html",
+      "supports": "Agoda: ID/rating/reviews/rules|Maps: location/status|site: policies|Booking: policies",
+      "accessed": "2026-12-18"
+    },
+    {
+      "url": "https://www.google.com/maps/place/Royal+Park+Hotel+Kurashiki/@34.600648,133.7688651,17z/data=!3m1!4b1!4m6!3m5!1s0x35515705f0428d0b:0x13740d0d29f6d6dc!8m2!3d34.600648!4d133.7688651!16s%2Fg%2F11fsk55x23?hl=en",
+      "supports": "Agoda: ID/rating/reviews/rules|Maps: location/status|site: policies|Booking: policies",
+      "accessed": "2026-12-18"
+    },
+    {
+      "url": "https://www.ryl-kurashiki.jp/",
+      "supports": "Agoda: ID/rating/reviews/rules|Maps: location/status|site: policies|Booking: policies",
+      "accessed": "2026-12-18"
+    },
+    {
+      "url": "https://www.booking.com/hotel/jp/roiyarupakuhoterucang-fu.html",
+      "supports": "Agoda: ID/rating/reviews/rules|Maps: location/status|site: policies|Booking: policies",
+      "accessed": "2026-12-18"
+    }
+  ],
+  "verified_by": "Samin",
+  "verified_on": "2026-12-18",
+  "updated": "2026-12-18",
+  "notes": "Check-in from 15:00 / out 11:00 (Agoda). 8.60 km from centre. Pets not allowed (Agoda). Booking: no pets. Plan: kids ok; children aged 0-5 stay free on a checked plan; extra bed needed. Booking.com checked; Trip.com unmatched. Extra point: ordinary hotel",
+  "name_en": "Royal Park Hotel Kurashiki",
+  "name_jp": "ロイヤルパークホテル倉敷",
+  "categories": [
+    "anime-pilgrimage",
+    "general"
+  ],
+  "prefecture": "Okayama",
+  "city": "Kurashiki",
+  "lat": 34.600648,
+  "lng": 133.7688651,
+  "coord_source": "maps-link",
+  "agoda_hotel_id": 16350898,
+  "guest_rating": {
+    "platform": "Agoda",
+    "score": 9.1,
+    "reviews": 1843,
+    "source_url": "https://www.agoda.com/h16350898/hotel/okayama-jp.html"
+  },
+  "booking": {
+    "booking_url": null,
+    "agoda_url": "https://www.agoda.com/h16350898/hotel/okayama-jp.html",
+    "trip_url": null,
+    "hotels_url": null
+  },
+  "anime_ids": [
+    "suzume"
+  ],
+  "listed_on_stay": false,
+  "pet_friendly": false,
+  "allows_children": true,
+  "is_capsule": false,
+  "children_note": "Agoda: all ages welcome. Agoda band Children 0-5 : Stay for free if using existing bedding.; ages 0-5 free sharing existing bed; up to age 5 free sharing existing bed; no cots;",
+  "gender_policy": "mixed",
+  "cluster_scores": [
+    {
+      "cluster_id": "c072",
+      "extra_direct": false,
+      "extra_points": 0
+    }
+  ],
+  "base_score": {
+    "D": 30.7,
+    "C": 1.5,
+    "A": 20,
+    "F": 0,
+    "R": 13.3,
+    "total": 65.5,
+    "computed_on": "2026-12-18"
+  }
+}

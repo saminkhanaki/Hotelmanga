@@ -1,0 +1,85 @@
+{
+  "id": "hotel-nomad-hitachi",
+  "type": "hotel",
+  "country": "JP",
+  "status": "verified",
+  "sources": [
+    {
+      "url": "https://www.agoda.com/h28172209/hotel/hitachi-jp.html",
+      "supports": "Agoda property page: rooms, photos, rating, house rules and times|Maps place page: address, category, location and open status|property site: hotel information and policy pages|property site: pet and children rules|property site: pet and children rules",
+      "accessed": "2026-12-18"
+    },
+    {
+      "url": "https://www.google.com/maps/place/Hotel+Nomad+Hitachi/@36.6357474,140.674532,17z/data=!3m1!4b1!4m6!3m5!1s0x6021834b36cfcb71:0x33916b6c10121cf3!8m2!3d36.6357474!4d140.674532!16s%2Fg%2F11rsrbn9w7?hl=en",
+      "supports": "Agoda property page: rooms, photos, rating, house rules and times|Maps place page: address, category, location and open status|property site: hotel information and policy pages|property site: pet and children rules|property site: pet and children rules",
+      "accessed": "2026-12-18"
+    },
+    {
+      "url": "https://www.hotelnomad.jp/",
+      "supports": "Agoda property page: rooms, photos, rating, house rules and times|Maps place page: address, category, location and open status|property site: hotel information and policy pages|property site: pet and children rules|property site: pet and children rules",
+      "accessed": "2026-12-18"
+    },
+    {
+      "url": "https://www.hotelnomad.jp/guestroom",
+      "supports": "Agoda property page: rooms, photos, rating, house rules and times|Maps place page: address, category, location and open status|property site: hotel information and policy pages|property site: pet and children rules|property site: pet and children rules",
+      "accessed": "2026-12-18"
+    },
+    {
+      "url": "https://www.hotelnomad.jp/%E9%A7%90%E8%BB%8A%E5%A0%B4",
+      "supports": "Agoda property page: rooms, photos, rating, house rules and times|Maps place page: address, category, location and open status|property site: hotel information and policy pages|property site: pet and children rules|property site: pet and children rules",
+      "accessed": "2026-12-18"
+    }
+  ],
+  "verified_by": "Samin",
+  "verified_on": "2026-12-18",
+  "updated": "2026-12-18",
+  "notes": "Check-in from 15:00 / check-out until 10:00 (Agoda). 34.77 km from centre. Agoda lists pets as not allowed. Agoda plan check: Semi Double (Max 2 adults); some room options on the checked plans exclude children; children must use an extra bed on the checked plan. Agoda rating 7.8 from 203 reviews. Booking.com and Trip.com property pages did not return a usable matching page when checked. Photo evidence: Western twin rooms and a colourful lobby/lounge with checkerboard floor, murals and a bar counter.. Extra point: design theme",
+  "name_en": "Hotel Nomad Hitachi",
+  "categories": [
+    "anime-pilgrimage",
+    "character-themed"
+  ],
+  "prefecture": "Ibaraki",
+  "city": "Daigo",
+  "lat": 36.6357474,
+  "lng": 140.674532,
+  "coord_source": "maps-link",
+  "agoda_hotel_id": 28161832,
+  "guest_rating": {
+    "platform": "Agoda",
+    "score": 8,
+    "reviews": 165,
+    "source_url": "https://www.agoda.com/h28172209/hotel/hitachi-jp.html"
+  },
+  "booking": {
+    "booking_url": null,
+    "agoda_url": "https://www.agoda.com/h28172209/hotel/hitachi-jp.html",
+    "trip_url": null,
+    "hotels_url": null
+  },
+  "anime_ids": [
+    "girls-und-panzer"
+  ],
+  "listed_on_stay": false,
+  "pet_friendly": false,
+  "allows_children": true,
+  "is_capsule": false,
+  "children_note": "Agoda lists children of any age as welcome. Agoda adds: infants under 1 year stay free when sharing existing bedding; cot or crib availability depends on the room; children aged 1 must use an extra bed; extra beds may be requested from the property with possible extra charges.",
+  "gender_policy": "mixed",
+  "cluster_scores": [
+    {
+      "cluster_id": "c046",
+      "extra_direct": false,
+      "extra_points": 1
+    }
+  ],
+  "base_score": {
+    "D": 17.6,
+    "C": 0,
+    "A": 0,
+    "F": 0,
+    "R": 8,
+    "total": 25.6,
+    "computed_on": "2026-12-18"
+  }
+}

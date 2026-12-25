@@ -1,0 +1,85 @@
+{
+  "id": "nikko-toshogu-koyoen",
+  "type": "hotel",
+  "country": "JP",
+  "status": "verified",
+  "sources": [
+    {
+      "url": "https://www.agoda.com/nikko-toshogu-koyoen/hotel/nikko-jp.html",
+      "supports": "Agoda property page: rooms, photos, rating, house rules and times|Maps place page: address, category, location and open status|property site: hotel information and policy pages|property site: pet and children rules|property site: pet and children rules",
+      "accessed": "2026-12-18"
+    },
+    {
+      "url": "https://www.google.com/maps/place/Nikko+Toshogu+Koyoen/@36.7407292,139.6640616,17z/data=!3m1!4b1!4m6!3m5!1s0x601fa0764458138f:0x60b4d47864ee8687!8m2!3d36.7407292!4d139.6640616!16s%2Fg%2F1tg_9lhz?hl=en",
+      "supports": "Agoda property page: rooms, photos, rating, house rules and times|Maps place page: address, category, location and open status|property site: hotel information and policy pages|property site: pet and children rules|property site: pet and children rules",
+      "accessed": "2026-12-18"
+    },
+    {
+      "url": "https://www.toshogu-koyoen.com/",
+      "supports": "Agoda property page: rooms, photos, rating, house rules and times|Maps place page: address, category, location and open status|property site: hotel information and policy pages|property site: pet and children rules|property site: pet and children rules",
+      "accessed": "2026-12-18"
+    },
+    {
+      "url": "https://www.toshogu-koyoen.com/onsen.html",
+      "supports": "Agoda property page: rooms, photos, rating, house rules and times|Maps place page: address, category, location and open status|property site: hotel information and policy pages|property site: pet and children rules|property site: pet and children rules",
+      "accessed": "2026-12-18"
+    },
+    {
+      "url": "https://www.toshogu-koyoen.com/room.html",
+      "supports": "Agoda property page: rooms, photos, rating, house rules and times|Maps place page: address, category, location and open status|property site: hotel information and policy pages|property site: pet and children rules|property site: pet and children rules",
+      "accessed": "2026-12-18"
+    }
+  ],
+  "verified_by": "Samin",
+  "verified_on": "2026-12-18",
+  "updated": "2026-12-18",
+  "notes": "Check-in from 14:00 / check-out until 10:00 (Agoda). 10.24 km from centre. Agoda lists pets as not allowed. Agoda plan check: no bookable plan returned. Agoda rating 8.3 from 184 reviews. Booking.com and Trip.com property pages did not return a usable matching page when checked. Photo evidence: Indoor and open-air hot spring baths, a kaiseki-style tray meal and garden, with Western bedrooms and no capsules or manga.. Extra point: strong ryokan",
+  "name_en": "Nikko Toshogu Koyoen",
+  "categories": [
+    "anime-pilgrimage",
+    "ryokan"
+  ],
+  "prefecture": "Tochigi",
+  "city": "Nikko",
+  "lat": 36.7407292,
+  "lng": 139.6640616,
+  "coord_source": "maps-link",
+  "agoda_hotel_id": 8638549,
+  "guest_rating": {
+    "platform": "Agoda",
+    "score": 8.2,
+    "reviews": 71,
+    "source_url": "https://www.agoda.com/nikko-toshogu-koyoen/hotel/nikko-jp.html"
+  },
+  "booking": {
+    "booking_url": null,
+    "agoda_url": "https://www.agoda.com/nikko-toshogu-koyoen/hotel/nikko-jp.html",
+    "trip_url": null,
+    "hotels_url": null
+  },
+  "anime_ids": [
+    "demon-slayer"
+  ],
+  "listed_on_stay": false,
+  "pet_friendly": false,
+  "allows_children": true,
+  "is_capsule": false,
+  "children_note": "Agoda lists children of any age as welcome. Agoda adds: infants under 1 year stay free when sharing existing bedding; cot or crib availability depends on the room; children aged 1 must use an extra bed; extra beds may be requested from the property with possible extra charges.",
+  "gender_policy": "mixed",
+  "cluster_scores": [
+    {
+      "cluster_id": "c044",
+      "extra_direct": false,
+      "extra_points": 3
+    }
+  ],
+  "base_score": {
+    "D": 29.9,
+    "C": 0.2,
+    "A": 20,
+    "F": 0,
+    "R": 7.6,
+    "total": 57.7,
+    "computed_on": "2026-12-18"
+  }
+}

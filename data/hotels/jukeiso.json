@@ -1,0 +1,75 @@
+{
+  "id": "jukeiso",
+  "type": "hotel",
+  "country": "JP",
+  "status": "verified",
+  "sources": [
+    {
+      "url": "https://www.agoda.com/jukeiso_3/hotel/hiroshima-jp.html",
+      "supports": "Agoda: photos/rating/times/house rules | Maps: address/category/location/open status | property site: pet/children rules",
+      "accessed": "2026-12-22"
+    },
+    {
+      "url": "https://www.google.com/maps/place/Jukeiso/@34.294670499999995,132.3169764,17z/data=!3m1!4b1!4m6!3m5!1s0x355ab0ca9273dd01:0xbd6b4b59c7c7681a!8m2!3d34.294670499999995!4d132.3169764!16s%2Fg%2F1tf6k18x?hl=en",
+      "supports": "Agoda: photos/rating/times/house rules | Maps: address/category/location/open status | property site: pet/children rules",
+      "accessed": "2026-12-22"
+    },
+    {
+      "url": "https://miyajima-jukeiso.com/",
+      "supports": "Agoda: photos/rating/times/house rules | Maps: address/category/location/open status | property site: pet/children rules",
+      "accessed": "2026-12-22"
+    }
+  ],
+  "verified_by": "Samin (delegated to Claude)",
+  "verified_on": "2026-12-22",
+  "updated": "2026-12-22",
+  "notes": "Check-in from 15:00 / check-out until 10:00 (Agoda). 3.38 km from centre. Agoda lists pets as not allowed. Agoda plan: Mountain side Japanese-Style Room (Max 2 adults); children allowed on plan; extra bed required for children. Policy: Agoda and property site checked. Extra point: ryokan",
+  "name_en": "Jukeiso",
+  "categories": [
+    "anime-pilgrimage",
+    "ryokan"
+  ],
+  "prefecture": "Hiroshima",
+  "city": "Hatsukaichi",
+  "lat": 34.294670499999995,
+  "lng": 132.3169764,
+  "coord_source": "maps-link",
+  "agoda_hotel_id": 15436971,
+  "guest_rating": {
+    "platform": "Agoda",
+    "score": 9,
+    "reviews": 52,
+    "source_url": "https://www.agoda.com/jukeiso_3/hotel/hiroshima-jp.html"
+  },
+  "booking": {
+    "booking_url": null,
+    "agoda_url": "https://www.agoda.com/jukeiso_3/hotel/hiroshima-jp.html",
+    "trip_url": null,
+    "hotels_url": null
+  },
+  "anime_ids": [
+    "slam-dunk"
+  ],
+  "listed_on_stay": false,
+  "pet_friendly": false,
+  "allows_children": true,
+  "is_capsule": false,
+  "children_note": "Agoda lists children of any age as welcome.",
+  "gender_policy": "mixed",
+  "cluster_scores": [
+    {
+      "cluster_id": "c037",
+      "extra_direct": false,
+      "extra_points": 2
+    }
+  ],
+  "base_score": {
+    "D": 33.3,
+    "C": 1.5,
+    "A": 20,
+    "F": 0,
+    "R": 9.7,
+    "total": 64.5,
+    "computed_on": "2026-12-22"
+  }
+}

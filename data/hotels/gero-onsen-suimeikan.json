@@ -1,0 +1,74 @@
+{
+  "id": "gero-onsen-suimeikan",
+  "type": "hotel",
+  "country": "JP",
+  "status": "verified",
+  "sources": [
+    {
+      "url": "https://www.agoda.com/gero-onsen-suimeikan/hotel/gero-jp.html",
+      "supports": "Agoda: ID/rating/reviews/rules|Maps: location/status|site: policies",
+      "accessed": "2026-12-18"
+    },
+    {
+      "url": "https://www.google.com/maps/place/Suimeikan/@35.8057971,137.2410153,17z/data=!3m1!4b1!4m6!3m5!1s0x6002dbb88aa19cb7:0x8e63b3954eca89bc!8m2!3d35.8057971!4d137.2410153!16s%2Fg%2F1tzzvf1_?hl=en",
+      "supports": "Agoda: ID/rating/reviews/rules|Maps: location/status|site: policies",
+      "accessed": "2026-12-18"
+    },
+    {
+      "url": "https://www.suimeikan.co.jp/",
+      "supports": "Agoda: ID/rating/reviews/rules|Maps: location/status|site: policies",
+      "accessed": "2026-12-18"
+    }
+  ],
+  "verified_by": "Samin",
+  "verified_on": "2026-12-18",
+  "updated": "2026-12-18",
+  "notes": "Check-in from 14:00 / out 11:00 (Agoda). 13.09 km from centre. Agoda: assistance dogs only; no ordinary pets. Plan: kids not allowed on plan; age 0 free on plan; extra bed needed. Booking.com/Trip.com unmatched. Extra point: strong ryokan",
+  "name_en": "Gero Onsen Suimeikan",
+  "name_jp": "水明館",
+  "categories": [
+    "anime-pilgrimage",
+    "ryokan"
+  ],
+  "prefecture": "Gifu",
+  "city": "Gero",
+  "lat": 35.8057971,
+  "lng": 137.2410153,
+  "coord_source": "maps-link",
+  "agoda_hotel_id": 946709,
+  "guest_rating": {
+    "platform": "Agoda",
+    "score": 9,
+    "reviews": 5773,
+    "source_url": "https://www.agoda.com/gero-onsen-suimeikan/hotel/gero-jp.html"
+  },
+  "booking": {
+    "booking_url": null,
+    "agoda_url": "https://www.agoda.com/gero-onsen-suimeikan/hotel/gero-jp.html",
+    "trip_url": null,
+    "hotels_url": null
+  },
+  "anime_ids": [],
+  "listed_on_stay": false,
+  "pet_friendly": false,
+  "allows_children": true,
+  "is_capsule": false,
+  "children_note": "Agoda: all ages welcome. Agoda band Infant 0-0: free using existing bedding; cot may cost, subject to availability.; Agoda band Children 1-0: must use extra bed; cots on request;",
+  "gender_policy": "mixed",
+  "cluster_scores": [
+    {
+      "cluster_id": "c074",
+      "extra_direct": false,
+      "extra_points": 3
+    }
+  ],
+  "base_score": {
+    "D": 28.5,
+    "C": 1.5,
+    "A": 20,
+    "F": 0,
+    "R": 12.9,
+    "total": 62.8,
+    "computed_on": "2026-12-18"
+  }
+}

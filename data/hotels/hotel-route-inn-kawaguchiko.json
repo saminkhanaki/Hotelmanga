@@ -1,0 +1,87 @@
+{
+  "id": "hotel-route-inn-kawaguchiko",
+  "type": "hotel",
+  "country": "JP",
+  "status": "verified",
+  "sources": [
+    {
+      "url": "https://www.agoda.com/hotel-route-inn-kawaguchiko/hotel/fujikawaguchiko-jp.html",
+      "supports": "Agoda property page: photos/rating/times/house rules | Maps place page: address/category/location/open status | property site: checked for pet/children rules and facilities | Booking.com: house rules/pet and child policy cross-check | Trip.com: property policies cross-check",
+      "accessed": "2026-12-21"
+    },
+    {
+      "url": "https://www.google.com/maps/place/Route+Inn+Kawaguchiko/@35.5124517,138.77450199999998,17z/data=!3m1!4b1!4m6!3m5!1s0x60195e3c82e30f8b:0x7388e081663d7f1b!8m2!3d35.5124517!4d138.77450199999998!16s%2Fg%2F1tfhzn27?hl=en",
+      "supports": "Agoda property page: photos/rating/times/house rules | Maps place page: address/category/location/open status | property site: checked for pet/children rules and facilities | Booking.com: house rules/pet and child policy cross-check | Trip.com: property policies cross-check",
+      "accessed": "2026-12-21"
+    },
+    {
+      "url": "https://www.route-inn.co.jp/hotel_list/yamanashi/index_hotel_id_36/",
+      "supports": "Agoda property page: photos/rating/times/house rules | Maps place page: address/category/location/open status | property site: checked for pet/children rules and facilities | Booking.com: house rules/pet and child policy cross-check | Trip.com: property policies cross-check",
+      "accessed": "2026-12-21"
+    },
+    {
+      "url": "https://www.booking.com/hotel/jp/route-inn-kawaguchiko.html",
+      "supports": "Agoda property page: photos/rating/times/house rules | Maps place page: address/category/location/open status | property site: checked for pet/children rules and facilities | Booking.com: house rules/pet and child policy cross-check | Trip.com: property policies cross-check",
+      "accessed": "2026-12-21"
+    },
+    {
+      "url": "https://www.trip.com/hotels/fujikawaguchiko-hotel-detail-704380/hotel-route-inn-kawaguchiko/",
+      "supports": "Agoda property page: photos/rating/times/house rules | Maps place page: address/category/location/open status | property site: checked for pet/children rules and facilities | Booking.com: house rules/pet and child policy cross-check | Trip.com: property policies cross-check",
+      "accessed": "2026-12-21"
+    }
+  ],
+  "verified_by": "Samin (delegated to Claude)",
+  "verified_on": "2026-12-21",
+  "updated": "2026-12-21",
+  "notes": "Check-in from 15:00 / check-out until 11:00 (Agoda). 13.79 km from centre. The property site states that pets are not accepted for stays. Booking.com lists pets as not allowed. Trip.com lists pets as not allowed. Agoda plan check: Casual Twin Room - Facing Away from Mt. Fuji and Lake Kawaguchi - Smoking - Heat (Max 2 adults); no children on this plan; extra bed required for children. Extra point: ordinary hotel",
+  "name_en": "Hotel Route Inn Kawaguchiko",
+  "categories": [
+    "anime-pilgrimage",
+    "general"
+  ],
+  "prefecture": "Yamanashi",
+  "city": "Minobu",
+  "lat": 35.5124517,
+  "lng": 138.77450199999998,
+  "coord_source": "maps-link",
+  "agoda_hotel_id": 69277,
+  "guest_rating": {
+    "platform": "Agoda",
+    "score": 8.6,
+    "reviews": 3754,
+    "source_url": "https://www.agoda.com/hotel-route-inn-kawaguchiko/hotel/fujikawaguchiko-jp.html"
+  },
+  "booking": {
+    "booking_url": null,
+    "agoda_url": "https://www.agoda.com/hotel-route-inn-kawaguchiko/hotel/fujikawaguchiko-jp.html",
+    "trip_url": null,
+    "hotels_url": null
+  },
+  "anime_ids": [
+    "attack-on-titan",
+    "laid-back-camp",
+    "naruto"
+  ],
+  "listed_on_stay": false,
+  "pet_friendly": false,
+  "allows_children": true,
+  "is_capsule": false,
+  "children_note": "follow official Route Inn child rule; check room capacity/bed count.",
+  "gender_policy": "mixed",
+  "cluster_scores": [
+    {
+      "cluster_id": "c031",
+      "extra_direct": false,
+      "extra_points": 0
+    }
+  ],
+  "base_score": {
+    "D": 28.1,
+    "C": 2.4,
+    "A": 20,
+    "F": 0,
+    "R": 11.1,
+    "total": 61.6,
+    "computed_on": "2026-12-21"
+  }
+}

@@ -1,0 +1,86 @@
+{
+  "id": "ab-hotel-hikone",
+  "type": "hotel",
+  "country": "JP",
+  "status": "verified",
+  "sources": [
+    {
+      "url": "https://www.agoda.com/ab-hotel-hikone/hotel/hikone-jp.html",
+      "supports": "Agoda: photos/rating/rules|Maps: address/location/status|site: hotel info/policies/FAQ|Booking: pet/child rules|Trip: pet/child rules",
+      "accessed": "2026-12-18"
+    },
+    {
+      "url": "https://www.google.com/maps/place/AB+Hotel+Hikone/@35.2703517,136.26151919999998,17z/data=!3m1!4b1!4m6!3m5!1s0x6003d566eab0d4db:0xd16f8f5cfed4752a!8m2!3d35.2703517!4d136.26151919999998!16s%2Fg%2F11jwc4ymfl?hl=en",
+      "supports": "Agoda: photos/rating/rules|Maps: address/location/status|site: hotel info/policies/FAQ|Booking: pet/child rules|Trip: pet/child rules",
+      "accessed": "2026-12-18"
+    },
+    {
+      "url": "https://www.ab-hotel.jp/",
+      "supports": "Agoda: photos/rating/rules|Maps: address/location/status|site: hotel info/policies/FAQ|Booking: pet/child rules|Trip: pet/child rules",
+      "accessed": "2026-12-18"
+    },
+    {
+      "url": "https://www.booking.com/hotel/jp/ab-hikone.html",
+      "supports": "Agoda: photos/rating/rules|Maps: address/location/status|site: hotel info/policies/FAQ|Booking: pet/child rules|Trip: pet/child rules",
+      "accessed": "2026-12-18"
+    },
+    {
+      "url": "https://www.trip.com/hotels/hikone-hotel-detail-76284000/ab-hotel-hikone",
+      "supports": "Agoda: photos/rating/rules|Maps: address/location/status|site: hotel info/policies/FAQ|Booking: pet/child rules|Trip: pet/child rules",
+      "accessed": "2026-12-18"
+    }
+  ],
+  "verified_by": "Samin",
+  "verified_on": "2026-12-18",
+  "updated": "2026-12-18",
+  "notes": "Check-in from 15:00 / check-out until 10:00 (Agoda). 7.87 km from centre. Pets not allowed (Agoda). Booking.com: no pets. Plan check: Double Room A - Non-Smoking (Max 2 adults); children accepted; children aged 0-5 stay free on a checked plan; extra bed required for children. Booking.com and Trip.com checked. Extra point: ordinary hotel",
+  "name_en": "AB Hotel Hikone",
+  "name_jp": "ホテル 彦根",
+  "categories": [
+    "anime-pilgrimage",
+    "general"
+  ],
+  "prefecture": "Shiga",
+  "city": "Toyosato",
+  "lat": 35.2703517,
+  "lng": 136.26151919999998,
+  "coord_source": "maps-link",
+  "agoda_hotel_id": 64546928,
+  "guest_rating": {
+    "platform": "Agoda",
+    "score": 8.6,
+    "reviews": 452,
+    "source_url": "https://www.agoda.com/ab-hotel-hikone/hotel/hikone-jp.html"
+  },
+  "booking": {
+    "booking_url": null,
+    "agoda_url": "https://www.agoda.com/ab-hotel-hikone/hotel/hikone-jp.html",
+    "trip_url": null,
+    "hotels_url": null
+  },
+  "anime_ids": [
+    "k-on"
+  ],
+  "listed_on_stay": false,
+  "pet_friendly": false,
+  "allows_children": true,
+  "is_capsule": false,
+  "children_note": "Agoda: children of any age welcome. Agoda: extra beds may be available on request and may cost extra. Booking.com charges ages 6+ as adults. Booking.com: cribs/extra beds unavailable. Trip.com: extra-bed/crib rules vary by room.",
+  "gender_policy": "mixed",
+  "cluster_scores": [
+    {
+      "cluster_id": "c067",
+      "extra_direct": false,
+      "extra_points": 0
+    }
+  ],
+  "base_score": {
+    "D": 31.1,
+    "C": 0.5,
+    "A": 20,
+    "F": 0,
+    "R": 11.1,
+    "total": 62.7,
+    "computed_on": "2026-12-18"
+  }
+}

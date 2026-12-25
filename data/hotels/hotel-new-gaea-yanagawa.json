@@ -1,0 +1,81 @@
+{
+  "id": "hotel-new-gaea-yanagawa",
+  "type": "hotel",
+  "country": "JP",
+  "status": "verified",
+  "sources": [
+    {
+      "url": "https://www.agoda.com/hotel-new-gaea-yanagawa_3/hotel/yanagawa-jp.html",
+      "supports": "Agoda: photos/rating/rules|Maps: address/location/status|Booking: pet/child rules|Trip: pet/child rules",
+      "accessed": "2026-12-18"
+    },
+    {
+      "url": "https://www.google.com/maps/place/Hotel+New+Gaea+Yanagawa/@33.1664971,130.41749719999999,17z/data=!3m1!4b1!4m6!3m5!1s0x3541b330ebbc9011:0xc833b0e5b00ababa!8m2!3d33.1664971!4d130.41749719999999!16s%2Fg%2F11bz2wy2s2?hl=en",
+      "supports": "Agoda: photos/rating/rules|Maps: address/location/status|Booking: pet/child rules|Trip: pet/child rules",
+      "accessed": "2026-12-18"
+    },
+    {
+      "url": "https://www.booking.com/hotel/jp/new-gaea-yanagawa.html",
+      "supports": "Agoda: photos/rating/rules|Maps: address/location/status|Booking: pet/child rules|Trip: pet/child rules",
+      "accessed": "2026-12-18"
+    },
+    {
+      "url": "https://www.trip.com/hotels/yanagawa-hotel-detail-9148987/hotel-new-gaea-yanagawa",
+      "supports": "Agoda: photos/rating/rules|Maps: address/location/status|Booking: pet/child rules|Trip: pet/child rules",
+      "accessed": "2026-12-18"
+    }
+  ],
+  "verified_by": "Samin",
+  "verified_on": "2026-12-18",
+  "updated": "2026-12-18",
+  "notes": "Check-in from 15:00 / check-out until 11:00 (Agoda). 5.41 km from centre. Pets not allowed (Agoda). Booking.com: no pets. Trip.com: no pets. Plan check: Deluxe Twin Room - Newly Renovated, Non-Smoking (Max 2 adults); children accepted; children aged 0-0 stay free on a checked plan; extra bed required for children. Booking.com and Trip.com checked. Official property site not checked because Maps listed no usable site (no official website URL on Maps). Extra point: ordinary hotel",
+  "name_en": "Hotel New Gaea Yanagawa",
+  "name_jp": "ホテルニューガイア柳川",
+  "categories": [
+    "anime-pilgrimage",
+    "general"
+  ],
+  "prefecture": "Fukuoka",
+  "city": "Chikugo",
+  "lat": 33.1664971,
+  "lng": 130.41749719999999,
+  "coord_source": "maps-link",
+  "agoda_hotel_id": 4362497,
+  "guest_rating": {
+    "platform": "Agoda",
+    "score": 8.2,
+    "reviews": 684,
+    "source_url": "https://www.agoda.com/hotel-new-gaea-yanagawa_3/hotel/yanagawa-jp.html"
+  },
+  "booking": {
+    "booking_url": null,
+    "agoda_url": "https://www.agoda.com/hotel-new-gaea-yanagawa_3/hotel/yanagawa-jp.html",
+    "trip_url": null,
+    "hotels_url": null
+  },
+  "anime_ids": [
+    "demon-slayer"
+  ],
+  "listed_on_stay": false,
+  "pet_friendly": false,
+  "allows_children": true,
+  "is_capsule": false,
+  "children_note": "Agoda: children of any age welcome. Agoda: extra beds/cots may be available on request and may cost extra. Booking.com charges ages 6+ as adults. Booking.com: cribs/extra beds unavailable. Booking.com fine print: The fine print Must-know information for guests at this property See availability Please note one child under 5 years old stays free of charge when using existing bed. Trip.com: no extra beds; contact hotel for cribs.",
+  "gender_policy": "mixed",
+  "cluster_scores": [
+    {
+      "cluster_id": "c071",
+      "extra_direct": false,
+      "extra_points": 0
+    }
+  ],
+  "base_score": {
+    "D": 32.3,
+    "C": 1.6,
+    "A": 8,
+    "F": 0,
+    "R": 9.4,
+    "total": 51.4,
+    "computed_on": "2026-12-18"
+  }
+}

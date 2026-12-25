@@ -1,0 +1,79 @@
+{
+  "id": "achi-no-sato-hirugami",
+  "type": "hotel",
+  "country": "JP",
+  "status": "verified",
+  "sources": [
+    {
+      "url": "https://www.agoda.com/achi-no-sato-hirugami/hotel/iida-jp.html",
+      "supports": "Agoda: photos/rating/rules|Maps: address/location/status|site: hotel info/policies/FAQ|Trip: pet/child rules",
+      "accessed": "2026-12-22"
+    },
+    {
+      "url": "https://www.google.com/maps/place/Achinosato+Hirugami/@35.460239699999995,137.7086436,17z/data=!3m1!4b1!4m6!3m5!1s0x601ca3120e91c7fb:0x28610d5257fb6b8c!8m2!3d35.460239699999995!4d137.7086436!16s%2Fg%2F1tfshgt1?hl=en",
+      "supports": "Agoda: photos/rating/rules|Maps: address/location/status|site: hotel info/policies/FAQ|Trip: pet/child rules",
+      "accessed": "2026-12-22"
+    },
+    {
+      "url": "https://achinosato-hirugami.net/",
+      "supports": "Agoda: photos/rating/rules|Maps: address/location/status|site: hotel info/policies/FAQ|Trip: pet/child rules",
+      "accessed": "2026-12-22"
+    },
+    {
+      "url": "https://www.trip.com/hotels/achi-hotel-detail-124837102/achi-no-sato-hirugami",
+      "supports": "Agoda: photos/rating/rules|Maps: address/location/status|site: hotel info/policies/FAQ|Trip: pet/child rules",
+      "accessed": "2026-12-22"
+    }
+  ],
+  "verified_by": "Samin (delegated to Claude)",
+  "verified_on": "2026-12-22",
+  "updated": "2026-12-22",
+  "notes": "Check-in from 15:00 / check-out until 10:00 (Agoda). 16.54 km from centre. Pets not allowed (Agoda). Plan check: no bookable plan returned on the checked dates. Trip.com checked; Booking.com unmatched. Extra point: ryokan",
+  "name_en": "Achi no Sato Hirugami",
+  "name_jp": "阿智の里ひるがみ",
+  "categories": [
+    "anime-pilgrimage",
+    "ryokan"
+  ],
+  "prefecture": "Nagano",
+  "city": "Nagano",
+  "lat": 35.460239699999995,
+  "lng": 137.7086436,
+  "coord_source": "maps-link",
+  "agoda_hotel_id": 64246718,
+  "guest_rating": {
+    "platform": "Agoda",
+    "score": 9.5,
+    "reviews": 114,
+    "source_url": "https://www.agoda.com/achi-no-sato-hirugami/hotel/iida-jp.html"
+  },
+  "booking": {
+    "booking_url": null,
+    "agoda_url": "https://www.agoda.com/achi-no-sato-hirugami/hotel/iida-jp.html",
+    "trip_url": null,
+    "hotels_url": null
+  },
+  "anime_ids": [],
+  "listed_on_stay": false,
+  "pet_friendly": false,
+  "allows_children": true,
+  "is_capsule": false,
+  "children_note": "Agoda: children of any age welcome. Agoda: extra beds may be available on request and may cost extra.",
+  "gender_policy": "mixed",
+  "cluster_scores": [
+    {
+      "cluster_id": "c068",
+      "extra_direct": false,
+      "extra_points": 2
+    }
+  ],
+  "base_score": {
+    "D": 26.7,
+    "C": 0,
+    "A": 0,
+    "F": 0,
+    "R": 13.1,
+    "total": 39.8,
+    "computed_on": "2026-12-22"
+  }
+}

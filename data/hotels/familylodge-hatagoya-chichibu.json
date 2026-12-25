@@ -1,0 +1,61 @@
+{
+  "id": "familylodge-hatagoya-chichibu",
+  "type": "hotel",
+  "country": "JP",
+  "status": "verified",
+  "sources": [
+    {
+      "url": "https://www.google.com/maps/place/Familylodge+HATAGOYA+Chichibu/@35.9603803,139.0466348,17z/data=!4m2!3m1!1s0x601eca0ca88bee37:0xce98bf42f84da28e",
+      "supports": "Google Maps place page: address and location",
+      "accessed": "2026-12-22"
+    }
+  ],
+  "verified_by": "Samin (delegated to Claude)",
+  "verified_on": "2026-12-22",
+  "updated": "2026-12-22",
+  "notes": "Pet, children and check-in policy not checked.",
+  "name_en": "FamilyLodge Hatagoya Chichibu",
+  "categories": [
+    "anime-pilgrimage",
+    "general"
+  ],
+  "prefecture": "Saitama",
+  "city": "Chichibu",
+  "lat": 35.9603803,
+  "lng": 139.0466348,
+  "coord_source": "maps-link",
+  "agoda_hotel_id": 9067894,
+  "guest_rating": {
+    "platform": "Agoda",
+    "score": 8.2,
+    "reviews": 18,
+    "source_url": "https://www.agoda.com/partners/partnersearch.aspx?hid=9067894"
+  },
+  "booking": {
+    "booking_url": null,
+    "agoda_url": "https://www.agoda.com/partners/partnersearch.aspx?hid=9067894",
+    "trip_url": null,
+    "hotels_url": null
+  },
+  "anime_ids": [
+    "anohana"
+  ],
+  "listed_on_stay": false,
+  "is_capsule": false,
+  "gender_policy": "mixed",
+  "cluster_scores": [
+    {
+      "cluster_id": "c011",
+      "extra_direct": false
+    }
+  ],
+  "base_score": {
+    "D": 32.2,
+    "C": 4.9,
+    "A": 12.7,
+    "F": 0,
+    "R": 5.6,
+    "total": 55.3,
+    "computed_on": "2026-12-22"
+  }
+}

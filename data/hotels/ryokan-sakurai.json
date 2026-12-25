@@ -1,0 +1,80 @@
+{
+  "id": "ryokan-sakurai",
+  "type": "hotel",
+  "country": "JP",
+  "status": "verified",
+  "sources": [
+    {
+      "url": "https://www.agoda.com/ikaho-onsen-ryokan-sakurai/hotel/shibukawa-jp.html",
+      "supports": "Agoda: rooms/photos/rating/rules/times|Maps: address/category/location/open status|property site: hotel info and policies|Trip.com: pet/child rules",
+      "accessed": "2026-12-22"
+    },
+    {
+      "url": "https://www.google.com/maps/place/Sakurai+Ryokan/@36.502129,138.9221843,17z/data=!3m1!4b1!4m6!3m5!1s0x601e638190b6469f:0xed1b48384719b648!8m2!3d36.502129!4d138.9221843!16s%2Fg%2F1td13c0l?hl=en",
+      "supports": "Agoda: rooms/photos/rating/rules/times|Maps: address/category/location/open status|property site: hotel info and policies|Trip.com: pet/child rules",
+      "accessed": "2026-12-22"
+    },
+    {
+      "url": "https://ikaho-sakurai.com/",
+      "supports": "Agoda: rooms/photos/rating/rules/times|Maps: address/category/location/open status|property site: hotel info and policies|Trip.com: pet/child rules",
+      "accessed": "2026-12-22"
+    },
+    {
+      "url": "https://www.trip.com/hotels/shibukawa-hotel-detail-1660649/ryokan-sakurai",
+      "supports": "Agoda: rooms/photos/rating/rules/times|Maps: address/category/location/open status|property site: hotel info and policies|Trip.com: pet/child rules",
+      "accessed": "2026-12-22"
+    }
+  ],
+  "verified_by": "Samin (delegated to Claude)",
+  "verified_on": "2026-12-22",
+  "updated": "2026-12-22",
+  "notes": "Check-in from 15:00 / check-out until 10:00 (Agoda). 0.63 km from centre. Agoda lists pets as not allowed. Trip.com also states pets are not allowed. Agoda plan check: Hotel-selected room, Smoking/non-smoking not specified ([Smoking] Japanese-style (Max 2 adults); children are accepted on the checked plan; children must use an extra bed on the checked plan. Trip.com checked; Booking.com unmatched. Extra point: strong ryokan",
+  "name_en": "Ryokan Sakurai",
+  "categories": [
+    "anime-pilgrimage",
+    "ryokan"
+  ],
+  "prefecture": "Gunma",
+  "city": "Shibukawa",
+  "lat": 36.502129,
+  "lng": 138.9221843,
+  "coord_source": "maps-link",
+  "agoda_hotel_id": 15438051,
+  "guest_rating": {
+    "platform": "Agoda",
+    "score": 7.8,
+    "reviews": 54,
+    "source_url": "https://www.agoda.com/ikaho-onsen-ryokan-sakurai/hotel/shibukawa-jp.html"
+  },
+  "booking": {
+    "booking_url": null,
+    "agoda_url": "https://www.agoda.com/ikaho-onsen-ryokan-sakurai/hotel/shibukawa-jp.html",
+    "trip_url": null,
+    "hotels_url": null
+  },
+  "anime_ids": [
+    "spirited-away"
+  ],
+  "listed_on_stay": false,
+  "pet_friendly": false,
+  "allows_children": true,
+  "is_capsule": false,
+  "children_note": "Agoda lists children of any age as welcome. The property site mentions co-sleeping (bed-sharing) rules. The property site mentions free or reduced rates for young children. The property site gives child age bands or child rates. The property site mentions age or child conditions for baths or dining facilities. Trip.com: Please contact the hotel for details about crib and extra bed policies.",
+  "gender_policy": "mixed",
+  "cluster_scores": [
+    {
+      "cluster_id": "c050",
+      "extra_direct": false,
+      "extra_points": 3
+    }
+  ],
+  "base_score": {
+    "D": 34.7,
+    "C": 1.5,
+    "A": 8,
+    "F": 0,
+    "R": 5.9,
+    "total": 50,
+    "computed_on": "2026-12-22"
+  }
+}

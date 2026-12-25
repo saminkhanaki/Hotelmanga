@@ -18,11 +18,21 @@
       "url": "https://www.hotel-morris.co.jp/tottori/",
       "supports": "Agoda: rooms/photos/rules | Maps: address/open status | property site: pet/children",
       "accessed": "2026-12-17"
+    },
+    {
+      "url": "https://www.agoda.com/h73258686/hotel/tottori-jp.html",
+      "supports": "Agoda property page: photos/rating/times/house rules | Maps place page: address/category/location/open status | property site: checked for pet/children rules and facilities | Booking.com: house rules/pet and child policy cross-check",
+      "accessed": "2026-12-21"
+    },
+    {
+      "url": "https://www.booking.com/hotel/jp/niao-qu-gurinhoterumorisu.html",
+      "supports": "Agoda property page: photos/rating/times/house rules | Maps place page: address/category/location/open status | property site: checked for pet/children rules and facilities | Booking.com: house rules/pet and child policy cross-check",
+      "accessed": "2026-12-21"
     }
   ],
-  "verified_by": "Samin",
-  "verified_on": "2026-12-17",
-  "updated": "2026-12-17",
+  "verified_by": "Samin (delegated to Claude)",
+  "verified_on": "2026-12-21",
+  "updated": "2026-12-21",
   "notes": "Check-in from 14:00 / check-out until 10:00 (Agoda). 4.75 km from centre. Agoda lists pets as not allowed. Agoda plan: Economy, Standard Double Room, City View, Smoking (Economy Double Room ◇ Smoking Allowed) (Max 2 adults); children allowed on plan; extra bed required for children. Extra point: ordinary hotel",
   "name_en": "Tottori Green Hotel Morris",
   "categories": [
@@ -34,7 +44,7 @@
   "lat": 35.4959182,
   "lng": 134.2260742,
   "coord_source": "maps-link",
-  "agoda_hotel_id": 15635124,
+  "agoda_hotel_id": 73258686,
   "guest_rating": {
     "platform": "Agoda",
     "score": 9.2,
@@ -54,13 +64,18 @@
   "pet_friendly": false,
   "allows_children": true,
   "is_capsule": false,
-  "children_note": "Agoda lists children of any age as welcome. The property site also includes family or child information.",
+  "children_note": "Agoda lists children of any age as welcome. Agoda adds: children aged 0-11 stay free when sharing existing bedding; an extra bed carries an additional charge. The property site adds that co-sleeping rules are mentioned; free child-stay conditions are mentioned; infant or pre-school conditions are mentioned; crib or baby-bed information is mentioned. Booking.com lists children of all ages as welcome. children aged 12 and above are charged as adults. extra-bed/crib availability is mentioned. no age restriction for check-in.",
   "gender_policy": "mixed",
   "cluster_scores": [
     {
       "cluster_id": "c023",
       "extra_direct": false,
       "extra_points": 0
+    },
+    {
+      "cluster_id": "c029",
+      "extra_direct": false,
+      "extra_points": 4
     }
   ],
   "base_score": {

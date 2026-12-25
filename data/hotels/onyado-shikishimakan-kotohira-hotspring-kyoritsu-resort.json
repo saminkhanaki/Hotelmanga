@@ -1,0 +1,68 @@
+{
+  "id": "onyado-shikishimakan-kotohira-hotspring-kyoritsu-resort",
+  "type": "hotel",
+  "country": "JP",
+  "status": "verified",
+  "sources": [
+    {
+      "url": "https://www.agoda.com/onyado-shikishimakan-kotohira-hotspring-kyoritsu-resort-h12449131/hotel/kotohira-jp.html",
+      "supports": "Agoda: rooms/photos/rating/rules/times|Maps: address/category/location/open status",
+      "accessed": "2026-12-18"
+    },
+    {
+      "url": "https://www.google.com/maps/place/Shikishimakan/@34.1874882,133.81872049999998,17z/data=!3m1!4b1!4m6!3m5!1s0x3553d642bcdae90d:0xa747c9fd852fdd67!8m2!3d34.1874882!4d133.81872049999998!16s%2Fg%2F11g8p8tm2x?hl=en",
+      "supports": "Agoda: rooms/photos/rating/rules/times|Maps: address/category/location/open status",
+      "accessed": "2026-12-18"
+    }
+  ],
+  "verified_by": "Samin",
+  "verified_on": "2026-12-18",
+  "updated": "2026-12-18",
+  "notes": "Check-in from 15:00 / check-out until 11:00 (Agoda). 34.77 km from centre. Agoda house rules state that pets are not allowed. Service animals are welcome; ordinary pets are not. Agoda plan check: Main Building Double Room with Shower - Non-Smoking (Max 2 adults); children are accepted on the checked plan; children must use an extra bed on the checked plan. Booking.com and Trip.com unmatched. Official property site not checked because Maps listed no usable site (Maps website is a booking portal, not an official site). Extra point: strong ryokan",
+  "name_en": "Onyado Shikishimakan - Kotohira Hotspring -Kyoritsu Resort",
+  "categories": [
+    "anime-pilgrimage",
+    "ryokan"
+  ],
+  "prefecture": "Tokushima",
+  "city": "Miyoshi",
+  "lat": 34.1874882,
+  "lng": 133.81872049999998,
+  "coord_source": "maps-link",
+  "agoda_hotel_id": 12449131,
+  "guest_rating": {
+    "platform": "Agoda",
+    "score": 9.4,
+    "reviews": 1548,
+    "source_url": "https://www.agoda.com/onyado-shikishimakan-kotohira-hotspring-kyoritsu-resort-h12449131/hotel/kotohira-jp.html"
+  },
+  "booking": {
+    "booking_url": null,
+    "agoda_url": "https://www.agoda.com/onyado-shikishimakan-kotohira-hotspring-kyoritsu-resort-h12449131/hotel/kotohira-jp.html",
+    "trip_url": null,
+    "hotels_url": null
+  },
+  "anime_ids": [],
+  "listed_on_stay": false,
+  "pet_friendly": false,
+  "allows_children": true,
+  "is_capsule": false,
+  "children_note": "Agoda lists children of any age as welcome.",
+  "gender_policy": "mixed",
+  "cluster_scores": [
+    {
+      "cluster_id": "c051",
+      "extra_direct": false,
+      "extra_points": 3
+    }
+  ],
+  "base_score": {
+    "D": 17.6,
+    "C": 0,
+    "A": 0,
+    "F": 0,
+    "R": 14.6,
+    "total": 32.2,
+    "computed_on": "2026-12-18"
+  }
+}

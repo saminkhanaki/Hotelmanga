@@ -13,11 +13,6 @@
       "url": "https://www.openstreetmap.org/way/1323124982",
       "supports": "Coordinates: OpenStreetMap object \"Grand Chariot Hokutoshichisei 135°\" (© OpenStreetMap contributors, ODbL).",
       "accessed": "2026-12-02"
-    },
-    {
-      "url": "https://maps.app.goo.gl/q4ePUV8r3SNdELGN6",
-      "supports": "Google Maps place link supplied by the owner: guest rating 4.5/5 (251 reviews) x2",
-      "accessed": "2026-12-25"
     }
   ],
   "verified_by": "Samin",
@@ -66,19 +61,19 @@
   ],
   "notes": "No price line on the page: price band estimated from the hotel type on the page - check in 2-m4. Listing tagline from stay.html: Naruto · Demon Slayer · Nijigen no Mori Page tags: Awaji Island · Nijigen no Mori anime_ids and location_ids are filled in 2-m3 and 2-m6. [coords] Coordinates from OpenStreetMap; Google Maps agrees within 17 m (2-m4 check). Extra point (2026-12-25 rules: Direct 10, Inspired 8, permanent themed 5, seasonal themed 3, cap 9 otherwise): official collaboration stays (Demon Slayer), treated as seasonal collaboration = 3.",
   "guest_rating": {
-    "platform": "Google",
-    "score": 9,
-    "reviews": 251,
-    "source_url": "https://maps.app.goo.gl/q4ePUV8r3SNdELGN6"
+    "platform": "Agoda",
+    "score": 9.2,
+    "reviews": 343,
+    "source_url": "https://www.agoda.com/grand-chariot-hokuto-shichisei-135/hotel/kobe-jp.html"
   },
   "base_score": {
     "D": 34.7,
     "C": 1.5,
     "A": 18,
     "F": 0,
-    "R": 12.8,
-    "total": 67,
-    "computed_on": "2026-12-25"
+    "R": 13.7,
+    "total": 67.9,
+    "computed_on": "2026-12-21"
   },
   "cluster_scores": [
     {

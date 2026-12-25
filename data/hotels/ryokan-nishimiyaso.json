@@ -18,11 +18,21 @@
       "url": "https://www.nisimiyasou.com/",
       "supports": "Agoda property page: photos/rating/times/house rules | Maps place page: address/category/location/open status | property site: checked for pet/children rules and facilities",
       "accessed": "2026-12-17"
+    },
+    {
+      "url": "https://www.nisimiyasou.com/%E6%96%99%E9%87%91%E3%83%97%E3%83%A9%E3%83%B3/",
+      "supports": "Agoda: photos/rating/rules|Maps: address/open status|site: hotel info|site: policy rules|Booking: rules",
+      "accessed": "2026-12-18"
+    },
+    {
+      "url": "https://www.booking.com/hotel/jp/nishimiyasou.html",
+      "supports": "Agoda: photos/rating/rules|Maps: address/open status|site: hotel info|site: policy rules|Booking: rules",
+      "accessed": "2026-12-18"
     }
   ],
   "verified_by": "Samin",
-  "verified_on": "2026-12-17",
-  "updated": "2026-12-17",
+  "verified_on": "2026-12-18",
+  "updated": "2026-12-18",
   "notes": "Check-in from 15:00 / check-out until 10:00 (Agoda). 11.26 km from centre. Agoda lists pets as not allowed. Agoda plan check: no bookable plan returned. Extra point: strong ryokan",
   "name_en": "Ryokan Nishimiyaso",
   "categories": [
@@ -56,13 +66,18 @@
   "pet_friendly": false,
   "allows_children": true,
   "is_capsule": false,
-  "children_note": "Agoda lists children of any age as welcome.",
+  "children_note": "Agoda lists children of any age as welcome. The property site mentions free or reduced rates for young children. Booking.com states children aged 4 and above are charged as adults.",
   "gender_policy": "mixed",
   "cluster_scores": [
     {
       "cluster_id": "c031",
       "extra_direct": false,
       "extra_points": 3
+    },
+    {
+      "cluster_id": "c063",
+      "extra_direct": false,
+      "extra_points": 2
     }
   ],
   "base_score": {

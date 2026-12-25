@@ -1,0 +1,68 @@
+{
+  "id": "kansai-airport-hotel-pine-villa",
+  "type": "hotel",
+  "country": "JP",
+  "status": "verified",
+  "sources": [
+    {
+      "url": "https://www.agoda.com/kansai-airport-pine-villa-h41014799/hotel/izumisano-jp.html",
+      "supports": "Agoda: photos/rating/rules/times|Maps: address/location/open status",
+      "accessed": "2026-12-24"
+    },
+    {
+      "url": "https://www.google.com/maps/place/Kansai+Airport+Pine+Villa+Hotel/@34.373359,135.327324,17z/data=!3m1!4b1!4m6!3m5!1s0x6000c9bd49343539:0xaa6e5bc92ca771ec!8m2!3d34.373359!4d135.327324!16s%2Fg%2F11f53h3yby?hl=en",
+      "supports": "Agoda: photos/rating/rules/times|Maps: address/location/open status",
+      "accessed": "2026-12-24"
+    }
+  ],
+  "verified_by": "Samin (delegated to Claude)",
+  "verified_on": "2026-12-24",
+  "updated": "2026-12-24",
+  "notes": "Check-in from 15:00 / check-out until 10:00 (Agoda). 29.48 km from centre. Agoda lists pets as not allowed. Agoda plan check: no bookable plan returned. Booking.com and Trip.com unmatched. No usable official site on Maps. Agoda live recheck 2026-12-24: 8.9/91 reviews. Extra point: ryokan",
+  "name_en": "Kansai Airport Hotel Pine Villa",
+  "categories": [
+    "anime-pilgrimage",
+    "ryokan"
+  ],
+  "prefecture": "Wakayama",
+  "city": "Koya",
+  "lat": 34.373359,
+  "lng": 135.327324,
+  "coord_source": "maps-link",
+  "agoda_hotel_id": 61754322,
+  "guest_rating": {
+    "platform": "Agoda",
+    "score": 8.9,
+    "reviews": 91,
+    "source_url": "https://www.agoda.com/kansai-airport-pine-villa-h41014799/hotel/izumisano-jp.html"
+  },
+  "booking": {
+    "booking_url": null,
+    "agoda_url": "https://www.agoda.com/kansai-airport-pine-villa-h41014799/hotel/izumisano-jp.html",
+    "trip_url": null,
+    "hotels_url": null
+  },
+  "anime_ids": [],
+  "listed_on_stay": false,
+  "pet_friendly": false,
+  "allows_children": true,
+  "is_capsule": false,
+  "children_note": "Agoda lists children of any age as welcome.",
+  "gender_policy": "mixed",
+  "cluster_scores": [
+    {
+      "cluster_id": "c054",
+      "extra_direct": false,
+      "extra_points": 2
+    }
+  ],
+  "base_score": {
+    "D": 20.3,
+    "C": 0,
+    "A": 0,
+    "F": 0,
+    "R": 10.4,
+    "total": 30.7,
+    "computed_on": "2026-12-24"
+  }
+}

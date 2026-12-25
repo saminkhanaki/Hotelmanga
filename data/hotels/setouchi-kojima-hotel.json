@@ -1,0 +1,81 @@
+{
+  "id": "setouchi-kojima-hotel",
+  "type": "hotel",
+  "country": "JP",
+  "status": "verified",
+  "sources": [
+    {
+      "url": "https://www.agoda.com/setouchi-kojima-hotel/hotel/kurashiki-jp.html",
+      "supports": "Agoda: ID/rating/reviews/rules|Maps: location/status|site: policies|Booking: policies",
+      "accessed": "2026-12-18"
+    },
+    {
+      "url": "https://www.google.com/maps/place/Kurashiki+Setouchi+Kojima+Hotel/@34.4448296,133.8013456,17z/data=!3m1!4b1!4m6!3m5!1s0x3553e1c2c2779be9:0xbcb9175ce2ebd056!8m2!3d34.4448296!4d133.8013456!16s%2Fg%2F1tkjh_xh?hl=en",
+      "supports": "Agoda: ID/rating/reviews/rules|Maps: location/status|site: policies|Booking: policies",
+      "accessed": "2026-12-18"
+    },
+    {
+      "url": "https://www.setouchi-kojima-hotel.jp/",
+      "supports": "Agoda: ID/rating/reviews/rules|Maps: location/status|site: policies|Booking: policies",
+      "accessed": "2026-12-18"
+    },
+    {
+      "url": "https://www.booking.com/hotel/jp/setouchi-kojima.html",
+      "supports": "Agoda: ID/rating/reviews/rules|Maps: location/status|site: policies|Booking: policies",
+      "accessed": "2026-12-18"
+    }
+  ],
+  "verified_by": "Samin",
+  "verified_on": "2026-12-18",
+  "updated": "2026-12-18",
+  "notes": "Check-in from 15:00 / out 11:00 (Agoda). 8.99 km from centre. Agoda: assistance dogs only; no ordinary pets. Booking: no pets. Plan: kids ok; extra bed needed. Booking.com checked; Trip.com unmatched. Extra point: ordinary hotel",
+  "name_en": "Setouchi Kojima Hotel",
+  "name_jp": "せとうち児島ホテル",
+  "categories": [
+    "anime-pilgrimage",
+    "general"
+  ],
+  "prefecture": "Okayama",
+  "city": "Kurashiki",
+  "lat": 34.4448296,
+  "lng": 133.8013456,
+  "coord_source": "maps-link",
+  "agoda_hotel_id": 281752,
+  "guest_rating": {
+    "platform": "Agoda",
+    "score": 8.5,
+    "reviews": 551,
+    "source_url": "https://www.agoda.com/setouchi-kojima-hotel/hotel/kurashiki-jp.html"
+  },
+  "booking": {
+    "booking_url": null,
+    "agoda_url": "https://www.agoda.com/setouchi-kojima-hotel/hotel/kurashiki-jp.html",
+    "trip_url": null,
+    "hotels_url": null
+  },
+  "anime_ids": [
+    "suzume"
+  ],
+  "listed_on_stay": false,
+  "pet_friendly": false,
+  "allows_children": true,
+  "is_capsule": false,
+  "children_note": "Agoda: all ages welcome. The property site allows preschool children to co-sleep up to room capacity and confirms pets are not accepted.",
+  "gender_policy": "mixed",
+  "cluster_scores": [
+    {
+      "cluster_id": "c072",
+      "extra_direct": false,
+      "extra_points": 0
+    }
+  ],
+  "base_score": {
+    "D": 30.5,
+    "C": 1.5,
+    "A": 20,
+    "F": 0,
+    "R": 10.7,
+    "total": 62.7,
+    "computed_on": "2026-12-18"
+  }
+}

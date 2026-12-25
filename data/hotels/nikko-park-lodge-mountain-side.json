@@ -1,0 +1,85 @@
+{
+  "id": "nikko-park-lodge-mountain-side",
+  "type": "hotel",
+  "country": "JP",
+  "status": "verified",
+  "sources": [
+    {
+      "url": "https://www.agoda.com/nikko-park-lodge-mountain-side/hotel/nikko-jp.html",
+      "supports": "Agoda property page: rooms, photos, rating, house rules and times|Maps place page: address, category, location and open status|property site: hotel information and policy pages|property site: pet and children rules|property site: pet and children rules",
+      "accessed": "2026-12-18"
+    },
+    {
+      "url": "https://www.google.com/maps/place/Nikko+Park+Lodge+Mountain+Side/@36.7565522,139.615972,17z/data=!3m1!4b1!4m6!3m5!1s0x601fa129c2b91ba3:0xfc296dcaff16c3d8!8m2!3d36.7565522!4d139.615972!16s%2Fg%2F1wz52tpd?hl=en",
+      "supports": "Agoda property page: rooms, photos, rating, house rules and times|Maps place page: address, category, location and open status|property site: hotel information and policy pages|property site: pet and children rules|property site: pet and children rules",
+      "accessed": "2026-12-18"
+    },
+    {
+      "url": "https://nikkoparklodge.com/",
+      "supports": "Agoda property page: rooms, photos, rating, house rules and times|Maps place page: address, category, location and open status|property site: hotel information and policy pages|property site: pet and children rules|property site: pet and children rules",
+      "accessed": "2026-12-18"
+    },
+    {
+      "url": "https://nikkoparklodge.com/group-stay/",
+      "supports": "Agoda property page: rooms, photos, rating, house rules and times|Maps place page: address, category, location and open status|property site: hotel information and policy pages|property site: pet and children rules|property site: pet and children rules",
+      "accessed": "2026-12-18"
+    },
+    {
+      "url": "https://nikkoparklodge.com/access/",
+      "supports": "Agoda property page: rooms, photos, rating, house rules and times|Maps place page: address, category, location and open status|property site: hotel information and policy pages|property site: pet and children rules|property site: pet and children rules",
+      "accessed": "2026-12-18"
+    }
+  ],
+  "verified_by": "Samin",
+  "verified_on": "2026-12-18",
+  "updated": "2026-12-18",
+  "notes": "Check-in from 15:00 / check-out until 10:00 (Agoda). 11.59 km from centre. The property site states pets are not accepted for stays; the property-site rule is used. Agoda plan check: Standard (Max 2 adults); some room options on the checked plans exclude children; children must use an extra bed on the checked plan. Agoda rating 7.7 from 1124 reviews. Booking.com and Trip.com property pages did not return a usable matching page when checked. Photo evidence: Rustic lodge with family rooms of ordinary beds, a shared lounge with sofas and a wood stove, and a tiled bath.. Extra point: ordinary hotel",
+  "name_en": "Nikko Park Lodge Mountain Side",
+  "categories": [
+    "anime-pilgrimage",
+    "general"
+  ],
+  "prefecture": "Tochigi",
+  "city": "Nikko",
+  "lat": 36.7565522,
+  "lng": 139.615972,
+  "coord_source": "maps-link",
+  "agoda_hotel_id": 294089,
+  "guest_rating": {
+    "platform": "Agoda",
+    "score": 7.3,
+    "reviews": 404,
+    "source_url": "https://www.agoda.com/nikko-park-lodge-mountain-side/hotel/nikko-jp.html"
+  },
+  "booking": {
+    "booking_url": null,
+    "agoda_url": "https://www.agoda.com/nikko-park-lodge-mountain-side/hotel/nikko-jp.html",
+    "trip_url": null,
+    "hotels_url": null
+  },
+  "anime_ids": [
+    "demon-slayer"
+  ],
+  "listed_on_stay": false,
+  "pet_friendly": false,
+  "allows_children": true,
+  "is_capsule": false,
+  "children_note": "Agoda lists children of any age as welcome. Agoda adds: infants under 1 year stay free when sharing existing bedding; cot or crib availability depends on the room; children aged 1 must use an extra bed; extra beds may be requested from the property with possible extra charges.",
+  "gender_policy": "mixed",
+  "cluster_scores": [
+    {
+      "cluster_id": "c044",
+      "extra_direct": false,
+      "extra_points": 0
+    }
+  ],
+  "base_score": {
+    "D": 29.2,
+    "C": 0.1,
+    "A": 8,
+    "F": 0,
+    "R": 5.6,
+    "total": 42.8,
+    "computed_on": "2026-12-18"
+  }
+}

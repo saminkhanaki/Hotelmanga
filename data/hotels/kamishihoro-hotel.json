@@ -1,0 +1,85 @@
+{
+  "id": "kamishihoro-hotel",
+  "type": "hotel",
+  "country": "JP",
+  "status": "verified",
+  "sources": [
+    {
+      "url": "https://www.agoda.com/kamishihoro-hotel/hotel/tokachi-jp.html",
+      "supports": "Agoda: photos/rating/rules/times|Maps: address/location/open status|site: hotel info/policies|site: pet/child rules|Booking: pet/child rules",
+      "accessed": "2026-12-18"
+    },
+    {
+      "url": "https://www.google.com/maps/place/Kamishihoro+Hotel/@43.2332136,143.29231719999999,17z/data=!3m1!4b1!4m6!3m5!1s0x5f731ba3263a062d:0xcfeef1e8ff7daab!8m2!3d43.2332136!4d143.29231719999999!16s%2Fg%2F11q2f6nfh1?hl=en",
+      "supports": "Agoda: photos/rating/rules/times|Maps: address/location/open status|site: hotel info/policies|site: pet/child rules|Booking: pet/child rules",
+      "accessed": "2026-12-18"
+    },
+    {
+      "url": "https://d-reserve.jp/GSEA001F01300/GSEA001A01?hotelCode=0000001462",
+      "supports": "Agoda: photos/rating/rules/times|Maps: address/location/open status|site: hotel info/policies|site: pet/child rules|Booking: pet/child rules",
+      "accessed": "2026-12-18"
+    },
+    {
+      "url": "https://d-reserve.jp/calendar?hotelCode=0000001462",
+      "supports": "Agoda: photos/rating/rules/times|Maps: address/location/open status|site: hotel info/policies|site: pet/child rules|Booking: pet/child rules",
+      "accessed": "2026-12-18"
+    },
+    {
+      "url": "https://www.booking.com/hotel/jp/kamisihorohoteru-bei-hai-dao-he-dong-jun-shang-shi-huang-ting.html",
+      "supports": "Agoda: photos/rating/rules/times|Maps: address/location/open status|site: hotel info/policies|site: pet/child rules|Booking: pet/child rules",
+      "accessed": "2026-12-18"
+    }
+  ],
+  "verified_by": "Samin",
+  "verified_on": "2026-12-18",
+  "updated": "2026-12-18",
+  "notes": "Check-in from 15:00 / check-out until 10:00 (Agoda). 15.20 km from centre. Agoda lists pets as not allowed. Booking.com also states pets are not allowed. Agoda plan check: Standard Double Room - Non-Smoking (Max 2 adults); children are accepted on the checked plan; children must use an extra bed on the checked plan. Booking.com checked; Trip.com unmatched. Extra point: ordinary hotel",
+  "name_en": "Kamishihoro Hotel",
+  "categories": [
+    "anime-pilgrimage",
+    "general"
+  ],
+  "prefecture": "Hokkaido",
+  "city": "Kamishihoro",
+  "lat": 43.2332136,
+  "lng": 143.29231719999999,
+  "coord_source": "maps-link",
+  "agoda_hotel_id": 37647320,
+  "guest_rating": {
+    "platform": "Agoda",
+    "score": 9.1,
+    "reviews": 112,
+    "source_url": "https://www.agoda.com/kamishihoro-hotel/hotel/tokachi-jp.html"
+  },
+  "booking": {
+    "booking_url": null,
+    "agoda_url": "https://www.agoda.com/kamishihoro-hotel/hotel/tokachi-jp.html",
+    "trip_url": null,
+    "hotels_url": null
+  },
+  "anime_ids": [
+    "spirited-away"
+  ],
+  "listed_on_stay": false,
+  "pet_friendly": false,
+  "allows_children": true,
+  "is_capsule": false,
+  "children_note": "Agoda lists children of any age as welcome. Agoda adds: children aged 0-6 stay free when sharing existing bedding; extra beds may be requested from the property with possible extra charges. Booking.com states children aged 13 and above are charged as adults.",
+  "gender_policy": "mixed",
+  "cluster_scores": [
+    {
+      "cluster_id": "c056",
+      "extra_direct": false,
+      "extra_points": 0
+    }
+  ],
+  "base_score": {
+    "D": 27.4,
+    "C": 0,
+    "A": 0,
+    "F": 0,
+    "R": 11.6,
+    "total": 39,
+    "computed_on": "2026-12-18"
+  }
+}

@@ -1,0 +1,95 @@
+{
+  "id": "ernest-house",
+  "type": "hotel",
+  "country": "JP",
+  "status": "verified",
+  "sources": [
+    {
+      "url": "https://www.agoda.com/ernest-house-h27527941/hotel/izu-jp.html",
+      "supports": "Agoda: photos/rating/rules/times|Maps: address/location/open status|site: hotel info/policies|site: pet/child rules|site: pet/child rules|Booking: pet/child rules|site: pet/child rates",
+      "accessed": "2026-12-24"
+    },
+    {
+      "url": "https://www.google.com/maps/place/Ernest+House/@34.655471999999996,138.917473,17z/data=!3m1!4b1!4m6!3m5!1s0x6017585901361769:0x4bc342127bf2adc3!8m2!3d34.655471999999996!4d138.917473!16s%2Fg%2F1vr3d3n9?hl=en",
+      "supports": "Agoda: photos/rating/rules/times|Maps: address/location/open status|site: hotel info/policies|site: pet/child rules|site: pet/child rules|Booking: pet/child rules|site: pet/child rates",
+      "accessed": "2026-12-24"
+    },
+    {
+      "url": "https://ernest-house.com/",
+      "supports": "Agoda: photos/rating/rules/times|Maps: address/location/open status|site: hotel info/policies|site: pet/child rules|site: pet/child rules|Booking: pet/child rules|site: pet/child rates",
+      "accessed": "2026-12-24"
+    },
+    {
+      "url": "https://ernest-house.com/welcome-to-ernest-house-2/",
+      "supports": "Agoda: photos/rating/rules/times|Maps: address/location/open status|site: hotel info/policies|site: pet/child rules|site: pet/child rules|Booking: pet/child rules|site: pet/child rates",
+      "accessed": "2026-12-24"
+    },
+    {
+      "url": "https://ernest-house.com/about-ernest-house/",
+      "supports": "Agoda: photos/rating/rules/times|Maps: address/location/open status|site: hotel info/policies|site: pet/child rules|site: pet/child rules|Booking: pet/child rules|site: pet/child rates",
+      "accessed": "2026-12-24"
+    },
+    {
+      "url": "https://www.booking.com/hotel/jp/ernest-house.html",
+      "supports": "Agoda: photos/rating/rules/times|Maps: address/location/open status|site: hotel info/policies|site: pet/child rules|site: pet/child rules|Booking: pet/child rules|site: pet/child rates",
+      "accessed": "2026-12-24"
+    },
+    {
+      "url": "https://ernest-house.com/rate/",
+      "supports": "Agoda: photos/rating/rules/times|Maps: address/location/open status|site: hotel info/policies|site: pet/child rules|site: pet/child rules|Booking: pet/child rules|site: pet/child rates",
+      "accessed": "2026-12-24"
+    }
+  ],
+  "verified_by": "Samin (delegated to Claude)",
+  "verified_on": "2026-12-24",
+  "updated": "2026-12-24",
+  "notes": "Check-in from 15:00 / check-out until 11:00 (Agoda). 54.14 km from centre. Agoda and Booking.com state pets are not allowed, but the property site says some rooms are dog-friendly and asks guests bringing dogs to mention it when booking; its rate page lists JPY 3,300 per pet per night, up to two pets per room; property site used. Agoda plan check: Twin Room (Max 2 adults); children are accepted on the checked plan; children must use an extra bed on the checked plan. Booking.com checked; Trip.com unmatched. Agoda live recheck 2026-12-24: 9.4/27 reviews. Extra point: ordinary hotel",
+  "name_en": "Ernest House",
+  "categories": [
+    "anime-pilgrimage",
+    "general"
+  ],
+  "prefecture": "Tokyo",
+  "city": "Oshima",
+  "lat": 34.655471999999996,
+  "lng": 138.917473,
+  "coord_source": "maps-link",
+  "agoda_hotel_id": 80582114,
+  "guest_rating": {
+    "platform": "Agoda",
+    "score": 9.4,
+    "reviews": 27,
+    "source_url": "https://www.agoda.com/ernest-house-h27527941/hotel/izu-jp.html"
+  },
+  "booking": {
+    "booking_url": null,
+    "agoda_url": "https://www.agoda.com/ernest-house-h27527941/hotel/izu-jp.html",
+    "trip_url": null,
+    "hotels_url": null
+  },
+  "anime_ids": [
+    "weathering-with-you"
+  ],
+  "listed_on_stay": false,
+  "pet_friendly": true,
+  "allows_children": true,
+  "is_capsule": false,
+  "children_note": "Agoda lists children of any age as welcome. The property site mentions co-sleeping (bed-sharing) rules. The property site mentions free or reduced rates for young children. The property site gives child age bands or child rates. Booking.com lists cribs and extra beds as unavailable.",
+  "gender_policy": "mixed",
+  "cluster_scores": [
+    {
+      "cluster_id": "c055",
+      "extra_direct": false,
+      "extra_points": 0
+    }
+  ],
+  "base_score": {
+    "D": 10.2,
+    "C": 0,
+    "A": 0,
+    "F": 0,
+    "R": 8,
+    "total": 18.2,
+    "computed_on": "2026-12-24"
+  }
+}

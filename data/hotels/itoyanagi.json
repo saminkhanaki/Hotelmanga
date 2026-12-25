@@ -1,0 +1,91 @@
+{
+  "id": "itoyanagi",
+  "type": "hotel",
+  "country": "JP",
+  "status": "verified",
+  "sources": [
+    {
+      "url": "https://www.agoda.com/itoyanagi_2/hotel/yamanashi-jp.html",
+      "supports": "Agoda: photos/rating/rules|Maps: address/open status|site: hotel info|site: policy rules|Trip: rules",
+      "accessed": "2026-12-18"
+    },
+    {
+      "url": "https://www.google.com/maps/place/Itoyanagi/@35.6546145,138.6359084,17z/data=!3m1!4b1!4m6!3m5!1s0x601bfbf9b5c38441:0xb8964c8c7c94cb98!8m2!3d35.6546145!4d138.6359084!16s%2Fg%2F1vmr1f_s?hl=en",
+      "supports": "Agoda: photos/rating/rules|Maps: address/open status|site: hotel info|site: policy rules|Trip: rules",
+      "accessed": "2026-12-18"
+    },
+    {
+      "url": "https://www.itoyanagi.co.jp/",
+      "supports": "Agoda: photos/rating/rules|Maps: address/open status|site: hotel info|site: policy rules|Trip: rules",
+      "accessed": "2026-12-18"
+    },
+    {
+      "url": "https://www.itoyanagi.co.jp/faq/",
+      "supports": "Agoda: photos/rating/rules|Maps: address/open status|site: hotel info|site: policy rules|Trip: rules",
+      "accessed": "2026-12-18"
+    },
+    {
+      "url": "https://www.trip.com/hotels/fuefuki-hotel-detail-21829968/itoyanagi-koyado-yuwa",
+      "supports": "Agoda: photos/rating/rules|Maps: address/open status|site: hotel info|site: policy rules|Trip: rules",
+      "accessed": "2026-12-18"
+    }
+  ],
+  "verified_by": "Samin",
+  "verified_on": "2026-12-18",
+  "updated": "2026-12-18",
+  "notes": "Check-in from 15:00 / check-out until 11:00 (Agoda). 66.66 km from centre. Agoda lists pets as not allowed. Trip.com also states pets are not allowed. Agoda plan: Standard Semi Western-Style Room (Max 2 adults); Trip.com checked; Booking.com unmatched. Property site checked. Check-in from 15:00 / check-out until 11:00 (Agoda). 25.88 km from centre. Agoda lists pets as not allowed. Trip.com also states pets are not allowed. Agoda plan: Standard Semi Western-Style Room (Max 2 adults); Trip.com checked; Booking.com unmatched. Property site checked. Extra point: ryokan",
+  "name_en": "Itoyanagi",
+  "categories": [
+    "anime-pilgrimage",
+    "ryokan"
+  ],
+  "prefecture": "Nagano",
+  "city": "Iida",
+  "lat": 35.6546145,
+  "lng": 138.6359084,
+  "coord_source": "maps-link",
+  "agoda_hotel_id": 15438636,
+  "guest_rating": {
+    "platform": "Agoda",
+    "score": 9,
+    "reviews": 36,
+    "source_url": "https://www.agoda.com/itoyanagi_2/hotel/yamanashi-jp.html"
+  },
+  "booking": {
+    "booking_url": null,
+    "agoda_url": "https://www.agoda.com/itoyanagi_2/hotel/yamanashi-jp.html",
+    "trip_url": null,
+    "hotels_url": null
+  },
+  "anime_ids": [
+    "laid-back-camp",
+    "spirited-away"
+  ],
+  "listed_on_stay": false,
+  "pet_friendly": false,
+  "allows_children": true,
+  "is_capsule": false,
+  "children_note": "Agoda lists children of any age as welcome. Trip.com: Extra bed policies vary according to room type. Please refer to the relevant room type policy. For crib policies, please contact the hotel.",
+  "gender_policy": "mixed",
+  "cluster_scores": [
+    {
+      "cluster_id": "c062",
+      "extra_direct": false,
+      "extra_points": 2
+    },
+    {
+      "cluster_id": "c063",
+      "extra_direct": false,
+      "extra_points": 2
+    }
+  ],
+  "base_score": {
+    "D": 25.7,
+    "C": 1.4,
+    "A": 20,
+    "F": 0,
+    "R": 9,
+    "total": 56.1,
+    "computed_on": "2026-12-18"
+  }
+}

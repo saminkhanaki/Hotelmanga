@@ -1,0 +1,76 @@
+{
+  "id": "wat-hotel-spa-hida-takayama",
+  "type": "hotel",
+  "country": "JP",
+  "status": "verified",
+  "sources": [
+    {
+      "url": "https://www.agoda.com/wat-hotel-spa-hida-takayama/hotel/takayama-jp.html",
+      "supports": "Agoda: photos/rating/times/house rules | Maps: address/category/location/open status | property site: pet/children rules",
+      "accessed": "2026-12-24"
+    },
+    {
+      "url": "https://www.google.com/maps/place/Wat+Hotel+%26+Spa+Hida+Takayama/@36.1371183,137.2529859,17z/data=!3m1!4b1!4m6!3m5!1s0x6002bbefcc3119b9:0x81199aca7b1af0ed!8m2!3d36.1371183!4d137.2529859!16s%2Fg%2F11f5q8fzbs?hl=en",
+      "supports": "Agoda: photos/rating/times/house rules | Maps: address/category/location/open status | property site: pet/children rules",
+      "accessed": "2026-12-24"
+    },
+    {
+      "url": "http://wathotel.com/",
+      "supports": "Agoda: photos/rating/times/house rules | Maps: address/category/location/open status | property site: pet/children rules",
+      "accessed": "2026-12-24"
+    }
+  ],
+  "verified_by": "Samin (delegated to Claude)",
+  "verified_on": "2026-12-24",
+  "updated": "2026-12-24",
+  "notes": "Check-in from 15:00 / check-out until 11:00 (Agoda). 5.55 km from centre. The property site states that pets are not accepted for stays. Agoda plan: Economy Double Room (Max 2 adults); children allowed on plan; extra bed required for children. Policy: Agoda and property site checked. Agoda live recheck 2026-12-24: 8.9/5927 reviews. Extra point: ryokan|design theme",
+  "name_en": "Wat Hotel & Spa Hida Takayama",
+  "categories": [
+    "anime-pilgrimage",
+    "ryokan",
+    "character-themed"
+  ],
+  "prefecture": "Gifu",
+  "city": "Takayama",
+  "lat": 36.1371183,
+  "lng": 137.2529859,
+  "coord_source": "maps-link",
+  "agoda_hotel_id": 74973217,
+  "guest_rating": {
+    "platform": "Agoda",
+    "score": 8.9,
+    "reviews": 5927,
+    "source_url": "https://www.agoda.com/wat-hotel-spa-hida-takayama/hotel/takayama-jp.html"
+  },
+  "booking": {
+    "booking_url": null,
+    "agoda_url": "https://www.agoda.com/wat-hotel-spa-hida-takayama/hotel/takayama-jp.html",
+    "trip_url": null,
+    "hotels_url": null
+  },
+  "anime_ids": [
+    "hyouka"
+  ],
+  "listed_on_stay": false,
+  "pet_friendly": false,
+  "allows_children": true,
+  "is_capsule": false,
+  "children_note": "Agoda lists children of any age as welcome.",
+  "gender_policy": "mixed",
+  "cluster_scores": [
+    {
+      "cluster_id": "c041",
+      "extra_direct": false,
+      "extra_points": 3
+    }
+  ],
+  "base_score": {
+    "D": 30.9,
+    "C": 14.5,
+    "A": 8.7,
+    "F": 0,
+    "R": 12.4,
+    "total": 66.5,
+    "computed_on": "2026-12-24"
+  }
+}

@@ -8,11 +8,16 @@
       "url": "https://www.google.com/maps/place/IZA%E6%B1%9F%E3%83%8E%E5%B3%B6%E3%82%B2%E3%82%B9%E3%83%88%E3%83%8F%E3%82%A6%E3%82%B9/@35.3092374,139.4864038,17z/data=!4m2!3m1!1s0x60184efd76669fed:0xff6af61b9d528d55",
       "supports": "Maps: address, category, rating and times",
       "accessed": "2026-12-17"
+    },
+    {
+      "url": "https://www.google.com/maps/place/IZA%E6%B1%9F%E3%83%8E%E5%B3%B6%E3%82%B2%E3%82%B9%E3%83%88%E3%83%8F%E3%82%A6%E3%82%B9/data=!4m10!3m9!1s0x60184efd76669fed:0xff6af61b9d528d55!5m2!4m1!1i2!8m2!3d35.3092374!4d139.4864038!16s%2Fg%2F11dyb71j_8!19sChIJ7Z9mdv1OGGARVY1SnRv2av8?authuser=0",
+      "supports": "Google Maps place page: address, category, check-in and check-out times",
+      "accessed": "2026-12-21"
     }
   ],
-  "verified_by": "Samin",
-  "verified_on": "2026-12-17",
-  "updated": "2026-12-17",
+  "verified_by": "Samin (delegated to Claude)",
+  "verified_on": "2026-12-21",
+  "updated": "2026-12-21",
   "notes": "Check-in 15:00 / check-out 10:00 (Maps). 0.61 km from centre. Pet policy not found on Maps or Booking.com. Extra point: ordinary hotel",
   "name_en": "IZA",
   "name_jp": "江ノ島ゲストハウス",
@@ -43,11 +48,16 @@
   ],
   "listed_on_stay": false,
   "is_capsule": false,
-  "children_note": "No children policy or age rule found on Maps or Booking.com.",
+  "children_note": "no policy found",
   "gender_policy": "mixed",
   "cluster_scores": [
     {
       "cluster_id": "c010",
+      "extra_direct": false,
+      "extra_points": 0
+    },
+    {
+      "cluster_id": "c008",
       "extra_direct": false,
       "extra_points": 0
     }
@@ -60,5 +70,6 @@
     "R": 11.6,
     "total": 73.8,
     "computed_on": "2026-12-17"
-  }
+  },
+  "pet_friendly": false
 }

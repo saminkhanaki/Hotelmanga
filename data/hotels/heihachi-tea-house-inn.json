@@ -1,0 +1,85 @@
+{
+  "id": "heihachi-tea-house-inn",
+  "type": "hotel",
+  "country": "JP",
+  "status": "verified",
+  "sources": [
+    {
+      "url": "https://www.agoda.com/heihachi-tea-house-inn/hotel/kyoto-jp.html",
+      "supports": "Agoda: photos/rating/rules|Maps: address/open status|site: hotel info|site: policy rules|Booking: rules",
+      "accessed": "2026-12-18"
+    },
+    {
+      "url": "https://www.google.com/maps/place/Heihachi+Tea+House+Inn/@35.0541389,135.79108349999998,17z/data=!3m1!4b1!4m6!3m5!1s0x600109aa009513d5:0x2512659657db7e53!8m2!3d35.0541389!4d135.79108349999998!16s%2Fg%2F11fnsfx5xk?hl=en",
+      "supports": "Agoda: photos/rating/rules|Maps: address/open status|site: hotel info|site: policy rules|Booking: rules",
+      "accessed": "2026-12-18"
+    },
+    {
+      "url": "https://www.heihachi.co.jp/",
+      "supports": "Agoda: photos/rating/rules|Maps: address/open status|site: hotel info|site: policy rules|Booking: rules",
+      "accessed": "2026-12-18"
+    },
+    {
+      "url": "https://www.heihachi.co.jp/access.php",
+      "supports": "Agoda: photos/rating/rules|Maps: address/open status|site: hotel info|site: policy rules|Booking: rules",
+      "accessed": "2026-12-18"
+    },
+    {
+      "url": "https://www.booking.com/hotel/jp/yamabana-heihachi-chaya.html",
+      "supports": "Agoda: photos/rating/rules|Maps: address/open status|site: hotel info|site: policy rules|Booking: rules",
+      "accessed": "2026-12-18"
+    }
+  ],
+  "verified_by": "Samin",
+  "verified_on": "2026-12-18",
+  "updated": "2026-12-18",
+  "notes": "Check-in from 16:00 / check-out until 10:00 (Agoda). 0.44 km from centre. Agoda lists pets as not allowed. Booking.com also states pets are not allowed. Agoda plan: Japanese Twin Room (Max 2 adults); children are accepted on the checked plan; Booking.com checked; Trip.com unmatched. Property site checked. Extra point: strong ryokan",
+  "name_en": "Heihachi Tea House Inn",
+  "categories": [
+    "anime-pilgrimage",
+    "ryokan"
+  ],
+  "prefecture": "Kyoto",
+  "city": "Kyoto",
+  "lat": 35.0541389,
+  "lng": 135.79108349999998,
+  "coord_source": "maps-link",
+  "agoda_hotel_id": 302100,
+  "guest_rating": {
+    "platform": "Agoda",
+    "score": 9.1,
+    "reviews": 64,
+    "source_url": "https://www.agoda.com/heihachi-tea-house-inn/hotel/kyoto-jp.html"
+  },
+  "booking": {
+    "booking_url": null,
+    "agoda_url": "https://www.agoda.com/heihachi-tea-house-inn/hotel/kyoto-jp.html",
+    "trip_url": null,
+    "hotels_url": null
+  },
+  "anime_ids": [
+    "k-on"
+  ],
+  "listed_on_stay": false,
+  "pet_friendly": false,
+  "allows_children": true,
+  "is_capsule": false,
+  "children_note": "Agoda sets the minimum guest age at 13, so children older than 13 are welcome under the Agoda rule; Booking.com lists children as not allowed (conflict recorded). The property site has a children menu page;",
+  "gender_policy": "mixed",
+  "cluster_scores": [
+    {
+      "cluster_id": "c064",
+      "extra_direct": false,
+      "extra_points": 3
+    }
+  ],
+  "base_score": {
+    "D": 33.1,
+    "C": 7.3,
+    "A": 10.6,
+    "F": 0,
+    "R": 10.4,
+    "total": 61.4,
+    "computed_on": "2026-12-18"
+  }
+}

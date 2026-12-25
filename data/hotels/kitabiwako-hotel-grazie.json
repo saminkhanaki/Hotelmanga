@@ -1,0 +1,86 @@
+{
+  "id": "kitabiwako-hotel-grazie",
+  "type": "hotel",
+  "country": "JP",
+  "status": "verified",
+  "sources": [
+    {
+      "url": "https://www.agoda.com/kitabiwako-hotel-grazie/hotel/nagahama-jp.html",
+      "supports": "Agoda: photos/rating/rules|Maps: address/location/status|site: hotel info/policies/FAQ|Booking: pet/child rules|Trip: pet/child rules",
+      "accessed": "2026-12-18"
+    },
+    {
+      "url": "https://www.google.com/maps/place/Kitabiwako+Hotel+Grazie/@35.3735706,136.26366679999998,17z/data=!3m1!4b1!4m6!3m5!1s0x6002291430a040af:0xbd03fd85962a6de0!8m2!3d35.3735706!4d136.26366679999998!16s%2Fg%2F1thlm_6x?hl=en",
+      "supports": "Agoda: photos/rating/rules|Maps: address/location/status|site: hotel info/policies/FAQ|Booking: pet/child rules|Trip: pet/child rules",
+      "accessed": "2026-12-18"
+    },
+    {
+      "url": "https://k-grazie.co.jp/",
+      "supports": "Agoda: photos/rating/rules|Maps: address/location/status|site: hotel info/policies/FAQ|Booking: pet/child rules|Trip: pet/child rules",
+      "accessed": "2026-12-18"
+    },
+    {
+      "url": "https://www.booking.com/hotel/jp/bei-biwakohoteruguratuie.html",
+      "supports": "Agoda: photos/rating/rules|Maps: address/location/status|site: hotel info/policies/FAQ|Booking: pet/child rules|Trip: pet/child rules",
+      "accessed": "2026-12-18"
+    },
+    {
+      "url": "https://www.trip.com/hotels/nagahama-hotel-detail-6512994/kitabiwako-hotel-grazie",
+      "supports": "Agoda: photos/rating/rules|Maps: address/location/status|site: hotel info/policies/FAQ|Booking: pet/child rules|Trip: pet/child rules",
+      "accessed": "2026-12-18"
+    }
+  ],
+  "verified_by": "Samin",
+  "verified_on": "2026-12-18",
+  "updated": "2026-12-18",
+  "notes": "Check-in from 15:00 / check-out until 11:00 (Agoda). 19.11 km from centre. Pets not allowed (Agoda). Booking.com: no pets. Trip.com: no pets. Plan check: Small Twin Room (Max 2 adults); children accepted; extra bed required for children. Booking.com and Trip.com checked. Extra point: ordinary hotel",
+  "name_en": "Kitabiwako Hotel Grazie",
+  "name_jp": "北ビワコホテルグラツィエ",
+  "categories": [
+    "anime-pilgrimage",
+    "general"
+  ],
+  "prefecture": "Shiga",
+  "city": "Toyosato",
+  "lat": 35.3735706,
+  "lng": 136.26366679999998,
+  "coord_source": "maps-link",
+  "agoda_hotel_id": 863580,
+  "guest_rating": {
+    "platform": "Agoda",
+    "score": 8.6,
+    "reviews": 424,
+    "source_url": "https://www.agoda.com/kitabiwako-hotel-grazie/hotel/nagahama-jp.html"
+  },
+  "booking": {
+    "booking_url": null,
+    "agoda_url": "https://www.agoda.com/kitabiwako-hotel-grazie/hotel/nagahama-jp.html",
+    "trip_url": null,
+    "hotels_url": null
+  },
+  "anime_ids": [
+    "k-on"
+  ],
+  "listed_on_stay": false,
+  "pet_friendly": false,
+  "allows_children": true,
+  "is_capsule": false,
+  "children_note": "Agoda: children of any age welcome. Agoda: extra beds may be available on request and may cost extra. Booking.com charges ages 7+ as adults. Booking.com extra-bed/crib note: 0 - 6 years Extra bed upon request ¥5,500 per child, per night Prices for extra beds aren't included in the total price. They'll have to be paid for s. Trip.com: extra-bed rules vary by room; contact hotel for cribs.",
+  "gender_policy": "mixed",
+  "cluster_scores": [
+    {
+      "cluster_id": "c067",
+      "extra_direct": false,
+      "extra_points": 0
+    }
+  ],
+  "base_score": {
+    "D": 25.4,
+    "C": 0,
+    "A": 0,
+    "F": 0,
+    "R": 11.1,
+    "total": 36.6,
+    "computed_on": "2026-12-18"
+  }
+}

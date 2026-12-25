@@ -1,0 +1,81 @@
+{
+  "id": "ryokan-seifuso",
+  "type": "hotel",
+  "country": "JP",
+  "status": "verified",
+  "sources": [
+    {
+      "url": "https://www.agoda.com/ryokan-seifuso/hotel/yanagawa-jp.html",
+      "supports": "Agoda: photos/rating/rules|Maps: address/location/status|site: hotel info/policies/FAQ|Booking: pet/child rules",
+      "accessed": "2026-12-18"
+    },
+    {
+      "url": "https://www.google.com/maps/place/Ryokan+Seifuso/@33.0316452,130.4413243,17z/data=!3m1!4b1!4m6!3m5!1s0x35404fadfe823a61:0xdea01fd5ef3ea567!8m2!3d33.0316452!4d130.4413243!16s%2Fg%2F1tnqdrqj?hl=en",
+      "supports": "Agoda: photos/rating/rules|Maps: address/location/status|site: hotel info/policies/FAQ|Booking: pet/child rules",
+      "accessed": "2026-12-18"
+    },
+    {
+      "url": "https://seifuusouoomuta.jp/",
+      "supports": "Agoda: photos/rating/rules|Maps: address/location/status|site: hotel info/policies/FAQ|Booking: pet/child rules",
+      "accessed": "2026-12-18"
+    },
+    {
+      "url": "https://www.booking.com/hotel/jp/lu-guan-qing-feng-zhuang.html",
+      "supports": "Agoda: photos/rating/rules|Maps: address/location/status|site: hotel info/policies/FAQ|Booking: pet/child rules",
+      "accessed": "2026-12-18"
+    }
+  ],
+  "verified_by": "Samin",
+  "verified_on": "2026-12-18",
+  "updated": "2026-12-18",
+  "notes": "Check-in from 15:00 / check-out until 10:00 (Agoda). 16.35 km from centre. Pets not allowed (Agoda). Booking.com: no pets. Plan check: Semi-double room, Non-smoking (Max 2 adults); children accepted; extra bed required for children. Booking.com checked; Trip.com unmatched. Extra point: ryokan",
+  "name_en": "Ryokan Seifuso",
+  "name_jp": "旅館 清風荘",
+  "categories": [
+    "anime-pilgrimage",
+    "ryokan"
+  ],
+  "prefecture": "Fukuoka",
+  "city": "Chikugo",
+  "lat": 33.0316452,
+  "lng": 130.4413243,
+  "coord_source": "maps-link",
+  "agoda_hotel_id": 2491082,
+  "guest_rating": {
+    "platform": "Agoda",
+    "score": 7.4,
+    "reviews": 59,
+    "source_url": "https://www.agoda.com/ryokan-seifuso/hotel/yanagawa-jp.html"
+  },
+  "booking": {
+    "booking_url": null,
+    "agoda_url": "https://www.agoda.com/ryokan-seifuso/hotel/yanagawa-jp.html",
+    "trip_url": null,
+    "hotels_url": null
+  },
+  "anime_ids": [
+    "demon-slayer"
+  ],
+  "listed_on_stay": false,
+  "pet_friendly": false,
+  "allows_children": true,
+  "is_capsule": false,
+  "children_note": "Agoda lists children of any age as welcome and Booking.com welcomes children of all ages with cribs and extra beds unavailable. The property site charges elementary upper-grade children 70% and lower-grade 50% of the adult rate, and infants JPY 3,000 with meals only or JPY 1,500 with futon only.",
+  "gender_policy": "mixed",
+  "cluster_scores": [
+    {
+      "cluster_id": "c071",
+      "extra_direct": false,
+      "extra_points": 2
+    }
+  ],
+  "base_score": {
+    "D": 26.8,
+    "C": 0,
+    "A": 0,
+    "F": 0,
+    "R": 4.6,
+    "total": 31.5,
+    "computed_on": "2026-12-18"
+  }
+}

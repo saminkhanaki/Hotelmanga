@@ -22,7 +22,7 @@
   ],
   "verified_by": "Samin",
   "verified_on": "2026-12-03",
-  "updated": "2026-12-05",
+  "updated": "2026-12-21",
   "name_en": "Dormy Inn Express Meguro Aobadai",
   "name_jp": "",
   "categories": [
@@ -76,15 +76,20 @@
     }
   ],
   "notes": "Access (from page): Nakameguro Station — 10 min on foot (Tokyu Toyoko / Hibiya Lines → Shibuya: 4 min) Listing tagline from stay.html: Spirited Away · Manga Library · Sakura River Page tags: Nakameguro anime_ids and location_ids are filled in 2-m3 and 2-m6. [coords] Coordinates from the GSI address search (building (go)); 24 m from the Google Maps position.",
+  "planner_hidden_reason": "No guest rating or review count (Samin 2026-12-17): hidden from the planner, still shown on the public site.",
+  "guest_rating": {
+    "platform": "Agoda",
+    "score": 8.2,
+    "reviews": 1765,
+    "source_url": "https://www.agoda.com/dormy-inn-express-meguro-aobadai-hot-spring/hotel/tokyo-jp.html"
+  },
   "base_score": {
     "D": 29.3,
     "C": 21.4,
     "A": 15.2,
     "F": 0,
-    "R": 0,
-    "total": 66,
-    "computed_on": "2026-12-17"
-  },
-  "planner_eligible": false,
-  "planner_hidden_reason": "No guest rating or review count (Samin 2026-12-17): hidden from the planner, still shown on the public site."
+    "R": 8,
+    "total": 74,
+    "computed_on": "2026-12-21"
+  }
 }

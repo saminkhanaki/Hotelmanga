@@ -1,0 +1,70 @@
+{
+  "id": "lucky-hostel",
+  "type": "hotel",
+  "country": "JP",
+  "status": "verified",
+  "sources": [
+    {
+      "url": "https://www.agoda.com/lucky-hostel/hotel/tokyo-jp.html",
+      "supports": "Agoda: photos/rating/times/house rules | Maps: address/category/location/open status",
+      "accessed": "2026-12-18"
+    },
+    {
+      "url": "https://www.google.com/maps/place/Lucky+Hostel/@35.7021035,139.6945078,17z/data=!3m1!4b1!4m6!3m5!1s0x60188d7253b1e12d:0xec04e4de248d65aa!8m2!3d35.7021035!4d139.6945078!16s%2Fg%2F11tswzn4tn?hl=en",
+      "supports": "Agoda: photos/rating/times/house rules | Maps: address/category/location/open status",
+      "accessed": "2026-12-18"
+    }
+  ],
+  "verified_by": "Samin",
+  "verified_on": "2026-12-18",
+  "updated": "2026-12-18",
+  "notes": "Check-in from 15:00 / check-out until 11:00 (Agoda). 3.31 km from centre. Agoda lists pets as not allowed. Agoda plan check: no bookable plan returned. Policy: Agoda checked; no usable property site found on Maps. Extra point: ordinary hotel",
+  "name_en": "Lucky Hostel",
+  "categories": [
+    "anime-pilgrimage",
+    "general"
+  ],
+  "prefecture": "Tokyo",
+  "city": "Suginami",
+  "lat": 35.7021035,
+  "lng": 139.6945078,
+  "coord_source": "maps-link",
+  "agoda_hotel_id": 5618080,
+  "guest_rating": {
+    "platform": "Agoda",
+    "score": 8.4,
+    "reviews": 527,
+    "source_url": "https://www.agoda.com/lucky-hostel/hotel/tokyo-jp.html"
+  },
+  "booking": {
+    "booking_url": null,
+    "agoda_url": "https://www.agoda.com/lucky-hostel/hotel/tokyo-jp.html",
+    "trip_url": null,
+    "hotels_url": null
+  },
+  "anime_ids": [
+    "weathering-with-you"
+  ],
+  "listed_on_stay": false,
+  "pet_friendly": false,
+  "allows_children": true,
+  "is_capsule": false,
+  "children_note": "Agoda lists children of any age as welcome.",
+  "gender_policy": "mixed",
+  "cluster_scores": [
+    {
+      "cluster_id": "c042",
+      "extra_direct": false,
+      "extra_points": 0
+    }
+  ],
+  "base_score": {
+    "D": 26.4,
+    "C": 19.8,
+    "A": 11.1,
+    "F": 0,
+    "R": 8.7,
+    "total": 66,
+    "computed_on": "2026-12-18"
+  }
+}

@@ -1,0 +1,75 @@
+{
+  "id": "daiwa-roynet-hotel-matsuyama",
+  "type": "hotel",
+  "country": "JP",
+  "status": "verified",
+  "sources": [
+    {
+      "url": "https://www.agoda.com/daiwa-roynet-hotel-matsuyama/hotel/matsuyama-jp.html",
+      "supports": "Agoda: photos/rating/times/house rules | Maps: address/category/location/open status | property site: pet/children rules",
+      "accessed": "2026-12-18"
+    },
+    {
+      "url": "https://www.google.com/maps/place/Daiwa+Roynet+Hotel+Matsuyama/@33.841515699999995,132.7715136,17z/data=!3m1!4b1!4m6!3m5!1s0x354fe5eeaf02fc7f:0x5d6bec47b59d1811!8m2!3d33.841515699999995!4d132.7715136!16s%2Fg%2F11c5g_0wh6?hl=en",
+      "supports": "Agoda: photos/rating/times/house rules | Maps: address/category/location/open status | property site: pet/children rules",
+      "accessed": "2026-12-18"
+    },
+    {
+      "url": "https://www.daiwaroynet.jp/matsuyama/",
+      "supports": "Agoda: photos/rating/times/house rules | Maps: address/category/location/open status | property site: pet/children rules",
+      "accessed": "2026-12-18"
+    }
+  ],
+  "verified_by": "Samin",
+  "verified_on": "2026-12-18",
+  "updated": "2026-12-18",
+  "notes": "Check-in from 14:00 / check-out until 11:00 (Agoda). 1.70 km from centre. Agoda lists pets as not allowed. Service animals are welcome; ordinary pets are not. Agoda plan: Main: Standard Room A - Smoking (Max 2 adults); children allowed on plan; extra bed required for children. Policy: Agoda and property site checked. Extra point: ordinary hotel",
+  "name_en": "Daiwa Roynet Hotel Matsuyama",
+  "categories": [
+    "anime-pilgrimage",
+    "general"
+  ],
+  "prefecture": "Ehime",
+  "city": "Matsuyama",
+  "lat": 33.841515699999995,
+  "lng": 132.7715136,
+  "coord_source": "maps-link",
+  "agoda_hotel_id": 1155745,
+  "guest_rating": {
+    "platform": "Agoda",
+    "score": 9.1,
+    "reviews": 5443,
+    "source_url": "https://www.agoda.com/daiwa-roynet-hotel-matsuyama/hotel/matsuyama-jp.html"
+  },
+  "booking": {
+    "booking_url": null,
+    "agoda_url": "https://www.agoda.com/daiwa-roynet-hotel-matsuyama/hotel/matsuyama-jp.html",
+    "trip_url": null,
+    "hotels_url": null
+  },
+  "anime_ids": [
+    "spirited-away"
+  ],
+  "listed_on_stay": false,
+  "pet_friendly": false,
+  "allows_children": true,
+  "is_capsule": false,
+  "children_note": "Agoda lists children of any age as welcome. The property site adds that co-sleeping rules are mentioned; free child-stay conditions are mentioned; elementary-school-age conditions are mentioned; crib or baby-bed information is mentioned.",
+  "gender_policy": "mixed",
+  "cluster_scores": [
+    {
+      "cluster_id": "c039",
+      "extra_direct": false,
+      "extra_points": 0
+    }
+  ],
+  "base_score": {
+    "D": 34.1,
+    "C": 2.7,
+    "A": 8,
+    "F": 0,
+    "R": 13.3,
+    "total": 58.1,
+    "computed_on": "2026-12-18"
+  }
+}

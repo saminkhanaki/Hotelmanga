@@ -1,0 +1,85 @@
+{
+  "id": "frontier-furanui-onsen",
+  "type": "hotel",
+  "country": "JP",
+  "status": "verified",
+  "sources": [
+    {
+      "url": "https://www.agoda.com/frontier-furanui-onsen/hotel/furano-jp.html",
+      "supports": "Agoda: photos/rating/rules/times|Maps: address/location/open status|site: hotel info/policies|site: pet/child rules|site: pet/child rules",
+      "accessed": "2026-12-18"
+    },
+    {
+      "url": "https://www.google.com/maps/place/Frontier+Furanui+Spa/@43.4590889,142.4793278,17z/data=!3m1!4b1!4m6!3m5!1s0x5f0cb5901efb4ba7:0x1efb5195c19da232!8m2!3d43.4590889!4d142.4793278!16s%2Fg%2F12396x1v?hl=en",
+      "supports": "Agoda: photos/rating/rules/times|Maps: address/location/open status|site: hotel info/policies|site: pet/child rules|site: pet/child rules",
+      "accessed": "2026-12-18"
+    },
+    {
+      "url": "http://furanui.com/",
+      "supports": "Agoda: photos/rating/rules/times|Maps: address/location/open status|site: hotel info/policies|site: pet/child rules|site: pet/child rules",
+      "accessed": "2026-12-18"
+    },
+    {
+      "url": "http://furanui.com/dayplan/",
+      "supports": "Agoda: photos/rating/rules/times|Maps: address/location/open status|site: hotel info/policies|site: pet/child rules|site: pet/child rules",
+      "accessed": "2026-12-18"
+    },
+    {
+      "url": "https://furanui.com/dayplan/",
+      "supports": "Agoda: photos/rating/rules/times|Maps: address/location/open status|site: hotel info/policies|site: pet/child rules|site: pet/child rules",
+      "accessed": "2026-12-18"
+    }
+  ],
+  "verified_by": "Samin",
+  "verified_on": "2026-12-18",
+  "updated": "2026-12-18",
+  "notes": "Check-in from 15:00 / check-out until 10:00 (Agoda). 55.18 km from centre. Agoda lists pets as not allowed. Agoda plan check: Affordable 6-tatami-mat Japanese room (City side) (Max 2 adults); children are accepted on the checked plan; children must use an extra bed on the checked plan. Booking.com and Trip.com unmatched. Extra point: ryokan",
+  "name_en": "Frontier Furanui Onsen",
+  "categories": [
+    "anime-pilgrimage",
+    "ryokan"
+  ],
+  "prefecture": "Hokkaido",
+  "city": "Kamishihoro",
+  "lat": 43.4590889,
+  "lng": 142.4793278,
+  "coord_source": "maps-link",
+  "agoda_hotel_id": 929534,
+  "guest_rating": {
+    "platform": "Agoda",
+    "score": 7.2,
+    "reviews": 56,
+    "source_url": "https://www.agoda.com/frontier-furanui-onsen/hotel/furano-jp.html"
+  },
+  "booking": {
+    "booking_url": null,
+    "agoda_url": "https://www.agoda.com/frontier-furanui-onsen/hotel/furano-jp.html",
+    "trip_url": null,
+    "hotels_url": null
+  },
+  "anime_ids": [
+    "spirited-away"
+  ],
+  "listed_on_stay": false,
+  "pet_friendly": false,
+  "allows_children": true,
+  "is_capsule": false,
+  "children_note": "Agoda lists children of any age as welcome. Agoda adds: children aged 3-12 are charged JPY 1620 per child per night when using existing bedding. The property site mentions free or reduced rates for young children. The property site gives child age bands or child rates.",
+  "gender_policy": "mixed",
+  "cluster_scores": [
+    {
+      "cluster_id": "c056",
+      "extra_direct": false,
+      "extra_points": 2
+    }
+  ],
+  "base_score": {
+    "D": 7.4,
+    "C": 0,
+    "A": 0,
+    "F": 0,
+    "R": 3.9,
+    "total": 11.3,
+    "computed_on": "2026-12-18"
+  }
+}

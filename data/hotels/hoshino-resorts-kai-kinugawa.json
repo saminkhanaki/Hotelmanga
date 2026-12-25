@@ -1,0 +1,75 @@
+{
+  "id": "hoshino-resorts-kai-kinugawa",
+  "type": "hotel",
+  "country": "JP",
+  "status": "verified",
+  "sources": [
+    {
+      "url": "https://www.agoda.com/hoshino-resorts-kai-kinugawa-h28684728/hotel/nikko-jp.html",
+      "supports": "Agoda: photos/rating/times/house rules | Maps: address/category/location/open status | property site: pet/children rules",
+      "accessed": "2026-12-22"
+    },
+    {
+      "url": "https://www.google.com/maps/place/Hoshino+Resorts+KAI+Kinugawa/@36.8279737,139.7158787,17z/data=!3m1!4b1!4m6!3m5!1s0x601f9f3400cdee89:0xc0bafee81d1d91ea!8m2!3d36.8279737!4d139.7158787!16s%2Fg%2F11b7q830kn?hl=en",
+      "supports": "Agoda: photos/rating/times/house rules | Maps: address/category/location/open status | property site: pet/children rules",
+      "accessed": "2026-12-22"
+    },
+    {
+      "url": "https://hoshinoresorts.com/ja/hotels/kaikinugawa/",
+      "supports": "Agoda: photos/rating/times/house rules | Maps: address/category/location/open status | property site: pet/children rules",
+      "accessed": "2026-12-22"
+    }
+  ],
+  "verified_by": "Samin (delegated to Claude)",
+  "verified_on": "2026-12-22",
+  "updated": "2026-12-22",
+  "notes": "Check-in from 15:00 / check-out until 11:00 (Agoda). 0.60 km from centre. Agoda lists pets as not allowed. Service animals are welcome; ordinary pets are not. Agoda plan: Japanese-style Room TA3 (Max 2 adults); children allowed on plan; extra bed required for children. Policy: Agoda and property site checked. Extra point: strong ryokan",
+  "name_en": "Hoshino Resorts KAI Kinugawa",
+  "categories": [
+    "anime-pilgrimage",
+    "ryokan"
+  ],
+  "prefecture": "Tochigi",
+  "city": "Nikko",
+  "lat": 36.8279737,
+  "lng": 139.7158787,
+  "coord_source": "maps-link",
+  "agoda_hotel_id": 80064373,
+  "guest_rating": {
+    "platform": "Agoda",
+    "score": 8.9,
+    "reviews": 128,
+    "source_url": "https://www.agoda.com/hoshino-resorts-kai-kinugawa-h28684728/hotel/nikko-jp.html"
+  },
+  "booking": {
+    "booking_url": null,
+    "agoda_url": "https://www.agoda.com/hoshino-resorts-kai-kinugawa-h28684728/hotel/nikko-jp.html",
+    "trip_url": null,
+    "hotels_url": null
+  },
+  "anime_ids": [
+    "demon-slayer"
+  ],
+  "listed_on_stay": false,
+  "pet_friendly": false,
+  "allows_children": true,
+  "is_capsule": false,
+  "children_note": "Agoda lists children of any age as welcome. Agoda adds: infants under 1 year stay free when sharing existing bedding; a cot or crib may be requested subject to availability; children aged 1 and older require an extra bed; an extra bed carries an additional charge.",
+  "gender_policy": "mixed",
+  "cluster_scores": [
+    {
+      "cluster_id": "c044",
+      "extra_direct": false,
+      "extra_points": 3
+    }
+  ],
+  "base_score": {
+    "D": 34.7,
+    "C": 1.5,
+    "A": 20,
+    "F": 0,
+    "R": 11.1,
+    "total": 67.3,
+    "computed_on": "2026-12-22"
+  }
+}

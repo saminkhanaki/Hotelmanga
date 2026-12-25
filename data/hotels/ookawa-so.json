@@ -13,11 +13,6 @@
       "url": "https://www.openstreetmap.org/way/229567027",
       "supports": "Coordinates: OpenStreetMap object of the hotel - © OpenStreetMap contributors",
       "accessed": "2026-12-03"
-    },
-    {
-      "url": "https://maps.app.goo.gl/zY74fcChgGH7NV9h8",
-      "supports": "Google Maps place link supplied by the owner: guest rating 4.3/5 (2398 reviews) x2",
-      "accessed": "2026-12-25"
     }
   ],
   "verified_by": "Samin",
@@ -64,19 +59,19 @@
   ],
   "notes": "Access (from page): Ashinomaki Onsen Station — 5 min by free shuttle (advance reservation) Listing tagline from stay.html: Demon Slayer · Infinity Castle Inspiration Page tags: Demon Slayer anime_ids and location_ids are filled in 2-m3 and 2-m6. [coords] Coordinates from OpenStreetMap: the hotel in OSM (会津芦ノ牧温泉 大川荘) (2-m4, 250 m rule). Extra point (2026-12-25 rules: Direct 10, Inspired 8, permanent themed 5, seasonal themed 3, cap 9 otherwise): direct pilgrimage hotel (Demon Slayer) = 10.",
   "guest_rating": {
-    "platform": "Google",
-    "score": 8.6,
-    "reviews": 2398,
-    "source_url": "https://maps.app.goo.gl/zY74fcChgGH7NV9h8"
+    "platform": "Agoda",
+    "score": 8.9,
+    "reviews": 1256,
+    "source_url": "https://www.agoda.com/ookawaso/hotel/aizuwakamatsu-jp.html"
   },
   "base_score": {
     "D": 3.5,
     "C": 0,
     "A": 0,
     "F": 0,
-    "R": 11.1,
-    "total": 14.6,
-    "computed_on": "2026-12-25"
+    "R": 12.4,
+    "total": 15.9,
+    "computed_on": "2026-12-21"
   },
   "cluster_scores": [
     {

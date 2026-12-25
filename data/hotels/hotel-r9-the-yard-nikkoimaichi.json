@@ -1,0 +1,75 @@
+{
+  "id": "hotel-r9-the-yard-nikkoimaichi",
+  "type": "hotel",
+  "country": "JP",
+  "status": "verified",
+  "sources": [
+    {
+      "url": "https://www.agoda.com/hotel-r9-the-yard-nikkoimaichi/hotel/nikko-jp.html",
+      "supports": "Agoda: photos/rating/times/house rules | Maps: address/category/location/open status | property site: pet/children rules",
+      "accessed": "2026-12-18"
+    },
+    {
+      "url": "https://www.google.com/maps/place/HOTEL+R9+The+Yard+%E6%97%A5%E5%85%89%E4%BB%8A%E5%B8%82/@36.7399203,139.7104919,17z/data=!3m1!4b1!4m6!3m5!1s0x601f75ab47f30189:0x6fc189c25c6904c7!8m2!3d36.7399203!4d139.7104919!16s%2Fg%2F11nqy3m2nm?hl=en",
+      "supports": "Agoda: photos/rating/times/house rules | Maps: address/category/location/open status | property site: pet/children rules",
+      "accessed": "2026-12-18"
+    },
+    {
+      "url": "https://hotel-r9.jp/hotels/nikkoimaichi/",
+      "supports": "Agoda: photos/rating/times/house rules | Maps: address/category/location/open status | property site: pet/children rules",
+      "accessed": "2026-12-18"
+    }
+  ],
+  "verified_by": "Samin",
+  "verified_on": "2026-12-18",
+  "updated": "2026-12-18",
+  "notes": "Check-in from 15:00 / check-out until 10:00 (Agoda). 9.21 km from centre. The property site states that pets are not accepted for stays. Agoda plan: Double Room - Non-Smoking (Max 2 adults); the property rule bars children, so plan-level child flags are not used. Policy: Agoda and property site checked. Extra point: design theme",
+  "name_en": "HOTEL R9 The Yard Nikkoimaichi",
+  "categories": [
+    "anime-pilgrimage",
+    "character-themed"
+  ],
+  "prefecture": "Tochigi",
+  "city": "Nikko",
+  "lat": 36.7399203,
+  "lng": 139.7104919,
+  "coord_source": "maps-link",
+  "agoda_hotel_id": 90827186,
+  "guest_rating": {
+    "platform": "Agoda",
+    "score": 8.6,
+    "reviews": 77,
+    "source_url": "https://www.agoda.com/hotel-r9-the-yard-nikkoimaichi/hotel/nikko-jp.html"
+  },
+  "booking": {
+    "booking_url": null,
+    "agoda_url": "https://www.agoda.com/hotel-r9-the-yard-nikkoimaichi/hotel/nikko-jp.html",
+    "trip_url": null,
+    "hotels_url": null
+  },
+  "anime_ids": [
+    "demon-slayer"
+  ],
+  "listed_on_stay": false,
+  "pet_friendly": false,
+  "allows_children": false,
+  "is_capsule": false,
+  "children_note": "The property site states that children are not accepted at this property.",
+  "gender_policy": "mixed",
+  "cluster_scores": [
+    {
+      "cluster_id": "c044",
+      "extra_direct": false,
+      "extra_points": 1
+    }
+  ],
+  "base_score": {
+    "D": 30.4,
+    "C": 0.4,
+    "A": 4,
+    "F": 0,
+    "R": 9.1,
+    "total": 43.8,
+    "computed_on": "2026-12-18"
+  }
+}

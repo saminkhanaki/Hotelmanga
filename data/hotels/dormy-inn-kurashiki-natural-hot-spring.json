@@ -1,0 +1,76 @@
+{
+  "id": "dormy-inn-kurashiki-natural-hot-spring",
+  "type": "hotel",
+  "country": "JP",
+  "status": "verified",
+  "sources": [
+    {
+      "url": "https://www.agoda.com/dormy-inn-kurashiki-natural-hot-spring/hotel/kurashiki-jp.html",
+      "supports": "Agoda: ID/rating/reviews/rules|Maps: location/status|Booking: policies",
+      "accessed": "2026-12-18"
+    },
+    {
+      "url": "https://www.google.com/maps/place/Dormy+inn+Kurashiki/@34.5968083,133.7689637,17z/data=!3m1!4b1!4m6!3m5!1s0x355156464ecee9ff:0xe004fe333637722e!8m2!3d34.5968083!4d133.7689637!16s%2Fg%2F1wt3l6c6?hl=en",
+      "supports": "Agoda: ID/rating/reviews/rules|Maps: location/status|Booking: policies",
+      "accessed": "2026-12-18"
+    },
+    {
+      "url": "https://www.booking.com/hotel/jp/dormy-inn-kurashiki.html",
+      "supports": "Agoda: ID/rating/reviews/rules|Maps: location/status|Booking: policies",
+      "accessed": "2026-12-18"
+    }
+  ],
+  "verified_by": "Samin",
+  "verified_on": "2026-12-18",
+  "updated": "2026-12-18",
+  "notes": "Check-in from 15:00 / out 11:00 (Agoda). 8.17 km from centre. Pets not allowed (Agoda). Booking: no pets. Plan: kids ok; age 0 free on plan; extra bed needed. Booking.com checked; Trip.com unmatched. No usable official site on Maps. Extra point: ordinary hotel",
+  "name_en": "Dormy Inn Kurashiki Natural Hot Spring",
+  "name_jp": "ドーミーイン倉敷",
+  "categories": [
+    "anime-pilgrimage",
+    "general"
+  ],
+  "prefecture": "Okayama",
+  "city": "Kurashiki",
+  "lat": 34.5968083,
+  "lng": 133.7689637,
+  "coord_source": "maps-link",
+  "agoda_hotel_id": 165342,
+  "guest_rating": {
+    "platform": "Agoda",
+    "score": 8.8,
+    "reviews": 3874,
+    "source_url": "https://www.agoda.com/dormy-inn-kurashiki-natural-hot-spring/hotel/kurashiki-jp.html"
+  },
+  "booking": {
+    "booking_url": null,
+    "agoda_url": "https://www.agoda.com/dormy-inn-kurashiki-natural-hot-spring/hotel/kurashiki-jp.html",
+    "trip_url": null,
+    "hotels_url": null
+  },
+  "anime_ids": [
+    "suzume"
+  ],
+  "listed_on_stay": false,
+  "pet_friendly": false,
+  "allows_children": true,
+  "is_capsule": false,
+  "children_note": "Agoda: all ages welcome. ages 3-12 child rate; extra beds on request may cost. Booking: ages 12+ adult rate. Booking: no cribs/extra beds.",
+  "gender_policy": "mixed",
+  "cluster_scores": [
+    {
+      "cluster_id": "c072",
+      "extra_direct": false,
+      "extra_points": 0
+    }
+  ],
+  "base_score": {
+    "D": 30.9,
+    "C": 1.5,
+    "A": 20,
+    "F": 0,
+    "R": 12,
+    "total": 64.4,
+    "computed_on": "2026-12-18"
+  }
+}

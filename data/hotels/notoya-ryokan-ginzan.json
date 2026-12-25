@@ -13,11 +13,6 @@
       "url": "https://www.openstreetmap.org/way/339299646",
       "supports": "Coordinates: OpenStreetMap object \"Notoya Ryokan\" (© OpenStreetMap contributors, ODbL).",
       "accessed": "2026-12-02"
-    },
-    {
-      "url": "https://maps.app.goo.gl/ZGU4Bqd9RqAv51657",
-      "supports": "Google Maps place link supplied by the owner: guest rating 4.6/5 (949 reviews) x2",
-      "accessed": "2026-12-25"
     }
   ],
   "verified_by": "Samin",
@@ -70,19 +65,19 @@
   ],
   "notes": "No price line on the page: price band estimated from the hotel type on the page - check in 2-m4. Access (from page): JR Oishida Station (Tohoku Shinkansen) → shuttle or bus ~35–40 min → Ginzan Onsen · 6-min walk to Notoya Listing tagline from stay.html: Spirited Away · Demon Slayer · Taisho-Era Icon Page tags: Spirited Away, Taisho Era anime_ids and location_ids are filled in 2-m3 and 2-m6. [coords] Coordinates from OpenStreetMap; Google Maps agrees within 19 m (2-m4 check). Extra point (2026-12-25 rules: Direct 10, Inspired 8, permanent themed 5, seasonal themed 3, cap 9 otherwise): direct pilgrimage hotel (Demon Slayer) = 10.",
   "guest_rating": {
-    "platform": "Google",
+    "platform": "Agoda",
     "score": 9.2,
-    "reviews": 949,
-    "source_url": "https://maps.app.goo.gl/ZGU4Bqd9RqAv51657"
+    "reviews": 16,
+    "source_url": "https://www.agoda.com/notoya-ryokan-h10568459/hotel/obanazawa-jp.html"
   },
   "base_score": {
     "D": 27.5,
     "C": 1.5,
     "A": 20,
     "F": 0,
-    "R": 13.7,
-    "total": 62.7,
-    "computed_on": "2026-12-25"
+    "R": 7.8,
+    "total": 56.8,
+    "computed_on": "2026-12-21"
   },
   "cluster_scores": [
     {

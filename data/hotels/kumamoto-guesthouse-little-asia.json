@@ -1,0 +1,85 @@
+{
+  "id": "kumamoto-guesthouse-little-asia",
+  "type": "hotel",
+  "country": "JP",
+  "status": "verified",
+  "sources": [
+    {
+      "url": "https://www.agoda.com/kumamoto-guesthouse-little-asia/hotel/aso-jp.html",
+      "supports": "Agoda: photos/rating/times/rules | Maps: address/category/location/open status | property site: pet/children rules | Booking.com: policy cross-check",
+      "accessed": "2026-12-21"
+    },
+    {
+      "url": "https://www.google.com/maps/place/South+Mt.+Aso+Little+Asia+Kumamoto/@32.842659,131.0020599,17z/data=!3m1!4b1!4m6!3m5!1s0x3540dc32550c9abd:0x9640fe8915cf094!8m2!3d32.842659!4d131.0020599!16s%2Fg%2F1tsygzmy?hl=en",
+      "supports": "Agoda: photos/rating/times/rules | Maps: address/category/location/open status | property site: pet/children rules | Booking.com: policy cross-check",
+      "accessed": "2026-12-21"
+    },
+    {
+      "url": "https://www.kumamotoguesthouse.com/",
+      "supports": "Agoda: photos/rating/times/rules | Maps: address/category/location/open status | property site: pet/children rules | Booking.com: policy cross-check",
+      "accessed": "2026-12-21"
+    },
+    {
+      "url": "https://www.booking.com/hotel/jp/minami-aso-kumamoto-little-asia.html",
+      "supports": "Agoda: photos/rating/times/rules | Maps: address/category/location/open status | property site: pet/children rules | Booking.com: policy cross-check",
+      "accessed": "2026-12-21"
+    }
+  ],
+  "verified_by": "Samin (delegated to Claude)",
+  "verified_on": "2026-12-21",
+  "updated": "2026-12-21",
+  "notes": "Check-in from 15:00 / check-out until 10:00 (Agoda). 26.62 km from centre. Agoda lists pets as allowed, described as allowed on request; species, size, number and fee were not stated on the opened Agoda page. Booking.com: Booking.com lists pets as not allowed. Agoda plan: none returned. Check-in from 15:00 / check-out until 10:00 (Agoda). 6.40 km from centre. Agoda lists pets as allowed, described as allowed on request; species, size, number and fee were not stated on the opened Agoda page. Booking.com: Booking.com lists pets as not allowed. Agoda plan: none returned. Extra point: capsule hotel",
+  "name_en": "Kumamoto Guesthouse Little Asia",
+  "categories": [
+    "anime-pilgrimage",
+    "capsule-cyberpunk"
+  ],
+  "prefecture": "Kumamoto",
+  "city": "Kumamoto",
+  "lat": 32.842659,
+  "lng": 131.0020599,
+  "coord_source": "maps-link",
+  "agoda_hotel_id": 443490,
+  "guest_rating": {
+    "platform": "Agoda",
+    "score": 7.8,
+    "reviews": 407,
+    "source_url": "https://www.agoda.com/kumamoto-guesthouse-little-asia/hotel/aso-jp.html"
+  },
+  "booking": {
+    "booking_url": null,
+    "agoda_url": "https://www.agoda.com/kumamoto-guesthouse-little-asia/hotel/aso-jp.html",
+    "trip_url": null,
+    "hotels_url": null
+  },
+  "anime_ids": [
+    "one-piece"
+  ],
+  "listed_on_stay": false,
+  "pet_friendly": true,
+  "allows_children": null,
+  "is_capsule": true,
+  "children_note": "children OK; confirm bedding/room capacity. This row duplicates row 18 and should be deduplicated if both remain in the workbook. Capsule/hostel type: child policy unreliable, left unknown (2026-12-21).",
+  "gender_policy": "mixed",
+  "cluster_scores": [
+    {
+      "cluster_id": "c026",
+      "extra_direct": false,
+      "extra_points": 2
+    },
+    {
+      "cluster_id": "c028",
+      "extra_direct": false,
+      "extra_points": 2
+    }
+  ],
+  "base_score": {
+    "D": 31.8,
+    "C": 1,
+    "A": 18,
+    "F": 0,
+    "R": 7.7,
+    "total": 58.5,
+    "computed_on": "2026-12-21"
+  }
+}

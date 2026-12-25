@@ -1,0 +1,100 @@
+{
+  "id": "shimoda-prince-hotel",
+  "type": "hotel",
+  "country": "JP",
+  "status": "verified",
+  "sources": [
+    {
+      "url": "https://www.agoda.com/shimoda-prince-hotel/hotel/izu-jp.html",
+      "supports": "Agoda: photos/rating/rules/times|Maps: address/location/open status|site: hotel info/policies|site: pet/child rules|site: pet/child rules|Booking: pet/child rules|Trip: pet/child rules|site: pet/child FAQ",
+      "accessed": "2026-12-18"
+    },
+    {
+      "url": "https://www.google.com/maps/place/Shimoda+Prince+Hotel/@34.696196,138.973281,17z/data=!3m1!4b1!4m6!3m5!1s0x60175f5b0194d2f3:0x574d7f0bbbcfb355!8m2!3d34.696196!4d138.973281!16s%2Fg%2F121m2qjl?hl=en",
+      "supports": "Agoda: photos/rating/rules/times|Maps: address/location/open status|site: hotel info/policies|site: pet/child rules|site: pet/child rules|Booking: pet/child rules|Trip: pet/child rules|site: pet/child FAQ",
+      "accessed": "2026-12-18"
+    },
+    {
+      "url": "https://www.princehotels.co.jp/shimoda/",
+      "supports": "Agoda: photos/rating/rules/times|Maps: address/location/open status|site: hotel info/policies|site: pet/child rules|site: pet/child rules|Booking: pet/child rules|Trip: pet/child rules|site: pet/child FAQ",
+      "accessed": "2026-12-18"
+    },
+    {
+      "url": "https://www.princehotels.co.jp/spa_bath/",
+      "supports": "Agoda: photos/rating/rules/times|Maps: address/location/open status|site: hotel info/policies|site: pet/child rules|site: pet/child rules|Booking: pet/child rules|Trip: pet/child rules|site: pet/child FAQ",
+      "accessed": "2026-12-18"
+    },
+    {
+      "url": "https://www.princehotels.co.jp/shimoda/access/",
+      "supports": "Agoda: photos/rating/rules/times|Maps: address/location/open status|site: hotel info/policies|site: pet/child rules|site: pet/child rules|Booking: pet/child rules|Trip: pet/child rules|site: pet/child FAQ",
+      "accessed": "2026-12-18"
+    },
+    {
+      "url": "https://www.booking.com/hotel/jp/shimoda-prince.html",
+      "supports": "Agoda: photos/rating/rules/times|Maps: address/location/open status|site: hotel info/policies|site: pet/child rules|site: pet/child rules|Booking: pet/child rules|Trip: pet/child rules|site: pet/child FAQ",
+      "accessed": "2026-12-18"
+    },
+    {
+      "url": "https://www.trip.com/hotels/shimoda-hotel-detail-703959/shimoda-prince-hotel",
+      "supports": "Agoda: photos/rating/rules/times|Maps: address/location/open status|site: hotel info/policies|site: pet/child rules|site: pet/child rules|Booking: pet/child rules|Trip: pet/child rules|site: pet/child FAQ",
+      "accessed": "2026-12-18"
+    },
+    {
+      "url": "https://www.princehotels.co.jp/shimoda/faq/",
+      "supports": "Agoda: photos/rating/rules/times|Maps: address/location/open status|site: hotel info/policies|site: pet/child rules|site: pet/child rules|Booking: pet/child rules|Trip: pet/child rules|site: pet/child FAQ",
+      "accessed": "2026-12-18"
+    }
+  ],
+  "verified_by": "Samin",
+  "verified_on": "2026-12-18",
+  "updated": "2026-12-18",
+  "notes": "Check-in from 15:00 / check-out until 10:00 (Agoda). 56.83 km from centre. Agoda, Booking.com and Trip.com state pets are not allowed, but the hotel FAQ says five south-side Japanese-Western rooms with outdoor terrace on the 1st floor can be used as dog rooms when a dedicated plan is booked; pets are not allowed in restaurants or sports facilities; property site used. Size and fee were not stated on the opened FAQ page. Agoda plan check: Japanese-Western Style Family Room - Newly Renovated (Max 2 adults); children are accepted on the checked plan; children must use an extra bed on the checked plan. Booking.com and Trip.com checked. Extra point: ryokan",
+  "name_en": "Shimoda Prince Hotel",
+  "categories": [
+    "anime-pilgrimage",
+    "ryokan"
+  ],
+  "prefecture": "Tokyo",
+  "city": "Oshima",
+  "lat": 34.696196,
+  "lng": 138.973281,
+  "coord_source": "maps-link",
+  "agoda_hotel_id": 43269,
+  "guest_rating": {
+    "platform": "Agoda",
+    "score": 8.2,
+    "reviews": 1717,
+    "source_url": "https://www.agoda.com/shimoda-prince-hotel/hotel/izu-jp.html"
+  },
+  "booking": {
+    "booking_url": null,
+    "agoda_url": "https://www.agoda.com/shimoda-prince-hotel/hotel/izu-jp.html",
+    "trip_url": null,
+    "hotels_url": null
+  },
+  "anime_ids": [
+    "weathering-with-you"
+  ],
+  "listed_on_stay": false,
+  "pet_friendly": true,
+  "allows_children": true,
+  "is_capsule": false,
+  "children_note": "Agoda lists children of any age as welcome. Agoda adds: infants under 1 year stay free when sharing existing bedding; cot or crib availability depends on the room; children aged 1 must use an extra bed; extra beds may be requested from the property with possible extra charges.",
+  "gender_policy": "mixed",
+  "cluster_scores": [
+    {
+      "cluster_id": "c055",
+      "extra_direct": false,
+      "extra_points": 2
+    }
+  ],
+  "base_score": {
+    "D": 0,
+    "C": 0,
+    "A": 0,
+    "F": 0,
+    "R": 8,
+    "total": 8,
+    "computed_on": "2026-12-18"
+  }
+}

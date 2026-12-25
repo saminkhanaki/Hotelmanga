@@ -1,0 +1,85 @@
+{
+  "id": "stay-nikko-guesthouse",
+  "type": "hotel",
+  "country": "JP",
+  "status": "verified",
+  "sources": [
+    {
+      "url": "https://www.agoda.com/stay-nikko-guesthouse/hotel/nikko-jp.html",
+      "supports": "Agoda property page: rooms, photos, rating, house rules and times|Maps place page: address, category, location and open status|property site: hotel information and policy pages|property site: pet and children rules|property site: pet and children rules",
+      "accessed": "2026-12-18"
+    },
+    {
+      "url": "https://www.google.com/maps/place/Stay+Nikko+Guesthouse/@36.7513797,139.6161473,17z/data=!3m1!4b1!4m6!3m5!1s0x601fa0d12728996f:0xaf3d545a7680a444!8m2!3d36.7513797!4d139.6161473!16s%2Fg%2F11c3q27hmj?hl=en",
+      "supports": "Agoda property page: rooms, photos, rating, house rules and times|Maps place page: address, category, location and open status|property site: hotel information and policy pages|property site: pet and children rules|property site: pet and children rules",
+      "accessed": "2026-12-18"
+    },
+    {
+      "url": "https://www.staynikko.com/",
+      "supports": "Agoda property page: rooms, photos, rating, house rules and times|Maps place page: address, category, location and open status|property site: hotel information and policy pages|property site: pet and children rules|property site: pet and children rules",
+      "accessed": "2026-12-18"
+    },
+    {
+      "url": "https://www.staynikko.com/english/reservation-here/",
+      "supports": "Agoda property page: rooms, photos, rating, house rules and times|Maps place page: address, category, location and open status|property site: hotel information and policy pages|property site: pet and children rules|property site: pet and children rules",
+      "accessed": "2026-12-18"
+    },
+    {
+      "url": "https://www.staynikko.com/english/1-moon-villa-with-river-mountain-view-and-private-bathroom/",
+      "supports": "Agoda property page: rooms, photos, rating, house rules and times|Maps place page: address, category, location and open status|property site: hotel information and policy pages|property site: pet and children rules|property site: pet and children rules",
+      "accessed": "2026-12-18"
+    }
+  ],
+  "verified_by": "Samin",
+  "verified_on": "2026-12-18",
+  "updated": "2026-12-18",
+  "notes": "Check-in from 15:00 / check-out until 10:00 (Agoda). 11.95 km from centre. The property site states pets are not accepted for stays; the property-site rule is used. Agoda plan check: 1-Bedroom Deluxe Cabin for 2 People (Max 2 adults); children are accepted on the checked plan; children must use an extra bed on the checked plan. Agoda rating 9.6 from 1637 reviews. Booking.com and Trip.com property pages did not return a usable matching page when checked. Photo evidence: Futons on tatami, shoji screens and a landscaped garden are visible in the traditional Japanese guesthouse.. Extra point: strong ryokan",
+  "name_en": "Stay Nikko Guesthouse",
+  "categories": [
+    "anime-pilgrimage",
+    "ryokan"
+  ],
+  "prefecture": "Tochigi",
+  "city": "Nikko",
+  "lat": 36.7513797,
+  "lng": 139.6161473,
+  "coord_source": "maps-link",
+  "agoda_hotel_id": 926454,
+  "guest_rating": {
+    "platform": "Agoda",
+    "score": 9.6,
+    "reviews": 321,
+    "source_url": "https://www.agoda.com/stay-nikko-guesthouse/hotel/nikko-jp.html"
+  },
+  "booking": {
+    "booking_url": null,
+    "agoda_url": "https://www.agoda.com/stay-nikko-guesthouse/hotel/nikko-jp.html",
+    "trip_url": null,
+    "hotels_url": null
+  },
+  "anime_ids": [
+    "demon-slayer"
+  ],
+  "listed_on_stay": false,
+  "pet_friendly": false,
+  "allows_children": true,
+  "is_capsule": false,
+  "children_note": "Agoda lists children of any age as welcome.",
+  "gender_policy": "mixed",
+  "cluster_scores": [
+    {
+      "cluster_id": "c044",
+      "extra_direct": false,
+      "extra_points": 3
+    }
+  ],
+  "base_score": {
+    "D": 29,
+    "C": 0,
+    "A": 20,
+    "F": 0,
+    "R": 15,
+    "total": 64,
+    "computed_on": "2026-12-18"
+  }
+}

@@ -1,0 +1,76 @@
+{
+  "id": "hotel-grand-cocoe-kurashiki",
+  "type": "hotel",
+  "country": "JP",
+  "status": "verified",
+  "sources": [
+    {
+      "url": "https://www.agoda.com/hotel-grand-cocoe-kurashiki/hotel/kurashiki-jp.html",
+      "supports": "Agoda: ID/rating/reviews/rules|Maps: location/status|Booking: policies",
+      "accessed": "2026-12-18"
+    },
+    {
+      "url": "https://www.google.com/maps/place/Hotel+Grand+Cocoe+Kurashiki/@34.5993802,133.7671741,17z/data=!3m1!4b1!4m6!3m5!1s0x355157b67ded21d9:0xf3ea037261818102!8m2!3d34.5993802!4d133.7671741!16s%2Fg%2F11rc9c93dl?hl=en",
+      "supports": "Agoda: ID/rating/reviews/rules|Maps: location/status|Booking: policies",
+      "accessed": "2026-12-18"
+    },
+    {
+      "url": "https://www.booking.com/hotel/jp/hoteru-gurankokoecang-fu.html",
+      "supports": "Agoda: ID/rating/reviews/rules|Maps: location/status|Booking: policies",
+      "accessed": "2026-12-18"
+    }
+  ],
+  "verified_by": "Samin",
+  "verified_on": "2026-12-18",
+  "updated": "2026-12-18",
+  "notes": "Check-in from 15:00 / out 11:00 (Agoda). 8.48 km from centre. Pets not allowed (Agoda). Booking: no pets. Plan: some plans exclude kids; age 0 free on plan; extra bed needed. Booking.com checked; Trip.com unmatched. Official site fetch failed. Extra point: ordinary hotel",
+  "name_en": "Hotel Grand Cocoe Kurashiki",
+  "name_jp": "ホテル グラン・ココエ倉敷",
+  "categories": [
+    "anime-pilgrimage",
+    "general"
+  ],
+  "prefecture": "Okayama",
+  "city": "Kurashiki",
+  "lat": 34.5993802,
+  "lng": 133.7671741,
+  "coord_source": "maps-link",
+  "agoda_hotel_id": 27848242,
+  "guest_rating": {
+    "platform": "Agoda",
+    "score": 9,
+    "reviews": 2360,
+    "source_url": "https://www.agoda.com/hotel-grand-cocoe-kurashiki/hotel/kurashiki-jp.html"
+  },
+  "booking": {
+    "booking_url": null,
+    "agoda_url": "https://www.agoda.com/hotel-grand-cocoe-kurashiki/hotel/kurashiki-jp.html",
+    "trip_url": null,
+    "hotels_url": null
+  },
+  "anime_ids": [
+    "suzume"
+  ],
+  "listed_on_stay": false,
+  "pet_friendly": false,
+  "allows_children": true,
+  "is_capsule": false,
+  "children_note": "Agoda: all ages welcome. Agoda band Infant 0-0: free using existing bedding; cot may cost, subject to availability.; Agoda band Children 1-0: must use extra bed; cots on request;",
+  "gender_policy": "mixed",
+  "cluster_scores": [
+    {
+      "cluster_id": "c072",
+      "extra_direct": false,
+      "extra_points": 0
+    }
+  ],
+  "base_score": {
+    "D": 30.8,
+    "C": 1.5,
+    "A": 20,
+    "F": 0,
+    "R": 12.9,
+    "total": 65.1,
+    "computed_on": "2026-12-18"
+  }
+}
