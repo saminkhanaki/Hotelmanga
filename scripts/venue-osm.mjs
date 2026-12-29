@@ -87,12 +87,18 @@ for (const r of csv.rows) {
   const c = ref.clusters[r.cluster_id];
   if (!r.lat && !r.lng && c) {
     let found = null;
-    for (const q of queries(r)) {
+    // A printed address beats a name match (chains have many branches): try the GSI geocoder first.
+    if (H.includes('address_jp') && r.address_jp) {
+      const g0 = await gsi(r.address_jp, c); await sleep(400);
+      if (g0) { r.lat = String(g0.lat); r.lng = String(g0.lng); r.coord_source = 'gsi'; filled++; viaGsi++; }
+    }
+    if (!r.lat) for (const q of queries(r)) {
       const hits = await search(q, c); await sleep(1100);
       if (hits === null) { missing.push(`${r.id}: Nominatim did not answer (try again later)`); break; }
       found = hits.find((h) => matches(r, h)); if (found) break;
     }
-    if (found) { r.lat = found.lat; r.lng = found.lon; r.osm_ref = `${found.osm_type}/${found.osm_id}`; r.coord_source = 'osm'; filled++; }
+    if (r.lat) { /* coordinates from the address */ }
+    else if (found) { r.lat = found.lat; r.lng = found.lon; r.osm_ref = `${found.osm_type}/${found.osm_id}`; r.coord_source = 'osm'; filled++; }
     else if (H.includes('address_jp') && r.address_jp) {
       const g = await gsi(r.address_jp, c); await sleep(400);
       if (g) { r.lat = String(g.lat); r.lng = String(g.lng); r.coord_source = 'gsi'; filled++; viaGsi++; }
