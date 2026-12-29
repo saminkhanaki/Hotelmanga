@@ -5,7 +5,7 @@
  "counts": {
   "anime": 25,
   "locations": 245,
-  "hotels": 2076,
+  "hotels": 2078,
   "events": 45,
   "walk_pairs": 889,
   "clusters": 75,
@@ -20,7 +20,7 @@
     "title_en": "Anohana: The Flower We Saw That Day",
     "title_jp": "あの日見た花の名前を僕達はまだ知らない。",
     "location_count": 6,
-    "hotel_count": 691,
+    "hotel_count": 692,
     "event_count": 2
    },
    {
@@ -28,7 +28,7 @@
     "title_en": "Attack on Titan",
     "title_jp": "進撃の巨人",
     "location_count": 5,
-    "hotel_count": 654,
+    "hotel_count": 656,
     "event_count": 1
    },
    {
@@ -52,7 +52,7 @@
     "title_en": "Demon Slayer: Kimetsu no Yaiba",
     "title_jp": "鬼滅の刃",
     "location_count": 16,
-    "hotel_count": 1233,
+    "hotel_count": 1235,
     "event_count": 3
    },
    {
@@ -76,7 +76,7 @@
     "title_en": "Hyouka",
     "title_jp": "氷菓",
     "location_count": 13,
-    "hotel_count": 217,
+    "hotel_count": 219,
     "event_count": 1
    },
    {
@@ -100,7 +100,7 @@
     "title_en": "Laid-Back Camp",
     "title_jp": "ゆるキャン△",
     "location_count": 5,
-    "hotel_count": 520,
+    "hotel_count": 522,
     "event_count": 1
    },
    {
@@ -108,7 +108,7 @@
     "title_en": "Love Live! Sunshine!!",
     "title_jp": "ラブライブ！サンシャイン!!",
     "location_count": 11,
-    "hotel_count": 65,
+    "hotel_count": 66,
     "event_count": 3
    },
    {
@@ -124,7 +124,7 @@
     "title_en": "My Neighbor Totoro",
     "title_jp": "となりのトトロ",
     "location_count": 4,
-    "hotel_count": 672,
+    "hotel_count": 674,
     "event_count": 1
    },
    {
@@ -132,7 +132,7 @@
     "title_en": "Naruto",
     "title_jp": "NARUTO -ナルト-",
     "location_count": 7,
-    "hotel_count": 877,
+    "hotel_count": 879,
     "event_count": 1
    },
    {
@@ -140,7 +140,7 @@
     "title_en": "Neon Genesis Evangelion",
     "title_jp": "新世紀エヴァンゲリオン",
     "location_count": 6,
-    "hotel_count": 796,
+    "hotel_count": 798,
     "event_count": 3
    },
    {
@@ -188,7 +188,7 @@
     "title_en": "Spirited Away",
     "title_jp": "千と千尋の神隠し",
     "location_count": 12,
-    "hotel_count": 1066,
+    "hotel_count": 1068,
     "event_count": 3
    },
    {
@@ -204,7 +204,7 @@
     "title_en": "Weathering With You",
     "title_jp": "天気の子",
     "location_count": 8,
-    "hotel_count": 361,
+    "hotel_count": 362,
     "event_count": 1
    },
    {
@@ -219,7 +219,7 @@
   "hotel_categories": [
    {
     "id": "anime-pilgrimage",
-    "count": 2027
+    "count": 2029
    },
    {
     "id": "general",
@@ -227,7 +227,7 @@
    },
    {
     "id": "ryokan",
-    "count": 738
+    "count": 739
    },
    {
     "id": "character-themed",
@@ -325,7 +325,7 @@
    },
    {
     "id": "Shizuoka",
-    "count": 84
+    "count": 85
    },
    {
     "id": "Ibaraki",
@@ -381,7 +381,7 @@
    },
    {
     "id": "Yamanashi",
-    "count": 46
+    "count": 47
    },
    {
     "id": "Hyogo",
@@ -497,7 +497,7 @@
     "id": "Shizuoka/Numazu",
     "prefecture": "Shizuoka",
     "city": "Numazu",
-    "hotel_count": 31,
+    "hotel_count": 32,
     "location_count": 10,
     "event_count": 3
    },
@@ -862,6 +862,14 @@
     "event_count": 0
    },
    {
+    "id": "Yamanashi/Fujikawaguchiko",
+    "prefecture": "Yamanashi",
+    "city": "Fujikawaguchiko",
+    "hotel_count": 15,
+    "location_count": 1,
+    "event_count": 0
+   },
+   {
     "id": "Kanagawa/Hiratsuka",
     "prefecture": "Kanagawa",
     "city": "Hiratsuka",
@@ -883,14 +891,6 @@
     "city": "Bunkyo",
     "hotel_count": 12,
     "location_count": 3,
-    "event_count": 0
-   },
-   {
-    "id": "Yamanashi/Fujikawaguchiko",
-    "prefecture": "Yamanashi",
-    "city": "Fujikawaguchiko",
-    "hotel_count": 14,
-    "location_count": 1,
     "event_count": 0
    },
    {
@@ -3034,6 +3034,10 @@
     "yasudaya-inn"
    ],
    "home_hotels": [
+    {
+     "hotel_id": "shotokan-izu-mitohama",
+     "distance_km": 0.9
+    },
     {
      "hotel_id": "hama-no-ya",
      "distance_km": 1
@@ -10913,6 +10917,10 @@
      "distance_km": 74
     },
     {
+     "hotel_id": "koan-campground",
+     "distance_km": 74.6
+    },
+    {
      "hotel_id": "grand-nikko-tokyo-daiba",
      "distance_km": 74.7
     },
@@ -18127,6 +18135,10 @@
      "distance_km": 25.3
     },
     {
+     "hotel_id": "shotokan-izu-mitohama",
+     "distance_km": 25.4
+    },
+    {
      "hotel_id": "yasuda-ryokan",
      "distance_km": 25.4
     },
@@ -18405,6 +18417,10 @@
     {
      "hotel_id": "yamadaya-hotel",
      "distance_km": 46.8
+    },
+    {
+     "hotel_id": "koan-campground",
+     "distance_km": 47.6
     },
     {
      "hotel_id": "kamakura-park-hotel",
@@ -28725,6 +28741,10 @@
      "distance_km": 2.1
     },
     {
+     "hotel_id": "koan-campground",
+     "distance_km": 4.9
+    },
+    {
      "hotel_id": "fuji-view-hotel",
      "distance_km": 10.5
     },
@@ -29286,6 +29306,10 @@
     },
     {
      "hotel_id": "hama-no-ya",
+     "distance_km": 57.6
+    },
+    {
+     "hotel_id": "shotokan-izu-mitohama",
      "distance_km": 57.6
     },
     {
@@ -30616,6 +30640,10 @@
     },
     {
      "hotel_id": "hama-no-ya",
+     "distance_km": 16.4
+    },
+    {
+     "hotel_id": "shotokan-izu-mitohama",
      "distance_km": 16.4
     },
     {
@@ -34032,6 +34060,10 @@
      "distance_km": 77.5
     },
     {
+     "hotel_id": "koan-campground",
+     "distance_km": 79.1
+    },
+    {
      "hotel_id": "chateraise-hotel-nirasaki-no-mori",
      "distance_km": 79.6
     },
@@ -34206,6 +34238,10 @@
     {
      "hotel_id": "hama-no-ya",
      "distance_km": 92.2
+    },
+    {
+     "hotel_id": "shotokan-izu-mitohama",
+     "distance_km": 92.3
     },
     {
      "hotel_id": "yasuda-ryokan",
@@ -36778,6 +36814,10 @@
      "distance_km": 30.2
     },
     {
+     "hotel_id": "shotokan-izu-mitohama",
+     "distance_km": 30.3
+    },
+    {
      "hotel_id": "apa-hotel-shonan-tsujido-ekimae",
      "distance_km": 33.4
     },
@@ -37132,6 +37172,10 @@
     {
      "hotel_id": "yokohama-minatomirai-manyo-club",
      "distance_km": 54.5
+    },
+    {
+     "hotel_id": "koan-campground",
+     "distance_km": 54.9
     },
     {
      "hotel_id": "tabist-hotel-nizi-fuefuki-misaka",
@@ -41877,6 +41921,10 @@
      "distance_km": 53.9
     },
     {
+     "hotel_id": "koan-campground",
+     "distance_km": 54
+    },
+    {
      "hotel_id": "toyoko-inn-tokyo-fuchu-nambu-sen-minami-tama-ekimae",
      "distance_km": 54.2
     },
@@ -44119,6 +44167,10 @@
      "distance_km": 93
     },
     {
+     "hotel_id": "shotokan-izu-mitohama",
+     "distance_km": 93
+    },
+    {
      "hotel_id": "yasuda-ryokan",
      "distance_km": 93
     },
@@ -45401,6 +45453,10 @@
      "distance_km": 87.3
     },
     {
+     "hotel_id": "shotokan-izu-mitohama",
+     "distance_km": 87.6
+    },
+    {
      "hotel_id": "yasuda-ryokan",
      "distance_km": 87.6
     },
@@ -45450,6 +45506,10 @@
     },
     {
      "hotel_id": "kameya-ean",
+     "distance_km": 90.8
+    },
+    {
+     "hotel_id": "koan-campground",
      "distance_km": 90.8
     },
     {
@@ -49192,6 +49252,10 @@
      "distance_km": 93.5
     },
     {
+     "hotel_id": "shotokan-izu-mitohama",
+     "distance_km": 93.5
+    },
+    {
      "hotel_id": "yasuda-ryokan",
      "distance_km": 93.5
     },
@@ -52396,6 +52460,10 @@
      "distance_km": 54
     },
     {
+     "hotel_id": "koan-campground",
+     "distance_km": 54.6
+    },
+    {
      "hotel_id": "yamadaya-hotel",
      "distance_km": 57.5
     },
@@ -52878,6 +52946,10 @@
      "distance_km": 91.7
     },
     {
+     "hotel_id": "shotokan-izu-mitohama",
+     "distance_km": 91.7
+    },
+    {
      "hotel_id": "tosawaya-hotel",
      "distance_km": 91.7
     },
@@ -53254,6 +53326,10 @@
     {
      "hotel_id": "guesthouse-nishiki",
      "distance_km": 43.1
+    },
+    {
+     "hotel_id": "koan-campground",
+     "distance_km": 43.4
     },
     {
      "hotel_id": "cottage-tozawa-center",
@@ -54511,6 +54587,10 @@
     },
     {
      "hotel_id": "saneatu-no-yado-izumiso",
+     "distance_km": 100
+    },
+    {
+     "hotel_id": "shotokan-izu-mitohama",
      "distance_km": 100
     },
     {
@@ -57396,6 +57476,10 @@
     {
      "hotel_id": "kofu-washington-hotel-plaza",
      "distance_km": 88.8
+    },
+    {
+     "hotel_id": "koan-campground",
+     "distance_km": 89.4
     },
     {
      "hotel_id": "yamaha-resort-katsuragi-kitanomaru",
@@ -62373,6 +62457,7 @@
     "kisenso",
     "kishigon-ryokan",
     "kkr-enoshima-new-koyo",
+    "koan-campground",
     "kofu-washington-hotel-plaza",
     "koko-hotel-asakusa-komagata",
     "koko-hotel-ginza-1-chome",
@@ -63049,6 +63134,7 @@
     "kisenso",
     "kkr-enoshima-new-koyo",
     "kkr-numazu-hamayu",
+    "koan-campground",
     "kobo-no-yu-headquarter",
     "kofu-washington-hotel-plaza",
     "koko-hotel-kumamoto-kamitori",
@@ -63215,6 +63301,7 @@
     "shirataki-hotel",
     "shizutetsu-hotel-prezio-numazu",
     "shonan-crystal-hotel",
+    "shotokan-izu-mitohama",
     "silk-hotel",
     "smile-hotel-fukuoka-okawa",
     "smile-hotel-kakegawa",
@@ -64719,6 +64806,7 @@
     "kishigon-ryokan",
     "kkr-enoshima-new-koyo",
     "kkr-numazu-hamayu",
+    "koan-campground",
     "kobo-no-yu-headquarter",
     "kofu-washington-hotel-plaza",
     "koko-hotel-asakusa-komagata",
@@ -65063,6 +65151,7 @@
     "shizutetsu-hotel-prezio-numazu",
     "shizutetsu-hotel-prezio-tokyo-tamachi",
     "shonan-crystal-hotel",
+    "shotokan-izu-mitohama",
     "sma",
     "small-boutique-hotel-villa-sanjo-muromachi",
     "smart-stay-shizuku-ueno",
@@ -65819,6 +65908,7 @@
     "kakegawa-station-hotel",
     "kameya-ean",
     "kkr-numazu-hamayu",
+    "koan-campground",
     "kobo-no-yu-headquarter",
     "koko-hotel-hida-takayama",
     "koko-hotel-hidatakayama",
@@ -65891,6 +65981,7 @@
     "shimoda-yamatokan",
     "shizuoka-country-hamaoka-course-hotel",
     "shizutetsu-hotel-prezio-numazu",
+    "shotokan-izu-mitohama",
     "silk-hotel",
     "smile-hotel-kakegawa",
     "soy",
@@ -66861,6 +66952,7 @@
     "kishigon-ryokan",
     "kkr-enoshima-new-koyo",
     "kkr-numazu-hamayu",
+    "koan-campground",
     "kobo-no-yu-headquarter",
     "kofu-washington-hotel-plaza",
     "koko-hotel-numazu-ekimae",
@@ -67001,6 +67093,7 @@
     "shiroiya-hotel",
     "shizutetsu-hotel-prezio-numazu",
     "shonan-crystal-hotel",
+    "shotokan-izu-mitohama",
     "silk-hotel",
     "smile-hotel-kakegawa",
     "smile-hotel-kumagaya",
@@ -67174,6 +67267,7 @@
     "saneatu-no-yado-izumiso",
     "sanyoso",
     "shizutetsu-hotel-prezio-numazu",
+    "shotokan-izu-mitohama",
     "suihoen",
     "suisenkaku",
     "tokyustay-hakodate-asaichi-akarinoyu",
@@ -68276,6 +68370,7 @@
     "kishigon-ryokan",
     "kkr-enoshima-new-koyo",
     "kkr-numazu-hamayu",
+    "koan-campground",
     "kobo-no-yu-headquarter",
     "kofu-washington-hotel-plaza",
     "koko-hotel-asakusa-komagata",
@@ -68429,6 +68524,7 @@
     "shizutetsu-hotel-prezio-numazu",
     "shizutetsu-hotel-prezio-tokyo-tamachi",
     "shonan-crystal-hotel",
+    "shotokan-izu-mitohama",
     "smart-stay-shizuku-ueno",
     "smile-hotel-kumagaya",
     "smile-hotel-shinagawa-sengakuji-ekimae",
@@ -69053,6 +69149,7 @@
     "kisenso",
     "kkr-enoshima-new-koyo",
     "kkr-numazu-hamayu",
+    "koan-campground",
     "kobe-city-gardens-hotel",
     "kobe-luminous-hotel",
     "kobe-seishin-oriental-hotel",
@@ -69294,6 +69391,7 @@
     "shizutetsu-hotel-prezio-kyoto-shijo",
     "shizutetsu-hotel-prezio-numazu",
     "shonan-crystal-hotel",
+    "shotokan-izu-mitohama",
     "shunsai-no-yado-iwayu-ryokan",
     "silk-hotel",
     "sk-hotel-kobe-station-front",
@@ -69916,6 +70014,7 @@
     "kisenso",
     "kkr-enoshima-new-koyo",
     "kkr-numazu-hamayu",
+    "koan-campground",
     "kobo-no-yu-headquarter",
     "kofu-washington-hotel-plaza",
     "koko-hotel-asakusa-komagata",
@@ -70121,6 +70220,7 @@
     "shizutetsu-hotel-prezio-numazu",
     "shizutetsu-hotel-prezio-tokyo-tamachi",
     "shonan-crystal-hotel",
+    "shotokan-izu-mitohama",
     "smart-stay-shizuku-ueno",
     "smile-hotel-oita-hita",
     "smile-hotel-shinagawa-sengakuji-ekimae",
@@ -71953,6 +72053,7 @@
     "kisoya",
     "kkr-dogo-yuzuki",
     "kkr-numazu-hamayu",
+    "koan-campground",
     "kobo-no-yu-headquarter",
     "kofu-washington-hotel-plaza",
     "koko-hotel-asakusa-komagata",
@@ -72235,6 +72336,7 @@
     "shizuoka-country-hamaoka-course-hotel",
     "shizutetsu-hotel-prezio-numazu",
     "shizutetsu-hotel-prezio-tokyo-tamachi",
+    "shotokan-izu-mitohama",
     "shouhakutei-azumaso",
     "shunsai-no-yado-iwayu-ryokan",
     "sidou-inn",
@@ -73541,6 +73643,7 @@
     "shinjuku-sunpark-hotel",
     "shinjuku-washington-hotel",
     "shizutetsu-hotel-prezio-tokyo-tamachi",
+    "shotokan-izu-mitohama",
     "smart-stay-shizuku-ueno",
     "smile-hotel-shinagawa-sengakuji-ekimae",
     "smile-hotel-sugamo",
@@ -74514,7 +74617,7 @@
    "cluster_ids": [
     "c003"
    ],
-   "cluster_hotel_count": 36,
+   "cluster_hotel_count": 37,
    "events": [
     "love-live-numazu-ai-matsuri",
     "numazu-summer-matsuri-hanabi",
@@ -74606,7 +74709,7 @@
    "cluster_ids": [
     "c011"
    ],
-   "cluster_hotel_count": 691,
+   "cluster_hotel_count": 692,
    "events": [
     "anohana-15th-anniversary-stamp-rally-chichibu",
     "chichibu-night-festival",
@@ -74834,7 +74937,7 @@
    "cluster_ids": [
     "c011"
    ],
-   "cluster_hotel_count": 691,
+   "cluster_hotel_count": 692,
    "events": [
     "anohana-15th-anniversary-stamp-rally-chichibu",
     "chichibu-night-festival",
@@ -75222,7 +75325,7 @@
    "cluster_ids": [
     "c045"
    ],
-   "cluster_hotel_count": 696,
+   "cluster_hotel_count": 698,
    "events": []
   },
   {
@@ -75644,7 +75747,7 @@
    "cluster_ids": [
     "c031"
    ],
-   "cluster_hotel_count": 450,
+   "cluster_hotel_count": 452,
    "events": []
   },
   {
@@ -75744,7 +75847,7 @@
    "cluster_ids": [
     "c031"
    ],
-   "cluster_hotel_count": 450,
+   "cluster_hotel_count": 452,
    "events": []
   },
   {
@@ -76221,7 +76324,7 @@
    "cluster_ids": [
     "c018"
    ],
-   "cluster_hotel_count": 647,
+   "cluster_hotel_count": 649,
    "events": []
   },
   {
@@ -76248,7 +76351,7 @@
    "cluster_ids": [
     "c040"
    ],
-   "cluster_hotel_count": 643,
+   "cluster_hotel_count": 645,
    "events": []
   },
   {
@@ -76274,7 +76377,7 @@
    "cluster_ids": [
     "c040"
    ],
-   "cluster_hotel_count": 643,
+   "cluster_hotel_count": 645,
    "events": []
   },
   {
@@ -76496,7 +76599,7 @@
    "cluster_ids": [
     "c011"
    ],
-   "cluster_hotel_count": 691,
+   "cluster_hotel_count": 692,
    "events": [
     "anohana-15th-anniversary-stamp-rally-chichibu",
     "chichibu-night-festival",
@@ -76527,7 +76630,7 @@
    "cluster_ids": [
     "c011"
    ],
-   "cluster_hotel_count": 691,
+   "cluster_hotel_count": 692,
    "events": [
     "anohana-15th-anniversary-stamp-rally-chichibu",
     "chichibu-night-festival",
@@ -76961,7 +77064,7 @@
    "cluster_ids": [
     "c049"
    ],
-   "cluster_hotel_count": 126,
+   "cluster_hotel_count": 128,
    "events": []
   },
   {
@@ -77242,7 +77345,7 @@
    "cluster_ids": [
     "c031"
    ],
-   "cluster_hotel_count": 450,
+   "cluster_hotel_count": 452,
    "events": []
   },
   {
@@ -78558,7 +78661,7 @@
    "cluster_ids": [
     "c035"
    ],
-   "cluster_hotel_count": 672,
+   "cluster_hotel_count": 674,
    "events": []
   },
   {
@@ -78639,7 +78742,7 @@
    "cluster_ids": [
     "c055"
    ],
-   "cluster_hotel_count": 44,
+   "cluster_hotel_count": 45,
    "events": []
   },
   {
@@ -78774,7 +78877,7 @@
    "cluster_ids": [
     "c035"
    ],
-   "cluster_hotel_count": 672,
+   "cluster_hotel_count": 674,
    "events": []
   },
   {
@@ -78875,7 +78978,7 @@
    "cluster_ids": [
     "c018"
    ],
-   "cluster_hotel_count": 647,
+   "cluster_hotel_count": 649,
    "events": []
   },
   {
@@ -79003,7 +79106,7 @@
    "cluster_ids": [
     "c003"
    ],
-   "cluster_hotel_count": 36,
+   "cluster_hotel_count": 37,
    "events": [
     "love-live-numazu-ai-matsuri",
     "numazu-summer-matsuri-hanabi",
@@ -79065,7 +79168,7 @@
    "cluster_ids": [
     "c003"
    ],
-   "cluster_hotel_count": 36,
+   "cluster_hotel_count": 37,
    "events": [
     "love-live-numazu-ai-matsuri",
     "numazu-summer-matsuri-hanabi",
@@ -79096,7 +79199,7 @@
    "cluster_ids": [
     "c032"
    ],
-   "cluster_hotel_count": 37,
+   "cluster_hotel_count": 38,
    "events": [
     "love-live-numazu-ai-matsuri",
     "numazu-summer-matsuri-hanabi",
@@ -79127,7 +79230,7 @@
    "cluster_ids": [
     "c032"
    ],
-   "cluster_hotel_count": 37,
+   "cluster_hotel_count": 38,
    "events": [
     "love-live-numazu-ai-matsuri",
     "numazu-summer-matsuri-hanabi",
@@ -79299,7 +79402,7 @@
    "cluster_ids": [
     "c032"
    ],
-   "cluster_hotel_count": 37,
+   "cluster_hotel_count": 38,
    "events": []
   },
   {
@@ -79410,7 +79513,7 @@
    "cluster_ids": [
     "c003"
    ],
-   "cluster_hotel_count": 36,
+   "cluster_hotel_count": 37,
    "events": [
     "love-live-numazu-ai-matsuri",
     "numazu-summer-matsuri-hanabi",
@@ -79513,7 +79616,7 @@
    "cluster_ids": [
     "c003"
    ],
-   "cluster_hotel_count": 36,
+   "cluster_hotel_count": 37,
    "events": [
     "love-live-numazu-ai-matsuri",
     "numazu-summer-matsuri-hanabi",
@@ -79669,7 +79772,7 @@
    "cluster_ids": [
     "c031"
    ],
-   "cluster_hotel_count": 450,
+   "cluster_hotel_count": 452,
    "events": []
   },
   {
@@ -80247,7 +80350,7 @@
    "cluster_ids": [
     "c032"
    ],
-   "cluster_hotel_count": 37,
+   "cluster_hotel_count": 38,
    "events": [
     "love-live-numazu-ai-matsuri",
     "numazu-summer-matsuri-hanabi",
@@ -80278,7 +80381,7 @@
    "cluster_ids": [
     "c032"
    ],
-   "cluster_hotel_count": 37,
+   "cluster_hotel_count": 38,
    "events": [
     "love-live-numazu-ai-matsuri",
     "numazu-summer-matsuri-hanabi",
@@ -80563,7 +80666,7 @@
    "cluster_ids": [
     "c011"
    ],
-   "cluster_hotel_count": 691,
+   "cluster_hotel_count": 692,
    "events": [
     "anohana-15th-anniversary-stamp-rally-chichibu",
     "chichibu-night-festival",
@@ -80814,7 +80917,7 @@
    "cluster_ids": [
     "c018"
    ],
-   "cluster_hotel_count": 647,
+   "cluster_hotel_count": 649,
    "events": []
   },
   {
@@ -81759,7 +81862,7 @@
    "cluster_ids": [
     "c031"
    ],
-   "cluster_hotel_count": 450,
+   "cluster_hotel_count": 452,
    "events": []
   },
   {
@@ -81786,7 +81889,7 @@
    "cluster_ids": [
     "c062"
    ],
-   "cluster_hotel_count": 214,
+   "cluster_hotel_count": 216,
    "events": [
     "shimoguri-shimotsuki-matsuri"
    ]
@@ -82523,7 +82626,7 @@
    "cluster_ids": [
     "c063"
    ],
-   "cluster_hotel_count": 342,
+   "cluster_hotel_count": 344,
    "events": []
   },
   {
@@ -82617,7 +82720,7 @@
    "cluster_ids": [
     "c031"
    ],
-   "cluster_hotel_count": 450,
+   "cluster_hotel_count": 452,
    "events": []
   },
   {
@@ -83500,7 +83603,7 @@
    "cluster_ids": [
     "c035"
    ],
-   "cluster_hotel_count": 672,
+   "cluster_hotel_count": 674,
    "events": []
   },
   {
@@ -84158,7 +84261,7 @@
    "cluster_ids": [
     "c011"
    ],
-   "cluster_hotel_count": 691,
+   "cluster_hotel_count": 692,
    "events": [
     "anohana-15th-anniversary-stamp-rally-chichibu",
     "chichibu-night-festival",
@@ -84270,7 +84373,7 @@
    "cluster_ids": [
     "c018"
    ],
-   "cluster_hotel_count": 647,
+   "cluster_hotel_count": 649,
    "events": []
   },
   {
@@ -84297,7 +84400,7 @@
    "cluster_ids": [
     "c035"
    ],
-   "cluster_hotel_count": 672,
+   "cluster_hotel_count": 674,
    "events": []
   },
   {
@@ -84500,7 +84603,7 @@
    "cluster_ids": [
     "c068"
    ],
-   "cluster_hotel_count": 235,
+   "cluster_hotel_count": 236,
    "events": []
   },
   {
@@ -85252,7 +85355,7 @@
    "cluster_ids": [
     "c003"
    ],
-   "cluster_hotel_count": 36,
+   "cluster_hotel_count": 37,
    "events": [
     "love-live-numazu-ai-matsuri",
     "numazu-summer-matsuri-hanabi",
@@ -208651,6 +208754,131 @@
    "gender_policy": "mixed"
   },
   {
+   "id": "koan-campground",
+   "name_en": "Koan Campground (Kouan Campground Cabins)",
+   "name_jp": "浩庵キャンプ場",
+   "page": null,
+   "listed_on_stay": false,
+   "categories": [
+    "anime-pilgrimage"
+   ],
+   "interests": [],
+   "prefecture": "Yamanashi",
+   "city": "Fujikawaguchiko",
+   "neighbourhood": null,
+   "lat": 35.473183,
+   "lng": 138.574764,
+   "price_note": null,
+   "amenities": [],
+   "guest_rating": {
+    "platform": "Agoda",
+    "score": 8.6,
+    "reviews": 70,
+    "source_url": "https://www.agoda.com/kouan-campground-cabins-cottages-bungalows/hotel/fujikawaguchiko-jp.html"
+   },
+   "base_score": {
+    "D": 32.6,
+    "C": 1.5,
+    "A": 15,
+    "F": 0,
+    "R": 8.9,
+    "total": 58,
+    "computed_on": "2026-12-29"
+   },
+   "anime_ids": [
+    "laid-back-camp"
+   ],
+   "nearby_anime_ids": [],
+   "clusters": [
+    {
+     "cluster_id": "c031",
+     "role": "home",
+     "distance_km": 4.9,
+     "mode": "car_taxi",
+     "mood_user": null,
+     "mood_claude": null,
+     "extra_points": 9,
+     "extra_direct": true
+    },
+    {
+     "cluster_id": "c063",
+     "role": "home",
+     "distance_km": 43.4,
+     "mode": "car_taxi"
+    },
+    {
+     "cluster_id": "c018",
+     "role": "home",
+     "distance_km": 47.6,
+     "mode": "car_taxi"
+    },
+    {
+     "cluster_id": "c045",
+     "role": "home",
+     "distance_km": 54,
+     "mode": "car_taxi"
+    },
+    {
+     "cluster_id": "c062",
+     "role": "home",
+     "distance_km": 54.6,
+     "mode": "car_taxi"
+    },
+    {
+     "cluster_id": "c040",
+     "role": "home",
+     "distance_km": 54.9,
+     "mode": "car_taxi"
+    },
+    {
+     "cluster_id": "c011",
+     "role": "reachable",
+     "distance_km": 74.6,
+     "mode": "car_taxi"
+    },
+    {
+     "cluster_id": "c035",
+     "role": "reachable",
+     "distance_km": 79.1,
+     "mode": "car_taxi"
+    },
+    {
+     "cluster_id": "c068",
+     "role": "reachable",
+     "distance_km": 89.4,
+     "mode": "car_taxi"
+    },
+    {
+     "cluster_id": "c049",
+     "role": "reachable",
+     "distance_km": 90.8,
+     "mode": "car_taxi"
+    }
+   ],
+   "cluster_anime_ids": [
+    "anohana",
+    "attack-on-titan",
+    "demon-slayer",
+    "hyouka",
+    "laid-back-camp",
+    "my-neighbor-totoro",
+    "naruto",
+    "neon-genesis-evangelion",
+    "spirited-away"
+   ],
+   "locations": [],
+   "booking": {
+    "booking_url": null,
+    "agoda_url": "https://www.agoda.com/kouan-campground-cabins-cottages-bungalows/hotel/fujikawaguchiko-jp.html?cid=1844104",
+    "trip_url": null,
+    "hotels_url": null
+   },
+   "pet_friendly": null,
+   "allows_children": null,
+   "is_capsule": false,
+   "gender_policy": null
+  },
+  {
    "id": "kobe-city-gardens-hotel",
    "name_en": "Kobe City Gardens Hotel",
    "name_jp": null,
@@ -271767,6 +271995,140 @@
    "children_note": "Booking.com lists children of any age as welcome. No cots or extra beds.",
    "is_capsule": false,
    "gender_policy": "mixed"
+  },
+  {
+   "id": "shotokan-izu-mitohama",
+   "name_en": "Shotokan (Izu Mitohama Shotokan Ryokan)",
+   "name_jp": "松濤館",
+   "page": null,
+   "listed_on_stay": false,
+   "categories": [
+    "anime-pilgrimage",
+    "ryokan"
+   ],
+   "interests": [],
+   "prefecture": "Shizuoka",
+   "city": "Numazu",
+   "neighbourhood": null,
+   "lat": 35.0203159,
+   "lng": 138.8965798,
+   "price_note": null,
+   "amenities": [],
+   "guest_rating": {
+    "platform": "Agoda",
+    "score": 9.2,
+    "reviews": 87,
+    "source_url": "https://www.agoda.com/izu-mitohama-shotokan-ryokan/hotel/gotenba-jp.html"
+   },
+   "base_score": {
+    "D": 32.4,
+    "C": 8.8,
+    "A": 8,
+    "F": 0,
+    "R": 11.4,
+    "total": 60.6,
+    "computed_on": "2026-12-29"
+   },
+   "anime_ids": [
+    "love-live-sunshine"
+   ],
+   "nearby_anime_ids": [],
+   "clusters": [
+    {
+     "cluster_id": "c003",
+     "role": "home",
+     "distance_km": 0.9,
+     "mode": "walk_transit",
+     "mood_user": null,
+     "mood_claude": null,
+     "extra_points": 9,
+     "extra_direct": true
+    },
+    {
+     "cluster_id": "c018",
+     "role": "home",
+     "distance_km": 25.4,
+     "mode": "car_taxi"
+    },
+    {
+     "cluster_id": "c040",
+     "role": "home",
+     "distance_km": 30.3,
+     "mode": "car_taxi"
+    },
+    {
+     "cluster_id": "c031",
+     "role": "home",
+     "distance_km": 57.6,
+     "mode": "car_taxi"
+    },
+    {
+     "cluster_id": "c032",
+     "role": "reachable",
+     "distance_km": 16.4,
+     "mode": "walk_transit"
+    },
+    {
+     "cluster_id": "c049",
+     "role": "reachable",
+     "distance_km": 87.6,
+     "mode": "car_taxi"
+    },
+    {
+     "cluster_id": "c062",
+     "role": "reachable",
+     "distance_km": 91.7,
+     "mode": "car_taxi"
+    },
+    {
+     "cluster_id": "c035",
+     "role": "reachable",
+     "distance_km": 92.3,
+     "mode": "car_taxi"
+    },
+    {
+     "cluster_id": "c045",
+     "role": "reachable",
+     "distance_km": 93,
+     "mode": "car_taxi"
+    },
+    {
+     "cluster_id": "c055",
+     "role": "reachable",
+     "distance_km": 93.5,
+     "mode": "car_taxi"
+    },
+    {
+     "cluster_id": "c063",
+     "role": "reachable",
+     "distance_km": 100,
+     "mode": "car_taxi"
+    }
+   ],
+   "cluster_anime_ids": [
+    "attack-on-titan",
+    "demon-slayer",
+    "hyouka",
+    "laid-back-camp",
+    "love-live-sunshine",
+    "my-neighbor-totoro",
+    "naruto",
+    "neon-genesis-evangelion",
+    "spirited-away",
+    "weathering-with-you"
+   ],
+   "locations": [],
+   "booking": {
+    "booking_url": null,
+    "agoda_url": "https://www.agoda.com/izu-mitohama-shotokan-ryokan/hotel/gotenba-jp.html?cid=1844104",
+    "trip_url": null,
+    "hotels_url": null
+   },
+   "agoda_hotel_id": 875221,
+   "pet_friendly": null,
+   "allows_children": null,
+   "is_capsule": false,
+   "gender_policy": null
   },
   {
    "id": "shouhakutei-azumaso",
