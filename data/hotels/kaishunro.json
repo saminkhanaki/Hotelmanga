@@ -18,7 +18,7 @@
   "verified_by": "Samin",
   "verified_on": "2026-12-29",
   "updated": "2026-12-29",
-  "notes": "Hotel on Lake Hamana, Hamamatsu (not a camp). Agoda 8.4/392 and Google 4.4/321 (Samin, 2026-12-29); Agoda used. Extra point 10 (2026-12-29): the Laid-Back Camp building with the sign Benten-ro matches Kaishunro in Samin's frame comparison. No Laid-Back Camp cluster exists near Hamamatsu (nearest cluster c049, Hyouka, 36 km), so no extra points are attached yet: add a Hamanako cluster and set extra_direct true with 9 points there. Pet, children and gender policy not checked (null).",
+  "notes": "Hotel on Lake Hamana, Hamamatsu (not a camp). Agoda 8.4/392 and Google 4.4/321 (Samin, 2026-12-29); Agoda used. Extra point 10 (2026-12-29): the Laid-Back Camp building with the sign Benten-ro matches Kaishunro in Samin's frame comparison. No Laid-Back Camp cluster exists near Hamamatsu (nearest cluster c049, Hyouka, 36 km), so no extra points are attached yet: add a Hamanako cluster and set extra_direct true with 9 points there. Pet, children and gender policy not checked (null). Browser check 2026-12-29: Agoda id 72225980 and Agoda 8.4/392 CONFIRMED. WARNING: Google Maps shows 3.4 stars from 321 reviews, NOT 4.4 as written above (reviews count matches, so the 4.4 is probably a typo); the Agoda score is the one used, but the recent Agoda ratings look weaker (the 18 newest ratings average 6.4, cleanliness 6.5). Agoda shows pets as not allowed; no children policy on Agoda (left null). Official site http://www.benten-kaishunro.com/ (Google).",
   "name_en": "Kaishunro",
   "name_jp": "開春楼",
   "categories": [
@@ -46,7 +46,7 @@
     "laid-back-camp"
   ],
   "listed_on_stay": false,
-  "pet_friendly": null,
+  "pet_friendly": false,
   "allows_children": null,
   "is_capsule": false,
   "gender_policy": null,
