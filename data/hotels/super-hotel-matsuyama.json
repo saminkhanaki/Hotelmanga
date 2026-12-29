@@ -1,0 +1,75 @@
+{
+  "id": "super-hotel-matsuyama",
+  "type": "hotel",
+  "country": "JP",
+  "status": "verified",
+  "sources": [
+    {
+      "url": "https://www.agoda.com/super-hotel-matsuyama_2/hotel/matsuyama-jp.html",
+      "supports": "Agoda: photos/rating/times/house rules | Maps: address/category/location/open status | property site: pet/children rules",
+      "accessed": "2026-12-24"
+    },
+    {
+      "url": "https://www.google.com/maps/place/Super+Hotel+Matsuyama/@33.8406922,132.7782541,17z/data=!3m1!4b1!4m6!3m5!1s0x354fe5e65709864f:0x9d0eaf7228784253!8m2!3d33.8406922!4d132.7782541!16s%2Fg%2F1v2pn016?hl=en",
+      "supports": "Agoda: photos/rating/times/house rules | Maps: address/category/location/open status | property site: pet/children rules",
+      "accessed": "2026-12-24"
+    },
+    {
+      "url": "https://www.superhotel.co.jp/s_hotels/matuyama/",
+      "supports": "Agoda: photos/rating/times/house rules | Maps: address/category/location/open status | property site: pet/children rules",
+      "accessed": "2026-12-24"
+    }
+  ],
+  "verified_by": "Samin (delegated to Claude)",
+  "verified_on": "2026-12-24",
+  "updated": "2026-12-24",
+  "notes": "Check-in from 15:00 / check-out until 10:00 (Agoda). 1.36 km from centre. Agoda house rules state that pets are not allowed. Agoda plan: Small Double Room - Smoking (Max 2 adults); children allowed on plan; extra bed required for children. Policy: Agoda and property site checked. Agoda live recheck 2026-12-24: 7.8/2060 reviews. Extra point: unverified",
+  "name_en": "Super Hotel Matsuyama",
+  "categories": [
+    "anime-pilgrimage",
+    "general"
+  ],
+  "prefecture": "Ehime",
+  "city": "Matsuyama",
+  "lat": 33.8406922,
+  "lng": 132.7782541,
+  "coord_source": "maps-link",
+  "agoda_hotel_id": 5767988,
+  "guest_rating": {
+    "platform": "Agoda",
+    "score": 7.8,
+    "reviews": 2060,
+    "source_url": "https://www.agoda.com/super-hotel-matsuyama_2/hotel/matsuyama-jp.html"
+  },
+  "booking": {
+    "booking_url": null,
+    "agoda_url": "https://www.agoda.com/super-hotel-matsuyama_2/hotel/matsuyama-jp.html",
+    "trip_url": null,
+    "hotels_url": null
+  },
+  "anime_ids": [
+    "spirited-away"
+  ],
+  "listed_on_stay": false,
+  "pet_friendly": false,
+  "allows_children": true,
+  "is_capsule": false,
+  "children_note": "Agoda house rules set out child rules. It adds that cots are not available; extra beds are not available. The property site adds that co-sleeping rules are mentioned; free child-stay conditions are mentioned.",
+  "gender_policy": "mixed",
+  "cluster_scores": [
+    {
+      "cluster_id": "c039",
+      "extra_direct": false,
+      "extra_points": 0
+    }
+  ],
+  "base_score": {
+    "D": 34.3,
+    "C": 2.8,
+    "A": 8,
+    "F": 0,
+    "R": 7.7,
+    "total": 52.8,
+    "computed_on": "2026-12-24"
+  }
+}

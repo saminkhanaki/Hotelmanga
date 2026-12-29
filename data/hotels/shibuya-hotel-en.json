@@ -17,7 +17,7 @@
   ],
   "verified_by": "Samin",
   "verified_on": "2026-12-03",
-  "updated": "2026-12-05",
+  "updated": "2026-12-21",
   "name_en": "Shibuya Hotel En",
   "name_jp": "",
   "categories": [
@@ -84,15 +84,20 @@
     }
   ],
   "notes": "Access (from page): Shibuya Station (Hachiko Exit) — 4–7 min walk · JR, Tokyo Metro, Tokyu Lines Listing tagline from stay.html: Manga Floor · 9 Japanese Cultural Themes Page tags: Shibuya anime_ids and location_ids are filled in 2-m3 and 2-m6. [coords] Coordinates from OpenStreetMap; Google Maps agrees within 4 m (2-m4 check).",
+  "planner_hidden_reason": "No guest rating or review count (Samin 2026-12-17): hidden from the planner, still shown on the public site.",
+  "guest_rating": {
+    "platform": "Agoda",
+    "score": 8.3,
+    "reviews": 3523,
+    "source_url": "https://www.agoda.com/shibuya-hotel-en/hotel/tokyo-jp.html"
+  },
   "base_score": {
     "D": 35,
     "C": 25.2,
     "A": 15.2,
     "F": 0,
-    "R": 0,
-    "total": 75.4,
-    "computed_on": "2026-12-17"
-  },
-  "planner_eligible": false,
-  "planner_hidden_reason": "No guest rating or review count (Samin 2026-12-17): hidden from the planner, still shown on the public site."
+    "R": 8.3,
+    "total": 83.8,
+    "computed_on": "2026-12-21"
+  }
 }

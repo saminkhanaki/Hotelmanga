@@ -1,0 +1,85 @@
+{
+  "id": "asahidake-onsen-hotel-deer-valley",
+  "type": "hotel",
+  "country": "JP",
+  "status": "verified",
+  "sources": [
+    {
+      "url": "https://www.agoda.com/asahidake-onsen-hotel-deer-valley/hotel/asahikawa-jp.html",
+      "supports": "Agoda: photos/rating/rules/times|Maps: address/location/open status|site: hotel info/policies|site: pet/child rules|site: pet/child rules",
+      "accessed": "2026-12-22"
+    },
+    {
+      "url": "https://www.google.com/maps/place/Asahidake+Onsen+Hotel+Deer+Valley/@43.6484491,142.78670929999998,17z/data=!3m1!4b1!4m6!3m5!1s0x5f0cd6347d239df3:0x17dc175dadbb9ceb!8m2!3d43.6484491!4d142.78670929999998!16s%2Fg%2F1tfkfcwd?hl=en",
+      "supports": "Agoda: photos/rating/rules/times|Maps: address/location/open status|site: hotel info/policies|site: pet/child rules|site: pet/child rules",
+      "accessed": "2026-12-22"
+    },
+    {
+      "url": "https://www.deervalley.jp/",
+      "supports": "Agoda: photos/rating/rules/times|Maps: address/location/open status|site: hotel info/policies|site: pet/child rules|site: pet/child rules",
+      "accessed": "2026-12-22"
+    },
+    {
+      "url": "https://www.deervalley.jp/faq/",
+      "supports": "Agoda: photos/rating/rules/times|Maps: address/location/open status|site: hotel info/policies|site: pet/child rules|site: pet/child rules",
+      "accessed": "2026-12-22"
+    },
+    {
+      "url": "https://www.deervalley.jp/room/",
+      "supports": "Agoda: photos/rating/rules/times|Maps: address/location/open status|site: hotel info/policies|site: pet/child rules|site: pet/child rules",
+      "accessed": "2026-12-22"
+    }
+  ],
+  "verified_by": "Samin (delegated to Claude)",
+  "verified_on": "2026-12-22",
+  "updated": "2026-12-22",
+  "notes": "Check-in from 15:00 / check-out until 11:00 (Agoda). 48.72 km from centre. Agoda says pets are not allowed and the hotel FAQ confirms pets cannot stay. Agoda plan check: no bookable plan returned. Booking.com and Trip.com unmatched. Extra point: ryokan",
+  "name_en": "Asahidake Onsen Hotel Deer Valley",
+  "categories": [
+    "anime-pilgrimage",
+    "ryokan"
+  ],
+  "prefecture": "Hokkaido",
+  "city": "Kamishihoro",
+  "lat": 43.6484491,
+  "lng": 142.78670929999998,
+  "coord_source": "maps-link",
+  "agoda_hotel_id": 336908,
+  "guest_rating": {
+    "platform": "Agoda",
+    "score": 8.3,
+    "reviews": 113,
+    "source_url": "https://www.agoda.com/asahidake-onsen-hotel-deer-valley/hotel/asahikawa-jp.html"
+  },
+  "booking": {
+    "booking_url": null,
+    "agoda_url": "https://www.agoda.com/asahidake-onsen-hotel-deer-valley/hotel/asahikawa-jp.html",
+    "trip_url": null,
+    "hotels_url": null
+  },
+  "anime_ids": [
+    "spirited-away"
+  ],
+  "listed_on_stay": false,
+  "pet_friendly": false,
+  "allows_children": true,
+  "is_capsule": false,
+  "children_note": "Agoda lists children of any age as welcome. The property site mentions co-sleeping (bed-sharing) rules. The property site mentions free or reduced rates for young children. The property site gives child age bands or child rates.",
+  "gender_policy": "mixed",
+  "cluster_scores": [
+    {
+      "cluster_id": "c056",
+      "extra_direct": false,
+      "extra_points": 2
+    }
+  ],
+  "base_score": {
+    "D": 10.6,
+    "C": 0,
+    "A": 0,
+    "F": 0,
+    "R": 8.6,
+    "total": 19.2,
+    "computed_on": "2026-12-22"
+  }
+}

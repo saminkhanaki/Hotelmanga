@@ -1,0 +1,81 @@
+{
+  "id": "matakitai",
+  "type": "hotel",
+  "country": "JP",
+  "status": "verified",
+  "sources": [
+    {
+      "url": "https://www.agoda.com/matakitai/hotel/ichinoseki-jp.html",
+      "supports": "Agoda: photos/rating/rules|Maps: address/location/status|site: hotel info/policies/FAQ|Booking: pet/child rules",
+      "accessed": "2026-12-22"
+    },
+    {
+      "url": "https://www.google.com/maps/place/Matakitai/@38.9093677,141.173125,17z/data=!3m1!4b1!4m6!3m5!1s0x5f88dbfe4f9e2281:0xc7923966a0b3ac7a!8m2!3d38.9093677!4d141.173125!16s%2Fg%2F11f725dgk7?hl=en",
+      "supports": "Agoda: photos/rating/rules|Maps: address/location/status|site: hotel info/policies/FAQ|Booking: pet/child rules",
+      "accessed": "2026-12-22"
+    },
+    {
+      "url": "https://matakitai.com/",
+      "supports": "Agoda: photos/rating/rules|Maps: address/location/status|site: hotel info/policies/FAQ|Booking: pet/child rules",
+      "accessed": "2026-12-22"
+    },
+    {
+      "url": "https://www.booking.com/hotel/jp/iwate-matakitai.html",
+      "supports": "Agoda: photos/rating/rules|Maps: address/location/status|site: hotel info/policies/FAQ|Booking: pet/child rules",
+      "accessed": "2026-12-22"
+    }
+  ],
+  "verified_by": "Samin (delegated to Claude)",
+  "verified_on": "2026-12-22",
+  "updated": "2026-12-22",
+  "notes": "Check-in from 15:00 / check-out until 10:00 (Agoda). 35.37 km from centre. Pets not allowed (Agoda). Booking.com: no pets. Plan check: Basic Triple Room with Shared Bathroom (Max 2 adults); children accepted; children aged 0-1 stay free on a checked plan; extra bed required for children. Booking.com checked; Trip.com unmatched. Extra point: strong ryokan",
+  "name_en": "Matakitai",
+  "name_jp": "またきたい",
+  "categories": [
+    "anime-pilgrimage",
+    "ryokan"
+  ],
+  "prefecture": "Miyagi",
+  "city": "Kesennuma",
+  "lat": 38.9093677,
+  "lng": 141.173125,
+  "coord_source": "maps-link",
+  "agoda_hotel_id": 6868478,
+  "guest_rating": {
+    "platform": "Agoda",
+    "score": 9,
+    "reviews": 225,
+    "source_url": "https://www.agoda.com/matakitai/hotel/ichinoseki-jp.html"
+  },
+  "booking": {
+    "booking_url": null,
+    "agoda_url": "https://www.agoda.com/matakitai/hotel/ichinoseki-jp.html",
+    "trip_url": null,
+    "hotels_url": null
+  },
+  "anime_ids": [
+    "suzume"
+  ],
+  "listed_on_stay": false,
+  "pet_friendly": false,
+  "allows_children": true,
+  "is_capsule": false,
+  "children_note": "Agoda: children of any age welcome. Agoda: extra beds may be available on request and may cost extra. Booking.com charges ages 2+ as adults. Booking.com: cribs/extra beds unavailable.",
+  "gender_policy": "mixed",
+  "cluster_scores": [
+    {
+      "cluster_id": "c066",
+      "extra_direct": false,
+      "extra_points": 3
+    }
+  ],
+  "base_score": {
+    "D": 17.3,
+    "C": 0,
+    "A": 0,
+    "F": 0,
+    "R": 12.6,
+    "total": 29.9,
+    "computed_on": "2026-12-22"
+  }
+}

@@ -1,0 +1,65 @@
+{
+  "id": "webase-kamakura-resort-hotel",
+  "type": "hotel",
+  "country": "JP",
+  "status": "verified",
+  "sources": [
+    {
+      "url": "https://www.google.com/maps/place/WeBase+KAMAKURA+Resort+Hotel/data=!4m10!3m9!1s0x601845ef7bc55555:0x685bd2abddc03684!5m2!4m1!1i2!8m2!3d35.3109446!4d139.5412877!16s%2Fg%2F11c4bc73mv!19sChIJVVXFe-9FGGARhDbA3avSW2g?authuser=0",
+      "supports": "Google Maps place page: address, category, check-in and check-out times",
+      "accessed": "2026-12-21"
+    }
+  ],
+  "verified_by": "Samin (delegated to Claude)",
+  "verified_on": "2026-12-21",
+  "updated": "2026-12-21",
+  "notes": "Check-in 15:00. Check-out 11:00. Extra point: ordinary hotel",
+  "name_en": "WeBase KAMAKURA Resort Hotel",
+  "categories": [
+    "anime-pilgrimage",
+    "general"
+  ],
+  "prefecture": "Kanagawa",
+  "city": "Kamakura",
+  "lat": 35.3109446,
+  "lng": 139.5412877,
+  "coord_source": "maps-link",
+  "agoda_hotel_id": 1311828,
+  "guest_rating": {
+    "platform": "Agoda",
+    "score": 9.1,
+    "reviews": 1414,
+    "source_url": "https://www.agoda.com/partners/partnersearch.aspx?hid=1311828"
+  },
+  "booking": {
+    "booking_url": null,
+    "agoda_url": "https://www.agoda.com/partners/partnersearch.aspx?hid=1311828",
+    "trip_url": null,
+    "hotels_url": null
+  },
+  "anime_ids": [
+    "slam-dunk"
+  ],
+  "listed_on_stay": false,
+  "pet_friendly": false,
+  "allows_children": true,
+  "is_capsule": false,
+  "children_note": "Children of all ages are welcome; children 6+ charged as adults; cribs and extra beds not available",
+  "gender_policy": "mixed",
+  "cluster_scores": [
+    {
+      "cluster_id": "c008",
+      "extra_direct": false,
+      "extra_points": 0
+    }
+  ],
+  "base_score": {
+    "D": 31.3,
+    "C": 10.5,
+    "A": 18.8,
+    "F": 0,
+    "R": 13.3,
+    "total": 73.9,
+    "computed_on": "2026-12-21"
+  }
+}

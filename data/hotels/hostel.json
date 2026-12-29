@@ -1,0 +1,94 @@
+{
+  "id": "hostel",
+  "type": "hotel",
+  "country": "JP",
+  "status": "verified",
+  "sources": [
+    {
+      "url": "https://www.agoda.com/hostel/hotel/kotohira-jp.html",
+      "supports": "Agoda: rooms/photos/rating/rules/times|Maps: address/category/location/open status|property site: hotel info and policies|Booking.com: house rules/pet/child rules",
+      "accessed": "2026-12-22"
+    },
+    {
+      "url": "https://www.google.com/maps/place/Hostel%E3%82%B3%E3%83%88%E3%83%92%E3%83%A9%E3%82%AF%E3%83%A9%E3%82%B9%E3%82%AB/@34.1880393,133.81971959999998,17z/data=!3m1!4b1!4m6!3m5!1s0x3553d7f128369c99:0x4f59237c6ad6389f!8m2!3d34.1880393!4d133.81971959999998!16s%2Fg%2F11w28gy20q?hl=en",
+      "supports": "Agoda: rooms/photos/rating/rules/times|Maps: address/category/location/open status|property site: hotel info and policies|Booking.com: house rules/pet/child rules",
+      "accessed": "2026-12-22"
+    },
+    {
+      "url": "http://www.ca.pikara.ne.jp/kotohiracurasca/",
+      "supports": "Agoda: rooms/photos/rating/rules/times|Maps: address/category/location/open status|property site: hotel info and policies|Booking.com: house rules/pet/child rules",
+      "accessed": "2026-12-22"
+    },
+    {
+      "url": "https://www.booking.com/hotel/jp/hostelkotohirakurasuka.html?lang=en-us",
+      "supports": "Agoda: rooms/photos/rating/rules/times|Maps: address/category/location/open status|property site: hotel info and policies|Booking.com: house rules/pet/child rules",
+      "accessed": "2026-12-22"
+    },
+    {
+      "url": "https://www.agoda.com/hostel/hotel/higashimiyoshi-cho-jp.html",
+      "supports": "Agoda: rooms/photos/rating/rules/times|Maps: address/category/location/open status|Booking.com: house rules/pet/child rules",
+      "accessed": "2026-12-22"
+    },
+    {
+      "url": "https://www.google.com/maps/place/Daikokuya+Inn/@34.027811,133.818348,17z/data=!3m1!4b1!4m6!3m5!1s0x35522a2640aa6ca5:0xd3e73912b32b5b09!8m2!3d34.027811!4d133.818348!16s%2Fg%2F1wnbvv2t?hl=en",
+      "supports": "Agoda: rooms/photos/rating/rules/times|Maps: address/category/location/open status|Booking.com: house rules/pet/child rules",
+      "accessed": "2026-12-22"
+    },
+    {
+      "url": "https://www.booking.com/hotel/jp/hostelda-hei-wu.html?lang=en-us",
+      "supports": "Agoda: rooms/photos/rating/rules/times|Maps: address/category/location/open status|Booking.com: house rules/pet/child rules",
+      "accessed": "2026-12-22"
+    }
+  ],
+  "verified_by": "Samin (delegated to Claude)",
+  "verified_on": "2026-12-22",
+  "updated": "2026-12-22",
+  "notes": "Check-in from 15:00 / check-out until 10:00 (Agoda). 34.83 km from centre. Agoda lists pets as not allowed. Booking.com also states pets are not allowed. Agoda plan check: Double Room (Max 2 adults); children are accepted on the checked plan; children must use an extra bed on the checked plan. Booking.com checked; Trip.com unmatched. Check-in from 15:00 / check-out until 10:00 (Agoda). 17.05 km from centre. Agoda lists pets as not allowed. Booking.com also states pets are not allowed. Agoda plan check: Standard Quadruple Room (Max 2 adults); children are accepted on the checked plan; children must use an extra bed on the checked plan. Booking.com checked; Trip.com unmatched. Official property site not checked because Maps listed no usable site (Maps website is a booking portal, not an official site). Extra point: ordinary hotel; ryokan",
+  "name_en": "Hostel",
+  "name_jp": "コトヒラクラスカ",
+  "categories": [
+    "anime-pilgrimage",
+    "ryokan"
+  ],
+  "prefecture": "Tokushima",
+  "city": "Miyoshi",
+  "lat": 34.1880393,
+  "lng": 133.81971959999998,
+  "coord_source": "maps-link",
+  "agoda_hotel_id": 86643724,
+  "guest_rating": {
+    "platform": "Agoda",
+    "score": 8.5,
+    "reviews": 61,
+    "source_url": "https://www.agoda.com/hostel/hotel/higashimiyoshi-cho-jp.html"
+  },
+  "booking": {
+    "booking_url": null,
+    "agoda_url": "https://www.agoda.com/hostel/hotel/higashimiyoshi-cho-jp.html",
+    "trip_url": null,
+    "hotels_url": null
+  },
+  "anime_ids": [],
+  "listed_on_stay": false,
+  "pet_friendly": false,
+  "allows_children": true,
+  "is_capsule": false,
+  "children_note": "Agoda lists children of any age as welcome. Agoda adds: children aged 0-6 stay free when sharing existing bedding; extra beds may be requested from the property with possible extra charges. Booking.com states children aged 18 and above are charged as adults. Booking.com lists cribs and extra beds as unavailable.",
+  "gender_policy": "mixed",
+  "cluster_scores": [
+    {
+      "cluster_id": "c051",
+      "extra_direct": false,
+      "extra_points": 2
+    }
+  ],
+  "base_score": {
+    "D": 17.6,
+    "C": 0,
+    "A": 0,
+    "F": 0,
+    "R": 8.3,
+    "total": 25.9,
+    "computed_on": "2026-12-22"
+  }
+}

@@ -1,0 +1,66 @@
+{
+  "id": "ueno-urban-hotel-annex",
+  "type": "hotel",
+  "country": "JP",
+  "status": "verified",
+  "sources": [
+    {
+      "url": "https://www.google.com/maps/place/Ueno+Urban+Hotel+Annex/data=!4m10!3m9!1s0x60188e9bde5feaab:0xfd60d5f2776ff194!5m2!4m1!1i2!8m2!3d35.7144944!4d139.7794211!16s%2Fg%2F11q2v_f78f!19sChIJq-pf3puOGGARlPFvd_LVYP0?authuser=0",
+      "supports": "Google Maps place page: address, category, check-in and check-out times",
+      "accessed": "2026-12-21"
+    }
+  ],
+  "verified_by": "Samin (delegated to Claude)",
+  "verified_on": "2026-12-21",
+  "updated": "2026-12-21",
+  "notes": "Check-in 14:00. Check-out 11:00. Extra point: ordinary hotel",
+  "name_en": "Ueno Urban Hotel Annex",
+  "categories": [
+    "anime-pilgrimage",
+    "general"
+  ],
+  "prefecture": "Tokyo",
+  "city": "Bunkyo",
+  "lat": 35.7144944,
+  "lng": 139.7794211,
+  "coord_source": "maps-link",
+  "agoda_hotel_id": 26900757,
+  "guest_rating": {
+    "platform": "Agoda",
+    "score": 8.5,
+    "reviews": 2322,
+    "source_url": "https://www.agoda.com/partners/partnersearch.aspx?hid=26900757"
+  },
+  "booking": {
+    "booking_url": null,
+    "agoda_url": "https://www.agoda.com/partners/partnersearch.aspx?hid=26900757",
+    "trip_url": null,
+    "hotels_url": null
+  },
+  "anime_ids": [
+    "death-note",
+    "suzume"
+  ],
+  "listed_on_stay": false,
+  "pet_friendly": false,
+  "allows_children": true,
+  "is_capsule": false,
+  "children_note": "Children over 1 welcome; 7+ charged as adults; cribs/extra beds not available",
+  "gender_policy": "mixed",
+  "cluster_scores": [
+    {
+      "cluster_id": "c005",
+      "extra_direct": false,
+      "extra_points": 0
+    }
+  ],
+  "base_score": {
+    "D": 35.8,
+    "C": 18.8,
+    "A": 14.7,
+    "F": 0,
+    "R": 9.1,
+    "total": 78.4,
+    "computed_on": "2026-12-21"
+  }
+}

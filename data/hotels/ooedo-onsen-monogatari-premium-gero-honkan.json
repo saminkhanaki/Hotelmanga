@@ -1,0 +1,74 @@
+{
+  "id": "ooedo-onsen-monogatari-premium-gero-honkan",
+  "type": "hotel",
+  "country": "JP",
+  "status": "verified",
+  "sources": [
+    {
+      "url": "https://www.agoda.com/ooedo-onsen-monogatari-premium-gero-honkan-h1463496/hotel/gero-jp.html",
+      "supports": "Agoda: ID/rating/reviews/rules|Maps: location/status|site: policies",
+      "accessed": "2026-12-22"
+    },
+    {
+      "url": "https://www.google.com/maps/place/Ooedo+Onsen+Monogatari+Premium+Gero+Honkan/@35.806438899999996,137.2367428,17z/data=!3m1!4b1!4m6!3m5!1s0x6002dbbe8dacadd9:0x351996ac13ae248e!8m2!3d35.806438899999996!4d137.2367428!16s%2Fg%2F1hm28bjkm?hl=en",
+      "supports": "Agoda: ID/rating/reviews/rules|Maps: location/status|site: policies",
+      "accessed": "2026-12-22"
+    },
+    {
+      "url": "https://www.ooedoonsen.jp/gero-honkan/",
+      "supports": "Agoda: ID/rating/reviews/rules|Maps: location/status|site: policies",
+      "accessed": "2026-12-22"
+    }
+  ],
+  "verified_by": "Samin (delegated to Claude)",
+  "verified_on": "2026-12-22",
+  "updated": "2026-12-22",
+  "notes": "Check-in from 15:00 / out 11:00 (Agoda). 12.73 km from centre. Pets not allowed (Agoda). Plan: kids ok; age 0 free on plan; extra bed needed. Booking.com/Trip.com unmatched. Extra point: ryokan",
+  "name_en": "Ooedo Onsen Monogatari Premium Gero Honkan",
+  "name_jp": "大江戸温泉物語",
+  "categories": [
+    "anime-pilgrimage",
+    "ryokan"
+  ],
+  "prefecture": "Gifu",
+  "city": "Gero",
+  "lat": 35.806438899999996,
+  "lng": 137.2367428,
+  "coord_source": "maps-link",
+  "agoda_hotel_id": 81130527,
+  "guest_rating": {
+    "platform": "Agoda",
+    "score": 7.9,
+    "reviews": 366,
+    "source_url": "https://www.agoda.com/ooedo-onsen-monogatari-premium-gero-honkan-h1463496/hotel/gero-jp.html"
+  },
+  "booking": {
+    "booking_url": null,
+    "agoda_url": "https://www.agoda.com/ooedo-onsen-monogatari-premium-gero-honkan-h1463496/hotel/gero-jp.html",
+    "trip_url": null,
+    "hotels_url": null
+  },
+  "anime_ids": [],
+  "listed_on_stay": false,
+  "pet_friendly": false,
+  "allows_children": true,
+  "is_capsule": false,
+  "children_note": "Agoda: all ages welcome. Agoda band Infant 0-0: free using existing bedding; cot may cost, subject to availability.; Agoda band Children 1-0: must use extra bed; cots on request;",
+  "gender_policy": "mixed",
+  "cluster_scores": [
+    {
+      "cluster_id": "c074",
+      "extra_direct": false,
+      "extra_points": 2
+    }
+  ],
+  "base_score": {
+    "D": 28.6,
+    "C": 1.5,
+    "A": 20,
+    "F": 0,
+    "R": 8.1,
+    "total": 58.3,
+    "computed_on": "2026-12-22"
+  }
+}

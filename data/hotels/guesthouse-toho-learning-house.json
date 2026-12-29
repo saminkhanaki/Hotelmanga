@@ -1,0 +1,69 @@
+{
+  "id": "guesthouse-toho-learning-house",
+  "type": "hotel",
+  "country": "JP",
+  "status": "verified",
+  "sources": [
+    {
+      "url": "https://www.agoda.com/guesthouse-toho-learning-house/hotel/nagoya-jp.html",
+      "supports": "Agoda: photos/rating/times/rules | Maps: address/category/location/open status",
+      "accessed": "2026-12-21"
+    },
+    {
+      "url": "https://www.google.com/maps/place/TOHO+Learning+House/@35.1754864,136.9958699,17z/data=!3m1!4b1!4m6!3m5!1s0x6003655f3b26a8ed:0xc650c959ea14234a!8m2!3d35.1754864!4d136.9958699!16s%2Fg%2F11cspjy21j?hl=en",
+      "supports": "Agoda: photos/rating/times/rules | Maps: address/category/location/open status",
+      "accessed": "2026-12-21"
+    }
+  ],
+  "verified_by": "Samin (delegated to Claude)",
+  "verified_on": "2026-12-21",
+  "updated": "2026-12-21",
+  "notes": "Check-in from 18:00 / check-out until 10:00 (Agoda). 4.84 km from centre. Agoda lists pets as not allowed. Agoda plan: none returned. Extra point: ordinary hotel",
+  "name_en": "Guesthouse TOHO Learning House",
+  "categories": [
+    "anime-pilgrimage",
+    "general"
+  ],
+  "prefecture": "Aichi",
+  "city": "Nagoya",
+  "lat": 35.1754864,
+  "lng": 136.9958699,
+  "coord_source": "maps-link",
+  "guest_rating": {
+    "platform": "Agoda",
+    "score": 8.1,
+    "reviews": 1426,
+    "source_url": "https://www.agoda.com/guesthouse-toho-learning-house/hotel/nagoya-jp.html"
+  },
+  "booking": {
+    "booking_url": null,
+    "agoda_url": "https://www.agoda.com/guesthouse-toho-learning-house/hotel/nagoya-jp.html",
+    "trip_url": null,
+    "hotels_url": null
+  },
+  "anime_ids": [
+    "princess-mononoke"
+  ],
+  "listed_on_stay": false,
+  "pet_friendly": false,
+  "allows_children": true,
+  "is_capsule": false,
+  "children_note": "Agoda lists children of any age as welcome. Agoda adds: infants under 1 year stay free when sharing existing bedding; a cot or crib may be requested subject to availability; children aged 1 and older require an extra bed; an extra bed carries an additional charge.",
+  "gender_policy": "mixed",
+  "cluster_scores": [
+    {
+      "cluster_id": "c027",
+      "extra_direct": false,
+      "extra_points": 0
+    }
+  ],
+  "base_score": {
+    "D": 15.8,
+    "C": 0,
+    "A": 12.9,
+    "F": 0,
+    "R": 8.3,
+    "total": 37,
+    "computed_on": "2026-12-21"
+  }
+}

@@ -1,0 +1,75 @@
+{
+  "id": "cogikusou",
+  "type": "hotel",
+  "country": "JP",
+  "status": "verified",
+  "sources": [
+    {
+      "url": "https://www.agoda.com/cogiksou/hotel/kito-mura-jp.html",
+      "supports": "Agoda: rooms/photos/rating/rules/times|Maps: address/category/location/open status|Booking.com: house rules/pet/child rules",
+      "accessed": "2026-12-22"
+    },
+    {
+      "url": "https://www.google.com/maps/place/cogikusou+%E5%B0%8F%E8%8F%8A%E8%8D%98/@34.6951375,138.0720974,17z/data=!3m1!4b1!4m6!3m5!1s0x601af5fd1d8fffff:0xfd92c3277c57df78!8m2!3d34.6951375!4d138.0720974!16s%2Fg%2F1tjfgxlz?hl=en",
+      "supports": "Agoda: rooms/photos/rating/rules/times|Maps: address/category/location/open status|Booking.com: house rules/pet/child rules",
+      "accessed": "2026-12-22"
+    },
+    {
+      "url": "https://www.booking.com/hotel/jp/cogiksou.html?lang=en-us",
+      "supports": "Agoda: rooms/photos/rating/rules/times|Maps: address/category/location/open status|Booking.com: house rules/pet/child rules",
+      "accessed": "2026-12-22"
+    }
+  ],
+  "verified_by": "Samin (delegated to Claude)",
+  "verified_on": "2026-12-22",
+  "updated": "2026-12-22",
+  "notes": "Check-in from 15:00 / check-out until 10:00 (Agoda). 17.50 km from centre. Agoda lists pets as not allowed. Booking.com also states pets are not allowed. Agoda plan check: Japanese Style Room for 4 People (Max 2 adults); children are accepted on the checked plan; children must use an extra bed on the checked plan. Booking.com checked; Trip.com unmatched. Official property site not checked because Maps listed no usable site (fetch failed). Extra point: ryokan",
+  "name_en": "cogikusou",
+  "categories": [
+    "anime-pilgrimage",
+    "ryokan"
+  ],
+  "prefecture": "Shizuoka",
+  "city": "Kakegawa",
+  "lat": 34.6951375,
+  "lng": 138.0720974,
+  "coord_source": "maps-link",
+  "agoda_hotel_id": 99846572,
+  "guest_rating": {
+    "platform": "Agoda",
+    "score": 8.3,
+    "reviews": 78,
+    "source_url": "https://www.agoda.com/cogiksou/hotel/kito-mura-jp.html"
+  },
+  "booking": {
+    "booking_url": null,
+    "agoda_url": "https://www.agoda.com/cogiksou/hotel/kito-mura-jp.html",
+    "trip_url": null,
+    "hotels_url": null
+  },
+  "anime_ids": [
+    "hyouka"
+  ],
+  "listed_on_stay": false,
+  "pet_friendly": false,
+  "allows_children": true,
+  "is_capsule": false,
+  "children_note": "Agoda lists children of any age as welcome. Booking.com lists cribs and extra beds as unavailable.",
+  "gender_policy": "mixed",
+  "cluster_scores": [
+    {
+      "cluster_id": "c049",
+      "extra_direct": false,
+      "extra_points": 2
+    }
+  ],
+  "base_score": {
+    "D": 26.2,
+    "C": 0,
+    "A": 0,
+    "F": 0,
+    "R": 8,
+    "total": 34.3,
+    "computed_on": "2026-12-22"
+  }
+}

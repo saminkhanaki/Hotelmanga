@@ -22,7 +22,7 @@
   ],
   "verified_by": "Samin",
   "verified_on": "2026-12-03",
-  "updated": "2026-12-05",
+  "updated": "2026-12-21",
   "name_en": "Book Hotel Jimbocho",
   "name_jp": "",
   "categories": [
@@ -89,15 +89,20 @@
     }
   ],
   "notes": "Nearby (from page): Shueisha · Shogakukan · 100+ secondhand bookstores · Jimbocho curry district Access (from page): Jimbocho Station A1 exit — 1 min walk Listing tagline from stay.html: Private Sauna · Reality Forbidden Page tags: Jimbocho · Private Sauna anime_ids and location_ids are filled in 2-m3 and 2-m6. [coords] Coordinates from the GSI address search (block (ban)); 15 m from the Google Maps position.",
+  "planner_hidden_reason": "No guest rating or review count (Samin 2026-12-17): hidden from the planner, still shown on the public site.",
+  "guest_rating": {
+    "platform": "Agoda",
+    "score": 8.2,
+    "reviews": 1287,
+    "source_url": "https://www.agoda.com/book-hotel-jimbocho/hotel/tokyo-jp.html"
+  },
   "base_score": {
     "D": 40.7,
     "C": 25.4,
     "A": 15.8,
     "F": 0,
-    "R": 0,
-    "total": 81.9,
-    "computed_on": "2026-12-17"
-  },
-  "planner_eligible": false,
-  "planner_hidden_reason": "No guest rating or review count (Samin 2026-12-17): hidden from the planner, still shown on the public site."
+    "R": 8,
+    "total": 89.9,
+    "computed_on": "2026-12-21"
+  }
 }

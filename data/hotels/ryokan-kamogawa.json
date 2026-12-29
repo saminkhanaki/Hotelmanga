@@ -13,11 +13,16 @@
       "url": "https://www.google.com/maps/place/RYOKAN+KAMOGAWA/@35.7121877,139.7957151,17z/data=!4m2!3m1!1s0x60188ec0d7d473bb:0x6f114a4289326984",
       "supports": "hotel page: room and bath photos plus facilities | Maps place page: address and category plus check-in and check-out times",
       "accessed": "2026-12-17"
+    },
+    {
+      "url": "https://www.google.com/maps/place/RYOKAN+KAMOGAWA/data=!4m10!3m9!1s0x60188ec0d7d473bb:0x6f114a4289326984!5m2!4m1!1i2!8m2!3d35.7121877!4d139.7957151!16s%2Fg%2F1tdkrt53!19sChIJu3PU18COGGARhGkyiUJKEW8?authuser=0",
+      "supports": "Google Maps place page: address, category, check-in and check-out times",
+      "accessed": "2026-12-21"
     }
   ],
-  "verified_by": "Samin",
-  "verified_on": "2026-12-17",
-  "updated": "2026-12-17",
+  "verified_by": "Samin (delegated to Claude)",
+  "verified_on": "2026-12-21",
+  "updated": "2026-12-21",
   "notes": "Check-in 15:00 / check-out 10:00. 0.15 km from centre. Extra point: ryokan",
   "name_en": "RYOKAN KAMOGAWA",
   "categories": [
@@ -46,14 +51,19 @@
     "demon-slayer"
   ],
   "listed_on_stay": false,
-  "pet_friendly": true,
+  "pet_friendly": false,
   "allows_children": true,
   "is_capsule": false,
-  "children_note": "Booking.com lists children of any age as welcome.",
+  "children_note": "Children of all ages are welcome. Children 18 and above will be charged as adults",
   "gender_policy": "mixed",
   "cluster_scores": [
     {
       "cluster_id": "c004",
+      "extra_direct": false,
+      "extra_points": 2
+    },
+    {
+      "cluster_id": "c005",
       "extra_direct": false,
       "extra_points": 2
     }

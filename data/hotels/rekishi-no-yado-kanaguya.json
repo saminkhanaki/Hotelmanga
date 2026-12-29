@@ -69,12 +69,10 @@
     "C": 1.5,
     "A": 8,
     "F": 0,
-    "R": 0,
-    "total": 36.4,
-    "computed_on": "2026-12-17"
+    "R": 9.5,
+    "total": 46,
+    "computed_on": "2026-12-21"
   },
-  "planner_eligible": false,
-  "planner_hidden_reason": "No guest rating or review count (Samin 2026-12-17): hidden from the planner, still shown on the public site.",
   "cluster_scores": [
     {
       "cluster_id": "c036",
@@ -86,5 +84,11 @@
       "extra_direct": true,
       "extra_points": 9
     }
-  ]
+  ],
+  "guest_rating": {
+    "platform": "Agoda",
+    "score": 8.9,
+    "reviews": 57,
+    "source_url": "https://www.agoda.com/rekishi-no-yado-kanaguya_2/hotel/nagano-jp.html"
+  }
 }

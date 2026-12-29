@@ -1,0 +1,85 @@
+{
+  "id": "hotel-enoe-hakodate",
+  "type": "hotel",
+  "country": "JP",
+  "status": "verified",
+  "sources": [
+    {
+      "url": "https://www.agoda.com/hotel-enoe-hakodate-h61598251/hotel/hakodate-jp.html",
+      "supports": "Agoda property page: rooms, photos, rating, house rules and times|Maps place page: address, category, location and open status|property site: hotel information and policy pages|property site: pet and children rules|property site: pet and children rules",
+      "accessed": "2026-12-22"
+    },
+    {
+      "url": "https://www.google.com/maps/place/Hotel+Enoe+Hakodate/@41.761999599999996,140.72019459999999,17z/data=!3m1!4b1!4m6!3m5!1s0x5f9ef3c5a1fd0bc5:0xce84e4968716ae40!8m2!3d41.761999599999996!4d140.72019459999999!16s%2Fg%2F11lnnmrx8l?hl=en",
+      "supports": "Agoda property page: rooms, photos, rating, house rules and times|Maps place page: address, category, location and open status|property site: hotel information and policy pages|property site: pet and children rules|property site: pet and children rules",
+      "accessed": "2026-12-22"
+    },
+    {
+      "url": "https://hotel-enoe.com/",
+      "supports": "Agoda property page: rooms, photos, rating, house rules and times|Maps place page: address, category, location and open status|property site: hotel information and policy pages|property site: pet and children rules|property site: pet and children rules",
+      "accessed": "2026-12-22"
+    },
+    {
+      "url": "https://hotel-enoe.com/privacy-policy/",
+      "supports": "Agoda property page: rooms, photos, rating, house rules and times|Maps place page: address, category, location and open status|property site: hotel information and policy pages|property site: pet and children rules|property site: pet and children rules",
+      "accessed": "2026-12-22"
+    },
+    {
+      "url": "https://hotel-enoe.com/news/2026-09-30-2115/",
+      "supports": "Agoda property page: rooms, photos, rating, house rules and times|Maps place page: address, category, location and open status|property site: hotel information and policy pages|property site: pet and children rules|property site: pet and children rules",
+      "accessed": "2026-12-22"
+    }
+  ],
+  "verified_by": "Samin (delegated to Claude)",
+  "verified_on": "2026-12-22",
+  "updated": "2026-12-22",
+  "notes": "Check-in from 15:00 / check-out until 11:00 (Agoda). 0.99 km from centre. Agoda lists pets as not allowed. Service animals are welcome; ordinary pets are not. Agoda plan check: Semi Double (Max 2 adults); children are not accepted on the checked plans; children must use an extra bed on the checked plan. Agoda rating 8.8 from 1801 reviews. Booking.com and Trip.com property pages did not return a usable matching page when checked. Photo evidence: Contemporary design lobby, bar, and lounge with dark wood, stone, and stacked firewood; no guest rooms shown.. Extra point: design theme",
+  "name_en": "Hotel Enoe Hakodate",
+  "categories": [
+    "anime-pilgrimage",
+    "character-themed"
+  ],
+  "prefecture": "Hokkaido",
+  "city": "Hakodate",
+  "lat": 41.761999599999996,
+  "lng": 140.72019459999999,
+  "coord_source": "maps-link",
+  "agoda_hotel_id": 61734150,
+  "guest_rating": {
+    "platform": "Agoda",
+    "score": 8.8,
+    "reviews": 1859,
+    "source_url": "https://www.agoda.com/hotel-enoe-hakodate-h61598251/hotel/hakodate-jp.html"
+  },
+  "booking": {
+    "booking_url": null,
+    "agoda_url": "https://www.agoda.com/hotel-enoe-hakodate-h61598251/hotel/hakodate-jp.html",
+    "trip_url": null,
+    "hotels_url": null
+  },
+  "anime_ids": [
+    "love-live-sunshine"
+  ],
+  "listed_on_stay": false,
+  "pet_friendly": false,
+  "allows_children": true,
+  "is_capsule": false,
+  "children_note": "Agoda lists children of any age as welcome. Agoda adds: infants under 1 year stay free when sharing existing bedding; cot or crib availability depends on the room; children aged 1 must use an extra bed; extra beds may be requested from the property with possible extra charges.",
+  "gender_policy": "mixed",
+  "cluster_scores": [
+    {
+      "cluster_id": "c047",
+      "extra_direct": false,
+      "extra_points": 1
+    }
+  ],
+  "base_score": {
+    "D": 34.5,
+    "C": 1.4,
+    "A": 18,
+    "F": 0,
+    "R": 12,
+    "total": 65.9,
+    "computed_on": "2026-12-22"
+  }
+}

@@ -1,0 +1,75 @@
+{
+  "id": "rohen-ashinoko",
+  "type": "hotel",
+  "country": "JP",
+  "status": "verified",
+  "sources": [
+    {
+      "url": "https://www.agoda.com/rohen-resort-lounge-hakone/hotel/hakone-jp.html",
+      "supports": "Agoda: rooms/photos/rules | Maps: address/category/location | Booking.com: house rules",
+      "accessed": "2026-12-21"
+    },
+    {
+      "url": "https://www.google.com/maps/place/RoheN+ASHINOKO/@35.204054299999996,139.0327345,17z/data=!3m1!4b1!4m6!3m5!1s0x60199978b56c9061:0x1e835909c4aea7ef!8m2!3d35.204054299999996!4d139.0327345!16s%2Fg%2F11jp0vt1d1?hl=en",
+      "supports": "Agoda: rooms/photos/rules | Maps: address/category/location | Booking.com: house rules",
+      "accessed": "2026-12-21"
+    },
+    {
+      "url": "https://www.booking.com/hotel/jp/rohen-resort-amp-lounge-hakone.html",
+      "supports": "Agoda: rooms/photos/rules | Maps: address/category/location | Booking.com: house rules",
+      "accessed": "2026-12-21"
+    }
+  ],
+  "verified_by": "Samin (delegated to Claude)",
+  "verified_on": "2026-12-21",
+  "updated": "2026-12-21",
+  "notes": "Check-in from 16:00 / check-out until 10:00 (Agoda). 3.76 km from centre. Agoda lists pets as not allowed. Agoda plan (2027-02-01): SMALL ROOM DOUBLE BED (Max 2 adults); children allowed; extra bed required for children. Extra point: capsule hotel",
+  "name_en": "RoheN ASHINOKO",
+  "categories": [
+    "anime-pilgrimage",
+    "capsule-cyberpunk"
+  ],
+  "prefecture": "Kanagawa",
+  "city": "Hakone",
+  "lat": 35.204054299999996,
+  "lng": 139.0327345,
+  "coord_source": "maps-link",
+  "agoda_hotel_id": 15957378,
+  "guest_rating": {
+    "platform": "Agoda",
+    "score": 8.9,
+    "reviews": 746,
+    "source_url": "https://www.agoda.com/rohen-resort-lounge-hakone/hotel/hakone-jp.html"
+  },
+  "booking": {
+    "booking_url": null,
+    "agoda_url": "https://www.agoda.com/rohen-resort-lounge-hakone/hotel/hakone-jp.html",
+    "trip_url": null,
+    "hotels_url": null
+  },
+  "anime_ids": [
+    "neon-genesis-evangelion"
+  ],
+  "listed_on_stay": false,
+  "pet_friendly": false,
+  "allows_children": false,
+  "is_capsule": true,
+  "children_note": "confirm directly; treat as 13+ at best, not for young children.",
+  "gender_policy": "mixed",
+  "cluster_scores": [
+    {
+      "cluster_id": "c018",
+      "extra_direct": false,
+      "extra_points": 2
+    }
+  ],
+  "base_score": {
+    "D": 33.1,
+    "C": 5.5,
+    "A": 4,
+    "F": 0,
+    "R": 12.4,
+    "total": 55,
+    "computed_on": "2026-12-21"
+  }
+}

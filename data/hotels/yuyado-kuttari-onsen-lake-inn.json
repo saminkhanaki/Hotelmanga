@@ -1,0 +1,85 @@
+{
+  "id": "yuyado-kuttari-onsen-lake-inn",
+  "type": "hotel",
+  "country": "JP",
+  "status": "verified",
+  "sources": [
+    {
+      "url": "https://www.agoda.com/yuyado-kuttari-onsen-lake-inn-h11973725/hotel/tokachi-jp.html",
+      "supports": "Agoda: photos/rating/rules/times|Maps: address/location/open status|site: hotel info/policies|site: pet/child rules|site: pet/child rules",
+      "accessed": "2026-12-22"
+    },
+    {
+      "url": "https://www.google.com/maps/place/Yuyado+Kuttari+Onsen+LAKE+INN/@43.1603199,142.9095865,17z/data=!3m1!4b1!4m6!3m5!1s0x5f736b63e2b3646d:0x26c09547ece3814e!8m2!3d43.1603199!4d142.9095865!16s%2Fg%2F1td4v23v?hl=en",
+      "supports": "Agoda: photos/rating/rules/times|Maps: address/location/open status|site: hotel info/policies|site: pet/child rules|site: pet/child rules",
+      "accessed": "2026-12-22"
+    },
+    {
+      "url": "https://www.lakeinn.jp/",
+      "supports": "Agoda: photos/rating/rules/times|Maps: address/location/open status|site: hotel info/policies|site: pet/child rules|site: pet/child rules",
+      "accessed": "2026-12-22"
+    },
+    {
+      "url": "https://www.lakeinn.jp/rooms/",
+      "supports": "Agoda: photos/rating/rules/times|Maps: address/location/open status|site: hotel info/policies|site: pet/child rules|site: pet/child rules",
+      "accessed": "2026-12-22"
+    },
+    {
+      "url": "https://www.lakeinn.jp/hotsprings/",
+      "supports": "Agoda: photos/rating/rules/times|Maps: address/location/open status|site: hotel info/policies|site: pet/child rules|site: pet/child rules",
+      "accessed": "2026-12-22"
+    }
+  ],
+  "verified_by": "Samin (delegated to Claude)",
+  "verified_on": "2026-12-22",
+  "updated": "2026-12-22",
+  "notes": "Check-in from 15:00 / check-out until 10:00 (Agoda). 21.53 km from centre. Agoda lists pets as not allowed. Agoda plan check: Moderate,Twin (Max 2 adults); children are accepted on the checked plan; children must use an extra bed on the checked plan. Booking.com and Trip.com unmatched. Extra point: ordinary hotel",
+  "name_en": "Yuyado Kuttari Onsen Lake Inn",
+  "categories": [
+    "anime-pilgrimage",
+    "general"
+  ],
+  "prefecture": "Hokkaido",
+  "city": "Kamishihoro",
+  "lat": 43.1603199,
+  "lng": 142.9095865,
+  "coord_source": "maps-link",
+  "agoda_hotel_id": 81357655,
+  "guest_rating": {
+    "platform": "Agoda",
+    "score": 7.9,
+    "reviews": 107,
+    "source_url": "https://www.agoda.com/yuyado-kuttari-onsen-lake-inn-h11973725/hotel/tokachi-jp.html"
+  },
+  "booking": {
+    "booking_url": null,
+    "agoda_url": "https://www.agoda.com/yuyado-kuttari-onsen-lake-inn-h11973725/hotel/tokachi-jp.html",
+    "trip_url": null,
+    "hotels_url": null
+  },
+  "anime_ids": [
+    "spirited-away"
+  ],
+  "listed_on_stay": false,
+  "pet_friendly": false,
+  "allows_children": true,
+  "is_capsule": false,
+  "children_note": "Agoda lists children of any age as welcome. The property site mentions co-sleeping (bed-sharing) rules. The property site mentions extra-bed information. The property site mentions free or reduced rates for young children. The property site gives child age bands or child rates.",
+  "gender_policy": "mixed",
+  "cluster_scores": [
+    {
+      "cluster_id": "c056",
+      "extra_direct": false,
+      "extra_points": 0
+    }
+  ],
+  "base_score": {
+    "D": 24.2,
+    "C": 0,
+    "A": 0,
+    "F": 0,
+    "R": 7,
+    "total": 31.3,
+    "computed_on": "2026-12-22"
+  }
+}

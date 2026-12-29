@@ -1,0 +1,83 @@
+{
+  "id": "hirosaki-touei-hotel",
+  "type": "hotel",
+  "country": "JP",
+  "status": "verified",
+  "sources": [
+    {
+      "url": "https://www.agoda.com/hirosaki-toei-hotel/hotel/hirosaki-jp.html",
+      "supports": "Agoda property page: rooms, photos, rating, house rules and times|Maps place page: address, category, location and open status|property site: hotel information and policy pages|property site: pet and children rules|property site: pet and children rules",
+      "accessed": "2026-12-24"
+    },
+    {
+      "url": "https://www.google.com/maps/place/Hirosaki+Toei+Hotel/@40.5968253,140.4764719,17z/data=!3m1!4b1!4m6!3m5!1s0x5f9b01f02642c72b:0xb1a2b5c9006420d9!8m2!3d40.5968253!4d140.4764719!16s%2Fg%2F1tf2s1jc?hl=en",
+      "supports": "Agoda property page: rooms, photos, rating, house rules and times|Maps place page: address, category, location and open status|property site: hotel information and policy pages|property site: pet and children rules|property site: pet and children rules",
+      "accessed": "2026-12-24"
+    },
+    {
+      "url": "https://toei-h.com/",
+      "supports": "Agoda property page: rooms, photos, rating, house rules and times|Maps place page: address, category, location and open status|property site: hotel information and policy pages|property site: pet and children rules|property site: pet and children rules",
+      "accessed": "2026-12-24"
+    },
+    {
+      "url": "https://toei-h.com/policy/",
+      "supports": "Agoda property page: rooms, photos, rating, house rules and times|Maps place page: address, category, location and open status|property site: hotel information and policy pages|property site: pet and children rules|property site: pet and children rules",
+      "accessed": "2026-12-24"
+    },
+    {
+      "url": "https://toei-h.com/room/",
+      "supports": "Agoda property page: rooms, photos, rating, house rules and times|Maps place page: address, category, location and open status|property site: hotel information and policy pages|property site: pet and children rules|property site: pet and children rules",
+      "accessed": "2026-12-24"
+    }
+  ],
+  "verified_by": "Samin (delegated to Claude)",
+  "verified_on": "2026-12-24",
+  "updated": "2026-12-24",
+  "notes": "Check-in from 16:00 / check-out until 10:00 (Agoda). 1.64 km from centre. Agoda house rules state that pets are not allowed. Agoda plan check: Superior Twin Room (Max 2 adults); the property rule bars children so plan child flags are not used. Agoda rating 7.4 from 155 reviews. Booking.com and Trip.com property pages did not return a usable matching page when checked. Photo evidence: unverified - Agoda gallery images could not be loaded.. Agoda live recheck 2026-12-24: 7.3/208 reviews. Extra point: unverified",
+  "name_en": "Hirosaki Touei Hotel",
+  "categories": [
+    "anime-pilgrimage",
+    "general"
+  ],
+  "prefecture": "Aomori",
+  "city": "Hirosaki",
+  "lat": 40.5968253,
+  "lng": 140.4764719,
+  "coord_source": "maps-link",
+  "agoda_hotel_id": 1109493,
+  "guest_rating": {
+    "platform": "Agoda",
+    "score": 7.3,
+    "reviews": 208,
+    "source_url": "https://www.agoda.com/hirosaki-toei-hotel/hotel/hirosaki-jp.html"
+  },
+  "booking": {
+    "booking_url": null,
+    "agoda_url": "https://www.agoda.com/hirosaki-toei-hotel/hotel/hirosaki-jp.html",
+    "trip_url": null,
+    "hotels_url": null
+  },
+  "anime_ids": [],
+  "listed_on_stay": false,
+  "pet_friendly": false,
+  "allows_children": false,
+  "is_capsule": false,
+  "children_note": "Agoda house rules state that children are not allowed at this property. Agoda adds: cots are not available; extra beds are not available.",
+  "gender_policy": "mixed",
+  "cluster_scores": [
+    {
+      "cluster_id": "c048",
+      "extra_direct": false,
+      "extra_points": 0
+    }
+  ],
+  "base_score": {
+    "D": 34.2,
+    "C": 1.4,
+    "A": 10,
+    "F": 0,
+    "R": 5.4,
+    "total": 50.9,
+    "computed_on": "2026-12-24"
+  }
+}

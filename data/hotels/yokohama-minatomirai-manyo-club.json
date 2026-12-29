@@ -22,7 +22,7 @@
   ],
   "verified_by": "Samin",
   "verified_on": "2026-12-03",
-  "updated": "2026-12-03",
+  "updated": "2026-12-21",
   "name_en": "Yokohama Minatomirai Manyo-Club",
   "name_jp": "横浜みなとみらい万葉倶楽部",
   "categories": [
@@ -60,15 +60,20 @@
     }
   ],
   "notes": "No price line on the page: price band estimated from the hotel type on the page - check in 2-m4. Old Booking.com affiliate link (cancelled aid): https://tidd.ly/4dDpXSD Access (from page): Minatomirai Station (Minatomirai Line) 5 min walk; free shuttle from Yokohama Station West Exit Listing tagline from stay.html: Death Note · Manga Library · Onsen · Cosmo Wheel Page tags: Yokohama anime_ids and location_ids are filled in 2-m3 and 2-m6. [coords] Coordinates from the GSI address search (block (ban)); 41 m from the Google Maps position.",
+  "planner_hidden_reason": "No guest rating or review count (Samin 2026-12-17): hidden from the planner, still shown on the public site.",
+  "guest_rating": {
+    "platform": "Agoda",
+    "score": 8.2,
+    "reviews": 1229,
+    "source_url": "https://www.agoda.com/yokohama-minato-mirai-manyo-club/hotel/yokohama-jp.html"
+  },
   "base_score": {
     "D": 0,
     "C": 0,
     "A": 3.7,
     "F": 0,
-    "R": 0,
-    "total": 3.7,
-    "computed_on": "2026-12-17"
-  },
-  "planner_eligible": false,
-  "planner_hidden_reason": "No guest rating or review count (Samin 2026-12-17): hidden from the planner, still shown on the public site."
+    "R": 8.7,
+    "total": 12.4,
+    "computed_on": "2026-12-21"
+  }
 }

@@ -22,7 +22,7 @@
   ],
   "verified_by": "Samin",
   "verified_on": "2026-12-03",
-  "updated": "2026-12-05",
+  "updated": "2026-12-21",
   "name_en": "The Tokyo Station Hotel",
   "name_jp": "",
   "categories": [
@@ -77,15 +77,20 @@
     }
   ],
   "notes": "Access (from page): Tokyo Station — Marunouchi South Exit (directly connected) Listing tagline from stay.html: Anime Character Street · Tokyo's Grand Central Page tags: Luxury · Historic anime_ids and location_ids are filled in 2-m3 and 2-m6. [coords] Coordinates from the GSI address search (block (ban)); 198 m from the Google Maps position - rural/area-level match, accepted by Samin 2026-12-03.",
+  "planner_hidden_reason": "No guest rating or review count (Samin 2026-12-17): hidden from the planner, still shown on the public site.",
+  "guest_rating": {
+    "platform": "Agoda",
+    "score": 9.3,
+    "reviews": 5508,
+    "source_url": "https://www.agoda.com/the-tokyo-station-hotel/hotel/tokyo-jp.html"
+  },
   "base_score": {
     "D": 38.9,
     "C": 24.5,
-    "A": 13.5,
+    "A": 13.3,
     "F": 0,
-    "R": 0,
-    "total": 76.9,
-    "computed_on": "2026-12-17"
-  },
-  "planner_eligible": false,
-  "planner_hidden_reason": "No guest rating or review count (Samin 2026-12-17): hidden from the planner, still shown on the public site."
+    "R": 12,
+    "total": 88.7,
+    "computed_on": "2026-12-21"
+  }
 }

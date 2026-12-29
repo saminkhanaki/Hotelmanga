@@ -1,0 +1,69 @@
+{
+  "id": "hostel-chapter-two-tokyo",
+  "type": "hotel",
+  "country": "JP",
+  "status": "verified",
+  "sources": [
+    {
+      "url": "http://hostel-chaptertwo.com/",
+      "supports": "hotel page: room and bath photos plus facilities | Maps place page: address and category plus check-in and check-out times",
+      "accessed": "2026-12-21"
+    },
+    {
+      "url": "https://www.google.com/maps/place/Hostel+Chapter+Two+Tokyo/@35.7093355,139.79721139999998,17z/data=!4m2!3m1!1s0x60188ec66816e993:0xc8e9e8de5612b484",
+      "supports": "hotel page: room and bath photos plus facilities | Maps place page: address and category plus check-in and check-out times",
+      "accessed": "2026-12-21"
+    }
+  ],
+  "verified_by": "Samin (delegated to Claude)",
+  "verified_on": "2026-12-21",
+  "updated": "2026-12-21",
+  "notes": "Check-in 16:00 / check-out 12:00. 0.25 km from centre. Extra point: ordinary hotel",
+  "name_en": "Hostel Chapter Two Tokyo",
+  "categories": [
+    "anime-pilgrimage",
+    "general"
+  ],
+  "prefecture": "Tokyo",
+  "city": "Taito",
+  "lat": 35.7093355,
+  "lng": 139.79721139999998,
+  "coord_source": "maps-link",
+  "agoda_hotel_id": 2984469,
+  "guest_rating": {
+    "platform": "Agoda",
+    "score": 9.3,
+    "reviews": 1827,
+    "source_url": "https://www.agoda.com/partners/partnersearch.aspx?hid=2984469"
+  },
+  "booking": {
+    "booking_url": null,
+    "agoda_url": "https://www.agoda.com/partners/partnersearch.aspx?hid=2984469",
+    "trip_url": null,
+    "hotels_url": null
+  },
+  "anime_ids": [
+    "demon-slayer"
+  ],
+  "listed_on_stay": false,
+  "pet_friendly": false,
+  "is_capsule": false,
+  "children_note": "No children policy or age rule found on Maps, the hotel website, Booking.com or Agoda.",
+  "gender_policy": "mixed",
+  "cluster_scores": [
+    {
+      "cluster_id": "c004",
+      "extra_direct": false,
+      "extra_points": 0
+    }
+  ],
+  "base_score": {
+    "D": 43.6,
+    "C": 16.5,
+    "A": 13.5,
+    "F": 0,
+    "R": 12,
+    "total": 85.6,
+    "computed_on": "2026-12-21"
+  }
+}

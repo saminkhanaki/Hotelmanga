@@ -1,0 +1,69 @@
+{
+  "id": "kinugawa-park-cottage",
+  "type": "hotel",
+  "country": "JP",
+  "status": "verified",
+  "sources": [
+    {
+      "url": "https://www.agoda.com/kinugawa-park-hotels-park-cottage-h9071215/hotel/nikko-jp.html",
+      "supports": "Agoda: photos/rating/times/house rules | Maps: address/category/location/open status",
+      "accessed": "2026-12-22"
+    },
+    {
+      "url": "https://www.google.com/maps/place/Kinugawa+Park+Cottage/@36.824632099999995,139.7138913,17z/data=!3m1!4b1!4m6!3m5!1s0x601f9fd8f620674b:0x52ab7c970c0815c5!8m2!3d36.824632099999995!4d139.7138913!16s%2Fg%2F11vjhj5jxc?hl=en",
+      "supports": "Agoda: photos/rating/times/house rules | Maps: address/category/location/open status",
+      "accessed": "2026-12-22"
+    }
+  ],
+  "verified_by": "Samin (delegated to Claude)",
+  "verified_on": "2026-12-22",
+  "updated": "2026-12-22",
+  "notes": "Check-in from 15:00 / check-out until 12:00 (Agoda). 0.33 km from centre. Agoda lists pets as not allowed. Agoda plan check: no bookable plan returned. Policy: Agoda checked; no usable property site found on Maps. Extra point: ryokan",
+  "name_en": "Kinugawa Park Cottage",
+  "categories": [
+    "anime-pilgrimage",
+    "ryokan"
+  ],
+  "prefecture": "Tochigi",
+  "city": "Nikko",
+  "lat": 36.824632099999995,
+  "lng": 139.7138913,
+  "coord_source": "maps-link",
+  "agoda_hotel_id": 9071215,
+  "guest_rating": {
+    "platform": "Agoda",
+    "score": 7.3,
+    "reviews": 16,
+    "source_url": "https://www.agoda.com/kinugawa-park-hotels-park-cottage-h9071215/hotel/nikko-jp.html"
+  },
+  "booking": {
+    "booking_url": null,
+    "agoda_url": "https://www.agoda.com/kinugawa-park-hotels-park-cottage-h9071215/hotel/nikko-jp.html",
+    "trip_url": null,
+    "hotels_url": null
+  },
+  "anime_ids": [
+    "demon-slayer"
+  ],
+  "listed_on_stay": false,
+  "pet_friendly": false,
+  "is_capsule": false,
+  "children_note": "No children policy or age rule found on Agoda, the hotel website, Booking.com, Trip.com or Maps.",
+  "gender_policy": "mixed",
+  "cluster_scores": [
+    {
+      "cluster_id": "c044",
+      "extra_direct": false,
+      "extra_points": 2
+    }
+  ],
+  "base_score": {
+    "D": 34.8,
+    "C": 1.5,
+    "A": 20,
+    "F": 0,
+    "R": 3.2,
+    "total": 59.5,
+    "computed_on": "2026-12-22"
+  }
+}

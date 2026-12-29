@@ -1,0 +1,69 @@
+{
+  "id": "hotel-route-inn-kyoto-kumiyama",
+  "type": "hotel",
+  "country": "JP",
+  "status": "verified",
+  "sources": [
+    {
+      "url": "https://www.route-inn.co.jp/hotel_list/kyoto/index_hotel_id_737/?utm_source=google&utm_medium=gbp&utm_campaign=web",
+      "supports": "hotel page: room and bath photos plus facilities | Maps place page: address and category plus check-in and check-out times",
+      "accessed": "2026-12-21"
+    },
+    {
+      "url": "https://www.google.com/maps/place/Hotel+Route+Inn+Kyoto+Kumiyama/@34.8905877,135.7482287,17z/data=!4m2!3m1!1s0x60011b006d747a6b:0x4992f34835a7e5d0",
+      "supports": "hotel page: room and bath photos plus facilities | Maps place page: address and category plus check-in and check-out times",
+      "accessed": "2026-12-21"
+    }
+  ],
+  "verified_by": "Samin (delegated to Claude)",
+  "verified_on": "2026-12-21",
+  "updated": "2026-12-21",
+  "notes": "Check-out until 10:00 (Agoda). 5.24 km from centre. Agoda lists pets as not allowed. Extra point: ordinary hotel",
+  "name_en": "Hotel Route Inn Kyoto Kumiyama",
+  "categories": [
+    "anime-pilgrimage",
+    "general"
+  ],
+  "prefecture": "Kyoto",
+  "city": "Uji",
+  "lat": 34.8905877,
+  "lng": 135.7482287,
+  "coord_source": "maps-link",
+  "agoda_hotel_id": 64788818,
+  "guest_rating": {
+    "platform": "Agoda",
+    "score": 8.5,
+    "reviews": 816,
+    "source_url": "https://www.agoda.com/partners/partnersearch.aspx?hid=64788818"
+  },
+  "booking": {
+    "booking_url": null,
+    "agoda_url": "https://www.agoda.com/partners/partnersearch.aspx?hid=64788818",
+    "trip_url": null,
+    "hotels_url": null
+  },
+  "anime_ids": [
+    "sound-euphonium"
+  ],
+  "listed_on_stay": false,
+  "pet_friendly": false,
+  "is_capsule": false,
+  "children_note": "No children policy or age rule found on Maps, the hotel website, Booking.com or Agoda.",
+  "gender_policy": "mixed",
+  "cluster_scores": [
+    {
+      "cluster_id": "c001",
+      "extra_direct": false,
+      "extra_points": 0
+    }
+  ],
+  "base_score": {
+    "D": 12.1,
+    "C": 6.3,
+    "A": 12.7,
+    "F": 0,
+    "R": 10.7,
+    "total": 41.7,
+    "computed_on": "2026-12-21"
+  }
+}

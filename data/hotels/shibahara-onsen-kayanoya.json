@@ -1,0 +1,57 @@
+{
+  "id": "shibahara-onsen-kayanoya",
+  "type": "hotel",
+  "country": "JP",
+  "status": "verified",
+  "sources": [
+    {
+      "url": "https://www.google.com/maps/place/Shibahara+onsen+-+Kayanoya/@35.97164,139.00740299999998,17z/data=!4m2!3m1!1s0x601eb664c7b9d9c1:0x189221bed0a80296",
+      "supports": "Google Maps place page: address and coordinates",
+      "accessed": "2026-12-24"
+    }
+  ],
+  "verified_by": "Samin (delegated to Claude)",
+  "verified_on": "2026-12-24",
+  "updated": "2026-12-24",
+  "notes": "Google Maps 4.4 of 5 with 164 reviews (x2 = 8.8); no live Agoda page found; Google x2 rule approved by Samin 2026-12-24. Extra point: strong ryokan",
+  "name_en": "Shibahara onsen - Kayanoya",
+  "name_jp": "柴原温泉 かやの家",
+  "categories": [
+    "anime-pilgrimage",
+    "ryokan"
+  ],
+  "prefecture": "Saitama",
+  "city": "Chichibu",
+  "lat": 35.97164,
+  "lng": 139.00740299999998,
+  "coord_source": "maps-link",
+  "anime_ids": [
+    "anohana"
+  ],
+  "listed_on_stay": false,
+  "is_capsule": false,
+  "children_note": "No children policy or age rule found on Maps, the hotel website or Booking.com.",
+  "gender_policy": "mixed",
+  "cluster_scores": [
+    {
+      "cluster_id": "c011",
+      "extra_direct": false,
+      "extra_points": 3
+    }
+  ],
+  "guest_rating": {
+    "platform": "Google",
+    "score": 8.8,
+    "reviews": 164,
+    "source_url": "https://www.google.com/maps/place/Shibahara+onsen+-+Kayanoya/@35.97164,139.00740299999998,17z/data=!4m2!3m1!1s0x601eb664c7b9d9c1:0x189221bed0a80296"
+  },
+  "base_score": {
+    "D": 31.2,
+    "C": 3.3,
+    "A": 12,
+    "F": 0,
+    "R": 11.2,
+    "total": 57.6,
+    "computed_on": "2026-12-24"
+  }
+}

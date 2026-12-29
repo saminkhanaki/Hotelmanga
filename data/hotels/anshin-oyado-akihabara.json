@@ -22,7 +22,7 @@
   ],
   "verified_by": "Samin",
   "verified_on": "2026-12-03",
-  "updated": "2026-12-05",
+  "updated": "2026-12-21",
   "name_en": "Anshin Oyado Akihabara",
   "name_jp": "安心お宿 秋葉原店",
   "categories": [
@@ -81,15 +81,20 @@
     }
   ],
   "notes": "Access (from page): JR Akihabara Electric Town Exit — 2 min walk Listing tagline from stay.html: Otaku Paradise · Tech-Loaded Capsule Gender policy (from page): Men only Page tags: Akihabara · Men Only anime_ids and location_ids are filled in 2-m3 and 2-m6. [coords] Coordinates from the GSI address search (building (go)); 9 m from the Google Maps position.",
+  "planner_hidden_reason": "No guest rating or review count (Samin 2026-12-17): hidden from the planner, still shown on the public site.",
+  "guest_rating": {
+    "platform": "Agoda",
+    "score": 8.8,
+    "reviews": 5337,
+    "source_url": "https://www.agoda.com/capsule-hotel-anshin-oyado-tokyo-akihabara/hotel/tokyo-jp.html"
+  },
   "base_score": {
     "D": 38.2,
     "C": 23.6,
     "A": 15.8,
     "F": 0,
-    "R": 0,
-    "total": 77.6,
-    "computed_on": "2026-12-17"
-  },
-  "planner_eligible": false,
-  "planner_hidden_reason": "No guest rating or review count (Samin 2026-12-17): hidden from the planner, still shown on the public site."
+    "R": 10.2,
+    "total": 87.7,
+    "computed_on": "2026-12-21"
+  }
 }

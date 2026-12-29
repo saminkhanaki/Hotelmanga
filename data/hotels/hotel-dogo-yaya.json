@@ -1,0 +1,56 @@
+{
+  "id": "hotel-dogo-yaya",
+  "type": "hotel",
+  "country": "JP",
+  "status": "verified",
+  "sources": [
+    {
+      "url": "https://www.google.com/maps/place/Hotel+Dogo+Yaya/@33.853123,132.784215,17z/data=!3m1!4b1!4m6!3m5!1s0x354fe5d6441ae8b1:0x7ba762c05438da3e!8m2!3d33.853123!4d132.784215!16s%2Fg%2F1v27s90c?hl=en",
+      "supports": "Google Maps place page: address and coordinates",
+      "accessed": "2026-12-24"
+    }
+  ],
+  "verified_by": "Samin (delegated to Claude)",
+  "verified_on": "2026-12-24",
+  "updated": "2026-12-24",
+  "notes": "No Agoda page (the Agoda link opened a different hotel). Google Maps 4.4 of 5 with 1082 reviews (x2 = 8.8); Google-only use approved by Samin 2026-12-24. Extra point: ordinary hotel",
+  "name_en": "Hotel Dogo Yaya",
+  "categories": [
+    "anime-pilgrimage",
+    "general"
+  ],
+  "prefecture": "Ehime",
+  "city": "Matsuyama",
+  "lat": 33.853123,
+  "lng": 132.784215,
+  "coord_source": "maps-link",
+  "anime_ids": [
+    "spirited-away"
+  ],
+  "listed_on_stay": false,
+  "is_capsule": false,
+  "children_note": "No children policy or age rule checked.",
+  "gender_policy": "mixed",
+  "cluster_scores": [
+    {
+      "cluster_id": "c039",
+      "extra_direct": false,
+      "extra_points": 0
+    }
+  ],
+  "guest_rating": {
+    "platform": "Google",
+    "score": 8.8,
+    "reviews": 1082,
+    "source_url": "https://www.google.com/maps/place/Hotel+Dogo+Yaya/@33.853123,132.784215,17z/data=!3m1!4b1!4m6!3m5!1s0x354fe5d6441ae8b1:0x7ba762c05438da3e!8m2!3d33.853123!4d132.784215!16s%2Fg%2F1v27s90c?hl=en"
+  },
+  "base_score": {
+    "D": 34.9,
+    "C": 3,
+    "A": 8,
+    "F": 0,
+    "R": 12,
+    "total": 57.9,
+    "computed_on": "2026-12-24"
+  }
+}

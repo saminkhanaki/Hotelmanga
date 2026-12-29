@@ -1,0 +1,75 @@
+{
+  "id": "hotel-m-s-est-shijo-karasuma",
+  "type": "hotel",
+  "country": "JP",
+  "status": "verified",
+  "sources": [
+    {
+      "url": "https://www.agoda.com/hotel-m-s-est-shijo-karasuma_2/hotel/kyoto-jp.html",
+      "supports": "Agoda: rooms/photos/house rules | Maps: address/category/location | hotel website: house rules",
+      "accessed": "2026-12-21"
+    },
+    {
+      "url": "https://www.google.com/maps/place/Hotel+M%27s+Est+Shijo+Karasuma/@35.003273199999995,135.7613115,17z/data=!3m1!4b1!4m6!3m5!1s0x60010899f943b6fd:0x23faf3e4d6e7a2ae!8m2!3d35.003273199999995!4d135.7613115!16s%2Fg%2F11ddzprk2_?hl=en",
+      "supports": "Agoda: rooms/photos/house rules | Maps: address/category/location | hotel website: house rules",
+      "accessed": "2026-12-21"
+    },
+    {
+      "url": "https://kyohotel.jp/hotel/msest-shijokarasuma/",
+      "supports": "Agoda: rooms/photos/house rules | Maps: address/category/location | hotel website: house rules",
+      "accessed": "2026-12-21"
+    }
+  ],
+  "verified_by": "Samin (delegated to Claude)",
+  "verified_on": "2026-12-21",
+  "updated": "2026-12-21",
+  "notes": "Check-in from 15:00 / check-out until 11:00 (Agoda). 0.36 km from centre. Second source: hotel website checked. Agoda lists a smoke-free property. Extra point: art hotel",
+  "name_en": "Hotel M's Est Shijo Karasuma",
+  "categories": [
+    "anime-pilgrimage",
+    "general"
+  ],
+  "prefecture": "Kyoto",
+  "city": "Kyoto",
+  "lat": 35.003273199999995,
+  "lng": 135.7613115,
+  "coord_source": "maps-link",
+  "guest_rating": {
+    "platform": "Agoda",
+    "score": 8.7,
+    "reviews": 2704,
+    "source_url": "https://www.agoda.com/hotel-m-s-est-shijo-karasuma_2/hotel/kyoto-jp.html"
+  },
+  "booking": {
+    "booking_url": null,
+    "agoda_url": "https://www.agoda.com/hotel-m-s-est-shijo-karasuma_2/hotel/kyoto-jp.html",
+    "trip_url": null,
+    "hotels_url": null
+  },
+  "anime_ids": [
+    "demon-slayer",
+    "k-on"
+  ],
+  "listed_on_stay": false,
+  "pet_friendly": false,
+  "allows_children": true,
+  "is_capsule": false,
+  "children_note": "Agoda lists children of any age as welcome.",
+  "gender_policy": "mixed",
+  "cluster_scores": [
+    {
+      "cluster_id": "c014",
+      "extra_direct": false,
+      "extra_points": 1
+    }
+  ],
+  "base_score": {
+    "D": 33.4,
+    "C": 16.9,
+    "A": 17.3,
+    "F": 0,
+    "R": 11.6,
+    "total": 79.1,
+    "computed_on": "2026-12-21"
+  }
+}

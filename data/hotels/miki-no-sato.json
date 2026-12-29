@@ -1,0 +1,69 @@
+{
+  "id": "miki-no-sato",
+  "type": "hotel",
+  "country": "JP",
+  "status": "verified",
+  "sources": [
+    {
+      "url": "https://www.agoda.com/hotel-miki/hotel/gero-jp.html",
+      "supports": "Agoda: ID/rating/reviews/rules|Maps: location/status",
+      "accessed": "2026-12-22"
+    },
+    {
+      "url": "https://www.google.com/maps/place/Mikinosato/@35.8238191,137.18785979999998,17z/data=!3m1!4b1!4m6!3m5!1s0x6002dcc4fdd6c229:0xc6ebfe446b5f6d6b!8m2!3d35.8238191!4d137.18785979999998!16s%2Fg%2F1tfmn9kb?hl=en",
+      "supports": "Agoda: ID/rating/reviews/rules|Maps: location/status",
+      "accessed": "2026-12-22"
+    }
+  ],
+  "verified_by": "Samin (delegated to Claude)",
+  "verified_on": "2026-12-22",
+  "updated": "2026-12-22",
+  "notes": "Check-in from 15:00 / out 10:30 (Agoda). 9.40 km from centre. Pets not allowed (Agoda). Plan: kids ok; extra bed needed. Booking.com/Trip.com unmatched. No official site on Maps. Extra point: strong ryokan",
+  "name_en": "Miki no Sato",
+  "name_jp": "美輝の里 スパー美輝",
+  "categories": [
+    "anime-pilgrimage",
+    "ryokan"
+  ],
+  "prefecture": "Gifu",
+  "city": "Gero",
+  "lat": 35.8238191,
+  "lng": 137.18785979999998,
+  "coord_source": "maps-link",
+  "agoda_hotel_id": 85288714,
+  "guest_rating": {
+    "platform": "Agoda",
+    "score": 8.2,
+    "reviews": 223,
+    "source_url": "https://www.agoda.com/hotel-miki/hotel/gero-jp.html"
+  },
+  "booking": {
+    "booking_url": null,
+    "agoda_url": "https://www.agoda.com/hotel-miki/hotel/gero-jp.html",
+    "trip_url": null,
+    "hotels_url": null
+  },
+  "anime_ids": [],
+  "listed_on_stay": false,
+  "pet_friendly": false,
+  "allows_children": true,
+  "is_capsule": false,
+  "children_note": "Agoda: all ages welcome. Agoda: extra beds on request may cost.",
+  "gender_policy": "mixed",
+  "cluster_scores": [
+    {
+      "cluster_id": "c074",
+      "extra_direct": false,
+      "extra_points": 3
+    }
+  ],
+  "base_score": {
+    "D": 30.3,
+    "C": 0.9,
+    "A": 20,
+    "F": 0,
+    "R": 9.2,
+    "total": 60.4,
+    "computed_on": "2026-12-22"
+  }
+}

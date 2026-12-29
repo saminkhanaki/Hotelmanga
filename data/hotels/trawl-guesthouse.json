@@ -1,0 +1,65 @@
+{
+  "id": "trawl-guesthouse",
+  "type": "hotel",
+  "country": "JP",
+  "status": "verified",
+  "sources": [
+    {
+      "url": "https://www.google.com/maps/place/Trawl+%E3%83%88%E3%83%AD%E3%83%BC%E3%83%AB/data=!4m10!3m9!1s0x60184f04af26aaaf:0xb654704d61b29826!5m2!4m1!1i2!8m2!3d35.310062!4d139.492751!16s%2Fg%2F11lgpk1d3x!19sChIJr6omrwRPGGARJpiyYU1wVLY?authuser=0",
+      "supports": "Google Maps place page: address, category, check-in and check-out times",
+      "accessed": "2026-12-22"
+    }
+  ],
+  "verified_by": "Samin (delegated to Claude)",
+  "verified_on": "2026-12-22",
+  "updated": "2026-12-22",
+  "notes": "Check-in 16:00. Check-out 10:00. Extra point: ordinary hotel",
+  "name_en": "Trawl Guesthouse",
+  "name_jp": "トロールゲストハウス",
+  "categories": [
+    "anime-pilgrimage",
+    "general"
+  ],
+  "prefecture": "Kanagawa",
+  "city": "Kamakura",
+  "lat": 35.310062,
+  "lng": 139.492751,
+  "coord_source": "maps-link",
+  "agoda_hotel_id": 16424126,
+  "guest_rating": {
+    "platform": "Agoda",
+    "score": 9.4,
+    "reviews": 625,
+    "source_url": "https://www.agoda.com/partners/partnersearch.aspx?hid=16424126"
+  },
+  "booking": {
+    "booking_url": null,
+    "agoda_url": "https://www.agoda.com/partners/partnersearch.aspx?hid=16424126",
+    "trip_url": null,
+    "hotels_url": null
+  },
+  "anime_ids": [
+    "slam-dunk"
+  ],
+  "listed_on_stay": false,
+  "pet_friendly": false,
+  "is_capsule": false,
+  "children_note": "no policy found",
+  "gender_policy": "mixed",
+  "cluster_scores": [
+    {
+      "cluster_id": "c008",
+      "extra_direct": false,
+      "extra_points": 0
+    }
+  ],
+  "base_score": {
+    "D": 32.8,
+    "C": 10.6,
+    "A": 16.7,
+    "F": 0,
+    "R": 14.6,
+    "total": 74.6,
+    "computed_on": "2026-12-22"
+  }
+}

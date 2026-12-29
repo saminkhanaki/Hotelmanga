@@ -1,0 +1,71 @@
+{
+  "id": "guesthouse-imaichi",
+  "type": "hotel",
+  "country": "JP",
+  "status": "verified",
+  "sources": [
+    {
+      "url": "https://www.agoda.com/h45403969/hotel/nikko-jp.html",
+      "supports": "Agoda: photos/rating/times/house rules | Maps: address/category/location/open status",
+      "accessed": "2026-12-22"
+    },
+    {
+      "url": "https://www.google.com/maps/place/guesthouse+imaichi+machinaka+%E3%82%B2%E3%82%B9%E3%83%88%E3%83%8F%E3%82%A6%E3%82%B9%E4%BB%8A%E5%B8%82%E3%83%9E%E3%83%81%E3%83%8A%E3%82%AB/@36.7288399,139.68642269999998,17z/data=!3m1!4b1!4m6!3m5!1s0x601f0b632e9661a5:0xb68dd111fa34def7!8m2!3d36.7288399!4d139.68642269999998!16s%2Fg%2F11v69bpwj6?hl=en",
+      "supports": "Agoda: photos/rating/times/house rules | Maps: address/category/location/open status",
+      "accessed": "2026-12-22"
+    }
+  ],
+  "verified_by": "Samin (delegated to Claude)",
+  "verified_on": "2026-12-22",
+  "updated": "2026-12-22",
+  "notes": "Check-in from 15:00 / check-out until 11:00 (Agoda). 10.77 km from centre. Agoda lists pets as not allowed. Agoda plan: Triple Room with Shared Bathroom (Max 2 adults); children allowed on plan; extra bed required for children. Policy: Agoda checked; no usable property site found on Maps. Extra point: ryokan|capsule hotel",
+  "name_en": "Guesthouse Imaichi",
+  "name_jp": "ゲストハウス今市マチナカ",
+  "categories": [
+    "anime-pilgrimage",
+    "capsule-cyberpunk",
+    "ryokan"
+  ],
+  "prefecture": "Tochigi",
+  "city": "Nikko",
+  "lat": 36.7288399,
+  "lng": 139.68642269999998,
+  "coord_source": "maps-link",
+  "agoda_hotel_id": 45403969,
+  "guest_rating": {
+    "platform": "Agoda",
+    "score": 9.2,
+    "reviews": 411,
+    "source_url": "https://www.agoda.com/h45403969/hotel/nikko-jp.html"
+  },
+  "booking": {
+    "booking_url": null,
+    "agoda_url": "https://www.agoda.com/h45403969/hotel/nikko-jp.html",
+    "trip_url": null,
+    "hotels_url": null
+  },
+  "anime_ids": [
+    "demon-slayer"
+  ],
+  "listed_on_stay": false,
+  "pet_friendly": false,
+  "is_capsule": true,
+  "children_note": "Capsule/hostel. Agoda lists children as allowed, but capsule and hostel child policies are unreliable: confirm with the property before booking a child.",
+  "gender_policy": "mixed",
+  "cluster_scores": [
+    {
+      "cluster_id": "c044",
+      "extra_direct": false,
+      "extra_points": 4
+    }
+  ],
+  "base_score": {
+    "D": 29.6,
+    "C": 0.2,
+    "A": 4,
+    "F": 0,
+    "R": 13.7,
+    "total": 47.5,
+    "computed_on": "2026-12-22"
+  }
+}

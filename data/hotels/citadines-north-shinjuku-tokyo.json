@@ -1,0 +1,70 @@
+{
+  "id": "citadines-north-shinjuku-tokyo",
+  "type": "hotel",
+  "country": "JP",
+  "status": "verified",
+  "sources": [
+    {
+      "url": "https://www.agoda.com/hundred-stay-tokyo-shinjuku_9/hotel/tokyo-jp.html",
+      "supports": "Agoda: photos/rating/times/house rules | Maps: address/category/location/open status",
+      "accessed": "2026-12-22"
+    },
+    {
+      "url": "https://www.google.com/maps/place/Citadines+North+Shinjuku+Tokyo/@35.702669799999995,139.6954211,17z/data=!3m1!4b1!4m6!3m5!1s0x60188d29fe8c049d:0xf691894d38eaf01d!8m2!3d35.702669799999995!4d139.6954211!16s%2Fg%2F11zh9295n9?hl=en",
+      "supports": "Agoda: photos/rating/times/house rules | Maps: address/category/location/open status",
+      "accessed": "2026-12-22"
+    }
+  ],
+  "verified_by": "Samin (delegated to Claude)",
+  "verified_on": "2026-12-22",
+  "updated": "2026-12-22",
+  "notes": "Check-in from 15:00 / check-out until 11:00 (Agoda). 3.38 km from centre. Agoda lists pets as not allowed. Agoda plan: Studio Twin (Max 2 adults); children allowed on plan; extra bed required for children. Policy: Agoda checked; no usable property site found on Maps. Extra point: ordinary hotel",
+  "name_en": "Citadines North Shinjuku Tokyo",
+  "categories": [
+    "anime-pilgrimage",
+    "general"
+  ],
+  "prefecture": "Tokyo",
+  "city": "Suginami",
+  "lat": 35.702669799999995,
+  "lng": 139.6954211,
+  "coord_source": "maps-link",
+  "agoda_hotel_id": 93538218,
+  "guest_rating": {
+    "platform": "Agoda",
+    "score": 9,
+    "reviews": 77,
+    "source_url": "https://www.agoda.com/hundred-stay-tokyo-shinjuku_9/hotel/tokyo-jp.html"
+  },
+  "booking": {
+    "booking_url": null,
+    "agoda_url": "https://www.agoda.com/hundred-stay-tokyo-shinjuku_9/hotel/tokyo-jp.html",
+    "trip_url": null,
+    "hotels_url": null
+  },
+  "anime_ids": [
+    "weathering-with-you"
+  ],
+  "listed_on_stay": false,
+  "pet_friendly": false,
+  "allows_children": true,
+  "is_capsule": false,
+  "children_note": "Agoda lists children of any age as welcome.",
+  "gender_policy": "mixed",
+  "cluster_scores": [
+    {
+      "cluster_id": "c042",
+      "extra_direct": false,
+      "extra_points": 0
+    }
+  ],
+  "base_score": {
+    "D": 26,
+    "C": 19.8,
+    "A": 13.3,
+    "F": 0,
+    "R": 8.8,
+    "total": 68,
+    "computed_on": "2026-12-22"
+  }
+}

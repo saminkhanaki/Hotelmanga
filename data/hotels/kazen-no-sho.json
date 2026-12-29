@@ -1,0 +1,83 @@
+{
+  "id": "kazen-no-sho",
+  "type": "hotel",
+  "country": "JP",
+  "status": "verified",
+  "sources": [
+    {
+      "url": "https://www.agoda.com/kazennosyo/hotel/kuroishi-jp.html",
+      "supports": "Agoda property page: rooms, photos, rating, house rules and times|Maps place page: address, category, location and open status|property site: hotel information and policy pages|property site: pet and children rules|property site: pet and children rules",
+      "accessed": "2026-12-22"
+    },
+    {
+      "url": "https://www.google.com/maps/place/Kazen+no+Sh%C5%8D/@40.605400499999995,140.6772583,17z/data=!3m1!4b1!4m6!3m5!1s0x5f9b052382a6c15b:0xbfc4434984630092!8m2!3d40.605400499999995!4d140.6772583!16s%2Fg%2F1tfm6h7x?hl=en",
+      "supports": "Agoda property page: rooms, photos, rating, house rules and times|Maps place page: address, category, location and open status|property site: hotel information and policy pages|property site: pet and children rules|property site: pet and children rules",
+      "accessed": "2026-12-22"
+    },
+    {
+      "url": "https://www.kazennosyo.jp/",
+      "supports": "Agoda property page: rooms, photos, rating, house rules and times|Maps place page: address, category, location and open status|property site: hotel information and policy pages|property site: pet and children rules|property site: pet and children rules",
+      "accessed": "2026-12-22"
+    },
+    {
+      "url": "https://www.kazennosyo.jp/onsen.php",
+      "supports": "Agoda property page: rooms, photos, rating, house rules and times|Maps place page: address, category, location and open status|property site: hotel information and policy pages|property site: pet and children rules|property site: pet and children rules",
+      "accessed": "2026-12-22"
+    },
+    {
+      "url": "https://www.kazennosyo.jp/room.php",
+      "supports": "Agoda property page: rooms, photos, rating, house rules and times|Maps place page: address, category, location and open status|property site: hotel information and policy pages|property site: pet and children rules|property site: pet and children rules",
+      "accessed": "2026-12-22"
+    }
+  ],
+  "verified_by": "Samin (delegated to Claude)",
+  "verified_on": "2026-12-22",
+  "updated": "2026-12-22",
+  "notes": "Check-in from 15:00 / check-out until 10:00 (Agoda). 18.03 km from centre. Agoda lists pets as not allowed. Agoda plan check: Japanese-Style Room with Private Bathroom (Max 2 adults); the property rule bars children so plan child flags are not used. Agoda rating 8.9 from 35 reviews. Booking.com and Trip.com property pages did not return a usable matching page when checked. Photo evidence: Timber onsen bath, tatami hall with shoji/fusuma screens, traditional building and garden.. Extra point: strong ryokan",
+  "name_en": "Kazen no Sho",
+  "categories": [
+    "anime-pilgrimage",
+    "ryokan"
+  ],
+  "prefecture": "Aomori",
+  "city": "Hirosaki",
+  "lat": 40.605400499999995,
+  "lng": 140.6772583,
+  "coord_source": "maps-link",
+  "agoda_hotel_id": 2674515,
+  "guest_rating": {
+    "platform": "Agoda",
+    "score": 8.9,
+    "reviews": 35,
+    "source_url": "https://www.agoda.com/kazennosyo/hotel/kuroishi-jp.html"
+  },
+  "booking": {
+    "booking_url": null,
+    "agoda_url": "https://www.agoda.com/kazennosyo/hotel/kuroishi-jp.html",
+    "trip_url": null,
+    "hotels_url": null
+  },
+  "anime_ids": [],
+  "listed_on_stay": false,
+  "pet_friendly": false,
+  "allows_children": false,
+  "is_capsule": false,
+  "children_note": "Agoda states that children are not allowed at this property.",
+  "gender_policy": "mixed",
+  "cluster_scores": [
+    {
+      "cluster_id": "c048",
+      "extra_direct": false,
+      "extra_points": 3
+    }
+  ],
+  "base_score": {
+    "D": 26,
+    "C": 0,
+    "A": 0,
+    "F": 0,
+    "R": 8.6,
+    "total": 34.6,
+    "computed_on": "2026-12-22"
+  }
+}

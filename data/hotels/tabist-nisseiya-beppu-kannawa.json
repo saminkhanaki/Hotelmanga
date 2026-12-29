@@ -1,0 +1,81 @@
+{
+  "id": "tabist-nisseiya-beppu-kannawa",
+  "type": "hotel",
+  "country": "JP",
+  "status": "verified",
+  "sources": [
+    {
+      "url": "https://www.agoda.com/oyo-h16425565/hotel/beppu-jp.html",
+      "supports": "Agoda: photos/rating/rules|Maps: address/location/status|site: hotel info/policies/FAQ|Booking: pet/child rules",
+      "accessed": "2026-12-22"
+    },
+    {
+      "url": "https://www.google.com/maps/place/Hotel+Nisseiya/@33.315308,131.478666,17z/data=!3m1!4b1!4m6!3m5!1s0x3546a7a1cb64e49d:0x6915a7a51e3cad8!8m2!3d33.315308!4d131.478666!16s%2Fg%2F1tgpqdvw?hl=en",
+      "supports": "Agoda: photos/rating/rules|Maps: address/location/status|site: hotel info/policies/FAQ|Booking: pet/child rules",
+      "accessed": "2026-12-22"
+    },
+    {
+      "url": "https://tabist.co.jp/en/h/B44HNBT",
+      "supports": "Agoda: photos/rating/rules|Maps: address/location/status|site: hotel info/policies/FAQ|Booking: pet/child rules",
+      "accessed": "2026-12-22"
+    },
+    {
+      "url": "https://www.booking.com/hotel/jp/oyohoteru-ri-sheng-ya-bie-fu-tie-lun.html",
+      "supports": "Agoda: photos/rating/rules|Maps: address/location/status|site: hotel info/policies/FAQ|Booking: pet/child rules",
+      "accessed": "2026-12-22"
+    }
+  ],
+  "verified_by": "Samin (delegated to Claude)",
+  "verified_on": "2026-12-22",
+  "updated": "2026-12-22",
+  "notes": "Check-in from 15:00 / check-out until 10:00 (Agoda). 1.88 km from centre. Pets not allowed (Agoda). Booking.com: no pets. Plan check: no bookable plan returned on the checked dates. Booking.com checked; Trip.com unmatched. Extra point: ordinary hotel",
+  "name_en": "Tabist Nisseiya Beppu Kannawa",
+  "name_jp": "日生や 別府鉄輪",
+  "categories": [
+    "anime-pilgrimage",
+    "general"
+  ],
+  "prefecture": "Oita",
+  "city": "Beppu",
+  "lat": 33.315308,
+  "lng": 131.478666,
+  "coord_source": "maps-link",
+  "agoda_hotel_id": 16931291,
+  "guest_rating": {
+    "platform": "Agoda",
+    "score": 8,
+    "reviews": 71,
+    "source_url": "https://www.agoda.com/oyo-h16425565/hotel/beppu-jp.html"
+  },
+  "booking": {
+    "booking_url": null,
+    "agoda_url": "https://www.agoda.com/oyo-h16425565/hotel/beppu-jp.html",
+    "trip_url": null,
+    "hotels_url": null
+  },
+  "anime_ids": [
+    "demon-slayer"
+  ],
+  "listed_on_stay": false,
+  "pet_friendly": false,
+  "allows_children": true,
+  "is_capsule": false,
+  "children_note": "Agoda states children older than 17 years are welcome. Agoda: extra beds may be available on request and may cost extra. Booking.com charges ages 6+ as adults. Booking.com: all ages welcome. Booking.com: cribs/extra beds unavailable.",
+  "gender_policy": "mixed",
+  "cluster_scores": [
+    {
+      "cluster_id": "c070",
+      "extra_direct": false,
+      "extra_points": 0
+    }
+  ],
+  "base_score": {
+    "D": 34.1,
+    "C": 2.2,
+    "A": 8,
+    "F": 0,
+    "R": 6.9,
+    "total": 51.2,
+    "computed_on": "2026-12-22"
+  }
+}

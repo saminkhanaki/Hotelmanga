@@ -17,7 +17,7 @@
   ],
   "verified_by": "Samin",
   "verified_on": "2026-12-03",
-  "updated": "2026-12-05",
+  "updated": "2026-12-21",
   "name_en": "Hotel Tavinos Kyoto",
   "name_jp": "ホテルタビノス京都",
   "categories": [
@@ -86,15 +86,20 @@
     }
   ],
   "notes": "No price line on the page: price band estimated from the hotel type on the page - check in 2-m4. Access (from page): Kiyomizu-gojo Station (Keihan Main Line) — 3-min walk Listing tagline from stay.html: Demon Slayer · Mugen Train Base · Manga Rooms Page tags: Demon Slayer anime_ids and location_ids are filled in 2-m3 and 2-m6. [coords] Coordinates from OpenStreetMap; Google Maps agrees within 17 m (2-m4 check). ADDRESS CONFLICT: OSM and Google both place the hotel on Kawaramachi-dori, Shimogyo Ward; the address above (Higashikujo, Minami Ward) is 1.6 km away and needs a human check against the hotel's official site.",
+  "planner_hidden_reason": "No guest rating or review count (Samin 2026-12-17): hidden from the planner, still shown on the public site.",
+  "guest_rating": {
+    "platform": "Agoda",
+    "score": 8.8,
+    "reviews": 4776,
+    "source_url": "https://www.agoda.com/hotel-tavinos-kyoto/hotel/kyoto-jp.html"
+  },
   "base_score": {
     "D": 29.6,
     "C": 16.3,
-    "A": 18.7,
+    "A": 14,
     "F": 0,
-    "R": 0,
-    "total": 64.6,
-    "computed_on": "2026-12-17"
-  },
-  "planner_eligible": false,
-  "planner_hidden_reason": "No guest rating or review count (Samin 2026-12-17): hidden from the planner, still shown on the public site."
+    "R": 12,
+    "total": 71.9,
+    "computed_on": "2026-12-21"
+  }
 }

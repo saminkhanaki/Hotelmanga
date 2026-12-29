@@ -1,0 +1,82 @@
+{
+  "id": "kaminarimon-ryokan",
+  "type": "hotel",
+  "country": "JP",
+  "status": "verified",
+  "sources": [
+    {
+      "url": "http://www.kaminarimon.co.jp/",
+      "supports": "hotel page: room and bath photos plus facilities | Maps place page: address and category plus check-in and check-out times",
+      "accessed": "2026-12-21"
+    },
+    {
+      "url": "https://www.google.com/maps/place/Kaminarimon+Ryokan/@35.7113272,139.7961382,17z/data=!4m2!3m1!1s0x60188ec6d722f937:0xea0c9dc59975c661",
+      "supports": "hotel page: room and bath photos plus facilities | Maps place page: address and category plus check-in and check-out times",
+      "accessed": "2026-12-21"
+    },
+    {
+      "url": "https://www.google.com/maps/place/Kaminarimon+Ryokan/data=!4m10!3m9!1s0x60188ec6d722f937:0xea0c9dc59975c661!5m2!4m1!1i2!8m2!3d35.7113272!4d139.7961382!16s%2Fg%2F1tgq6n6c!19sChIJN_ki18aOGGARYcZ1mcWdDOo?authuser=0",
+      "supports": "Google Maps place page: address, category, check-in and check-out times",
+      "accessed": "2026-12-21"
+    }
+  ],
+  "verified_by": "Samin (delegated to Claude)",
+  "verified_on": "2026-12-21",
+  "updated": "2026-12-21",
+  "notes": "Check-in 15:00 / check-out 11:00. 0.10 km from centre. Check-in 15:00–22:00. Check-out 06:00–11:00. Extra point: ryokan",
+  "name_en": "Kaminarimon Ryokan",
+  "categories": [
+    "anime-pilgrimage",
+    "ryokan"
+  ],
+  "prefecture": "Tokyo",
+  "city": "Taito",
+  "lat": 35.7113272,
+  "lng": 139.7961382,
+  "coord_source": "maps-link",
+  "agoda_hotel_id": 285028,
+  "guest_rating": {
+    "platform": "Agoda",
+    "score": 9.3,
+    "reviews": 1845,
+    "source_url": "https://www.agoda.com/partners/partnersearch.aspx?hid=285028"
+  },
+  "booking": {
+    "booking_url": null,
+    "agoda_url": "https://www.agoda.com/partners/partnersearch.aspx?hid=285028",
+    "trip_url": null,
+    "hotels_url": null
+  },
+  "anime_ids": [
+    "death-note",
+    "demon-slayer",
+    "suzume"
+  ],
+  "listed_on_stay": false,
+  "pet_friendly": false,
+  "is_capsule": false,
+  "children_note": "Children not allowed\"; min check-in age 18",
+  "gender_policy": "mixed",
+  "allows_children": false,
+  "cluster_scores": [
+    {
+      "cluster_id": "c004",
+      "extra_direct": false,
+      "extra_points": 2
+    },
+    {
+      "cluster_id": "c005",
+      "extra_direct": false,
+      "extra_points": 2
+    }
+  ],
+  "base_score": {
+    "D": 44.4,
+    "C": 16.6,
+    "A": 10.2,
+    "F": 0,
+    "R": 12,
+    "total": 83.1,
+    "computed_on": "2026-12-21"
+  }
+}

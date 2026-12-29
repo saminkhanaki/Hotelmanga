@@ -1,0 +1,70 @@
+{
+  "id": "seoul-garden-hotel",
+  "type": "hotel",
+  "country": "JP",
+  "status": "verified",
+  "sources": [
+    {
+      "url": "https://www.agoda.com/seoul-garden/hotel/hakodate-jp.html",
+      "supports": "Agoda property page: rooms, photos, rating, house rules and times|Maps place page: address, category, location and open status",
+      "accessed": "2026-12-24"
+    },
+    {
+      "url": "https://www.google.com/maps/place/Hotel+Seoul+Garden%2C+Hakodate/@41.7747532,140.7288519,17z/data=!3m1!4b1!4m6!3m5!1s0x5f9ef39931ac2131:0xb37e9c44750808aa!8m2!3d41.7747532!4d140.7288519!16s%2Fg%2F1tfrgls_?hl=en",
+      "supports": "Agoda property page: rooms, photos, rating, house rules and times|Maps place page: address, category, location and open status",
+      "accessed": "2026-12-24"
+    }
+  ],
+  "verified_by": "Samin (delegated to Claude)",
+  "verified_on": "2026-12-24",
+  "updated": "2026-12-24",
+  "notes": "Check-in from 15:00 / check-out until 11:00 (Maps). 1.97 km from centre. Agoda lists pets as not allowed. Agoda plan check: no bookable plan returned. Agoda rating 7.5 from 111 reviews. Official property site not checked because Maps listed no usable site (no official website URL on Maps). Booking.com and Trip.com property pages did not return a usable matching page when checked. Photo evidence: unverified - Agoda gallery images could not be loaded.. Agoda live recheck 2026-12-24: 7.5/110 reviews. Extra point: unverified",
+  "name_en": "Seoul Garden Hotel",
+  "categories": [
+    "anime-pilgrimage",
+    "general"
+  ],
+  "prefecture": "Hokkaido",
+  "city": "Hakodate",
+  "lat": 41.7747532,
+  "lng": 140.7288519,
+  "coord_source": "maps-link",
+  "agoda_hotel_id": 59517736,
+  "guest_rating": {
+    "platform": "Agoda",
+    "score": 7.5,
+    "reviews": 110,
+    "source_url": "https://www.agoda.com/seoul-garden/hotel/hakodate-jp.html"
+  },
+  "booking": {
+    "booking_url": null,
+    "agoda_url": "https://www.agoda.com/seoul-garden/hotel/hakodate-jp.html",
+    "trip_url": null,
+    "hotels_url": null
+  },
+  "anime_ids": [
+    "love-live-sunshine"
+  ],
+  "listed_on_stay": false,
+  "pet_friendly": false,
+  "allows_children": true,
+  "is_capsule": false,
+  "children_note": "Agoda lists children of any age as welcome. Agoda adds: infants under 1 year stay free when sharing existing bedding; cot or crib availability depends on the room; children aged 1 must use an extra bed; extra beds may be requested from the property with possible extra charges.",
+  "gender_policy": "mixed",
+  "cluster_scores": [
+    {
+      "cluster_id": "c047",
+      "extra_direct": false,
+      "extra_points": 0
+    }
+  ],
+  "base_score": {
+    "D": 34,
+    "C": 1.3,
+    "A": 20,
+    "F": 0,
+    "R": 5.6,
+    "total": 60.9,
+    "computed_on": "2026-12-24"
+  }
+}

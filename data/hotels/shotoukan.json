@@ -1,0 +1,70 @@
+{
+  "id": "shotoukan",
+  "type": "hotel",
+  "country": "JP",
+  "status": "verified",
+  "sources": [
+    {
+      "url": "http://www.shoutoukan.com/",
+      "supports": "hotel page: room and bath photos plus facilities | Maps place page: address and category plus check-in and check-out times",
+      "accessed": "2026-12-21"
+    },
+    {
+      "url": "https://www.google.com/maps/place/Shotoukan/@35.0203159,138.89657979999998,17z/data=!4m2!3m1!1s0x6019926b3f18f507:0x5c5a09bb16f189ee",
+      "supports": "hotel page: room and bath photos plus facilities | Maps place page: address and category plus check-in and check-out times",
+      "accessed": "2026-12-21"
+    }
+  ],
+  "verified_by": "Samin (delegated to Claude)",
+  "verified_on": "2026-12-21",
+  "updated": "2026-12-21",
+  "notes": "Check-in 14:30 / check-out 11:00. 0.58 km from centre. Extra point: ryokan",
+  "name_en": "Shotoukan",
+  "categories": [
+    "anime-pilgrimage",
+    "ryokan"
+  ],
+  "prefecture": "Shizuoka",
+  "city": "Numazu",
+  "lat": 35.0203159,
+  "lng": 138.89657979999998,
+  "coord_source": "maps-link",
+  "agoda_hotel_id": 875221,
+  "guest_rating": {
+    "platform": "Agoda",
+    "score": 9.2,
+    "reviews": 78,
+    "source_url": "https://www.agoda.com/partners/partnersearch.aspx?hid=875221"
+  },
+  "booking": {
+    "booking_url": null,
+    "agoda_url": "https://www.agoda.com/partners/partnersearch.aspx?hid=875221",
+    "trip_url": null,
+    "hotels_url": null
+  },
+  "anime_ids": [
+    "love-live-sunshine"
+  ],
+  "listed_on_stay": false,
+  "pet_friendly": false,
+  "allows_children": true,
+  "is_capsule": false,
+  "children_note": "Maps lists the hotel as kid-friendly; no age or bed-sharing rule stated.",
+  "gender_policy": "mixed",
+  "cluster_scores": [
+    {
+      "cluster_id": "c003",
+      "extra_direct": false,
+      "extra_points": 2
+    }
+  ],
+  "base_score": {
+    "D": 32.4,
+    "C": 8.8,
+    "A": 8,
+    "F": 0,
+    "R": 11.2,
+    "total": 60.4,
+    "computed_on": "2026-12-21"
+  }
+}

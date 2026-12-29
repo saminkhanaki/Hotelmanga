@@ -1,0 +1,81 @@
+{
+  "id": "hotel-crown-hills-furukawa",
+  "type": "hotel",
+  "country": "JP",
+  "status": "verified",
+  "sources": [
+    {
+      "url": "https://www.agoda.com/hotel-crown-hills-furukawa-furukawa-ekimae/hotel/osaki-jp.html",
+      "supports": "Agoda: photos/rating/rules|Maps: address/location/status|site: hotel info/policies/FAQ|Booking: pet/child rules",
+      "accessed": "2026-12-22"
+    },
+    {
+      "url": "https://www.google.com/maps/place/Hotel+Crown+Hills+Furukawa/@38.573903,140.965082,17z/data=!3m1!4b1!4m6!3m5!1s0x5f8912a18da32d63:0x2fb7afc8c3c62312!8m2!3d38.573903!4d140.965082!16s%2Fg%2F1tm0szp3?hl=en",
+      "supports": "Agoda: photos/rating/rules|Maps: address/location/status|site: hotel info/policies/FAQ|Booking: pet/child rules",
+      "accessed": "2026-12-22"
+    },
+    {
+      "url": "https://breezbay-group.com/hch-furukawa/",
+      "supports": "Agoda: photos/rating/rules|Maps: address/location/status|site: hotel info/policies/FAQ|Booking: pet/child rules",
+      "accessed": "2026-12-22"
+    },
+    {
+      "url": "https://www.booking.com/hotel/jp/crown-hills-furukawa.html",
+      "supports": "Agoda: photos/rating/rules|Maps: address/location/status|site: hotel info/policies/FAQ|Booking: pet/child rules",
+      "accessed": "2026-12-22"
+    }
+  ],
+  "verified_by": "Samin (delegated to Claude)",
+  "verified_on": "2026-12-22",
+  "updated": "2026-12-22",
+  "notes": "Check-in from 15:00 / check-out until 11:00 (Agoda). 58.42 km from centre. Pets not allowed (Agoda). Booking.com: no pets. Plan check: Single Room - Non-Smoking (Max 1 adult); property rule bars children. Booking.com checked; Trip.com unmatched. Extra point: ordinary hotel",
+  "name_en": "Hotel Crown Hills Furukawa",
+  "name_jp": "ホテルクラウンヒルズ古川",
+  "categories": [
+    "anime-pilgrimage",
+    "general"
+  ],
+  "prefecture": "Miyagi",
+  "city": "Kesennuma",
+  "lat": 38.573903,
+  "lng": 140.965082,
+  "coord_source": "maps-link",
+  "agoda_hotel_id": 55414484,
+  "guest_rating": {
+    "platform": "Agoda",
+    "score": 7.8,
+    "reviews": 77,
+    "source_url": "https://www.agoda.com/hotel-crown-hills-furukawa-furukawa-ekimae/hotel/osaki-jp.html"
+  },
+  "booking": {
+    "booking_url": null,
+    "agoda_url": "https://www.agoda.com/hotel-crown-hills-furukawa-furukawa-ekimae/hotel/osaki-jp.html",
+    "trip_url": null,
+    "hotels_url": null
+  },
+  "anime_ids": [
+    "suzume"
+  ],
+  "listed_on_stay": false,
+  "pet_friendly": false,
+  "allows_children": false,
+  "is_capsule": false,
+  "children_note": "Agoda: children not allowed. Agoda: extra beds may be available on request and may cost extra. Booking.com: children not allowed. Booking.com: cribs/extra beds unavailable.",
+  "gender_policy": "mixed",
+  "cluster_scores": [
+    {
+      "cluster_id": "c066",
+      "extra_direct": false,
+      "extra_points": 0
+    }
+  ],
+  "base_score": {
+    "D": 12.7,
+    "C": 0,
+    "A": 0,
+    "F": 0,
+    "R": 6.3,
+    "total": 19,
+    "computed_on": "2026-12-22"
+  }
+}

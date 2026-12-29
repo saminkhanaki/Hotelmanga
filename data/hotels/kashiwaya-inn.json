@@ -1,0 +1,78 @@
+{
+  "id": "kashiwaya-inn",
+  "type": "hotel",
+  "country": "JP",
+  "status": "verified",
+  "sources": [
+    {
+      "url": "https://www.agoda.com/kashiwaya-inn/hotel/nagano-jp.html",
+      "supports": "Agoda: photos/rating/rules|Maps: address/location/status|site: hotel info/policies/FAQ|Booking: pet/child rules",
+      "accessed": "2026-12-22"
+    },
+    {
+      "url": "https://www.google.com/maps/place/Kashiwaya+Inn+Nagiso+%E6%9F%8F%E5%B1%8B%E3%82%A4%E3%83%B3/@35.6085494,137.6114351,17z/data=!3m1!4b1!4m6!3m5!1s0x601cc792f7fe924b:0xa2f12b3f1d333f0d!8m2!3d35.6085494!4d137.6114351!16s%2Fg%2F11hyvfhc84?hl=en",
+      "supports": "Agoda: photos/rating/rules|Maps: address/location/status|site: hotel info/policies/FAQ|Booking: pet/child rules",
+      "accessed": "2026-12-22"
+    },
+    {
+      "url": "https://kashiwaya-inn.com/",
+      "supports": "Agoda: photos/rating/rules|Maps: address/location/status|site: hotel info/policies/FAQ|Booking: pet/child rules",
+      "accessed": "2026-12-22"
+    },
+    {
+      "url": "https://www.booking.com/hotel/jp/kashiwaya-inn.html",
+      "supports": "Agoda: photos/rating/rules|Maps: address/location/status|site: hotel info/policies/FAQ|Booking: pet/child rules",
+      "accessed": "2026-12-22"
+    }
+  ],
+  "verified_by": "Samin (delegated to Claude)",
+  "verified_on": "2026-12-22",
+  "updated": "2026-12-22",
+  "notes": "Check-in from 16:00 / check-out until 10:00 (Agoda). 3.80 km from centre. Pets not allowed (Agoda). Booking.com: no pets. Plan check: no bookable plan returned on the checked dates. Booking.com checked; Trip.com unmatched. Extra point: strong ryokan",
+  "name_en": "Kashiwaya Inn",
+  "categories": [
+    "anime-pilgrimage",
+    "ryokan"
+  ],
+  "prefecture": "Nagano",
+  "city": "Nagano",
+  "lat": 35.6085494,
+  "lng": 137.6114351,
+  "coord_source": "maps-link",
+  "agoda_hotel_id": 77216782,
+  "guest_rating": {
+    "platform": "Agoda",
+    "score": 9.4,
+    "reviews": 171,
+    "source_url": "https://www.agoda.com/kashiwaya-inn/hotel/nagano-jp.html"
+  },
+  "booking": {
+    "booking_url": null,
+    "agoda_url": "https://www.agoda.com/kashiwaya-inn/hotel/nagano-jp.html",
+    "trip_url": null,
+    "hotels_url": null
+  },
+  "anime_ids": [],
+  "listed_on_stay": false,
+  "pet_friendly": false,
+  "allows_children": true,
+  "is_capsule": false,
+  "children_note": "Agoda and Booking.com welcome children of all ages. The property site states children are welcome with no age limit and that no cots are available while extra futons are limited.",
+  "gender_policy": "mixed",
+  "cluster_scores": [
+    {
+      "cluster_id": "c068",
+      "extra_direct": false,
+      "extra_points": 3
+    }
+  ],
+  "base_score": {
+    "D": 33.1,
+    "C": 1.1,
+    "A": 20,
+    "F": 0,
+    "R": 13.6,
+    "total": 67.8,
+    "computed_on": "2026-12-22"
+  }
+}

@@ -1,0 +1,76 @@
+{
+  "id": "shu-shuang-lu-guan",
+  "type": "hotel",
+  "country": "JP",
+  "status": "verified",
+  "sources": [
+    {
+      "url": "https://www.agoda.com/h85309713/hotel/kofu-jp.html",
+      "supports": "Agoda property page: rooms, photos, rating, house rules and times|Maps place page: address, category, location and open status",
+      "accessed": "2026-12-22"
+    },
+    {
+      "url": "https://www.google.com/maps/place/%E8%88%92%E7%88%BD%E6%97%85%E9%A4%A8/@35.6574673,138.655212,17z/data=!3m1!4b1!4m6!3m5!1s0x601bfd330aab339f:0xa96be205ffca7a34!8m2!3d35.6574673!4d138.655212!16s%2Fg%2F11yndbdb8r?hl=en",
+      "supports": "Agoda property page: rooms, photos, rating, house rules and times|Maps place page: address, category, location and open status",
+      "accessed": "2026-12-22"
+    }
+  ],
+  "verified_by": "Samin (delegated to Claude)",
+  "verified_on": "2026-12-22",
+  "updated": "2026-12-22",
+  "notes": "Check-in from 15:00 / check-out until 11:00 (Agoda). 34.11 km from centre. Agoda lists pets as allowed; species, size, number and fee were not stated on the opened Agoda page. Agoda plan check: Quadruple Room (Max 2 adults); children are accepted on the checked plan; children must use an extra bed on the checked plan. Agoda rating 8.8 from 42 reviews. Official property site not checked because Maps listed no usable site (Maps website is a booking portal, not an official site). Booking.com and Trip.com property pages did not return a usable matching page when checked. Photo evidence: A traditional inn exterior and a tatami room with futons are shown alongside modern wood-floor bedrooms.. Check-in from 15:00 / check-out until 11:00 (Agoda). 26.50 km from centre. Agoda lists pets as allowed; species, size, number, fee and vaccination rules were not stated on the opened Agoda page, and Booking.com and Trip.com did not return a matching property page. Agoda plan: Quadruple Room (Max 2 adults); children are accepted on the checked plan; Booking.com and Trip.com unmatched. No usable official site on Maps. Extra point: strong ryokan; ryokan",
+  "name_en": "Shu Shuang Lu Guan",
+  "categories": [
+    "anime-pilgrimage",
+    "ryokan"
+  ],
+  "prefecture": "Tokyo",
+  "city": "Okutama",
+  "lat": 35.6574673,
+  "lng": 138.655212,
+  "coord_source": "maps-link",
+  "agoda_hotel_id": 85309713,
+  "guest_rating": {
+    "platform": "Agoda",
+    "score": 8.8,
+    "reviews": 44,
+    "source_url": "https://www.agoda.com/h85309713/hotel/kofu-jp.html"
+  },
+  "booking": {
+    "booking_url": null,
+    "agoda_url": "https://www.agoda.com/h85309713/hotel/kofu-jp.html",
+    "trip_url": null,
+    "hotels_url": null
+  },
+  "anime_ids": [
+    "demon-slayer",
+    "laid-back-camp"
+  ],
+  "listed_on_stay": false,
+  "pet_friendly": true,
+  "allows_children": true,
+  "is_capsule": false,
+  "children_note": "Agoda lists children of any age as welcome (ages 0-7 stay free sharing existing bedding; extra beds may be requested with possible charges). Crib, extra-bed and bed-sharing details were not stated on the opened page.",
+  "gender_policy": "mixed",
+  "cluster_scores": [
+    {
+      "cluster_id": "c045",
+      "extra_direct": false,
+      "extra_points": 3
+    },
+    {
+      "cluster_id": "c063",
+      "extra_direct": false,
+      "extra_points": 2
+    }
+  ],
+  "base_score": {
+    "D": 32.8,
+    "C": 1.3,
+    "A": 16.9,
+    "F": 0,
+    "R": 7.4,
+    "total": 58.3,
+    "computed_on": "2026-12-22"
+  }
+}

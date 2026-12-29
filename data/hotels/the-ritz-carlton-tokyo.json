@@ -18,11 +18,16 @@
       "url": "https://www.ritzcarlton.com/en/hotels/tyorz-the-ritz-carlton-tokyo/overview/?scid=f2ae0541-1279-4f24-b197-a979c79310b0",
       "supports": "Agoda: rooms/photos/house rules | Maps: address/category/location | hotel website: house rules",
       "accessed": "2026-12-17"
+    },
+    {
+      "url": "https://www.google.com/maps/place/The+Ritz-Carlton,+Tokyo/data=!4m10!3m9!1s0x60188b78964a290b:0x92857855eea92cbc!5m2!4m1!1i2!8m2!3d35.666165!4d139.731175!16s%2Fg%2F1225dnbw!19sChIJCylKlniLGGARvCyp7lV4hZI?authuser=0",
+      "supports": "Google Maps place page: address, category, check-in and check-out times",
+      "accessed": "2026-12-21"
     }
   ],
-  "verified_by": "Samin",
-  "verified_on": "2026-12-17",
-  "updated": "2026-12-17",
+  "verified_by": "Samin (delegated to Claude)",
+  "verified_on": "2026-12-21",
+  "updated": "2026-12-21",
   "notes": "Check-in from 15:00 / check-out until 12:00 (Agoda). 1.95 km from centre. Second source: hotel website checked. Agoda lists a smoke-free property. Extra point: ordinary hotel",
   "name_en": "The Ritz-Carlton, Tokyo",
   "categories": [
@@ -59,11 +64,21 @@
   "pet_friendly": false,
   "allows_children": true,
   "is_capsule": false,
-  "children_note": "Agoda lists children of any age as welcome.",
+  "children_note": "Children of any age welcome; 18+ charged as adults; cots 0-2 free on request",
   "gender_policy": "mixed",
   "cluster_scores": [
     {
       "cluster_id": "c015",
+      "extra_direct": false,
+      "extra_points": 0
+    },
+    {
+      "cluster_id": "c006",
+      "extra_direct": false,
+      "extra_points": 0
+    },
+    {
+      "cluster_id": "c007",
       "extra_direct": false,
       "extra_points": 0
     }

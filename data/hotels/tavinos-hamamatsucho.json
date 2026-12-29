@@ -17,7 +17,7 @@
   ],
   "verified_by": "Samin",
   "verified_on": "2026-12-03",
-  "updated": "2026-12-05",
+  "updated": "2026-12-21",
   "name_en": "Hotel Tavinos Hamamatsucho",
   "name_jp": "",
   "categories": [
@@ -79,15 +79,20 @@
     }
   ],
   "notes": "Price band set to mid by hand (page price would give budget) - check in 2-m4. Access (from page): Takeshiba Station (Yurikamome) — 30 sec walk · Hamamatsucho Station (JR/Monorail) — 8–9 min walk Listing tagline from stay.html: Manga Rooms · Tokyo Bay Views · Haneda Access Page tags: Manga Hotel, Hamamatsucho anime_ids and location_ids are filled in 2-m3 and 2-m6. [coords] Coordinates from OpenStreetMap; Google Maps agrees within 2 m (2-m4 check).",
+  "planner_hidden_reason": "No guest rating or review count (Samin 2026-12-17): hidden from the planner, still shown on the public site.",
+  "guest_rating": {
+    "platform": "Agoda",
+    "score": 8.3,
+    "reviews": 8982,
+    "source_url": "https://www.agoda.com/hotel-tavinos-hamamatsucho_2/hotel/tokyo-jp.html"
+  },
   "base_score": {
     "D": 32.7,
     "C": 19.6,
-    "A": 10.6,
+    "A": 11.3,
     "F": 0,
-    "R": 0,
-    "total": 62.9,
-    "computed_on": "2026-12-17"
-  },
-  "planner_eligible": false,
-  "planner_hidden_reason": "No guest rating or review count (Samin 2026-12-17): hidden from the planner, still shown on the public site."
+    "R": 8.3,
+    "total": 72,
+    "computed_on": "2026-12-21"
+  }
 }

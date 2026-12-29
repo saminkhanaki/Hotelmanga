@@ -13,11 +13,26 @@
       "url": "https://www.google.com/maps/place/Yatsugawakan/@35.951802199999996,138.9935164,17z/data=!4m2!3m1!1s0x601eb4292b9dbe0b:0xb4b30381cdabc8be",
       "supports": "hotel site: rooms and policies | Maps: address, category, rating and times",
       "accessed": "2026-12-17"
+    },
+    {
+      "url": "https://www.agoda.com/yatsugawakan/hotel/hatoyama-machi-jp.html",
+      "supports": "Agoda: photos/rating/rules|Maps: address/open status|site: hotel info|site: policy rules",
+      "accessed": "2026-12-22"
+    },
+    {
+      "url": "https://www.google.com/maps/place/Yatsugawakan/@35.951802199999996,138.9935164,17z/data=!3m1!4b1!4m6!3m5!1s0x601eb4292b9dbe0b:0xb4b30381cdabc8be!8m2!3d35.951802199999996!4d138.9935164!16s%2Fg%2F1tg4lgnr?hl=en",
+      "supports": "Agoda: photos/rating/rules|Maps: address/open status|site: hotel info|site: policy rules",
+      "accessed": "2026-12-22"
+    },
+    {
+      "url": "http://www.yatsugawa-kan.co.jp/info/index.htm",
+      "supports": "Agoda: photos/rating/rules|Maps: address/open status|site: hotel info|site: policy rules",
+      "accessed": "2026-12-22"
     }
   ],
-  "verified_by": "Samin",
-  "verified_on": "2026-12-17",
-  "updated": "2026-12-17",
+  "verified_by": "Samin (delegated to Claude)",
+  "verified_on": "2026-12-22",
+  "updated": "2026-12-22",
   "notes": "Check-in 18:00 / check-out 10:00 (Maps). 9.86 km from centre. Pet policy not found on Maps, the hotel website or Booking.com. Extra point: strong ryokan",
   "name_en": "Yatsugawakan",
   "name_jp": "白久温泉 谷津川館",
@@ -48,11 +63,16 @@
   ],
   "listed_on_stay": false,
   "is_capsule": false,
-  "children_note": "No children policy or age rule found on Maps, the hotel website or Booking.com.",
+  "children_note": "Children accepted; child rates apply (70% / JPY4,500 / JPY3,300); no guest pets.",
   "gender_policy": "mixed",
   "cluster_scores": [
     {
       "cluster_id": "c011",
+      "extra_direct": false,
+      "extra_points": 3
+    },
+    {
+      "cluster_id": "c063",
       "extra_direct": false,
       "extra_points": 3
     }
@@ -65,5 +85,7 @@
     "R": 9.3,
     "total": 56.3,
     "computed_on": "2026-12-17"
-  }
+  },
+  "pet_friendly": false,
+  "allows_children": true
 }

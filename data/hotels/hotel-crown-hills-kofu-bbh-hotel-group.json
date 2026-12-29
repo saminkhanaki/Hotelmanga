@@ -18,11 +18,26 @@
       "url": "https://breezbay-group.com/hch-kofu/",
       "supports": "Agoda property page: photos/rating/times/house rules | Maps place page: address/category/location/open status | property site: checked for pet/children rules and facilities",
       "accessed": "2026-12-17"
+    },
+    {
+      "url": "https://breezbay-group.com/hch-kofu/bath/index.html",
+      "supports": "Agoda: photos/rating/rules|Maps: address/open status|site: hotel info|site: policy rules|Booking: rules|Trip: rules",
+      "accessed": "2026-12-22"
+    },
+    {
+      "url": "https://www.booking.com/hotel/jp/kofu-hotel.html",
+      "supports": "Agoda: photos/rating/rules|Maps: address/open status|site: hotel info|site: policy rules|Booking: rules|Trip: rules",
+      "accessed": "2026-12-22"
+    },
+    {
+      "url": "https://www.trip.com/hotels/kofu-hotel-detail-704368/hotel-crown-hills-kofu",
+      "supports": "Agoda: photos/rating/rules|Maps: address/open status|site: hotel info|site: policy rules|Booking: rules|Trip: rules",
+      "accessed": "2026-12-22"
     }
   ],
-  "verified_by": "Samin",
-  "verified_on": "2026-12-17",
-  "updated": "2026-12-17",
+  "verified_by": "Samin (delegated to Claude)",
+  "verified_on": "2026-12-22",
+  "updated": "2026-12-22",
   "notes": "Check-in from 15:00 / check-out until 10:00 (Agoda). 20.74 km from centre. Agoda lists pets as not allowed. Agoda plan check: no bookable plan returned. Extra point: manga",
   "name_en": "Hotel Crown Hills Kofu - BBH Hotel Group",
   "categories": [
@@ -56,13 +71,23 @@
   "pet_friendly": false,
   "allows_children": true,
   "is_capsule": false,
-  "children_note": "Agoda lists children of any age as welcome. Agoda adds: infants under 1 year stay free when sharing existing bedding; a cot or crib may be requested subject to availability; children aged 1 and older require an extra bed; an extra bed carries an additional charge.",
+  "children_note": "All ages; child/extra-bed fees may apply; elementary-school co-sleeping possible (Booking.com no-children listing is an outlier).",
   "gender_policy": "mixed",
   "cluster_scores": [
     {
       "cluster_id": "c031",
       "extra_direct": false,
       "extra_points": 3
+    },
+    {
+      "cluster_id": "c062",
+      "extra_direct": false,
+      "extra_points": 0
+    },
+    {
+      "cluster_id": "c063",
+      "extra_direct": false,
+      "extra_points": 0
     }
   ],
   "base_score": {

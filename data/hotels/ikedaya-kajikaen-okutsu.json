@@ -1,0 +1,86 @@
+{
+  "id": "ikedaya-kajikaen-okutsu",
+  "type": "hotel",
+  "country": "JP",
+  "status": "verified",
+  "sources": [
+    {
+      "url": "https://www.agoda.com/ikedaya-kajikaen-okutsu/hotel/tsuyama-jp.html",
+      "supports": "Agoda property page: photos/rating/times/house rules | Maps place page: address/category/location/open status | property site: checked for pet/children rules and facilities | Booking.com: house rules/pet and child policy cross-check | Trip.com: property policies cross-check",
+      "accessed": "2026-12-21"
+    },
+    {
+      "url": "https://www.google.com/maps/place/%E5%A5%A5%E6%B4%A5%E6%B8%A9%E6%B3%89+%E6%B2%B3%E9%B9%BF%E5%9C%92/@35.2235272,133.9202355,17z/data=!3m1!4b1!4m6!3m5!1s0x3555d31b8d2b2fbb:0x734c258b840e2bd1!8m2!3d35.2235272!4d133.9202355!16s%2Fg%2F1tj489yh?hl=en",
+      "supports": "Agoda property page: photos/rating/times/house rules | Maps place page: address/category/location/open status | property site: checked for pet/children rules and facilities | Booking.com: house rules/pet and child policy cross-check | Trip.com: property policies cross-check",
+      "accessed": "2026-12-21"
+    },
+    {
+      "url": "http://kajika-en.com/",
+      "supports": "Agoda property page: photos/rating/times/house rules | Maps place page: address/category/location/open status | property site: checked for pet/children rules and facilities | Booking.com: house rules/pet and child policy cross-check | Trip.com: property policies cross-check",
+      "accessed": "2026-12-21"
+    },
+    {
+      "url": "https://www.booking.com/hotel/jp/ao-jin-wen-quan-chi-tian-wu-he-lu-yuan.html",
+      "supports": "Agoda property page: photos/rating/times/house rules | Maps place page: address/category/location/open status | property site: checked for pet/children rules and facilities | Booking.com: house rules/pet and child policy cross-check | Trip.com: property policies cross-check",
+      "accessed": "2026-12-21"
+    },
+    {
+      "url": "https://www.trip.com/hotels/kagamino-hotel-detail-23088591/kajikaen/",
+      "supports": "Agoda property page: photos/rating/times/house rules | Maps place page: address/category/location/open status | property site: checked for pet/children rules and facilities | Booking.com: house rules/pet and child policy cross-check | Trip.com: property policies cross-check",
+      "accessed": "2026-12-21"
+    }
+  ],
+  "verified_by": "Samin (delegated to Claude)",
+  "verified_on": "2026-12-21",
+  "updated": "2026-12-21",
+  "notes": "Check-in from 16:00 / check-out until 10:00 (Maps). 28.85 km from centre. Agoda lists pets as not allowed. Booking.com lists pets as not allowed. Trip.com lists pets as not allowed. Agoda plan check: Standard Family Room (Max 2 adults); no children on this plan; extra bed required for children. Extra point: strong ryokan",
+  "name_en": "Ikedaya Kajikaen okutsu",
+  "categories": [
+    "anime-pilgrimage",
+    "ryokan"
+  ],
+  "prefecture": "Tottori",
+  "city": "Hokuei",
+  "lat": 35.2235272,
+  "lng": 133.9202355,
+  "coord_source": "maps-link",
+  "agoda_hotel_id": 5820993,
+  "guest_rating": {
+    "platform": "Agoda",
+    "score": 8.1,
+    "reviews": 20,
+    "source_url": "https://www.agoda.com/ikedaya-kajikaen-okutsu/hotel/tsuyama-jp.html"
+  },
+  "booking": {
+    "booking_url": null,
+    "agoda_url": "https://www.agoda.com/ikedaya-kajikaen-okutsu/hotel/tsuyama-jp.html",
+    "trip_url": null,
+    "hotels_url": null
+  },
+  "anime_ids": [
+    "detective-conan",
+    "spirited-away"
+  ],
+  "listed_on_stay": false,
+  "pet_friendly": false,
+  "allows_children": false,
+  "is_capsule": false,
+  "children_note": "do not book main hotel for children; book Shikou Bessou or another property; flag Agoda data for correction.",
+  "gender_policy": "mixed",
+  "cluster_scores": [
+    {
+      "cluster_id": "c029",
+      "extra_direct": false,
+      "extra_points": 3
+    }
+  ],
+  "base_score": {
+    "D": 22.2,
+    "C": 0,
+    "A": 0,
+    "F": 0,
+    "R": 5.5,
+    "total": 27.6,
+    "computed_on": "2026-12-21"
+  }
+}

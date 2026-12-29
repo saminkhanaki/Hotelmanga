@@ -1,0 +1,70 @@
+{
+  "id": "hakone-ashinoko-hanaori-orix-hotels-resorts",
+  "type": "hotel",
+  "country": "JP",
+  "status": "verified",
+  "sources": [
+    {
+      "url": "https://www.agoda.com/hakone-ashinoko-hanaori/hotel/hakone-jp.html",
+      "supports": "Agoda page and Google Maps place page: address and coordinates",
+      "accessed": "2026-12-24"
+    },
+    {
+      "url": "https://www.google.com/maps/place/Hakone+Ashinoko+Hanaori/@35.2376259,138.9974546,17z/data=!3m1!5s0x60199ed9c3860dd5:0x298e3c550646b181!4m11!3m10!1s0x60199ed9c390b5cf:0x84b30cd0bf23f2f3!8m2!3d35.2376259!4d138.9974546!16s%2Fg%2F11g6xwdckt",
+      "supports": "Agoda page and Google Maps place page: address and coordinates",
+      "accessed": "2026-12-24"
+    }
+  ],
+  "verified_by": "Samin (delegated to Claude)",
+  "verified_on": "2026-12-24",
+  "updated": "2026-12-24",
+  "notes": "Samin reviewed 2026-12-24: Google Maps link corrected. Agoda live 9.0/11060. Extra point: ordinary hotel",
+  "name_en": "Hakone Ashinoko Hanaori ORIX HOTELS & RESORTS",
+  "categories": [
+    "anime-pilgrimage",
+    "general"
+  ],
+  "prefecture": "Kanagawa",
+  "city": "Hakone",
+  "lat": 35.2376259,
+  "lng": 138.9974546,
+  "coord_source": "maps-link",
+  "agoda_hotel_id": 1999073,
+  "guest_rating": {
+    "platform": "Agoda",
+    "score": 9,
+    "reviews": 11060,
+    "source_url": "https://www.agoda.com/hakone-ashinoko-hanaori/hotel/hakone-jp.html"
+  },
+  "booking": {
+    "booking_url": null,
+    "agoda_url": "https://www.agoda.com/hakone-ashinoko-hanaori/hotel/hakone-jp.html",
+    "trip_url": null,
+    "hotels_url": null
+  },
+  "anime_ids": [
+    "neon-genesis-evangelion"
+  ],
+  "listed_on_stay": false,
+  "pet_friendly": false,
+  "allows_children": true,
+  "is_capsule": false,
+  "children_note": "Agoda lists children of any age as welcome.",
+  "gender_policy": "mixed",
+  "cluster_scores": [
+    {
+      "cluster_id": "c018",
+      "extra_direct": false,
+      "extra_points": 0
+    }
+  ],
+  "base_score": {
+    "D": 34.4,
+    "C": 5.8,
+    "A": 16.7,
+    "F": 0,
+    "R": 12.9,
+    "total": 69.8,
+    "computed_on": "2026-12-24"
+  }
+}

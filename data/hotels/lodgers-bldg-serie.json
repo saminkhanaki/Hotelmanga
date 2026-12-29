@@ -1,0 +1,75 @@
+{
+  "id": "lodgers-bldg-serie",
+  "type": "hotel",
+  "country": "JP",
+  "status": "verified",
+  "sources": [
+    {
+      "url": "https://www.agoda.com/lodgers-bldg-serie/hotel/nasushiobara-jp.html",
+      "supports": "Agoda property page: rooms, photos, rating, house rules and times|Maps place page: address, category, location and open status|property site: hotel information and policy pages",
+      "accessed": "2026-12-22"
+    },
+    {
+      "url": "https://www.google.com/maps/place/%E9%82%A3%E9%A0%88Lodgers+Bldg+SERIE/@36.9730415,140.05536619999998,17z/data=!3m1!4b1!4m6!3m5!1s0x602029e2d94e4277:0x4c85e33fec4932e9!8m2!3d36.9730415!4d140.05536619999998!16s%2Fg%2F11s58n7km8?hl=en",
+      "supports": "Agoda property page: rooms, photos, rating, house rules and times|Maps place page: address, category, location and open status|property site: hotel information and policy pages",
+      "accessed": "2026-12-22"
+    },
+    {
+      "url": "https://cool-kelpie-f40ed7.netlify.app/",
+      "supports": "Agoda property page: rooms, photos, rating, house rules and times|Maps place page: address, category, location and open status|property site: hotel information and policy pages",
+      "accessed": "2026-12-22"
+    }
+  ],
+  "verified_by": "Samin (delegated to Claude)",
+  "verified_on": "2026-12-22",
+  "updated": "2026-12-22",
+  "notes": "Check-in from 14:00 / check-out until 12:00 (Agoda). 32.48 km from centre. Agoda lists pets as not allowed. Agoda plan check: no bookable plan returned. Agoda rating 10.0 from 106 reviews. Booking.com and Trip.com property pages did not return a usable matching page when checked. Photo evidence: unverified - contact sheet is blank with no photos.. Extra point: unverified",
+  "name_en": "Lodgers Bldg SERIE",
+  "categories": [
+    "anime-pilgrimage",
+    "general"
+  ],
+  "prefecture": "Ibaraki",
+  "city": "Daigo",
+  "lat": 36.9730415,
+  "lng": 140.05536619999998,
+  "coord_source": "maps-link",
+  "agoda_hotel_id": 92419507,
+  "guest_rating": {
+    "platform": "Agoda",
+    "score": 10,
+    "reviews": 106,
+    "source_url": "https://www.agoda.com/lodgers-bldg-serie/hotel/nasushiobara-jp.html"
+  },
+  "booking": {
+    "booking_url": null,
+    "agoda_url": "https://www.agoda.com/lodgers-bldg-serie/hotel/nasushiobara-jp.html",
+    "trip_url": null,
+    "hotels_url": null
+  },
+  "anime_ids": [
+    "girls-und-panzer"
+  ],
+  "listed_on_stay": false,
+  "pet_friendly": false,
+  "allows_children": true,
+  "is_capsule": false,
+  "children_note": "Agoda lists children of any age as welcome.",
+  "gender_policy": "mixed",
+  "cluster_scores": [
+    {
+      "cluster_id": "c046",
+      "extra_direct": false,
+      "extra_points": 0
+    }
+  ],
+  "base_score": {
+    "D": 18.8,
+    "C": 0,
+    "A": 0,
+    "F": 0,
+    "R": 12.9,
+    "total": 31.7,
+    "computed_on": "2026-12-22"
+  }
+}

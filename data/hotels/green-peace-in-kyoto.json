@@ -1,0 +1,70 @@
+{
+  "id": "green-peace-in-kyoto",
+  "type": "hotel",
+  "country": "JP",
+  "status": "verified",
+  "sources": [
+    {
+      "url": "https://www.agoda.com/green-peace-in-kyoto/hotel/kyoto-jp.html",
+      "supports": "Agoda: photos/rating/rules|Maps: address/open status",
+      "accessed": "2026-12-22"
+    },
+    {
+      "url": "https://www.google.com/maps/place/Green+Peace+in+Kyoto/@35.0509202,135.7736792,17z/data=!3m1!4b1!4m6!3m5!1s0x6001090059fc9b91:0xa2ee283fbe6d146d!8m2!3d35.0509202!4d135.7736792!16s%2Fg%2F11wxpfwkp_?hl=en",
+      "supports": "Agoda: photos/rating/rules|Maps: address/open status",
+      "accessed": "2026-12-22"
+    }
+  ],
+  "verified_by": "Samin (delegated to Claude)",
+  "verified_on": "2026-12-22",
+  "updated": "2026-12-22",
+  "notes": "Check-in from 16:00 / check-out until 10:00 (Agoda). 1.52 km from centre. Agoda lists pets as not allowed. Agoda plan: no bookable plan returned. Booking.com and Trip.com unmatched. No usable official site on Maps. Extra point: ryokan",
+  "name_en": "Green Peace in Kyoto",
+  "categories": [
+    "anime-pilgrimage",
+    "ryokan"
+  ],
+  "prefecture": "Kyoto",
+  "city": "Kyoto",
+  "lat": 35.0509202,
+  "lng": 135.7736792,
+  "coord_source": "maps-link",
+  "agoda_hotel_id": 812770,
+  "guest_rating": {
+    "platform": "Agoda",
+    "score": 7.3,
+    "reviews": 25,
+    "source_url": "https://www.agoda.com/green-peace-in-kyoto/hotel/kyoto-jp.html"
+  },
+  "booking": {
+    "booking_url": null,
+    "agoda_url": "https://www.agoda.com/green-peace-in-kyoto/hotel/kyoto-jp.html",
+    "trip_url": null,
+    "hotels_url": null
+  },
+  "anime_ids": [
+    "k-on"
+  ],
+  "listed_on_stay": false,
+  "pet_friendly": false,
+  "allows_children": true,
+  "is_capsule": false,
+  "children_note": "Agoda states children older than 11 years are welcome.",
+  "gender_policy": "mixed",
+  "cluster_scores": [
+    {
+      "cluster_id": "c064",
+      "extra_direct": false,
+      "extra_points": 2
+    }
+  ],
+  "base_score": {
+    "D": 28.3,
+    "C": 8.9,
+    "A": 10.6,
+    "F": 0,
+    "R": 3.6,
+    "total": 51.4,
+    "computed_on": "2026-12-22"
+  }
+}
