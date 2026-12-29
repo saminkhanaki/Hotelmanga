@@ -9714,6 +9714,10 @@
      "distance_km": 92.5
     },
     {
+     "hotel_id": "osakaya-ryokan-akasawa",
+     "distance_km": 92.7
+    },
+    {
      "hotel_id": "gasthof-ami",
      "distance_km": 94.5
     },
@@ -16642,6 +16646,10 @@
     {
      "hotel_id": "hotel-sea-shell",
      "distance_km": 59.9
+    },
+    {
+     "hotel_id": "osakaya-ryokan-akasawa",
+     "distance_km": 60.1
     },
     {
      "hotel_id": "hotel-izukyu",
@@ -26918,6 +26926,10 @@
      "distance_km": 24.1
     },
     {
+     "hotel_id": "osakaya-ryokan-akasawa",
+     "distance_km": 24.7
+    },
+    {
      "hotel_id": "guest-house-yukari",
      "distance_km": 26.3
     },
@@ -32295,6 +32307,10 @@
     {
      "hotel_id": "minshuku-hagoromoso",
      "distance_km": 97.1
+    },
+    {
+     "hotel_id": "osakaya-ryokan-akasawa",
+     "distance_km": 99
     }
    ]
   },
@@ -35616,6 +35632,10 @@
     },
     {
      "hotel_id": "guest-house-sonomama",
+     "distance_km": 68.4
+    },
+    {
+     "hotel_id": "osakaya-ryokan-akasawa",
      "distance_km": 68.4
     },
     {
@@ -40692,6 +40712,10 @@
      "distance_km": 72.3
     },
     {
+     "hotel_id": "osakaya-ryokan-akasawa",
+     "distance_km": 72.3
+    },
+    {
      "hotel_id": "hotel-graphy-shibuya",
      "distance_km": 72.4
     },
@@ -43204,6 +43228,10 @@
      "distance_km": 24.8
     },
     {
+     "hotel_id": "kaishunro",
+     "distance_km": 36.4
+    },
+    {
      "hotel_id": "kuretake-inn-premium-shizuoka-annex",
      "distance_km": 42.4
     },
@@ -43232,6 +43260,10 @@
     {
      "hotel_id": "yuttarino-sato-inaka",
      "distance_km": 73.6
+    },
+    {
+     "hotel_id": "osakaya-ryokan-akasawa",
+     "distance_km": 73.7
     },
     {
      "hotel_id": "otogi-tei-kofu-ryokan",
@@ -50333,6 +50365,10 @@
      "distance_km": 30.2
     },
     {
+     "hotel_id": "osakaya-ryokan-akasawa",
+     "distance_km": 35.6
+    },
+    {
      "hotel_id": "hotel-fukinomori",
      "distance_km": 35.8
     },
@@ -50781,6 +50817,10 @@
     {
      "hotel_id": "kawakamiya-kasuitei",
      "distance_km": 83.4
+    },
+    {
+     "hotel_id": "kaishunro",
+     "distance_km": 83.7
     },
     {
      "hotel_id": "kawaura-onsen-yamagatakan",
@@ -51379,6 +51419,10 @@
     {
      "hotel_id": "hotel-15343225",
      "distance_km": 51.6
+    },
+    {
+     "hotel_id": "osakaya-ryokan-akasawa",
+     "distance_km": 52.4
     },
     {
      "hotel_id": "hotel-route-inn-seibu-chichibu-ekimae",
@@ -55191,6 +55235,10 @@
      "distance_km": 73.4
     },
     {
+     "hotel_id": "osakaya-ryokan-akasawa",
+     "distance_km": 73.5
+    },
+    {
      "hotel_id": "ayakichiguesthouse",
      "distance_km": 73.8
     },
@@ -55541,6 +55589,10 @@
     {
      "hotel_id": "hotel-route-inn-kakegawa-inter",
      "distance_km": 98.5
+    },
+    {
+     "hotel_id": "kaishunro",
+     "distance_km": 98.7
     },
     {
      "hotel_id": "kuretake-inn-premium-shizuoka-annex",
@@ -106019,6 +106071,26 @@
     "mode": "car_taxi"
    }
   ],
+  "kaishunro": [
+   {
+    "cluster_id": "c049",
+    "role": "home",
+    "distance_km": 36.4,
+    "mode": "car_taxi"
+   },
+   {
+    "cluster_id": "c062",
+    "role": "reachable",
+    "distance_km": 83.7,
+    "mode": "car_taxi"
+   },
+   {
+    "cluster_id": "c068",
+    "role": "reachable",
+    "distance_km": 98.7,
+    "mode": "car_taxi"
+   }
+  ],
   "kakegawa-grand-hotel": [
    {
     "cluster_id": "c049",
@@ -122155,6 +122227,68 @@
     "cluster_id": "c054",
     "role": "reachable",
     "distance_km": 89.5,
+    "mode": "car_taxi"
+   }
+  ],
+  "osakaya-ryokan-akasawa": [
+   {
+    "cluster_id": "c031",
+    "role": "home",
+    "distance_km": 24.7,
+    "mode": "car_taxi"
+   },
+   {
+    "cluster_id": "c062",
+    "role": "home",
+    "distance_km": 35.6,
+    "mode": "car_taxi"
+   },
+   {
+    "cluster_id": "c063",
+    "role": "home",
+    "distance_km": 52.4,
+    "mode": "car_taxi"
+   },
+   {
+    "cluster_id": "c018",
+    "role": "home",
+    "distance_km": 60.1,
+    "mode": "car_taxi"
+   },
+   {
+    "cluster_id": "c040",
+    "role": "home",
+    "distance_km": 68.4,
+    "mode": "car_taxi"
+   },
+   {
+    "cluster_id": "c045",
+    "role": "reachable",
+    "distance_km": 72.3,
+    "mode": "car_taxi"
+   },
+   {
+    "cluster_id": "c068",
+    "role": "reachable",
+    "distance_km": 73.5,
+    "mode": "car_taxi"
+   },
+   {
+    "cluster_id": "c049",
+    "role": "reachable",
+    "distance_km": 73.7,
+    "mode": "car_taxi"
+   },
+   {
+    "cluster_id": "c011",
+    "role": "reachable",
+    "distance_km": 92.7,
+    "mode": "car_taxi"
+   },
+   {
+    "cluster_id": "c035",
+    "role": "reachable",
+    "distance_km": 99,
     "mode": "car_taxi"
    }
   ],
