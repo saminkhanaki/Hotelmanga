@@ -17,7 +17,7 @@
   ],
   "verified_by": "Samin",
   "verified_on": "2026-12-03",
-  "updated": "2026-12-05",
+  "updated": "2026-12-29",
   "name_en": "Hotel Gajoen Tokyo",
   "name_jp": "",
   "categories": [
@@ -36,7 +36,9 @@
     "restaurant",
     "breakfast"
   ],
-  "anime_ids": [],
+  "anime_ids": [
+    "spirited-away"
+  ],
   "location_ids": [
     {
       "id": "meguro-gajoen",
@@ -62,7 +64,7 @@
       "source_and_licence": "Existing image of our own site; licence to be confirmed in Part 5."
     }
   ],
-  "notes": "Access (from page): Meguro Station — 5–6 min on foot Listing tagline from stay.html: Spirited Away · Palace of the Dragon God Page tags: Spirited Away anime_ids and location_ids are filled in 2-m3 and 2-m6. [coords] Coordinates from OpenStreetMap; Google Maps agrees within 6 m (2-m4 check).",
+  "notes": "Access (from page): Meguro Station — 5–6 min on foot Listing tagline from stay.html: Spirited Away · Palace of the Dragon God Page tags: Spirited Away anime_ids and location_ids are filled in 2-m3 and 2-m6. [coords] Coordinates from OpenStreetMap; Google Maps agrees within 6 m (2-m4 check). Extra point 10 (2026-12-29): inspiration for the bathhouse interior (4 sources; accepted by Samin). TEMPORARILY CLOSED (Samin 2026-12-29; sources say closed since 2025-10-01 after a lease ended).",
   "base_score": {
     "D": 28.1,
     "C": 16.8,
@@ -73,5 +75,12 @@
     "computed_on": "2026-12-17"
   },
   "planner_eligible": false,
-  "planner_hidden_reason": "No guest rating or review count (Samin 2026-12-17): hidden from the planner, still shown on the public site."
+  "planner_hidden_reason": "Temporarily closed (Samin 2026-12-29). Anime link confirmed; re-enable when it reopens. Also no guest rating (Samin 2026-12-17).",
+  "cluster_scores": [
+    {
+      "cluster_id": "c015",
+      "extra_direct": true,
+      "extra_points": 9
+    }
+  ]
 }

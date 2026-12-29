@@ -17,7 +17,7 @@
   ],
   "verified_by": "Samin",
   "verified_on": "2026-12-03",
-  "updated": "2026-12-05",
+  "updated": "2026-12-29",
   "name_en": "Highland Resort Hotel & Spa",
   "name_jp": "",
   "categories": [
@@ -36,7 +36,9 @@
     "restaurant",
     "shuttle"
   ],
-  "anime_ids": [],
+  "anime_ids": [
+    "naruto"
+  ],
   "location_ids": [
     {
       "id": "fuji-q-aot-ride",
@@ -62,7 +64,7 @@
       "source_and_licence": "Existing image of our own site; licence to be confirmed in Part 5."
     }
   ],
-  "notes": "Access (from page): Fujisan Station or Fuji-Q Highland Station — free shuttle available Listing tagline from stay.html: Naruto · Official Collaboration Rooms Page tags: Naruto anime_ids and location_ids are filled in 2-m3 and 2-m6. [coords] Coordinates from OpenStreetMap; Google Maps agrees within 34 m (2-m4 check).",
+  "notes": "Access (from page): Fujisan Station or Fuji-Q Highland Station — free shuttle available Listing tagline from stay.html: Naruto · Official Collaboration Rooms Page tags: Naruto anime_ids and location_ids are filled in 2-m3 and 2-m6. [coords] Coordinates from OpenStreetMap; Google Maps agrees within 34 m (2-m4 check). Official NARUTO collaboration room (Shinobi no Ma). The room has run as limited special periods (2019-07, 2022-12 to 2023-02, 2024-07 to 2025-06); not confirmed permanent: RE-CHECK before launch. Extra points 4 (themed room), not direct.",
   "base_score": {
     "D": 28.1,
     "C": 3,
@@ -73,5 +75,12 @@
     "computed_on": "2026-12-17"
   },
   "planner_eligible": false,
-  "planner_hidden_reason": "No guest rating or review count (Samin 2026-12-17): hidden from the planner, still shown on the public site."
+  "planner_hidden_reason": "No guest rating or review count (Samin 2026-12-17): hidden from the planner, still shown on the public site.",
+  "cluster_scores": [
+    {
+      "cluster_id": "c031",
+      "extra_direct": false,
+      "extra_points": 4
+    }
+  ]
 }

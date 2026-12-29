@@ -17,7 +17,7 @@
   ],
   "verified_by": "Samin",
   "verified_on": "2026-12-03",
-  "updated": "2026-12-05",
+  "updated": "2026-12-29",
   "name_en": "Notoya Ryokan",
   "name_jp": "銀山温泉 能登屋旅館",
   "categories": [
@@ -39,7 +39,9 @@
     "parking",
     "shuttle"
   ],
-  "anime_ids": [],
+  "anime_ids": [
+    "spirited-away"
+  ],
   "location_ids": [
     {
       "id": "notoya-ryokan-ginzan",
@@ -61,7 +63,7 @@
       "source_and_licence": "Existing image of our own site; licence to be confirmed in Part 5."
     }
   ],
-  "notes": "No price line on the page: price band estimated from the hotel type on the page - check in 2-m4. Access (from page): JR Oishida Station (Tohoku Shinkansen) → shuttle or bus ~35–40 min → Ginzan Onsen · 6-min walk to Notoya Listing tagline from stay.html: Spirited Away · Demon Slayer · Taisho-Era Icon Page tags: Spirited Away, Taisho Era anime_ids and location_ids are filled in 2-m3 and 2-m6. [coords] Coordinates from OpenStreetMap; Google Maps agrees within 19 m (2-m4 check).",
+  "notes": "No price line on the page: price band estimated from the hotel type on the page - check in 2-m4. Access (from page): JR Oishida Station (Tohoku Shinkansen) → shuttle or bus ~35–40 min → Ginzan Onsen · 6-min walk to Notoya Listing tagline from stay.html: Spirited Away · Demon Slayer · Taisho-Era Icon Page tags: Spirited Away, Taisho Era anime_ids and location_ids are filled in 2-m3 and 2-m6. [coords] Coordinates from OpenStreetMap; Google Maps agrees within 19 m (2-m4 check). Extra point 10 (2026-12-29): fan-guess inspiration for Spirited Away accepted by Samin (rule: 3+ independent sources; Notoya 5 incl. lookalike mentions). Not an official Ghibli statement.",
   "base_score": {
     "D": 27.5,
     "C": 1.5,
@@ -72,5 +74,12 @@
     "computed_on": "2026-12-17"
   },
   "planner_eligible": false,
-  "planner_hidden_reason": "No guest rating or review count (Samin 2026-12-17): hidden from the planner, still shown on the public site."
+  "planner_hidden_reason": "No guest rating or review count (Samin 2026-12-17): hidden from the planner, still shown on the public site.",
+  "cluster_scores": [
+    {
+      "cluster_id": "c075",
+      "extra_direct": true,
+      "extra_points": 9
+    }
+  ]
 }
