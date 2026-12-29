@@ -5,7 +5,7 @@
  "counts": {
   "anime": 25,
   "locations": 245,
-  "hotels": 2073,
+  "hotels": 2074,
   "events": 45,
   "walk_pairs": 889,
   "clusters": 75,
@@ -20,7 +20,7 @@
     "title_en": "Anohana: The Flower We Saw That Day",
     "title_jp": "あの日見た花の名前を僕達はまだ知らない。",
     "location_count": 6,
-    "hotel_count": 689,
+    "hotel_count": 690,
     "event_count": 2
    },
    {
@@ -28,7 +28,7 @@
     "title_en": "Attack on Titan",
     "title_jp": "進撃の巨人",
     "location_count": 5,
-    "hotel_count": 652,
+    "hotel_count": 653,
     "event_count": 1
    },
    {
@@ -52,7 +52,7 @@
     "title_en": "Demon Slayer: Kimetsu no Yaiba",
     "title_jp": "鬼滅の刃",
     "location_count": 16,
-    "hotel_count": 1231,
+    "hotel_count": 1232,
     "event_count": 3
    },
    {
@@ -100,7 +100,7 @@
     "title_en": "Laid-Back Camp",
     "title_jp": "ゆるキャン△",
     "location_count": 5,
-    "hotel_count": 518,
+    "hotel_count": 519,
     "event_count": 1
    },
    {
@@ -124,7 +124,7 @@
     "title_en": "My Neighbor Totoro",
     "title_jp": "となりのトトロ",
     "location_count": 4,
-    "hotel_count": 670,
+    "hotel_count": 671,
     "event_count": 1
    },
    {
@@ -132,7 +132,7 @@
     "title_en": "Naruto",
     "title_jp": "NARUTO -ナルト-",
     "location_count": 7,
-    "hotel_count": 875,
+    "hotel_count": 876,
     "event_count": 1
    },
    {
@@ -140,7 +140,7 @@
     "title_en": "Neon Genesis Evangelion",
     "title_jp": "新世紀エヴァンゲリオン",
     "location_count": 6,
-    "hotel_count": 794,
+    "hotel_count": 795,
     "event_count": 3
    },
    {
@@ -188,7 +188,7 @@
     "title_en": "Spirited Away",
     "title_jp": "千と千尋の神隠し",
     "location_count": 12,
-    "hotel_count": 1063,
+    "hotel_count": 1064,
     "event_count": 3
    },
    {
@@ -219,7 +219,7 @@
   "hotel_categories": [
    {
     "id": "anime-pilgrimage",
-    "count": 2025
+    "count": 2026
    },
    {
     "id": "general",
@@ -385,7 +385,7 @@
    },
    {
     "id": "Yamanashi",
-    "count": 44
+    "count": 45
    },
    {
     "id": "Yamagata",
@@ -886,6 +886,14 @@
     "event_count": 0
    },
    {
+    "id": "Yamanashi/Fujikawaguchiko",
+    "prefecture": "Yamanashi",
+    "city": "Fujikawaguchiko",
+    "hotel_count": 14,
+    "location_count": 1,
+    "event_count": 0
+   },
+   {
     "id": "Nagano/Yamanouchi",
     "prefecture": "Nagano",
     "city": "Yamanouchi",
@@ -899,14 +907,6 @@
     "city": "Shibuya",
     "hotel_count": 8,
     "location_count": 6,
-    "event_count": 0
-   },
-   {
-    "id": "Yamanashi/Fujikawaguchiko",
-    "prefecture": "Yamanashi",
-    "city": "Fujikawaguchiko",
-    "hotel_count": 13,
-    "location_count": 1,
     "event_count": 0
    },
    {
@@ -9747,6 +9747,10 @@
      "distance_km": 60.8
     },
     {
+     "hotel_id": "cottage-tozawa-center",
+     "distance_km": 61
+    },
+    {
      "hotel_id": "fuji-kawaguchiko-onsen-hotel-new-century",
      "distance_km": 61
     },
@@ -18265,6 +18269,10 @@
     {
      "hotel_id": "fuji-view-hotel",
      "distance_km": 39.3
+    },
+    {
+     "hotel_id": "cottage-tozawa-center",
+     "distance_km": 39.8
     },
     {
      "hotel_id": "apa-hotel-shonan-tsujido-ekimae",
@@ -28705,6 +28713,10 @@
      "distance_km": 12.2
     },
     {
+     "hotel_id": "cottage-tozawa-center",
+     "distance_km": 12.3
+    },
+    {
      "hotel_id": "toyoko-inn-fuji-kawaguchiko-ohashi",
      "distance_km": 12.4
     },
@@ -33526,6 +33538,10 @@
      "distance_km": 62
     },
     {
+     "hotel_id": "cottage-tozawa-center",
+     "distance_km": 62.1
+    },
+    {
      "hotel_id": "fuji-royal-hotel-kawaguchiko",
      "distance_km": 62.1
     },
@@ -37036,6 +37052,10 @@
     {
      "hotel_id": "fuji-view-hotel",
      "distance_km": 45.1
+    },
+    {
+     "hotel_id": "cottage-tozawa-center",
+     "distance_km": 45.2
     },
     {
      "hotel_id": "guesthouse-face-to-face",
@@ -41535,6 +41555,10 @@
     {
      "hotel_id": "toyoko-inn-tokyo-akishimaeki-minamiguchi",
      "distance_km": 40.6
+    },
+    {
+     "hotel_id": "cottage-tozawa-center",
+     "distance_km": 40.8
     },
     {
      "hotel_id": "fuji-kawaguchiko-onsen-hotel-new-century",
@@ -52538,6 +52562,10 @@
      "distance_km": 71.5
     },
     {
+     "hotel_id": "cottage-tozawa-center",
+     "distance_km": 71.6
+    },
+    {
      "hotel_id": "hotel-route-inn-iwata-inter",
      "distance_km": 71.6
     },
@@ -53170,6 +53198,10 @@
     {
      "hotel_id": "guesthouse-nishiki",
      "distance_km": 43.1
+    },
+    {
+     "hotel_id": "cottage-tozawa-center",
+     "distance_km": 43.9
     },
     {
      "hotel_id": "komaya-ryokan",
@@ -61962,6 +61994,7 @@
     "comfort-inn-kofu-isawa",
     "comfort-inn-tokyo-roppongi",
     "comfort-stay-miyabi",
+    "cottage-tozawa-center",
     "courtyard-by-marriott-tokyo-ginza-hotel",
     "courtyard-by-marriott-tokyo-station",
     "cyashitsu-ryokan-asakusa",
@@ -62661,6 +62694,7 @@
     "comfort-hotel-shin-yamaguchi",
     "comfort-inn-kofu-isawa",
     "comfort-stay-miyabi",
+    "cottage-tozawa-center",
     "craft-inn-te",
     "daimaru-besso",
     "daitoen",
@@ -64090,6 +64124,7 @@
     "comfort-inn-tokyo-roppongi",
     "comfort-stay-miyabi",
     "continue-nijojo-kita",
+    "cottage-tozawa-center",
     "court-hotel-mito",
     "courtyard-by-marriott-tokyo-ginza-hotel",
     "courtyard-by-marriott-tokyo-station",
@@ -66505,6 +66540,7 @@
     "comfesta-inn-kabe",
     "comfort-inn-kofu-isawa",
     "comfort-stay-miyabi",
+    "cottage-tozawa-center",
     "daitoen",
     "daiwa-roynet-hotel-kawasaki",
     "daiwa-roynet-hotel-nishishinjuku-premier",
@@ -67855,6 +67891,7 @@
     "comfort-inn-kofu-isawa",
     "comfort-inn-tokyo-roppongi",
     "comfort-stay-miyabi",
+    "cottage-tozawa-center",
     "courtyard-by-marriott-tokyo-ginza-hotel",
     "courtyard-by-marriott-tokyo-station",
     "cyashitsu-ryokan-asakusa",
@@ -68547,6 +68584,7 @@
     "comfort-inn-kyoto-shijokarasuma",
     "comfort-stay-miyabi",
     "continue-nijojo-kita",
+    "cottage-tozawa-center",
     "daido-garden-hotel-kyoto",
     "daitoen",
     "daiwa-roynet-hotel-kawasaki",
@@ -69471,6 +69509,7 @@
     "comfort-inn-kofu-isawa",
     "comfort-inn-tokyo-roppongi",
     "comfort-stay-miyabi",
+    "cottage-tozawa-center",
     "courtyard-by-marriott-tokyo-ginza-hotel",
     "courtyard-by-marriott-tokyo-station",
     "cyashitsu-ryokan-asakusa",
@@ -71357,6 +71396,7 @@
     "comfort-inn-kofu-isawa",
     "comfort-inn-tokyo-roppongi",
     "comfort-stay-miyabi",
+    "cottage-tozawa-center",
     "courtyard-by-marriott-tokyo-ginza-hotel",
     "courtyard-by-marriott-tokyo-station",
     "cyashitsu-ryokan-asakusa",
@@ -74487,7 +74527,7 @@
    "cluster_ids": [
     "c011"
    ],
-   "cluster_hotel_count": 689,
+   "cluster_hotel_count": 690,
    "events": [
     "anohana-15th-anniversary-stamp-rally-chichibu",
     "chichibu-night-festival",
@@ -74715,7 +74755,7 @@
    "cluster_ids": [
     "c011"
    ],
-   "cluster_hotel_count": 689,
+   "cluster_hotel_count": 690,
    "events": [
     "anohana-15th-anniversary-stamp-rally-chichibu",
     "chichibu-night-festival",
@@ -75103,7 +75143,7 @@
    "cluster_ids": [
     "c045"
    ],
-   "cluster_hotel_count": 694,
+   "cluster_hotel_count": 695,
    "events": []
   },
   {
@@ -75525,7 +75565,7 @@
    "cluster_ids": [
     "c031"
    ],
-   "cluster_hotel_count": 448,
+   "cluster_hotel_count": 449,
    "events": []
   },
   {
@@ -75625,7 +75665,7 @@
    "cluster_ids": [
     "c031"
    ],
-   "cluster_hotel_count": 448,
+   "cluster_hotel_count": 449,
    "events": []
   },
   {
@@ -76102,7 +76142,7 @@
    "cluster_ids": [
     "c018"
    ],
-   "cluster_hotel_count": 645,
+   "cluster_hotel_count": 646,
    "events": []
   },
   {
@@ -76129,7 +76169,7 @@
    "cluster_ids": [
     "c040"
    ],
-   "cluster_hotel_count": 641,
+   "cluster_hotel_count": 642,
    "events": []
   },
   {
@@ -76155,7 +76195,7 @@
    "cluster_ids": [
     "c040"
    ],
-   "cluster_hotel_count": 641,
+   "cluster_hotel_count": 642,
    "events": []
   },
   {
@@ -76377,7 +76417,7 @@
    "cluster_ids": [
     "c011"
    ],
-   "cluster_hotel_count": 689,
+   "cluster_hotel_count": 690,
    "events": [
     "anohana-15th-anniversary-stamp-rally-chichibu",
     "chichibu-night-festival",
@@ -76408,7 +76448,7 @@
    "cluster_ids": [
     "c011"
    ],
-   "cluster_hotel_count": 689,
+   "cluster_hotel_count": 690,
    "events": [
     "anohana-15th-anniversary-stamp-rally-chichibu",
     "chichibu-night-festival",
@@ -77123,7 +77163,7 @@
    "cluster_ids": [
     "c031"
    ],
-   "cluster_hotel_count": 448,
+   "cluster_hotel_count": 449,
    "events": []
   },
   {
@@ -78439,7 +78479,7 @@
    "cluster_ids": [
     "c035"
    ],
-   "cluster_hotel_count": 670,
+   "cluster_hotel_count": 671,
    "events": []
   },
   {
@@ -78655,7 +78695,7 @@
    "cluster_ids": [
     "c035"
    ],
-   "cluster_hotel_count": 670,
+   "cluster_hotel_count": 671,
    "events": []
   },
   {
@@ -78756,7 +78796,7 @@
    "cluster_ids": [
     "c018"
    ],
-   "cluster_hotel_count": 645,
+   "cluster_hotel_count": 646,
    "events": []
   },
   {
@@ -79550,7 +79590,7 @@
    "cluster_ids": [
     "c031"
    ],
-   "cluster_hotel_count": 448,
+   "cluster_hotel_count": 449,
    "events": []
   },
   {
@@ -80444,7 +80484,7 @@
    "cluster_ids": [
     "c011"
    ],
-   "cluster_hotel_count": 689,
+   "cluster_hotel_count": 690,
    "events": [
     "anohana-15th-anniversary-stamp-rally-chichibu",
     "chichibu-night-festival",
@@ -80695,7 +80735,7 @@
    "cluster_ids": [
     "c018"
    ],
-   "cluster_hotel_count": 645,
+   "cluster_hotel_count": 646,
    "events": []
   },
   {
@@ -81640,7 +81680,7 @@
    "cluster_ids": [
     "c031"
    ],
-   "cluster_hotel_count": 448,
+   "cluster_hotel_count": 449,
    "events": []
   },
   {
@@ -81667,7 +81707,7 @@
    "cluster_ids": [
     "c062"
    ],
-   "cluster_hotel_count": 211,
+   "cluster_hotel_count": 212,
    "events": [
     "shimoguri-shimotsuki-matsuri"
    ]
@@ -82404,7 +82444,7 @@
    "cluster_ids": [
     "c063"
    ],
-   "cluster_hotel_count": 340,
+   "cluster_hotel_count": 341,
    "events": []
   },
   {
@@ -82498,7 +82538,7 @@
    "cluster_ids": [
     "c031"
    ],
-   "cluster_hotel_count": 448,
+   "cluster_hotel_count": 449,
    "events": []
   },
   {
@@ -83381,7 +83421,7 @@
    "cluster_ids": [
     "c035"
    ],
-   "cluster_hotel_count": 670,
+   "cluster_hotel_count": 671,
    "events": []
   },
   {
@@ -84039,7 +84079,7 @@
    "cluster_ids": [
     "c011"
    ],
-   "cluster_hotel_count": 689,
+   "cluster_hotel_count": 690,
    "events": [
     "anohana-15th-anniversary-stamp-rally-chichibu",
     "chichibu-night-festival",
@@ -84151,7 +84191,7 @@
    "cluster_ids": [
     "c018"
    ],
-   "cluster_hotel_count": 645,
+   "cluster_hotel_count": 646,
    "events": []
   },
   {
@@ -84178,7 +84218,7 @@
    "cluster_ids": [
     "c035"
    ],
-   "cluster_hotel_count": 670,
+   "cluster_hotel_count": 671,
    "events": []
   },
   {
@@ -111061,6 +111101,119 @@
    "children_note": "Agoda lists children of any age as welcome.",
    "is_capsule": false,
    "gender_policy": "mixed"
+  },
+  {
+   "id": "cottage-tozawa-center",
+   "name_en": "Cottage Tozawa Center",
+   "name_jp": "夢見る河口湖 コテージ戸沢センター",
+   "page": null,
+   "listed_on_stay": false,
+   "categories": [
+    "anime-pilgrimage"
+   ],
+   "interests": [],
+   "prefecture": "Yamanashi",
+   "city": "Fujikawaguchiko",
+   "neighbourhood": null,
+   "lat": 35.5227051,
+   "lng": 138.7538461,
+   "price_note": null,
+   "amenities": [],
+   "guest_rating": {
+    "platform": "Agoda",
+    "score": 8.8,
+    "reviews": 162,
+    "source_url": "https://www.agoda.com/cottage-tozawa-center-h15438529/hotel/fujikawaguchiko-jp.html"
+   },
+   "base_score": {
+    "D": 28.9,
+    "C": 1.9,
+    "A": 20,
+    "F": 0,
+    "R": 11.1,
+    "total": 61.9,
+    "computed_on": "2026-12-29"
+   },
+   "anime_ids": [
+    "laid-back-camp"
+   ],
+   "nearby_anime_ids": [],
+   "clusters": [
+    {
+     "cluster_id": "c031",
+     "role": "home",
+     "distance_km": 12.3,
+     "mode": "car_taxi",
+     "mood_user": null,
+     "mood_claude": null,
+     "extra_points": 9,
+     "extra_direct": true
+    },
+    {
+     "cluster_id": "c018",
+     "role": "home",
+     "distance_km": 39.8,
+     "mode": "car_taxi"
+    },
+    {
+     "cluster_id": "c045",
+     "role": "home",
+     "distance_km": 40.8,
+     "mode": "car_taxi"
+    },
+    {
+     "cluster_id": "c063",
+     "role": "home",
+     "distance_km": 43.9,
+     "mode": "car_taxi"
+    },
+    {
+     "cluster_id": "c040",
+     "role": "home",
+     "distance_km": 45.2,
+     "mode": "car_taxi"
+    },
+    {
+     "cluster_id": "c011",
+     "role": "home",
+     "distance_km": 61,
+     "mode": "car_taxi"
+    },
+    {
+     "cluster_id": "c035",
+     "role": "home",
+     "distance_km": 62.1,
+     "mode": "car_taxi"
+    },
+    {
+     "cluster_id": "c062",
+     "role": "reachable",
+     "distance_km": 71.6,
+     "mode": "car_taxi"
+    }
+   ],
+   "cluster_anime_ids": [
+    "anohana",
+    "attack-on-titan",
+    "demon-slayer",
+    "laid-back-camp",
+    "my-neighbor-totoro",
+    "naruto",
+    "neon-genesis-evangelion",
+    "spirited-away"
+   ],
+   "locations": [],
+   "booking": {
+    "booking_url": null,
+    "agoda_url": "https://www.agoda.com/cottage-tozawa-center-h15438529/hotel/fujikawaguchiko-jp.html?cid=1844104",
+    "trip_url": null,
+    "hotels_url": null
+   },
+   "agoda_hotel_id": 15438529,
+   "pet_friendly": null,
+   "allows_children": null,
+   "is_capsule": false,
+   "gender_policy": null
   },
   {
    "id": "country-hotel-takayama",

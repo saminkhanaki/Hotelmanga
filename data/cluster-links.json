@@ -7796,6 +7796,10 @@
      "distance_km": 60.8
     },
     {
+     "hotel_id": "cottage-tozawa-center",
+     "distance_km": 61
+    },
+    {
      "hotel_id": "fuji-kawaguchiko-onsen-hotel-new-century",
      "distance_km": 61
     },
@@ -16314,6 +16318,10 @@
     {
      "hotel_id": "fuji-view-hotel",
      "distance_km": 39.3
+    },
+    {
+     "hotel_id": "cottage-tozawa-center",
+     "distance_km": 39.8
     },
     {
      "hotel_id": "apa-hotel-shonan-tsujido-ekimae",
@@ -26754,6 +26762,10 @@
      "distance_km": 12.2
     },
     {
+     "hotel_id": "cottage-tozawa-center",
+     "distance_km": 12.3
+    },
+    {
      "hotel_id": "toyoko-inn-fuji-kawaguchiko-ohashi",
      "distance_km": 12.4
     },
@@ -31575,6 +31587,10 @@
      "distance_km": 62
     },
     {
+     "hotel_id": "cottage-tozawa-center",
+     "distance_km": 62.1
+    },
+    {
      "hotel_id": "fuji-royal-hotel-kawaguchiko",
      "distance_km": 62.1
     },
@@ -35085,6 +35101,10 @@
     {
      "hotel_id": "fuji-view-hotel",
      "distance_km": 45.1
+    },
+    {
+     "hotel_id": "cottage-tozawa-center",
+     "distance_km": 45.2
     },
     {
      "hotel_id": "guesthouse-face-to-face",
@@ -39584,6 +39604,10 @@
     {
      "hotel_id": "toyoko-inn-tokyo-akishimaeki-minamiguchi",
      "distance_km": 40.6
+    },
+    {
+     "hotel_id": "cottage-tozawa-center",
+     "distance_km": 40.8
     },
     {
      "hotel_id": "fuji-kawaguchiko-onsen-hotel-new-century",
@@ -50587,6 +50611,10 @@
      "distance_km": 71.5
     },
     {
+     "hotel_id": "cottage-tozawa-center",
+     "distance_km": 71.6
+    },
+    {
      "hotel_id": "hotel-route-inn-iwata-inter",
      "distance_km": 71.6
     },
@@ -51219,6 +51247,10 @@
     {
      "hotel_id": "guesthouse-nishiki",
      "distance_km": 43.1
+    },
+    {
+     "hotel_id": "cottage-tozawa-center",
+     "distance_km": 43.9
     },
     {
      "hotel_id": "komaya-ryokan",
@@ -70682,6 +70714,56 @@
     "cluster_id": "c025",
     "role": "home",
     "distance_km": 7.8,
+    "mode": "car_taxi"
+   }
+  ],
+  "cottage-tozawa-center": [
+   {
+    "cluster_id": "c031",
+    "role": "home",
+    "distance_km": 12.3,
+    "mode": "car_taxi"
+   },
+   {
+    "cluster_id": "c018",
+    "role": "home",
+    "distance_km": 39.8,
+    "mode": "car_taxi"
+   },
+   {
+    "cluster_id": "c045",
+    "role": "home",
+    "distance_km": 40.8,
+    "mode": "car_taxi"
+   },
+   {
+    "cluster_id": "c063",
+    "role": "home",
+    "distance_km": 43.9,
+    "mode": "car_taxi"
+   },
+   {
+    "cluster_id": "c040",
+    "role": "home",
+    "distance_km": 45.2,
+    "mode": "car_taxi"
+   },
+   {
+    "cluster_id": "c011",
+    "role": "home",
+    "distance_km": 61,
+    "mode": "car_taxi"
+   },
+   {
+    "cluster_id": "c035",
+    "role": "home",
+    "distance_km": 62.1,
+    "mode": "car_taxi"
+   },
+   {
+    "cluster_id": "c062",
+    "role": "reachable",
+    "distance_km": 71.6,
     "mode": "car_taxi"
    }
   ],
