@@ -1,0 +1,62 @@
+{
+  "id": "osakaya-ryokan-akasawa",
+  "type": "hotel",
+  "country": "JP",
+  "status": "verified",
+  "sources": [
+    {
+      "url": "https://www.mlit.go.jp/tagengo-db/en/R2-01302.html",
+      "supports": "MLIT tourism database: Osakaya Inn is a traditional inn (hatago) in the Akasawa-juku preservation district",
+      "accessed": "2026-12-29"
+    },
+    {
+      "url": "https://nominatim.openstreetmap.org/search?q=Akasawa-juku&format=json",
+      "supports": "OpenStreetMap: coordinates of Akasawa-juku (inn quarter), used as an approximation of the inn's position",
+      "accessed": "2026-12-29"
+    }
+  ],
+  "verified_by": "Samin",
+  "verified_on": "2026-12-29",
+  "updated": "2026-12-29",
+  "notes": "Traditional inn in the Akasawa-juku preservation district, Hayakawa, Yamanashi. Added without Agoda or any rating at Samin's request (2026-12-29): the closest option to the Akasawa area. Not directly linked to an anime (extra points 0). Coordinates are the Akasawa-juku centre from OpenStreetMap (within about 150 m of the inn), not a Maps link (coord_source osm): replace with the Maps link coordinates when available. Pet, children and gender policy not checked (null).",
+  "name_en": "Osakaya Hotel",
+  "name_jp": "大阪屋旅館",
+  "categories": [
+    "ryokan"
+  ],
+  "prefecture": "Yamanashi",
+  "city": "Hayakawa",
+  "lat": 35.3973017,
+  "lng": 138.3766146,
+  "coord_source": "osm",
+  "booking": {
+    "booking_url": null,
+    "agoda_url": null,
+    "trip_url": null,
+    "hotels_url": null
+  },
+  "anime_ids": [],
+  "listed_on_stay": false,
+  "pet_friendly": null,
+  "allows_children": null,
+  "is_capsule": false,
+  "gender_policy": null,
+  "cluster_scores": [
+    {
+      "cluster_id": "c031",
+      "extra_direct": false,
+      "extra_points": 0
+    }
+  ],
+  "planner_eligible": false,
+  "planner_hidden_reason": "No guest rating or review count (Samin 2026-12-29): hidden from the planner, still shown on the public site.",
+  "base_score": {
+    "D": 22.7,
+    "C": 0.6,
+    "A": 8,
+    "F": 0,
+    "R": 0,
+    "total": 31.3,
+    "computed_on": "2026-12-29"
+  }
+}

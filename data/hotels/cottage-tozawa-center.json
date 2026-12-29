@@ -1,0 +1,74 @@
+{
+  "id": "cottage-tozawa-center",
+  "type": "hotel",
+  "country": "JP",
+  "status": "verified",
+  "sources": [
+    {
+      "url": "https://www.agoda.com/cottage-tozawa-center-h15438529/hotel/fujikawaguchiko-jp.html",
+      "supports": "Agoda page: Agoda score 8.8 from 162 reviews, Agoda hotel id 15438529 (from the URL), booking link",
+      "accessed": "2026-12-29"
+    },
+    {
+      "url": "https://www.google.com/maps/place/%E5%A4%A2%E8%A6%8B%E3%82%8B%E6%B2%B3%E5%8F%A3%E6%B9%96+%E3%82%B3%E3%83%86%E3%83%BC%E3%82%B8%E6%88%B8%E6%B2%A2%E3%82%BB%E3%83%B3%E3%82%BF%E3%83%BC/@35.5227051,138.7538461,568m/data=!3m2!1e3!4b1!4m9!3m8!1s0x60195fae865f9aa9:0x2c766366f512bfb1!5m2!4m1!1i2!8m2!3d35.5227051!4d138.7538461!16s%2Fg%2F1tl7ns5l",
+      "supports": "Maps place page: coordinates, Google rating 4.4 of 5 from 558 reviews (supplied by Samin)",
+      "accessed": "2026-12-29"
+    },
+    {
+      "url": "https://libert.co.jp/pilgrimage-guild/yurucamp-campsite",
+      "supports": "Anime link: opening camping scene of the Laid-Back Camp movie",
+      "accessed": "2026-12-29"
+    }
+  ],
+  "verified_by": "Samin",
+  "verified_on": "2026-12-29",
+  "updated": "2026-12-29",
+  "notes": "Cottage/campsite complex on Lake Kawaguchi; bookable on Agoda as a cottage property, so kept in the bank (Samin supplied the Agoda page). Agoda 8.8/162 and Google 4.4/558 (Samin, 2026-12-29); Agoda used as the rating. Extra point 10 (2026-12-29): opening camping scene of the Laid-Back Camp movie (libert.co.jp). Pet, children and gender policy not checked (null).",
+  "name_en": "Cottage Tozawa Center",
+  "name_jp": "夢見る河口湖 コテージ戸沢センター",
+  "categories": [
+    "anime-pilgrimage"
+  ],
+  "prefecture": "Yamanashi",
+  "city": "Fujikawaguchiko",
+  "lat": 35.5227051,
+  "lng": 138.7538461,
+  "coord_source": "maps-link",
+  "agoda_hotel_id": 15438529,
+  "guest_rating": {
+    "platform": "Agoda",
+    "score": 8.8,
+    "reviews": 162,
+    "source_url": "https://www.agoda.com/cottage-tozawa-center-h15438529/hotel/fujikawaguchiko-jp.html"
+  },
+  "booking": {
+    "booking_url": null,
+    "agoda_url": "https://www.agoda.com/cottage-tozawa-center-h15438529/hotel/fujikawaguchiko-jp.html?cid=1844104",
+    "trip_url": null,
+    "hotels_url": null
+  },
+  "anime_ids": [
+    "laid-back-camp"
+  ],
+  "listed_on_stay": false,
+  "pet_friendly": null,
+  "allows_children": null,
+  "is_capsule": false,
+  "gender_policy": null,
+  "cluster_scores": [
+    {
+      "cluster_id": "c031",
+      "extra_direct": true,
+      "extra_points": 9
+    }
+  ],
+  "base_score": {
+    "D": 28.9,
+    "C": 1.9,
+    "A": 20,
+    "F": 0,
+    "R": 11.1,
+    "total": 61.9,
+    "computed_on": "2026-12-29"
+  }
+}

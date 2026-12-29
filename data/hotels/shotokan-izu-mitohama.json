@@ -1,0 +1,70 @@
+{
+  "id": "shotokan-izu-mitohama",
+  "type": "hotel",
+  "country": "JP",
+  "status": "verified",
+  "sources": [
+    {
+      "url": "https://www.agoda.com/izu-mitohama-shotokan-ryokan/hotel/gotenba-jp.html",
+      "supports": "Agoda page: Agoda score 9.2 from 87 reviews (supplied by Samin); the Agoda hotel id 875221 comes from the earlier Agoda match of this property (same name, 1 m from the Maps pin)",
+      "accessed": "2026-12-29"
+    },
+    {
+      "url": "https://www.google.com/maps/place/Shotoukan/@35.0203159,138.8956694,313m/data=!3m1!1e3!4m9!3m8!1s0x6019926b3f18f507:0x5c5a09bb16f189ee!5m2!4m1!1i2!8m2!3d35.0203159!4d138.8965798!16s%2Fg%2F1td2zhz2",
+      "supports": "Maps place page: coordinates, Google rating 4.5 of 5 from 438 reviews (supplied by Samin)",
+      "accessed": "2026-12-29"
+    }
+  ],
+  "verified_by": "Samin",
+  "verified_on": "2026-12-29",
+  "updated": "2026-12-29",
+  "notes": "Ryokan in Mitohama, Uchiura, Numazu. Agoda 9.2/87 and Google 4.5/438 (Samin, 2026-12-29); Agoda used. Extra point 10 (2026-12-29): Samin confirms it is the most-shown building of Love Live Sunshine (no web source found by the verification agent; Samin's word). The Agoda id 875221 was not in the URL (the URL has no id), it comes from the earlier property match: check it. Pet, children and gender policy not checked (null).",
+  "name_en": "Shotokan (Izu Mitohama Shotokan Ryokan)",
+  "name_jp": "松濤館",
+  "categories": [
+    "anime-pilgrimage",
+    "ryokan"
+  ],
+  "prefecture": "Shizuoka",
+  "city": "Numazu",
+  "lat": 35.0203159,
+  "lng": 138.8965798,
+  "coord_source": "maps-link",
+  "agoda_hotel_id": 875221,
+  "guest_rating": {
+    "platform": "Agoda",
+    "score": 9.2,
+    "reviews": 87,
+    "source_url": "https://www.agoda.com/izu-mitohama-shotokan-ryokan/hotel/gotenba-jp.html"
+  },
+  "booking": {
+    "booking_url": null,
+    "agoda_url": "https://www.agoda.com/izu-mitohama-shotokan-ryokan/hotel/gotenba-jp.html?cid=1844104",
+    "trip_url": null,
+    "hotels_url": null
+  },
+  "anime_ids": [
+    "love-live-sunshine"
+  ],
+  "listed_on_stay": false,
+  "pet_friendly": null,
+  "allows_children": null,
+  "is_capsule": false,
+  "gender_policy": null,
+  "cluster_scores": [
+    {
+      "cluster_id": "c003",
+      "extra_direct": true,
+      "extra_points": 9
+    }
+  ],
+  "base_score": {
+    "D": 32.4,
+    "C": 8.8,
+    "A": 8,
+    "F": 0,
+    "R": 11.4,
+    "total": 60.6,
+    "computed_on": "2026-12-29"
+  }
+}

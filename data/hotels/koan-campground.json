@@ -1,0 +1,73 @@
+{
+  "id": "koan-campground",
+  "type": "hotel",
+  "country": "JP",
+  "status": "verified",
+  "sources": [
+    {
+      "url": "https://www.agoda.com/kouan-campground-cabins-cottages-bungalows/hotel/fujikawaguchiko-jp.html",
+      "supports": "Agoda page: Agoda score 8.6 from 70 reviews (supplied by Samin); lodging cabins and cottages (not a tent-only campsite)",
+      "accessed": "2026-12-29"
+    },
+    {
+      "url": "https://www.google.com/maps/place/Koan+Camping+Ground/@35.473183,138.574764,568m/data=!3m2!1e3!4b1!4m9!3m8!1s0x601be615f5b7e6b9:0x777d79ff931f3ee3!5m2!4m1!1i2!8m2!3d35.473183!4d138.574764!16s%2Fg%2F119vp5061",
+      "supports": "Maps place page: coordinates, Google rating 4.3 of 5 from 2,941 reviews (supplied by Samin)",
+      "accessed": "2026-12-29"
+    },
+    {
+      "url": "https://libert.co.jp/pilgrimage-guild/yurucamp-campsite",
+      "supports": "Anime link: Laid-Back Camp season 1, episodes 1 and 12",
+      "accessed": "2026-12-29"
+    }
+  ],
+  "verified_by": "Samin",
+  "verified_on": "2026-12-29",
+  "updated": "2026-12-29",
+  "notes": "Lakeside campground at Lake Motosu with lodging cabins, cottages and bungalows (Samin: not tent-only, so it counts as lodging; this overrides the earlier camp exclusion from the Gemini brief). Agoda 8.6/70 and Google 4.3/2941 (Samin, 2026-12-29); Agoda used. Extra point 10 (2026-12-29): Laid-Back Camp S1 ep1 and ep12 location. Agoda hotel id not in the URL (null). Pet, children and gender policy not checked (null).",
+  "name_en": "Koan Campground (Kouan Campground Cabins)",
+  "name_jp": "浩庵キャンプ場",
+  "categories": [
+    "anime-pilgrimage"
+  ],
+  "prefecture": "Yamanashi",
+  "city": "Fujikawaguchiko",
+  "lat": 35.473183,
+  "lng": 138.574764,
+  "coord_source": "maps-link",
+  "guest_rating": {
+    "platform": "Agoda",
+    "score": 8.6,
+    "reviews": 70,
+    "source_url": "https://www.agoda.com/kouan-campground-cabins-cottages-bungalows/hotel/fujikawaguchiko-jp.html"
+  },
+  "booking": {
+    "booking_url": null,
+    "agoda_url": "https://www.agoda.com/kouan-campground-cabins-cottages-bungalows/hotel/fujikawaguchiko-jp.html?cid=1844104",
+    "trip_url": null,
+    "hotels_url": null
+  },
+  "anime_ids": [
+    "laid-back-camp"
+  ],
+  "listed_on_stay": false,
+  "pet_friendly": null,
+  "allows_children": null,
+  "is_capsule": false,
+  "gender_policy": null,
+  "cluster_scores": [
+    {
+      "cluster_id": "c031",
+      "extra_direct": true,
+      "extra_points": 9
+    }
+  ],
+  "base_score": {
+    "D": 32.6,
+    "C": 1.5,
+    "A": 15,
+    "F": 0,
+    "R": 8.9,
+    "total": 58,
+    "computed_on": "2026-12-29"
+  }
+}
