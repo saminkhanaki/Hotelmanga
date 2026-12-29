@@ -28,7 +28,7 @@
     "title_en": "Attack on Titan",
     "title_jp": "進撃の巨人",
     "location_count": 5,
-    "hotel_count": 651,
+    "hotel_count": 652,
     "event_count": 1
    },
    {
@@ -52,7 +52,7 @@
     "title_en": "Demon Slayer: Kimetsu no Yaiba",
     "title_jp": "鬼滅の刃",
     "location_count": 16,
-    "hotel_count": 1230,
+    "hotel_count": 1231,
     "event_count": 3
    },
    {
@@ -76,7 +76,7 @@
     "title_en": "Hyouka",
     "title_jp": "氷菓",
     "location_count": 13,
-    "hotel_count": 214,
+    "hotel_count": 215,
     "event_count": 1
    },
    {
@@ -100,7 +100,7 @@
     "title_en": "Laid-Back Camp",
     "title_jp": "ゆるキャン△",
     "location_count": 5,
-    "hotel_count": 517,
+    "hotel_count": 518,
     "event_count": 1
    },
    {
@@ -108,7 +108,7 @@
     "title_en": "Love Live! Sunshine!!",
     "title_jp": "ラブライブ！サンシャイン!!",
     "location_count": 11,
-    "hotel_count": 64,
+    "hotel_count": 65,
     "event_count": 3
    },
    {
@@ -124,7 +124,7 @@
     "title_en": "My Neighbor Totoro",
     "title_jp": "となりのトトロ",
     "location_count": 4,
-    "hotel_count": 669,
+    "hotel_count": 670,
     "event_count": 1
    },
    {
@@ -132,7 +132,7 @@
     "title_en": "Naruto",
     "title_jp": "NARUTO -ナルト-",
     "location_count": 7,
-    "hotel_count": 874,
+    "hotel_count": 875,
     "event_count": 1
    },
    {
@@ -140,7 +140,7 @@
     "title_en": "Neon Genesis Evangelion",
     "title_jp": "新世紀エヴァンゲリオン",
     "location_count": 6,
-    "hotel_count": 793,
+    "hotel_count": 794,
     "event_count": 3
    },
    {
@@ -188,7 +188,7 @@
     "title_en": "Spirited Away",
     "title_jp": "千と千尋の神隠し",
     "location_count": 12,
-    "hotel_count": 1062,
+    "hotel_count": 1063,
     "event_count": 3
    },
    {
@@ -204,7 +204,7 @@
     "title_en": "Weathering With You",
     "title_jp": "天気の子",
     "location_count": 8,
-    "hotel_count": 360,
+    "hotel_count": 361,
     "event_count": 1
    },
    {
@@ -3018,6 +3018,10 @@
     "yasudaya-inn"
    ],
    "home_hotels": [
+    {
+     "hotel_id": "hama-no-ya",
+     "distance_km": 1
+    },
     {
      "hotel_id": "tosawaya-hotel",
      "distance_km": 1
@@ -18095,6 +18099,10 @@
      "distance_km": 25.1
     },
     {
+     "hotel_id": "hama-no-ya",
+     "distance_km": 25.3
+    },
+    {
      "hotel_id": "yasuda-ryokan",
      "distance_km": 25.4
     },
@@ -29237,6 +29245,10 @@
      "distance_km": 57.5
     },
     {
+     "hotel_id": "hama-no-ya",
+     "distance_km": 57.6
+    },
+    {
      "hotel_id": "yasuda-ryokan",
      "distance_km": 57.6
     },
@@ -30561,6 +30573,10 @@
     {
      "hotel_id": "awashima-hotel",
      "distance_km": 14
+    },
+    {
+     "hotel_id": "hama-no-ya",
+     "distance_km": 16.4
     },
     {
      "hotel_id": "tosawaya-hotel",
@@ -34144,6 +34160,10 @@
      "distance_km": 92
     },
     {
+     "hotel_id": "hama-no-ya",
+     "distance_km": 92.2
+    },
+    {
      "hotel_id": "yasuda-ryokan",
      "distance_km": 92.3
     },
@@ -36696,6 +36716,10 @@
     {
      "hotel_id": "tosawaya-hotel",
      "distance_km": 29.9
+    },
+    {
+     "hotel_id": "hama-no-ya",
+     "distance_km": 30.1
     },
     {
      "hotel_id": "ohito-hotel",
@@ -44019,6 +44043,10 @@
      "distance_km": 92.7
     },
     {
+     "hotel_id": "hama-no-ya",
+     "distance_km": 92.9
+    },
+    {
      "hotel_id": "shima-onsen-toshimaya",
      "distance_km": 92.9
     },
@@ -45303,6 +45331,10 @@
     {
      "hotel_id": "yasuda-ryokan",
      "distance_km": 87.6
+    },
+    {
+     "hotel_id": "hama-no-ya",
+     "distance_km": 87.7
     },
     {
      "hotel_id": "taoya-kisoji",
@@ -49076,6 +49108,10 @@
      "distance_km": 90
     },
     {
+     "hotel_id": "hama-no-ya",
+     "distance_km": 93.5
+    },
+    {
      "hotel_id": "kameya-ean",
      "distance_km": 93.5
     },
@@ -52754,6 +52790,10 @@
      "distance_km": 90.2
     },
     {
+     "hotel_id": "hama-no-ya",
+     "distance_km": 91.7
+    },
+    {
      "hotel_id": "tosawaya-hotel",
      "distance_km": 91.7
     },
@@ -54371,6 +54411,10 @@
     },
     {
      "hotel_id": "ab-hotel-nakatsugawa",
+     "distance_km": 99.9
+    },
+    {
+     "hotel_id": "hama-no-ya",
      "distance_km": 99.9
     },
     {
@@ -62691,6 +62735,7 @@
     "hakonenomori-okada-hotel",
     "hakoneyumoto-onsen-yaeikan",
     "hakonowa",
+    "hama-no-ya",
     "hanare-yado-yamasaki",
     "harazuru-grand-sky-hotel-bbh-hotel-group",
     "hatago-inn-shizuoka-yoshida-ic",
@@ -64180,6 +64225,7 @@
     "hakonenomori-okada-hotel",
     "hakoneyumoto-onsen-yaeikan",
     "hakonowa",
+    "hama-no-ya",
     "hanaikada",
     "hanare",
     "hanare-yado-yamasaki",
@@ -65594,6 +65640,7 @@
     "guest-house-ouka",
     "guesthouse-face-to-face",
     "guesthouse-takayama-hanzansha",
+    "hama-no-ya",
     "hanaougi-bettei-iiyama",
     "hatago-inn-shizuoka-yoshida-ic",
     "hida-hotel-plaza",
@@ -66524,6 +66571,7 @@
     "hakonenomori-okada-hotel",
     "hakoneyumoto-onsen-yaeikan",
     "hakonowa",
+    "hama-no-ya",
     "harunako-onsen-yusuge",
     "hatago-inn-shizuoka-yoshida-ic",
     "hatago-kintoen",
@@ -66976,6 +67024,7 @@
     "hakodate-kokusai-hotel",
     "hakodate-motomachi-hotel",
     "hakodateyama-guest-house",
+    "hama-no-ya",
     "hotel-all-in-well",
     "hotel-aqua-santa",
     "hotel-ekimae",
@@ -67888,6 +67937,7 @@
     "hakonenomori-okada-hotel",
     "hakoneyumoto-onsen-yaeikan",
     "hakonowa",
+    "hama-no-ya",
     "hanare",
     "haneda-inn",
     "harunako-onsen-yusuge",
@@ -68611,6 +68661,7 @@
     "hakonenomori-okada-hotel",
     "hakoneyumoto-onsen-yaeikan",
     "hakonowa",
+    "hama-no-ya",
     "hamachidorinoyu-kaisyu-kyoritsu-resort",
     "hamasaka-onsen-totoya",
     "hanaikada",
@@ -69512,6 +69563,7 @@
     "hakonenomori-okada-hotel",
     "hakoneyumoto-onsen-yaeikan",
     "hakonowa",
+    "hama-no-ya",
     "hanare",
     "hanare-yado-yamasaki",
     "haneda-inn",
@@ -71418,6 +71470,7 @@
     "hakone-shichifukusou",
     "hakone-shirayunoyado-yamadaya-ryokan",
     "hakone-yunohana-prince-hotel",
+    "hama-no-ya",
     "hamasaka-onsen-totoya",
     "hanare",
     "hanayuzuki",
@@ -73164,6 +73217,7 @@
     "guest-house-bigfisher-club",
     "guest-house-koenji-junjo-hotel",
     "guesthouse-iketa",
+    "hama-no-ya",
     "hanare",
     "haneda-inn",
     "henn-na-hotel",
@@ -74341,7 +74395,7 @@
    "cluster_ids": [
     "c003"
    ],
-   "cluster_hotel_count": 35,
+   "cluster_hotel_count": 36,
    "events": [
     "love-live-numazu-ai-matsuri",
     "numazu-summer-matsuri-hanabi",
@@ -75049,7 +75103,7 @@
    "cluster_ids": [
     "c045"
    ],
-   "cluster_hotel_count": 693,
+   "cluster_hotel_count": 694,
    "events": []
   },
   {
@@ -75471,7 +75525,7 @@
    "cluster_ids": [
     "c031"
    ],
-   "cluster_hotel_count": 447,
+   "cluster_hotel_count": 448,
    "events": []
   },
   {
@@ -75571,7 +75625,7 @@
    "cluster_ids": [
     "c031"
    ],
-   "cluster_hotel_count": 447,
+   "cluster_hotel_count": 448,
    "events": []
   },
   {
@@ -76048,7 +76102,7 @@
    "cluster_ids": [
     "c018"
    ],
-   "cluster_hotel_count": 644,
+   "cluster_hotel_count": 645,
    "events": []
   },
   {
@@ -76075,7 +76129,7 @@
    "cluster_ids": [
     "c040"
    ],
-   "cluster_hotel_count": 640,
+   "cluster_hotel_count": 641,
    "events": []
   },
   {
@@ -76101,7 +76155,7 @@
    "cluster_ids": [
     "c040"
    ],
-   "cluster_hotel_count": 640,
+   "cluster_hotel_count": 641,
    "events": []
   },
   {
@@ -76788,7 +76842,7 @@
    "cluster_ids": [
     "c049"
    ],
-   "cluster_hotel_count": 123,
+   "cluster_hotel_count": 124,
    "events": []
   },
   {
@@ -77069,7 +77123,7 @@
    "cluster_ids": [
     "c031"
    ],
-   "cluster_hotel_count": 447,
+   "cluster_hotel_count": 448,
    "events": []
   },
   {
@@ -78385,7 +78439,7 @@
    "cluster_ids": [
     "c035"
    ],
-   "cluster_hotel_count": 669,
+   "cluster_hotel_count": 670,
    "events": []
   },
   {
@@ -78466,7 +78520,7 @@
    "cluster_ids": [
     "c055"
    ],
-   "cluster_hotel_count": 43,
+   "cluster_hotel_count": 44,
    "events": []
   },
   {
@@ -78601,7 +78655,7 @@
    "cluster_ids": [
     "c035"
    ],
-   "cluster_hotel_count": 669,
+   "cluster_hotel_count": 670,
    "events": []
   },
   {
@@ -78702,7 +78756,7 @@
    "cluster_ids": [
     "c018"
    ],
-   "cluster_hotel_count": 644,
+   "cluster_hotel_count": 645,
    "events": []
   },
   {
@@ -78830,7 +78884,7 @@
    "cluster_ids": [
     "c003"
    ],
-   "cluster_hotel_count": 35,
+   "cluster_hotel_count": 36,
    "events": [
     "love-live-numazu-ai-matsuri",
     "numazu-summer-matsuri-hanabi",
@@ -78892,7 +78946,7 @@
    "cluster_ids": [
     "c003"
    ],
-   "cluster_hotel_count": 35,
+   "cluster_hotel_count": 36,
    "events": [
     "love-live-numazu-ai-matsuri",
     "numazu-summer-matsuri-hanabi",
@@ -78923,7 +78977,7 @@
    "cluster_ids": [
     "c032"
    ],
-   "cluster_hotel_count": 36,
+   "cluster_hotel_count": 37,
    "events": [
     "love-live-numazu-ai-matsuri",
     "numazu-summer-matsuri-hanabi",
@@ -78954,7 +79008,7 @@
    "cluster_ids": [
     "c032"
    ],
-   "cluster_hotel_count": 36,
+   "cluster_hotel_count": 37,
    "events": [
     "love-live-numazu-ai-matsuri",
     "numazu-summer-matsuri-hanabi",
@@ -79126,7 +79180,7 @@
    "cluster_ids": [
     "c032"
    ],
-   "cluster_hotel_count": 36,
+   "cluster_hotel_count": 37,
    "events": []
   },
   {
@@ -79237,7 +79291,7 @@
    "cluster_ids": [
     "c003"
    ],
-   "cluster_hotel_count": 35,
+   "cluster_hotel_count": 36,
    "events": [
     "love-live-numazu-ai-matsuri",
     "numazu-summer-matsuri-hanabi",
@@ -79340,7 +79394,7 @@
    "cluster_ids": [
     "c003"
    ],
-   "cluster_hotel_count": 35,
+   "cluster_hotel_count": 36,
    "events": [
     "love-live-numazu-ai-matsuri",
     "numazu-summer-matsuri-hanabi",
@@ -79496,7 +79550,7 @@
    "cluster_ids": [
     "c031"
    ],
-   "cluster_hotel_count": 447,
+   "cluster_hotel_count": 448,
    "events": []
   },
   {
@@ -80074,7 +80128,7 @@
    "cluster_ids": [
     "c032"
    ],
-   "cluster_hotel_count": 36,
+   "cluster_hotel_count": 37,
    "events": [
     "love-live-numazu-ai-matsuri",
     "numazu-summer-matsuri-hanabi",
@@ -80105,7 +80159,7 @@
    "cluster_ids": [
     "c032"
    ],
-   "cluster_hotel_count": 36,
+   "cluster_hotel_count": 37,
    "events": [
     "love-live-numazu-ai-matsuri",
     "numazu-summer-matsuri-hanabi",
@@ -80641,7 +80695,7 @@
    "cluster_ids": [
     "c018"
    ],
-   "cluster_hotel_count": 644,
+   "cluster_hotel_count": 645,
    "events": []
   },
   {
@@ -81586,7 +81640,7 @@
    "cluster_ids": [
     "c031"
    ],
-   "cluster_hotel_count": 447,
+   "cluster_hotel_count": 448,
    "events": []
   },
   {
@@ -81613,7 +81667,7 @@
    "cluster_ids": [
     "c062"
    ],
-   "cluster_hotel_count": 210,
+   "cluster_hotel_count": 211,
    "events": [
     "shimoguri-shimotsuki-matsuri"
    ]
@@ -82350,7 +82404,7 @@
    "cluster_ids": [
     "c063"
    ],
-   "cluster_hotel_count": 339,
+   "cluster_hotel_count": 340,
    "events": []
   },
   {
@@ -82444,7 +82498,7 @@
    "cluster_ids": [
     "c031"
    ],
-   "cluster_hotel_count": 447,
+   "cluster_hotel_count": 448,
    "events": []
   },
   {
@@ -83327,7 +83381,7 @@
    "cluster_ids": [
     "c035"
    ],
-   "cluster_hotel_count": 669,
+   "cluster_hotel_count": 670,
    "events": []
   },
   {
@@ -84097,7 +84151,7 @@
    "cluster_ids": [
     "c018"
    ],
-   "cluster_hotel_count": 644,
+   "cluster_hotel_count": 645,
    "events": []
   },
   {
@@ -84124,7 +84178,7 @@
    "cluster_ids": [
     "c035"
    ],
-   "cluster_hotel_count": 669,
+   "cluster_hotel_count": 670,
    "events": []
   },
   {
@@ -85079,7 +85133,7 @@
    "cluster_ids": [
     "c003"
    ],
-   "cluster_hotel_count": 35,
+   "cluster_hotel_count": 36,
    "events": [
     "love-live-numazu-ai-matsuri",
     "numazu-summer-matsuri-hanabi",
@@ -136885,8 +136939,90 @@
     "love-live-sunshine"
    ],
    "nearby_anime_ids": [],
-   "clusters": [],
-   "cluster_anime_ids": [],
+   "clusters": [
+    {
+     "cluster_id": "c003",
+     "role": "home",
+     "distance_km": 1,
+     "mode": "walk_transit",
+     "mood_user": null,
+     "mood_claude": null,
+     "extra_points": 9,
+     "extra_direct": true
+    },
+    {
+     "cluster_id": "c018",
+     "role": "home",
+     "distance_km": 25.3,
+     "mode": "car_taxi"
+    },
+    {
+     "cluster_id": "c040",
+     "role": "home",
+     "distance_km": 30.1,
+     "mode": "car_taxi"
+    },
+    {
+     "cluster_id": "c031",
+     "role": "home",
+     "distance_km": 57.6,
+     "mode": "car_taxi"
+    },
+    {
+     "cluster_id": "c032",
+     "role": "reachable",
+     "distance_km": 16.4,
+     "mode": "walk_transit"
+    },
+    {
+     "cluster_id": "c049",
+     "role": "reachable",
+     "distance_km": 87.7,
+     "mode": "car_taxi"
+    },
+    {
+     "cluster_id": "c062",
+     "role": "reachable",
+     "distance_km": 91.7,
+     "mode": "car_taxi"
+    },
+    {
+     "cluster_id": "c035",
+     "role": "reachable",
+     "distance_km": 92.2,
+     "mode": "car_taxi"
+    },
+    {
+     "cluster_id": "c045",
+     "role": "reachable",
+     "distance_km": 92.9,
+     "mode": "car_taxi"
+    },
+    {
+     "cluster_id": "c055",
+     "role": "reachable",
+     "distance_km": 93.5,
+     "mode": "car_taxi"
+    },
+    {
+     "cluster_id": "c063",
+     "role": "reachable",
+     "distance_km": 99.9,
+     "mode": "car_taxi"
+    }
+   ],
+   "cluster_anime_ids": [
+    "attack-on-titan",
+    "demon-slayer",
+    "hyouka",
+    "laid-back-camp",
+    "love-live-sunshine",
+    "my-neighbor-totoro",
+    "naruto",
+    "neon-genesis-evangelion",
+    "spirited-away",
+    "weathering-with-you"
+   ],
    "locations": [],
    "booking": {
     "booking_url": null,
