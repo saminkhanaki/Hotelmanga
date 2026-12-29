@@ -1,0 +1,83 @@
+{
+  "id": "good-old-hotel-hirosaki",
+  "type": "hotel",
+  "country": "JP",
+  "status": "verified",
+  "sources": [
+    {
+      "url": "https://www.agoda.com/good-old-hotel-h23737869/hotel/hirosaki-jp.html",
+      "supports": "Agoda property page: rooms, photos, rating, house rules and times|Maps place page: address, category, location and open status|property site: hotel information and policy pages|property site: pet and children rules|property site: pet and children rules",
+      "accessed": "2026-12-22"
+    },
+    {
+      "url": "https://www.google.com/maps/place/Good+Old+Hotel/@40.60011,140.4704688,17z/data=!3m1!4b1!4m6!3m5!1s0x5f9b01054688e8fd:0xfe9ed06abdb9520c!8m2!3d40.60011!4d140.4704688!16s%2Fg%2F11jbpfvnkr?hl=en",
+      "supports": "Agoda property page: rooms, photos, rating, house rules and times|Maps place page: address, category, location and open status|property site: hotel information and policy pages|property site: pet and children rules|property site: pet and children rules",
+      "accessed": "2026-12-22"
+    },
+    {
+      "url": "https://goodoldhotel.com/",
+      "supports": "Agoda property page: rooms, photos, rating, house rules and times|Maps place page: address, category, location and open status|property site: hotel information and policy pages|property site: pet and children rules|property site: pet and children rules",
+      "accessed": "2026-12-22"
+    },
+    {
+      "url": "https://goodoldhotel.com/rooms/?rooms",
+      "supports": "Agoda property page: rooms, photos, rating, house rules and times|Maps place page: address, category, location and open status|property site: hotel information and policy pages|property site: pet and children rules|property site: pet and children rules",
+      "accessed": "2026-12-22"
+    },
+    {
+      "url": "https://goodoldhotel.com/rooms/?facility",
+      "supports": "Agoda property page: rooms, photos, rating, house rules and times|Maps place page: address, category, location and open status|property site: hotel information and policy pages|property site: pet and children rules|property site: pet and children rules",
+      "accessed": "2026-12-22"
+    }
+  ],
+  "verified_by": "Samin (delegated to Claude)",
+  "verified_on": "2026-12-22",
+  "updated": "2026-12-22",
+  "notes": "Check-in from 15:00 / check-out until 10:00 (Agoda). 1.04 km from centre. Agoda lists pets as not allowed. Agoda plan check: no bookable plan returned. Agoda rating 7.1 from 152 reviews. Booking.com and Trip.com property pages did not return a usable matching page when checked. Photo evidence: Single available photo shows a plain guestroom with white beds, desk and TV; other slots are missing images.. Extra point: ordinary hotel",
+  "name_en": "GOOD OLD HOTEL hirosaki",
+  "categories": [
+    "anime-pilgrimage",
+    "general"
+  ],
+  "prefecture": "Aomori",
+  "city": "Hirosaki",
+  "lat": 40.60011,
+  "lng": 140.4704688,
+  "coord_source": "maps-link",
+  "agoda_hotel_id": 64225853,
+  "guest_rating": {
+    "platform": "Agoda",
+    "score": 7.1,
+    "reviews": 152,
+    "source_url": "https://www.agoda.com/good-old-hotel-h23737869/hotel/hirosaki-jp.html"
+  },
+  "booking": {
+    "booking_url": null,
+    "agoda_url": "https://www.agoda.com/good-old-hotel-h23737869/hotel/hirosaki-jp.html",
+    "trip_url": null,
+    "hotels_url": null
+  },
+  "anime_ids": [],
+  "listed_on_stay": false,
+  "pet_friendly": false,
+  "allows_children": true,
+  "is_capsule": false,
+  "children_note": "Agoda lists children of any age as welcome.",
+  "gender_policy": "mixed",
+  "cluster_scores": [
+    {
+      "cluster_id": "c048",
+      "extra_direct": false,
+      "extra_points": 0
+    }
+  ],
+  "base_score": {
+    "D": 34.5,
+    "C": 1.4,
+    "A": 10,
+    "F": 0,
+    "R": 4.3,
+    "total": 50.2,
+    "computed_on": "2026-12-22"
+  }
+}

@@ -1,0 +1,61 @@
+{
+  "id": "hotel-shangrila-tsuruoka",
+  "type": "hotel",
+  "country": "JP",
+  "status": "verified",
+  "sources": [
+    {
+      "url": "https://www.google.com/maps/place/Shangri-la+Tsuruoka/@35.322213999999995,139.55363599999998,17z/data=!4m2!3m1!1s0x601845c6d3b30369:0x32709842d2678c49",
+      "supports": "Google Maps place page: address and location",
+      "accessed": "2026-12-22"
+    }
+  ],
+  "verified_by": "Samin (delegated to Claude)",
+  "verified_on": "2026-12-22",
+  "updated": "2026-12-22",
+  "notes": "Pet, children and check-in policy not checked.",
+  "name_en": "Hotel Shangrila Tsuruoka",
+  "categories": [
+    "anime-pilgrimage",
+    "general"
+  ],
+  "prefecture": "Kanagawa",
+  "city": "Fujisawa",
+  "lat": 35.322213999999995,
+  "lng": 139.55363599999998,
+  "coord_source": "maps-link",
+  "agoda_hotel_id": 10696381,
+  "guest_rating": {
+    "platform": "Agoda",
+    "score": 7.2,
+    "reviews": 68,
+    "source_url": "https://www.agoda.com/partners/partnersearch.aspx?hid=10696381"
+  },
+  "booking": {
+    "booking_url": null,
+    "agoda_url": "https://www.agoda.com/partners/partnersearch.aspx?hid=10696381",
+    "trip_url": null,
+    "hotels_url": null
+  },
+  "anime_ids": [
+    "slam-dunk"
+  ],
+  "listed_on_stay": false,
+  "is_capsule": false,
+  "gender_policy": "mixed",
+  "cluster_scores": [
+    {
+      "cluster_id": "c010",
+      "extra_direct": false
+    }
+  ],
+  "base_score": {
+    "D": 24.6,
+    "C": 8.2,
+    "A": 16.7,
+    "F": 0,
+    "R": 4.1,
+    "total": 53.6,
+    "computed_on": "2026-12-22"
+  }
+}

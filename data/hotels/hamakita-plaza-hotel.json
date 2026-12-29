@@ -1,0 +1,85 @@
+{
+  "id": "hamakita-plaza-hotel",
+  "type": "hotel",
+  "country": "JP",
+  "status": "verified",
+  "sources": [
+    {
+      "url": "https://www.agoda.com/hamakita-plaza-hotel/hotel/hamamatsu-jp.html",
+      "supports": "Agoda: photos/rating/rules|Maps: address/open status|site: hotel info|site: policy rules|Trip: rules",
+      "accessed": "2026-12-22"
+    },
+    {
+      "url": "https://www.google.com/maps/place/Hamakita+Plaza+Hotel/@34.796566999999996,137.789626,17z/data=!3m1!4b1!4m6!3m5!1s0x601ae027608ebdf5:0x8cb289b8042a44a3!8m2!3d34.796566999999996!4d137.789626!16s%2Fg%2F1q6jbvtz7?hl=en",
+      "supports": "Agoda: photos/rating/rules|Maps: address/open status|site: hotel info|site: policy rules|Trip: rules",
+      "accessed": "2026-12-22"
+    },
+    {
+      "url": "https://kanehara.co.jp/hotel/Hotel.html",
+      "supports": "Agoda: photos/rating/rules|Maps: address/open status|site: hotel info|site: policy rules|Trip: rules",
+      "accessed": "2026-12-22"
+    },
+    {
+      "url": "https://kanehara.co.jp/hotel/access/qanda.html",
+      "supports": "Agoda: photos/rating/rules|Maps: address/open status|site: hotel info|site: policy rules|Trip: rules",
+      "accessed": "2026-12-22"
+    },
+    {
+      "url": "https://www.trip.com/hotels/hamamatsu-hotel-detail-110222024/hamakita-plaza-hotel",
+      "supports": "Agoda: photos/rating/rules|Maps: address/open status|site: hotel info|site: policy rules|Trip: rules",
+      "accessed": "2026-12-22"
+    }
+  ],
+  "verified_by": "Samin (delegated to Claude)",
+  "verified_on": "2026-12-22",
+  "updated": "2026-12-22",
+  "notes": "Check-in from 16:00 / check-out until 10:00 (Agoda). 66.62 km from centre. Agoda lists pets as not allowed. The property site mentions assistance or service dogs. Agoda plan: no bookable plan returned. Trip.com checked; Booking.com unmatched. Property site checked. Extra point: ordinary hotel",
+  "name_en": "Hamakita Plaza Hotel",
+  "categories": [
+    "anime-pilgrimage",
+    "general"
+  ],
+  "prefecture": "Nagano",
+  "city": "Iida",
+  "lat": 34.796566999999996,
+  "lng": 137.789626,
+  "coord_source": "maps-link",
+  "agoda_hotel_id": 9075772,
+  "guest_rating": {
+    "platform": "Agoda",
+    "score": 7.6,
+    "reviews": 72,
+    "source_url": "https://www.agoda.com/hamakita-plaza-hotel/hotel/hamamatsu-jp.html"
+  },
+  "booking": {
+    "booking_url": null,
+    "agoda_url": "https://www.agoda.com/hamakita-plaza-hotel/hotel/hamamatsu-jp.html",
+    "trip_url": null,
+    "hotels_url": null
+  },
+  "anime_ids": [
+    "spirited-away"
+  ],
+  "listed_on_stay": false,
+  "pet_friendly": false,
+  "allows_children": true,
+  "is_capsule": false,
+  "children_note": "Trip.com lists children of all ages as welcome and notes extra fees may apply for children using existing beds. The property site FAQ says small children may share a bed in single or twin rooms (two adults in a single room are not.",
+  "gender_policy": "mixed",
+  "cluster_scores": [
+    {
+      "cluster_id": "c062",
+      "extra_direct": false,
+      "extra_points": 0
+    }
+  ],
+  "base_score": {
+    "D": 26.8,
+    "C": 0,
+    "A": 0,
+    "F": 0,
+    "R": 5.5,
+    "total": 32.3,
+    "computed_on": "2026-12-22"
+  }
+}

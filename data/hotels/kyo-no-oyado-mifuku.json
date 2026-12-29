@@ -1,0 +1,85 @@
+{
+  "id": "kyo-no-oyado-mifuku",
+  "type": "hotel",
+  "country": "JP",
+  "status": "verified",
+  "sources": [
+    {
+      "url": "https://www.agoda.com/kyo-no-oyado-mifuku/hotel/hatasho-cho-jp.html",
+      "supports": "Agoda: photos/rating/rules|Maps: address/open status|site: hotel info|site: policy rules|Booking: rules",
+      "accessed": "2026-12-22"
+    },
+    {
+      "url": "https://www.google.com/maps/place/Mifuku/@35.0070923,135.7711792,17z/data=!3m1!4b1!4m6!3m5!1s0x600108935490aae9:0xa448b9d51ffad094!8m2!3d35.0070923!4d135.7711792!16s%2Fg%2F1tf1bngk?hl=en",
+      "supports": "Agoda: photos/rating/rules|Maps: address/open status|site: hotel info|site: policy rules|Booking: rules",
+      "accessed": "2026-12-22"
+    },
+    {
+      "url": "https://www.kyoto-mifuku.jp/",
+      "supports": "Agoda: photos/rating/rules|Maps: address/open status|site: hotel info|site: policy rules|Booking: rules",
+      "accessed": "2026-12-22"
+    },
+    {
+      "url": "https://www.kyoto-mifuku.jp/ryoukin/index.html",
+      "supports": "Agoda: photos/rating/rules|Maps: address/open status|site: hotel info|site: policy rules|Booking: rules",
+      "accessed": "2026-12-22"
+    },
+    {
+      "url": "https://www.booking.com/hotel/jp/mifuku-kyoto.html",
+      "supports": "Agoda: photos/rating/rules|Maps: address/open status|site: hotel info|site: policy rules|Booking: rules",
+      "accessed": "2026-12-22"
+    }
+  ],
+  "verified_by": "Samin (delegated to Claude)",
+  "verified_on": "2026-12-22",
+  "updated": "2026-12-22",
+  "notes": "Check-in from 15:00 / check-out until 11:00 (Agoda). 5.11 km from centre. Agoda lists pets as not allowed. Booking.com also states pets are not allowed. Agoda plan: no bookable plan returned. Booking.com checked; Trip.com unmatched. Property site checked. Extra point: strong ryokan",
+  "name_en": "Kyo no Oyado Mifuku",
+  "categories": [
+    "anime-pilgrimage",
+    "ryokan"
+  ],
+  "prefecture": "Kyoto",
+  "city": "Kyoto",
+  "lat": 35.0070923,
+  "lng": 135.7711792,
+  "coord_source": "maps-link",
+  "agoda_hotel_id": 9073160,
+  "guest_rating": {
+    "platform": "Agoda",
+    "score": 9.5,
+    "reviews": 17,
+    "source_url": "https://www.agoda.com/kyo-no-oyado-mifuku/hotel/hatasho-cho-jp.html"
+  },
+  "booking": {
+    "booking_url": null,
+    "agoda_url": "https://www.agoda.com/kyo-no-oyado-mifuku/hotel/hatasho-cho-jp.html",
+    "trip_url": null,
+    "hotels_url": null
+  },
+  "anime_ids": [
+    "k-on"
+  ],
+  "listed_on_stay": false,
+  "pet_friendly": false,
+  "allows_children": true,
+  "is_capsule": false,
+  "children_note": "Agoda has no child policy. Booking.com lists children of all ages as welcome and charges ages 7 and above as adults. The property site rate page gives child rates: ages 3 to under elementary school 40% of the adult rate and.",
+  "gender_policy": "mixed",
+  "cluster_scores": [
+    {
+      "cluster_id": "c064",
+      "extra_direct": false,
+      "extra_points": 3
+    }
+  ],
+  "base_score": {
+    "D": 29.8,
+    "C": 17.4,
+    "A": 7.3,
+    "F": 0,
+    "R": 8.7,
+    "total": 63.2,
+    "computed_on": "2026-12-22"
+  }
+}

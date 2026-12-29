@@ -18,11 +18,26 @@
       "url": "https://www.openstreetmap.org/node/7658645775",
       "supports": "Coordinates: the OpenStreetMap object of the hotel (© OpenStreetMap contributors, ODbL).",
       "accessed": "2026-12-04"
+    },
+    {
+      "url": "https://www.agoda.com/hotel-sun-valley/hotel/beppu-jp.html",
+      "supports": "Agoda: photos/rating/rules|Maps: address/location/status|Booking: pet/child rules",
+      "accessed": "2026-12-22"
+    },
+    {
+      "url": "https://www.google.com/maps/place/Hotel+Sun+Valley+Annex/@33.3049406,131.4989826,17z/data=!3m1!4b1!4m6!3m5!1s0x3546a6e1eb56aaab:0xd54fbd027b647d98!8m2!3d33.3049406!4d131.4989826!16s%2Fg%2F1tdls21c?hl=en",
+      "supports": "Agoda: photos/rating/rules|Maps: address/location/status|Booking: pet/child rules",
+      "accessed": "2026-12-22"
+    },
+    {
+      "url": "https://www.booking.com/hotel/jp/sun-valley.html",
+      "supports": "Agoda: photos/rating/rules|Maps: address/location/status|Booking: pet/child rules",
+      "accessed": "2026-12-22"
     }
   ],
-  "verified_by": "Samin",
-  "verified_on": "2026-12-05",
-  "updated": "2026-12-05",
+  "verified_by": "Samin (delegated to Claude)",
+  "verified_on": "2026-12-22",
+  "updated": "2026-12-22",
   "name_en": "Hotel Sun Valley Annex",
   "name_jp": "ホテルサンバレー アネックス",
   "categories": [
@@ -68,5 +83,18 @@
     "R": 6,
     "total": 50,
     "computed_on": "2026-12-05"
-  }
+  },
+  "pet_friendly": false,
+  "allows_children": true,
+  "is_capsule": false,
+  "children_note": "0-3 free co-sleeping; 4-12 JPY1,000 facility fee + JPY1,100 breakfast; one child per bed; no cribs/extra beds.",
+  "gender_policy": "mixed",
+  "agoda_hotel_id": 284754,
+  "cluster_scores": [
+    {
+      "cluster_id": "c070",
+      "extra_direct": false,
+      "extra_points": 0
+    }
+  ]
 }

@@ -1,0 +1,85 @@
+{
+  "id": "pension-sakuraya",
+  "type": "hotel",
+  "country": "JP",
+  "status": "verified",
+  "sources": [
+    {
+      "url": "https://www.agoda.com/h25561803/hotel/hakone-jp.html",
+      "supports": "Agoda: photos/rating/rules/times|Maps: address/location/open status|site: hotel info/policies|site: pet/child rules|site: pet/child rules",
+      "accessed": "2026-12-22"
+    },
+    {
+      "url": "https://www.google.com/maps/place/Pension+Sakuraya/@34.6866937,138.9694591,17z/data=!3m1!4b1!4m6!3m5!1s0x60175f489530e3bd:0xbfd98a64298db524!8m2!3d34.6866937!4d138.9694591!16s%2Fg%2F1tdf19h6?hl=en",
+      "supports": "Agoda: photos/rating/rules/times|Maps: address/location/open status|site: hotel info/policies|site: pet/child rules|site: pet/child rules",
+      "accessed": "2026-12-22"
+    },
+    {
+      "url": "http://izu-sakuraya.jp/",
+      "supports": "Agoda: photos/rating/rules/times|Maps: address/location/open status|site: hotel info/policies|site: pet/child rules|site: pet/child rules",
+      "accessed": "2026-12-22"
+    },
+    {
+      "url": "http://izu-sakuraya.jp/english/",
+      "supports": "Agoda: photos/rating/rules/times|Maps: address/location/open status|site: hotel info/policies|site: pet/child rules|site: pet/child rules",
+      "accessed": "2026-12-22"
+    },
+    {
+      "url": "http://izu-sakuraya.jp/ryoukin.htm",
+      "supports": "Agoda: photos/rating/rules/times|Maps: address/location/open status|site: hotel info/policies|site: pet/child rules|site: pet/child rules",
+      "accessed": "2026-12-22"
+    }
+  ],
+  "verified_by": "Samin (delegated to Claude)",
+  "verified_on": "2026-12-22",
+  "updated": "2026-12-22",
+  "notes": "Check-in from 15:00 / check-out until 10:00 (Agoda). 55.90 km from centre. Agoda lists pets as not allowed. Agoda plan check: Standard Family Room (Max 2 adults); children are accepted on the checked plan; children must use an extra bed on the checked plan. Booking.com and Trip.com unmatched. Extra point: ryokan",
+  "name_en": "Pension Sakuraya",
+  "categories": [
+    "anime-pilgrimage",
+    "ryokan"
+  ],
+  "prefecture": "Tokyo",
+  "city": "Oshima",
+  "lat": 34.6866937,
+  "lng": 138.9694591,
+  "coord_source": "maps-link",
+  "agoda_hotel_id": 25561803,
+  "guest_rating": {
+    "platform": "Agoda",
+    "score": 9,
+    "reviews": 56,
+    "source_url": "https://www.agoda.com/h25561803/hotel/hakone-jp.html"
+  },
+  "booking": {
+    "booking_url": null,
+    "agoda_url": "https://www.agoda.com/h25561803/hotel/hakone-jp.html",
+    "trip_url": null,
+    "hotels_url": null
+  },
+  "anime_ids": [
+    "weathering-with-you"
+  ],
+  "listed_on_stay": false,
+  "pet_friendly": false,
+  "allows_children": true,
+  "is_capsule": false,
+  "children_note": "The property site advertises a family-friendly pension with children welcome and free stay for children aged 3 and under; child rates apply to older children.",
+  "gender_policy": "mixed",
+  "cluster_scores": [
+    {
+      "cluster_id": "c055",
+      "extra_direct": false,
+      "extra_points": 2
+    }
+  ],
+  "base_score": {
+    "D": 9.1,
+    "C": 0,
+    "A": 0,
+    "F": 0,
+    "R": 8.3,
+    "total": 17.4,
+    "computed_on": "2026-12-22"
+  }
+}

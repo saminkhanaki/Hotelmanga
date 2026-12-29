@@ -1,0 +1,66 @@
+{
+  "id": "ueno-station-hostel-oriental-i",
+  "type": "hotel",
+  "country": "JP",
+  "status": "verified",
+  "sources": [
+    {
+      "url": "https://www.google.com/maps/place/Ueno+Station+Hostel+Oriental+I/data=!4m10!3m9!1s0x60188e9fac8fe6fd:0x21ce7daf2874faea!5m2!4m1!1i2!8m2!3d35.7098615!4d139.7751173!16s%2Fg%2F11cs14310n!19sChIJ_eaPrJ-OGGAR6vp0KK99ziE?authuser=0",
+      "supports": "Google Maps place page: address, category, check-in and check-out times",
+      "accessed": "2026-12-21"
+    }
+  ],
+  "verified_by": "Samin (delegated to Claude)",
+  "verified_on": "2026-12-21",
+  "updated": "2026-12-21",
+  "notes": "Check-in 15:00. Check-out 11:00. Extra point: capsule hostel",
+  "name_en": "Ueno Station Hostel Oriental I",
+  "categories": [
+    "anime-pilgrimage",
+    "general"
+  ],
+  "prefecture": "Tokyo",
+  "city": "Bunkyo",
+  "lat": 35.7098615,
+  "lng": 139.7751173,
+  "coord_source": "maps-link",
+  "agoda_hotel_id": 522676,
+  "guest_rating": {
+    "platform": "Agoda",
+    "score": 7.8,
+    "reviews": 14752,
+    "source_url": "https://www.agoda.com/partners/partnersearch.aspx?hid=522676"
+  },
+  "booking": {
+    "booking_url": null,
+    "agoda_url": "https://www.agoda.com/partners/partnersearch.aspx?hid=522676",
+    "trip_url": null,
+    "hotels_url": null
+  },
+  "anime_ids": [
+    "death-note",
+    "suzume"
+  ],
+  "listed_on_stay": false,
+  "pet_friendly": false,
+  "allows_children": false,
+  "is_capsule": false,
+  "children_note": "Children not allowed; min age 18",
+  "gender_policy": "mixed",
+  "cluster_scores": [
+    {
+      "cluster_id": "c005",
+      "extra_direct": false,
+      "extra_points": 2
+    }
+  ],
+  "base_score": {
+    "D": 35.4,
+    "C": 20.6,
+    "A": 16.9,
+    "F": 0,
+    "R": 6.5,
+    "total": 79.4,
+    "computed_on": "2026-12-21"
+  }
+}

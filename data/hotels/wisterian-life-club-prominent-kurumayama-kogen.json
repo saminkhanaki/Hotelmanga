@@ -1,0 +1,80 @@
+{
+  "id": "wisterian-life-club-prominent-kurumayama-kogen",
+  "type": "hotel",
+  "country": "JP",
+  "status": "verified",
+  "sources": [
+    {
+      "url": "https://www.agoda.com/wisterian-life-club-prominent-kurumayama-kogen/hotel/chino-jp.html",
+      "supports": "Agoda: photos/rating/rules|Maps: address/open status|site: hotel info|site: policy rules",
+      "accessed": "2026-12-24"
+    },
+    {
+      "url": "https://www.google.com/maps/place/Purominentokurumayamakogen/@36.0919259,138.216692,17z/data=!3m1!4b1!4m6!3m5!1s0x601c52579c876a51:0xb1da276914106824!8m2!3d36.0919259!4d138.216692!16s%2Fg%2F1vyxjh7l?hl=en",
+      "supports": "Agoda: photos/rating/rules|Maps: address/open status|site: hotel info|site: policy rules",
+      "accessed": "2026-12-24"
+    },
+    {
+      "url": "https://wlc-gs.com/kurumayama/",
+      "supports": "Agoda: photos/rating/rules|Maps: address/open status|site: hotel info|site: policy rules",
+      "accessed": "2026-12-24"
+    },
+    {
+      "url": "https://wlc-gs.com/kuru_info_post/%e5%a4%95%e9%a3%9f%e3%83%90%e3%82%a4%e3%82%ad%e3%83%b3%e3%82%b0%e6%96%99%e9%87%91%e6%94%b9%e5%ae%9a%e3%81%ae%e3%81%8a%e7%9f%a5%e3%82%89%e3%81%9b/",
+      "supports": "Agoda: photos/rating/rules|Maps: address/open status|site: hotel info|site: policy rules",
+      "accessed": "2026-12-24"
+    }
+  ],
+  "verified_by": "Samin (delegated to Claude)",
+  "verified_on": "2026-12-24",
+  "updated": "2026-12-24",
+  "notes": "Check-in from 15:00 / check-out until 11:00 (Agoda). 36.23 km from centre. Agoda lists pets as not allowed. Agoda plan: no bookable plan returned. Booking.com and Trip.com unmatched. Property site checked. Agoda live recheck 2026-12-24: 7.8/56 reviews. Extra point: unverified",
+  "name_en": "Wisterian Life Club Prominent Kurumayama Kogen",
+  "categories": [
+    "anime-pilgrimage",
+    "general"
+  ],
+  "prefecture": "Yamanashi",
+  "city": "Hokuto",
+  "lat": 36.0919259,
+  "lng": 138.216692,
+  "coord_source": "maps-link",
+  "agoda_hotel_id": 87744845,
+  "guest_rating": {
+    "platform": "Agoda",
+    "score": 7.8,
+    "reviews": 56,
+    "source_url": "https://www.agoda.com/wisterian-life-club-prominent-kurumayama-kogen/hotel/chino-jp.html"
+  },
+  "booking": {
+    "booking_url": null,
+    "agoda_url": "https://www.agoda.com/wisterian-life-club-prominent-kurumayama-kogen/hotel/chino-jp.html",
+    "trip_url": null,
+    "hotels_url": null
+  },
+  "anime_ids": [
+    "laid-back-camp"
+  ],
+  "listed_on_stay": false,
+  "pet_friendly": false,
+  "allows_children": true,
+  "is_capsule": false,
+  "children_note": "Agoda lists children of any age as welcome. The property site gives child age bands or child rates.",
+  "gender_policy": "mixed",
+  "cluster_scores": [
+    {
+      "cluster_id": "c063",
+      "extra_direct": false,
+      "extra_points": 0
+    }
+  ],
+  "base_score": {
+    "D": 16.9,
+    "C": 0,
+    "A": 0,
+    "F": 0,
+    "R": 5.9,
+    "total": 22.8,
+    "computed_on": "2026-12-24"
+  }
+}

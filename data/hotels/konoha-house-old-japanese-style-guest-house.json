@@ -1,0 +1,68 @@
+{
+  "id": "konoha-house-old-japanese-style-guest-house",
+  "type": "hotel",
+  "country": "JP",
+  "status": "verified",
+  "sources": [
+    {
+      "url": "http://konoha-house.sakura.ne.jp/",
+      "supports": "hotel page: room and bath photos plus facilities | Maps place page: address and category plus check-in and check-out times",
+      "accessed": "2026-12-21"
+    },
+    {
+      "url": "https://www.google.com/maps/place/Konoha+House+-+Old+Japanese-style+Guest+House/@35.7093649,139.801922,17z/data=!4m2!3m1!1s0x60188f9f681698ef:0x965a77cb7d26c407",
+      "supports": "hotel page: room and bath photos plus facilities | Maps place page: address and category plus check-in and check-out times",
+      "accessed": "2026-12-21"
+    }
+  ],
+  "verified_by": "Samin (delegated to Claude)",
+  "verified_on": "2026-12-21",
+  "updated": "2026-12-21",
+  "notes": "Check-in 15:00. 0.49 km from centre. Check-out time not shown on Maps. Pet policy not found on Maps, the hotel website or Booking.com. Extra point: ordinary hotel",
+  "name_en": "Konoha House - Old Japanese-style Guest House",
+  "categories": [
+    "anime-pilgrimage",
+    "general"
+  ],
+  "prefecture": "Tokyo",
+  "city": "Taito",
+  "lat": 35.7093649,
+  "lng": 139.801922,
+  "coord_source": "maps-link",
+  "agoda_hotel_id": 34129651,
+  "guest_rating": {
+    "platform": "Agoda",
+    "score": 8.9,
+    "reviews": 292,
+    "source_url": "https://www.agoda.com/partners/partnersearch.aspx?hid=34129651"
+  },
+  "booking": {
+    "booking_url": null,
+    "agoda_url": "https://www.agoda.com/partners/partnersearch.aspx?hid=34129651",
+    "trip_url": null,
+    "hotels_url": null
+  },
+  "anime_ids": [
+    "demon-slayer"
+  ],
+  "listed_on_stay": false,
+  "is_capsule": false,
+  "children_note": "No children policy or age rule found on Maps, the hotel website, Booking.com or Agoda.",
+  "gender_policy": "mixed",
+  "cluster_scores": [
+    {
+      "cluster_id": "c004",
+      "extra_direct": false,
+      "extra_points": 0
+    }
+  ],
+  "base_score": {
+    "D": 42.3,
+    "C": 15.4,
+    "A": 11.5,
+    "F": 0,
+    "R": 10.5,
+    "total": 79.6,
+    "computed_on": "2026-12-21"
+  }
+}

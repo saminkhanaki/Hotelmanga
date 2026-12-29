@@ -1,0 +1,79 @@
+{
+  "id": "hotel-lexton-tanegashima",
+  "type": "hotel",
+  "country": "JP",
+  "status": "verified",
+  "sources": [
+    {
+      "url": "https://www.agoda.com/hotel-lexton-tanegashima/hotel/tanegashima-jp.html",
+      "supports": "Agoda: photos/rating/times/rules | Maps: address/category/location/open status | property site: pet/children rules | Booking.com: policy cross-check",
+      "accessed": "2026-12-21"
+    },
+    {
+      "url": "https://www.google.com/maps/place/Hotel+Lexton+Tanegashima/@30.7221367,130.9852702,17z/data=!3m1!4b1!4m6!3m5!1s0x353c69758b0553cb:0xda666cc5df301e1d!8m2!3d30.7221367!4d130.9852702!16s%2Fg%2F11b6hzrbrr?hl=en",
+      "supports": "Agoda: photos/rating/times/rules | Maps: address/category/location/open status | property site: pet/children rules | Booking.com: policy cross-check",
+      "accessed": "2026-12-21"
+    },
+    {
+      "url": "https://tanegashima-lexton.nisikawa.net/",
+      "supports": "Agoda: photos/rating/times/rules | Maps: address/category/location/open status | property site: pet/children rules | Booking.com: policy cross-check",
+      "accessed": "2026-12-21"
+    },
+    {
+      "url": "https://www.booking.com/hotel/jp/lexton-tanegashima.html",
+      "supports": "Agoda: photos/rating/times/rules | Maps: address/category/location/open status | property site: pet/children rules | Booking.com: policy cross-check",
+      "accessed": "2026-12-21"
+    }
+  ],
+  "verified_by": "Samin (delegated to Claude)",
+  "verified_on": "2026-12-21",
+  "updated": "2026-12-21",
+  "notes": "Check-in from 15:00 / check-out until 10:00 (Agoda). 56.72 km from centre. Agoda lists pets as not allowed. Booking.com: Booking.com lists pets as not allowed. Agoda plan: none returned. Extra point: ordinary hotel",
+  "name_en": "Hotel Lexton Tanegashima",
+  "categories": [
+    "anime-pilgrimage",
+    "general"
+  ],
+  "prefecture": "Kagoshima",
+  "city": "Yakushima",
+  "lat": 30.7221367,
+  "lng": 130.9852702,
+  "coord_source": "maps-link",
+  "agoda_hotel_id": 877077,
+  "guest_rating": {
+    "platform": "Agoda",
+    "score": 8.2,
+    "reviews": 183,
+    "source_url": "https://www.agoda.com/hotel-lexton-tanegashima/hotel/tanegashima-jp.html"
+  },
+  "booking": {
+    "booking_url": null,
+    "agoda_url": "https://www.agoda.com/hotel-lexton-tanegashima/hotel/tanegashima-jp.html",
+    "trip_url": null,
+    "hotels_url": null
+  },
+  "anime_ids": [
+    "princess-mononoke"
+  ],
+  "listed_on_stay": false,
+  "pet_friendly": false,
+  "is_capsule": false,
+  "children_note": "contact hotel directly; if travelling with children, get written confirmation of room/extra-bed capacity.",
+  "gender_policy": "mixed",
+  "cluster_scores": [
+    {
+      "cluster_id": "c025",
+      "extra_direct": false,
+      "extra_points": 0
+    }
+  ],
+  "base_score": {
+    "D": 6.6,
+    "C": 0,
+    "A": 0,
+    "F": 0,
+    "R": 8.9,
+    "total": 15.6,
+    "computed_on": "2026-12-21"
+  }
+}

@@ -1,0 +1,79 @@
+{
+  "id": "paysage-moriguchi",
+  "type": "hotel",
+  "country": "JP",
+  "status": "verified",
+  "sources": [
+    {
+      "url": "https://www.agoda.com/paysage-moriguchi/hotel/mima-jp.html",
+      "supports": "Agoda: rooms/photos/rating/rules/times|Maps: address/category/location/open status|property site: hotel info and policies|Booking.com: house rules/pet/child rules",
+      "accessed": "2026-12-22"
+    },
+    {
+      "url": "https://www.google.com/maps/place/PAYSAGE+MORIGUCHI/@34.06796,134.14751099999998,17z/data=!3m1!4b1!4m6!3m5!1s0x3553b710c4eff975:0xbb824adb8189a11c!8m2!3d34.06796!4d134.14751099999998!16s%2Fg%2F11k1f7tqh6?hl=en",
+      "supports": "Agoda: rooms/photos/rating/rules/times|Maps: address/category/location/open status|property site: hotel info and policies|Booking.com: house rules/pet/child rules",
+      "accessed": "2026-12-22"
+    },
+    {
+      "url": "https://mima-moriguchi.jp/",
+      "supports": "Agoda: rooms/photos/rating/rules/times|Maps: address/category/location/open status|property site: hotel info and policies|Booking.com: house rules/pet/child rules",
+      "accessed": "2026-12-22"
+    },
+    {
+      "url": "https://www.booking.com/hotel/jp/paysage-moriguchi.html?lang=en-us",
+      "supports": "Agoda: rooms/photos/rating/rules/times|Maps: address/category/location/open status|property site: hotel info and policies|Booking.com: house rules/pet/child rules",
+      "accessed": "2026-12-22"
+    }
+  ],
+  "verified_by": "Samin (delegated to Claude)",
+  "verified_on": "2026-12-22",
+  "updated": "2026-12-22",
+  "notes": "Check-in from 15:00 / check-out until 11:00 (Agoda). 35.89 km from centre. The property site states pets are not accepted for stays; the property-site rule is used. Booking.com also states pets are not allowed. Agoda plan check: Deluxe Quadruple Room (Max 2 adults); the property rule bars children so plan child flags are not used. Booking.com checked; Trip.com unmatched. Extra point: ryokan|design theme",
+  "name_en": "PAYSAGE MORIGUCHI",
+  "categories": [
+    "anime-pilgrimage",
+    "ryokan",
+    "character-themed"
+  ],
+  "prefecture": "Tokushima",
+  "city": "Miyoshi",
+  "lat": 34.06796,
+  "lng": 134.14751099999998,
+  "coord_source": "maps-link",
+  "agoda_hotel_id": 51759879,
+  "guest_rating": {
+    "platform": "Agoda",
+    "score": 9.5,
+    "reviews": 58,
+    "source_url": "https://www.agoda.com/paysage-moriguchi/hotel/mima-jp.html"
+  },
+  "booking": {
+    "booking_url": null,
+    "agoda_url": "https://www.agoda.com/paysage-moriguchi/hotel/mima-jp.html",
+    "trip_url": null,
+    "hotels_url": null
+  },
+  "anime_ids": [],
+  "listed_on_stay": false,
+  "pet_friendly": false,
+  "allows_children": false,
+  "is_capsule": false,
+  "children_note": "Agoda sets the minimum guest age at 18 and the property site states that elementary-school children and those aged 12 and under are not accepted. Booking.com and Trip.com searches did not return a matching property page. Booking.com lists children as not allowed. Booking.com lists cribs and extra beds as unavailable.",
+  "gender_policy": "mixed",
+  "cluster_scores": [
+    {
+      "cluster_id": "c051",
+      "extra_direct": false,
+      "extra_points": 3
+    }
+  ],
+  "base_score": {
+    "D": 17.1,
+    "C": 0,
+    "A": 0,
+    "F": 0,
+    "R": 11.5,
+    "total": 28.6,
+    "computed_on": "2026-12-22"
+  }
+}

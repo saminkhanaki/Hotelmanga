@@ -1,0 +1,65 @@
+{
+  "id": "futako-tamagawa-excel-hotel-tokyu",
+  "type": "hotel",
+  "country": "JP",
+  "status": "verified",
+  "sources": [
+    {
+      "url": "https://www.google.com/maps/place/Futako+Tamagawa+Excel+Hotel+Tokyu/data=!4m10!3m9!1s0x6018f44081aaaa87:0x1f86d08540c2932b!5m2!4m1!1i2!8m2!3d35.610551!4d139.630067!16s%2Fg%2F11b6t_mfny!19sChIJh6qqgUD0GGARK5PCQIXQhh8?authuser=0",
+      "supports": "Google Maps place page: address, category, check-in and check-out times",
+      "accessed": "2026-12-21"
+    }
+  ],
+  "verified_by": "Samin (delegated to Claude)",
+  "verified_on": "2026-12-21",
+  "updated": "2026-12-21",
+  "notes": "Check-in 14:00. Check-out 11:00. Extra point: ordinary hotel",
+  "name_en": "Futako Tamagawa Excel Hotel Tokyu",
+  "categories": [
+    "anime-pilgrimage",
+    "general"
+  ],
+  "prefecture": "Tokyo",
+  "city": "Setagaya",
+  "lat": 35.610551,
+  "lng": 139.630067,
+  "coord_source": "maps-link",
+  "agoda_hotel_id": 782263,
+  "guest_rating": {
+    "platform": "Agoda",
+    "score": 8.5,
+    "reviews": 4077,
+    "source_url": "https://www.agoda.com/partners/partnersearch.aspx?hid=782263"
+  },
+  "booking": {
+    "booking_url": null,
+    "agoda_url": "https://www.agoda.com/partners/partnersearch.aspx?hid=782263",
+    "trip_url": null,
+    "hotels_url": null
+  },
+  "anime_ids": [
+    "bocchi-the-rock"
+  ],
+  "listed_on_stay": false,
+  "pet_friendly": false,
+  "allows_children": true,
+  "is_capsule": false,
+  "children_note": "Children of all ages welcome; 6+ charged as adults; no cribs/extra beds",
+  "gender_policy": "mixed",
+  "cluster_scores": [
+    {
+      "cluster_id": "c007",
+      "extra_direct": false,
+      "extra_points": 0
+    }
+  ],
+  "base_score": {
+    "D": 9,
+    "C": 1.8,
+    "A": 11.8,
+    "F": 0,
+    "R": 9.1,
+    "total": 31.7,
+    "computed_on": "2026-12-21"
+  }
+}

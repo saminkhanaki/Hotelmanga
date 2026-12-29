@@ -17,7 +17,7 @@
   ],
   "verified_by": "Samin",
   "verified_on": "2026-12-03",
-  "updated": "2026-12-03",
+  "updated": "2026-12-23",
   "name_en": "Magokoro Guesthouse",
   "name_jp": "食と体験の宿まごころ / 新島食堂",
   "categories": [
@@ -51,16 +51,20 @@
       "source_and_licence": "Existing image of our own site; licence to be confirmed in Part 5."
     }
   ],
-  "notes": "Price band set to premium by hand (page price would give luxury) - check in 2-m4. Listing tagline from stay.html: Spirited Away · One Group · 190-Year-Old Farmhouse Page tags: Spirited Away, Kominka Official site on page: www.magokoro2022kami.com anime_ids and location_ids are filled in 2-m3 and 2-m6. [coords] Coordinates from OpenStreetMap: the guesthouse in OSM (まごころ); the old point was 4.4 km away (2-m4, 250 m rule).",
+  "notes": "Price band set to premium by hand (page price would give luxury) - check in 2-m4. Listing tagline from stay.html: Spirited Away · One Group · 190-Year-Old Farmhouse Page tags: Spirited Away, Kominka Official site on page: www.magokoro2022kami.com anime_ids and location_ids are filled in 2-m3 and 2-m6. [coords] Coordinates from OpenStreetMap: the guesthouse in OSM (まごころ); the old point was 4.4 km away (2-m4, 250 m rule). Guest rating: Google Maps 4.9 of 5 with 30 reviews (Agoda has no rating), entered by Samin in the removed_no_rating sheet; stored on the 10-point scale (x2).",
+  "guest_rating": {
+    "platform": "Google",
+    "score": 9.8,
+    "reviews": 30,
+    "source_url": "https://www.google.com/maps/place/Magokoro+Guesthouse+and+Restaurant+%28only+with+reseveration%29/@35.4091549,137.97602229999998,17z/data=!3m1!4b1!4m6!3m5!1s0x601b7d5796f73dc9:0x94587803c58fc24f!8m2!3d35.4091549!4d137.97602229999998!16s%2Fg%2F11tcw301jz?hl=en"
+  },
   "base_score": {
     "D": 33,
     "C": 1,
     "A": 20,
     "F": 0,
-    "R": 0,
-    "total": 54,
-    "computed_on": "2026-12-17"
-  },
-  "planner_eligible": false,
-  "planner_hidden_reason": "No guest rating or review count (Samin 2026-12-17): hidden from the planner, still shown on the public site."
+    "R": 10,
+    "total": 64.1,
+    "computed_on": "2026-12-23"
+  }
 }

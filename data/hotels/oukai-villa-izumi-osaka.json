@@ -1,0 +1,78 @@
+{
+  "id": "oukai-villa-izumi-osaka",
+  "type": "hotel",
+  "country": "JP",
+  "status": "verified",
+  "sources": [
+    {
+      "url": "https://www.agoda.com/sakura-traditional-japanese-hotel/hotel/osaka-jp.html",
+      "supports": "Agoda: photos/rating/rules/times|Maps: address/location/open status|site: hotel info/policies|Booking: pet/child rules",
+      "accessed": "2026-12-22"
+    },
+    {
+      "url": "https://www.google.com/maps/place/Oukai+Villa+Izumi/@34.4140389,135.4910581,17z/data=!3m1!4b1!4m6!3m5!1s0x6000d3cbb5295555:0x93447196a9ed5bba!8m2!3d34.4140389!4d135.4910581!16s%2Fg%2F11h0v0003h?hl=en",
+      "supports": "Agoda: photos/rating/rules/times|Maps: address/location/open status|site: hotel info/policies|Booking: pet/child rules",
+      "accessed": "2026-12-22"
+    },
+    {
+      "url": "http://www.oukaivilla.com/",
+      "supports": "Agoda: photos/rating/rules/times|Maps: address/location/open status|site: hotel info/policies|Booking: pet/child rules",
+      "accessed": "2026-12-22"
+    },
+    {
+      "url": "https://www.booking.com/hotel/jp/sakura-traditional-japanese.html",
+      "supports": "Agoda: photos/rating/rules/times|Maps: address/location/open status|site: hotel info/policies|Booking: pet/child rules",
+      "accessed": "2026-12-22"
+    }
+  ],
+  "verified_by": "Samin (delegated to Claude)",
+  "verified_on": "2026-12-22",
+  "updated": "2026-12-22",
+  "notes": "Check-in from 15:00 / check-out until 11:00 (Agoda). 23.83 km from centre. Agoda lists pets as not allowed. Booking.com also states pets are not allowed. Agoda plan check: Cottage with Garden View (Max 2 adults); children are accepted on the checked plan; children must use an extra bed on the checked plan. Booking.com checked; Trip.com unmatched. Extra point: strong ryokan",
+  "name_en": "Oukai Villa Izumi Osaka",
+  "categories": [
+    "anime-pilgrimage",
+    "ryokan"
+  ],
+  "prefecture": "Wakayama",
+  "city": "Koya",
+  "lat": 34.4140389,
+  "lng": 135.4910581,
+  "coord_source": "maps-link",
+  "agoda_hotel_id": 2175354,
+  "guest_rating": {
+    "platform": "Agoda",
+    "score": 9.3,
+    "reviews": 207,
+    "source_url": "https://www.agoda.com/sakura-traditional-japanese-hotel/hotel/osaka-jp.html"
+  },
+  "booking": {
+    "booking_url": null,
+    "agoda_url": "https://www.agoda.com/sakura-traditional-japanese-hotel/hotel/osaka-jp.html",
+    "trip_url": null,
+    "hotels_url": null
+  },
+  "anime_ids": [],
+  "listed_on_stay": false,
+  "pet_friendly": false,
+  "allows_children": true,
+  "is_capsule": false,
+  "children_note": "Agoda states children older than 4 years are welcome. Agoda adds: children aged 4-5 stay free when sharing existing bedding; extra beds may be requested from the property with possible extra charges. Booking.com states children aged 6 and above are charged as adults.",
+  "gender_policy": "mixed",
+  "cluster_scores": [
+    {
+      "cluster_id": "c054",
+      "extra_direct": false,
+      "extra_points": 3
+    }
+  ],
+  "base_score": {
+    "D": 23.1,
+    "C": 0,
+    "A": 0,
+    "F": 0,
+    "R": 13.6,
+    "total": 36.7,
+    "computed_on": "2026-12-22"
+  }
+}

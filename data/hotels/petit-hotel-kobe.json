@@ -1,0 +1,75 @@
+{
+  "id": "petit-hotel-kobe",
+  "type": "hotel",
+  "country": "JP",
+  "status": "verified",
+  "sources": [
+    {
+      "url": "https://www.agoda.com/petit-hotel-kobe/hotel/kobe-jp.html",
+      "supports": "Agoda: photos/rating/rules/times|Maps: address/location/open status|Booking: pet/child rules",
+      "accessed": "2026-12-22"
+    },
+    {
+      "url": "https://www.google.com/maps/place/Petit+Hotel+Kobe/@34.6784795,135.1717774,17z/data=!3m1!4b1!4m6!3m5!1s0x60008f000a4c3f73:0x63f975bfe599d0d4!8m2!3d34.6784795!4d135.1717774!16s%2Fg%2F11xfxs_jsg?hl=en",
+      "supports": "Agoda: photos/rating/rules/times|Maps: address/location/open status|Booking: pet/child rules",
+      "accessed": "2026-12-22"
+    },
+    {
+      "url": "https://www.booking.com/hotel/jp/petit-kobe.html",
+      "supports": "Agoda: photos/rating/rules/times|Maps: address/location/open status|Booking: pet/child rules",
+      "accessed": "2026-12-22"
+    }
+  ],
+  "verified_by": "Samin (delegated to Claude)",
+  "verified_on": "2026-12-22",
+  "updated": "2026-12-22",
+  "notes": "Check-in from 15:00 / check-out until 11:00 (Agoda). 19.33 km from centre. Agoda and Booking.com state pets are not allowed. Agoda plan: Double Room (Max 2 adults); property rule bars children.. Booking.com checked; Trip.com unmatched. No usable official site on Maps. Extra point: ordinary hotel",
+  "name_en": "Petit hotel Kobe",
+  "categories": [
+    "anime-pilgrimage",
+    "general"
+  ],
+  "prefecture": "Hyogo",
+  "city": "Awaji",
+  "lat": 34.6784795,
+  "lng": 135.1717774,
+  "coord_source": "maps-link",
+  "agoda_hotel_id": 75148334,
+  "guest_rating": {
+    "platform": "Agoda",
+    "score": 8.2,
+    "reviews": 544,
+    "source_url": "https://www.agoda.com/petit-hotel-kobe/hotel/kobe-jp.html"
+  },
+  "booking": {
+    "booking_url": null,
+    "agoda_url": "https://www.agoda.com/petit-hotel-kobe/hotel/kobe-jp.html",
+    "trip_url": null,
+    "hotels_url": null
+  },
+  "anime_ids": [
+    "naruto"
+  ],
+  "listed_on_stay": false,
+  "pet_friendly": false,
+  "allows_children": false,
+  "is_capsule": false,
+  "children_note": "Agoda states that children are not allowed at this property. Booking.com lists children as not allowed. Booking.com lists cribs and extra beds as unavailable.",
+  "gender_policy": "mixed",
+  "cluster_scores": [
+    {
+      "cluster_id": "c059",
+      "extra_direct": false,
+      "extra_points": 0
+    }
+  ],
+  "base_score": {
+    "D": 25.3,
+    "C": 0,
+    "A": 0,
+    "F": 0,
+    "R": 9.4,
+    "total": 34.8,
+    "computed_on": "2026-12-22"
+  }
+}

@@ -17,7 +17,7 @@
   ],
   "verified_by": "Samin",
   "verified_on": "2026-12-03",
-  "updated": "2026-12-05",
+  "updated": "2026-12-21",
   "name_en": "The Millennials Shibuya",
   "name_jp": "",
   "categories": [
@@ -80,15 +80,20 @@
     }
   ],
   "notes": "Access (from page): Shibuya Station — 6-minute walk Listing tagline from stay.html: Smart Pod · Capsule/Cyberpunk · Shibuya Gender policy (from page): Mixed — men and women welcome · Ages 20+ only Page tags: Shibuya · Mixed anime_ids and location_ids are filled in 2-m3 and 2-m6. [coords] Coordinates from OpenStreetMap; Google Maps agrees within 6 m (2-m4 check).",
+  "planner_hidden_reason": "No guest rating or review count (Samin 2026-12-17): hidden from the planner, still shown on the public site.",
+  "guest_rating": {
+    "platform": "Agoda",
+    "score": 9,
+    "reviews": 6076,
+    "source_url": "https://www.agoda.com/the-millennials-shibuya/hotel/tokyo-jp.html"
+  },
   "base_score": {
     "D": 37.5,
     "C": 25.4,
     "A": 15.2,
     "F": 0,
-    "R": 0,
-    "total": 78.1,
-    "computed_on": "2026-12-17"
-  },
-  "planner_eligible": false,
-  "planner_hidden_reason": "No guest rating or review count (Samin 2026-12-17): hidden from the planner, still shown on the public site."
+    "R": 10.9,
+    "total": 89,
+    "computed_on": "2026-12-21"
+  }
 }

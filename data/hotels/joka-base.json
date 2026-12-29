@@ -1,0 +1,85 @@
+{
+  "id": "joka-base",
+  "type": "hotel",
+  "country": "JP",
+  "status": "verified",
+  "sources": [
+    {
+      "url": "https://www.agoda.com/joka-base-h76115429/hotel/hamamatsu-jp.html",
+      "supports": "Agoda: rooms/photos/rating/rules/times|Maps: address/category/location/open status|property site: hotel info and policies|Booking.com: house rules/pet/child rules|Trip.com: pet/child rules",
+      "accessed": "2026-12-24"
+    },
+    {
+      "url": "https://www.google.com/maps/place/JOKA+BASE/@34.774065199999995,138.01486459999998,17z/data=!3m1!4b1!4m6!3m5!1s0x601af90041d1ce7d:0x7d677df8808936dc!8m2!3d34.774065199999995!4d138.01486459999998!16s%2Fg%2F11vm0n_33p?hl=en",
+      "supports": "Agoda: rooms/photos/rating/rules/times|Maps: address/category/location/open status|property site: hotel info and policies|Booking.com: house rules/pet/child rules|Trip.com: pet/child rules",
+      "accessed": "2026-12-24"
+    },
+    {
+      "url": "https://kakegawa-lb.jp/problem_solving/3190/",
+      "supports": "Agoda: rooms/photos/rating/rules/times|Maps: address/category/location/open status|property site: hotel info and policies|Booking.com: house rules/pet/child rules|Trip.com: pet/child rules",
+      "accessed": "2026-12-24"
+    },
+    {
+      "url": "https://www.booking.com/hotel/jp/gua-chuan-cheng-biyunowu-shang-terasufu-ki-joka-base-jrgua-chuan-yi-zhi-jin-tu-b.html?lang=en-us",
+      "supports": "Agoda: rooms/photos/rating/rules/times|Maps: address/category/location/open status|property site: hotel info and policies|Booking.com: house rules/pet/child rules|Trip.com: pet/child rules",
+      "accessed": "2026-12-24"
+    },
+    {
+      "url": "https://www.trip.com/hotels/kakegawa-hotel-detail-129930777/joka-base",
+      "supports": "Agoda: rooms/photos/rating/rules/times|Maps: address/category/location/open status|property site: hotel info and policies|Booking.com: house rules/pet/child rules|Trip.com: pet/child rules",
+      "accessed": "2026-12-24"
+    }
+  ],
+  "verified_by": "Samin (delegated to Claude)",
+  "verified_on": "2026-12-24",
+  "updated": "2026-12-24",
+  "notes": "Check-in from 15:00 / check-out until 10:00 (Agoda). 7.32 km from centre. Agoda lists pets as not allowed. Booking.com also states pets are not allowed. Agoda plan check: no bookable plan returned. Booking.com and Trip.com checked. Agoda live recheck 2026-12-24: 9.3/22 reviews. Extra point: unverified",
+  "name_en": "JOKA BASE",
+  "categories": [
+    "anime-pilgrimage",
+    "general"
+  ],
+  "prefecture": "Shizuoka",
+  "city": "Kakegawa",
+  "lat": 34.774065199999995,
+  "lng": 138.01486459999998,
+  "coord_source": "maps-link",
+  "agoda_hotel_id": 76251385,
+  "guest_rating": {
+    "platform": "Agoda",
+    "score": 9.3,
+    "reviews": 22,
+    "source_url": "https://www.agoda.com/joka-base-h76115429/hotel/hamamatsu-jp.html"
+  },
+  "booking": {
+    "booking_url": null,
+    "agoda_url": "https://www.agoda.com/joka-base-h76115429/hotel/hamamatsu-jp.html",
+    "trip_url": null,
+    "hotels_url": null
+  },
+  "anime_ids": [
+    "hyouka"
+  ],
+  "listed_on_stay": false,
+  "pet_friendly": false,
+  "allows_children": true,
+  "is_capsule": false,
+  "children_note": "Agoda lists children of any age as welcome. Booking.com states children aged 3 and above are charged as adults. Booking.com lists cribs and extra beds as unavailable. Trip.com: Children between 0 and 2 years old can stay for free if no extra bed is needed.",
+  "gender_policy": "mixed",
+  "cluster_scores": [
+    {
+      "cluster_id": "c049",
+      "extra_direct": false,
+      "extra_points": 0
+    }
+  ],
+  "base_score": {
+    "D": 31.3,
+    "C": 0.6,
+    "A": 20,
+    "F": 0,
+    "R": 8.8,
+    "total": 60.7,
+    "computed_on": "2026-12-24"
+  }
+}

@@ -1,0 +1,93 @@
+{
+  "id": "koyasan-guesthouse-kokuu",
+  "type": "hotel",
+  "country": "JP",
+  "status": "verified",
+  "sources": [
+    {
+      "url": "https://www.agoda.com/koyasan-guesthouse-kokuu/hotel/koya-jp.html",
+      "supports": "Agoda: photos/rating/rules/times|Maps: address/location/open status|site: hotel info/policies|site: pet/child rules|site: pet/child rules|Booking: pet/child rules|Trip: pet/child rules",
+      "accessed": "2026-12-22"
+    },
+    {
+      "url": "https://www.google.com/maps/place/Koyasan+Guest+House+Kokuu/@34.2159604,135.6065796,17z/data=!3m1!4b1!4m6!3m5!1s0x6006d898bfcea27b:0x39b18959bd6c8413!8m2!3d34.2159604!4d135.6065796!16s%2Fg%2F1hd_n6rc6?hl=en",
+      "supports": "Agoda: photos/rating/rules/times|Maps: address/location/open status|site: hotel info/policies|site: pet/child rules|site: pet/child rules|Booking: pet/child rules|Trip: pet/child rules",
+      "accessed": "2026-12-22"
+    },
+    {
+      "url": "https://koyasanguesthouse.com/en/",
+      "supports": "Agoda: photos/rating/rules/times|Maps: address/location/open status|site: hotel info/policies|site: pet/child rules|site: pet/child rules|Booking: pet/child rules|Trip: pet/child rules",
+      "accessed": "2026-12-22"
+    },
+    {
+      "url": "https://koyasanguesthouse.com/",
+      "supports": "Agoda: photos/rating/rules/times|Maps: address/location/open status|site: hotel info/policies|site: pet/child rules|site: pet/child rules|Booking: pet/child rules|Trip: pet/child rules",
+      "accessed": "2026-12-22"
+    },
+    {
+      "url": "https://koyasanguesthouse.com/en/news/278/",
+      "supports": "Agoda: photos/rating/rules/times|Maps: address/location/open status|site: hotel info/policies|site: pet/child rules|site: pet/child rules|Booking: pet/child rules|Trip: pet/child rules",
+      "accessed": "2026-12-22"
+    },
+    {
+      "url": "https://www.booking.com/hotel/jp/koyasasan-guesthouse-kokuu.html",
+      "supports": "Agoda: photos/rating/rules/times|Maps: address/location/open status|site: hotel info/policies|site: pet/child rules|site: pet/child rules|Booking: pet/child rules|Trip: pet/child rules",
+      "accessed": "2026-12-22"
+    },
+    {
+      "url": "https://www.trip.com/hotels/koya-hotel-detail-10532530/koyasan-guesthouse-kokuu",
+      "supports": "Agoda: photos/rating/rules/times|Maps: address/location/open status|site: hotel info/policies|site: pet/child rules|site: pet/child rules|Booking: pet/child rules|Trip: pet/child rules",
+      "accessed": "2026-12-22"
+    }
+  ],
+  "verified_by": "Samin (delegated to Claude)",
+  "verified_on": "2026-12-22",
+  "updated": "2026-12-22",
+  "notes": "Check-in from 15:00 / check-out until 10:00 (Agoda). 2.12 km from centre. Agoda house rules state that pets are not allowed. Booking.com also states pets are not allowed. Trip.com also states pets are not allowed. Agoda plan check: Double Room with Shared Bathroom (Max 2 adults); children are accepted on the checked plan; children must use an extra bed on the checked plan. Booking.com and Trip.com checked. Extra point: capsule hotel|design theme",
+  "name_en": "Koyasan Guesthouse Kokuu",
+  "categories": [
+    "anime-pilgrimage",
+    "capsule-cyberpunk",
+    "character-themed"
+  ],
+  "prefecture": "Wakayama",
+  "city": "Koya",
+  "lat": 34.2159604,
+  "lng": 135.6065796,
+  "coord_source": "maps-link",
+  "agoda_hotel_id": 2599079,
+  "guest_rating": {
+    "platform": "Agoda",
+    "score": 9.4,
+    "reviews": 1021,
+    "source_url": "https://www.agoda.com/koyasan-guesthouse-kokuu/hotel/koya-jp.html"
+  },
+  "booking": {
+    "booking_url": null,
+    "agoda_url": "https://www.agoda.com/koyasan-guesthouse-kokuu/hotel/koya-jp.html",
+    "trip_url": null,
+    "hotels_url": null
+  },
+  "anime_ids": [],
+  "listed_on_stay": false,
+  "pet_friendly": false,
+  "is_capsule": true,
+  "children_note": "Capsule/hostel. Agoda lists children as allowed, but capsule and hostel child policies are unreliable: confirm with the property before booking a child.",
+  "gender_policy": "mixed",
+  "cluster_scores": [
+    {
+      "cluster_id": "c054",
+      "extra_direct": false,
+      "extra_points": 3
+    }
+  ],
+  "base_score": {
+    "D": 33.9,
+    "C": 1.3,
+    "A": 4,
+    "F": 0,
+    "R": 14.6,
+    "total": 53.8,
+    "computed_on": "2026-12-22"
+  }
+}

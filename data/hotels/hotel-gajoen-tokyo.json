@@ -68,19 +68,25 @@
   "base_score": {
     "D": 28.1,
     "C": 16.8,
-    "A": 14.7,
+    "A": 16.9,
     "F": 0,
-    "R": 0,
-    "total": 59.6,
-    "computed_on": "2026-12-17"
+    "R": 10.2,
+    "total": 72,
+    "computed_on": "2026-12-21"
   },
   "planner_eligible": false,
-  "planner_hidden_reason": "Temporarily closed (Samin 2026-12-29). Anime link confirmed; re-enable when it reopens. Also no guest rating (Samin 2026-12-17).",
+  "planner_hidden_reason": "Temporarily closed (Samin 2026-12-29). Anime link confirmed; re-enable when it reopens.",
   "cluster_scores": [
     {
       "cluster_id": "c015",
       "extra_direct": true,
       "extra_points": 9
     }
-  ]
+  ],
+  "guest_rating": {
+    "platform": "Agoda",
+    "score": 9.3,
+    "reviews": 100,
+    "source_url": "https://www.agoda.com/hotel-gajoen-tokyo/hotel/tokyo-jp.html"
+  }
 }

@@ -1,0 +1,80 @@
+{
+  "id": "takasakiekimae-plaza-hotel-bbh-hotel-group",
+  "type": "hotel",
+  "country": "JP",
+  "status": "verified",
+  "sources": [
+    {
+      "url": "https://www.agoda.com/takasaki-ekimae-plaza/hotel/takasaki-jp.html",
+      "supports": "Agoda: rooms/photos/rating/rules/times|Maps: address/category/location/open status|property site: hotel info and policies|Booking.com: house rules/pet/child rules",
+      "accessed": "2026-12-22"
+    },
+    {
+      "url": "https://www.google.com/maps/place/Takasaki+Ekimae+Plaza+Hotel/@36.3246633,139.0086641,17z/data=!3m1!4b1!4m6!3m5!1s0x601e928285fa294d:0xdb23dfedc60a8502!8m2!3d36.3246633!4d139.0086641!16s%2Fg%2F1tfbszlv?hl=en",
+      "supports": "Agoda: rooms/photos/rating/rules/times|Maps: address/category/location/open status|property site: hotel info and policies|Booking.com: house rules/pet/child rules",
+      "accessed": "2026-12-22"
+    },
+    {
+      "url": "https://breezbay-group.com/takasaki-ph/",
+      "supports": "Agoda: rooms/photos/rating/rules/times|Maps: address/category/location/open status|property site: hotel info and policies|Booking.com: house rules/pet/child rules",
+      "accessed": "2026-12-22"
+    },
+    {
+      "url": "https://www.booking.com/hotel/jp/takasaki-station-plaza.html?lang=en-us",
+      "supports": "Agoda: rooms/photos/rating/rules/times|Maps: address/category/location/open status|property site: hotel info and policies|Booking.com: house rules/pet/child rules",
+      "accessed": "2026-12-22"
+    }
+  ],
+  "verified_by": "Samin (delegated to Claude)",
+  "verified_on": "2026-12-22",
+  "updated": "2026-12-22",
+  "notes": "Check-in from 15:00 / check-out until 10:00 (Agoda). 20.79 km from centre. Agoda lists pets as not allowed. Booking.com also states pets are not allowed. Agoda plan check: no bookable plan returned. Booking.com checked; Trip.com unmatched. Extra point: ordinary hotel",
+  "name_en": "Takasakiekimae Plaza Hotel - BBH Hotel Group",
+  "categories": [
+    "anime-pilgrimage",
+    "general"
+  ],
+  "prefecture": "Gunma",
+  "city": "Shibukawa",
+  "lat": 36.3246633,
+  "lng": 139.0086641,
+  "coord_source": "maps-link",
+  "agoda_hotel_id": 19748551,
+  "guest_rating": {
+    "platform": "Agoda",
+    "score": 7.1,
+    "reviews": 82,
+    "source_url": "https://www.agoda.com/takasaki-ekimae-plaza/hotel/takasaki-jp.html"
+  },
+  "booking": {
+    "booking_url": null,
+    "agoda_url": "https://www.agoda.com/takasaki-ekimae-plaza/hotel/takasaki-jp.html",
+    "trip_url": null,
+    "hotels_url": null
+  },
+  "anime_ids": [
+    "spirited-away"
+  ],
+  "listed_on_stay": false,
+  "pet_friendly": false,
+  "allows_children": true,
+  "is_capsule": false,
+  "children_note": "Agoda lists children of any age as welcome (infants under 1 stay free sharing existing bedding; ages 1 and older count as adults and require an extra bed at a charge). The property site requires a parental consent form for unaccompanied minors and does not accept unaccompanied guests through junior high school. Booking.com lists children as not allowed. Booking.com lists cribs and extra beds as unavailable.",
+  "gender_policy": "mixed",
+  "cluster_scores": [
+    {
+      "cluster_id": "c050",
+      "extra_direct": false,
+      "extra_points": 0
+    }
+  ],
+  "base_score": {
+    "D": 24.6,
+    "C": 0,
+    "A": 0,
+    "F": 0,
+    "R": 3.9,
+    "total": 28.5,
+    "computed_on": "2026-12-22"
+  }
+}

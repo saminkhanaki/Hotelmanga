@@ -1,0 +1,86 @@
+{
+  "id": "kiyokawa-guest-house",
+  "type": "hotel",
+  "country": "JP",
+  "status": "verified",
+  "sources": [
+    {
+      "url": "https://www.agoda.com/h47639861/hotel/okutama-jp.html",
+      "supports": "Agoda property page: rooms, photos, rating, house rules and times|Maps place page: address, category, location and open status|property site: hotel information and policy pages|property site: pet and children rules|property site: pet and children rules",
+      "accessed": "2026-12-22"
+    },
+    {
+      "url": "https://www.google.com/maps/place/Kiyokawa+Guest+House/@35.8077071,139.09659449999998,17z/data=!3m1!4b1!4m6!3m5!1s0x60193769f97d176d:0x662332566706c18e!8m2!3d35.8077071!4d139.09659449999998!16s%2Fg%2F11j6g0ncqp?hl=en",
+      "supports": "Agoda property page: rooms, photos, rating, house rules and times|Maps place page: address, category, location and open status|property site: hotel information and policy pages|property site: pet and children rules|property site: pet and children rules",
+      "accessed": "2026-12-22"
+    },
+    {
+      "url": "https://kiyokawa.okutama.town/",
+      "supports": "Agoda property page: rooms, photos, rating, house rules and times|Maps place page: address, category, location and open status|property site: hotel information and policy pages|property site: pet and children rules|property site: pet and children rules",
+      "accessed": "2026-12-22"
+    },
+    {
+      "url": "https://kiyokawa.okutama.town/rooms/",
+      "supports": "Agoda property page: rooms, photos, rating, house rules and times|Maps place page: address, category, location and open status|property site: hotel information and policy pages|property site: pet and children rules|property site: pet and children rules",
+      "accessed": "2026-12-22"
+    },
+    {
+      "url": "https://kiyokawa.okutama.town/access/",
+      "supports": "Agoda property page: rooms, photos, rating, house rules and times|Maps place page: address, category, location and open status|property site: hotel information and policy pages|property site: pet and children rules|property site: pet and children rules",
+      "accessed": "2026-12-22"
+    }
+  ],
+  "verified_by": "Samin (delegated to Claude)",
+  "verified_on": "2026-12-22",
+  "updated": "2026-12-22",
+  "notes": "Check-in from 16:00 / check-out until 11:00 (Agoda). 14.75 km from centre. Agoda lists pets as not allowed. Agoda plan check: Bunk Bed in Male Dormitory Room (Max 1 adult); children are accepted on the checked plan; children must use an extra bed on the checked plan. Agoda rating 9.2 from 199 reviews. Booking.com and Trip.com property pages did not return a usable matching page when checked. Photo evidence: Curtained wooden bunk cabins, futons, a tatami room with shoji and a wooden corridor are shown.. Extra point: strong ryokan|capsule hotel",
+  "name_en": "Kiyokawa Guest House",
+  "categories": [
+    "anime-pilgrimage",
+    "capsule-cyberpunk",
+    "ryokan"
+  ],
+  "prefecture": "Tokyo",
+  "city": "Okutama",
+  "lat": 35.8077071,
+  "lng": 139.09659449999998,
+  "coord_source": "maps-link",
+  "agoda_hotel_id": 47639861,
+  "guest_rating": {
+    "platform": "Agoda",
+    "score": 9.2,
+    "reviews": 200,
+    "source_url": "https://www.agoda.com/h47639861/hotel/okutama-jp.html"
+  },
+  "booking": {
+    "booking_url": null,
+    "agoda_url": "https://www.agoda.com/h47639861/hotel/okutama-jp.html",
+    "trip_url": null,
+    "hotels_url": null
+  },
+  "anime_ids": [
+    "demon-slayer"
+  ],
+  "listed_on_stay": false,
+  "pet_friendly": false,
+  "allows_children": null,
+  "is_capsule": true,
+  "children_note": "Agoda states children older than 7 years are welcome.",
+  "gender_policy": "mixed",
+  "cluster_scores": [
+    {
+      "cluster_id": "c045",
+      "extra_direct": false,
+      "extra_points": 5
+    }
+  ],
+  "base_score": {
+    "D": 35.5,
+    "C": 0,
+    "A": 0,
+    "F": 0,
+    "R": 11.1,
+    "total": 46.7,
+    "computed_on": "2026-12-22"
+  }
+}

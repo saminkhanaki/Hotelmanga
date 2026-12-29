@@ -17,7 +17,7 @@
   ],
   "verified_by": "Samin",
   "verified_on": "2026-12-03",
-  "updated": "2026-12-05",
+  "updated": "2026-12-21",
   "name_en": "Shiroyamakan",
   "name_jp": "白山館",
   "categories": [
@@ -60,15 +60,20 @@
     }
   ],
   "notes": "No price line on the page: price band estimated from the hotel type on the page - check in 2-m4. Access (from page): 1 min from Shirakawa-go Bus Terminal · Bus from Kanazawa ~60 min · Takayama ~50 min Listing tagline from stay.html: Higurashi When They Cry · Real Hinamizawa Page tags: Higurashi · UNESCO anime_ids and location_ids are filled in 2-m3 and 2-m6. [coords] Coordinates from OpenStreetMap: the inn's building in OSM (unnamed), 8 m from where the hotel's name search puts it; the old point was 2 km away (2-m4, 250 m rule).",
+  "planner_hidden_reason": "No guest rating or review count (Samin 2026-12-17): hidden from the planner, still shown on the public site.",
+  "guest_rating": {
+    "platform": "Agoda",
+    "score": 9.7,
+    "reviews": 1200,
+    "source_url": "https://www.agoda.com/shiroyamakan/hotel/takayama-jp.html"
+  },
   "base_score": {
     "D": 30.1,
     "C": 1.5,
     "A": 20,
     "F": 0,
-    "R": 0,
-    "total": 51.6,
-    "computed_on": "2026-12-17"
-  },
-  "planner_eligible": false,
-  "planner_hidden_reason": "No guest rating or review count (Samin 2026-12-17): hidden from the planner, still shown on the public site."
+    "R": 15,
+    "total": 66.6,
+    "computed_on": "2026-12-21"
+  }
 }

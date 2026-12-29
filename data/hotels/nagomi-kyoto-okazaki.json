@@ -1,0 +1,80 @@
+{
+  "id": "nagomi-kyoto-okazaki",
+  "type": "hotel",
+  "country": "JP",
+  "status": "verified",
+  "sources": [
+    {
+      "url": "https://www.agoda.com/kyoto-okazaki-machiya-nagomi_3/hotel/kyoto-jp.html",
+      "supports": "Agoda: photos/rating/rules|Maps: address/open status|site: hotel info|site: policy rules",
+      "accessed": "2026-12-22"
+    },
+    {
+      "url": "https://www.google.com/maps/place/Kyoto+Okazaki+Machiya+%22NAGOMI%22/@35.010341499999996,135.7869939,17z/data=!3m1!4b1!4m6!3m5!1s0x600108de25240001:0xb054cbc4bc1047ef!8m2!3d35.010341499999996!4d135.7869939!16s%2Fg%2F11d_vc76tn?hl=en",
+      "supports": "Agoda: photos/rating/rules|Maps: address/open status|site: hotel info|site: policy rules",
+      "accessed": "2026-12-22"
+    },
+    {
+      "url": "https://www.machiya-nagomi.kyoto/okazaki/",
+      "supports": "Agoda: photos/rating/rules|Maps: address/open status|site: hotel info|site: policy rules",
+      "accessed": "2026-12-22"
+    },
+    {
+      "url": "https://www.machiya-nagomi.kyoto/okazaki/faq/",
+      "supports": "Agoda: photos/rating/rules|Maps: address/open status|site: hotel info|site: policy rules",
+      "accessed": "2026-12-22"
+    }
+  ],
+  "verified_by": "Samin (delegated to Claude)",
+  "verified_on": "2026-12-22",
+  "updated": "2026-12-22",
+  "notes": "Check-in from 15:00 / check-out until 10:00 (Agoda). 4.45 km from centre. The property site states pets are not accepted for stays; the property-site rule is used. Agoda plan: Take (Max 2 adults); children are accepted on the checked plan; Booking.com and Trip.com unmatched. Property site checked. Extra point: strong ryokan",
+  "name_en": "\"NAGOMI\"Kyoto Okazaki",
+  "categories": [
+    "anime-pilgrimage",
+    "ryokan"
+  ],
+  "prefecture": "Kyoto",
+  "city": "Kyoto",
+  "lat": 35.010341499999996,
+  "lng": 135.7869939,
+  "coord_source": "maps-link",
+  "agoda_hotel_id": 92800045,
+  "guest_rating": {
+    "platform": "Agoda",
+    "score": 8.8,
+    "reviews": 374,
+    "source_url": "https://www.agoda.com/kyoto-okazaki-machiya-nagomi_3/hotel/kyoto-jp.html"
+  },
+  "booking": {
+    "booking_url": null,
+    "agoda_url": "https://www.agoda.com/kyoto-okazaki-machiya-nagomi_3/hotel/kyoto-jp.html",
+    "trip_url": null,
+    "hotels_url": null
+  },
+  "anime_ids": [
+    "k-on"
+  ],
+  "listed_on_stay": false,
+  "pet_friendly": false,
+  "allows_children": true,
+  "is_capsule": false,
+  "children_note": "Agoda lists children of any age as welcome.",
+  "gender_policy": "mixed",
+  "cluster_scores": [
+    {
+      "cluster_id": "c064",
+      "extra_direct": false,
+      "extra_points": 3
+    }
+  ],
+  "base_score": {
+    "D": 32.6,
+    "C": 15.7,
+    "A": 10.5,
+    "F": 0,
+    "R": 12,
+    "total": 70.8,
+    "computed_on": "2026-12-22"
+  }
+}

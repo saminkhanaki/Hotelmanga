@@ -1,0 +1,85 @@
+{
+  "id": "shihoro-spa-plaza-ryokufu",
+  "type": "hotel",
+  "country": "JP",
+  "status": "verified",
+  "sources": [
+    {
+      "url": "https://www.agoda.com/shihoro-spa-plaza-ryokufu-h15348738/hotel/tokachi-jp.html",
+      "supports": "Agoda: photos/rating/rules/times|Maps: address/location/open status|site: hotel info/policies|site: pet/child rules|site: pet/child rules",
+      "accessed": "2026-12-24"
+    },
+    {
+      "url": "https://www.google.com/maps/place/Shihoro+Onsen+Plaza+Ryokufu/@43.1383642,143.3677049,17z/data=!3m1!4b1!4m6!3m5!1s0x5f7306f462b9e76d:0x15ae4814de8ee9e5!8m2!3d43.1383642!4d143.3677049!16s%2Fg%2F1tdrx3d8?hl=en",
+      "supports": "Agoda: photos/rating/rules/times|Maps: address/location/open status|site: hotel info/policies|site: pet/child rules|site: pet/child rules",
+      "accessed": "2026-12-24"
+    },
+    {
+      "url": "https://www.shihoro-spa.co.jp/",
+      "supports": "Agoda: photos/rating/rules/times|Maps: address/location/open status|site: hotel info/policies|site: pet/child rules|site: pet/child rules",
+      "accessed": "2026-12-24"
+    },
+    {
+      "url": "https://www.shihoro-spa.co.jp/room",
+      "supports": "Agoda: photos/rating/rules/times|Maps: address/location/open status|site: hotel info/policies|site: pet/child rules|site: pet/child rules",
+      "accessed": "2026-12-24"
+    },
+    {
+      "url": "https://www.shihoro-spa.co.jp/stay",
+      "supports": "Agoda: photos/rating/rules/times|Maps: address/location/open status|site: hotel info/policies|site: pet/child rules|site: pet/child rules",
+      "accessed": "2026-12-24"
+    }
+  ],
+  "verified_by": "Samin (delegated to Claude)",
+  "verified_on": "2026-12-24",
+  "updated": "2026-12-24",
+  "notes": "Check-in from 15:00 / check-out until 10:00 (Agoda). 25.83 km from centre. Agoda lists pets as not allowed. Agoda plan check: Maisonette, Mountain view, Non-smoking (Four room beds) (Max 2 adults); children are accepted on the checked plan; children must use an extra bed on the checked plan. Booking.com and Trip.com unmatched. Agoda live recheck 2026-12-24: 9.3/352 reviews. Extra point: ordinary hotel",
+  "name_en": "Shihoro Spa Plaza Ryokufu",
+  "categories": [
+    "anime-pilgrimage",
+    "general"
+  ],
+  "prefecture": "Hokkaido",
+  "city": "Kamishihoro",
+  "lat": 43.1383642,
+  "lng": 143.3677049,
+  "coord_source": "maps-link",
+  "agoda_hotel_id": 93123390,
+  "guest_rating": {
+    "platform": "Agoda",
+    "score": 9.3,
+    "reviews": 352,
+    "source_url": "https://www.agoda.com/shihoro-spa-plaza-ryokufu-h15348738/hotel/tokachi-jp.html"
+  },
+  "booking": {
+    "booking_url": null,
+    "agoda_url": "https://www.agoda.com/shihoro-spa-plaza-ryokufu-h15348738/hotel/tokachi-jp.html",
+    "trip_url": null,
+    "hotels_url": null
+  },
+  "anime_ids": [
+    "spirited-away"
+  ],
+  "listed_on_stay": false,
+  "pet_friendly": false,
+  "allows_children": true,
+  "is_capsule": false,
+  "children_note": "Agoda lists children of any age as welcome. The property site gives child age bands or child rates. The property site mentions age or child conditions for baths or dining facilities.",
+  "gender_policy": "mixed",
+  "cluster_scores": [
+    {
+      "cluster_id": "c056",
+      "extra_direct": false,
+      "extra_points": 0
+    }
+  ],
+  "base_score": {
+    "D": 22.1,
+    "C": 0,
+    "A": 0,
+    "F": 0,
+    "R": 14.1,
+    "total": 36.2,
+    "computed_on": "2026-12-24"
+  }
+}

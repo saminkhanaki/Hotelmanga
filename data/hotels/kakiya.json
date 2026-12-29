@@ -13,11 +13,16 @@
       "url": "https://www.booking.com/hotel/jp/kakiya-ryokan-kamakura.en-gb.html",
       "supports": "Maps: address, category, rating and times | Booking.com: house rules",
       "accessed": "2026-12-17"
+    },
+    {
+      "url": "https://www.google.com/maps/place/Kakiya/data=!4m10!3m9!1s0x60184f03496f14a1:0xcb93f6dfaf8a2428!5m2!4m1!1i2!8m2!3d35.3096797!4d139.4912301!16s%2Fg%2F1wl4qktf!19sChIJoRRvSQNPGGARKCSKr9_2k8s?authuser=0",
+      "supports": "Google Maps place page: address and location",
+      "accessed": "2026-12-22"
     }
   ],
-  "verified_by": "Samin",
-  "verified_on": "2026-12-17",
-  "updated": "2026-12-17",
+  "verified_by": "Samin (delegated to Claude)",
+  "verified_on": "2026-12-22",
+  "updated": "2026-12-22",
   "notes": "Check-in 15:00 / check-out 10:00 (Booking.com). 0.45 km from centre. Pet policy not found on Maps or Booking.com. Extra point: ryokan",
   "name_en": "Kakiya",
   "name_jp": "かきや旅館",
@@ -55,6 +60,10 @@
       "cluster_id": "c010",
       "extra_direct": false,
       "extra_points": 2
+    },
+    {
+      "cluster_id": "c008",
+      "extra_direct": false
     }
   ],
   "base_score": {

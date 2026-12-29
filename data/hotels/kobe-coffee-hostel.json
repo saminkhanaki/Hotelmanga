@@ -1,0 +1,71 @@
+{
+  "id": "kobe-coffee-hostel",
+  "type": "hotel",
+  "country": "JP",
+  "status": "verified",
+  "sources": [
+    {
+      "url": "https://www.agoda.com/kobe-coffee-hostel/hotel/kobe-jp.html",
+      "supports": "Agoda page and Google Maps place page: address and coordinates",
+      "accessed": "2026-12-24"
+    },
+    {
+      "url": "https://www.google.com/maps/place/Kobe+coffee+hostel/@34.674439299999996,135.15861479999998,17z/data=!3m1!4b1!4m6!3m5!1s0x60008f00498f4845:0x2ce24d5248449a5c!8m2!3d34.674439299999996!4d135.15861479999998!16s%2Fg%2F11vptszrr0?hl=en",
+      "supports": "Agoda page and Google Maps place page: address and coordinates",
+      "accessed": "2026-12-24"
+    }
+  ],
+  "verified_by": "Samin (delegated to Claude)",
+  "verified_on": "2026-12-24",
+  "updated": "2026-12-24",
+  "notes": "Samin reviewed 2026-12-24: extra point 2. Agoda live 8.3/527, Google 4.2/53. Extra point: capsule hotel|ryokan|design theme",
+  "name_en": "KOBE coffee hostel",
+  "categories": [
+    "anime-pilgrimage",
+    "ryokan",
+    "character-themed"
+  ],
+  "prefecture": "Hyogo",
+  "city": "Awaji",
+  "lat": 34.674439299999996,
+  "lng": 135.15861479999998,
+  "coord_source": "maps-link",
+  "agoda_hotel_id": 98515450,
+  "guest_rating": {
+    "platform": "Agoda",
+    "score": 8.3,
+    "reviews": 527,
+    "source_url": "https://www.agoda.com/kobe-coffee-hostel/hotel/kobe-jp.html"
+  },
+  "booking": {
+    "booking_url": null,
+    "agoda_url": "https://www.agoda.com/kobe-coffee-hostel/hotel/kobe-jp.html",
+    "trip_url": null,
+    "hotels_url": null
+  },
+  "anime_ids": [
+    "naruto"
+  ],
+  "listed_on_stay": false,
+  "pet_friendly": false,
+  "allows_children": true,
+  "is_capsule": false,
+  "children_note": "Mixed capsule/traditional-room hostel. Children under 3 are not accepted. Other children cannot use the capsules and must take the traditional rooms (Samin 2026-12-24).",
+  "gender_policy": "mixed",
+  "cluster_scores": [
+    {
+      "cluster_id": "c059",
+      "extra_direct": false,
+      "extra_points": 2
+    }
+  ],
+  "base_score": {
+    "D": 25.9,
+    "C": 0,
+    "A": 0,
+    "F": 0,
+    "R": 9.9,
+    "total": 35.8,
+    "computed_on": "2026-12-24"
+  }
+}

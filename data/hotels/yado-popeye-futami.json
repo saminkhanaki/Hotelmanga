@@ -17,7 +17,7 @@
   ],
   "verified_by": "Samin",
   "verified_on": "2026-12-03",
-  "updated": "2026-12-05",
+  "updated": "2026-12-23",
   "name_en": "Yado Popeye",
   "name_jp": "海に恋する泊まれる喫茶店 ポパイ",
   "categories": [
@@ -56,16 +56,20 @@
       "source_and_licence": "Existing image of our own site; licence to be confirmed in Part 5."
     }
   ],
-  "notes": "No price line on the page: price band estimated from the hotel type on the page - check in 2-m4. Access (from page): JR Iyo-Kaminada Station (Yosan Iyonada Line) — directly in front of the building Listing tagline from stay.html: Spirited Away · The Kissaten You Sleep In Page tags: Spirited Away, Showa Retro anime_ids and location_ids are filled in 2-m3 and 2-m6. [coords] Coordinates from OpenStreetMap: the building in OSM (unnamed) where the hotel's name search puts it; the old point was 1.5 km away (2-m4, 250 m rule).",
+  "notes": "No price line on the page: price band estimated from the hotel type on the page - check in 2-m4. Access (from page): JR Iyo-Kaminada Station (Yosan Iyonada Line) — directly in front of the building Listing tagline from stay.html: Spirited Away · The Kissaten You Sleep In Page tags: Spirited Away, Showa Retro anime_ids and location_ids are filled in 2-m3 and 2-m6. [coords] Coordinates from OpenStreetMap: the building in OSM (unnamed) where the hotel's name search puts it; the old point was 1.5 km away (2-m4, 250 m rule). Guest rating: Google Maps 4.4 of 5 with 117 reviews (Agoda has no rating), entered by Samin in the removed_no_rating sheet; stored on the 10-point scale (x2).",
+  "guest_rating": {
+    "platform": "Google",
+    "score": 8.8,
+    "reviews": 117,
+    "source_url": "https://www.google.com/maps/place/%E6%B5%B7%E3%81%AB%E6%81%8B%E3%81%99%E3%82%8B%E6%B3%8A%E3%81%BE%E3%82%8C%E3%82%8B%E5%96%AB%E8%8C%B6%E5%BA%97+%E3%83%9D%E3%83%91%E3%82%A4/@33.6838891,132.6328986,17z/data=!3m1!4b1!4m6!3m5!1s0x354f8db74cc3a787:0xe67eeb38510a21f6!8m2!3d33.6838891!4d132.6328986!16s%2Fg%2F11tp4wbvnn?hl=en"
+  },
   "base_score": {
     "D": 25.4,
     "C": 0.9,
     "A": 20,
     "F": 0,
-    "R": 0,
-    "total": 46.3,
-    "computed_on": "2026-12-17"
-  },
-  "planner_eligible": false,
-  "planner_hidden_reason": "No guest rating or review count (Samin 2026-12-17): hidden from the planner, still shown on the public site."
+    "R": 10.5,
+    "total": 56.8,
+    "computed_on": "2026-12-23"
+  }
 }

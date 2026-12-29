@@ -1,0 +1,91 @@
+{
+  "id": "yanagiya",
+  "type": "hotel",
+  "country": "JP",
+  "status": "verified",
+  "sources": [
+    {
+      "url": "https://www.agoda.com/yanagiya/hotel/kofu-jp.html",
+      "supports": "Agoda: photos/rating/rules|Maps: address/open status|site: hotel info|site: policy rules|Trip: rules",
+      "accessed": "2026-12-24"
+    },
+    {
+      "url": "https://www.google.com/maps/place/Yanagiya/@35.6831551,138.54763789999998,17z/data=!3m1!4b1!4m6!3m5!1s0x601bf7ed9500851d:0x304e55cc102e934e!8m2!3d35.6831551!4d138.54763789999998!16s%2Fg%2F1vg_7c9c?hl=en",
+      "supports": "Agoda: photos/rating/rules|Maps: address/open status|site: hotel info|site: policy rules|Trip: rules",
+      "accessed": "2026-12-24"
+    },
+    {
+      "url": "https://yumurayanagiya.com/",
+      "supports": "Agoda: photos/rating/rules|Maps: address/open status|site: hotel info|site: policy rules|Trip: rules",
+      "accessed": "2026-12-24"
+    },
+    {
+      "url": "https://yumurayanagiya.com/onsen.php",
+      "supports": "Agoda: photos/rating/rules|Maps: address/open status|site: hotel info|site: policy rules|Trip: rules",
+      "accessed": "2026-12-24"
+    },
+    {
+      "url": "https://www.trip.com/hotels/kofu-hotel-detail-1497276/yanagiya",
+      "supports": "Agoda: photos/rating/rules|Maps: address/open status|site: hotel info|site: policy rules|Trip: rules",
+      "accessed": "2026-12-24"
+    }
+  ],
+  "verified_by": "Samin (delegated to Claude)",
+  "verified_on": "2026-12-24",
+  "updated": "2026-12-24",
+  "notes": "Check-in from 15:00 / check-out until 10:00 (Agoda). 61.43 km from centre. Agoda lists pets as not allowed. Trip.com also states pets are not allowed. Agoda plan: Family Room with Garden View (Max 2 adults); Trip.com checked; Booking.com unmatched. Property site checked. Agoda live recheck 2026-12-24: 8.2/210 reviews. Check-in from 15:00 / check-out until 10:00 (Agoda). 20.02 km from centre. Agoda lists pets as not allowed. Trip.com also states pets are not allowed. Agoda plan: Family Room with Garden View (Max 2 adults); Trip.com checked; Booking.com unmatched. Property site checked. Agoda live recheck 2026-12-24: 8.2/210 reviews. Extra point: ryokan",
+  "name_en": "Yanagiya",
+  "categories": [
+    "anime-pilgrimage",
+    "ryokan"
+  ],
+  "prefecture": "Nagano",
+  "city": "Iida",
+  "lat": 35.6831551,
+  "lng": 138.54763789999998,
+  "coord_source": "maps-link",
+  "agoda_hotel_id": 84895355,
+  "guest_rating": {
+    "platform": "Agoda",
+    "score": 8.2,
+    "reviews": 210,
+    "source_url": "https://www.agoda.com/yanagiya/hotel/kofu-jp.html"
+  },
+  "booking": {
+    "booking_url": null,
+    "agoda_url": "https://www.agoda.com/yanagiya/hotel/kofu-jp.html",
+    "trip_url": null,
+    "hotels_url": null
+  },
+  "anime_ids": [
+    "laid-back-camp",
+    "spirited-away"
+  ],
+  "listed_on_stay": false,
+  "pet_friendly": false,
+  "allows_children": true,
+  "is_capsule": false,
+  "children_note": "Agoda lists children of any age as welcome. Trip.com: Extra bed and crib policies may vary according to room type. Please refer to the room type details for more information.",
+  "gender_policy": "mixed",
+  "cluster_scores": [
+    {
+      "cluster_id": "c062",
+      "extra_direct": false,
+      "extra_points": 2
+    },
+    {
+      "cluster_id": "c063",
+      "extra_direct": false,
+      "extra_points": 2
+    }
+  ],
+  "base_score": {
+    "D": 25,
+    "C": 0.3,
+    "A": 20,
+    "F": 0,
+    "R": 9.1,
+    "total": 54.4,
+    "computed_on": "2026-12-24"
+  }
+}

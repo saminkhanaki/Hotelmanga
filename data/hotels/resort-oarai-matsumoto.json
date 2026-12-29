@@ -1,0 +1,75 @@
+{
+  "id": "resort-oarai-matsumoto",
+  "type": "hotel",
+  "country": "JP",
+  "status": "verified",
+  "sources": [
+    {
+      "url": "https://www.agoda.com/resort-oarai-matsumoto/hotel/mito-jp.html",
+      "supports": "Agoda: rooms/photos/house rules | Maps: address/category/location | hotel website: house rules",
+      "accessed": "2026-12-22"
+    },
+    {
+      "url": "https://www.google.com/maps/place/Resort+Oarai+Matusmoto/@36.302667,140.56228529999998,17z/data=!3m1!4b1!4m6!3m5!1s0x6022312f03a9f539:0x17dc537b92703447!8m2!3d36.302667!4d140.56228529999998!16s%2Fg%2F1td6glkb?hl=en",
+      "supports": "Agoda: rooms/photos/house rules | Maps: address/category/location | hotel website: house rules",
+      "accessed": "2026-12-22"
+    },
+    {
+      "url": "https://oarai-matsumoto.jp/",
+      "supports": "Agoda: rooms/photos/house rules | Maps: address/category/location | hotel website: house rules",
+      "accessed": "2026-12-22"
+    }
+  ],
+  "verified_by": "Samin (delegated to Claude)",
+  "verified_on": "2026-12-22",
+  "updated": "2026-12-22",
+  "notes": "Check-in from 15:00 / check-out until 10:00 (Agoda). 1.87 km from centre. Second source: hotel website checked. Extra point: strong ryokan",
+  "name_en": "Resort Oarai Matsumoto",
+  "categories": [
+    "anime-pilgrimage",
+    "ryokan"
+  ],
+  "prefecture": "Ibaraki",
+  "city": "Oarai",
+  "lat": 36.302667,
+  "lng": 140.56228529999998,
+  "coord_source": "maps-link",
+  "agoda_hotel_id": 9074526,
+  "guest_rating": {
+    "platform": "Agoda",
+    "score": 7.7,
+    "reviews": 295,
+    "source_url": "https://www.agoda.com/resort-oarai-matsumoto/hotel/mito-jp.html"
+  },
+  "booking": {
+    "booking_url": null,
+    "agoda_url": "https://www.agoda.com/resort-oarai-matsumoto/hotel/mito-jp.html",
+    "trip_url": null,
+    "hotels_url": null
+  },
+  "anime_ids": [
+    "girls-und-panzer"
+  ],
+  "listed_on_stay": false,
+  "pet_friendly": false,
+  "allows_children": true,
+  "is_capsule": false,
+  "children_note": "The hotel website lists children's yukata and says child rates equal adult rates; Agoda lists no age or bed-sharing rule.",
+  "gender_policy": "mixed",
+  "cluster_scores": [
+    {
+      "cluster_id": "c013",
+      "extra_direct": false,
+      "extra_points": 3
+    }
+  ],
+  "base_score": {
+    "D": 34.1,
+    "C": 9.2,
+    "A": 8,
+    "F": 0,
+    "R": 7.3,
+    "total": 58.5,
+    "computed_on": "2026-12-22"
+  }
+}

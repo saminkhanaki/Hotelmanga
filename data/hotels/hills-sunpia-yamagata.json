@@ -1,0 +1,75 @@
+{
+  "id": "hills-sunpia-yamagata",
+  "type": "hotel",
+  "country": "JP",
+  "status": "verified",
+  "sources": [
+    {
+      "url": "https://www.agoda.com/hills-sunpia-yamagata/hotel/sendai-jp.html",
+      "supports": "Agoda: ID/rating/reviews/rules|Maps: location/status|site: policies",
+      "accessed": "2026-12-22"
+    },
+    {
+      "url": "https://www.google.com/maps/place/%E3%83%92%E3%83%AB%E3%82%BA%E3%82%B5%E3%83%B3%E3%83%94%E3%82%A2%E5%B1%B1%E5%BD%A2/@38.2122203,140.33473419999999,17z/data=!3m1!4b1!4m6!3m5!1s0x5f8bb453fbfa508f:0xe467bd3471a49ffe!8m2!3d38.2122203!4d140.33473419999999!16s%2Fg%2F11b7c7x4j7?hl=en",
+      "supports": "Agoda: ID/rating/reviews/rules|Maps: location/status|site: policies",
+      "accessed": "2026-12-22"
+    },
+    {
+      "url": "https://www.hills-sunpia.jp/",
+      "supports": "Agoda: ID/rating/reviews/rules|Maps: location/status|site: policies",
+      "accessed": "2026-12-22"
+    }
+  ],
+  "verified_by": "Samin (delegated to Claude)",
+  "verified_on": "2026-12-22",
+  "updated": "2026-12-22",
+  "notes": "Check-in from 15:00 / out 10:00 (Agoda). 28.42 km from centre. Pets not allowed (Agoda). Plan: no bookable plan returned on the checked dates. Booking.com/Trip.com unmatched. Extra point: ryokan",
+  "name_en": "Hills Sunpia Yamagata",
+  "categories": [
+    "anime-pilgrimage",
+    "ryokan"
+  ],
+  "prefecture": "Yamagata",
+  "city": "Obanazawa",
+  "lat": 38.2122203,
+  "lng": 140.33473419999999,
+  "coord_source": "maps-link",
+  "agoda_hotel_id": 9067037,
+  "guest_rating": {
+    "platform": "Agoda",
+    "score": 7.8,
+    "reviews": 16,
+    "source_url": "https://www.agoda.com/hills-sunpia-yamagata/hotel/sendai-jp.html"
+  },
+  "booking": {
+    "booking_url": null,
+    "agoda_url": "https://www.agoda.com/hills-sunpia-yamagata/hotel/sendai-jp.html",
+    "trip_url": null,
+    "hotels_url": null
+  },
+  "anime_ids": [
+    "spirited-away"
+  ],
+  "listed_on_stay": false,
+  "pet_friendly": false,
+  "allows_children": true,
+  "is_capsule": false,
+  "children_note": "The property site says the Japanese-style rooms are popular with families and safe for small children; Agoda lists no child age or bed-sharing rule.",
+  "gender_policy": "mixed",
+  "cluster_scores": [
+    {
+      "cluster_id": "c075",
+      "extra_direct": false,
+      "extra_points": 2
+    }
+  ],
+  "base_score": {
+    "D": 20.8,
+    "C": 0,
+    "A": 0,
+    "F": 0,
+    "R": 4.4,
+    "total": 25.2,
+    "computed_on": "2026-12-22"
+  }
+}

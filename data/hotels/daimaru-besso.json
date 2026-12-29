@@ -17,7 +17,7 @@
   ],
   "verified_by": "Samin",
   "verified_on": "2026-12-03",
-  "updated": "2026-12-03",
+  "updated": "2026-12-21",
   "name_en": "Futsukaichi Onsen Daimaru Besso",
   "name_jp": "二日市温泉 大丸別荘",
   "categories": [
@@ -57,15 +57,20 @@
     }
   ],
   "notes": "Old Booking.com affiliate link (cancelled aid): https://tidd.ly/42uRGhm Nearby (from page): Dazaifu Tenmangu (~10 min by car); Buzoji Temple (~500m); Mount Tenpai (~3km); Kyushu National Museum (~10 min by car); Kanzeonji Temple (~4km); Fukuoka Airport (~8km, 25 min) Access (from page): Futsukaichi Station (JR Kagoshima Line) — 15 min walk or 5 min taxi; Chikushino IC (Kyushu Expressway) — approx. 5 min by car Page tags: Futsukaichi Onsen, Chikushino Official site on page: daimarubesso.com/en/ anime_ids and location_ids are filled in 2-m3 and 2-m6. [coords] Coordinates from OpenStreetMap; Google Maps agrees within 53 m (2-m4 check).",
+  "planner_hidden_reason": "No guest rating or review count (Samin 2026-12-17): hidden from the planner, still shown on the public site.",
+  "guest_rating": {
+    "platform": "Agoda",
+    "score": 9,
+    "reviews": 1299,
+    "source_url": "https://www.agoda.com/futsukaichi-onsen-daimaru-besso/hotel/chikushino-jp.html"
+  },
   "base_score": {
     "D": 10.5,
     "C": 0.5,
     "A": 20,
     "F": 0,
-    "R": 0,
-    "total": 30.9,
-    "computed_on": "2026-12-17"
-  },
-  "planner_eligible": false,
-  "planner_hidden_reason": "No guest rating or review count (Samin 2026-12-17): hidden from the planner, still shown on the public site."
+    "R": 12.9,
+    "total": 43.8,
+    "computed_on": "2026-12-21"
+  }
 }

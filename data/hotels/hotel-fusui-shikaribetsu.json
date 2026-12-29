@@ -17,7 +17,7 @@
   ],
   "verified_by": "Samin",
   "verified_on": "2026-12-03",
-  "updated": "2026-12-05",
+  "updated": "2026-12-21",
   "name_en": "Hotel Fusui",
   "name_jp": "然別湖畔温泉ホテル風水",
   "categories": [
@@ -64,15 +64,20 @@
     }
   ],
   "notes": "No price line on the page: price band estimated from the hotel type on the page - check in 2-m4. Access (from page): Obihiro Station — Takushoku Bus 51 to Shikaribetsu-kohan-onsen (~1h 40min) · Hotel at bus terminus · Complimentary shuttle to Shintoku on request Listing tagline from stay.html: Spirited Away · The Only Hotel on the Sea Train Lake Page tags: Spirited Away, Hokkaido anime_ids and location_ids are filled in 2-m3 and 2-m6. [coords] Coordinates from OpenStreetMap: the hotel in OSM (然別湖畔温泉旅館 風水); the old point was 9.5 km away (2-m4, 250 m rule).",
+  "planner_hidden_reason": "No guest rating or review count (Samin 2026-12-17): hidden from the planner, still shown on the public site.",
+  "guest_rating": {
+    "platform": "Agoda",
+    "score": 8.5,
+    "reviews": 562,
+    "source_url": "https://www.agoda.com/shikaribetu-kohan-onsen-hotel-fusui/hotel/obihiro-jp.html"
+  },
   "base_score": {
     "D": 34.4,
     "C": 1.4,
     "A": 18,
     "F": 0,
-    "R": 0,
-    "total": 53.8,
-    "computed_on": "2026-12-17"
-  },
-  "planner_eligible": false,
-  "planner_hidden_reason": "No guest rating or review count (Samin 2026-12-17): hidden from the planner, still shown on the public site."
+    "R": 10.7,
+    "total": 64.5,
+    "computed_on": "2026-12-21"
+  }
 }

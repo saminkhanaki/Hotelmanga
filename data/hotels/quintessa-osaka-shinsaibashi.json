@@ -17,7 +17,7 @@
   ],
   "verified_by": "Samin",
   "verified_on": "2026-12-03",
-  "updated": "2026-12-05",
+  "updated": "2026-12-21",
   "name_en": "Quintessa Hotel Osaka Shinsaibashi",
   "name_jp": "",
   "categories": [
@@ -58,15 +58,20 @@
     }
   ],
   "notes": "No price line on the page: price band estimated from the hotel type on the page - check in 2-m4. Access (from page): Shinsaibashi Station (Midosuji Line) — 5 min walk Listing tagline from stay.html: 8,000 Manga Volumes · Comic & Books Page tags: Osaka · Shinsaibashi anime_ids and location_ids are filled in 2-m3 and 2-m6. [coords] Coordinates from OpenStreetMap; Google Maps agrees within 4 m (2-m4 check).",
+  "planner_hidden_reason": "No guest rating or review count (Samin 2026-12-17): hidden from the planner, still shown on the public site.",
+  "guest_rating": {
+    "platform": "Agoda",
+    "score": 8.5,
+    "reviews": 11007,
+    "source_url": "https://www.agoda.com/quintessa-hotel-osaka-shinsaibashi/hotel/osaka-jp.html"
+  },
   "base_score": {
     "D": 0,
     "C": 2.3,
     "A": 11.1,
     "F": 0,
-    "R": 0,
-    "total": 13.4,
-    "computed_on": "2026-12-17"
-  },
-  "planner_eligible": false,
-  "planner_hidden_reason": "No guest rating or review count (Samin 2026-12-17): hidden from the planner, still shown on the public site."
+    "R": 9.9,
+    "total": 23.3,
+    "computed_on": "2026-12-21"
+  }
 }

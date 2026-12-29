@@ -1,0 +1,75 @@
+{
+  "id": "hotel-zen",
+  "type": "hotel",
+  "country": "JP",
+  "status": "verified",
+  "sources": [
+    {
+      "url": "https://www.agoda.com/hotel-zen/hotel/kyoto-jp.html",
+      "supports": "Agoda: rooms/photos/house rules | Maps: address/category/location | Booking.com search: no exact listing",
+      "accessed": "2026-12-21"
+    },
+    {
+      "url": "https://www.google.com/maps/place/Hotel+Zen/@35.007461,135.7559689,17z/data=!3m1!4b1!4m6!3m5!1s0x600109004219432f:0xc906b8d00e7e835b!8m2!3d35.007461!4d135.7559689!16s%2Fg%2F11z0tmd88s?hl=en",
+      "supports": "Agoda: rooms/photos/house rules | Maps: address/category/location | Booking.com search: no exact listing",
+      "accessed": "2026-12-21"
+    },
+    {
+      "url": "https://www.booking.com/searchresults.en-gb.html?ss=Hotel%20Zen%20Kyoto",
+      "supports": "Agoda: rooms/photos/house rules | Maps: address/category/location | Booking.com search: no exact listing",
+      "accessed": "2026-12-21"
+    }
+  ],
+  "verified_by": "Samin (delegated to Claude)",
+  "verified_on": "2026-12-21",
+  "updated": "2026-12-21",
+  "notes": "Check-in from 15:00 / check-out until 10:00 (Agoda). 0.32 km from centre. Second source: hotel has no official website link on Maps; Booking.com search returned only an unrelated apartment hotel, not this property. Agoda lists a smoke-free property. Extra point: art hotel",
+  "name_en": "Hotel Zen",
+  "categories": [
+    "anime-pilgrimage",
+    "general"
+  ],
+  "prefecture": "Kyoto",
+  "city": "Kyoto",
+  "lat": 35.007461,
+  "lng": 135.7559689,
+  "coord_source": "maps-link",
+  "guest_rating": {
+    "platform": "Agoda",
+    "score": 7.5,
+    "reviews": 21,
+    "source_url": "https://www.agoda.com/hotel-zen/hotel/kyoto-jp.html"
+  },
+  "booking": {
+    "booking_url": null,
+    "agoda_url": "https://www.agoda.com/hotel-zen/hotel/kyoto-jp.html",
+    "trip_url": null,
+    "hotels_url": null
+  },
+  "anime_ids": [
+    "demon-slayer",
+    "k-on"
+  ],
+  "listed_on_stay": false,
+  "pet_friendly": false,
+  "allows_children": false,
+  "is_capsule": false,
+  "children_note": "Agoda states that children are not allowed at this property. Minimum guest age is 18.",
+  "gender_policy": "mixed",
+  "cluster_scores": [
+    {
+      "cluster_id": "c014",
+      "extra_direct": false,
+      "extra_points": 1
+    }
+  ],
+  "base_score": {
+    "D": 33.6,
+    "C": 16.5,
+    "A": 14.7,
+    "F": 0,
+    "R": 3.9,
+    "total": 68.8,
+    "computed_on": "2026-12-21"
+  }
+}

@@ -1,0 +1,77 @@
+{
+  "id": "ki-no-ie-guesthouse-matsuyama-dormitory",
+  "type": "hotel",
+  "country": "JP",
+  "status": "verified",
+  "sources": [
+    {
+      "url": "https://www.agoda.com/h75559321/hotel/matsuyama-jp.html",
+      "supports": "Agoda: photos/rating/times/house rules | Maps: address/category/location/open status | property site: pet/children rules",
+      "accessed": "2026-12-22"
+    },
+    {
+      "url": "https://www.google.com/maps/place/%E6%9C%A8%E3%81%AE%E5%AE%B6%E3%82%B2%E3%82%B9%E3%83%88%E3%83%8F%E3%82%A6%E3%82%B9%E6%9D%BE%E5%B1%B1%E3%83%89%E3%83%9F%E3%83%88%E3%83%AA%E3%83%BC%E9%A4%A8/@33.8093091,132.78275399999998,17z/data=!3m1!4b1!4m6!3m5!1s0x354fef1afd976889:0xad2b6f85e562f38a!8m2!3d33.8093091!4d132.78275399999998!16s%2Fg%2F11yf50vzqq?hl=en",
+      "supports": "Agoda: photos/rating/times/house rules | Maps: address/category/location/open status | property site: pet/children rules",
+      "accessed": "2026-12-22"
+    },
+    {
+      "url": "https://kinoieguesthouse.com/matsuyama-dormitory",
+      "supports": "Agoda: photos/rating/times/house rules | Maps: address/category/location/open status | property site: pet/children rules",
+      "accessed": "2026-12-22"
+    }
+  ],
+  "verified_by": "Samin (delegated to Claude)",
+  "verified_on": "2026-12-22",
+  "updated": "2026-12-22",
+  "notes": "Check-in from 16:00 / check-out until 10:00 (Agoda). 38.70 km from centre. Agoda lists pets as not allowed. Agoda plan: Quadruple Room with Shared Bathroom (Max 2 adults); children allowed on plan; extra bed required for children. Policy: Agoda and property site checked. Extra point: ryokan|manga",
+  "name_en": "Ki no Ie Guesthouse Matsuyama Dormitory",
+  "categories": [
+    "anime-pilgrimage",
+    "ryokan",
+    "manga-sleepover"
+  ],
+  "prefecture": "Ehime",
+  "city": "Ozu",
+  "lat": 33.8093091,
+  "lng": 132.78275399999998,
+  "coord_source": "maps-link",
+  "agoda_hotel_id": 75559321,
+  "guest_rating": {
+    "platform": "Agoda",
+    "score": 9.2,
+    "reviews": 1219,
+    "source_url": "https://www.agoda.com/h75559321/hotel/matsuyama-jp.html"
+  },
+  "booking": {
+    "booking_url": null,
+    "agoda_url": "https://www.agoda.com/h75559321/hotel/matsuyama-jp.html",
+    "trip_url": null,
+    "hotels_url": null
+  },
+  "anime_ids": [
+    "spirited-away",
+    "suzume"
+  ],
+  "listed_on_stay": false,
+  "pet_friendly": false,
+  "allows_children": true,
+  "is_capsule": false,
+  "children_note": "Agoda lists children of any age as welcome.",
+  "gender_policy": "mixed",
+  "cluster_scores": [
+    {
+      "cluster_id": "c038",
+      "extra_direct": false,
+      "extra_points": 5
+    }
+  ],
+  "base_score": {
+    "D": 32.7,
+    "C": 1.9,
+    "A": 4,
+    "F": 0,
+    "R": 13.7,
+    "total": 52.3,
+    "computed_on": "2026-12-22"
+  }
+}

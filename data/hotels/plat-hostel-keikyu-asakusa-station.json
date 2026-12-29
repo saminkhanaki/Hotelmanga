@@ -1,0 +1,65 @@
+{
+  "id": "plat-hostel-keikyu-asakusa-station",
+  "type": "hotel",
+  "country": "JP",
+  "status": "verified",
+  "sources": [
+    {
+      "url": "https://www.google.com/maps/place/plat+hostel+keikyu+asakusa+station/data=!4m10!3m9!1s0x60188fd03372ac09:0x9116b2e7e526d1ce!5m2!4m1!1i2!8m2!3d35.7133562!4d139.7903609!16s%2Fg%2F11f775t6rp!19sChIJCaxyM9CPGGARztEm5eeyFpE?authuser=0",
+      "supports": "Google Maps place page: address, category, check-in and check-out times",
+      "accessed": "2026-12-21"
+    }
+  ],
+  "verified_by": "Samin (delegated to Claude)",
+  "verified_on": "2026-12-21",
+  "updated": "2026-12-21",
+  "notes": "Check-in 16:00. Check-out 11:00. Extra point: capsule hostel",
+  "name_en": "plat hostel keikyu asakusa station",
+  "categories": [
+    "anime-pilgrimage",
+    "general"
+  ],
+  "prefecture": "Tokyo",
+  "city": "Bunkyo",
+  "lat": 35.7133562,
+  "lng": 139.7903609,
+  "coord_source": "maps-link",
+  "agoda_hotel_id": 4973583,
+  "guest_rating": {
+    "platform": "Agoda",
+    "score": 8.6,
+    "reviews": 2873,
+    "source_url": "https://www.agoda.com/partners/partnersearch.aspx?hid=4973583"
+  },
+  "booking": {
+    "booking_url": null,
+    "agoda_url": "https://www.agoda.com/partners/partnersearch.aspx?hid=4973583",
+    "trip_url": null,
+    "hotels_url": null
+  },
+  "anime_ids": [
+    "death-note",
+    "suzume"
+  ],
+  "listed_on_stay": false,
+  "pet_friendly": true,
+  "is_capsule": false,
+  "children_note": "no policy found",
+  "gender_policy": "mixed",
+  "cluster_scores": [
+    {
+      "cluster_id": "c005",
+      "extra_direct": false,
+      "extra_points": 2
+    }
+  ],
+  "base_score": {
+    "D": 41.3,
+    "C": 17.5,
+    "A": 7.4,
+    "F": 0,
+    "R": 9.4,
+    "total": 75.7,
+    "computed_on": "2026-12-21"
+  }
+}

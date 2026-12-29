@@ -1,0 +1,85 @@
+{
+  "id": "shimabata",
+  "type": "hotel",
+  "country": "JP",
+  "status": "verified",
+  "sources": [
+    {
+      "url": "https://www.agoda.com/shimabata/hotel/iida-jp.html",
+      "supports": "Agoda: photos/rating/rules|Maps: address/open status|site: hotel info|site: policy rules|Trip: rules",
+      "accessed": "2026-12-22"
+    },
+    {
+      "url": "https://www.google.com/maps/place/Shimabata/@35.297789699999996,137.9272197,17z/data=!3m1!4b1!4m6!3m5!1s0x601b7aae870b1561:0x8067c377e00117b4!8m2!3d35.297789699999996!4d137.9272197!16s%2Fg%2F1tg6852c?hl=en",
+      "supports": "Agoda: photos/rating/rules|Maps: address/open status|site: hotel info|site: policy rules|Trip: rules",
+      "accessed": "2026-12-22"
+    },
+    {
+      "url": "https://irori-shimabata.com/",
+      "supports": "Agoda: photos/rating/rules|Maps: address/open status|site: hotel info|site: policy rules|Trip: rules",
+      "accessed": "2026-12-22"
+    },
+    {
+      "url": "https://irori-shimabata.com/reservation.html",
+      "supports": "Agoda: photos/rating/rules|Maps: address/open status|site: hotel info|site: policy rules|Trip: rules",
+      "accessed": "2026-12-22"
+    },
+    {
+      "url": "https://www.trip.com/hotels/iida-hotel-detail-17448123/shimabata",
+      "supports": "Agoda: photos/rating/rules|Maps: address/open status|site: hotel info|site: policy rules|Trip: rules",
+      "accessed": "2026-12-22"
+    }
+  ],
+  "verified_by": "Samin (delegated to Claude)",
+  "verified_on": "2026-12-22",
+  "updated": "2026-12-22",
+  "notes": "Check-in from 15:00 / check-out until 09:30 (Agoda). 9.97 km from centre. Agoda lists pets as not allowed. Trip.com also states pets are not allowed. Agoda plan: no bookable plan returned. Trip.com checked; Booking.com unmatched. Property site checked. Extra point: ryokan",
+  "name_en": "Shimabata",
+  "categories": [
+    "anime-pilgrimage",
+    "ryokan"
+  ],
+  "prefecture": "Nagano",
+  "city": "Iida",
+  "lat": 35.297789699999996,
+  "lng": 137.9272197,
+  "coord_source": "maps-link",
+  "agoda_hotel_id": 15479162,
+  "guest_rating": {
+    "platform": "Agoda",
+    "score": 9.2,
+    "reviews": 40,
+    "source_url": "https://www.agoda.com/shimabata/hotel/iida-jp.html"
+  },
+  "booking": {
+    "booking_url": null,
+    "agoda_url": "https://www.agoda.com/shimabata/hotel/iida-jp.html",
+    "trip_url": null,
+    "hotels_url": null
+  },
+  "anime_ids": [
+    "spirited-away"
+  ],
+  "listed_on_stay": false,
+  "pet_friendly": false,
+  "allows_children": true,
+  "is_capsule": false,
+  "children_note": "Agoda lists children of any age as welcome. The property site gives child age bands or child rates. Trip.com: Please contact the hotel for details about crib and extra bed policies.",
+  "gender_policy": "mixed",
+  "cluster_scores": [
+    {
+      "cluster_id": "c062",
+      "extra_direct": false,
+      "extra_points": 2
+    }
+  ],
+  "base_score": {
+    "D": 30,
+    "C": 0.3,
+    "A": 8,
+    "F": 0,
+    "R": 9.8,
+    "total": 48.1,
+    "computed_on": "2026-12-22"
+  }
+}

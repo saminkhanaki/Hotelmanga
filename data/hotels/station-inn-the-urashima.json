@@ -1,0 +1,94 @@
+{
+  "id": "station-inn-the-urashima",
+  "type": "hotel",
+  "country": "JP",
+  "status": "verified",
+  "sources": [
+    {
+      "url": "https://www.agoda.com/station-inn-the-urashima/hotel/onomichi-jp.html",
+      "supports": "Agoda: photos/rating/rules/times|Maps: address/location/open status|site: hotel info/policies|site: pet/child rules|site: pet/child rules|Booking: pet/child rules|Trip: pet/child rules",
+      "accessed": "2026-12-22"
+    },
+    {
+      "url": "https://www.google.com/maps/place/STATION+INN+the+URASHIMA/@34.404474,133.1928276,17z/data=!3m1!4b1!4m6!3m5!1s0x355101c729c01631:0x12a017a7ac236c23!8m2!3d34.404474!4d133.1928276!16s%2Fg%2F11md3lb14c?hl=en",
+      "supports": "Agoda: photos/rating/rules/times|Maps: address/location/open status|site: hotel info/policies|site: pet/child rules|site: pet/child rules|Booking: pet/child rules|Trip: pet/child rules",
+      "accessed": "2026-12-22"
+    },
+    {
+      "url": "https://www.hpdsp.net/stationinnurashima/hw/hwp3100/hww3101.do?yadNo=397917",
+      "supports": "Agoda: photos/rating/rules/times|Maps: address/location/open status|site: hotel info/policies|site: pet/child rules|site: pet/child rules|Booking: pet/child rules|Trip: pet/child rules",
+      "accessed": "2026-12-22"
+    },
+    {
+      "url": "https://www.hpdsp.net/stationinnurashima/hw/hwp3200/hww3201init.do?yadNo=397917&stayYear=&stayMonth=&stayDay=&roomCount=1&dateUndecided=1&adultNum=1&roomCrack=100000&screenId=HWW3101&planCd=L3171417&roomTypeCd=0589217&planListNumPlan=1_0_0",
+      "supports": "Agoda: photos/rating/rules/times|Maps: address/location/open status|site: hotel info/policies|site: pet/child rules|site: pet/child rules|Booking: pet/child rules|Trip: pet/child rules",
+      "accessed": "2026-12-22"
+    },
+    {
+      "url": "https://www.hpdsp.net/stationinnurashima/hw/hwp3200/hww3201init.do?yadNo=397917&stayYear=&stayMonth=&stayDay=&roomCount=1&dateUndecided=1&adultNum=1&roomCrack=100000&screenId=HWW3101&planCd=L3171417&roomTypeCd=0589218&planListNumPlan=1_0_1",
+      "supports": "Agoda: photos/rating/rules/times|Maps: address/location/open status|site: hotel info/policies|site: pet/child rules|site: pet/child rules|Booking: pet/child rules|Trip: pet/child rules",
+      "accessed": "2026-12-22"
+    },
+    {
+      "url": "https://www.booking.com/hotel/jp/station-inn-the-urashima.html",
+      "supports": "Agoda: photos/rating/rules/times|Maps: address/location/open status|site: hotel info/policies|site: pet/child rules|site: pet/child rules|Booking: pet/child rules|Trip: pet/child rules",
+      "accessed": "2026-12-22"
+    },
+    {
+      "url": "https://www.trip.com/hotels/onomichi-hotel-detail-131679772/station-inn-the-urashima",
+      "supports": "Agoda: photos/rating/rules/times|Maps: address/location/open status|site: hotel info/policies|site: pet/child rules|site: pet/child rules|Booking: pet/child rules|Trip: pet/child rules",
+      "accessed": "2026-12-22"
+    }
+  ],
+  "verified_by": "Samin (delegated to Claude)",
+  "verified_on": "2026-12-22",
+  "updated": "2026-12-22",
+  "notes": "Check-in from 15:00 / check-out until 10:00 (Agoda). 0.85 km from centre. Agoda, Booking.com and Trip.com state pets are not allowed. Agoda plan: Women-Only Standard Capsule on Mixed Dormitory Floor (Max 1 adult); children accepted; extra bed required. Booking.com and Trip.com checked. Child-rule conflict: see children_note. Extra point: capsule hotel|design theme",
+  "name_en": "STATION INN THE URASHIMA",
+  "categories": [
+    "anime-pilgrimage",
+    "capsule-cyberpunk",
+    "character-themed"
+  ],
+  "prefecture": "Hiroshima",
+  "city": "Onomichi",
+  "lat": 34.404474,
+  "lng": 133.1928276,
+  "coord_source": "maps-link",
+  "agoda_hotel_id": 69232102,
+  "guest_rating": {
+    "platform": "Agoda",
+    "score": 9,
+    "reviews": 1061,
+    "source_url": "https://www.agoda.com/station-inn-the-urashima/hotel/onomichi-jp.html"
+  },
+  "booking": {
+    "booking_url": null,
+    "agoda_url": "https://www.agoda.com/station-inn-the-urashima/hotel/onomichi-jp.html",
+    "trip_url": null,
+    "hotels_url": null
+  },
+  "anime_ids": [],
+  "listed_on_stay": false,
+  "pet_friendly": false,
+  "allows_children": false,
+  "is_capsule": true,
+  "children_note": "Capsule/hostel. 16+ only; confirm 16-17 bookings and parental consent.",
+  "gender_policy": "mixed",
+  "cluster_scores": [
+    {
+      "cluster_id": "c060",
+      "extra_direct": false,
+      "extra_points": 3
+    }
+  ],
+  "base_score": {
+    "D": 34.6,
+    "C": 1.5,
+    "A": 4,
+    "F": 0,
+    "R": 12.9,
+    "total": 52.9,
+    "computed_on": "2026-12-22"
+  }
+}

@@ -1,0 +1,75 @@
+{
+  "id": "dogo-onsen-ryokan-tokiwaso",
+  "type": "hotel",
+  "country": "JP",
+  "status": "verified",
+  "sources": [
+    {
+      "url": "https://www.agoda.com/dogo-onsen-ryokan-tokiwaso/hotel/matsuyama-jp.html",
+      "supports": "Agoda: photos/rating/times/house rules | Maps: address/category/location/open status | property site: pet/children rules",
+      "accessed": "2026-12-22"
+    },
+    {
+      "url": "https://www.google.com/maps/place/Ryokan+Tokiwaso/@33.8517441,132.7873766,17z/data=!3m1!4b1!4m6!3m5!1s0x354fe678eee7d83b:0xd34e60dd83e5ed65!8m2!3d33.8517441!4d132.7873766!16s%2Fg%2F1w66366s?hl=en",
+      "supports": "Agoda: photos/rating/times/house rules | Maps: address/category/location/open status | property site: pet/children rules",
+      "accessed": "2026-12-22"
+    },
+    {
+      "url": "https://dogo-tokiwasou.com/",
+      "supports": "Agoda: photos/rating/times/house rules | Maps: address/category/location/open status | property site: pet/children rules",
+      "accessed": "2026-12-22"
+    }
+  ],
+  "verified_by": "Samin (delegated to Claude)",
+  "verified_on": "2026-12-22",
+  "updated": "2026-12-22",
+  "notes": "Check-in from 15:00 / check-out until 10:00 (Agoda). 0.16 km from centre. Agoda lists pets as not allowed. Agoda plan check: no bookable plan returned. Policy: Agoda and property site checked. Extra point: strong ryokan",
+  "name_en": "Dogo Onsen Ryokan Tokiwaso",
+  "categories": [
+    "anime-pilgrimage",
+    "ryokan"
+  ],
+  "prefecture": "Ehime",
+  "city": "Matsuyama",
+  "lat": 33.8517441,
+  "lng": 132.7873766,
+  "coord_source": "maps-link",
+  "agoda_hotel_id": 1162698,
+  "guest_rating": {
+    "platform": "Agoda",
+    "score": 9.8,
+    "reviews": 35,
+    "source_url": "https://www.agoda.com/dogo-onsen-ryokan-tokiwaso/hotel/matsuyama-jp.html"
+  },
+  "booking": {
+    "booking_url": null,
+    "agoda_url": "https://www.agoda.com/dogo-onsen-ryokan-tokiwaso/hotel/matsuyama-jp.html",
+    "trip_url": null,
+    "hotels_url": null
+  },
+  "anime_ids": [
+    "spirited-away"
+  ],
+  "listed_on_stay": false,
+  "pet_friendly": false,
+  "allows_children": true,
+  "is_capsule": false,
+  "children_note": "Agoda lists a minimum guest age of 7 years.",
+  "gender_policy": "mixed",
+  "cluster_scores": [
+    {
+      "cluster_id": "c039",
+      "extra_direct": false,
+      "extra_points": 3
+    }
+  ],
+  "base_score": {
+    "D": 34.9,
+    "C": 3,
+    "A": 20,
+    "F": 0,
+    "R": 10.4,
+    "total": 68.3,
+    "computed_on": "2026-12-22"
+  }
+}

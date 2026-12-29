@@ -17,7 +17,7 @@
   ],
   "verified_by": "Samin",
   "verified_on": "2026-12-03",
-  "updated": "2026-12-05",
+  "updated": "2026-12-21",
   "name_en": "Hotel Cultia Dazaifu",
   "name_jp": "ホテルカルティア太宰府",
   "categories": [
@@ -58,15 +58,20 @@
     }
   ],
   "notes": "No price line on the page: price band estimated from the hotel type on the page - check in 2-m4. Access (from page): Dazaifu Station (Nishitetsu) — 1-min walk to shrine, 30 min to Kamado Shrine Listing tagline from stay.html: Demon Slayer · Real Kamado Shrine · Kyushu Page tags: Demon Slayer anime_ids and location_ids are filled in 2-m3 and 2-m6. [coords] Coordinates from OpenStreetMap; Google Maps agrees within 114 m (2-m4 check).",
+  "planner_hidden_reason": "No guest rating or review count (Samin 2026-12-17): hidden from the planner, still shown on the public site.",
+  "guest_rating": {
+    "platform": "Agoda",
+    "score": 9,
+    "reviews": 54,
+    "source_url": "https://www.agoda.com/hotel-cultia-dazaifu/hotel/fukuoka-jp.html"
+  },
   "base_score": {
     "D": 26.5,
     "C": 1.2,
     "A": 8,
     "F": 0,
-    "R": 0,
-    "total": 35.7,
-    "computed_on": "2026-12-17"
-  },
-  "planner_eligible": false,
-  "planner_hidden_reason": "No guest rating or review count (Samin 2026-12-17): hidden from the planner, still shown on the public site."
+    "R": 9.8,
+    "total": 45.4,
+    "computed_on": "2026-12-21"
+  }
 }

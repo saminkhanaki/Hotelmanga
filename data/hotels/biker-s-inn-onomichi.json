@@ -1,0 +1,68 @@
+{
+  "id": "biker-s-inn-onomichi",
+  "type": "hotel",
+  "country": "JP",
+  "status": "verified",
+  "sources": [
+    {
+      "url": "https://www.agoda.com/h18778468/hotel/onomichi-jp.html",
+      "supports": "Agoda: photos/rating/rules/times|Maps: address/location/open status",
+      "accessed": "2026-12-22"
+    },
+    {
+      "url": "https://www.google.com/maps/place/Biker%27s+Inn+Onomichi/@34.4051261,133.1899441,17z/data=!3m1!4b1!4m6!3m5!1s0x35510036ba395555:0xef53c30940e81164!8m2!3d34.4051261!4d133.1899441!16s%2Fg%2F11sz5b67hj?hl=en",
+      "supports": "Agoda: photos/rating/rules/times|Maps: address/location/open status",
+      "accessed": "2026-12-22"
+    }
+  ],
+  "verified_by": "Samin (delegated to Claude)",
+  "verified_on": "2026-12-22",
+  "updated": "2026-12-22",
+  "notes": "Check-in and check-out times could not be confirmed on Agoda, the hotel website, Booking.com, Trip.com or Maps. 0.99 km from centre. Agoda lists pets as not allowed. Agoda plan: Family Room with Private Bathroom (Max 2 adults); children accepted; extra bed required. Booking.com and Trip.com unmatched. No usable official site on Maps. Extra point: ryokan",
+  "name_en": "Biker's Inn Onomichi",
+  "categories": [
+    "anime-pilgrimage",
+    "ryokan"
+  ],
+  "prefecture": "Hiroshima",
+  "city": "Onomichi",
+  "lat": 34.4051261,
+  "lng": 133.1899441,
+  "coord_source": "maps-link",
+  "agoda_hotel_id": 26091526,
+  "guest_rating": {
+    "platform": "Agoda",
+    "score": 8.8,
+    "reviews": 25,
+    "source_url": "https://www.agoda.com/h18778468/hotel/onomichi-jp.html"
+  },
+  "booking": {
+    "booking_url": null,
+    "agoda_url": "https://www.agoda.com/h18778468/hotel/onomichi-jp.html",
+    "trip_url": null,
+    "hotels_url": null
+  },
+  "anime_ids": [],
+  "listed_on_stay": false,
+  "pet_friendly": false,
+  "allows_children": true,
+  "is_capsule": false,
+  "children_note": "Agoda lists children of any age as welcome. Agoda adds: children aged 0-2 stay free when sharing existing bedding; cot or crib availability depends on the room; children aged 3-12 must use an extra bed; extra beds may be requested from the property with possible extra charges.",
+  "gender_policy": "mixed",
+  "cluster_scores": [
+    {
+      "cluster_id": "c060",
+      "extra_direct": false,
+      "extra_points": 2
+    }
+  ],
+  "base_score": {
+    "D": 34.5,
+    "C": 1.4,
+    "A": 20,
+    "F": 0,
+    "R": 7.7,
+    "total": 63.6,
+    "computed_on": "2026-12-22"
+  }
+}

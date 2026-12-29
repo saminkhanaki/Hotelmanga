@@ -1,0 +1,85 @@
+{
+  "id": "yamairo-guesthouse",
+  "type": "hotel",
+  "country": "JP",
+  "status": "verified",
+  "sources": [
+    {
+      "url": "https://www.agoda.com/yamairo-guesthouse/hotel/iida-jp.html",
+      "supports": "Agoda: photos/rating/rules|Maps: address/open status|site: hotel info|site: policy rules|Booking: rules",
+      "accessed": "2026-12-22"
+    },
+    {
+      "url": "https://www.google.com/maps/place/Yamairo+Guesthouse/@35.4970601,137.83883409999999,17z/data=!3m1!4b1!4m6!3m5!1s0x601c996348812c1f:0xfdf9095b17aeca55!8m2!3d35.4970601!4d137.83883409999999!16s%2Fg%2F11f6kp6mz5?hl=en",
+      "supports": "Agoda: photos/rating/rules|Maps: address/open status|site: hotel info|site: policy rules|Booking: rules",
+      "accessed": "2026-12-22"
+    },
+    {
+      "url": "http://yamairo-gh.com/",
+      "supports": "Agoda: photos/rating/rules|Maps: address/open status|site: hotel info|site: policy rules|Booking: rules",
+      "accessed": "2026-12-22"
+    },
+    {
+      "url": "http://yamairo-gh.com/2026/06/03/%e4%b8%80%e6%a3%9f%e8%b2%b8%e5%88%87%e3%83%97%e3%83%a9%e3%83%b3/",
+      "supports": "Agoda: photos/rating/rules|Maps: address/open status|site: hotel info|site: policy rules|Booking: rules",
+      "accessed": "2026-12-22"
+    },
+    {
+      "url": "https://www.booking.com/hotel/jp/yamairo-guesthouse.html",
+      "supports": "Agoda: photos/rating/rules|Maps: address/open status|site: hotel info|site: policy rules|Booking: rules",
+      "accessed": "2026-12-22"
+    }
+  ],
+  "verified_by": "Samin (delegated to Claude)",
+  "verified_on": "2026-12-22",
+  "updated": "2026-12-22",
+  "notes": "Check-in from 16:00 / check-out until 10:00 (Agoda). 19.05 km from centre. Agoda house rules state that pets are not allowed. Booking.com also states pets are not allowed. Agoda plan: Economy Double Room (Max 2 adults); Booking.com checked; Trip.com unmatched. Property site checked. Extra point: capsule hotel|design theme",
+  "name_en": "Yamairo guesthouse",
+  "categories": [
+    "anime-pilgrimage",
+    "capsule-cyberpunk",
+    "character-themed"
+  ],
+  "prefecture": "Nagano",
+  "city": "Iida",
+  "lat": 35.4970601,
+  "lng": 137.83883409999999,
+  "coord_source": "maps-link",
+  "agoda_hotel_id": 5668800,
+  "guest_rating": {
+    "platform": "Agoda",
+    "score": 9,
+    "reviews": 509,
+    "source_url": "https://www.agoda.com/yamairo-guesthouse/hotel/iida-jp.html"
+  },
+  "booking": {
+    "booking_url": null,
+    "agoda_url": "https://www.agoda.com/yamairo-guesthouse/hotel/iida-jp.html",
+    "trip_url": null,
+    "hotels_url": null
+  },
+  "anime_ids": [
+    "spirited-away"
+  ],
+  "listed_on_stay": false,
+  "pet_friendly": false,
+  "is_capsule": true,
+  "children_note": "Capsule/hostel. Agoda lists children as allowed, but capsule and hostel child policies are unreliable: confirm with the property before booking a child.",
+  "gender_policy": "mixed",
+  "cluster_scores": [
+    {
+      "cluster_id": "c062",
+      "extra_direct": false,
+      "extra_points": 3
+    }
+  ],
+  "base_score": {
+    "D": 25.5,
+    "C": 0,
+    "A": 0,
+    "F": 0,
+    "R": 12.9,
+    "total": 38.3,
+    "computed_on": "2026-12-22"
+  }
+}

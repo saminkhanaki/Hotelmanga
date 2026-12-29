@@ -1,0 +1,68 @@
+{
+  "id": "nine-hours-hamamatsucho",
+  "type": "hotel",
+  "country": "JP",
+  "status": "verified",
+  "sources": [
+    {
+      "url": "https://www.google.com/maps/place/Nine+Hours+Hamamatsucho/data=!4m10!3m9!1s0x60188bc6e6401569:0x7bdb270e9b0ff492!5m2!4m1!1i2!8m2!3d35.6573421!4d139.7559268!16s%2Fg%2F11h_sz1h22!19sChIJaRVA5saLGGARkvQPmw4n23s?authuser=0",
+      "supports": "Google Maps place page: address, category, check-in and check-out times",
+      "accessed": "2026-12-21"
+    }
+  ],
+  "verified_by": "Samin (delegated to Claude)",
+  "verified_on": "2026-12-21",
+  "updated": "2026-12-21",
+  "notes": "Check-in 15:00. Check-out 11:00. Extra point: capsule hotel",
+  "name_en": "Nine Hours Hamamatsucho",
+  "categories": [
+    "anime-pilgrimage",
+    "capsule-cyberpunk"
+  ],
+  "prefecture": "Tokyo",
+  "city": "Shibuya",
+  "lat": 35.6573421,
+  "lng": 139.7559268,
+  "coord_source": "maps-link",
+  "agoda_hotel_id": 9775328,
+  "guest_rating": {
+    "platform": "Agoda",
+    "score": 8.4,
+    "reviews": 8109,
+    "source_url": "https://www.agoda.com/partners/partnersearch.aspx?hid=9775328"
+  },
+  "booking": {
+    "booking_url": null,
+    "agoda_url": "https://www.agoda.com/partners/partnersearch.aspx?hid=9775328",
+    "trip_url": null,
+    "hotels_url": null
+  },
+  "anime_ids": [
+    "death-note",
+    "jujutsu-kaisen",
+    "weathering-with-you",
+    "your-name"
+  ],
+  "listed_on_stay": false,
+  "pet_friendly": false,
+  "allows_children": null,
+  "is_capsule": true,
+  "children_note": "Children older than 6 years are welcome. Cots and extra beds are not available at this property. Capsule/hostel type: child policy unreliable, left unknown (2026-12-21).",
+  "gender_policy": "mixed",
+  "cluster_scores": [
+    {
+      "cluster_id": "c006",
+      "extra_direct": false,
+      "extra_points": 2
+    }
+  ],
+  "base_score": {
+    "D": 35.1,
+    "C": 21.9,
+    "A": 11.3,
+    "F": 0,
+    "R": 8.7,
+    "total": 77,
+    "computed_on": "2026-12-21"
+  }
+}

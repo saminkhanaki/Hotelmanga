@@ -1,0 +1,70 @@
+{
+  "id": "natural-hot-spring-hotel-livemax-premium-nagoya-marunouchi",
+  "type": "hotel",
+  "country": "JP",
+  "status": "verified",
+  "sources": [
+    {
+      "url": "https://www.agoda.com/nature-onsen-hotel-livemax-premium-nagoya-marunouchi/hotel/nagoya-jp.html",
+      "supports": "Agoda: photos/rating/times/rules | Maps: address/category/location/open status",
+      "accessed": "2026-12-21"
+    },
+    {
+      "url": "https://www.google.com/maps/place/Hotel+Live+Max+PREMIUM+Nagoya+Marunouchi/@35.1746196,136.904577,17z/data=!3m1!4b1!4m6!3m5!1s0x6003711bc3781f9b:0x8adc85566de9c8fe!8m2!3d35.1746196!4d136.904577!16s%2Fg%2F11rfpvfmhm?hl=en",
+      "supports": "Agoda: photos/rating/times/rules | Maps: address/category/location/open status",
+      "accessed": "2026-12-21"
+    }
+  ],
+  "verified_by": "Samin (delegated to Claude)",
+  "verified_on": "2026-12-21",
+  "updated": "2026-12-21",
+  "notes": "Check-in from 15:00 / check-out until 10:00 (Agoda). 3.57 km from centre. Agoda lists pets as not allowed. Agoda plan: Semi Double Room - Non-Smoking (Max 2 adults); children allowed; extra bed required. Extra point: capsule hotel",
+  "name_en": "Natural Hot Spring Hotel LiVEMAX PREMIUM Nagoya Marunouchi",
+  "categories": [
+    "anime-pilgrimage",
+    "capsule-cyberpunk"
+  ],
+  "prefecture": "Aichi",
+  "city": "Nagoya",
+  "lat": 35.1746196,
+  "lng": 136.904577,
+  "coord_source": "maps-link",
+  "agoda_hotel_id": 34660890,
+  "guest_rating": {
+    "platform": "Agoda",
+    "score": 8.1,
+    "reviews": 7952,
+    "source_url": "https://www.agoda.com/nature-onsen-hotel-livemax-premium-nagoya-marunouchi/hotel/nagoya-jp.html"
+  },
+  "booking": {
+    "booking_url": null,
+    "agoda_url": "https://www.agoda.com/nature-onsen-hotel-livemax-premium-nagoya-marunouchi/hotel/nagoya-jp.html",
+    "trip_url": null,
+    "hotels_url": null
+  },
+  "anime_ids": [
+    "princess-mononoke"
+  ],
+  "listed_on_stay": false,
+  "pet_friendly": false,
+  "allows_children": null,
+  "is_capsule": true,
+  "children_note": "book twin/double with enough bed space; enter exact ages. Capsule/hostel type: child policy unreliable, left unknown (2026-12-21).",
+  "gender_policy": "mixed",
+  "cluster_scores": [
+    {
+      "cluster_id": "c027",
+      "extra_direct": false,
+      "extra_points": 2
+    }
+  ],
+  "base_score": {
+    "D": 22.2,
+    "C": 3.3,
+    "A": 11.1,
+    "F": 0,
+    "R": 8.3,
+    "total": 44.9,
+    "computed_on": "2026-12-21"
+  }
+}

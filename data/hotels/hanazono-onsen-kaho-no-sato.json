@@ -1,0 +1,83 @@
+{
+  "id": "hanazono-onsen-kaho-no-sato",
+  "type": "hotel",
+  "country": "JP",
+  "status": "verified",
+  "sources": [
+    {
+      "url": "https://www.agoda.com/h59788514/hotel/wakayama-jp.html",
+      "supports": "Agoda: photos/rating/rules/times|Maps: address/location/open status|site: hotel info/policies|site: pet/child rules|site: pet/child rules",
+      "accessed": "2026-12-22"
+    },
+    {
+      "url": "https://www.google.com/maps/place/%E3%81%AF%E3%81%AA%E3%81%9E%E3%81%AE%E6%B8%A9%E6%B3%89+%E8%8A%B1%E5%9C%83%E3%81%AE%E9%87%8C/@34.1386788,135.5192794,17z/data=!3m1!4b1!4m6!3m5!1s0x600723dd9336f623:0x6ab72442c30d1aa4!8m2!3d34.1386788!4d135.5192794!16s%2Fg%2F11dzz661s_?hl=en",
+      "supports": "Agoda: photos/rating/rules/times|Maps: address/location/open status|site: hotel info/policies|site: pet/child rules|site: pet/child rules",
+      "accessed": "2026-12-22"
+    },
+    {
+      "url": "https://kahonosato.com/",
+      "supports": "Agoda: photos/rating/rules/times|Maps: address/location/open status|site: hotel info/policies|site: pet/child rules|site: pet/child rules",
+      "accessed": "2026-12-22"
+    },
+    {
+      "url": "https://kahonosato.com/access.php",
+      "supports": "Agoda: photos/rating/rules/times|Maps: address/location/open status|site: hotel info/policies|site: pet/child rules|site: pet/child rules",
+      "accessed": "2026-12-22"
+    },
+    {
+      "url": "https://kahonosato.com/facilities.php",
+      "supports": "Agoda: photos/rating/rules/times|Maps: address/location/open status|site: hotel info/policies|site: pet/child rules|site: pet/child rules",
+      "accessed": "2026-12-22"
+    }
+  ],
+  "verified_by": "Samin (delegated to Claude)",
+  "verified_on": "2026-12-22",
+  "updated": "2026-12-22",
+  "notes": "Check-in from 15:00 / check-out until 10:00 (Agoda). 10.25 km from centre. Agoda says pets are not allowed, but the property site offers a pet-only Japanese-Western room (C type) for small dogs up to about 7 kg with rabies vaccination and good training required; the property site adds that the first dog is included in the room rate, each additional dog costs JPY 3,780, dog food is not provided, pets are not allowed in the dining area and must be kept in a cage indoors; property site used. Agoda plan check: Standard Twin Room (Max 2 adults); children are accepted on the checked plan; children must use an extra bed on the checked plan. Booking.com and Trip.com unmatched. Extra point: ryokan",
+  "name_en": "Hanazono Onsen Kaho no Sato",
+  "categories": [
+    "anime-pilgrimage",
+    "ryokan"
+  ],
+  "prefecture": "Wakayama",
+  "city": "Koya",
+  "lat": 34.1386788,
+  "lng": 135.5192794,
+  "coord_source": "maps-link",
+  "agoda_hotel_id": 59788514,
+  "guest_rating": {
+    "platform": "Agoda",
+    "score": 8.3,
+    "reviews": 66,
+    "source_url": "https://www.agoda.com/h59788514/hotel/wakayama-jp.html"
+  },
+  "booking": {
+    "booking_url": null,
+    "agoda_url": "https://www.agoda.com/h59788514/hotel/wakayama-jp.html",
+    "trip_url": null,
+    "hotels_url": null
+  },
+  "anime_ids": [],
+  "listed_on_stay": false,
+  "pet_friendly": true,
+  "allows_children": true,
+  "is_capsule": false,
+  "children_note": "Agoda lists children of any age as welcome.",
+  "gender_policy": "mixed",
+  "cluster_scores": [
+    {
+      "cluster_id": "c054",
+      "extra_direct": false,
+      "extra_points": 2
+    }
+  ],
+  "base_score": {
+    "D": 29.9,
+    "C": 0.2,
+    "A": 20,
+    "F": 0,
+    "R": 7.8,
+    "total": 57.9,
+    "computed_on": "2026-12-22"
+  }
+}

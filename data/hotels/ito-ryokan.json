@@ -1,0 +1,73 @@
+{
+  "id": "ito-ryokan",
+  "type": "hotel",
+  "country": "JP",
+  "status": "verified",
+  "sources": [
+    {
+      "url": "https://www.google.com/maps/place/%E4%BC%8A%E6%9D%B1%E6%97%85%E9%A4%A8/data=!4m10!3m9!1s0x6018894fade23de9:0xec3a07466979966a!5m2!4m1!1i2!8m2!3d35.68641!4d139.785035!16s%2Fg%2F11_txzvmf!19sChIJ6T3irU-JGGARapZ5aUYHOuw?authuser=0",
+      "supports": "Google Maps place page: address, category, check-in and check-out times",
+      "accessed": "2026-12-21"
+    }
+  ],
+  "verified_by": "Samin (delegated to Claude)",
+  "verified_on": "2026-12-21",
+  "updated": "2026-12-21",
+  "notes": "Check-in 15:00. Check-out 10:00. Check-in 15:00. Check-out 10:00. Extra point: ryokan",
+  "name_en": "Ito Ryokan",
+  "name_jp": "伊東旅館",
+  "categories": [
+    "anime-pilgrimage",
+    "ryokan"
+  ],
+  "prefecture": "Tokyo",
+  "city": "Bunkyo",
+  "lat": 35.68641,
+  "lng": 139.785035,
+  "coord_source": "maps-link",
+  "agoda_hotel_id": 4535428,
+  "guest_rating": {
+    "platform": "Agoda",
+    "score": 9.4,
+    "reviews": 2414,
+    "source_url": "https://www.agoda.com/partners/partnersearch.aspx?hid=4535428"
+  },
+  "booking": {
+    "booking_url": null,
+    "agoda_url": "https://www.agoda.com/partners/partnersearch.aspx?hid=4535428",
+    "trip_url": null,
+    "hotels_url": null
+  },
+  "anime_ids": [
+    "death-note",
+    "jujutsu-kaisen",
+    "suzume",
+    "weathering-with-you",
+    "your-name"
+  ],
+  "listed_on_stay": false,
+  "is_capsule": false,
+  "children_note": "no policy found",
+  "gender_policy": "mixed",
+  "cluster_scores": [
+    {
+      "cluster_id": "c005",
+      "extra_direct": false,
+      "extra_points": 2
+    },
+    {
+      "cluster_id": "c006",
+      "extra_direct": false,
+      "extra_points": 2
+    }
+  ],
+  "base_score": {
+    "D": 29.6,
+    "C": 19.6,
+    "A": 8.9,
+    "F": 0,
+    "R": 12.3,
+    "total": 70.4,
+    "computed_on": "2026-12-21"
+  }
+}

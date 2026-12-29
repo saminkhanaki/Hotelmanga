@@ -1,0 +1,86 @@
+{
+  "id": "hotel-lala-plus",
+  "type": "hotel",
+  "country": "JP",
+  "status": "verified",
+  "sources": [
+    {
+      "url": "https://www.agoda.com/h85748900/hotel/nirasaki-jp.html",
+      "supports": "Agoda: photos/rating/rules|Maps: address/open status|site: hotel info|site: policy rules",
+      "accessed": "2026-12-22"
+    },
+    {
+      "url": "https://www.google.com/maps/place/%E3%83%9B%E3%83%86%E3%83%AB%E3%83%A9%E3%83%A9%E3%83%97%E3%83%A9%E3%82%B9+%E3%80%90%E3%83%9E%E3%82%B0%E3%83%9E%E3%81%AE%E6%B9%AF+%E5%A4%A7%E6%B5%B4%E5%A0%B4%E5%AE%8C%E5%82%99%E3%80%91/@35.7097,138.4476748,17z/data=!3m1!4b1!4m6!3m5!1s0x601c0beeda0bf4fb:0xa58c06d0e049fcfd!8m2!3d35.7097!4d138.4476748!16s%2Fg%2F11xynbmzv_?hl=en",
+      "supports": "Agoda: photos/rating/rules|Maps: address/open status|site: hotel info|site: policy rules",
+      "accessed": "2026-12-22"
+    },
+    {
+      "url": "https://hotel-lalaplus.com/",
+      "supports": "Agoda: photos/rating/rules|Maps: address/open status|site: hotel info|site: policy rules",
+      "accessed": "2026-12-22"
+    },
+    {
+      "url": "https://hotel-lalaplus.com/facilities",
+      "supports": "Agoda: photos/rating/rules|Maps: address/open status|site: hotel info|site: policy rules",
+      "accessed": "2026-12-22"
+    }
+  ],
+  "verified_by": "Samin (delegated to Claude)",
+  "verified_on": "2026-12-22",
+  "updated": "2026-12-22",
+  "notes": "Check-in from 15:00 / check-out until 10:00 (Agoda). 56.08 km from centre. Agoda lists pets as not allowed. Agoda plan: Small Double Room (Max 2 adults); children are accepted on the checked plan; Booking.com and Trip.com unmatched. Property site checked. Check-in from 15:00 / check-out until 10:00 (Agoda). 17.15 km from centre. Agoda lists pets as not allowed. Agoda plan: Small Double Room (Max 2 adults); children are accepted on the checked plan; Booking.com and Trip.com unmatched. Property site checked. Extra point: ordinary hotel",
+  "name_en": "Hotel Lala Plus",
+  "categories": [
+    "anime-pilgrimage",
+    "general"
+  ],
+  "prefecture": "Nagano",
+  "city": "Iida",
+  "lat": 35.7097,
+  "lng": 138.4476748,
+  "coord_source": "maps-link",
+  "agoda_hotel_id": 85748900,
+  "guest_rating": {
+    "platform": "Agoda",
+    "score": 8.1,
+    "reviews": 23,
+    "source_url": "https://www.agoda.com/h85748900/hotel/nirasaki-jp.html"
+  },
+  "booking": {
+    "booking_url": null,
+    "agoda_url": "https://www.agoda.com/h85748900/hotel/nirasaki-jp.html",
+    "trip_url": null,
+    "hotels_url": null
+  },
+  "anime_ids": [
+    "laid-back-camp",
+    "spirited-away"
+  ],
+  "listed_on_stay": false,
+  "pet_friendly": false,
+  "allows_children": true,
+  "is_capsule": false,
+  "children_note": "Agoda lists children of any age as welcome. Agoda adds: children aged 0-6 stay free when sharing existing bedding; extra beds may be requested from the property with possible extra charges.",
+  "gender_policy": "mixed",
+  "cluster_scores": [
+    {
+      "cluster_id": "c062",
+      "extra_direct": false,
+      "extra_points": 0
+    },
+    {
+      "cluster_id": "c063",
+      "extra_direct": false,
+      "extra_points": 0
+    }
+  ],
+  "base_score": {
+    "D": 26.4,
+    "C": 0,
+    "A": 0,
+    "F": 0,
+    "R": 5.7,
+    "total": 32.1,
+    "computed_on": "2026-12-22"
+  }
+}

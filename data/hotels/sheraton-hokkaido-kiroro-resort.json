@@ -1,0 +1,83 @@
+{
+  "id": "sheraton-hokkaido-kiroro-resort",
+  "type": "hotel",
+  "country": "JP",
+  "status": "verified",
+  "sources": [
+    {
+      "url": "https://www.agoda.com/sheraton-hokkaido-kiroro-resort/hotel/otaru-jp.html",
+      "supports": "Agoda: photos/rating/rules|Maps: address/open status|site: hotel info|site: policy rules|Booking: rules",
+      "accessed": "2026-12-22"
+    },
+    {
+      "url": "https://www.google.com/maps/place/Kiroro+Resort/@43.067704299999995,140.98959539999998,17z/data=!3m1!4b1!4m6!3m5!1s0x5f0adb5f17e5e8f1:0x69548933b322be75!8m2!3d43.067704299999995!4d140.98959539999998!16s%2Fg%2F12215g57?hl=en",
+      "supports": "Agoda: photos/rating/rules|Maps: address/open status|site: hotel info|site: policy rules|Booking: rules",
+      "accessed": "2026-12-22"
+    },
+    {
+      "url": "https://www.kiroro.co.jp/ja/",
+      "supports": "Agoda: photos/rating/rules|Maps: address/open status|site: hotel info|site: policy rules|Booking: rules",
+      "accessed": "2026-12-22"
+    },
+    {
+      "url": "https://www.kiroro.co.jp/ja/policy/",
+      "supports": "Agoda: photos/rating/rules|Maps: address/open status|site: hotel info|site: policy rules|Booking: rules",
+      "accessed": "2026-12-22"
+    },
+    {
+      "url": "https://www.booking.com/hotel/jp/yu-kiroro.html",
+      "supports": "Agoda: photos/rating/rules|Maps: address/open status|site: hotel info|site: policy rules|Booking: rules",
+      "accessed": "2026-12-22"
+    }
+  ],
+  "verified_by": "Samin (delegated to Claude)",
+  "verified_on": "2026-12-22",
+  "updated": "2026-12-22",
+  "notes": "Check-in from 15:00 / check-out until 12:00 (Agoda). 15.02 km from centre. Booking.com house rules state that pets are not allowed; Agoda lists pets as allowed (conflict). Agoda plan: no bookable plan returned. Booking.com checked; Trip.com unmatched. Property site checked. Extra point: ordinary hotel",
+  "name_en": "Sheraton Hokkaido Kiroro Resort",
+  "categories": [
+    "anime-pilgrimage",
+    "general"
+  ],
+  "prefecture": "Hokkaido",
+  "city": "Otaru",
+  "lat": 43.067704299999995,
+  "lng": 140.98959539999998,
+  "coord_source": "maps-link",
+  "agoda_hotel_id": 1144383,
+  "guest_rating": {
+    "platform": "Agoda",
+    "score": 8.4,
+    "reviews": 356,
+    "source_url": "https://www.agoda.com/sheraton-hokkaido-kiroro-resort/hotel/otaru-jp.html"
+  },
+  "booking": {
+    "booking_url": null,
+    "agoda_url": "https://www.agoda.com/sheraton-hokkaido-kiroro-resort/hotel/otaru-jp.html",
+    "trip_url": null,
+    "hotels_url": null
+  },
+  "anime_ids": [],
+  "listed_on_stay": false,
+  "pet_friendly": false,
+  "allows_children": true,
+  "is_capsule": false,
+  "children_note": "Agoda lists children of any age as welcome (ages 0-3 and 4-11 stay free sharing existing bedding; a cot may incur a charge and depends on availability). Booking.com also lists children of all ages as welcome.",
+  "gender_policy": "mixed",
+  "cluster_scores": [
+    {
+      "cluster_id": "c061",
+      "extra_direct": false,
+      "extra_points": 0
+    }
+  ],
+  "base_score": {
+    "D": 27.5,
+    "C": 0,
+    "A": 0,
+    "F": 0,
+    "R": 10.3,
+    "total": 37.8,
+    "computed_on": "2026-12-22"
+  }
+}

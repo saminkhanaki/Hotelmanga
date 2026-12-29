@@ -1,0 +1,74 @@
+{
+  "id": "mini",
+  "type": "hotel",
+  "country": "JP",
+  "status": "verified",
+  "sources": [
+    {
+      "url": "https://www.agoda.com/mini-h44864361/hotel/seki-jp.html",
+      "supports": "Agoda: ID/rating/reviews/rules|Maps: location/status|site: policies",
+      "accessed": "2026-12-22"
+    },
+    {
+      "url": "https://www.google.com/maps/place/%E3%83%9A%E3%83%B3%E3%82%B7%E3%83%A7%E3%83%B3mini%E3%83%A2%E3%83%B3%E3%82%B4%E3%83%AB/@36.0099604,136.9094488,17z/data=!3m1!4b1!4m6!3m5!1s0x60028513b4320911:0x44ad5e8211a32851!8m2!3d36.0099604!4d136.9094488!16s%2Fg%2F11kryng9gx?hl=en",
+      "supports": "Agoda: ID/rating/reviews/rules|Maps: location/status|site: policies",
+      "accessed": "2026-12-22"
+    },
+    {
+      "url": "https://minimongol.jp/",
+      "supports": "Agoda: ID/rating/reviews/rules|Maps: location/status|site: policies",
+      "accessed": "2026-12-22"
+    }
+  ],
+  "verified_by": "Samin (delegated to Claude)",
+  "verified_on": "2026-12-22",
+  "updated": "2026-12-22",
+  "notes": "Check-in from 14:00 / out 11:00 (Agoda). 30.92 km from centre. The Pension mini Mongol property site says pets are allowed as long as the owner manages them, and pets must be kept in a cage inside the gers. Agoda lists pets as not allowed, so the property site rule is used; fee, size, species and vaccination conditions were not stated on the opened page. Plan: kids ok; children aged 0-5 stay free on a checked plan; extra bed needed. Booking.com/Trip.com unmatched. Extra point: themed hotel",
+  "name_en": "ペンションminiモンゴル",
+  "name_jp": "ペンション",
+  "categories": [
+    "anime-pilgrimage",
+    "character-themed"
+  ],
+  "prefecture": "Gifu",
+  "city": "Gero",
+  "lat": 36.0099604,
+  "lng": 136.9094488,
+  "coord_source": "maps-link",
+  "agoda_hotel_id": 44864361,
+  "guest_rating": {
+    "platform": "Agoda",
+    "score": 8.9,
+    "reviews": 167,
+    "source_url": "https://www.agoda.com/mini-h44864361/hotel/seki-jp.html"
+  },
+  "booking": {
+    "booking_url": null,
+    "agoda_url": "https://www.agoda.com/mini-h44864361/hotel/seki-jp.html",
+    "trip_url": null,
+    "hotels_url": null
+  },
+  "anime_ids": [],
+  "listed_on_stay": false,
+  "pet_friendly": true,
+  "allows_children": true,
+  "is_capsule": false,
+  "children_note": "Agoda: all ages welcome. Agoda band Children 0-5 : Stay for free if using existing bedding.; ages 0-5 free sharing existing bed; extra beds on request may cost.",
+  "gender_policy": "mixed",
+  "cluster_scores": [
+    {
+      "cluster_id": "c074",
+      "extra_direct": false,
+      "extra_points": 2
+    }
+  ],
+  "base_score": {
+    "D": 19.5,
+    "C": 0,
+    "A": 0,
+    "F": 0,
+    "R": 11.6,
+    "total": 31.1,
+    "computed_on": "2026-12-22"
+  }
+}

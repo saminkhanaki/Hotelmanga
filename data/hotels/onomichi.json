@@ -1,0 +1,74 @@
+{
+  "id": "onomichi",
+  "type": "hotel",
+  "country": "JP",
+  "status": "verified",
+  "sources": [
+    {
+      "url": "https://www.agoda.com/onomichi/hotel/onomichi-jp.html",
+      "supports": "Agoda: photos/rating/rules/times|Maps: address/location/open status|Booking: pet/child rules",
+      "accessed": "2026-12-22"
+    },
+    {
+      "url": "https://www.google.com/maps/place/Orient+Hotel+Onomachi/@34.4106476,133.205013,17z/data=!3m1!4b1!4m6!3m5!1s0x3551018c5f43184d:0xbacac2f007e38097!8m2!3d34.4106476!4d133.205013!16s%2Fg%2F11vprt75xb?hl=en",
+      "supports": "Agoda: photos/rating/rules/times|Maps: address/location/open status|Booking: pet/child rules",
+      "accessed": "2026-12-22"
+    },
+    {
+      "url": "https://www.booking.com/hotel/jp/orientohoteruonomichi.html",
+      "supports": "Agoda: photos/rating/rules/times|Maps: address/location/open status|Booking: pet/child rules",
+      "accessed": "2026-12-22"
+    }
+  ],
+  "verified_by": "Samin (delegated to Claude)",
+  "verified_on": "2026-12-22",
+  "updated": "2026-12-22",
+  "notes": "Check-in from 15:00 / check-out until 10:00 (Agoda). 0.58 km from centre. Agoda and Booking.com state pets are not allowed. Agoda plan: Double Room (Max 2 adults); property rule bars children.. Booking.com checked; Trip.com unmatched. No usable official site on Maps. Extra point: ordinary hotel",
+  "name_en": "オリエントホテルONOMICHI",
+  "name_jp": "オリエントホテル",
+  "categories": [
+    "anime-pilgrimage",
+    "general"
+  ],
+  "prefecture": "Hiroshima",
+  "city": "Onomichi",
+  "lat": 34.4106476,
+  "lng": 133.205013,
+  "coord_source": "maps-link",
+  "agoda_hotel_id": 51742533,
+  "guest_rating": {
+    "platform": "Agoda",
+    "score": 7.6,
+    "reviews": 143,
+    "source_url": "https://www.agoda.com/onomichi/hotel/onomichi-jp.html"
+  },
+  "booking": {
+    "booking_url": null,
+    "agoda_url": "https://www.agoda.com/onomichi/hotel/onomichi-jp.html",
+    "trip_url": null,
+    "hotels_url": null
+  },
+  "anime_ids": [],
+  "listed_on_stay": false,
+  "pet_friendly": false,
+  "allows_children": false,
+  "is_capsule": false,
+  "children_note": "Agoda states that children are not allowed at this property. Booking.com lists children as not allowed. Booking.com lists cribs and extra beds as unavailable.",
+  "gender_policy": "mixed",
+  "cluster_scores": [
+    {
+      "cluster_id": "c060",
+      "extra_direct": false,
+      "extra_points": 0
+    }
+  ],
+  "base_score": {
+    "D": 34.7,
+    "C": 1.5,
+    "A": 8,
+    "F": 0,
+    "R": 6.2,
+    "total": 50.4,
+    "computed_on": "2026-12-22"
+  }
+}

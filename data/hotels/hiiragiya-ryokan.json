@@ -1,0 +1,85 @@
+{
+  "id": "hiiragiya-ryokan",
+  "type": "hotel",
+  "country": "JP",
+  "status": "verified",
+  "sources": [
+    {
+      "url": "https://www.agoda.com/hiiragiya-ryokan/hotel/hatasho-cho-jp.html",
+      "supports": "Agoda: photos/rating/rules|Maps: address/open status|site: hotel info|site: policy rules|Booking: rules",
+      "accessed": "2026-12-22"
+    },
+    {
+      "url": "https://www.google.com/maps/place/Hiiragiya/@35.0103334,135.76566689999999,17z/data=!3m1!4b1!4m6!3m5!1s0x6001062a8f33fab5:0x5e7d2fcf3fed5cd3!8m2!3d35.0103334!4d135.76566689999999!16s%2Fg%2F11bwyq69qy?hl=en",
+      "supports": "Agoda: photos/rating/rules|Maps: address/open status|site: hotel info|site: policy rules|Booking: rules",
+      "accessed": "2026-12-22"
+    },
+    {
+      "url": "https://www.hiiragiya.co.jp/",
+      "supports": "Agoda: photos/rating/rules|Maps: address/open status|site: hotel info|site: policy rules|Booking: rules",
+      "accessed": "2026-12-22"
+    },
+    {
+      "url": "https://www.hiiragiya.co.jp/faq/",
+      "supports": "Agoda: photos/rating/rules|Maps: address/open status|site: hotel info|site: policy rules|Booking: rules",
+      "accessed": "2026-12-22"
+    },
+    {
+      "url": "https://www.booking.com/hotel/jp/zhong-jia-lu-guan-jing-du-shi-zhong-jing-qu.html",
+      "supports": "Agoda: photos/rating/rules|Maps: address/open status|site: hotel info|site: policy rules|Booking: rules",
+      "accessed": "2026-12-22"
+    }
+  ],
+  "verified_by": "Samin (delegated to Claude)",
+  "verified_on": "2026-12-22",
+  "updated": "2026-12-22",
+  "notes": "Check-in from 15:00 / check-out until 11:00 (Agoda). 4.98 km from centre. Agoda lists pets as not allowed. Booking.com also states pets are not allowed. Agoda plan: no bookable plan returned. Booking.com checked; Trip.com unmatched. Property site checked. Extra point: strong ryokan",
+  "name_en": "Hiiragiya Ryokan",
+  "categories": [
+    "anime-pilgrimage",
+    "ryokan"
+  ],
+  "prefecture": "Kyoto",
+  "city": "Kyoto",
+  "lat": 35.0103334,
+  "lng": 135.76566689999999,
+  "coord_source": "maps-link",
+  "agoda_hotel_id": 9069888,
+  "guest_rating": {
+    "platform": "Agoda",
+    "score": 9.6,
+    "reviews": 110,
+    "source_url": "https://www.agoda.com/hiiragiya-ryokan/hotel/hatasho-cho-jp.html"
+  },
+  "booking": {
+    "booking_url": null,
+    "agoda_url": "https://www.agoda.com/hiiragiya-ryokan/hotel/hatasho-cho-jp.html",
+    "trip_url": null,
+    "hotels_url": null
+  },
+  "anime_ids": [
+    "k-on"
+  ],
+  "listed_on_stay": false,
+  "pet_friendly": false,
+  "allows_children": true,
+  "is_capsule": false,
+  "children_note": "The property site lists children as welcome. Booking.com lists children of all ages as welcome. Booking.com lists cribs and extra beds as unavailable.",
+  "gender_policy": "mixed",
+  "cluster_scores": [
+    {
+      "cluster_id": "c064",
+      "extra_direct": false,
+      "extra_points": 3
+    }
+  ],
+  "base_score": {
+    "D": 31.1,
+    "C": 17.2,
+    "A": 6.6,
+    "F": 0,
+    "R": 13,
+    "total": 68,
+    "computed_on": "2026-12-22"
+  }
+}

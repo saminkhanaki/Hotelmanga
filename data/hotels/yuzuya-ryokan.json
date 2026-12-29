@@ -1,0 +1,75 @@
+{
+  "id": "yuzuya-ryokan",
+  "type": "hotel",
+  "country": "JP",
+  "status": "verified",
+  "sources": [
+    {
+      "url": "https://www.agoda.com/yuzuya-ryokan/hotel/kyoto-jp.html",
+      "supports": "Agoda: rooms/photos/house rules | Maps: address/category/location | hotel website: house rules",
+      "accessed": "2026-12-21"
+    },
+    {
+      "url": "https://www.google.com/maps/place/Yuzuya+Ryokan/@35.0032482,135.7774398,17z/data=!3m1!4b1!4m6!3m5!1s0x600108c3734ad8fd:0x14a8e1217fdb668a!8m2!3d35.0032482!4d135.7774398!16s%2Fg%2F1td0ssp4?hl=en",
+      "supports": "Agoda: rooms/photos/house rules | Maps: address/category/location | hotel website: house rules",
+      "accessed": "2026-12-21"
+    },
+    {
+      "url": "https://yuzuyaryokan.com/",
+      "supports": "Agoda: rooms/photos/house rules | Maps: address/category/location | hotel website: house rules",
+      "accessed": "2026-12-21"
+    }
+  ],
+  "verified_by": "Samin (delegated to Claude)",
+  "verified_on": "2026-12-21",
+  "updated": "2026-12-21",
+  "notes": "Check-in from 15:00 / check-out until 11:00 (Agoda). 0.75 km from centre. Second source: hotel website checked. Agoda lists a smoke-free property. Extra point: strong ryokan",
+  "name_en": "Yuzuya Ryokan",
+  "categories": [
+    "anime-pilgrimage",
+    "ryokan"
+  ],
+  "prefecture": "Kyoto",
+  "city": "Kyoto",
+  "lat": 35.0032482,
+  "lng": 135.7774398,
+  "coord_source": "maps-link",
+  "agoda_hotel_id": 400226,
+  "guest_rating": {
+    "platform": "Agoda",
+    "score": 9.2,
+    "reviews": 184,
+    "source_url": "https://www.agoda.com/yuzuya-ryokan/hotel/kyoto-jp.html"
+  },
+  "booking": {
+    "booking_url": null,
+    "agoda_url": "https://www.agoda.com/yuzuya-ryokan/hotel/kyoto-jp.html",
+    "trip_url": null,
+    "hotels_url": null
+  },
+  "anime_ids": [
+    "k-on"
+  ],
+  "listed_on_stay": false,
+  "pet_friendly": false,
+  "allows_children": false,
+  "is_capsule": false,
+  "children_note": "confirm 13-year-old policy directly; otherwise minimum 14.",
+  "gender_policy": "mixed",
+  "cluster_scores": [
+    {
+      "cluster_id": "c016",
+      "extra_direct": false,
+      "extra_points": 3
+    }
+  ],
+  "base_score": {
+    "D": 31.7,
+    "C": 17,
+    "A": 9.6,
+    "F": 0,
+    "R": 13,
+    "total": 71.3,
+    "computed_on": "2026-12-21"
+  }
+}

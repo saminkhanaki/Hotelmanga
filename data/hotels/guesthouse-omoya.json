@@ -1,0 +1,76 @@
+{
+  "id": "guesthouse-omoya",
+  "type": "hotel",
+  "country": "JP",
+  "status": "verified",
+  "sources": [
+    {
+      "url": "https://www.agoda.com/guesthouse-omoya-6-6-8-20/hotel/matsuyama-jp.html",
+      "supports": "Agoda: photos/rating/times/house rules | Maps: address/category/location/open status | property site: pet/children rules",
+      "accessed": "2026-12-22"
+    },
+    {
+      "url": "https://www.google.com/maps/place/%E3%82%B2%E3%82%B9%E3%83%88%E3%83%8F%E3%82%A6%E3%82%B9%E6%AF%8D%E5%AE%B6/@33.8198715,132.7569127,17z/data=!3m1!4b1!4m6!3m5!1s0x354fef2e83d0bbb1:0xa923049293359e09!8m2!3d33.8198715!4d132.7569127!16s%2Fg%2F11pwbt5h3k?hl=en",
+      "supports": "Agoda: photos/rating/times/house rules | Maps: address/category/location/open status | property site: pet/children rules",
+      "accessed": "2026-12-22"
+    },
+    {
+      "url": "http://omoya-ehime.com/",
+      "supports": "Agoda: photos/rating/times/house rules | Maps: address/category/location/open status | property site: pet/children rules",
+      "accessed": "2026-12-22"
+    }
+  ],
+  "verified_by": "Samin (delegated to Claude)",
+  "verified_on": "2026-12-22",
+  "updated": "2026-12-22",
+  "notes": "Check-in from 15:00 / check-out until 10:00 (Agoda). 38.18 km from centre. The property site allows dogs in one 2F private room (up to 6 people) only; the two 1F rooms are pet-free. House rules ask owners to toilet the dog before entering, use a manners belt/diaper if needed, keep the dog off the beds, clean up waste, and a cage may be required. Agoda lists pets as allowed; the property-site room rule is used. Agoda plan check: no bookable plan returned. Policy: Agoda and property site checked. Extra point: strong ryokan",
+  "name_en": "Guesthouse Omoya",
+  "categories": [
+    "anime-pilgrimage",
+    "ryokan"
+  ],
+  "prefecture": "Ehime",
+  "city": "Ozu",
+  "lat": 33.8198715,
+  "lng": 132.7569127,
+  "coord_source": "maps-link",
+  "agoda_hotel_id": 23740793,
+  "guest_rating": {
+    "platform": "Agoda",
+    "score": 8.5,
+    "reviews": 390,
+    "source_url": "https://www.agoda.com/guesthouse-omoya-6-6-8-20/hotel/matsuyama-jp.html"
+  },
+  "booking": {
+    "booking_url": null,
+    "agoda_url": "https://www.agoda.com/guesthouse-omoya-6-6-8-20/hotel/matsuyama-jp.html",
+    "trip_url": null,
+    "hotels_url": null
+  },
+  "anime_ids": [
+    "spirited-away",
+    "suzume"
+  ],
+  "listed_on_stay": false,
+  "pet_friendly": true,
+  "allows_children": true,
+  "is_capsule": false,
+  "children_note": "Agoda lists children of all ages as welcome; the property site FAQ says children staying alone need a parent's written consent; no age-based child rate or cot rule was stated on the opened pages.",
+  "gender_policy": "mixed",
+  "cluster_scores": [
+    {
+      "cluster_id": "c038",
+      "extra_direct": false,
+      "extra_points": 3
+    }
+  ],
+  "base_score": {
+    "D": 32.8,
+    "C": 2,
+    "A": 20,
+    "F": 0,
+    "R": 10.7,
+    "total": 65.5,
+    "computed_on": "2026-12-22"
+  }
+}

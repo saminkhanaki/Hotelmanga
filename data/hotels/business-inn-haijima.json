@@ -1,0 +1,76 @@
+{
+  "id": "business-inn-haijima",
+  "type": "hotel",
+  "country": "JP",
+  "status": "verified",
+  "sources": [
+    {
+      "url": "https://www.agoda.com/h75175417/hotel/hachioji-jp.html",
+      "supports": "Agoda: photos/rating/times/rules | Maps: address/category/location/status | official site: pet/children rules",
+      "accessed": "2026-12-22"
+    },
+    {
+      "url": "https://www.google.com/maps/place/Buisness+Inn+Haijima/@35.720769,139.3412128,17z/data=!3m1!4b1!4m6!3m5!1s0x60191f93f4ab6c11:0xe1b829b4fb3e2417!8m2!3d35.720769!4d139.3412128!16s%2Fg%2F1tvtbd82?hl=en",
+      "supports": "Agoda: photos/rating/times/rules | Maps: address/category/location/status | official site: pet/children rules",
+      "accessed": "2026-12-22"
+    },
+    {
+      "url": "https://businessinhaijima.com/",
+      "supports": "Agoda: photos/rating/times/rules | Maps: address/category/location/status | official site: pet/children rules",
+      "accessed": "2026-12-22"
+    }
+  ],
+  "verified_by": "Samin (delegated to Claude)",
+  "verified_on": "2026-12-22",
+  "updated": "2026-12-22",
+  "notes": "Check-in from 15:00 / check-out until 10:00 (Agoda). 4.88 km from centre. Agoda lists pets as not allowed. Agoda plan check: no bookable plan returned. Booking.com blocked access; Trip.com property page not matched without a browser. Extra point: ryokan",
+  "name_en": "Business Inn Haijima",
+  "categories": [
+    "anime-pilgrimage",
+    "ryokan"
+  ],
+  "prefecture": "Saitama",
+  "city": "Tokorozawa",
+  "lat": 35.720769,
+  "lng": 139.3412128,
+  "coord_source": "maps-link",
+  "agoda_hotel_id": 75175417,
+  "guest_rating": {
+    "platform": "Agoda",
+    "score": 8.6,
+    "reviews": 31,
+    "source_url": "https://www.agoda.com/h75175417/hotel/hachioji-jp.html"
+  },
+  "booking": {
+    "booking_url": null,
+    "agoda_url": "https://www.agoda.com/h75175417/hotel/hachioji-jp.html",
+    "trip_url": null,
+    "hotels_url": null
+  },
+  "anime_ids": [
+    "demon-slayer",
+    "my-neighbor-totoro"
+  ],
+  "listed_on_stay": false,
+  "pet_friendly": false,
+  "allows_children": true,
+  "is_capsule": false,
+  "children_note": "Agoda lists children of any age as welcome. Agoda adds: children aged 0-3 stay free when sharing existing bedding; an extra bed carries an additional charge.",
+  "gender_policy": "mixed",
+  "cluster_scores": [
+    {
+      "cluster_id": "c035",
+      "extra_direct": false,
+      "extra_points": 2
+    }
+  ],
+  "base_score": {
+    "D": 32.6,
+    "C": 0.6,
+    "A": 13,
+    "F": 0,
+    "R": 7.5,
+    "total": 53.6,
+    "computed_on": "2026-12-22"
+  }
+}

@@ -1,0 +1,72 @@
+{
+  "id": "takii-inn",
+  "type": "hotel",
+  "country": "JP",
+  "status": "verified",
+  "sources": [
+    {
+      "url": "https://www.agoda.com/ohiradai-onsen-takii-ryokan/hotel/hakone-jp.html",
+      "supports": "Agoda page and Google Maps place page: address and coordinates",
+      "accessed": "2026-12-24"
+    },
+    {
+      "url": "https://www.google.com/maps/place/Takii+Inn/@35.237111,139.07287599999998,17z/data=!3m1!4b1!4m6!3m5!1s0x6019a248ecaac3b7:0xf6ac3f6f7a6c3ff0!8m2!3d35.237111!4d139.07287599999998!16s%2Fg%2F1tgwmrjx?hl=en",
+      "supports": "Agoda page and Google Maps place page: address and coordinates",
+      "accessed": "2026-12-24"
+    }
+  ],
+  "verified_by": "Samin (delegated to Claude)",
+  "verified_on": "2026-12-24",
+  "updated": "2026-12-24",
+  "notes": "Samin reviewed 2026-12-24: extra point 6. Agoda live 8.3/890, Google 4.1/77. Extra point: strong ryokan; weak theme; weak manga",
+  "name_en": "Takii Inn",
+  "categories": [
+    "anime-pilgrimage",
+    "ryokan",
+    "manga-sleepover",
+    "character-themed"
+  ],
+  "prefecture": "Kanagawa",
+  "city": "Hakone",
+  "lat": 35.237111,
+  "lng": 139.07287599999998,
+  "coord_source": "maps-link",
+  "agoda_hotel_id": 15728842,
+  "guest_rating": {
+    "platform": "Agoda",
+    "score": 8.3,
+    "reviews": 890,
+    "source_url": "https://www.agoda.com/ohiradai-onsen-takii-ryokan/hotel/hakone-jp.html"
+  },
+  "booking": {
+    "booking_url": null,
+    "agoda_url": "https://www.agoda.com/ohiradai-onsen-takii-ryokan/hotel/hakone-jp.html",
+    "trip_url": null,
+    "hotels_url": null
+  },
+  "anime_ids": [
+    "neon-genesis-evangelion"
+  ],
+  "listed_on_stay": false,
+  "pet_friendly": false,
+  "allows_children": true,
+  "is_capsule": false,
+  "children_note": "Agoda lists children of any age as welcome. The property site adds that free child-stay conditions are mentioned.",
+  "gender_policy": "mixed",
+  "cluster_scores": [
+    {
+      "cluster_id": "c040",
+      "extra_direct": false,
+      "extra_points": 6
+    }
+  ],
+  "base_score": {
+    "D": 33.6,
+    "C": 5.3,
+    "A": 8.7,
+    "F": 0,
+    "R": 9.9,
+    "total": 57.5,
+    "computed_on": "2026-12-24"
+  }
+}

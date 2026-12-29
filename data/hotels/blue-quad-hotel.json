@@ -1,0 +1,76 @@
+{
+  "id": "blue-quad-hotel",
+  "type": "hotel",
+  "country": "JP",
+  "status": "verified",
+  "sources": [
+    {
+      "url": "https://www.agoda.com/blue-quad-hotel/hotel/kurashiki-jp.html",
+      "supports": "Agoda: ID/rating/reviews/rules|Maps: location/status|site: policies",
+      "accessed": "2026-12-22"
+    },
+    {
+      "url": "https://www.google.com/maps/place/blue+quad+hotel+%E5%80%89%E6%95%B7%E7%8E%89%E5%B3%B6/@34.5369087,133.68270189999998,17z/data=!3m1!4b1!4m6!3m5!1s0x35515bd5d063267d:0xd825bc68daead0cd!8m2!3d34.5369087!4d133.68270189999998!16s%2Fg%2F11sqxgv2hn?hl=en",
+      "supports": "Agoda: ID/rating/reviews/rules|Maps: location/status|site: policies",
+      "accessed": "2026-12-22"
+    },
+    {
+      "url": "https://bluequadhotel.com/",
+      "supports": "Agoda: ID/rating/reviews/rules|Maps: location/status|site: policies",
+      "accessed": "2026-12-22"
+    }
+  ],
+  "verified_by": "Samin (delegated to Claude)",
+  "verified_on": "2026-12-22",
+  "updated": "2026-12-22",
+  "notes": "Check-in from 15:00 / out 10:00 (Agoda). 9.21 km from centre. Pets not allowed (Agoda). Plan: kids ok; extra bed needed. Booking.com/Trip.com unmatched. Extra point: design theme",
+  "name_en": "blue quad hotel",
+  "name_jp": "倉敷玉島",
+  "categories": [
+    "anime-pilgrimage",
+    "character-themed"
+  ],
+  "prefecture": "Okayama",
+  "city": "Kurashiki",
+  "lat": 34.5369087,
+  "lng": 133.68270189999998,
+  "coord_source": "maps-link",
+  "agoda_hotel_id": 86627486,
+  "guest_rating": {
+    "platform": "Agoda",
+    "score": 8.6,
+    "reviews": 35,
+    "source_url": "https://www.agoda.com/blue-quad-hotel/hotel/kurashiki-jp.html"
+  },
+  "booking": {
+    "booking_url": null,
+    "agoda_url": "https://www.agoda.com/blue-quad-hotel/hotel/kurashiki-jp.html",
+    "trip_url": null,
+    "hotels_url": null
+  },
+  "anime_ids": [
+    "suzume"
+  ],
+  "listed_on_stay": false,
+  "pet_friendly": false,
+  "allows_children": true,
+  "is_capsule": false,
+  "children_note": "Agoda: all ages welcome. Agoda: no extra beds.",
+  "gender_policy": "mixed",
+  "cluster_scores": [
+    {
+      "cluster_id": "c072",
+      "extra_direct": false,
+      "extra_points": 1
+    }
+  ],
+  "base_score": {
+    "D": 30.4,
+    "C": 0.2,
+    "A": 18,
+    "F": 0,
+    "R": 7.7,
+    "total": 56.3,
+    "computed_on": "2026-12-22"
+  }
+}

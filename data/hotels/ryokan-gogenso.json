@@ -1,0 +1,75 @@
+{
+  "id": "ryokan-gogenso",
+  "type": "hotel",
+  "country": "JP",
+  "status": "verified",
+  "sources": [
+    {
+      "url": "https://www.agoda.com/ryokan-gongenso/hotel/kobe-jp.html",
+      "supports": "Agoda: photos/rating/rules/times|Maps: address/location/open status|Trip: pet/child rules",
+      "accessed": "2026-12-22"
+    },
+    {
+      "url": "https://www.google.com/maps/place/Gongenso/@34.651441999999996,134.981666,17z/data=!3m1!4b1!4m6!3m5!1s0x3554d4be0471a543:0x2d545d891dd13b09!8m2!3d34.651441999999996!4d134.981666!16s%2Fg%2F1tj6rnr3?hl=en",
+      "supports": "Agoda: photos/rating/rules/times|Maps: address/location/open status|Trip: pet/child rules",
+      "accessed": "2026-12-22"
+    },
+    {
+      "url": "https://www.trip.com/hotels/akashi-hotel-detail-23193309/ryokan-gogenso",
+      "supports": "Agoda: photos/rating/rules/times|Maps: address/location/open status|Trip: pet/child rules",
+      "accessed": "2026-12-22"
+    }
+  ],
+  "verified_by": "Samin (delegated to Claude)",
+  "verified_on": "2026-12-22",
+  "updated": "2026-12-22",
+  "notes": "Check-in from 17:00 / check-out until 10:00 (Agoda). 8.72 km from centre. Agoda lists pets as not allowed. Agoda plan: no bookable plan returned. Trip.com checked; Booking.com unmatched. No usable official site on Maps. Extra point: ryokan",
+  "name_en": "Ryokan Gogenso",
+  "categories": [
+    "anime-pilgrimage",
+    "ryokan"
+  ],
+  "prefecture": "Hyogo",
+  "city": "Awaji",
+  "lat": 34.651441999999996,
+  "lng": 134.981666,
+  "coord_source": "maps-link",
+  "agoda_hotel_id": 10697964,
+  "guest_rating": {
+    "platform": "Agoda",
+    "score": 7.1,
+    "reviews": 47,
+    "source_url": "https://www.agoda.com/ryokan-gongenso/hotel/kobe-jp.html"
+  },
+  "booking": {
+    "booking_url": null,
+    "agoda_url": "https://www.agoda.com/ryokan-gongenso/hotel/kobe-jp.html",
+    "trip_url": null,
+    "hotels_url": null
+  },
+  "anime_ids": [
+    "naruto"
+  ],
+  "listed_on_stay": false,
+  "pet_friendly": false,
+  "allows_children": true,
+  "is_capsule": false,
+  "children_note": "Trip.com lists children as welcome. Trip.com lists children of all ages as welcome. Trip.com: Please contact the hotel for details about crib and extra bed policies.",
+  "gender_policy": "mixed",
+  "cluster_scores": [
+    {
+      "cluster_id": "c059",
+      "extra_direct": false,
+      "extra_points": 2
+    }
+  ],
+  "base_score": {
+    "D": 30.6,
+    "C": 0.4,
+    "A": 8,
+    "F": 0,
+    "R": 3.5,
+    "total": 42.5,
+    "computed_on": "2026-12-22"
+  }
+}

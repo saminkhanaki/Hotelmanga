@@ -1,0 +1,85 @@
+{
+  "id": "club-med-tomamu-hokkaido",
+  "type": "hotel",
+  "country": "JP",
+  "status": "verified",
+  "sources": [
+    {
+      "url": "https://www.agoda.com/club-med-hokkaido-tomamu/hotel/furano-jp.html",
+      "supports": "Agoda: photos/rating/rules/times|Maps: address/location/open status|site: hotel info/policies|site: pet/child rules|site: pet/child rules",
+      "accessed": "2026-12-22"
+    },
+    {
+      "url": "https://www.google.com/maps/place/Club+Med+Tomamu+-+Hokkaido/@43.064077499999996,142.6198823,17z/data=!3m1!4b1!4m6!3m5!1s0x5f73613ec5e0776f:0x12d4c599d9fe2338!8m2!3d43.064077499999996!4d142.6198823!16s%2Fg%2F11f3zp_1tk?hl=en",
+      "supports": "Agoda: photos/rating/rules/times|Maps: address/location/open status|site: hotel info/policies|site: pet/child rules|site: pet/child rules",
+      "accessed": "2026-12-22"
+    },
+    {
+      "url": "https://www.clubmed.com.tr/r/tomamu-hokkaido/w",
+      "supports": "Agoda: photos/rating/rules/times|Maps: address/location/open status|site: hotel info/policies|site: pet/child rules|site: pet/child rules",
+      "accessed": "2026-12-22"
+    },
+    {
+      "url": "https://www.clubmed.com.tr/faq",
+      "supports": "Agoda: photos/rating/rules/times|Maps: address/location/open status|site: hotel info/policies|site: pet/child rules|site: pet/child rules",
+      "accessed": "2026-12-22"
+    },
+    {
+      "url": "https://www.clubmed.com.tr/l/amazing-family",
+      "supports": "Agoda: photos/rating/rules/times|Maps: address/location/open status|site: hotel info/policies|site: pet/child rules|site: pet/child rules",
+      "accessed": "2026-12-22"
+    }
+  ],
+  "verified_by": "Samin (delegated to Claude)",
+  "verified_on": "2026-12-22",
+  "updated": "2026-12-22",
+  "notes": "Check-in from 15:00 / check-out until 10:00 (Agoda). 46.99 km from centre. Agoda lists pets as not allowed. Agoda plan check: no bookable plan returned. Booking.com and Trip.com unmatched. Extra point: ordinary hotel",
+  "name_en": "Club Med Tomamu Hokkaido",
+  "categories": [
+    "anime-pilgrimage",
+    "general"
+  ],
+  "prefecture": "Hokkaido",
+  "city": "Kamishihoro",
+  "lat": 43.064077499999996,
+  "lng": 142.6198823,
+  "coord_source": "maps-link",
+  "agoda_hotel_id": 15478688,
+  "guest_rating": {
+    "platform": "Agoda",
+    "score": 9.3,
+    "reviews": 193,
+    "source_url": "https://www.agoda.com/club-med-hokkaido-tomamu/hotel/furano-jp.html"
+  },
+  "booking": {
+    "booking_url": null,
+    "agoda_url": "https://www.agoda.com/club-med-hokkaido-tomamu/hotel/furano-jp.html",
+    "trip_url": null,
+    "hotels_url": null
+  },
+  "anime_ids": [
+    "spirited-away"
+  ],
+  "listed_on_stay": false,
+  "pet_friendly": false,
+  "allows_children": true,
+  "is_capsule": false,
+  "children_note": "Agoda lists children of any age as welcome.",
+  "gender_policy": "mixed",
+  "cluster_scores": [
+    {
+      "cluster_id": "c056",
+      "extra_direct": false,
+      "extra_points": 0
+    }
+  ],
+  "base_score": {
+    "D": 11.5,
+    "C": 0,
+    "A": 0,
+    "F": 0,
+    "R": 13.5,
+    "total": 25,
+    "computed_on": "2026-12-22"
+  }
+}

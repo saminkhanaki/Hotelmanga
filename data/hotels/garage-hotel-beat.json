@@ -1,0 +1,75 @@
+{
+  "id": "garage-hotel-beat",
+  "type": "hotel",
+  "country": "JP",
+  "status": "verified",
+  "sources": [
+    {
+      "url": "https://www.agoda.com/beat/hotel/nasushiobara-jp.html",
+      "supports": "Agoda property page: rooms, photos, rating, house rules and times|Maps place page: address, category, location and open status|property site: hotel information and policy pages",
+      "accessed": "2026-12-22"
+    },
+    {
+      "url": "https://www.google.com/maps/place/GARAGE+HOTEL+BEAT/@36.8894246,139.9675312,17z/data=!3m1!4b1!4m6!3m5!1s0x601f81005c0f34b5:0x3f65dc5e7f202678!8m2!3d36.8894246!4d139.9675312!16s%2Fg%2F11xn50wfzq?hl=en",
+      "supports": "Agoda property page: rooms, photos, rating, house rules and times|Maps place page: address, category, location and open status|property site: hotel information and policy pages",
+      "accessed": "2026-12-22"
+    },
+    {
+      "url": "https://garagehotel.co.jp/",
+      "supports": "Agoda property page: rooms, photos, rating, house rules and times|Maps place page: address, category, location and open status|property site: hotel information and policy pages",
+      "accessed": "2026-12-22"
+    }
+  ],
+  "verified_by": "Samin (delegated to Claude)",
+  "verified_on": "2026-12-22",
+  "updated": "2026-12-22",
+  "notes": "Check-in from 15:00 / check-out until 10:00 (Agoda). 34.33 km from centre. Agoda lists pets as not allowed. Agoda plan check: no bookable plan returned. Agoda rating 8.7 from 42 reviews. Booking.com and Trip.com property pages did not return a usable matching page when checked. Photo evidence: Red container-style rooms with motorcycles parked inside and a shared bathroom/laundry; no capsules shown.. Extra point: themed hotel",
+  "name_en": "Garage Hotel BEAT",
+  "categories": [
+    "anime-pilgrimage",
+    "character-themed"
+  ],
+  "prefecture": "Ibaraki",
+  "city": "Daigo",
+  "lat": 36.8894246,
+  "lng": 139.9675312,
+  "coord_source": "maps-link",
+  "agoda_hotel_id": 69320876,
+  "guest_rating": {
+    "platform": "Agoda",
+    "score": 8.7,
+    "reviews": 43,
+    "source_url": "https://www.agoda.com/beat/hotel/nasushiobara-jp.html"
+  },
+  "booking": {
+    "booking_url": null,
+    "agoda_url": "https://www.agoda.com/beat/hotel/nasushiobara-jp.html",
+    "trip_url": null,
+    "hotels_url": null
+  },
+  "anime_ids": [
+    "girls-und-panzer"
+  ],
+  "listed_on_stay": false,
+  "pet_friendly": false,
+  "allows_children": true,
+  "is_capsule": false,
+  "children_note": "Agoda lists children of any age as welcome.",
+  "gender_policy": "mixed",
+  "cluster_scores": [
+    {
+      "cluster_id": "c046",
+      "extra_direct": false,
+      "extra_points": 2
+    }
+  ],
+  "base_score": {
+    "D": 23.2,
+    "C": 0,
+    "A": 0,
+    "F": 0,
+    "R": 8.4,
+    "total": 31.6,
+    "computed_on": "2026-12-22"
+  }
+}

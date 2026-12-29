@@ -1,0 +1,74 @@
+{
+  "id": "san-in-yumura-onsen-hashimotoya-ryokan",
+  "type": "hotel",
+  "country": "JP",
+  "status": "verified",
+  "sources": [
+    {
+      "url": "https://www.agoda.com/hashimotoya-ryokan-h10673406/hotel/shin-onsen-jp.html",
+      "supports": "Agoda: rooms/photos/rules | Maps: address/open status | property site: pet/children",
+      "accessed": "2026-12-21"
+    },
+    {
+      "url": "https://www.google.com/maps/place/Hashimotoya+Ryokan/@35.555392999999995,134.488253,17z/data=!3m1!4b1!4m6!3m5!1s0x5fffd4f4ec0c2603:0xd4246ecee6a523fb!8m2!3d35.555392999999995!4d134.488253!16s%2Fg%2F1tpc7v31?hl=en",
+      "supports": "Agoda: rooms/photos/rules | Maps: address/open status | property site: pet/children",
+      "accessed": "2026-12-21"
+    },
+    {
+      "url": "https://www.yumura.gr.jp/hashimotoya/",
+      "supports": "Agoda: rooms/photos/rules | Maps: address/open status | property site: pet/children",
+      "accessed": "2026-12-21"
+    }
+  ],
+  "verified_by": "Samin (delegated to Claude)",
+  "verified_on": "2026-12-21",
+  "updated": "2026-12-21",
+  "notes": "Check-in from 15:00 / check-out until 10:00 (Agoda). 25.13 km from centre. Agoda lists pets as not allowed. Agoda plan check: no bookable plan. Extra point: strong ryokan",
+  "name_en": "San-in Yumura Onsen Hashimotoya Ryokan",
+  "categories": [
+    "anime-pilgrimage",
+    "ryokan"
+  ],
+  "prefecture": "Tottori",
+  "city": "Tottori",
+  "lat": 35.555392999999995,
+  "lng": 134.488253,
+  "coord_source": "maps-link",
+  "agoda_hotel_id": 10673406,
+  "guest_rating": {
+    "platform": "Agoda",
+    "score": 8.2,
+    "reviews": 21,
+    "source_url": "https://www.agoda.com/hashimotoya-ryokan-h10673406/hotel/shin-onsen-jp.html"
+  },
+  "booking": {
+    "booking_url": null,
+    "agoda_url": "https://www.agoda.com/hashimotoya-ryokan-h10673406/hotel/shin-onsen-jp.html",
+    "trip_url": null,
+    "hotels_url": null
+  },
+  "anime_ids": [
+    "detective-conan"
+  ],
+  "listed_on_stay": false,
+  "pet_friendly": false,
+  "is_capsule": false,
+  "children_note": "No children policy or age rule found on Agoda, the hotel website, Booking.com, Trip.com or Maps.",
+  "gender_policy": "mixed",
+  "cluster_scores": [
+    {
+      "cluster_id": "c023",
+      "extra_direct": false,
+      "extra_points": 3
+    }
+  ],
+  "base_score": {
+    "D": 22.4,
+    "C": 0,
+    "A": 0,
+    "F": 0,
+    "R": 5.8,
+    "total": 28.2,
+    "computed_on": "2026-12-21"
+  }
+}

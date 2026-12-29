@@ -1,0 +1,70 @@
+{
+  "id": "capsule-cabin-petit-nagoya-men-only",
+  "type": "hotel",
+  "country": "JP",
+  "status": "verified",
+  "sources": [
+    {
+      "url": "https://www.agoda.com/capsule-cabin-petit-nagoya-men-only/hotel/nagoya-jp.html",
+      "supports": "Agoda: photos/rating/times/rules | Maps: address/category/location/open status",
+      "accessed": "2026-12-24"
+    },
+    {
+      "url": "https://www.google.com/maps/place/Capsule+Cabin+Petit+Nagoya/@35.1738072,136.8813853,17z/data=!3m1!4b1!4m6!3m5!1s0x600376e856e41a45:0x1871ff566b9293c1!8m2!3d35.1738072!4d136.8813853!16s%2Fg%2F1tgn9k28?hl=en",
+      "supports": "Agoda: photos/rating/times/rules | Maps: address/category/location/open status",
+      "accessed": "2026-12-24"
+    }
+  ],
+  "verified_by": "Samin (delegated to Claude)",
+  "verified_on": "2026-12-24",
+  "updated": "2026-12-24",
+  "notes": "Check-in from 16:00 / check-out until 10:00 (Agoda). 5.65 km from centre. Agoda lists pets as not allowed. Agoda plan: none returned. Agoda live recheck 2026-12-24: 7.8/32 reviews. Extra point: capsule hotel",
+  "name_en": "Capsule Cabin Petit Nagoya - Men Only",
+  "categories": [
+    "anime-pilgrimage",
+    "capsule-cyberpunk"
+  ],
+  "prefecture": "Aichi",
+  "city": "Nagoya",
+  "lat": 35.1738072,
+  "lng": 136.8813853,
+  "coord_source": "maps-link",
+  "agoda_hotel_id": 567703,
+  "guest_rating": {
+    "platform": "Agoda",
+    "score": 7.8,
+    "reviews": 32,
+    "source_url": "https://www.agoda.com/capsule-cabin-petit-nagoya-men-only/hotel/nagoya-jp.html"
+  },
+  "booking": {
+    "booking_url": null,
+    "agoda_url": "https://www.agoda.com/capsule-cabin-petit-nagoya-men-only/hotel/nagoya-jp.html",
+    "trip_url": null,
+    "hotels_url": null
+  },
+  "anime_ids": [
+    "princess-mononoke"
+  ],
+  "listed_on_stay": false,
+  "pet_friendly": false,
+  "allows_children": false,
+  "is_capsule": true,
+  "children_note": "Men-only capsule hotel; children not permitted (Trip.com, Skyscanner, Ostrovok; checked 2026-12-21).",
+  "gender_policy": "men-only",
+  "cluster_scores": [
+    {
+      "cluster_id": "c027",
+      "extra_direct": false,
+      "extra_points": 2
+    }
+  ],
+  "base_score": {
+    "D": 11.8,
+    "C": 3.4,
+    "A": 11.1,
+    "F": 0,
+    "R": 4.8,
+    "total": 31.1,
+    "computed_on": "2026-12-24"
+  }
+}

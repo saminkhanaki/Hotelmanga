@@ -1,0 +1,73 @@
+{
+  "id": "art-hotels-shibuya",
+  "type": "hotel",
+  "country": "JP",
+  "status": "verified",
+  "sources": [
+    {
+      "url": "https://www.google.com/maps/place/ART+HOTELS+SHIBUYA/@35.6835235,139.6841069,17z/data=!3m1!4b1!4m6!3m5!1s0x6018f3ec386942d7:0xe7ff9e3d1b2a6fc1!8m2!3d35.6835235!4d139.6841069!16s%2Fg%2F11t297qbqy?hl=en",
+      "supports": "Google Maps place page: address and location | Agoda: rating and reviews (live page checked 2026-12-22) | children policy research 2026-12-22",
+      "accessed": "2026-12-22"
+    },
+    {
+      "url": "https://www.agoda.com/partners/partnersearch.aspx?hid=35040447",
+      "supports": "Google Maps place page: address and location | Agoda: rating and reviews (live page checked 2026-12-22) | children policy research 2026-12-22",
+      "accessed": "2026-12-22"
+    },
+    {
+      "url": "https://arthotels.style/3",
+      "supports": "Google Maps place page: address and location | Agoda: rating and reviews (live page checked 2026-12-22) | children policy research 2026-12-22",
+      "accessed": "2026-12-22"
+    }
+  ],
+  "verified_by": "Samin (delegated to Claude)",
+  "verified_on": "2026-12-22",
+  "updated": "2026-12-22",
+  "name_en": "ART HOTELS SHIBUYA",
+  "categories": [
+    "anime-pilgrimage",
+    "general"
+  ],
+  "prefecture": "Tokyo",
+  "city": "Shibuya",
+  "lat": 35.6835235,
+  "lng": 139.6841069,
+  "coord_source": "maps-link",
+  "agoda_hotel_id": 35040447,
+  "guest_rating": {
+    "platform": "Agoda",
+    "score": 8.7,
+    "reviews": 1910,
+    "source_url": "https://www.agoda.com/partners/partnersearch.aspx?hid=35040447"
+  },
+  "booking": {
+    "booking_url": null,
+    "agoda_url": "https://www.agoda.com/partners/partnersearch.aspx?hid=35040447",
+    "trip_url": null,
+    "hotels_url": null
+  },
+  "anime_ids": [
+    "weathering-with-you"
+  ],
+  "listed_on_stay": false,
+  "is_capsule": false,
+  "children_note": "Child policy unclear, sources disagree: the official FAQ only allows co-sleeping for children under 3, Booking.com says over 10, Trip.com says no children. Do not trust the Agoda family tag; ask the hotel before booking with a child. Pets: dogs are allowed on request for a fee (Booking.com, Trip.com, Agoda and the operator agree); confirm size and room conditions.",
+  "gender_policy": "mixed",
+  "cluster_scores": [
+    {
+      "cluster_id": "c042",
+      "extra_direct": false
+    }
+  ],
+  "base_score": {
+    "D": 31.7,
+    "C": 22.4,
+    "A": 10.6,
+    "F": 0,
+    "R": 9.8,
+    "total": 74.5,
+    "computed_on": "2026-12-22"
+  },
+  "pet_friendly": true,
+  "notes": "Pets and children rechecked 2026-12-23."
+}

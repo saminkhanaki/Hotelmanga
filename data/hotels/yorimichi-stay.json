@@ -1,0 +1,80 @@
+{
+  "id": "yorimichi-stay",
+  "type": "hotel",
+  "country": "JP",
+  "status": "verified",
+  "sources": [
+    {
+      "url": "https://www.agoda.com/yorimichi-stay-takasaki/hotel/takasaki-jp.html",
+      "supports": "Agoda: rooms/photos/rating/rules/times|Maps: address/category/location/open status|property site: hotel info and policies|Booking.com: house rules/pet/child rules",
+      "accessed": "2026-12-22"
+    },
+    {
+      "url": "https://www.google.com/maps/place/Yorimichi+Stay+%E9%AB%98%E5%B4%8E/@36.3253358,139.0089992,17z/data=!3m1!4b1!4m6!3m5!1s0x601e8db18ea43b6f:0x80ad06f291083994!8m2!3d36.3253358!4d139.0089992!16s%2Fg%2F11z8gh1_r9?hl=en",
+      "supports": "Agoda: rooms/photos/rating/rules/times|Maps: address/category/location/open status|property site: hotel info and policies|Booking.com: house rules/pet/child rules",
+      "accessed": "2026-12-22"
+    },
+    {
+      "url": "https://yorimichi-stay.com/",
+      "supports": "Agoda: rooms/photos/rating/rules/times|Maps: address/category/location/open status|property site: hotel info and policies|Booking.com: house rules/pet/child rules",
+      "accessed": "2026-12-22"
+    },
+    {
+      "url": "https://www.booking.com/hotel/jp/yorimichi-stay-gao-qi.html?lang=en-us",
+      "supports": "Agoda: rooms/photos/rating/rules/times|Maps: address/category/location/open status|property site: hotel info and policies|Booking.com: house rules/pet/child rules",
+      "accessed": "2026-12-22"
+    }
+  ],
+  "verified_by": "Samin (delegated to Claude)",
+  "verified_on": "2026-12-22",
+  "updated": "2026-12-22",
+  "notes": "Check-in from 16:00 / check-out until 11:00 (Agoda). 20.73 km from centre. Agoda lists pets as not allowed. Booking.com also states pets are not allowed. Agoda plan check: Twin Room (Max 2 adults); children are accepted on the checked plan; children must use an extra bed on the checked plan. Booking.com checked; Trip.com unmatched. Extra point: capsule hotel",
+  "name_en": "Yorimichi Stay",
+  "name_jp": "高崎",
+  "categories": [
+    "anime-pilgrimage",
+    "capsule-cyberpunk"
+  ],
+  "prefecture": "Gunma",
+  "city": "Shibukawa",
+  "lat": 36.3253358,
+  "lng": 139.0089992,
+  "coord_source": "maps-link",
+  "agoda_hotel_id": 91790376,
+  "guest_rating": {
+    "platform": "Agoda",
+    "score": 8.9,
+    "reviews": 60,
+    "source_url": "https://www.agoda.com/yorimichi-stay-takasaki/hotel/takasaki-jp.html"
+  },
+  "booking": {
+    "booking_url": null,
+    "agoda_url": "https://www.agoda.com/yorimichi-stay-takasaki/hotel/takasaki-jp.html",
+    "trip_url": null,
+    "hotels_url": null
+  },
+  "anime_ids": [
+    "spirited-away"
+  ],
+  "listed_on_stay": false,
+  "pet_friendly": false,
+  "is_capsule": true,
+  "children_note": "Capsule/hostel. Agoda lists children as allowed, but capsule and hostel child policies are unreliable: confirm with the property before booking a child.",
+  "gender_policy": "mixed",
+  "cluster_scores": [
+    {
+      "cluster_id": "c050",
+      "extra_direct": false,
+      "extra_points": 2
+    }
+  ],
+  "base_score": {
+    "D": 24.6,
+    "C": 0,
+    "A": 0,
+    "F": 0,
+    "R": 9.6,
+    "total": 34.3,
+    "computed_on": "2026-12-22"
+  }
+}

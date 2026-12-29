@@ -1,0 +1,85 @@
+{
+  "id": "hostel-53",
+  "type": "hotel",
+  "country": "JP",
+  "status": "verified",
+  "sources": [
+    {
+      "url": "https://www.agoda.com/hostel-53/hotel/okayama-jp.html",
+      "supports": "Agoda: photos/rating/rules/times|Maps: address/location/open status|site: hotel info/policies|site: pet/child rules|site: pet/child rules",
+      "accessed": "2026-12-22"
+    },
+    {
+      "url": "https://www.google.com/maps/place/hostel53/@34.9809518,133.95971409999999,17z/data=!3m1!4b1!4m6!3m5!1s0x35543b5b78ef6a3b:0x841cf1ad8e3fd869!8m2!3d34.9809518!4d133.95971409999999!16s%2Fg%2F11wh3nnxyc?hl=en",
+      "supports": "Agoda: photos/rating/rules/times|Maps: address/location/open status|site: hotel info/policies|site: pet/child rules|site: pet/child rules",
+      "accessed": "2026-12-22"
+    },
+    {
+      "url": "https://hostel53.com/",
+      "supports": "Agoda: photos/rating/rules/times|Maps: address/location/open status|site: hotel info/policies|site: pet/child rules|site: pet/child rules",
+      "accessed": "2026-12-22"
+    },
+    {
+      "url": "https://hostel53.com/english/",
+      "supports": "Agoda: photos/rating/rules/times|Maps: address/location/open status|site: hotel info/policies|site: pet/child rules|site: pet/child rules",
+      "accessed": "2026-12-22"
+    },
+    {
+      "url": "https://hostel53.com/%e3%82%a2%e3%82%af%e3%82%bb%e3%82%b9/",
+      "supports": "Agoda: photos/rating/rules/times|Maps: address/location/open status|site: hotel info/policies|site: pet/child rules|site: pet/child rules",
+      "accessed": "2026-12-22"
+    }
+  ],
+  "verified_by": "Samin (delegated to Claude)",
+  "verified_on": "2026-12-22",
+  "updated": "2026-12-22",
+  "notes": "Check-in from 15:00 / check-out until 11:00 (Agoda). 25.25 km from centre. Agoda states that pets are allowed. Agoda plan: Triple Room (Max 3 adults); children accepted; extra bed required. Booking.com and Trip.com unmatched. Extra point: strong ryokan",
+  "name_en": "Hostel 53",
+  "categories": [
+    "anime-pilgrimage",
+    "ryokan"
+  ],
+  "prefecture": "Okayama",
+  "city": "Nagi",
+  "lat": 34.9809518,
+  "lng": 133.95971409999999,
+  "coord_source": "maps-link",
+  "agoda_hotel_id": 61764547,
+  "guest_rating": {
+    "platform": "Agoda",
+    "score": 8.9,
+    "reviews": 75,
+    "source_url": "https://www.agoda.com/hostel-53/hotel/okayama-jp.html"
+  },
+  "booking": {
+    "booking_url": null,
+    "agoda_url": "https://www.agoda.com/hostel-53/hotel/okayama-jp.html",
+    "trip_url": null,
+    "hotels_url": null
+  },
+  "anime_ids": [
+    "naruto"
+  ],
+  "listed_on_stay": false,
+  "pet_friendly": true,
+  "allows_children": true,
+  "is_capsule": false,
+  "children_note": "Agoda lists children of any age as welcome. Agoda adds: children aged 0-6 stay free when sharing existing bedding; extra beds may be requested from the property with possible extra charges.",
+  "gender_policy": "mixed",
+  "cluster_scores": [
+    {
+      "cluster_id": "c058",
+      "extra_direct": false,
+      "extra_points": 3
+    }
+  ],
+  "base_score": {
+    "D": 22.4,
+    "C": 0,
+    "A": 0,
+    "F": 0,
+    "R": 10.1,
+    "total": 32.4,
+    "computed_on": "2026-12-22"
+  }
+}
