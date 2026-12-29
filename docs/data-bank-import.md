@@ -3,6 +3,8 @@
 For: the new tables (restaurants/cafes/bars, tickets, airport transport) and the new hotel fields, filled by hand in `hotelmanga-data-bank-templates.xlsx` (sheets `venue`, `ticket_link`, `transport_route`, `hotel_additions`) and the hotel picks table (job 1).
 Status flow: the sheet row says `draft` → Claude reviews and sets `checked` → Samin sets `verified`. Only `verified` rows can enter this (public) repo.
 
+The Gemini kit for the tables above (prompts, checker, attachments, Persian runbook) is in `docs/gemini/`; start with `docs/gemini/RUNBOOK-fa.md`.
+
 ## 1. Export a sheet to CSV
 ```
 pip install openpyxl
@@ -17,6 +19,7 @@ Cells with a comma must be in double quotes (the exporter quotes everything). Th
 | venues | `node scripts/import-bank.mjs venue venue.csv` | `drafts/venues/<id>.json` |
 | tickets | `node scripts/import-bank.mjs ticket ticket_link.csv` | `drafts/tickets/<id>.json` |
 | airport transport | `node scripts/import-bank.mjs transport transport_route.csv` | `drafts/transport_routes/<id>.json` |
+| events, exhibitions, single stamp-rally spots (Gemini job 6) | `node scripts/import-bank.mjs event events.csv` | `drafts/events/<id>.json` (optional fields `hours_note`, `closed_days`, `price_note`, `parent_event_id`) |
 | new fields of the 118 hotels | `node scripts/import-bank.mjs hotel-fields hotel_additions.csv` | `drafts/hotel_patches/<id>.json` (a patch, merged into the existing record) |
 | new hotels and per-cluster moods (job 1) | `node scripts/import-bank.mjs hotels hotels.csv` | `drafts/hotels/<id>.json` (new hotel) or `drafts/hotel_cluster_patches/<id>.json` (existing hotel gets `cluster_scores`) |
 

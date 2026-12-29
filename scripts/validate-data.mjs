@@ -62,6 +62,7 @@ for (const [id, r] of records.hotel) {
   r.location_ids?.forEach((x) => ref(`hotels/${id}.json`, 'location_ids', x.id, 'location'));
 }
 for (const [id, r] of records.event) r.anime_ids?.forEach((x) => ref(`events/${id}.json`, 'anime_ids', x, 'anime'));
+for (const [id, r] of records.event) if (r.parent_event_id) ref(`events/${id}.json`, 'parent_event_id', r.parent_event_id, 'event');
 
 // Data bank tables added 2026-12-09 (venues, tickets, airport transport) and the new hotel fields
 const clusterIds = new Set();

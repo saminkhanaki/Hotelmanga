@@ -1,0 +1,10 @@
+# CLUSTER,cluster_id,name,area,wave,centre_lat,centre_lng
+#,c054,Wakayama / Koya - 高野山,non-urban,3,34.21388,135.58369
+# HOTELS OF OUR BANK NEAR THIS CLUSTER (use these ids in nearest_hotel_ids),hotel_id,name_en,lat,lng,km_from_centre
+#,koyasan-shukubo-soujiin,Koyasan Shukubo Soujiin,34.2137828,135.5818366,0.2
+#,koyasan-shukubo-fugenin,Koyasan Shukubo Fugenin,34.213809999999995,135.5868683,0.3
+#,koyasan-saizenin,Koyasan Saizenin,34.2143502,135.5796117,0.4
+#,koyasan-shukubo-hojoin,高野山 宿坊 宝城院 -Koyasan Shukubo Hojoin-,34.2150192,135.5794678,0.4
+#,koyasan-shukubo-yochiin,Koyasan Shukubo Yochiin,34.211639399999996,135.5789337,0.5
+#,koyasan-shukubo-fudoin,Koyasan Shukubo Fudoin,34.2116012,135.5906067,0.7
+#,henjoukoin,Henjoukoin,34.2130827,135.5918448,0.8

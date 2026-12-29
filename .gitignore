@@ -4,3 +4,6 @@
 !.env.example
 *.pem
 .dev.vars
+
+# Gemini work files (raw answers, .clean.csv, .problems.csv): kept on the computer, never committed
+docs/gemini/work/

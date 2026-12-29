@@ -1,0 +1,4 @@
+# CLUSTER,cluster_id,name,area,wave,centre_lat,centre_lng
+#,c022,Kyoto / Uji - 伏見稲荷大社,urban,2,34.93636,135.79075
+# HOTELS OF OUR BANK NEAR THIS CLUSTER (use these ids in nearest_hotel_ids),hotel_id,name_en,lat,lng,km_from_centre
+# (no hotel of our bank is listed for this cluster: leave nearest_hotel_ids and walk_min_from_hotel empty and keep the places inside the cluster area)
