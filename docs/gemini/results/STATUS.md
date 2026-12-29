@@ -13,9 +13,10 @@ All rows are `status: draft`. Nothing here is in `data/` yet; rows move to `chec
 | events-2027-new.clean.csv | 17 | fan events with published dates and the tourist calendar |
 | events-2027-pending-dates.md | - | announced, no dates yet |
 | venues/venue-c002 to c008 (wave 1) | 18, 5, 20, 20, 14, 22, 19 | Takayama, Numazu, Asakusa, Akihabara, Harajuku/Shibuya, Shimokitazawa, Kamakura (118 rows). Coordinates from the GSI geocoder by the printed Japanese address (coord_source gsi); c001 pilot (17 rows) is on Samin's machine |
+| venues/venue-c010, c012, c014, c015, c016 (wave 2, part 1) | 18, 20, 17, 18, 16 | Enoshima, Ginza, Kyoto Shijo-Karasuma, Azabu-Juban/Tamachi, Kyoto Gion/Ginkaku-ji (89 rows). Same method (GSI by address). c016 Gioncoffee Nanafuku dropped: no source |
 
 Not done yet:
-- Venues: wave 1 done (c001 to c008). Next: wave 2 (c009 and up), biggest clusters first; rebuild inputs with `node scripts/gemini-inputs.mjs` if hotels change.
+- Venues: wave 1 done (c001 to c008); wave 2 part 1 done (c010, c012, c014, c015, c016). Next: c009, c011, c013, c017 and up, biggest clusters first; rebuild inputs with `node scripts/gemini-inputs.mjs` if hotels change.
 - Venue caveats for the person who verifies: c007 `reservation_needed` was empty in the Gemini answer and was set to `no` (except Shelter: recommended); check it. `nearest_hotel_ids` is empty on c004, c005 and c008 rows (Gemini gave none; walk minutes are empty everywhere). Rows without a source or hours were dropped by the checker (c006 Sakura Tei, c008 Kohana Sushi); the c006 One Piece store row was dropped for a column shift. Some c004 and c005 rows list Google Maps pages as a source.
 - Tickets D (collab cafes): no collab cafe for the 25 anime was found for Jan to Mar 2027; check again at the next monthly refresh.
 - Tickets for Chibi Maruko-chan Land and Kakegawa Bird Garden: no online sale was found, so no rows.
