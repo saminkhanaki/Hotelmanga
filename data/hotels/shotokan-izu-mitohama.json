@@ -13,12 +13,17 @@
       "url": "https://www.google.com/maps/place/Shotoukan/@35.0203159,138.8956694,313m/data=!3m1!1e3!4m9!3m8!1s0x6019926b3f18f507:0x5c5a09bb16f189ee!5m2!4m1!1i2!8m2!3d35.0203159!4d138.8965798!16s%2Fg%2F1td2zhz2",
       "supports": "Maps place page: coordinates, Google rating 4.5 of 5 from 438 reviews (supplied by Samin)",
       "accessed": "2026-12-29"
+    },
+    {
+      "url": "http://www.shoutoukan.com/",
+      "supports": "Official site as listed on the Google Maps page (not read in depth)",
+      "accessed": "2026-12-29"
     }
   ],
   "verified_by": "Samin",
   "verified_on": "2026-12-29",
   "updated": "2026-12-29",
-  "notes": "Ryokan in Mitohama, Uchiura, Numazu. Agoda 9.2/87 and Google 4.5/438 (Samin, 2026-12-29); Agoda used. Extra point 10 (2026-12-29): Samin confirms it is the most-shown building of Love Live Sunshine (no web source found by the verification agent; Samin's word). The Agoda id 875221 was not in the URL (the URL has no id), it comes from the earlier property match: check it. Pet, children and gender policy not checked (null).",
+  "notes": "Ryokan in Mitohama, Uchiura, Numazu. Agoda 9.2/87 and Google 4.5/438 (Samin, 2026-12-29); Agoda used. Extra point 10 (2026-12-29): Samin confirms it is the most-shown building of Love Live Sunshine (no web source found by the verification agent; Samin's word). The Agoda id 875221 was not in the URL (the URL has no id), it comes from the earlier property match: check it. Pet, children and gender policy not checked (null). Browser check 2026-12-29: Agoda id 875221 CONFIRMED (the Agoda search for 875221 returns Izu Mitohama Shotokan Ryokan, the same page as the supplied URL izu-mitohama-shotokan-ryokan/hotel/gotenba-jp.html); Agoda 9.2/87 and Google 4.5/438 re-read and match. Agoda child policy lists charges by age (0-2, 3-5, 6-12), so children are accepted; Agoda shows pets as not allowed. Official site http://www.shoutoukan.com/ (Google). Gender policy not stated (mixed assumed, left null).",
   "name_en": "Shotokan (Izu Mitohama Shotokan Ryokan)",
   "name_jp": "松濤館",
   "categories": [
@@ -47,8 +52,8 @@
     "love-live-sunshine"
   ],
   "listed_on_stay": false,
-  "pet_friendly": null,
-  "allows_children": null,
+  "pet_friendly": false,
+  "allows_children": true,
   "is_capsule": false,
   "gender_policy": null,
   "cluster_scores": [

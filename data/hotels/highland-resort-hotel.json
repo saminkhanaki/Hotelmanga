@@ -13,6 +13,16 @@
       "url": "https://www.openstreetmap.org/node/5606316921",
       "supports": "Coordinates: OpenStreetMap object \"Highland Resort Hotel & Spa\" (© OpenStreetMap contributors, ODbL).",
       "accessed": "2026-12-02"
+    },
+    {
+      "url": "https://www.highlandresort.co.jp/rooms/naruto.html",
+      "supports": "Official NARUTO room page: capacity, size, open reservations, no end date shown",
+      "accessed": "2026-12-29"
+    },
+    {
+      "url": "https://www.agoda.com/highland-resort-hotel-and-spa/hotel/fujikawaguchiko-jp.html",
+      "supports": "Agoda page: id 544217, score 9.0 from 8435 reviews",
+      "accessed": "2026-12-29"
     }
   ],
   "verified_by": "Samin",
@@ -64,7 +74,7 @@
       "source_and_licence": "Existing image of our own site; licence to be confirmed in Part 5."
     }
   ],
-  "notes": "Access (from page): Fujisan Station or Fuji-Q Highland Station — free shuttle available Listing tagline from stay.html: Naruto · Official Collaboration Rooms Page tags: Naruto anime_ids and location_ids are filled in 2-m3 and 2-m6. [coords] Coordinates from OpenStreetMap; Google Maps agrees within 34 m (2-m4 check). Official NARUTO collaboration room (Shinobi no Ma). The room has run as limited special periods (2019-07, 2022-12 to 2023-02, 2024-07 to 2025-06); not confirmed permanent: RE-CHECK before launch. Extra points 4 (themed room), not direct.",
+  "notes": "Access (from page): Fujisan Station or Fuji-Q Highland Station — free shuttle available Listing tagline from stay.html: Naruto · Official Collaboration Rooms Page tags: Naruto anime_ids and location_ids are filled in 2-m3 and 2-m6. [coords] Coordinates from OpenStreetMap; Google Maps agrees within 34 m (2-m4 check). Official NARUTO collaboration room (Shinobi no Ma). The room has run as limited special periods (2019-07, 2022-12 to 2023-02, 2024-07 to 2025-06); not confirmed permanent: RE-CHECK before launch. Extra points 4 (themed room), not direct. Browser check 2026-12-29: Agoda id 544217, Agoda 9.0/8435, Google 4.4/2931 found (this answers the 2026-12-17 removal for no rating). NARUTO room: the official page https://www.highlandresort.co.jp/rooms/naruto.html lists it as a normal guest room (2-6 guests, 72 m2, reservations open on 2026-12-29, third wave of limited goods \"currently available\", no end date shown). No end date is announced but the hotel does not say it is permanent either: it is an ongoing collaboration room, re-check the page before launch. Children accepted (baby crib and children slippers listed). Agoda shows pets as not allowed.",
   "base_score": {
     "D": 28.1,
     "C": 3,
@@ -82,5 +92,14 @@
       "extra_direct": false,
       "extra_points": 4
     }
-  ]
+  ],
+  "agoda_hotel_id": 544217,
+  "pet_friendly": false,
+  "allows_children": true,
+  "guest_rating": {
+    "platform": "Agoda",
+    "score": 9.0,
+    "reviews": 8435,
+    "source_url": "https://www.agoda.com/highland-resort-hotel-and-spa/hotel/fujikawaguchiko-jp.html"
+  }
 }

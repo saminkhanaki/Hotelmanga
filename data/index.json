@@ -75837,7 +75837,11 @@
       "character-themed",
       "anime-pilgrimage"
      ],
-     "guest_rating": null,
+     "guest_rating": {
+      "score": 9,
+      "reviews": 8435,
+      "platform": "Agoda"
+     },
      "minutes_walk": 7,
      "distance_km": 0.43,
      "source": "linked"
@@ -79762,7 +79766,11 @@
       "character-themed",
       "anime-pilgrimage"
      ],
-     "guest_rating": null,
+     "guest_rating": {
+      "score": 9,
+      "reviews": 8435,
+      "platform": "Agoda"
+     },
      "minutes_walk": 8,
      "distance_km": 0.5,
      "source": "linked"
@@ -111392,8 +111400,8 @@
     "hotels_url": null
    },
    "agoda_hotel_id": 15438529,
-   "pet_friendly": null,
-   "allows_children": null,
+   "pet_friendly": false,
+   "allows_children": true,
    "is_capsule": false,
    "gender_policy": null
   },
@@ -140965,7 +140973,12 @@
     "restaurant",
     "shuttle"
    ],
-   "guest_rating": null,
+   "guest_rating": {
+    "platform": "Agoda",
+    "score": 9,
+    "reviews": 8435,
+    "source_url": "https://www.agoda.com/highland-resort-hotel-and-spa/hotel/fujikawaguchiko-jp.html"
+   },
    "base_score": {
     "D": 28.1,
     "C": 3,
@@ -141086,6 +141099,9 @@
     "trip_url": null,
     "hotels_url": null
    },
+   "agoda_hotel_id": 544217,
+   "pet_friendly": false,
+   "allows_children": true,
    "planner_eligible": false
   },
   {
@@ -199823,7 +199839,7 @@
     "hotels_url": null
    },
    "agoda_hotel_id": 72225980,
-   "pet_friendly": null,
+   "pet_friendly": false,
    "allows_children": null,
    "is_capsule": false,
    "gender_policy": null
@@ -208873,7 +208889,8 @@
     "trip_url": null,
     "hotels_url": null
    },
-   "pet_friendly": null,
+   "agoda_hotel_id": 75136421,
+   "pet_friendly": false,
    "allows_children": null,
    "is_capsule": false,
    "gender_policy": null
@@ -272125,8 +272142,8 @@
     "hotels_url": null
    },
    "agoda_hotel_id": 875221,
-   "pet_friendly": null,
-   "allows_children": null,
+   "pet_friendly": false,
+   "allows_children": true,
    "is_capsule": false,
    "gender_policy": null
   },

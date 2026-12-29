@@ -23,7 +23,7 @@
   "verified_by": "Samin",
   "verified_on": "2026-12-29",
   "updated": "2026-12-29",
-  "notes": "Lakeside campground at Lake Motosu with lodging cabins, cottages and bungalows (Samin: not tent-only, so it counts as lodging; this overrides the earlier camp exclusion from the Gemini brief). Agoda 8.6/70 and Google 4.3/2941 (Samin, 2026-12-29); Agoda used. Extra point 10 (2026-12-29): Laid-Back Camp S1 ep1 and ep12 location. Agoda hotel id not in the URL (null). Pet, children and gender policy not checked (null).",
+  "notes": "Lakeside campground at Lake Motosu with lodging cabins, cottages and bungalows (Samin: not tent-only, so it counts as lodging; this overrides the earlier camp exclusion from the Gemini brief). Agoda 8.6/70 and Google 4.3/2941 (Samin, 2026-12-29); Agoda used. Extra point 10 (2026-12-29): Laid-Back Camp S1 ep1 and ep12 location. Agoda hotel id not in the URL (null). Pet, children and gender policy not checked (null). Browser check 2026-12-29: Agoda id 75136421 FOUND on the Agoda page (the URL has no id); Agoda 8.6/70 CONFIRMED; Google 4.3/2941 CONFIRMED. Agoda shows pets as not allowed (the campground itself may accept pets in tents: ask the official site); no children policy on Agoda (left null); hen/stag parties not accepted; check-in 15:00-20:00. Official site http://kouan-motosuko.com/ (Google).",
   "name_en": "Koan Campground (Kouan Campground Cabins)",
   "name_jp": "浩庵キャンプ場",
   "categories": [
@@ -50,7 +50,7 @@
     "laid-back-camp"
   ],
   "listed_on_stay": false,
-  "pet_friendly": null,
+  "pet_friendly": false,
   "allows_children": null,
   "is_capsule": false,
   "gender_policy": null,
@@ -69,5 +69,6 @@
     "R": 8.9,
     "total": 58,
     "computed_on": "2026-12-29"
-  }
+  },
+  "agoda_hotel_id": 75136421
 }
