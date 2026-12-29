@@ -17,7 +17,7 @@
   ],
   "verified_by": "Samin",
   "verified_on": "2026-12-03",
-  "updated": "2026-12-05",
+  "updated": "2026-12-29",
   "name_en": "Rekishi-no-Yado Kanaguya",
   "name_jp": "",
   "categories": [
@@ -39,7 +39,9 @@
     "breakfast",
     "shuttle"
   ],
-  "anime_ids": [],
+  "anime_ids": [
+    "spirited-away"
+  ],
   "location_ids": [
     {
       "id": "noshiyado-kanaguya",
@@ -61,7 +63,7 @@
       "source_and_licence": "Existing image of our own site; licence to be confirmed in Part 5."
     }
   ],
-  "notes": "Nearby (from page): Jigokudani Snow Monkey Park (40–60 min walk) · Shiga Kogen highlands · Zenkoji Temple (Nagano City) Listing tagline from stay.html: Spirited Away · The Labyrinthine Corridors Page tags: Spirited Away anime_ids and location_ids are filled in 2-m3 and 2-m6. [coords] Coordinates from OpenStreetMap; Google Maps agrees within 22 m (2-m4 check).",
+  "notes": "Nearby (from page): Jigokudani Snow Monkey Park (40–60 min walk) · Shiga Kogen highlands · Zenkoji Temple (Nagano City) Listing tagline from stay.html: Spirited Away · The Labyrinthine Corridors Page tags: Spirited Away anime_ids and location_ids are filled in 2-m3 and 2-m6. [coords] Coordinates from OpenStreetMap; Google Maps agrees within 22 m (2-m4 check). Extra point 10 (2026-12-29): fan-guess inspiration for Spirited Away accepted by Samin (rule: 3+ independent sources; Notoya 5 incl. lookalike mentions). Not an official Ghibli statement.",
   "base_score": {
     "D": 26.9,
     "C": 1.5,
@@ -72,5 +74,17 @@
     "computed_on": "2026-12-17"
   },
   "planner_eligible": false,
-  "planner_hidden_reason": "No guest rating or review count (Samin 2026-12-17): hidden from the planner, still shown on the public site."
+  "planner_hidden_reason": "No guest rating or review count (Samin 2026-12-17): hidden from the planner, still shown on the public site.",
+  "cluster_scores": [
+    {
+      "cluster_id": "c036",
+      "extra_direct": true,
+      "extra_points": 9
+    },
+    {
+      "cluster_id": "c050",
+      "extra_direct": true,
+      "extra_points": 9
+    }
+  ]
 }

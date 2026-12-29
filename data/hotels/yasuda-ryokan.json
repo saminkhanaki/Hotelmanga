@@ -17,7 +17,7 @@
   ],
   "verified_by": "Samin",
   "verified_on": "2026-12-03",
-  "updated": "2026-12-05",
+  "updated": "2026-12-29",
   "name_en": "Yasuda Ryokan",
   "name_jp": "安田屋旅館",
   "categories": [
@@ -38,7 +38,9 @@
     "onsen",
     "breakfast"
   ],
-  "anime_ids": [],
+  "anime_ids": [
+    "love-live-sunshine"
+  ],
   "location_ids": [
     {
       "id": "yasudaya-inn",
@@ -80,7 +82,7 @@
       "source_and_licence": "Existing image of our own site; licence to be confirmed in Part 5."
     }
   ],
-  "notes": "Listing tagline from stay.html: Love Live! Sunshine!! · Chika's Real Home Page tags: Love Live! Sunshine!! anime_ids and location_ids are filled in 2-m3 and 2-m6. [coords] Coordinates from OpenStreetMap; Google Maps agrees within 17 m (2-m4 check).",
+  "notes": "Listing tagline from stay.html: Love Live! Sunshine!! · Chika's Real Home Page tags: Love Live! Sunshine!! anime_ids and location_ids are filled in 2-m3 and 2-m6. [coords] Coordinates from OpenStreetMap; Google Maps agrees within 17 m (2-m4 check). Extra point 10 (2026-12-29): model of the Takami family inn (animestari; hotel roundup).",
   "base_score": {
     "D": 32.2,
     "C": 8.7,
@@ -91,5 +93,12 @@
     "computed_on": "2026-12-17"
   },
   "planner_eligible": false,
-  "planner_hidden_reason": "No guest rating or review count (Samin 2026-12-17): hidden from the planner, still shown on the public site."
+  "planner_hidden_reason": "No guest rating or review count (Samin 2026-12-17): hidden from the planner, still shown on the public site.",
+  "cluster_scores": [
+    {
+      "cluster_id": "c003",
+      "extra_direct": true,
+      "extra_points": 9
+    }
+  ]
 }

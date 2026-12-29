@@ -1,5 +1,5 @@
 {
- "generated_on": "2026-12-18",
+ "generated_on": "2026-12-29",
  "generator": "scripts/build-index.mjs",
  "note": "Only verified records. The planner reads this file; it never reads data/*.json at runtime.",
  "counts": {
@@ -75545,7 +75545,8 @@
     "anime-pilgrimage"
    ],
    "anime_ids": [
-    "attack-on-titan"
+    "attack-on-titan",
+    "naruto"
    ],
    "match_confidence": "official",
    "visit_minutes": 60,
@@ -99352,8 +99353,8 @@
      "mode": "walk_transit",
      "mood_user": null,
      "mood_claude": null,
-     "extra_points": 0,
-     "extra_direct": false
+     "extra_points": 9,
+     "extra_direct": true
     },
     {
      "cluster_id": "c018",
@@ -140451,7 +140452,9 @@
     "total": 49.1,
     "computed_on": "2026-12-17"
    },
-   "anime_ids": [],
+   "anime_ids": [
+    "naruto"
+   ],
    "nearby_anime_ids": [
     "attack-on-titan",
     "naruto"
@@ -140461,7 +140464,11 @@
      "cluster_id": "c031",
      "role": "home",
      "distance_km": 13.8,
-     "mode": "car_taxi"
+     "mode": "car_taxi",
+     "mood_user": null,
+     "mood_claude": null,
+     "extra_points": 4,
+     "extra_direct": false
     },
     {
      "cluster_id": "c018",
@@ -155271,7 +155278,9 @@
     "total": 59.6,
     "computed_on": "2026-12-17"
    },
-   "anime_ids": [],
+   "anime_ids": [
+    "spirited-away"
+   ],
    "nearby_anime_ids": [
     "spirited-away"
    ],
@@ -155280,7 +155289,11 @@
      "cluster_id": "c015",
      "role": "home",
      "distance_km": 4.5,
-     "mode": "walk_transit"
+     "mode": "walk_transit",
+     "mood_user": null,
+     "mood_claude": null,
+     "extra_points": 9,
+     "extra_direct": true
     },
     {
      "cluster_id": "c006",
@@ -233980,7 +233993,9 @@
     "total": 49,
     "computed_on": "2026-12-17"
    },
-   "anime_ids": [],
+   "anime_ids": [
+    "spirited-away"
+   ],
    "nearby_anime_ids": [
     "spirited-away"
    ],
@@ -233989,7 +234004,11 @@
      "cluster_id": "c075",
      "role": "home",
      "distance_km": 15,
-     "mode": "car_taxi"
+     "mode": "car_taxi",
+     "mood_user": null,
+     "mood_claude": null,
+     "extra_points": 9,
+     "extra_direct": true
     },
     {
      "cluster_id": "c066",
@@ -234460,8 +234479,8 @@
      "mode": "walk_transit",
      "mood_user": null,
      "mood_claude": null,
-     "extra_points": 0,
-     "extra_direct": false
+     "extra_points": 9,
+     "extra_direct": true
     },
     {
      "cluster_id": "c018",
@@ -246765,7 +246784,9 @@
     "total": 36.4,
     "computed_on": "2026-12-17"
    },
-   "anime_ids": [],
+   "anime_ids": [
+    "spirited-away"
+   ],
    "nearby_anime_ids": [
     "spirited-away"
    ],
@@ -246774,13 +246795,21 @@
      "cluster_id": "c036",
      "role": "home",
      "distance_km": 16.1,
-     "mode": "car_taxi"
+     "mode": "car_taxi",
+     "mood_user": null,
+     "mood_claude": null,
+     "extra_points": 9,
+     "extra_direct": true
     },
     {
      "cluster_id": "c050",
      "role": "home",
      "distance_km": 50.8,
-     "mode": "car_taxi"
+     "mode": "car_taxi",
+     "mood_user": null,
+     "mood_claude": null,
+     "extra_points": 9,
+     "extra_direct": true
     },
     {
      "cluster_id": "c063",
@@ -264218,7 +264247,9 @@
     "total": 48.8,
     "computed_on": "2026-12-17"
    },
-   "anime_ids": [],
+   "anime_ids": [
+    "spirited-away"
+   ],
    "nearby_anime_ids": [
     "spirited-away"
    ],
@@ -264227,13 +264258,21 @@
      "cluster_id": "c036",
      "role": "home",
      "distance_km": 15.4,
-     "mode": "car_taxi"
+     "mode": "car_taxi",
+     "mood_user": null,
+     "mood_claude": null,
+     "extra_points": 9,
+     "extra_direct": true
     },
     {
      "cluster_id": "c050",
      "role": "home",
      "distance_km": 24.7,
-     "mode": "car_taxi"
+     "mode": "car_taxi",
+     "mood_user": null,
+     "mood_claude": null,
+     "extra_points": 9,
+     "extra_direct": true
     },
     {
      "cluster_id": "c011",
@@ -306828,7 +306867,9 @@
     "total": 48.9,
     "computed_on": "2026-12-17"
    },
-   "anime_ids": [],
+   "anime_ids": [
+    "love-live-sunshine"
+   ],
    "nearby_anime_ids": [
     "love-live-sunshine"
    ],
@@ -306837,7 +306878,11 @@
      "cluster_id": "c003",
      "role": "home",
      "distance_km": 1,
-     "mode": "walk_transit"
+     "mode": "walk_transit",
+     "mood_user": null,
+     "mood_claude": null,
+     "extra_points": 9,
+     "extra_direct": true
     },
     {
      "cluster_id": "c018",
