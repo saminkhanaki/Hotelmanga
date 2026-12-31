@@ -15,9 +15,10 @@ All rows are `status: draft`. Nothing here is in `data/` yet; rows move to `chec
 | venues/venue-c002 to c008 (wave 1) | 18, 5, 20, 20, 14, 22, 19 | Takayama, Numazu, Asakusa, Akihabara, Harajuku/Shibuya, Shimokitazawa, Kamakura (118 rows). Coordinates from the GSI geocoder by the printed Japanese address (coord_source gsi); c001 pilot (17 rows) is on Samin's machine |
 | venues/venue-c010, c012, c014, c015, c016 (wave 2, part 1) | 18, 20, 17, 18, 16 | Enoshima, Ginza, Kyoto Shijo-Karasuma, Azabu-Juban/Tamachi, Kyoto Gion/Ginkaku-ji (89 rows). Same method (GSI by address). c016 Gioncoffee Nanafuku dropped: no source |
 | venues/venue-c009, c011, c013, c017, c018 (wave 2, part 2) | 15, 12, 14, 20, 14 | Hida, Chichibu, Oarai, Ikebukuro/Sugamo, Hakone (75 rows). GSI by address. Dropped for no source or too vague an address: c011 Kobai-type rows (4), c013 Uotome Shoten and Hanaichi |
+| venues/venue-c019 to c023, c025 to c027 (wave 2, part 3) | 16, 13, 14, 7, 2, 12, 16 | Arashiyama, Hita, Koganei, Fushimi Inari, Tottori sand dunes, Yakushima (2 rows only), Kumamoto Mifune, Nagakute Ghibli Park. c021 hotel column mostly empty; rows without a source URL were left out (c023 keeps 7 of 20, c025 2 of 20: the rest were Kagoshima city) |
 
 Not done yet:
-- Venues: wave 1 done (c001 to c008); wave 2 done up to c018 (c009 to c018 all in). Next: c019 and up, biggest clusters first; rebuild inputs with `node scripts/gemini-inputs.mjs` if hotels change.
+- Venues: wave 1 done (c001 to c008); wave 2 done up to c027 except c024 (Gemini refused twice, being retried). Next: c028 and up, biggest clusters first; rebuild inputs with `node scripts/gemini-inputs.mjs` if hotels change.
 - Venue caveats for the person who verifies: c007 `reservation_needed` was empty in the Gemini answer and was set to `no` (except Shelter: recommended); check it. `nearest_hotel_ids` is empty on c004, c005 and c008 rows (Gemini gave none; walk minutes are empty everywhere). Rows without a source or hours were dropped by the checker (c006 Sakura Tei, c008 Kohana Sushi); the c006 One Piece store row was dropped for a column shift. Some c004 and c005 rows list Google Maps pages as a source.
 - Tickets D (collab cafes): no collab cafe for the 25 anime was found for Jan to Mar 2027; check again at the next monthly refresh.
 - Tickets for Chibi Maruko-chan Land and Kakegawa Bird Garden: no online sale was found, so no rows.
@@ -25,3 +26,5 @@ Not done yet:
 - Method for the monthly refresh: `docs/gemini/EVENTS-MONTHLY-REFRESH-fa.md`.
 
 - c018 caveat: the cluster centre in clusters.csv (35.230, 139.007) is about 4 km from the Motohakone addresses Gemini returned, so the `nearest_hotel_ids` distance warnings on c018 are about the centre or the hotel coordinate, not the venue coordinates (GSI by address puts the venues at Motohakone). Check the hakone-shichifukusou hotel coordinates. c013: coordinates come from GSI by address after a fix for full-width digits and the 郡 part of the address (scripts/venue-osm.mjs).
+
+- c027 caveat: the cluster centre in clusters.csv (35.169, 136.943, Nagoya city) is about 12 km from Ghibli Park (Nagakute, 137.08, 35.17). The GSI geocoder finds the Nagakute addresses, but the checker rejects them as too far, so 12 of 16 c027 rows have empty coordinates. Fix the cluster centre (or the location record) and run venue-osm.mjs again.
