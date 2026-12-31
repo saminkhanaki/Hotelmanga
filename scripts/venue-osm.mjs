@@ -57,14 +57,16 @@ async function search(q, c) {
 }
 const GSI = process.env.GSI_URL || 'https://msearch.gsi.go.jp/address-search/AddressSearch';
 // GSI wants a bare address: no 〒/zip, no 番地/号 words, no building name after a space.
-function addressVariants(a) {
+function addressVariants(a0) {
+  const a = a0.normalize('NFKC').replace(/[\u2212\u2010\u2011\u2013\u2014\uFF0D]/g, '-');
   const base = a.replace(/〒?\s*\d{3}-?\d{4}\s*/u, '').trim();
   const noBuilding = base.split(/[\s　]+/u)[0];
   const plain = noBuilding.replace(/番地$/u, '').replace(/(\d+)番地?(\d+)号?/u, '$1-$2').replace(/(\d+)番地?$/u, '$1');
-  return [...new Set([noBuilding, plain])].filter(Boolean);
+  const chome = plain.replace(/(\d+)丁目(\d+)/u, '$1-$2');
+  return [...new Set([noBuilding, plain, chome])].filter(Boolean);
 }
 async function gsi(address, c) {
-  const city = (address.replace(/〒?\s*\d{3}-?\d{4}\s*/u, '').match(/^.+?[都道府県].+?[市区町村郡]/u) || [address])[0];
+  const city = (address.normalize('NFKC').replace(/〒?\s*\d{3}-?\d{4}\s*/u, '').replace(/^(.+?[都道府県]).+?郡/u, '$1').match(/^.+?[都道府県].+?[市区町村郡]/u) || [address])[0];
   for (const q of addressVariants(address)) {
     try {
       const res = await fetch(`${GSI}?${new URLSearchParams({ q })}`, { headers: { 'User-Agent': 'hotelmanga-data-bank/1.0 (venue coordinate check)' } });
