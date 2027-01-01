@@ -1,0 +1,44 @@
+{
+  "id": "c067-01",
+  "type": "venue",
+  "country": "JP",
+  "status": "verified",
+  "sources": [
+    {
+      "url": "https://www.tamaya-toyosato.com/",
+      "supports": "Pages listed in source_urls (checked by Gemini web and Maps search).",
+      "accessed": "2027-01-01"
+    },
+    {
+      "url": "https://retty.me/area/PRE25/ARE266/SUB26601/STAN9104/",
+      "supports": "Pages listed in source_urls (checked by Gemini web and Maps search).",
+      "accessed": "2027-01-01"
+    }
+  ],
+  "verified_by": "Samin",
+  "verified_on": "2027-01-01",
+  "updated": "2027-01-01",
+  "name_en": "Tamaya",
+  "name_jp": "玉屋",
+  "kind": "restaurant",
+  "cluster_id": "c067",
+  "google_place_id": "ChIJezNTSOfVA2ARFAqLE5b-Ddk",
+  "address_jp": "滋賀県犬上郡豊郷町高野瀬505",
+  "lat": 35.198067,
+  "lng": 136.227005,
+  "coord_source": "gsi",
+  "nearest_hotel_ids": [],
+  "walk_min_from_hotel": null,
+  "price_band": "budget",
+  "hours_note": "Mon-Tue, Thu-Sun 11:00-13:30",
+  "closed_days": "Wed",
+  "reservation_needed": "no",
+  "reservation_url": null,
+  "solo_friendly": true,
+  "vegetarian_option": null,
+  "anime_ids": [
+    "k-on"
+  ],
+  "why_pick": "Long-running Toyosato diner known for light broth chuka soba and K-On! fan memorabilia.",
+  "map_url": "https://www.google.com/maps/search/?api=1&query=%E7%8E%89%E5%B1%8B&query_place_id=ChIJezNTSOfVA2ARFAqLE5b-Ddk"
+}

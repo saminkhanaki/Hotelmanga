@@ -1,0 +1,43 @@
+{
+  "id": "shibuya-kyushu-jangara-harajuku",
+  "type": "venue",
+  "country": "JP",
+  "status": "verified",
+  "sources": [
+    {
+      "url": "https://shibuya.reload.co.jp/en/area/harajuku/gourmet/ramen/",
+      "supports": "Pages listed in source_urls (checked by Gemini web and Maps search).",
+      "accessed": "2027-01-01"
+    },
+    {
+      "url": "https://kyushujangara.co.jp/en/shoplist/harajuku/",
+      "supports": "Pages listed in source_urls (checked by Gemini web and Maps search).",
+      "accessed": "2027-01-01"
+    }
+  ],
+  "verified_by": "Samin",
+  "verified_on": "2027-01-01",
+  "updated": "2027-01-01",
+  "name_en": "Kyushu Jangara Harajuku",
+  "name_jp": "九州じゃんがら 原宿店",
+  "kind": "ramen",
+  "cluster_id": "c006",
+  "google_place_id": null,
+  "address_jp": "東京都渋谷区神宮前1-13-21 1F",
+  "lat": 35.669846,
+  "lng": 139.703598,
+  "coord_source": "gsi",
+  "nearest_hotel_ids": [
+    "trunk"
+  ],
+  "walk_min_from_hotel": null,
+  "price_band": "budget",
+  "hours_note": "10:00-22:00 (L.O. 22:00)",
+  "reservation_needed": "no",
+  "reservation_url": null,
+  "solo_friendly": true,
+  "vegetarian_option": true,
+  "anime_ids": [],
+  "why_pick": "Long-running Harajuku tonkotsu ramen shop that also serves vegan shoyu and vegan ma-yu bowls in the same building.",
+  "map_url": "https://www.google.com/maps/search/?api=1&query=%E4%B9%9D%E5%B7%9E%E3%81%98%E3%82%83%E3%82%93%E3%81%8C%E3%82%89%20%E5%8E%9F%E5%AE%BF%E5%BA%97"
+}

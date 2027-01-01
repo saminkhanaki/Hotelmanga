@@ -1,0 +1,41 @@
+{
+  "id": "c042-17",
+  "type": "venue",
+  "country": "JP",
+  "status": "verified",
+  "sources": [
+    {
+      "url": "https://mamegyorai.jp/",
+      "supports": "Pages listed in source_urls (checked by Gemini web and Maps search).",
+      "accessed": "2027-01-01"
+    }
+  ],
+  "verified_by": "Samin",
+  "verified_on": "2027-01-01",
+  "updated": "2027-01-01",
+  "name_en": "Mamegyorai Koenji",
+  "name_jp": "豆魚雷 高円寺店",
+  "kind": "shop-otaku",
+  "cluster_id": "c042",
+  "google_place_id": null,
+  "address_jp": "東京都杉並区高円寺南4-29-2 宮下ビル 2F",
+  "lat": 35.70369,
+  "lng": 139.650513,
+  "coord_source": "gsi",
+  "nearest_hotel_ids": [
+    "hotel-ark-tower-koenji",
+    "jr-east-hotel-mets-koenji",
+    "top-edge-hostel-koenji"
+  ],
+  "walk_min_from_hotel": null,
+  "price_band": "mid",
+  "hours_note": "Tue-Sat 12:00-21:00, Sun 12:00-20:00",
+  "closed_days": "Mon",
+  "reservation_needed": "no",
+  "reservation_url": null,
+  "solo_friendly": true,
+  "vegetarian_option": null,
+  "anime_ids": [],
+  "why_pick": "Figure and pop-culture specialty shop in Koenji-minami worth browsing for imports.",
+  "map_url": "https://www.google.com/maps/search/?api=1&query=%E8%B1%86%E9%AD%9A%E9%9B%B7%20%E9%AB%98%E5%86%86%E5%AF%BA%E5%BA%97"
+}

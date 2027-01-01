@@ -1,0 +1,40 @@
+{
+  "id": "c012-07",
+  "type": "venue",
+  "country": "JP",
+  "status": "verified",
+  "sources": [
+    {
+      "url": "https://toyamasushi-ginza.com/",
+      "supports": "Pages listed in source_urls (checked by Gemini web and Maps search).",
+      "accessed": "2027-01-01"
+    }
+  ],
+  "verified_by": "Samin",
+  "verified_on": "2027-01-01",
+  "updated": "2027-01-01",
+  "name_en": "Toyama Sushi Ginza",
+  "name_jp": "富山すし 銀座",
+  "kind": "conveyor-sushi",
+  "cluster_id": "c012",
+  "google_place_id": "ChIJHa18qxmLGGARzXx7Jx4m_Wo",
+  "address_jp": "〒104-0061 東京都中央区銀座8丁目2-16 FPG links GINZA Corridor B1F",
+  "lat": 35.669888,
+  "lng": 139.759506,
+  "coord_source": "gsi",
+  "nearest_hotel_ids": [
+    "the-royal-park-canvas-ginza-corridor",
+    "the-blossom-hibiya",
+    "hotel-the-celestine-ginza"
+  ],
+  "walk_min_from_hotel": null,
+  "price_band": "mid",
+  "hours_note": "Mon-Fri 11:00-15:30/17:00-20:30, Sat-Sun 11:00-20:30",
+  "reservation_needed": "recommended",
+  "reservation_url": null,
+  "solo_friendly": true,
+  "vegetarian_option": null,
+  "anime_ids": [],
+  "why_pick": "Traditional rotating conveyor-belt sushi along Ginza Corridor offering Toyama Bay seafood at a calmer pace than mega-chains.",
+  "map_url": "https://www.google.com/maps/search/?api=1&query=%E5%AF%8C%E5%B1%B1%E3%81%99%E3%81%97%20%E9%8A%80%E5%BA%A7&query_place_id=ChIJHa18qxmLGGARzXx7Jx4m_Wo"
+}

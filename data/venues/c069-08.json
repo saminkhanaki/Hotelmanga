@@ -1,0 +1,39 @@
+{
+  "id": "c069-08",
+  "type": "venue",
+  "country": "JP",
+  "status": "verified",
+  "sources": [
+    {
+      "url": "https://s.tabelog.com/en/yamaguchi/A3504/A350401/35007062/",
+      "supports": "Pages listed in source_urls (checked by Gemini web and Maps search).",
+      "accessed": "2027-01-01"
+    }
+  ],
+  "verified_by": "Samin",
+  "verified_on": "2027-01-01",
+  "updated": "2027-01-01",
+  "name_en": "CAFE 126",
+  "name_jp": "カフェ 126",
+  "kind": "cafe",
+  "cluster_id": "c069",
+  "google_place_id": "ChIJJS5IkdaAQzURI3UW7qtBQjE",
+  "address_jp": "山口県宇部市中央町1丁目1-6",
+  "lat": 33.95509,
+  "lng": 131.244202,
+  "coord_source": "gsi",
+  "nearest_hotel_ids": [
+    "international-hotel-ube",
+    "hotel-new-gaea-ube"
+  ],
+  "walk_min_from_hotel": null,
+  "price_band": "budget",
+  "hours_note": "Mon-Sun 12:00-01:00",
+  "reservation_needed": "no",
+  "reservation_url": null,
+  "solo_friendly": true,
+  "vegetarian_option": null,
+  "anime_ids": [],
+  "why_pick": "Compact cafe near Chuocho with late-night hours and counter seating.",
+  "map_url": "https://www.google.com/maps/search/?api=1&query=%E3%82%AB%E3%83%95%E3%82%A7%20126&query_place_id=ChIJJS5IkdaAQzURI3UW7qtBQjE"
+}

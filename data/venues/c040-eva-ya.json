@@ -1,0 +1,46 @@
+{
+  "id": "c040-eva-ya",
+  "type": "venue",
+  "country": "JP",
+  "status": "verified",
+  "sources": [
+    {
+      "url": "https://www.hakonenavi.jp/international/en/spot/304",
+      "supports": "Pages listed in source_urls (checked by Gemini web and Maps search).",
+      "accessed": "2027-01-01"
+    },
+    {
+      "url": "https://japantravel.navitime.com/en/area/jp/spot/02301-1402025/",
+      "supports": "Pages listed in source_urls (checked by Gemini web and Maps search).",
+      "accessed": "2027-01-01"
+    }
+  ],
+  "verified_by": "Samin",
+  "verified_on": "2027-01-01",
+  "updated": "2027-01-01",
+  "name_en": "EVANGELION STORE HAKONE-YUMOTO (EVA-YA)",
+  "name_jp": "えゔぁ屋",
+  "kind": "shop-otaku",
+  "cluster_id": "c040",
+  "google_place_id": "ChIJK4BRE3WjGWAR_Hhgs67FYrU",
+  "address_jp": "神奈川県足柄下郡箱根町湯本白石下707-1",
+  "lat": 35.232288,
+  "lng": 139.105194,
+  "coord_source": "gsi",
+  "nearest_hotel_ids": [
+    "hakone-suimeisou-hotel",
+    "yumoto-station-hotel-mirahakone"
+  ],
+  "walk_min_from_hotel": null,
+  "price_band": "budget",
+  "hours_note": "09:00-18:00",
+  "reservation_needed": "no",
+  "reservation_url": null,
+  "solo_friendly": true,
+  "vegetarian_option": null,
+  "anime_ids": [
+    "neon-genesis-evangelion"
+  ],
+  "why_pick": "Official Evangelion store right at Hakone-Yumoto Station (the real-world Tokyo-3) offering exclusive yukata-themed goods, tenugui, and Unit-01 soft serve.",
+  "map_url": "https://www.google.com/maps/search/?api=1&query=%E3%81%88%E3%82%94%E3%81%81%E5%B1%8B&query_place_id=ChIJK4BRE3WjGWAR_Hhgs67FYrU"
+}

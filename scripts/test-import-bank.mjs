@@ -22,6 +22,8 @@ r = run('ticket', 'ticket.sample.csv');
 expect('ticket: ok', r.status === 0 && /records ready: 1/.test(r.stdout), r.stdout);
 r = run('transport', 'transport.sample.csv');
 expect('transport: ok', r.status === 0 && /records ready: 1/.test(r.stdout), r.stdout);
+r = run('event', 'event.sample.csv');
+expect('event: spot with parent event is imported, bad row rejected', r.status === 1 && /records ready: 1/.test(r.stdout) && rec('events', 'example-rally-spot-numazu-info').parent_event_id === 'shizuoka-anime-model-spot-stamp-rally' && rec('events', 'example-rally-spot-numazu-info').typical_month === 11, r.stdout);
 r = run('hotel-fields', 'hotel-fields.sample.csv');
 expect('hotel-fields: patch for an existing hotel', r.status === 0 && rec('hotel_patches', '9h-nine-hours-suidobashi').patch.is_capsule === true, r.stdout);
 r = run('hotels', 'hotels.sample.csv');

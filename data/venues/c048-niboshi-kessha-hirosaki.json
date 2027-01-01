@@ -1,0 +1,39 @@
+{
+  "id": "c048-niboshi-kessha-hirosaki",
+  "type": "venue",
+  "country": "JP",
+  "status": "verified",
+  "sources": [
+    {
+      "url": "https://ja-jp.facebook.com/niboshiketushahirosaki/",
+      "supports": "Pages listed in source_urls (checked by Gemini web and Maps search).",
+      "accessed": "2027-01-01"
+    }
+  ],
+  "verified_by": "Samin",
+  "verified_on": "2027-01-01",
+  "updated": "2027-01-01",
+  "name_en": "Niboshi Kessha Ramen Hirosaki",
+  "name_jp": "煮干結社 弘前店",
+  "kind": "ramen",
+  "cluster_id": "c048",
+  "google_place_id": "ChIJ94bl6OkBm18Rs67OcYZPL-8",
+  "address_jp": "青森県弘前市元寺町9 三上ビル1F",
+  "lat": 40.603733,
+  "lng": 140.469818,
+  "coord_source": "gsi",
+  "nearest_hotel_ids": [
+    "ishiba-ryokan",
+    "hirosaki-grand-hotel-bbh-hotel-group"
+  ],
+  "walk_min_from_hotel": null,
+  "price_band": "budget",
+  "hours_note": "11:00-15:00, 18:00-21:00",
+  "reservation_needed": "no",
+  "reservation_url": null,
+  "solo_friendly": true,
+  "vegetarian_option": null,
+  "anime_ids": [],
+  "why_pick": "Rich Aomori-style dried sardine ramen a short walk from Hirosaki Castle and ideal for a quick solo bowl.",
+  "map_url": "https://www.google.com/maps/search/?api=1&query=%E7%85%AE%E5%B9%B2%E7%B5%90%E7%A4%BE%20%E5%BC%98%E5%89%8D%E5%BA%97&query_place_id=ChIJ94bl6OkBm18Rs67OcYZPL-8"
+}

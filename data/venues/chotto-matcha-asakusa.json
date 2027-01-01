@@ -1,0 +1,39 @@
+{
+  "id": "chotto-matcha-asakusa",
+  "type": "venue",
+  "country": "JP",
+  "status": "verified",
+  "sources": [
+    {
+      "url": "http://chottomatcha.net/",
+      "supports": "Pages listed in source_urls (checked by Gemini web and Maps search).",
+      "accessed": "2027-01-01"
+    }
+  ],
+  "verified_by": "Samin",
+  "verified_on": "2027-01-01",
+  "updated": "2027-01-01",
+  "name_en": "Chotto Matcha - Asakusa",
+  "name_jp": "Chotto Matcha - Asakusa",
+  "kind": "cafe",
+  "cluster_id": "c004",
+  "google_place_id": "ChIJ-UMGTwCPGGARCclrLsLYRck",
+  "address_jp": "東京都台東区花川戸1丁目10-14",
+  "lat": 35.712772,
+  "lng": 139.799332,
+  "coord_source": "gsi",
+  "nearest_hotel_ids": [
+    "asakusa-tobu-hotel",
+    "hotel-trend-tobu-asakusa-ekikita"
+  ],
+  "walk_min_from_hotel": null,
+  "price_band": "budget",
+  "hours_note": "morning to early evening",
+  "reservation_needed": "no",
+  "reservation_url": null,
+  "solo_friendly": true,
+  "vegetarian_option": null,
+  "anime_ids": [],
+  "why_pick": "Casual matcha drink stop near Hanakawado a short walk from Tobu Asakusa Station.",
+  "map_url": "https://www.google.com/maps/search/?api=1&query=Chotto%20Matcha%20-%20Asakusa&query_place_id=ChIJ-UMGTwCPGGARCclrLsLYRck"
+}

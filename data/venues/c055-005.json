@@ -1,0 +1,37 @@
+{
+  "id": "c055-005",
+  "type": "venue",
+  "country": "JP",
+  "status": "verified",
+  "sources": [
+    {
+      "url": "https://tokyogrown.jp/node/1712458",
+      "supports": "Pages listed in source_urls (checked by Gemini web and Maps search).",
+      "accessed": "2027-01-01"
+    }
+  ],
+  "verified_by": "Samin",
+  "verified_on": "2027-01-01",
+  "updated": "2027-01-01",
+  "name_en": "Izakaya Shima",
+  "name_jp": "居酒屋 しま",
+  "kind": "izakaya",
+  "cluster_id": "c055",
+  "google_place_id": null,
+  "address_jp": "東京都大島町元町1-2",
+  "lat": null,
+  "lng": null,
+  "coord_source": "none",
+  "nearest_hotel_ids": [],
+  "walk_min_from_hotel": null,
+  "price_band": "mid",
+  "hours_note": "Mon-Sun 17:30-21:30",
+  "closed_days": "Sun",
+  "reservation_needed": "recommended",
+  "reservation_url": null,
+  "solo_friendly": true,
+  "vegetarian_option": null,
+  "anime_ids": [],
+  "why_pick": "Low-key Motomachi tavern for solo island-hopping evenings and local plates.",
+  "map_url": "https://www.google.com/maps/search/?api=1&query=%E5%B1%85%E9%85%92%E5%B1%8B%20%E3%81%97%E3%81%BE"
+}

@@ -1,0 +1,38 @@
+{
+  "id": "matcha-passport-tokyo",
+  "type": "venue",
+  "country": "JP",
+  "status": "verified",
+  "sources": [
+    {
+      "url": "https://www.instagram.com/matchapassport",
+      "supports": "Pages listed in source_urls (checked by Gemini web and Maps search).",
+      "accessed": "2027-01-01"
+    }
+  ],
+  "verified_by": "Samin",
+  "verified_on": "2027-01-01",
+  "updated": "2027-01-01",
+  "name_en": "Matcha Passport Tokyo",
+  "name_jp": "Matcha Passport Tokyo",
+  "kind": "cafe",
+  "cluster_id": "c007",
+  "google_place_id": "ChIJN3f7XkLzGGARo5kPCIzr3yg",
+  "address_jp": "東京都世田谷区北沢2-31-14 Veil Shimokitazawa 2F",
+  "lat": 35.662724,
+  "lng": 139.668381,
+  "coord_source": "gsi",
+  "nearest_hotel_ids": [
+    "mustard-hotel-shimokitazawa"
+  ],
+  "walk_min_from_hotel": null,
+  "price_band": "budget",
+  "hours_note": "Mon-Sun 09:00-21:00",
+  "reservation_needed": "no",
+  "reservation_url": null,
+  "solo_friendly": true,
+  "vegetarian_option": null,
+  "anime_ids": [],
+  "why_pick": "Specialty matcha cafe in central Shimokitazawa ideal for a midday recharge near the main shopping streets.",
+  "map_url": "https://www.google.com/maps/search/?api=1&query=Matcha%20Passport%20Tokyo&query_place_id=ChIJN3f7XkLzGGARo5kPCIzr3yg"
+}

@@ -1,0 +1,41 @@
+{
+  "id": "c019-arashiyama-yoshimura",
+  "type": "venue",
+  "country": "JP",
+  "status": "verified",
+  "sources": [
+    {
+      "url": "https://yoshimura-gr.com/arashiyama/",
+      "supports": "Pages listed in source_urls (checked by Gemini web and Maps search).",
+      "accessed": "2027-01-01"
+    },
+    {
+      "url": "https://www.insidekyoto.com/restaurants-near-arashiyama-bamboo-forest",
+      "supports": "Pages listed in source_urls (checked by Gemini web and Maps search).",
+      "accessed": "2027-01-01"
+    }
+  ],
+  "verified_by": "Samin",
+  "verified_on": "2027-01-01",
+  "updated": "2027-01-01",
+  "name_en": "Arashiyama Yoshimura",
+  "name_jp": "嵐山よしむら",
+  "kind": "restaurant",
+  "cluster_id": "c019",
+  "google_place_id": "ChIJSwnVXlUHAWARuTjqE7BrW88",
+  "address_jp": "京都府京都市右京区嵯峨天龍寺芒ノ馬場町3",
+  "lat": 35.013912,
+  "lng": 135.674866,
+  "coord_source": "gsi",
+  "nearest_hotel_ids": [],
+  "walk_min_from_hotel": null,
+  "price_band": "mid",
+  "hours_note": "Mon-Fri 11:00-16:00; Sat-Sun 11:00-17:00",
+  "reservation_needed": "no",
+  "reservation_url": null,
+  "solo_friendly": true,
+  "vegetarian_option": null,
+  "anime_ids": [],
+  "why_pick": "Hand-cut soba restaurant with scenic Togetsu-kyo Bridge views, a classic backdrop straight out of Kyoto-set anime.",
+  "map_url": "https://www.google.com/maps/search/?api=1&query=%E5%B5%90%E5%B1%B1%E3%82%88%E3%81%97%E3%82%80%E3%82%89&query_place_id=ChIJSwnVXlUHAWARuTjqE7BrW88"
+}

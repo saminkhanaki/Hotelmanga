@@ -1,0 +1,37 @@
+{
+  "id": "c058-04",
+  "type": "venue",
+  "country": "JP",
+  "status": "verified",
+  "sources": [
+    {
+      "url": "https://nagi.or.jp/gourmet/",
+      "supports": "Pages listed in source_urls (checked by Gemini web and Maps search).",
+      "accessed": "2027-01-01"
+    }
+  ],
+  "verified_by": "Samin",
+  "verified_on": "2027-01-01",
+  "updated": "2027-01-01",
+  "name_en": "Restaurant Matsubokkuri",
+  "name_jp": "レストランまつぼっくり",
+  "kind": "restaurant",
+  "cluster_id": "c058",
+  "google_place_id": null,
+  "address_jp": "岡山県勝田郡奈義町馬桑763-2",
+  "lat": 35.168861,
+  "lng": 134.207794,
+  "coord_source": "gsi",
+  "nearest_hotel_ids": [],
+  "walk_min_from_hotel": null,
+  "price_band": "mid",
+  "hours_note": "Mon-Sun 11:00-17:00",
+  "closed_days": "Mon",
+  "reservation_needed": "no",
+  "reservation_url": null,
+  "solo_friendly": true,
+  "vegetarian_option": null,
+  "anime_ids": [],
+  "why_pick": "Glass-walled log-cabin dining room near Route 53 that feels like a quiet slice-of-life backdrop.",
+  "map_url": "https://www.google.com/maps/search/?api=1&query=%E3%83%AC%E3%82%B9%E3%83%88%E3%83%A9%E3%83%B3%E3%81%BE%E3%81%A4%E3%81%BC%E3%81%A3%E3%81%8F%E3%82%8A"
+}

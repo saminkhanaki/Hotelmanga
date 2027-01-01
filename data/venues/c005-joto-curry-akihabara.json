@@ -1,0 +1,36 @@
+{
+  "id": "c005-joto-curry-akihabara",
+  "type": "venue",
+  "country": "JP",
+  "status": "verified",
+  "sources": [
+    {
+      "url": "http://www.tokumasa.net/original107.html",
+      "supports": "Pages listed in source_urls (checked by Gemini web and Maps search).",
+      "accessed": "2027-01-01"
+    }
+  ],
+  "verified_by": "Samin",
+  "verified_on": "2027-01-01",
+  "updated": "2027-01-01",
+  "name_en": "Joto Curry Akihabara",
+  "name_jp": "上等カレー 秋葉原店",
+  "kind": "restaurant",
+  "cluster_id": "c005",
+  "google_place_id": "ChIJmZmX4R2MGGARxcwifaiMm5A",
+  "address_jp": "東京都千代田区外神田4丁目6-1 シューマンビル1F+B1F",
+  "lat": 35.701992,
+  "lng": 139.771851,
+  "coord_source": "gsi",
+  "nearest_hotel_ids": [],
+  "walk_min_from_hotel": null,
+  "price_band": "budget",
+  "hours_note": "Mon-Sun 11:00-22:30",
+  "reservation_needed": "no",
+  "reservation_url": null,
+  "solo_friendly": true,
+  "vegetarian_option": null,
+  "anime_ids": [],
+  "why_pick": "Osaka-style sweet-then-spicy curry counter staying open past 22:00 after late arcade runs.",
+  "map_url": "https://www.google.com/maps/search/?api=1&query=%E4%B8%8A%E7%AD%89%E3%82%AB%E3%83%AC%E3%83%BC%20%E7%A7%8B%E8%91%89%E5%8E%9F%E5%BA%97&query_place_id=ChIJmZmX4R2MGGARxcwifaiMm5A"
+}

@@ -1,0 +1,38 @@
+{
+  "id": "shibuya-afuri-harajuku",
+  "type": "venue",
+  "country": "JP",
+  "status": "verified",
+  "sources": [
+    {
+      "url": "https://shibuya.reload.co.jp/en/area/harajuku/gourmet/ramen/",
+      "supports": "Pages listed in source_urls (checked by Gemini web and Maps search).",
+      "accessed": "2027-01-01"
+    }
+  ],
+  "verified_by": "Samin",
+  "verified_on": "2027-01-01",
+  "updated": "2027-01-01",
+  "name_en": "AFURI Harajuku",
+  "name_jp": "AFURI 原宿",
+  "kind": "ramen",
+  "cluster_id": "c006",
+  "google_place_id": null,
+  "address_jp": "東京都渋谷区千駄ヶ谷3-63-1 グランフォレスタ原宿1F",
+  "lat": 35.672951,
+  "lng": 139.703796,
+  "coord_source": "gsi",
+  "nearest_hotel_ids": [
+    "mitsui-garden-hotel-jingugaien-tokyo-premier"
+  ],
+  "walk_min_from_hotel": null,
+  "price_band": "budget",
+  "hours_note": "10:00-23:00 (closes when soup runs out)",
+  "reservation_needed": "no",
+  "reservation_url": null,
+  "solo_friendly": true,
+  "vegetarian_option": null,
+  "anime_ids": [],
+  "why_pick": "Cashless-only Harajuku branch of AFURI known for its crisp yuzu shio ramen near the station.",
+  "map_url": "https://www.google.com/maps/search/?api=1&query=AFURI%20%E5%8E%9F%E5%AE%BF"
+}

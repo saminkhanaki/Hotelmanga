@@ -1,0 +1,38 @@
+{
+  "id": "c044-mikazuki-lasvegas",
+  "type": "venue",
+  "country": "JP",
+  "status": "verified",
+  "sources": [
+    {
+      "url": "https://www.mikazuki.co.jp/kinugawa/optional_activity/gamecorner/",
+      "supports": "Pages listed in source_urls (checked by Gemini web and Maps search).",
+      "accessed": "2027-01-01"
+    }
+  ],
+  "verified_by": "Samin",
+  "verified_on": "2027-01-01",
+  "updated": "2027-01-01",
+  "name_en": "Game Corner Las Vegas",
+  "name_jp": "ゲームコーナー ラスベガス",
+  "kind": "arcade",
+  "cluster_id": "c044",
+  "google_place_id": null,
+  "address_jp": "栃木県日光市鬼怒川温泉大原1400",
+  "lat": 36.82489,
+  "lng": 139.715256,
+  "coord_source": "gsi",
+  "nearest_hotel_ids": [
+    "kinugawa-hotel-mikazuki"
+  ],
+  "walk_min_from_hotel": null,
+  "price_band": "budget",
+  "hours_note": "15:00-23:00 (winter from 17:00)",
+  "reservation_needed": "no",
+  "reservation_url": null,
+  "solo_friendly": true,
+  "vegetarian_option": null,
+  "anime_ids": [],
+  "why_pick": "Spacious hotel game corner inside Kinugawa Hotel Mikazuki featuring prize catchers, rhythm games, and classic arcade fun.",
+  "map_url": "https://www.google.com/maps/search/?api=1&query=%E3%82%B2%E3%83%BC%E3%83%A0%E3%82%B3%E3%83%BC%E3%83%8A%E3%83%BC%20%E3%83%A9%E3%82%B9%E3%83%99%E3%82%AC%E3%82%B9"
+}

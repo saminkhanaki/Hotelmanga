@@ -1,0 +1,38 @@
+{
+  "id": "shibuya-ippudo-takeshita",
+  "type": "venue",
+  "country": "JP",
+  "status": "verified",
+  "sources": [
+    {
+      "url": "https://shibuya.reload.co.jp/en/area/harajuku/gourmet/ramen/",
+      "supports": "Pages listed in source_urls (checked by Gemini web and Maps search).",
+      "accessed": "2027-01-01"
+    }
+  ],
+  "verified_by": "Samin",
+  "verified_on": "2027-01-01",
+  "updated": "2027-01-01",
+  "name_en": "IPPUDO Harajuku Takeshita-dori",
+  "name_jp": "一風堂 原宿竹下通り店",
+  "kind": "ramen",
+  "cluster_id": "c006",
+  "google_place_id": null,
+  "address_jp": "東京都渋谷区神宮前1-19-9 FPG links TAKESHITADORI B1F",
+  "lat": 35.67157,
+  "lng": 139.703262,
+  "coord_source": "gsi",
+  "nearest_hotel_ids": [
+    "trunk"
+  ],
+  "walk_min_from_hotel": null,
+  "price_band": "budget",
+  "hours_note": "11:00-22:30 (L.O. 22:00)",
+  "reservation_needed": "no",
+  "reservation_url": null,
+  "solo_friendly": true,
+  "vegetarian_option": null,
+  "anime_ids": [],
+  "why_pick": "Reliable Hakata tonkotsu ramen basement shop right on Takeshita Street for an easy solo meal.",
+  "map_url": "https://www.google.com/maps/search/?api=1&query=%E4%B8%80%E9%A2%A8%E5%A0%82%20%E5%8E%9F%E5%AE%BF%E7%AB%B9%E4%B8%8B%E9%80%9A%E3%82%8A%E5%BA%97"
+}

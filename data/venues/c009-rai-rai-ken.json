@@ -1,0 +1,38 @@
+{
+  "id": "c009-rai-rai-ken",
+  "type": "venue",
+  "country": "JP",
+  "status": "verified",
+  "sources": [
+    {
+      "url": "https://japoncompany.business/hida/548861-rai-rai-ken",
+      "supports": "Pages listed in source_urls (checked by Gemini web and Maps search).",
+      "accessed": "2027-01-01"
+    }
+  ],
+  "verified_by": "Samin",
+  "verified_on": "2027-01-01",
+  "updated": "2027-01-01",
+  "name_en": "Rai rai ken",
+  "kind": "ramen",
+  "cluster_id": "c009",
+  "google_place_id": "ChIJ5zUjx--gAmARPqfh6C5r6g0",
+  "address_jp": "岐阜県飛騨市古川町本町2-17",
+  "lat": 36.237141,
+  "lng": 137.185944,
+  "coord_source": "gsi",
+  "nearest_hotel_ids": [
+    "hida-tomoe-hotel"
+  ],
+  "walk_min_from_hotel": null,
+  "price_band": "budget",
+  "hours_note": "Tue-Sun 11:30-14:00, 17:00-21:00",
+  "closed_days": "Mon",
+  "reservation_needed": "no",
+  "reservation_url": null,
+  "solo_friendly": true,
+  "vegetarian_option": null,
+  "anime_ids": [],
+  "why_pick": "Casual local ramen shop right near Hida City Library for a quick pilgrimage lunch or dinner.",
+  "map_url": "https://www.google.com/maps/search/?api=1&query=Rai%20rai%20ken&query_place_id=ChIJ5zUjx--gAmARPqfh6C5r6g0"
+}

@@ -1,0 +1,39 @@
+{
+  "id": "c010-05",
+  "type": "venue",
+  "country": "JP",
+  "status": "verified",
+  "sources": [
+    {
+      "url": "https://www.timeout.com/tokyo/things-to-do/enoshima-things-to-do-attractions-restaurants-cafes-shops",
+      "supports": "Pages listed in source_urls (checked by Gemini web and Maps search).",
+      "accessed": "2027-01-01"
+    }
+  ],
+  "verified_by": "Samin",
+  "verified_on": "2027-01-01",
+  "updated": "2027-01-01",
+  "name_en": "Asahi Honten",
+  "name_jp": "あさひ本店",
+  "kind": "street-food",
+  "cluster_id": "c010",
+  "google_place_id": "ChIJ0bfRPuROGGARPhzcc2M6WLw",
+  "address_jp": "神奈川県藤沢市江の島1-4-8",
+  "lat": 35.300907,
+  "lng": 139.480453,
+  "coord_source": "gsi",
+  "nearest_hotel_ids": [
+    "iwamotoro-honkan",
+    "enoshima-hotel"
+  ],
+  "walk_min_from_hotel": null,
+  "price_band": "budget",
+  "hours_note": "09:00-18:00",
+  "reservation_needed": "no",
+  "reservation_url": null,
+  "solo_friendly": null,
+  "vegetarian_option": null,
+  "anime_ids": [],
+  "why_pick": "Grab a hot, freshly pressed giant octopus cracker (tako senbei) on the Nakamise street walk up to Enoshima Shrine.",
+  "map_url": "https://www.google.com/maps/search/?api=1&query=%E3%81%82%E3%81%95%E3%81%B2%E6%9C%AC%E5%BA%97&query_place_id=ChIJ0bfRPuROGGARPhzcc2M6WLw"
+}

@@ -1,0 +1,40 @@
+{
+  "id": "c069-11",
+  "type": "venue",
+  "country": "JP",
+  "status": "verified",
+  "sources": [
+    {
+      "url": "https://instagram.com/newtowncafe_ube",
+      "supports": "Pages listed in source_urls (checked by Gemini web and Maps search).",
+      "accessed": "2027-01-01"
+    }
+  ],
+  "verified_by": "Samin",
+  "verified_on": "2027-01-01",
+  "updated": "2027-01-01",
+  "name_en": "NEWTOWNCAFE",
+  "name_jp": "ニュータウンカフェ",
+  "kind": "cafe",
+  "cluster_id": "c069",
+  "google_place_id": "ChIJ8zRmYTSBQzURpe7N2hcrFDw",
+  "address_jp": "山口県宇部市寿町1-1-1",
+  "lat": 33.954185,
+  "lng": 131.247437,
+  "coord_source": "gsi",
+  "nearest_hotel_ids": [
+    "international-hotel-ube",
+    "hotel-new-gaea-ube"
+  ],
+  "walk_min_from_hotel": null,
+  "price_band": "budget",
+  "hours_note": "Mon-Wed, Fri-Sat 11:30-16:00",
+  "closed_days": "Thu|Sun",
+  "reservation_needed": "no",
+  "reservation_url": null,
+  "solo_friendly": true,
+  "vegetarian_option": null,
+  "anime_ids": [],
+  "why_pick": "Lunch-focused cafe in Kotobukicho suited for early afternoon visits.",
+  "map_url": "https://www.google.com/maps/search/?api=1&query=%E3%83%8B%E3%83%A5%E3%83%BC%E3%82%BF%E3%82%A6%E3%83%B3%E3%82%AB%E3%83%95%E3%82%A7&query_place_id=ChIJ8zRmYTSBQzURpe7N2hcrFDw"
+}

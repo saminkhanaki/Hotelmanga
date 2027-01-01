@@ -1,0 +1,39 @@
+{
+  "id": "c012-08",
+  "type": "venue",
+  "country": "JP",
+  "status": "verified",
+  "sources": [
+    {
+      "url": "https://tabelog.com/tokyo/A1301/A130101/13010575/",
+      "supports": "Pages listed in source_urls (checked by Gemini web and Maps search).",
+      "accessed": "2027-01-01"
+    }
+  ],
+  "verified_by": "Samin",
+  "verified_on": "2027-01-01",
+  "updated": "2027-01-01",
+  "name_en": "Kushiyaki Bistro Fukumimi Ginza",
+  "name_jp": "串焼きビストロ 福みみ 銀座店",
+  "kind": "izakaya",
+  "cluster_id": "c012",
+  "google_place_id": "ChIJIUCG_-aLGGARd50k8B92Yi4",
+  "address_jp": "〒104-0061 東京都中央区銀座5丁目10-9 銀座YKビル B1F",
+  "lat": 35.669697,
+  "lng": 139.765198,
+  "coord_source": "gsi",
+  "nearest_hotel_ids": [
+    "hotel-gracery-ginza",
+    "hyatt-centric-ginza-tokyo"
+  ],
+  "walk_min_from_hotel": null,
+  "price_band": "mid",
+  "hours_note": "Daily 16:30-23:15",
+  "reservation_needed": "recommended",
+  "reservation_url": null,
+  "solo_friendly": true,
+  "vegetarian_option": null,
+  "anime_ids": [],
+  "why_pick": "High-energy charcoal-grilled skewer izakaya in central Ginza with casual basement seating and easy English-friendly ordering.",
+  "map_url": "https://www.google.com/maps/search/?api=1&query=%E4%B8%B2%E7%84%BC%E3%81%8D%E3%83%93%E3%82%B9%E3%83%88%E3%83%AD%20%E7%A6%8F%E3%81%BF%E3%81%BF%20%E9%8A%80%E5%BA%A7%E5%BA%97&query_place_id=ChIJIUCG_-aLGGARd50k8B92Yi4"
+}

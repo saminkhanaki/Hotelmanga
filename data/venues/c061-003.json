@@ -1,0 +1,37 @@
+{
+  "id": "c061-003",
+  "type": "venue",
+  "country": "JP",
+  "status": "verified",
+  "sources": [
+    {
+      "url": "https://www.instagram.com/kiichirou_otarutemiya/",
+      "supports": "Pages listed in source_urls (checked by Gemini web and Maps search).",
+      "accessed": "2027-01-01"
+    }
+  ],
+  "verified_by": "Samin",
+  "verified_on": "2027-01-01",
+  "updated": "2027-01-01",
+  "name_en": "Ramen Kiichiro Otaru-Temiya",
+  "name_jp": "らーめん 喜一郎 小樽手宮店",
+  "kind": "ramen",
+  "cluster_id": "c061",
+  "google_place_id": "ChIJC90hI3PhCl8RvR54t0schu8",
+  "address_jp": "北海道小樽市手宮1-3-7",
+  "lat": 43.211395,
+  "lng": 141.000198,
+  "coord_source": "gsi",
+  "nearest_hotel_ids": [],
+  "walk_min_from_hotel": null,
+  "price_band": "budget",
+  "hours_note": "Mon 10:30-14:30; Wed-Fri 10:30-14:30, 17:30-19:30; Sat-Sun 10:30-16:30",
+  "closed_days": "Tue",
+  "reservation_needed": "no",
+  "reservation_url": null,
+  "solo_friendly": true,
+  "vegetarian_option": null,
+  "anime_ids": [],
+  "why_pick": "Local ramen option in Otaru for travelers pacing out a full-day Hokkaido route.",
+  "map_url": "https://www.google.com/maps/search/?api=1&query=%E3%82%89%E3%83%BC%E3%82%81%E3%82%93%20%E5%96%9C%E4%B8%80%E9%83%8E%20%E5%B0%8F%E6%A8%BD%E6%89%8B%E5%AE%AE%E5%BA%97&query_place_id=ChIJC90hI3PhCl8RvR54t0schu8"
+}

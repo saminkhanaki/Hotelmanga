@@ -1,0 +1,42 @@
+{
+  "id": "c036-009",
+  "type": "venue",
+  "country": "JP",
+  "status": "verified",
+  "sources": [
+    {
+      "url": "https://www.instagram.com/kusatsuonsen.cafe.gluck",
+      "supports": "Pages listed in source_urls (checked by Gemini web and Maps search).",
+      "accessed": "2027-01-01"
+    },
+    {
+      "url": "https://kusatsu-food.com/gluck/",
+      "supports": "Pages listed in source_urls (checked by Gemini web and Maps search).",
+      "accessed": "2027-01-01"
+    }
+  ],
+  "verified_by": "Samin",
+  "verified_on": "2027-01-01",
+  "updated": "2027-01-01",
+  "name_en": "Gluck Kusatsu-onsen Cafe",
+  "name_jp": "Glück Kusatsu-onsen Cafe",
+  "kind": "cafe",
+  "cluster_id": "c036",
+  "google_place_id": "ChIJZyUMUwDnHWARz_d8ansVU2k",
+  "address_jp": "群馬県吾妻郡草津町草津322-2",
+  "lat": 36.623722,
+  "lng": 138.599854,
+  "coord_source": "gsi",
+  "nearest_hotel_ids": [],
+  "walk_min_from_hotel": null,
+  "price_band": "budget",
+  "hours_note": "Mon-Fri, Sun 10:00-17:00",
+  "closed_days": "Sat",
+  "reservation_needed": "no",
+  "reservation_url": null,
+  "solo_friendly": true,
+  "vegetarian_option": null,
+  "anime_ids": [],
+  "why_pick": "Fruit-sandwich cafe ideal for photogenic snack breaks during a daytime Kusatsu walk.",
+  "map_url": "https://www.google.com/maps/search/?api=1&query=Gl%C3%BCck%20Kusatsu-onsen%20Cafe&query_place_id=ChIJZyUMUwDnHWARz_d8ansVU2k"
+}

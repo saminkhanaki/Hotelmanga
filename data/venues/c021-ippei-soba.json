@@ -1,0 +1,36 @@
+{
+  "id": "c021-ippei-soba",
+  "type": "venue",
+  "country": "JP",
+  "status": "verified",
+  "sources": [
+    {
+      "url": "http://www.ippeisoba.com/",
+      "supports": "Pages listed in source_urls (checked by Gemini web and Maps search).",
+      "accessed": "2027-01-01"
+    }
+  ],
+  "verified_by": "Samin",
+  "verified_on": "2027-01-01",
+  "updated": "2027-01-01",
+  "name_en": "Ippei Soba",
+  "name_jp": "一平ソバ",
+  "kind": "ramen",
+  "cluster_id": "c021",
+  "google_place_id": "ChIJOSFNoY7lGGARkeXwd0n5lIw",
+  "address_jp": "東京都小金井市梶野町3-17-12",
+  "lat": 35.711227,
+  "lng": 139.521683,
+  "coord_source": "gsi",
+  "nearest_hotel_ids": [],
+  "walk_min_from_hotel": null,
+  "price_band": "budget",
+  "hours_note": "Mon-Sun 11:00-15:00, 17:00-20:00",
+  "reservation_needed": "no",
+  "reservation_url": null,
+  "solo_friendly": true,
+  "vegetarian_option": null,
+  "anime_ids": [],
+  "why_pick": "Famous local Koganei abura-soba and ramen shop favored by regulars for hearty mid-thick noodles and fried rice.",
+  "map_url": "https://www.google.com/maps/search/?api=1&query=%E4%B8%80%E5%B9%B3%E3%82%BD%E3%83%90&query_place_id=ChIJOSFNoY7lGGARkeXwd0n5lIw"
+}

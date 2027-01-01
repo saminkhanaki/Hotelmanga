@@ -1,0 +1,39 @@
+{
+  "id": "sakaba-totoya-asakusa",
+  "type": "venue",
+  "country": "JP",
+  "status": "verified",
+  "sources": [
+    {
+      "url": "https://tabelog.com/tokyo/A1311/A131102/13224675/",
+      "supports": "Pages listed in source_urls (checked by Gemini web and Maps search).",
+      "accessed": "2027-01-01"
+    }
+  ],
+  "verified_by": "Samin",
+  "verified_on": "2027-01-01",
+  "updated": "2027-01-01",
+  "name_en": "Sakaba Totoya",
+  "name_jp": "酒場 ととや",
+  "kind": "izakaya",
+  "cluster_id": "c004",
+  "google_place_id": "ChIJkQYs30SPGGARw4aeMBDZlIc",
+  "address_jp": "東京都台東区浅草2丁目4-13",
+  "lat": 35.713337,
+  "lng": 139.79422,
+  "coord_source": "gsi",
+  "nearest_hotel_ids": [
+    "saunaland-asakusa",
+    "ryokan-asakusa-shigetsu"
+  ],
+  "walk_min_from_hotel": null,
+  "price_band": "mid",
+  "hours_note": "morning to late evening",
+  "reservation_needed": "no",
+  "reservation_url": null,
+  "solo_friendly": true,
+  "vegetarian_option": null,
+  "anime_ids": [],
+  "why_pick": "Lively daytime-to-late-night Asakusa izakaya near Hoppy Street for casual drinks and skewers.",
+  "map_url": "https://www.google.com/maps/search/?api=1&query=%E9%85%92%E5%A0%B4%20%E3%81%A8%E3%81%A8%E3%82%84&query_place_id=ChIJkQYs30SPGGARw4aeMBDZlIc"
+}

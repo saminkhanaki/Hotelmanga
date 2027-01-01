@@ -1,0 +1,44 @@
+{
+  "id": "c043-v08",
+  "type": "venue",
+  "country": "JP",
+  "status": "verified",
+  "sources": [
+    {
+      "url": "https://sanriku-travel.jp/archive/contents-1820",
+      "supports": "Pages listed in source_urls (checked by Gemini web and Maps search).",
+      "accessed": "2027-01-01"
+    },
+    {
+      "url": "https://www.yamada-kankou.jp/wp-content/uploads/2024/12/yamada_yadosyokuji_202412.pdf",
+      "supports": "Pages listed in source_urls (checked by Gemini web and Maps search).",
+      "accessed": "2027-01-01"
+    }
+  ],
+  "verified_by": "Samin",
+  "verified_on": "2027-01-01",
+  "updated": "2027-01-01",
+  "name_en": "Mendokoro Izakaya Rokumon",
+  "name_jp": "めん処 居酒屋 六もん",
+  "kind": "ramen",
+  "cluster_id": "c043",
+  "google_place_id": null,
+  "address_jp": "岩手県下閉伊郡山田町八幡町7-15",
+  "lat": 39.467213,
+  "lng": 141.948639,
+  "coord_source": "gsi",
+  "nearest_hotel_ids": [],
+  "walk_min_from_hotel": null,
+  "price_band": "budget",
+  "hours_note": "11:30-13:45, 17:30-21:30",
+  "closed_days": "Sun",
+  "reservation_needed": "no",
+  "reservation_url": null,
+  "solo_friendly": true,
+  "vegetarian_option": null,
+  "anime_ids": [
+    "suzume"
+  ],
+  "why_pick": "Local ramen shop and izakaya famous for its mineral-rich seaweed Yamada Ramen and cheese gyoza.",
+  "map_url": "https://www.google.com/maps/search/?api=1&query=%E3%82%81%E3%82%93%E5%87%A6%20%E5%B1%85%E9%85%92%E5%B1%8B%20%E5%85%AD%E3%82%82%E3%82%93"
+}

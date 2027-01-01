@@ -1,0 +1,39 @@
+{
+  "id": "c070-09",
+  "type": "venue",
+  "country": "JP",
+  "status": "verified",
+  "sources": [
+    {
+      "url": "https://www.instagram.com/kokochi_musubino",
+      "supports": "Pages listed in source_urls (checked by Gemini web and Maps search).",
+      "accessed": "2027-01-01"
+    }
+  ],
+  "verified_by": "Samin",
+  "verified_on": "2027-01-01",
+  "updated": "2027-01-01",
+  "name_en": "Kokochi Cafe Musubino",
+  "name_jp": "ここちカフェ むすびの",
+  "kind": "cafe",
+  "cluster_id": "c070",
+  "google_place_id": "ChIJW3gKcZ-nRjUR0rQJ3tE1PB4",
+  "address_jp": "大分県別府市鉄輪上1組",
+  "lat": 33.284721,
+  "lng": 131.491104,
+  "coord_source": "gsi",
+  "nearest_hotel_ids": [
+    "kannawa-onsen-hotel-sansuikan",
+    "sekiya-resort-bettei-haruki"
+  ],
+  "walk_min_from_hotel": null,
+  "price_band": "budget",
+  "hours_note": "Mon-Tue, Sat-Sun 07:30-10:30, 11:30-17:30; Wed 11:30-17:30; Thu-Fri 07:30-10:30, 11:30-16:00",
+  "reservation_needed": "no",
+  "reservation_url": null,
+  "solo_friendly": true,
+  "vegetarian_option": null,
+  "anime_ids": [],
+  "why_pick": "Morning-friendly Kannawa cafe serving rice-ball sets and daytime drinks near the onsen district.",
+  "map_url": "https://www.google.com/maps/search/?api=1&query=%E3%81%93%E3%81%93%E3%81%A1%E3%82%AB%E3%83%95%E3%82%A7%20%E3%82%80%E3%81%99%E3%81%B3%E3%81%AE&query_place_id=ChIJW3gKcZ-nRjUR0rQJ3tE1PB4"
+}

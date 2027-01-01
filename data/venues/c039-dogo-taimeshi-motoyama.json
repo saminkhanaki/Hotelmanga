@@ -1,0 +1,41 @@
+{
+  "id": "c039-dogo-taimeshi-motoyama",
+  "type": "venue",
+  "country": "JP",
+  "status": "verified",
+  "sources": [
+    {
+      "url": "https://yakitsura.jp/tai-meshi/",
+      "supports": "Pages listed in source_urls (checked by Gemini web and Maps search).",
+      "accessed": "2027-01-01"
+    }
+  ],
+  "verified_by": "Samin",
+  "verified_on": "2027-01-01",
+  "updated": "2027-01-01",
+  "name_en": "Taimeshi Motoyama Dogo Honten",
+  "name_jp": "鯛めしもとやま 道後本店",
+  "kind": "restaurant",
+  "cluster_id": "c039",
+  "google_place_id": "ChIJ-3SrQgDlTzURnrZlGJu6fhI",
+  "address_jp": "愛媛県松山市道後湯之町12-32 大沢ビル",
+  "lat": 33.850922,
+  "lng": 132.785187,
+  "coord_source": "gsi",
+  "nearest_hotel_ids": [
+    "hotel-patio-dogo",
+    "dogo-onsen-yamatoya-honten"
+  ],
+  "walk_min_from_hotel": null,
+  "price_band": "mid",
+  "hours_note": "Mon-Sun 09:00-21:00",
+  "reservation_needed": "no",
+  "reservation_url": null,
+  "solo_friendly": true,
+  "vegetarian_option": null,
+  "anime_ids": [
+    "spirited-away"
+  ],
+  "why_pick": "Specializes in Matsuyama-style sea bream rice bowls right next to the shopping arcade for an authentic Ehime dinner.",
+  "map_url": "https://www.google.com/maps/search/?api=1&query=%E9%AF%9B%E3%82%81%E3%81%97%E3%82%82%E3%81%A8%E3%82%84%E3%81%BE%20%E9%81%93%E5%BE%8C%E6%9C%AC%E5%BA%97&query_place_id=ChIJ-3SrQgDlTzURnrZlGJu6fhI"
+}

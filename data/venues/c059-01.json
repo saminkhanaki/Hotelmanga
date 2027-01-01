@@ -1,0 +1,40 @@
+{
+  "id": "c059-01",
+  "type": "venue",
+  "country": "JP",
+  "status": "verified",
+  "sources": [
+    {
+      "url": "https://nijigennomori.com/food/morinoterrace/",
+      "supports": "Pages listed in source_urls (checked by Gemini web and Maps search).",
+      "accessed": "2027-01-01"
+    }
+  ],
+  "verified_by": "Samin",
+  "verified_on": "2027-01-01",
+  "updated": "2027-01-01",
+  "name_en": "MORI NO TERRACE",
+  "name_jp": "モリノテラス",
+  "kind": "restaurant",
+  "cluster_id": "c059",
+  "google_place_id": null,
+  "address_jp": "兵庫県淡路市楠本2425-2",
+  "lat": 34.562889,
+  "lng": 134.991409,
+  "coord_source": "gsi",
+  "nearest_hotel_ids": [
+    "grand-nikko-awaji"
+  ],
+  "walk_min_from_hotel": null,
+  "price_band": "mid",
+  "hours_note": "Mon-Sun 11:00-19:00",
+  "reservation_needed": "no",
+  "reservation_url": null,
+  "solo_friendly": true,
+  "vegetarian_option": null,
+  "anime_ids": [
+    "naruto"
+  ],
+  "why_pick": "Convenient parkside dining inside Nijigen no Mori for recharging between Naruto and Boruto activities.",
+  "map_url": "https://www.google.com/maps/search/?api=1&query=%E3%83%A2%E3%83%AA%E3%83%8E%E3%83%86%E3%83%A9%E3%82%B9"
+}

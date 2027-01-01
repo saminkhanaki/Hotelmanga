@@ -1,0 +1,41 @@
+{
+  "id": "c042-10",
+  "type": "venue",
+  "country": "JP",
+  "status": "verified",
+  "sources": [
+    {
+      "url": "https://www.timeout.com/tokyo/things-to-do/50-things-to-do-in-koenji",
+      "supports": "Pages listed in source_urls (checked by Gemini web and Maps search).",
+      "accessed": "2027-01-01"
+    }
+  ],
+  "verified_by": "Samin",
+  "verified_on": "2027-01-01",
+  "updated": "2027-01-01",
+  "name_en": "Silverlake Matcha",
+  "name_jp": "Silverlake Matcha",
+  "kind": "cafe",
+  "cluster_id": "c042",
+  "google_place_id": null,
+  "address_jp": "東京都杉並区高円寺北3-17-1 シアトルビル 2F",
+  "lat": 35.706142,
+  "lng": 139.647751,
+  "coord_source": "gsi",
+  "nearest_hotel_ids": [
+    "guest-house-koenji-junjo-hotel",
+    "hotel-ark-tower-koenji",
+    "jr-east-hotel-mets-koenji"
+  ],
+  "walk_min_from_hotel": null,
+  "price_band": "budget",
+  "hours_note": "Tue-Fri 12:00-18:00, Sat 12:00-19:00",
+  "closed_days": "Mon|Sun",
+  "reservation_needed": "no",
+  "reservation_url": null,
+  "solo_friendly": true,
+  "vegetarian_option": null,
+  "anime_ids": [],
+  "why_pick": "Matcha stop in Koenji-kita for afternoon breaks during figure and toy hunting.",
+  "map_url": "https://www.google.com/maps/search/?api=1&query=Silverlake%20Matcha"
+}

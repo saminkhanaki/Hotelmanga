@@ -1,0 +1,42 @@
+{
+  "id": "c026-02",
+  "type": "venue",
+  "country": "JP",
+  "status": "verified",
+  "sources": [
+    {
+      "url": "https://sangenya-lunch.site/",
+      "supports": "Pages listed in source_urls (checked by Gemini web and Maps search).",
+      "accessed": "2027-01-01"
+    },
+    {
+      "url": "https://www.mifune-kankou.jp/spot/474/",
+      "supports": "Pages listed in source_urls (checked by Gemini web and Maps search).",
+      "accessed": "2027-01-01"
+    }
+  ],
+  "verified_by": "Samin",
+  "verified_on": "2027-01-01",
+  "updated": "2027-01-01",
+  "name_en": "Lunch Sangenya",
+  "name_jp": "ランチ三軒屋",
+  "kind": "ramen",
+  "cluster_id": "c026",
+  "google_place_id": "ChIJNdhNN6ryQDUR3U4bihLrbd8",
+  "address_jp": "熊本県上益城郡御船町滝川985",
+  "lat": 32.713734,
+  "lng": 130.795181,
+  "coord_source": "gsi",
+  "nearest_hotel_ids": [],
+  "walk_min_from_hotel": null,
+  "price_band": "budget",
+  "hours_note": "11:30-14:00",
+  "closed_days": "Tue",
+  "reservation_needed": "no",
+  "reservation_url": null,
+  "solo_friendly": true,
+  "vegetarian_option": null,
+  "anime_ids": [],
+  "why_pick": "Cozy family-run spot serving tonkotsu and shoyu ramen starting from 700 yen.",
+  "map_url": "https://www.google.com/maps/search/?api=1&query=%E3%83%A9%E3%83%B3%E3%83%81%E4%B8%89%E8%BB%92%E5%B1%8B&query_place_id=ChIJNdhNN6ryQDUR3U4bihLrbd8"
+}

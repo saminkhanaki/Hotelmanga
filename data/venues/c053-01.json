@@ -1,0 +1,41 @@
+{
+  "id": "c053-01",
+  "type": "venue",
+  "country": "JP",
+  "status": "verified",
+  "sources": [
+    {
+      "url": "https://r.gnavi.co.jp/e9ttytcw0000/",
+      "supports": "Pages listed in source_urls (checked by Gemini web and Maps search).",
+      "accessed": "2027-01-01"
+    },
+    {
+      "url": "https://new-tantan.jp/shop/",
+      "supports": "Pages listed in source_urls (checked by Gemini web and Maps search).",
+      "accessed": "2027-01-01"
+    }
+  ],
+  "verified_by": "Samin",
+  "verified_on": "2027-01-01",
+  "updated": "2027-01-01",
+  "name_en": "Ganso New Tantanmen Honpo Kawasaki Daishi",
+  "name_jp": "元祖ニュータンタンメン本舗 川崎大師店",
+  "kind": "ramen",
+  "cluster_id": "c053",
+  "google_place_id": null,
+  "address_jp": "神奈川県川崎市川崎区大師本町10-20 石川ビル1F",
+  "lat": 35.53521,
+  "lng": 139.731613,
+  "coord_source": "gsi",
+  "nearest_hotel_ids": [],
+  "walk_min_from_hotel": null,
+  "price_band": "budget",
+  "hours_note": "Mon-Fri 11:00-15:00, 17:00-21:30; Sat-Sun/Hol 11:00-16:00, 17:00-21:30",
+  "reservation_needed": "no",
+  "reservation_url": null,
+  "solo_friendly": true,
+  "vegetarian_option": null,
+  "anime_ids": [],
+  "why_pick": "Spicy garlic-egg Kawasaki soul ramen ideal for a solo recharge between temple stops.",
+  "map_url": "https://www.google.com/maps/search/?api=1&query=%E5%85%83%E7%A5%96%E3%83%8B%E3%83%A5%E3%83%BC%E3%82%BF%E3%83%B3%E3%82%BF%E3%83%B3%E3%83%A1%E3%83%B3%E6%9C%AC%E8%88%97%20%E5%B7%9D%E5%B4%8E%E5%A4%A7%E5%B8%AB%E5%BA%97"
+}

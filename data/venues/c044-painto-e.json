@@ -1,0 +1,45 @@
+{
+  "id": "c044-painto-e",
+  "type": "venue",
+  "country": "JP",
+  "status": "verified",
+  "sources": [
+    {
+      "url": "https://paintoe-kinugawa.com/",
+      "supports": "Pages listed in source_urls (checked by Gemini web and Maps search).",
+      "accessed": "2027-01-01"
+    },
+    {
+      "url": "https://hoshinoresorts.com/jp/guide/area/kanto/tochigi/kinugawa/cafe-2/",
+      "supports": "Pages listed in source_urls (checked by Gemini web and Maps search).",
+      "accessed": "2027-01-01"
+    }
+  ],
+  "verified_by": "Samin",
+  "verified_on": "2027-01-01",
+  "updated": "2027-01-01",
+  "name_en": "Galerie Cafe Painto E",
+  "name_jp": "ギャラリーカフェ パントエ",
+  "kind": "cafe",
+  "cluster_id": "c044",
+  "google_place_id": "ChIJTX1KwTmfH2ARv9yE9eURbLY",
+  "address_jp": "栃木県日光市鬼怒川温泉大原1407-8",
+  "lat": 36.822815,
+  "lng": 139.71431,
+  "coord_source": "gsi",
+  "nearest_hotel_ids": [
+    "kinugawa-hotel-mikazuki",
+    "kinugawa-park-hotels"
+  ],
+  "walk_min_from_hotel": null,
+  "price_band": "budget",
+  "hours_note": "08:30-17:00",
+  "closed_days": "Wed",
+  "reservation_needed": "no",
+  "reservation_url": null,
+  "solo_friendly": true,
+  "vegetarian_option": null,
+  "anime_ids": [],
+  "why_pick": "Art-filled gallery cafe three minutes from the station famous for Nikko Himitsu pork sandwiches and morning coffee.",
+  "map_url": "https://www.google.com/maps/search/?api=1&query=%E3%82%AE%E3%83%A3%E3%83%A9%E3%83%AA%E3%83%BC%E3%82%AB%E3%83%95%E3%82%A7%20%E3%83%91%E3%83%B3%E3%83%88%E3%82%A8&query_place_id=ChIJTX1KwTmfH2ARv9yE9eURbLY"
+}

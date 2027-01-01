@@ -1,0 +1,37 @@
+{
+  "id": "c027-03",
+  "type": "venue",
+  "country": "JP",
+  "status": "verified",
+  "sources": [
+    {
+      "url": "https://ghibli-park.jp/en/food/",
+      "supports": "Pages listed in source_urls (checked by Gemini web and Maps search).",
+      "accessed": "2027-01-01"
+    }
+  ],
+  "verified_by": "Samin",
+  "verified_on": "2027-01-01",
+  "updated": "2027-01-01",
+  "name_en": "Flying OVEN",
+  "name_jp": "空飛ぶオーブン",
+  "kind": "restaurant",
+  "cluster_id": "c027",
+  "google_place_id": "ChIJ02PgFQBnA2AREzqD9iM8Elc",
+  "address_jp": "愛知県長久手市茨ケ廻間乙1533-1 魔女の谷内",
+  "lat": null,
+  "lng": null,
+  "coord_source": "none",
+  "nearest_hotel_ids": [],
+  "walk_min_from_hotel": null,
+  "price_band": "mid",
+  "hours_note": "Weekdays 11:00-17:00, Weekends 09:30-17:00",
+  "closed_days": "Tue",
+  "reservation_needed": "no",
+  "reservation_url": null,
+  "solo_friendly": true,
+  "vegetarian_option": null,
+  "anime_ids": [],
+  "why_pick": "British-inspired restaurant inside Valley of Witches serving meat pies, curry, and roast pork with a rooftop garden.",
+  "map_url": "https://www.google.com/maps/search/?api=1&query=%E7%A9%BA%E9%A3%9B%E3%81%B6%E3%82%AA%E3%83%BC%E3%83%96%E3%83%B3&query_place_id=ChIJ02PgFQBnA2AREzqD9iM8Elc"
+}

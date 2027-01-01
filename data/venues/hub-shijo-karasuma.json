@@ -1,0 +1,39 @@
+{
+  "id": "hub-shijo-karasuma",
+  "type": "venue",
+  "country": "JP",
+  "status": "verified",
+  "sources": [
+    {
+      "url": "https://www.pub-hub.com/index.php/shop/detail/30",
+      "supports": "Pages listed in source_urls (checked by Gemini web and Maps search).",
+      "accessed": "2027-01-01"
+    }
+  ],
+  "verified_by": "Samin",
+  "verified_on": "2027-01-01",
+  "updated": "2027-01-01",
+  "name_en": "HUB Shijo Karasuma",
+  "name_jp": "HUB 四条烏丸店",
+  "kind": "bar",
+  "cluster_id": "c014",
+  "google_place_id": "ChIJNUGi0psIAWAREw2_4emfdXI",
+  "address_jp": "〒600-8411 京都府京都市下京区水銀屋町620 COCON烏丸 B1F",
+  "lat": 35.003082,
+  "lng": 135.759293,
+  "coord_source": "gsi",
+  "nearest_hotel_ids": [
+    "toyoko-inn-kyoto-shijo-karasuma",
+    "hotel-check-in-shijokarasuma"
+  ],
+  "walk_min_from_hotel": null,
+  "price_band": "budget",
+  "hours_note": "Mon-Thu/Sun 12:00-23:00, Fri-Sat 12:00-23:30",
+  "reservation_needed": "no",
+  "reservation_url": null,
+  "solo_friendly": true,
+  "vegetarian_option": null,
+  "anime_ids": [],
+  "why_pick": "British-style pub in COCON Karasuma basement with casual counter service and English menus for solo travelers.",
+  "map_url": "https://www.google.com/maps/search/?api=1&query=HUB%20%E5%9B%9B%E6%9D%A1%E7%83%8F%E4%B8%B8%E5%BA%97&query_place_id=ChIJNUGi0psIAWAREw2_4emfdXI"
+}

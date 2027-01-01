@@ -1,0 +1,38 @@
+{
+  "id": "naruto-taiyaki-honpo-shimokitazawa",
+  "type": "venue",
+  "country": "JP",
+  "status": "verified",
+  "sources": [
+    {
+      "url": "https://www.taiyaki.co.jp/",
+      "supports": "Pages listed in source_urls (checked by Gemini web and Maps search).",
+      "accessed": "2027-01-01"
+    }
+  ],
+  "verified_by": "Samin",
+  "verified_on": "2027-01-01",
+  "updated": "2027-01-01",
+  "name_en": "Naruto Taiyaki Honpo Shimokitazawa",
+  "name_jp": "鳴門鯛焼本舗 下北沢店",
+  "kind": "street-food",
+  "cluster_id": "c007",
+  "google_place_id": "ChIJcd5LMtnzGGARBcvBNbgC79Q",
+  "address_jp": "東京都世田谷区北沢2-11-9",
+  "lat": 35.661369,
+  "lng": 139.667786,
+  "coord_source": "gsi",
+  "nearest_hotel_ids": [
+    "mustard-hotel-shimokitazawa"
+  ],
+  "walk_min_from_hotel": null,
+  "price_band": "budget",
+  "hours_note": "Mon-Sun 11:00-23:00",
+  "reservation_needed": "no",
+  "reservation_url": null,
+  "solo_friendly": true,
+  "vegetarian_option": null,
+  "anime_ids": [],
+  "why_pick": "Grab-and-go fish-shaped taiyaki pastries right in Kitazawa, a classic anime snack to eat while strolling.",
+  "map_url": "https://www.google.com/maps/search/?api=1&query=%E9%B3%B4%E9%96%80%E9%AF%9B%E7%84%BC%E6%9C%AC%E8%88%97%20%E4%B8%8B%E5%8C%97%E6%B2%A2%E5%BA%97&query_place_id=ChIJcd5LMtnzGGARBcvBNbgC79Q"
+}

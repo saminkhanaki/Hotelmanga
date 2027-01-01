@@ -1,0 +1,36 @@
+{
+  "id": "c022-v004",
+  "type": "venue",
+  "country": "JP",
+  "status": "verified",
+  "sources": [
+    {
+      "url": "https://www.fushimiinarioicyvillage.com/",
+      "supports": "Pages listed in source_urls (checked by Gemini web and Maps search).",
+      "accessed": "2027-01-01"
+    }
+  ],
+  "verified_by": "Samin",
+  "verified_on": "2027-01-01",
+  "updated": "2027-01-01",
+  "name_en": "Kyoto Fushimi Chuka-Soba Takebe",
+  "name_jp": "京都伏見 中華そば たけべ",
+  "kind": "ramen",
+  "cluster_id": "c022",
+  "google_place_id": "ChIJ_61cxxIPAWARk00lb_yBGxM",
+  "address_jp": "京都府京都市伏見区深草一ノ坪町13-5 伏見稲荷OICYビレッジ 1F",
+  "lat": 34.968315,
+  "lng": 135.769791,
+  "coord_source": "gsi",
+  "nearest_hotel_ids": [],
+  "walk_min_from_hotel": null,
+  "price_band": "budget",
+  "hours_note": "11:00-20:00",
+  "reservation_needed": "no",
+  "reservation_url": null,
+  "solo_friendly": true,
+  "vegetarian_option": null,
+  "anime_ids": [],
+  "why_pick": "Counter-friendly chuka-soba option inside OICY Village near the shrine approach.",
+  "map_url": "https://www.google.com/maps/search/?api=1&query=%E4%BA%AC%E9%83%BD%E4%BC%8F%E8%A6%8B%20%E4%B8%AD%E8%8F%AF%E3%81%9D%E3%81%B0%20%E3%81%9F%E3%81%91%E3%81%B9&query_place_id=ChIJ_61cxxIPAWARk00lb_yBGxM"
+}

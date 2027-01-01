@@ -1,0 +1,36 @@
+{
+  "id": "c041-10",
+  "type": "venue",
+  "country": "JP",
+  "status": "verified",
+  "sources": [
+    {
+      "url": "https://maps.hama-sushi.co.jp/jp/detail/4215.html",
+      "supports": "Pages listed in source_urls (checked by Gemini web and Maps search).",
+      "accessed": "2027-01-01"
+    }
+  ],
+  "verified_by": "Samin",
+  "verified_on": "2027-01-01",
+  "updated": "2027-01-01",
+  "name_en": "HAMA-SUSHI Takayama",
+  "name_jp": "はま寿司 高山店",
+  "kind": "conveyor-sushi",
+  "cluster_id": "c041",
+  "google_place_id": "ChIJ18vqmzK7AmARxZMJhAx1T4c",
+  "address_jp": "岐阜県高山市上岡本町7丁目48-1",
+  "lat": 36.143093,
+  "lng": 137.243423,
+  "coord_source": "gsi",
+  "nearest_hotel_ids": [],
+  "walk_min_from_hotel": null,
+  "price_band": "budget",
+  "hours_note": "10:00-24:00",
+  "reservation_needed": "no",
+  "reservation_url": null,
+  "solo_friendly": true,
+  "vegetarian_option": null,
+  "anime_ids": [],
+  "why_pick": "Reliable budget conveyor-belt sushi chain open late for easy solo dining near the town center.",
+  "map_url": "https://www.google.com/maps/search/?api=1&query=%E3%81%AF%E3%81%BE%E5%AF%BF%E5%8F%B8%20%E9%AB%98%E5%B1%B1%E5%BA%97&query_place_id=ChIJ18vqmzK7AmARxZMJhAx1T4c"
+}

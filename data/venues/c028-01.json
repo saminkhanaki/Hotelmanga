@@ -1,0 +1,42 @@
+{
+  "id": "c028-01",
+  "type": "venue",
+  "country": "JP",
+  "status": "verified",
+  "sources": [
+    {
+      "url": "https://dengaku-hozonkai.com/",
+      "supports": "Pages listed in source_urls (checked by Gemini web and Maps search).",
+      "accessed": "2027-01-01"
+    },
+    {
+      "url": "https://www.trip.com/moments/theme/destination-takamori-61008-restaurant-993134/",
+      "supports": "Pages listed in source_urls (checked by Gemini web and Maps search).",
+      "accessed": "2027-01-01"
+    }
+  ],
+  "verified_by": "Samin",
+  "verified_on": "2027-01-01",
+  "updated": "2027-01-01",
+  "name_en": "Takamori Dengaku Hozonkai",
+  "name_jp": "高森田楽保存会",
+  "kind": "restaurant",
+  "cluster_id": "c028",
+  "google_place_id": "ChIJW_4Sec3XQDUR8UaWvQtKaKA",
+  "address_jp": "熊本県阿蘇郡高森町上色見2639",
+  "lat": null,
+  "lng": null,
+  "coord_source": "none",
+  "nearest_hotel_ids": [],
+  "walk_min_from_hotel": null,
+  "price_band": "mid",
+  "hours_note": "Mon, Thu-Sun 11:00-14:30",
+  "closed_days": "Tue|Wed",
+  "reservation_needed": "recommended",
+  "reservation_url": null,
+  "solo_friendly": true,
+  "vegetarian_option": null,
+  "anime_ids": [],
+  "why_pick": "Traditional hearth-grilled dengaku stop near the One Piece pilgrimage route in Takamori.",
+  "map_url": "https://www.google.com/maps/search/?api=1&query=%E9%AB%98%E6%A3%AE%E7%94%B0%E6%A5%BD%E4%BF%9D%E5%AD%98%E4%BC%9A&query_place_id=ChIJW_4Sec3XQDUR8UaWvQtKaKA"
+}

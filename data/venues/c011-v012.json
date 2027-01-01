@@ -1,0 +1,41 @@
+{
+  "id": "c011-v012",
+  "type": "venue",
+  "country": "JP",
+  "status": "verified",
+  "sources": [
+    {
+      "url": "http://www.chichibu-lab.jp/index.php/shop/mahollobar/",
+      "supports": "Pages listed in source_urls (checked by Gemini web and Maps search).",
+      "accessed": "2027-01-01"
+    }
+  ],
+  "verified_by": "Samin",
+  "verified_on": "2027-01-01",
+  "updated": "2027-01-01",
+  "name_en": "Mahollobar",
+  "name_jp": "まほろバル",
+  "kind": "bar",
+  "cluster_id": "c011",
+  "google_place_id": "ChIJ21MOtH_JHmARXs5O9gSt6nQ",
+  "address_jp": "埼玉県秩父市番場町17-14",
+  "lat": 35.994862,
+  "lng": 139.083893,
+  "coord_source": "gsi",
+  "nearest_hotel_ids": [
+    "hotel-38114383"
+  ],
+  "walk_min_from_hotel": null,
+  "price_band": "mid",
+  "hours_note": "Mon-Tue 14:00-21:00; Fri-Sat 14:00-22:00; Sun 13:00-21:00",
+  "closed_days": "Wed|Thu",
+  "reservation_needed": "no",
+  "reservation_url": null,
+  "solo_friendly": true,
+  "vegetarian_option": null,
+  "anime_ids": [
+    "anohana"
+  ],
+  "why_pick": "Stylish craft beer and cafe bar inside Omotesando Lab right on Banba-dori.",
+  "map_url": "https://www.google.com/maps/search/?api=1&query=%E3%81%BE%E3%81%BB%E3%82%8D%E3%83%90%E3%83%AB&query_place_id=ChIJ21MOtH_JHmARXs5O9gSt6nQ"
+}

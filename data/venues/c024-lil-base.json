@@ -1,0 +1,36 @@
+{
+  "id": "c024-lil-base",
+  "type": "venue",
+  "country": "JP",
+  "status": "verified",
+  "sources": [
+    {
+      "url": "https://lilbase-naruto.com/",
+      "supports": "Pages listed in source_urls (checked by Gemini web and Maps search).",
+      "accessed": "2027-01-01"
+    }
+  ],
+  "verified_by": "Samin",
+  "verified_on": "2027-01-01",
+  "updated": "2027-01-01",
+  "name_en": "LIL BASE",
+  "name_jp": "リルベース",
+  "kind": "bar",
+  "cluster_id": "c024",
+  "google_place_id": "ChIJNz7zQPplUzURhLZoNE4Gr08",
+  "address_jp": "徳島県鳴門市鳴門町高島竹島434",
+  "lat": 34.209213,
+  "lng": 134.591934,
+  "coord_source": "gsi",
+  "nearest_hotel_ids": [],
+  "walk_min_from_hotel": null,
+  "price_band": "mid",
+  "hours_note": "Mon-Sun 18:00-00:00",
+  "reservation_needed": "no",
+  "reservation_url": null,
+  "solo_friendly": true,
+  "vegetarian_option": null,
+  "anime_ids": [],
+  "why_pick": "Relaxed evening bar on Takashima Island in Naruto open daily until midnight for drinks and conversation.",
+  "map_url": "https://www.google.com/maps/search/?api=1&query=%E3%83%AA%E3%83%AB%E3%83%99%E3%83%BC%E3%82%B9&query_place_id=ChIJNz7zQPplUzURhLZoNE4Gr08"
+}

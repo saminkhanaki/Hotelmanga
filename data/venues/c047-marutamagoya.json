@@ -1,0 +1,40 @@
+{
+  "id": "c047-marutamagoya",
+  "type": "venue",
+  "country": "JP",
+  "status": "verified",
+  "sources": [
+    {
+      "url": "https://marutamasquare.wixsite.com/marutama",
+      "supports": "Pages listed in source_urls (checked by Gemini web and Maps search).",
+      "accessed": "2027-01-01"
+    }
+  ],
+  "verified_by": "Samin",
+  "verified_on": "2027-01-01",
+  "updated": "2027-01-01",
+  "name_en": "Marutamagoya",
+  "name_jp": "丸玉小屋",
+  "kind": "cafe",
+  "cluster_id": "c047",
+  "google_place_id": "ChIJtannugDznl8RsnMURaS5lWc",
+  "address_jp": "北海道函館市元町2-3",
+  "lat": 41.762093,
+  "lng": 140.713196,
+  "coord_source": "gsi",
+  "nearest_hotel_ids": [
+    "hakodate-motomachi-hotel",
+    "hakoba-hakodate-by-the-share-hotels"
+  ],
+  "walk_min_from_hotel": null,
+  "price_band": "budget",
+  "hours_note": "11:00-18:00",
+  "closed_days": "Wed",
+  "reservation_needed": "no",
+  "reservation_url": null,
+  "solo_friendly": true,
+  "vegetarian_option": null,
+  "anime_ids": [],
+  "why_pick": "Quirky historic Motomachi cafe tucked near the slopes offering coffee and light bites in a cozy timber interior.",
+  "map_url": "https://www.google.com/maps/search/?api=1&query=%E4%B8%B8%E7%8E%89%E5%B0%8F%E5%B1%8B&query_place_id=ChIJtannugDznl8RsnMURaS5lWc"
+}

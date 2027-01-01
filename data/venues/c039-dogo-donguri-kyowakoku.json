@@ -1,0 +1,41 @@
+{
+  "id": "c039-dogo-donguri-kyowakoku",
+  "type": "venue",
+  "country": "JP",
+  "status": "verified",
+  "sources": [
+    {
+      "url": "https://benelic.com/donguri/",
+      "supports": "Pages listed in source_urls (checked by Gemini web and Maps search).",
+      "accessed": "2027-01-01"
+    }
+  ],
+  "verified_by": "Samin",
+  "verified_on": "2027-01-01",
+  "updated": "2027-01-01",
+  "name_en": "Donguri Kyowakoku Dogo",
+  "name_jp": "どんぐり共和国 道後店",
+  "kind": "shop-otaku",
+  "cluster_id": "c039",
+  "google_place_id": "ChIJt0kWKNblTzURizEAtXBADa4",
+  "address_jp": "愛媛県松山市道後湯之町20-20",
+  "lat": 33.852085,
+  "lng": 132.785706,
+  "coord_source": "gsi",
+  "nearest_hotel_ids": [
+    "hotel-patio-dogo",
+    "dogo-onsen-yamatoya-honten"
+  ],
+  "walk_min_from_hotel": null,
+  "price_band": "mid",
+  "hours_note": "Mon/Wed 11:00-19:00; Tue/Thu 11:00-18:00; Fri 10:00-18:00; Sat 11:00-20:00; Sun 09:30-18:00",
+  "reservation_needed": "no",
+  "reservation_url": null,
+  "solo_friendly": true,
+  "vegetarian_option": null,
+  "anime_ids": [
+    "spirited-away"
+  ],
+  "why_pick": "Official Studio Ghibli store right on Dogo's main arcade, a must-visit pilgrimage stop for Spirited Away fans.",
+  "map_url": "https://www.google.com/maps/search/?api=1&query=%E3%81%A9%E3%82%93%E3%81%90%E3%82%8A%E5%85%B1%E5%92%8C%E5%9B%BD%20%E9%81%93%E5%BE%8C%E5%BA%97&query_place_id=ChIJt0kWKNblTzURizEAtXBADa4"
+}

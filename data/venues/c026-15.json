@@ -1,0 +1,37 @@
+{
+  "id": "c026-15",
+  "type": "venue",
+  "country": "JP",
+  "status": "verified",
+  "sources": [
+    {
+      "url": "https://www.instagram.com/moyashi_tkb/",
+      "supports": "Pages listed in source_urls (checked by Gemini web and Maps search).",
+      "accessed": "2027-01-01"
+    }
+  ],
+  "verified_by": "Samin",
+  "verified_on": "2027-01-01",
+  "updated": "2027-01-01",
+  "name_en": "Moyashi",
+  "name_jp": "Moyashi",
+  "kind": "cafe",
+  "cluster_id": "c026",
+  "google_place_id": "ChIJ05e6_U3tQDURaLKpe38Gqjo",
+  "address_jp": "熊本県上益城郡御船町辺田見486-5",
+  "lat": 32.706921,
+  "lng": 130.803513,
+  "coord_source": "gsi",
+  "nearest_hotel_ids": [],
+  "walk_min_from_hotel": null,
+  "price_band": "budget",
+  "hours_note": "11:00-14:00",
+  "closed_days": "Wed|Thu",
+  "reservation_needed": "no",
+  "reservation_url": null,
+  "solo_friendly": true,
+  "vegetarian_option": null,
+  "anime_ids": [],
+  "why_pick": "Small, top-rated Hetami cafe suited for a light midday coffee and bite.",
+  "map_url": "https://www.google.com/maps/search/?api=1&query=Moyashi&query_place_id=ChIJ05e6_U3tQDURaLKpe38Gqjo"
+}

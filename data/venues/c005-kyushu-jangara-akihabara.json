@@ -1,0 +1,41 @@
+{
+  "id": "c005-kyushu-jangara-akihabara",
+  "type": "venue",
+  "country": "JP",
+  "status": "verified",
+  "sources": [
+    {
+      "url": "https://kyushujangara.co.jp/shops/akihabara/",
+      "supports": "Pages listed in source_urls (checked by Gemini web and Maps search).",
+      "accessed": "2027-01-01"
+    },
+    {
+      "url": "https://tabelog.com/en/tokyo/A1310/A131001/rstLst/MC/",
+      "supports": "Pages listed in source_urls (checked by Gemini web and Maps search).",
+      "accessed": "2027-01-01"
+    }
+  ],
+  "verified_by": "Samin",
+  "verified_on": "2027-01-01",
+  "updated": "2027-01-01",
+  "name_en": "Kyushu Jangara Akihabara",
+  "name_jp": "九州じゃんがら 秋葉原本店",
+  "kind": "ramen",
+  "cluster_id": "c005",
+  "google_place_id": "ChIJ99Gizh2MGGARuDpsme65T9s",
+  "address_jp": "東京都千代田区外神田3丁目11-6 一枝ビル1F",
+  "lat": 35.700813,
+  "lng": 139.770767,
+  "coord_source": "gsi",
+  "nearest_hotel_ids": [],
+  "walk_min_from_hotel": null,
+  "price_band": "budget",
+  "hours_note": "Mon-Sun 11:00-21:45",
+  "reservation_needed": "no",
+  "reservation_url": null,
+  "solo_friendly": true,
+  "vegetarian_option": null,
+  "anime_ids": [],
+  "why_pick": "Beloved Akihabara tonkotsu ramen institution ideal for a quick, filling refuel between figure hunts.",
+  "map_url": "https://www.google.com/maps/search/?api=1&query=%E4%B9%9D%E5%B7%9E%E3%81%98%E3%82%83%E3%82%93%E3%81%8C%E3%82%89%20%E7%A7%8B%E8%91%89%E5%8E%9F%E6%9C%AC%E5%BA%97&query_place_id=ChIJ99Gizh2MGGARuDpsme65T9s"
+}

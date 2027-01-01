@@ -1,0 +1,37 @@
+{
+  "id": "c063-08",
+  "type": "venue",
+  "country": "JP",
+  "status": "verified",
+  "sources": [
+    {
+      "url": "https://www.instagram.com/hyakubancoffee/",
+      "supports": "Pages listed in source_urls (checked by Gemini web and Maps search).",
+      "accessed": "2027-01-01"
+    }
+  ],
+  "verified_by": "Samin",
+  "verified_on": "2027-01-01",
+  "updated": "2027-01-01",
+  "name_en": "Hyakuban Coffee",
+  "name_jp": "百番珈琲",
+  "kind": "cafe",
+  "cluster_id": "c063",
+  "google_place_id": "ChIJ5dLn7VETHGARa20Uk95TH70",
+  "address_jp": "山梨県北杜市須玉町上津金782",
+  "lat": 35.862198,
+  "lng": 138.450195,
+  "coord_source": "gsi",
+  "nearest_hotel_ids": [],
+  "walk_min_from_hotel": null,
+  "price_band": "budget",
+  "hours_note": "Mon, Thu-Sun 10:00-16:00",
+  "closed_days": "Tue|Wed",
+  "reservation_needed": "no",
+  "reservation_url": null,
+  "solo_friendly": true,
+  "vegetarian_option": null,
+  "anime_ids": [],
+  "why_pick": "Local coffee stop in Sutama for travelers exploring northern Hokuto.",
+  "map_url": "https://www.google.com/maps/search/?api=1&query=%E7%99%BE%E7%95%AA%E7%8F%88%E7%90%B2&query_place_id=ChIJ5dLn7VETHGARa20Uk95TH70"
+}

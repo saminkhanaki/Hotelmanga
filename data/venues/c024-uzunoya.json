@@ -1,0 +1,39 @@
+{
+  "id": "c024-uzunoya",
+  "type": "venue",
+  "country": "JP",
+  "status": "verified",
+  "sources": [
+    {
+      "url": "https://www.udunoya.com/",
+      "supports": "Pages listed in source_urls (checked by Gemini web and Maps search).",
+      "accessed": "2027-01-01"
+    }
+  ],
+  "verified_by": "Samin",
+  "verified_on": "2027-01-01",
+  "updated": "2027-01-01",
+  "name_en": "Uzunoya",
+  "name_jp": "うず乃家",
+  "kind": "restaurant",
+  "cluster_id": "c024",
+  "google_place_id": "ChIJkV_Fs0dhUzUR7tpOBEGs_0c",
+  "address_jp": "徳島県鳴門市鳴門町鳴門公園千畳敷",
+  "lat": 34.203072,
+  "lng": 134.611786,
+  "coord_source": "gsi",
+  "nearest_hotel_ids": [
+    "naruto-grand-hotel"
+  ],
+  "walk_min_from_hotel": null,
+  "price_band": "mid",
+  "hours_note": "Tue-Sun 9:00-17:00",
+  "closed_days": "Mon",
+  "reservation_needed": "no",
+  "reservation_url": null,
+  "solo_friendly": true,
+  "vegetarian_option": null,
+  "anime_ids": [],
+  "why_pick": "Located right at Naruto Park Senjojiki Observatory, ideal for a quick local meal between whirlpool viewing sessions.",
+  "map_url": "https://www.google.com/maps/search/?api=1&query=%E3%81%86%E3%81%9A%E4%B9%83%E5%AE%B6&query_place_id=ChIJkV_Fs0dhUzUR7tpOBEGs_0c"
+}

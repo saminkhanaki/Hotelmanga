@@ -1,0 +1,38 @@
+{
+  "id": "c009-sakura-gift-shop",
+  "type": "venue",
+  "country": "JP",
+  "status": "verified",
+  "sources": [
+    {
+      "url": "https://hida-sakura.jp/",
+      "supports": "Pages listed in source_urls (checked by Gemini web and Maps search).",
+      "accessed": "2027-01-01"
+    }
+  ],
+  "verified_by": "Samin",
+  "verified_on": "2027-01-01",
+  "updated": "2027-01-01",
+  "name_en": "Hida Furukawa Sakura Gift Shop",
+  "kind": "shop-otaku",
+  "cluster_id": "c009",
+  "google_place_id": "ChIJVUJTLuWgAmARXFLc0dKun1I",
+  "address_jp": "岐阜県飛騨市古川町三之町2-20",
+  "lat": 36.233803,
+  "lng": 137.185303,
+  "coord_source": "gsi",
+  "nearest_hotel_ids": [
+    "hida-tomoe-hotel"
+  ],
+  "walk_min_from_hotel": null,
+  "price_band": "budget",
+  "hours_note": "Mon-Wed, Fri-Sun 10:00-16:30",
+  "closed_days": "Thu",
+  "reservation_needed": "no",
+  "reservation_url": null,
+  "solo_friendly": true,
+  "vegetarian_option": null,
+  "anime_ids": [],
+  "why_pick": "Local gift shop on Sannomachi for picking up Hida souvenirs and keepsakes from your trip.",
+  "map_url": "https://www.google.com/maps/search/?api=1&query=Hida%20Furukawa%20Sakura%20Gift%20Shop&query_place_id=ChIJVUJTLuWgAmARXFLc0dKun1I"
+}

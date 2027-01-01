@@ -1,0 +1,42 @@
+{
+  "id": "c030-boozy-knight",
+  "type": "venue",
+  "country": "JP",
+  "status": "verified",
+  "sources": [
+    {
+      "url": "https://tabelog.com/saitama/A1104/A110402/11067031/",
+      "supports": "Pages listed in source_urls (checked by Gemini web and Maps search).",
+      "accessed": "2027-01-01"
+    },
+    {
+      "url": "https://s.tabelog.com/en/saitama/A1104/A110402/R3408/rstLst/izakaya/",
+      "supports": "Pages listed in source_urls (checked by Gemini web and Maps search).",
+      "accessed": "2027-01-01"
+    }
+  ],
+  "verified_by": "Samin",
+  "verified_on": "2027-01-01",
+  "updated": "2027-01-01",
+  "name_en": "Guild Sakaba BOOZY KNIGHT",
+  "name_jp": "ギルド酒場 BOOZY KNIGHT",
+  "kind": "izakaya",
+  "cluster_id": "c030",
+  "google_place_id": "ChIJXdZSeX_JGGARVNGvE1w7h9k",
+  "address_jp": "埼玉県久喜市久喜東2-2-13 久喜シティホテル1F",
+  "lat": 36.068317,
+  "lng": 139.67952,
+  "coord_source": "gsi",
+  "nearest_hotel_ids": [],
+  "walk_min_from_hotel": null,
+  "price_band": "mid",
+  "hours_note": "Mon,Wed-Sun 17:00-24:00",
+  "closed_days": "Tue",
+  "reservation_needed": "recommended",
+  "reservation_url": null,
+  "solo_friendly": true,
+  "vegetarian_option": null,
+  "anime_ids": [],
+  "why_pick": "RPG-themed guild tavern just 3 minutes from Kuki Station serving game-inspired dishes and drinks.",
+  "map_url": "https://www.google.com/maps/search/?api=1&query=%E3%82%AE%E3%83%AB%E3%83%89%E9%85%92%E5%A0%B4%20BOOZY%20KNIGHT&query_place_id=ChIJXdZSeX_JGGARVNGvE1w7h9k"
+}

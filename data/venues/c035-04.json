@@ -1,0 +1,37 @@
+{
+  "id": "c035-04",
+  "type": "venue",
+  "country": "JP",
+  "status": "verified",
+  "sources": [
+    {
+      "url": "http://chu-ka-tomo.com/",
+      "supports": "Pages listed in source_urls (checked by Gemini web and Maps search).",
+      "accessed": "2027-01-01"
+    }
+  ],
+  "verified_by": "Samin",
+  "verified_on": "2027-01-01",
+  "updated": "2027-01-01",
+  "name_en": "Chuka Tomo",
+  "name_jp": "中華 朋",
+  "kind": "ramen",
+  "cluster_id": "c035",
+  "google_place_id": "ChIJ6wolLX3nGGARoHoPd0sqGn0",
+  "address_jp": "埼玉県所沢市松葉町20-1",
+  "lat": 35.806709,
+  "lng": 139.458298,
+  "coord_source": "gsi",
+  "nearest_hotel_ids": [],
+  "walk_min_from_hotel": null,
+  "price_band": "budget",
+  "hours_note": "11:30-15:00/17:30-21:30",
+  "closed_days": "Wed",
+  "reservation_needed": "no",
+  "reservation_url": null,
+  "solo_friendly": true,
+  "vegetarian_option": null,
+  "anime_ids": [],
+  "why_pick": "Neighborhood Chinese restaurant serving comfort-style ramen and stir-fries in Matsubacho.",
+  "map_url": "https://www.google.com/maps/search/?api=1&query=%E4%B8%AD%E8%8F%AF%20%E6%9C%8B&query_place_id=ChIJ6wolLX3nGGARoHoPd0sqGn0"
+}

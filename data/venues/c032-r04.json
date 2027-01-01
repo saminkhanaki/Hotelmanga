@@ -1,0 +1,36 @@
+{
+  "id": "c032-r04",
+  "type": "venue",
+  "country": "JP",
+  "status": "verified",
+  "sources": [
+    {
+      "url": "https://uotori-numadu.owst.jp/",
+      "supports": "Pages listed in source_urls (checked by Gemini web and Maps search).",
+      "accessed": "2027-01-01"
+    }
+  ],
+  "verified_by": "Samin",
+  "verified_on": "2027-01-01",
+  "updated": "2027-01-01",
+  "name_en": "Uotori Numazu Station",
+  "name_jp": "魚とり 沼津駅前店",
+  "kind": "izakaya",
+  "cluster_id": "c032",
+  "google_place_id": "ChIJq8UbumCFGWARL_xwpXFM7d4",
+  "address_jp": "静岡県沼津市大手町5-2-1 小島ビルB1F",
+  "lat": 35.10165,
+  "lng": 138.859238,
+  "coord_source": "gsi",
+  "nearest_hotel_ids": [],
+  "walk_min_from_hotel": null,
+  "price_band": "mid",
+  "hours_note": "17:00-24:00",
+  "reservation_needed": "recommended",
+  "reservation_url": null,
+  "solo_friendly": true,
+  "vegetarian_option": null,
+  "anime_ids": [],
+  "why_pick": "Popular seafood izakaya right by Numazu Station for trying fresh Suruga Bay catches.",
+  "map_url": "https://www.google.com/maps/search/?api=1&query=%E9%AD%9A%E3%81%A8%E3%82%8A%20%E6%B2%BC%E6%B4%A5%E9%A7%85%E5%89%8D%E5%BA%97&query_place_id=ChIJq8UbumCFGWARL_xwpXFM7d4"
+}

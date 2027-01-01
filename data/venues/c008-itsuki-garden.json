@@ -1,0 +1,37 @@
+{
+  "id": "c008-itsuki-garden",
+  "type": "venue",
+  "country": "JP",
+  "status": "verified",
+  "sources": [
+    {
+      "url": "http://itsuki-garden.com/",
+      "supports": "Pages listed in source_urls (checked by Gemini web and Maps search).",
+      "accessed": "2027-01-01"
+    }
+  ],
+  "verified_by": "Samin",
+  "verified_on": "2027-01-01",
+  "updated": "2027-01-01",
+  "name_en": "Itsuki Garden",
+  "name_jp": "樹ガーデン",
+  "kind": "cafe",
+  "cluster_id": "c008",
+  "google_place_id": "ChIJnYk7tI1FGGARqCT6InfQIeA",
+  "address_jp": "〒248-0022 神奈川県鎌倉市常盤917",
+  "lat": 35.320156,
+  "lng": 139.534485,
+  "coord_source": "gsi",
+  "nearest_hotel_ids": [],
+  "walk_min_from_hotel": null,
+  "price_band": "mid",
+  "hours_note": "10:00-16:00",
+  "closed_days": "Tue|Wed",
+  "reservation_needed": "no",
+  "reservation_url": null,
+  "solo_friendly": true,
+  "vegetarian_option": null,
+  "anime_ids": [],
+  "why_pick": "Hillside garden terrace cafe surrounded by woodland views a short walk uphill from Hase.",
+  "map_url": "https://www.google.com/maps/search/?api=1&query=%E6%A8%B9%E3%82%AC%E3%83%BC%E3%83%87%E3%83%B3&query_place_id=ChIJnYk7tI1FGGARqCT6InfQIeA"
+}

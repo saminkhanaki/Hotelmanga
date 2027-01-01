@@ -1,0 +1,39 @@
+{
+  "id": "adores-asakusa",
+  "type": "venue",
+  "country": "JP",
+  "status": "verified",
+  "sources": [
+    {
+      "url": "http://www.adores.jp/tenpo/asakusa.html",
+      "supports": "Pages listed in source_urls (checked by Gemini web and Maps search).",
+      "accessed": "2027-01-01"
+    }
+  ],
+  "verified_by": "Samin",
+  "verified_on": "2027-01-01",
+  "updated": "2027-01-01",
+  "name_en": "Adores Asakusa",
+  "name_jp": "アドアーズ 浅草店",
+  "kind": "arcade",
+  "cluster_id": "c004",
+  "google_place_id": "ChIJPaf4fsCOGGARfQAgpfto6Ns",
+  "address_jp": "東京都台東区浅草1丁目42-4",
+  "lat": 35.713161,
+  "lng": 139.793289,
+  "coord_source": "gsi",
+  "nearest_hotel_ids": [
+    "asakusa-central-hotel",
+    "banrai-hotel-asakusa"
+  ],
+  "walk_min_from_hotel": null,
+  "price_band": "budget",
+  "hours_note": "morning until late evening",
+  "reservation_needed": "no",
+  "reservation_url": null,
+  "solo_friendly": true,
+  "vegetarian_option": null,
+  "anime_ids": [],
+  "why_pick": "Multi-floor Asakusa arcade with claw machines and medal games convenient for an evening drop-in.",
+  "map_url": "https://www.google.com/maps/search/?api=1&query=%E3%82%A2%E3%83%89%E3%82%A2%E3%83%BC%E3%82%BA%20%E6%B5%85%E8%8D%89%E5%BA%97&query_place_id=ChIJPaf4fsCOGGARfQAgpfto6Ns"
+}

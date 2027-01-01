@@ -1,0 +1,39 @@
+{
+  "id": "c043-v01",
+  "type": "venue",
+  "country": "JP",
+  "status": "verified",
+  "sources": [
+    {
+      "url": "https://www.instagram.com/izumiya.yamada",
+      "supports": "Pages listed in source_urls (checked by Gemini web and Maps search).",
+      "accessed": "2027-01-01"
+    }
+  ],
+  "verified_by": "Samin",
+  "verified_on": "2027-01-01",
+  "updated": "2027-01-01",
+  "name_en": "Oshokujidokoro Izumiya",
+  "name_jp": "お食事処いずみや",
+  "kind": "restaurant",
+  "cluster_id": "c043",
+  "google_place_id": "ChIJLSLWBgDZhV8RFwsVUjIP5rw",
+  "address_jp": "岩手県下閉伊郡山田町川向町3-1",
+  "lat": 39.465775,
+  "lng": 141.953171,
+  "coord_source": "gsi",
+  "nearest_hotel_ids": [],
+  "walk_min_from_hotel": null,
+  "price_band": "budget",
+  "hours_note": "6:00-8:00, 11:00-14:00 (Fri-Sat 17:00-21:00)",
+  "closed_days": "Thu",
+  "reservation_needed": "no",
+  "reservation_url": null,
+  "solo_friendly": true,
+  "vegetarian_option": null,
+  "anime_ids": [
+    "suzume"
+  ],
+  "why_pick": "Casual local diner near the Sanriku coast offering early morning breakfasts before visiting Orikasa Station.",
+  "map_url": "https://www.google.com/maps/search/?api=1&query=%E3%81%8A%E9%A3%9F%E4%BA%8B%E5%87%A6%E3%81%84%E3%81%9A%E3%81%BF%E3%82%84&query_place_id=ChIJLSLWBgDZhV8RFwsVUjIP5rw"
+}

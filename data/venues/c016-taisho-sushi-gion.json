@@ -1,0 +1,39 @@
+{
+  "id": "c016-taisho-sushi-gion",
+  "type": "venue",
+  "country": "JP",
+  "status": "verified",
+  "sources": [
+    {
+      "url": "https://chikayado.jp/taisho-gion",
+      "supports": "Pages listed in source_urls (checked by Gemini web and Maps search).",
+      "accessed": "2027-01-01"
+    }
+  ],
+  "verified_by": "Samin",
+  "verified_on": "2027-01-01",
+  "updated": "2027-01-01",
+  "name_en": "Taisho Sushi Gion",
+  "name_jp": "大将寿司 祇園",
+  "kind": "restaurant",
+  "cluster_id": "c016",
+  "google_place_id": "ChIJ2UssgpYJAWARCuNGOVv8qmw",
+  "address_jp": "京都府京都市東山区祇園町南側590",
+  "lat": 35.003597,
+  "lng": 135.774017,
+  "coord_source": "gsi",
+  "nearest_hotel_ids": [
+    "gion-ryokan-karaku",
+    "hiz-hotel-gion-shirakawa"
+  ],
+  "walk_min_from_hotel": null,
+  "price_band": "mid",
+  "hours_note": "11:30-23:00",
+  "reservation_needed": "no",
+  "reservation_url": null,
+  "solo_friendly": true,
+  "vegetarian_option": null,
+  "anime_ids": [],
+  "why_pick": "Lively, approachable sushi restaurant in Gionmachi Minamigawa serving fresh nigiri until late.",
+  "map_url": "https://www.google.com/maps/search/?api=1&query=%E5%A4%A7%E5%B0%86%E5%AF%BF%E5%8F%B8%20%E7%A5%87%E5%9C%92&query_place_id=ChIJ2UssgpYJAWARCuNGOVv8qmw"
+}

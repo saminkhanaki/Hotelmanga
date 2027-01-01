@@ -1,0 +1,40 @@
+{
+  "id": "c065-11",
+  "type": "venue",
+  "country": "JP",
+  "status": "verified",
+  "sources": [
+    {
+      "url": "https://www.instagram.com/bar_f4_hiratsuka/",
+      "supports": "Pages listed in source_urls (checked by Gemini web and Maps search).",
+      "accessed": "2027-01-01"
+    }
+  ],
+  "verified_by": "Samin",
+  "verified_on": "2027-01-01",
+  "updated": "2027-01-01",
+  "name_en": "Bar F4",
+  "name_jp": "Bar F4",
+  "kind": "bar",
+  "cluster_id": "c065",
+  "google_place_id": "ChIJgRSvcyGtGWAR5uYSYzbjLvk",
+  "address_jp": "神奈川県平塚市明石町11-5 寿ビル 2F",
+  "lat": 35.330173,
+  "lng": 139.3479,
+  "coord_source": "gsi",
+  "nearest_hotel_ids": [
+    "miss-morgan-hotel",
+    "toyoko-inn-shonan-hiratsuka-eki-kita-guchi-no-1",
+    "toyoko-inn-shonan-hiratsuka-eki-kita-guchi-no-2"
+  ],
+  "walk_min_from_hotel": null,
+  "price_band": "mid",
+  "hours_note": "Mon-Sun 20:00-01:00",
+  "reservation_needed": "no",
+  "reservation_url": null,
+  "solo_friendly": true,
+  "vegetarian_option": null,
+  "anime_ids": [],
+  "why_pick": "Late-evening bar in Akashicho near the station district.",
+  "map_url": "https://www.google.com/maps/search/?api=1&query=Bar%20F4&query_place_id=ChIJgRSvcyGtGWAR5uYSYzbjLvk"
+}

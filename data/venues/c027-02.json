@@ -1,0 +1,44 @@
+{
+  "id": "c027-02",
+  "type": "venue",
+  "country": "JP",
+  "status": "verified",
+  "sources": [
+    {
+      "url": "https://ghibli-park.jp/en/food/",
+      "supports": "Pages listed in source_urls (checked by Gemini web and Maps search).",
+      "accessed": "2027-01-01"
+    },
+    {
+      "url": "https://www.timeout.com/tokyo/attractions/guide-to-ghibli-park-attractions-restaurants-shops-tickets-free-areas-and-more",
+      "supports": "Pages listed in source_urls (checked by Gemini web and Maps search).",
+      "accessed": "2027-01-01"
+    }
+  ],
+  "verified_by": "Samin",
+  "verified_on": "2027-01-01",
+  "updated": "2027-01-01",
+  "name_en": "Milk Stand Siberi-An",
+  "name_jp": "ミルクスタンド シベリあん",
+  "kind": "cafe",
+  "cluster_id": "c027",
+  "google_place_id": null,
+  "address_jp": "愛知県長久手市茨ケ廻間乙1533-1 ジブリの大倉庫内",
+  "lat": null,
+  "lng": null,
+  "coord_source": "none",
+  "nearest_hotel_ids": [],
+  "walk_min_from_hotel": null,
+  "price_band": "budget",
+  "hours_note": "Weekdays 10:00-17:00, Weekends 09:00-17:00",
+  "closed_days": "Tue",
+  "reservation_needed": "no",
+  "reservation_url": null,
+  "solo_friendly": true,
+  "vegetarian_option": null,
+  "anime_ids": [
+    "spirited-away"
+  ],
+  "why_pick": "Retro kiosk inside Ghibli's Grand Warehouse offering local bottled milk and sweet bean Siberia cake from The Wind Rises.",
+  "map_url": "https://www.google.com/maps/search/?api=1&query=%E3%83%9F%E3%83%AB%E3%82%AF%E3%82%B9%E3%82%BF%E3%83%B3%E3%83%89%20%E3%82%B7%E3%83%99%E3%83%AA%E3%81%82%E3%82%93"
+}

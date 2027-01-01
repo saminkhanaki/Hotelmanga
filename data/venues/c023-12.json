@@ -1,0 +1,42 @@
+{
+  "id": "c023-12",
+  "type": "venue",
+  "country": "JP",
+  "status": "verified",
+  "sources": [
+    {
+      "url": "https://www.sankakuchocolat.com/",
+      "supports": "Pages listed in source_urls (checked by Gemini web and Maps search).",
+      "accessed": "2027-01-01"
+    },
+    {
+      "url": "https://retty.me/area/PRE31/ARE150/SUB15001/LND7582/LCAT9/CAT370/",
+      "supports": "Pages listed in source_urls (checked by Gemini web and Maps search).",
+      "accessed": "2027-01-01"
+    }
+  ],
+  "verified_by": "Samin",
+  "verified_on": "2027-01-01",
+  "updated": "2027-01-01",
+  "name_en": "Sankaku Chocolat",
+  "name_jp": "生チョコ専門店 さんかくショコラ",
+  "kind": "cafe",
+  "cluster_id": "c023",
+  "google_place_id": "ChIJVR2ThJqPVTURDAB5U8BHimY",
+  "address_jp": "鳥取県鳥取市福部町湯山2164-657 103-1号",
+  "lat": 35.542038,
+  "lng": 134.234375,
+  "coord_source": "gsi",
+  "nearest_hotel_ids": [],
+  "walk_min_from_hotel": null,
+  "price_band": "budget",
+  "hours_note": "Mon, Fri-Sun 10:00-17:00; Thu 13:00-17:00",
+  "closed_days": "Tue|Wed",
+  "reservation_needed": "no",
+  "reservation_url": null,
+  "solo_friendly": true,
+  "vegetarian_option": null,
+  "anime_ids": [],
+  "why_pick": "Intimate raw-chocolate specialty cafe near the Sand Museum for a quiet afternoon espresso and truffle stop.",
+  "map_url": "https://www.google.com/maps/search/?api=1&query=%E7%94%9F%E3%83%81%E3%83%A7%E3%82%B3%E5%B0%82%E9%96%80%E5%BA%97%20%E3%81%95%E3%82%93%E3%81%8B%E3%81%8F%E3%82%B7%E3%83%A7%E3%82%B3%E3%83%A9&query_place_id=ChIJVR2ThJqPVTURDAB5U8BHimY"
+}

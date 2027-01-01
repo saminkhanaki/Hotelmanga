@@ -1,0 +1,40 @@
+{
+  "id": "c065-01",
+  "type": "venue",
+  "country": "JP",
+  "status": "verified",
+  "sources": [
+    {
+      "url": "https://chukasoba-arata.com/",
+      "supports": "Pages listed in source_urls (checked by Gemini web and Maps search).",
+      "accessed": "2027-01-01"
+    }
+  ],
+  "verified_by": "Samin",
+  "verified_on": "2027-01-01",
+  "updated": "2027-01-01",
+  "name_en": "Ramen Restaurant Arata",
+  "name_jp": "中華そば 荒波",
+  "kind": "ramen",
+  "cluster_id": "c065",
+  "google_place_id": "ChIJywpqmM6tGWARFpeZ3uG7SnE",
+  "address_jp": "神奈川県平塚市紅谷町9-12",
+  "lat": 35.328651,
+  "lng": 139.347763,
+  "coord_source": "gsi",
+  "nearest_hotel_ids": [
+    "miss-morgan-hotel",
+    "toyoko-inn-shonan-hiratsuka-eki-kita-guchi-no-1",
+    "toyoko-inn-shonan-hiratsuka-eki-kita-guchi-no-2"
+  ],
+  "walk_min_from_hotel": null,
+  "price_band": "budget",
+  "hours_note": "Mon-Fri 11:00-15:00, 17:30-21:30; Sat-Sun 11:00-21:30",
+  "reservation_needed": "no",
+  "reservation_url": null,
+  "solo_friendly": true,
+  "vegetarian_option": null,
+  "anime_ids": [],
+  "why_pick": "Popular ramen spot near Hiratsuka Station offering comforting bowls at budget-friendly prices.",
+  "map_url": "https://www.google.com/maps/search/?api=1&query=%E4%B8%AD%E8%8F%AF%E3%81%9D%E3%81%B0%20%E8%8D%92%E6%B3%A2&query_place_id=ChIJywpqmM6tGWARFpeZ3uG7SnE"
+}

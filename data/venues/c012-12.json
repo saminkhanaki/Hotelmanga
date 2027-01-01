@@ -1,0 +1,40 @@
+{
+  "id": "c012-12",
+  "type": "venue",
+  "country": "JP",
+  "status": "verified",
+  "sources": [
+    {
+      "url": "https://cafedelambre.com/",
+      "supports": "Pages listed in source_urls (checked by Gemini web and Maps search).",
+      "accessed": "2027-01-01"
+    }
+  ],
+  "verified_by": "Samin",
+  "verified_on": "2027-01-01",
+  "updated": "2027-01-01",
+  "name_en": "Café de L'ambre",
+  "name_jp": "カフェ・ド・ランブル",
+  "kind": "cafe",
+  "cluster_id": "c012",
+  "google_place_id": "ChIJZxiNeeiLGGARH3hUjIwOpSs",
+  "address_jp": "〒104-0061 東京都中央区銀座8丁目10-15",
+  "lat": 35.667957,
+  "lng": 139.762299,
+  "coord_source": "gsi",
+  "nearest_hotel_ids": [
+    "karaksa-hotel-premier-tokyo-ginza",
+    "the-royal-park-canvas-ginza-8"
+  ],
+  "walk_min_from_hotel": null,
+  "price_band": "budget",
+  "hours_note": "Tue-Sat 11:00-20:00, Sun 11:00-18:00",
+  "closed_days": "Mon",
+  "reservation_needed": "no",
+  "reservation_url": null,
+  "solo_friendly": true,
+  "vegetarian_option": null,
+  "anime_ids": [],
+  "why_pick": "Iconic 1948 coffee-only kissaten offering vintage Showa-era atmosphere that pairs naturally with a classic Tokyo anime pilgrimage walk.",
+  "map_url": "https://www.google.com/maps/search/?api=1&query=%E3%82%AB%E3%83%95%E3%82%A7%E3%83%BB%E3%83%89%E3%83%BB%E3%83%A9%E3%83%B3%E3%83%96%E3%83%AB&query_place_id=ChIJZxiNeeiLGGARH3hUjIwOpSs"
+}

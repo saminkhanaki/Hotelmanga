@@ -1,0 +1,38 @@
+{
+  "id": "c040-the-bar",
+  "type": "venue",
+  "country": "JP",
+  "status": "verified",
+  "sources": [
+    {
+      "url": "https://www.yumotofujiya.jp/meal/bar/index.html",
+      "supports": "Pages listed in source_urls (checked by Gemini web and Maps search).",
+      "accessed": "2027-01-01"
+    }
+  ],
+  "verified_by": "Samin",
+  "verified_on": "2027-01-01",
+  "updated": "2027-01-01",
+  "name_en": "THE BAR",
+  "name_jp": "ザ・バー",
+  "kind": "bar",
+  "cluster_id": "c040",
+  "google_place_id": "ChIJUUe6GwqjGWARKdwodB0OIi0",
+  "address_jp": "神奈川県足柄下郡箱根町湯本256-1",
+  "lat": 35.23188,
+  "lng": 139.105835,
+  "coord_source": "gsi",
+  "nearest_hotel_ids": [
+    "yumoto-fujiya-hotel"
+  ],
+  "walk_min_from_hotel": null,
+  "price_band": "mid",
+  "hours_note": "17:00-00:00",
+  "reservation_needed": "no",
+  "reservation_url": null,
+  "solo_friendly": true,
+  "vegetarian_option": null,
+  "anime_ids": [],
+  "why_pick": "Calm hotel lounge bar inside Yumoto Fujiya Hotel for a quiet nightcap just steps from Hakone-Yumoto Station.",
+  "map_url": "https://www.google.com/maps/search/?api=1&query=%E3%82%B6%E3%83%BB%E3%83%90%E3%83%BC&query_place_id=ChIJUUe6GwqjGWARKdwodB0OIi0"
+}

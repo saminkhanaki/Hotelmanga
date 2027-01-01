@@ -1,0 +1,43 @@
+{
+  "id": "c073-01",
+  "type": "venue",
+  "country": "JP",
+  "status": "verified",
+  "sources": [
+    {
+      "url": "https://retty.me/area/PRE21/ARE306/SUB38304/100001167659/",
+      "supports": "Pages listed in source_urls (checked by Gemini web and Maps search).",
+      "accessed": "2027-01-01"
+    },
+    {
+      "url": "https://fooddiversity.today/article_55263.html",
+      "supports": "Pages listed in source_urls (checked by Gemini web and Maps search).",
+      "accessed": "2027-01-01"
+    }
+  ],
+  "verified_by": "Samin",
+  "verified_on": "2027-01-01",
+  "updated": "2027-01-01",
+  "name_en": "Ajidokoro Furukawa",
+  "name_jp": "味処古川",
+  "kind": "restaurant",
+  "cluster_id": "c073",
+  "google_place_id": null,
+  "address_jp": "岐阜県飛騨市古川町壱之町11-3",
+  "lat": null,
+  "lng": null,
+  "coord_source": "none",
+  "nearest_hotel_ids": [],
+  "walk_min_from_hotel": null,
+  "price_band": "mid",
+  "hours_note": "Mon-Sun 09:00-17:00",
+  "reservation_needed": "recommended",
+  "reservation_url": null,
+  "solo_friendly": true,
+  "vegetarian_option": null,
+  "anime_ids": [
+    "your-name"
+  ],
+  "why_pick": "Machiya restaurant near Hida-Furukawa Station serving local set menus and featured in Your Name fan guides.",
+  "map_url": "https://www.google.com/maps/search/?api=1&query=%E5%91%B3%E5%87%A6%E5%8F%A4%E5%B7%9D"
+}

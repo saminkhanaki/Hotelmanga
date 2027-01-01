@@ -1,0 +1,38 @@
+{
+  "id": "c009-sen-teppan-sushi",
+  "type": "venue",
+  "country": "JP",
+  "status": "verified",
+  "sources": [
+    {
+      "url": "https://www.hida-kankou.jp/gourmet/1000000244/",
+      "supports": "Pages listed in source_urls (checked by Gemini web and Maps search).",
+      "accessed": "2027-01-01"
+    }
+  ],
+  "verified_by": "Samin",
+  "verified_on": "2027-01-01",
+  "updated": "2027-01-01",
+  "name_en": "Sen Teppan yaki  Sushi",
+  "kind": "izakaya",
+  "cluster_id": "c009",
+  "google_place_id": "ChIJocReuOWgAmARdlo4AYAMmHc",
+  "address_jp": "岐阜県飛騨市古川町殿町6-28",
+  "lat": 36.235405,
+  "lng": 137.188553,
+  "coord_source": "gsi",
+  "nearest_hotel_ids": [
+    "hida-tomoe-hotel"
+  ],
+  "walk_min_from_hotel": null,
+  "price_band": "mid",
+  "hours_note": "Tue-Fri, Sun 17:00-23:00; Sat 17:00-23:30",
+  "closed_days": "Mon",
+  "reservation_needed": "no",
+  "reservation_url": null,
+  "solo_friendly": true,
+  "vegetarian_option": null,
+  "anime_ids": [],
+  "why_pick": "Popular evening teppanyaki and sushi izakaya close to the station for unwinding after sightseeing.",
+  "map_url": "https://www.google.com/maps/search/?api=1&query=Sen%20Teppan%20yaki%20%20Sushi&query_place_id=ChIJocReuOWgAmARdlo4AYAMmHc"
+}

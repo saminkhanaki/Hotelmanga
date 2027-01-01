@@ -1,0 +1,39 @@
+{
+  "id": "c012-15",
+  "type": "venue",
+  "country": "JP",
+  "status": "verified",
+  "sources": [
+    {
+      "url": "https://sapporothebar.com/",
+      "supports": "Pages listed in source_urls (checked by Gemini web and Maps search).",
+      "accessed": "2027-01-01"
+    }
+  ],
+  "verified_by": "Samin",
+  "verified_on": "2027-01-01",
+  "updated": "2027-01-01",
+  "name_en": "Sapporo Draft Beer Black Label THE BAR",
+  "name_jp": "サッポロ生ビール黒ラベル THE BAR",
+  "kind": "bar",
+  "cluster_id": "c012",
+  "google_place_id": "ChIJJwSqMdGLGGAR_F8XmxL0OC4",
+  "address_jp": "〒104-0061 東京都中央区銀座5丁目8-1 GINZA PLACE B1F",
+  "lat": 35.670975,
+  "lng": 139.76503,
+  "coord_source": "gsi",
+  "nearest_hotel_ids": [
+    "hotel-gracery-ginza",
+    "hyatt-centric-ginza-tokyo"
+  ],
+  "walk_min_from_hotel": null,
+  "price_band": "budget",
+  "hours_note": "Daily 11:30-22:00",
+  "reservation_needed": "no",
+  "reservation_url": null,
+  "solo_friendly": true,
+  "vegetarian_option": null,
+  "anime_ids": [],
+  "why_pick": "Sleek standing beer bar in Ginza Place serving three distinct pours of Sapporo Black Label, ideal for a quick solo drink.",
+  "map_url": "https://www.google.com/maps/search/?api=1&query=%E3%82%B5%E3%83%83%E3%83%9D%E3%83%AD%E7%94%9F%E3%83%93%E3%83%BC%E3%83%AB%E9%BB%92%E3%83%A9%E3%83%99%E3%83%AB%20THE%20BAR&query_place_id=ChIJJwSqMdGLGGAR_F8XmxL0OC4"
+}

@@ -1,0 +1,41 @@
+{
+  "id": "c013-oarai-014",
+  "type": "venue",
+  "country": "JP",
+  "status": "verified",
+  "sources": [
+    {
+      "url": "https://twitter.com/Cerisier0628",
+      "supports": "Pages listed in source_urls (checked by Gemini web and Maps search).",
+      "accessed": "2027-01-01"
+    }
+  ],
+  "verified_by": "Samin",
+  "verified_on": "2027-01-01",
+  "updated": "2027-01-01",
+  "name_en": "Karaoke Bar Cerisier",
+  "name_jp": "カラオケバーCerisier -セリシール-",
+  "kind": "bar",
+  "cluster_id": "c013",
+  "google_place_id": null,
+  "address_jp": "〒311-1301 茨城県東茨城郡大洗町磯浜町８２３３−９",
+  "lat": 36.318211,
+  "lng": 140.580902,
+  "coord_source": "gsi",
+  "nearest_hotel_ids": [
+    "ryokan-sakanaya-honten"
+  ],
+  "walk_min_from_hotel": null,
+  "price_band": "mid",
+  "hours_note": "Tue-Sun 19:30-00:00",
+  "closed_days": "Mon",
+  "reservation_needed": "no",
+  "reservation_url": null,
+  "solo_friendly": true,
+  "vegetarian_option": null,
+  "anime_ids": [
+    "girls-und-panzer"
+  ],
+  "why_pick": "Karaoke bar in Isohama where fans can sing anime songs after dinner.",
+  "map_url": "https://www.google.com/maps/search/?api=1&query=%E3%82%AB%E3%83%A9%E3%82%AA%E3%82%B1%E3%83%90%E3%83%BCCerisier%20-%E3%82%BB%E3%83%AA%E3%82%B7%E3%83%BC%E3%83%AB-"
+}

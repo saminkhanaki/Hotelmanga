@@ -1,0 +1,36 @@
+{
+  "id": "c017-blue-bottle-ikebukuro",
+  "type": "venue",
+  "country": "JP",
+  "status": "verified",
+  "sources": [
+    {
+      "url": "https://store.bluebottlecoffee.jp/pages/ikebukuro",
+      "supports": "Pages listed in source_urls (checked by Gemini web and Maps search).",
+      "accessed": "2027-01-01"
+    }
+  ],
+  "verified_by": "Samin",
+  "verified_on": "2027-01-01",
+  "updated": "2027-01-01",
+  "name_en": "Blue Bottle Coffee Ikebukuro Cafe",
+  "name_jp": "ブルーボトルコーヒー池袋カフェ",
+  "kind": "cafe",
+  "cluster_id": "c017",
+  "google_place_id": "ChIJ47thCASNGGAR0vVidyBFPdg",
+  "address_jp": "東京都豊島区南池袋２丁目２３−７",
+  "lat": 35.727596,
+  "lng": 139.71376,
+  "coord_source": "gsi",
+  "nearest_hotel_ids": [],
+  "walk_min_from_hotel": null,
+  "price_band": "budget",
+  "hours_note": "08:00-20:00",
+  "reservation_needed": "no",
+  "reservation_url": null,
+  "solo_friendly": true,
+  "vegetarian_option": null,
+  "anime_ids": [],
+  "why_pick": "Minimalist specialty coffee chain location near Minami-Ikebukuro for a reliable morning espresso or pastry.",
+  "map_url": "https://www.google.com/maps/search/?api=1&query=%E3%83%96%E3%83%AB%E3%83%BC%E3%83%9C%E3%83%88%E3%83%AB%E3%82%B3%E3%83%BC%E3%83%92%E3%83%BC%E6%B1%A0%E8%A2%8B%E3%82%AB%E3%83%95%E3%82%A7&query_place_id=ChIJ47thCASNGGAR0vVidyBFPdg"
+}

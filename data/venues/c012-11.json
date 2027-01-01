@@ -1,0 +1,38 @@
+{
+  "id": "c012-11",
+  "type": "venue",
+  "country": "JP",
+  "status": "verified",
+  "sources": [
+    {
+      "url": "http://roar-coffee.com/",
+      "supports": "Pages listed in source_urls (checked by Gemini web and Maps search).",
+      "accessed": "2027-01-01"
+    }
+  ],
+  "verified_by": "Samin",
+  "verified_on": "2027-01-01",
+  "updated": "2027-01-01",
+  "name_en": "ROAR COFFEE Tokyo Ginza",
+  "name_jp": "ロアーコーヒー 東京銀座",
+  "kind": "cafe",
+  "cluster_id": "c012",
+  "google_place_id": "ChIJj2s6QgCLGGARilhiinl95b0",
+  "address_jp": "〒104-0061 東京都中央区銀座3丁目12-5 第二宏和ビル 1F",
+  "lat": 35.670738,
+  "lng": 139.769302,
+  "coord_source": "gsi",
+  "nearest_hotel_ids": [
+    "hyatt-centric-ginza-tokyo"
+  ],
+  "walk_min_from_hotel": null,
+  "price_band": "budget",
+  "hours_note": "Daily 08:00-18:00",
+  "reservation_needed": "no",
+  "reservation_url": null,
+  "solo_friendly": true,
+  "vegetarian_option": null,
+  "anime_ids": [],
+  "why_pick": "Quick-stop specialty coffee shop in Ginza 3-chome known for photogenic latte art just a few minutes on foot from Asahi Inari Shrine.",
+  "map_url": "https://www.google.com/maps/search/?api=1&query=%E3%83%AD%E3%82%A2%E3%83%BC%E3%82%B3%E3%83%BC%E3%83%92%E3%83%BC%20%E6%9D%B1%E4%BA%AC%E9%8A%80%E5%BA%A7&query_place_id=ChIJj2s6QgCLGGARilhiinl95b0"
+}

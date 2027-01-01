@@ -1,0 +1,37 @@
+{
+  "id": "c023-02",
+  "type": "venue",
+  "country": "JP",
+  "status": "verified",
+  "sources": [
+    {
+      "url": "https://ginrin-grp.com/suisan/",
+      "supports": "Pages listed in source_urls (checked by Gemini web and Maps search).",
+      "accessed": "2027-01-01"
+    }
+  ],
+  "verified_by": "Samin",
+  "verified_on": "2027-01-01",
+  "updated": "2027-01-01",
+  "name_en": "Murakami Suisan Seafood Restaurant",
+  "name_jp": "村上水産 砂丘店",
+  "kind": "restaurant",
+  "cluster_id": "c023",
+  "google_place_id": "ChIJdbGziU-PVTURRb98RtJkcJ8",
+  "address_jp": "鳥取県鳥取市福部町湯山2083-16",
+  "lat": 35.544331,
+  "lng": 134.241669,
+  "coord_source": "gsi",
+  "nearest_hotel_ids": [],
+  "walk_min_from_hotel": null,
+  "price_band": "mid",
+  "hours_note": "10:30-15:00",
+  "closed_days": "Tue",
+  "reservation_needed": "no",
+  "reservation_url": null,
+  "solo_friendly": true,
+  "vegetarian_option": null,
+  "anime_ids": [],
+  "why_pick": "Casual seafood restaurant next door to the Sand Museum where travellers can refuel on local catch between exhibits.",
+  "map_url": "https://www.google.com/maps/search/?api=1&query=%E6%9D%91%E4%B8%8A%E6%B0%B4%E7%94%A3%20%E7%A0%82%E4%B8%98%E5%BA%97&query_place_id=ChIJdbGziU-PVTURRb98RtJkcJ8"
+}

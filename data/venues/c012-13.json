@@ -1,0 +1,40 @@
+{
+  "id": "c012-13",
+  "type": "venue",
+  "country": "JP",
+  "status": "verified",
+  "sources": [
+    {
+      "url": "http://www.tricolore.co.jp/ginza_trico/",
+      "supports": "Pages listed in source_urls (checked by Gemini web and Maps search).",
+      "accessed": "2027-01-01"
+    }
+  ],
+  "verified_by": "Samin",
+  "verified_on": "2027-01-01",
+  "updated": "2027-01-01",
+  "name_en": "Tricolore Ginza",
+  "name_jp": "トリコロール 本店",
+  "kind": "cafe",
+  "cluster_id": "c012",
+  "google_place_id": "ChIJC2oNCO-LGGARxV0IFmgNzJU",
+  "address_jp": "〒104-0061 東京都中央区銀座5丁目9-17",
+  "lat": 35.670326,
+  "lng": 139.76506,
+  "coord_source": "gsi",
+  "nearest_hotel_ids": [
+    "hotel-gracery-ginza",
+    "hyatt-centric-ginza-tokyo"
+  ],
+  "walk_min_from_hotel": null,
+  "price_band": "mid",
+  "hours_note": "Mon/Wed-Sun 08:00-19:00",
+  "closed_days": "Tue",
+  "reservation_needed": "no",
+  "reservation_url": null,
+  "solo_friendly": true,
+  "vegetarian_option": null,
+  "anime_ids": [],
+  "why_pick": "Historic Ginza kissaten serving hand-drip coffee and thick-sliced toast in a European-style brick interior great for resting between stops.",
+  "map_url": "https://www.google.com/maps/search/?api=1&query=%E3%83%88%E3%83%AA%E3%82%B3%E3%83%AD%E3%83%BC%E3%83%AB%20%E6%9C%AC%E5%BA%97&query_place_id=ChIJC2oNCO-LGGARxV0IFmgNzJU"
+}

@@ -1,0 +1,39 @@
+{
+  "id": "matcha-cafe-studio-asakusa",
+  "type": "venue",
+  "country": "JP",
+  "status": "verified",
+  "sources": [
+    {
+      "url": "https://lpc-japan-studio.com/",
+      "supports": "Pages listed in source_urls (checked by Gemini web and Maps search).",
+      "accessed": "2027-01-01"
+    }
+  ],
+  "verified_by": "Samin",
+  "verified_on": "2027-01-01",
+  "updated": "2027-01-01",
+  "name_en": "MATCHA CAFE STUDIO ASAKUSA",
+  "name_jp": "MATCHA CAFE STUDIO ASAKUSA",
+  "kind": "cafe",
+  "cluster_id": "c004",
+  "google_place_id": "ChIJReUCAo2PGGARIlERVLjQdAc",
+  "address_jp": "東京都台東区浅草2丁目3-61",
+  "lat": 35.714409,
+  "lng": 139.797684,
+  "coord_source": "gsi",
+  "nearest_hotel_ids": [
+    "saunaland-asakusa",
+    "ryokan-kamogawa"
+  ],
+  "walk_min_from_hotel": null,
+  "price_band": "budget",
+  "hours_note": "morning to early evening",
+  "reservation_needed": "no",
+  "reservation_url": null,
+  "solo_friendly": true,
+  "vegetarian_option": null,
+  "anime_ids": [],
+  "why_pick": "Matcha-focused cafe and studio near Nitenmon Gate ideal for resting between temple walks.",
+  "map_url": "https://www.google.com/maps/search/?api=1&query=MATCHA%20CAFE%20STUDIO%20ASAKUSA&query_place_id=ChIJReUCAo2PGGARIlERVLjQdAc"
+}

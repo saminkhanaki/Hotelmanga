@@ -1,0 +1,38 @@
+{
+  "id": "c011-v004",
+  "type": "venue",
+  "country": "JP",
+  "status": "verified",
+  "sources": [
+    {
+      "url": "https://withapex.com/wanchaka/",
+      "supports": "Pages listed in source_urls (checked by Gemini web and Maps search).",
+      "accessed": "2027-01-01"
+    }
+  ],
+  "verified_by": "Samin",
+  "verified_on": "2027-01-01",
+  "updated": "2027-01-01",
+  "name_en": "Edoya Wanchaka",
+  "name_jp": "江戸や わんちゃか",
+  "kind": "izakaya",
+  "cluster_id": "c011",
+  "google_place_id": "ChIJ1-jay37JHmAR7qVGYmGaJLU",
+  "address_jp": "埼玉県秩父市宮側町3-12",
+  "lat": 35.998348,
+  "lng": 139.085342,
+  "coord_source": "gsi",
+  "nearest_hotel_ids": [
+    "hotel-38114383"
+  ],
+  "walk_min_from_hotel": null,
+  "price_band": "mid",
+  "hours_note": "Mon-Thu/Sun 17:00-00:00; Fri-Sat 17:00-01:00",
+  "reservation_needed": "recommended",
+  "reservation_url": null,
+  "solo_friendly": true,
+  "vegetarian_option": null,
+  "anime_ids": [],
+  "why_pick": "Welcoming evening izakaya in Miyakawacho for groups or solo travelers winding down after an anime walk.",
+  "map_url": "https://www.google.com/maps/search/?api=1&query=%E6%B1%9F%E6%88%B8%E3%82%84%20%E3%82%8F%E3%82%93%E3%81%A1%E3%82%83%E3%81%8B&query_place_id=ChIJ1-jay37JHmAR7qVGYmGaJLU"
+}

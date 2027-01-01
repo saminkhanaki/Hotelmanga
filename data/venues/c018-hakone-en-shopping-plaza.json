@@ -1,0 +1,38 @@
+{
+  "id": "c018-hakone-en-shopping-plaza",
+  "type": "venue",
+  "country": "JP",
+  "status": "verified",
+  "sources": [
+    {
+      "url": "https://www.princehotels.co.jp/amuse/hakone-en/shop/",
+      "supports": "Pages listed in source_urls (checked by Gemini web and Maps search).",
+      "accessed": "2027-01-01"
+    }
+  ],
+  "verified_by": "Samin",
+  "verified_on": "2027-01-01",
+  "updated": "2027-01-01",
+  "name_en": "Hakone-en Shopping Plaza",
+  "name_jp": "箱根園ショッピングプラザ",
+  "kind": "shop-otaku",
+  "cluster_id": "c018",
+  "google_place_id": "ChIJUWRDuiWZGWAR15oUW5Bt-co",
+  "address_jp": "神奈川県足柄下郡箱根町元箱根",
+  "lat": 35.216442,
+  "lng": 139.010468,
+  "coord_source": "gsi",
+  "nearest_hotel_ids": [
+    "the-prince-hakone-lake-ashinoko"
+  ],
+  "walk_min_from_hotel": null,
+  "price_band": "mid",
+  "hours_note": "Mon-Sun 09:00-16:30",
+  "reservation_needed": "no",
+  "reservation_url": null,
+  "solo_friendly": true,
+  "vegetarian_option": null,
+  "anime_ids": [],
+  "why_pick": "Lakeside souvenir complex next to The Prince Hakone carrying local Hakone goods and occasional character tie-in merchandise.",
+  "map_url": "https://www.google.com/maps/search/?api=1&query=%E7%AE%B1%E6%A0%B9%E5%9C%92%E3%82%B7%E3%83%A7%E3%83%83%E3%83%94%E3%83%B3%E3%82%B0%E3%83%97%E3%83%A9%E3%82%B6&query_place_id=ChIJUWRDuiWZGWAR15oUW5Bt-co"
+}

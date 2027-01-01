@@ -1,0 +1,43 @@
+{
+  "id": "c027-05",
+  "type": "venue",
+  "country": "JP",
+  "status": "verified",
+  "sources": [
+    {
+      "url": "https://ghibli-park.jp/en/food/",
+      "supports": "Pages listed in source_urls (checked by Gemini web and Maps search).",
+      "accessed": "2027-01-01"
+    },
+    {
+      "url": "https://www.timeout.com/tokyo/attractions/guide-to-ghibli-park-attractions-restaurants-shops-tickets-free-areas-and-more",
+      "supports": "Pages listed in source_urls (checked by Gemini web and Maps search).",
+      "accessed": "2027-01-01"
+    }
+  ],
+  "verified_by": "Samin",
+  "verified_on": "2027-01-01",
+  "updated": "2027-01-01",
+  "name_en": "Rotunda Kazegaoka Cafe",
+  "name_jp": "ロタンダ 風ヶ丘 カフェテリア",
+  "kind": "cafe",
+  "cluster_id": "c027",
+  "google_place_id": null,
+  "osm_ref": "way/336701463",
+  "address_jp": "愛知県長久手市茨ケ廻間乙1533-1 愛・地球博記念公園 北口",
+  "lat": 35.167583,
+  "lng": 136.960953,
+  "coord_source": "osm",
+  "nearest_hotel_ids": [],
+  "walk_min_from_hotel": null,
+  "price_band": "budget",
+  "hours_note": "10:00-18:00 (LO 17:00)",
+  "closed_days": "Tue",
+  "reservation_needed": "no",
+  "reservation_url": null,
+  "solo_friendly": true,
+  "vegetarian_option": null,
+  "anime_ids": [],
+  "why_pick": "Ticket-free north-gate cafeteria offering onigiri, ketchup spaghetti, and Japanese sweets right before entering Ghibli Park.",
+  "map_url": "https://www.google.com/maps/search/?api=1&query=%E3%83%AD%E3%82%BF%E3%83%B3%E3%83%80%20%E9%A2%A8%E3%83%B6%E4%B8%98%20%E3%82%AB%E3%83%95%E3%82%A7%E3%83%86%E3%83%AA%E3%82%A2"
+}

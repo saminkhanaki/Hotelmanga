@@ -1,0 +1,39 @@
+{
+  "id": "ayam-ya-halal-ramen-kyoto",
+  "type": "venue",
+  "country": "JP",
+  "status": "verified",
+  "sources": [
+    {
+      "url": "https://www.facebook.com/Ayamya.karasuma.kyoto/",
+      "supports": "Pages listed in source_urls (checked by Gemini web and Maps search).",
+      "accessed": "2027-01-01"
+    }
+  ],
+  "verified_by": "Samin",
+  "verified_on": "2027-01-01",
+  "updated": "2027-01-01",
+  "name_en": "Ayam Ya Halal Ramen and Rice Bowl Kyoto",
+  "kind": "ramen",
+  "cluster_id": "c014",
+  "google_place_id": "ChIJ5UFsepsIAWARkKkHpvf7OCk",
+  "address_jp": "〒604-8222 京都府京都市中京区観音堂町470 454",
+  "lat": 35.004242,
+  "lng": 135.757385,
+  "coord_source": "gsi",
+  "nearest_hotel_ids": [
+    "via-inn-kyoto-shijomuromachi-jr-west-group",
+    "hotel-intergate-kyoto-shijoshinmachi",
+    "candeo-hotels-kyoto-karasuma-rokkaku"
+  ],
+  "walk_min_from_hotel": null,
+  "price_band": "budget",
+  "hours_note": "Mon-Sun 11:30-20:30",
+  "reservation_needed": "no",
+  "reservation_url": null,
+  "solo_friendly": true,
+  "vegetarian_option": null,
+  "anime_ids": [],
+  "why_pick": "Popular halal-friendly chicken ramen spot right in Karasuma, ideal for a quick solo bowl before heading to Nishiki or Teramachi.",
+  "map_url": "https://www.google.com/maps/search/?api=1&query=Ayam%20Ya%20Halal%20Ramen%20and%20Rice%20Bowl%20Kyoto&query_place_id=ChIJ5UFsepsIAWARkKkHpvf7OCk"
+}

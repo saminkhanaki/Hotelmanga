@@ -1,0 +1,40 @@
+{
+  "id": "c040-ishida",
+  "type": "venue",
+  "country": "JP",
+  "status": "verified",
+  "sources": [
+    {
+      "url": "https://tabelog.com/kanagawa/A1410/A141001/14069858/",
+      "supports": "Pages listed in source_urls (checked by Gemini web and Maps search).",
+      "accessed": "2027-01-01"
+    }
+  ],
+  "verified_by": "Samin",
+  "verified_on": "2027-01-01",
+  "updated": "2027-01-01",
+  "name_en": "Ishida",
+  "name_jp": "いしだ",
+  "kind": "izakaya",
+  "cluster_id": "c040",
+  "google_place_id": "ChIJ1ydRVHGjGWARVWl4PWnwUpM",
+  "address_jp": "神奈川県足柄下郡箱根町湯本495-1",
+  "lat": 35.229382,
+  "lng": 139.101196,
+  "coord_source": "gsi",
+  "nearest_hotel_ids": [
+    "hakone-hotel-kajikaso",
+    "hakoneyumoto-onsen-yaeikan"
+  ],
+  "walk_min_from_hotel": null,
+  "price_band": "mid",
+  "hours_note": "19:00-23:00",
+  "closed_days": "Mon|Sun",
+  "reservation_needed": "recommended",
+  "reservation_url": null,
+  "solo_friendly": true,
+  "vegetarian_option": null,
+  "anime_ids": [],
+  "why_pick": "Late-evening izakaya in the Yumoto district offering a relaxed local stop when most daytime tourist shops have shut.",
+  "map_url": "https://www.google.com/maps/search/?api=1&query=%E3%81%84%E3%81%97%E3%81%A0&query_place_id=ChIJ1ydRVHGjGWARVWl4PWnwUpM"
+}

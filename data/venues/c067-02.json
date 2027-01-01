@@ -1,0 +1,44 @@
+{
+  "id": "c067-02",
+  "type": "venue",
+  "country": "JP",
+  "status": "verified",
+  "sources": [
+    {
+      "url": "https://tabelog.com/tw/shiga/A2503/A250303/25006969/",
+      "supports": "Pages listed in source_urls (checked by Gemini web and Maps search).",
+      "accessed": "2027-01-01"
+    },
+    {
+      "url": "https://s.tabelog.com/en/shiga/A2503/A250303/25006969/",
+      "supports": "Pages listed in source_urls (checked by Gemini web and Maps search).",
+      "accessed": "2027-01-01"
+    }
+  ],
+  "verified_by": "Samin",
+  "verified_on": "2027-01-01",
+  "updated": "2027-01-01",
+  "name_en": "Toyosato Elementary Old School Building Cafe",
+  "name_jp": "豊郷小学校旧校舎内カフェ",
+  "kind": "cafe",
+  "cluster_id": "c067",
+  "google_place_id": null,
+  "address_jp": "滋賀県犬上郡豊郷町石畑518",
+  "lat": 35.203316,
+  "lng": 136.233185,
+  "coord_source": "gsi",
+  "nearest_hotel_ids": [],
+  "walk_min_from_hotel": null,
+  "price_band": "budget",
+  "hours_note": "Sat-Sun 11:00-16:00",
+  "closed_days": "Mon|Tue|Wed|Thu|Fri",
+  "reservation_needed": "no",
+  "reservation_url": null,
+  "solo_friendly": true,
+  "vegetarian_option": null,
+  "anime_ids": [
+    "k-on"
+  ],
+  "why_pick": "In-school cafe inside the historic 1937 Toyosato old school building popular with K-On! pilgrims.",
+  "map_url": "https://www.google.com/maps/search/?api=1&query=%E8%B1%8A%E9%83%B7%E5%B0%8F%E5%AD%A6%E6%A0%A1%E6%97%A7%E6%A0%A1%E8%88%8E%E5%86%85%E3%82%AB%E3%83%95%E3%82%A7"
+}

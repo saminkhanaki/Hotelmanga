@@ -1,0 +1,38 @@
+{
+  "id": "c061-016",
+  "type": "venue",
+  "country": "JP",
+  "status": "verified",
+  "sources": [
+    {
+      "url": "http://www12.plala.or.jp/hobby-hikari/",
+      "supports": "Pages listed in source_urls (checked by Gemini web and Maps search).",
+      "accessed": "2027-01-01"
+    }
+  ],
+  "verified_by": "Samin",
+  "verified_on": "2027-01-01",
+  "updated": "2027-01-01",
+  "name_en": "Hobby Hikari",
+  "name_jp": "ホビー光",
+  "kind": "shop-otaku",
+  "cluster_id": "c061",
+  "google_place_id": "ChIJ__9jXVjgCl8RjYE35L_low0",
+  "address_jp": "北海道小樽市花園4-10-4",
+  "lat": 43.187077,
+  "lng": 141.000046,
+  "coord_source": "gsi",
+  "nearest_hotel_ids": [
+    "plum-house"
+  ],
+  "walk_min_from_hotel": null,
+  "price_band": "mid",
+  "hours_note": "Mon-Sat 10:00-19:30; Sun 10:00-19:00",
+  "reservation_needed": "no",
+  "reservation_url": null,
+  "solo_friendly": true,
+  "vegetarian_option": null,
+  "anime_ids": [],
+  "why_pick": "Long-running model and hobby shop in Hanazono for kits and collectibles.",
+  "map_url": "https://www.google.com/maps/search/?api=1&query=%E3%83%9B%E3%83%93%E3%83%BC%E5%85%89&query_place_id=ChIJ__9jXVjgCl8RjYE35L_low0"
+}

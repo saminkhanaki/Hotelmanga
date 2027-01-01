@@ -1,0 +1,42 @@
+{
+  "id": "c068-01",
+  "type": "venue",
+  "country": "JP",
+  "status": "verified",
+  "sources": [
+    {
+      "url": "https://tsumago.jp/eat/wachinoya/",
+      "supports": "Pages listed in source_urls (checked by Gemini web and Maps search).",
+      "accessed": "2027-01-01"
+    },
+    {
+      "url": "https://tabelog.com/en/nagano/A2007/A200702/20001109/",
+      "supports": "Pages listed in source_urls (checked by Gemini web and Maps search).",
+      "accessed": "2027-01-01"
+    }
+  ],
+  "verified_by": "Samin",
+  "verified_on": "2027-01-01",
+  "updated": "2027-01-01",
+  "name_en": "Wachinoya Pastry Shop",
+  "name_jp": "道中おやき本舗 妻籠宿 わちのや",
+  "kind": "street-food",
+  "cluster_id": "c068",
+  "google_place_id": "ChIJ5RNnleS3HGARSXWuSJfCADQ",
+  "address_jp": "長野県木曽郡南木曽町吾妻2199",
+  "lat": 35.565105,
+  "lng": 137.603958,
+  "coord_source": "gsi",
+  "nearest_hotel_ids": [],
+  "walk_min_from_hotel": null,
+  "price_band": "budget",
+  "hours_note": "Mon-Tue, Thu-Sun 11:00-16:00",
+  "closed_days": "Wed",
+  "reservation_needed": "no",
+  "reservation_url": null,
+  "solo_friendly": true,
+  "vegetarian_option": null,
+  "anime_ids": [],
+  "why_pick": "Steamed oyaki dumplings with regional fillings make an easy post-walk snack along the main street.",
+  "map_url": "https://www.google.com/maps/search/?api=1&query=%E9%81%93%E4%B8%AD%E3%81%8A%E3%82%84%E3%81%8D%E6%9C%AC%E8%88%97%20%E5%A6%BB%E7%B1%A0%E5%AE%BF%20%E3%82%8F%E3%81%A1%E3%81%AE%E3%82%84&query_place_id=ChIJ5RNnleS3HGARSXWuSJfCADQ"
+}

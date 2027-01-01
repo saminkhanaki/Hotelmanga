@@ -1,0 +1,39 @@
+{
+  "id": "c048-hirosaki-sushi-sakura",
+  "type": "venue",
+  "country": "JP",
+  "status": "verified",
+  "sources": [
+    {
+      "url": "https://hirosakisushisakura.jp/",
+      "supports": "Pages listed in source_urls (checked by Gemini web and Maps search).",
+      "accessed": "2027-01-01"
+    }
+  ],
+  "verified_by": "Samin",
+  "verified_on": "2027-01-01",
+  "updated": "2027-01-01",
+  "name_en": "Hirosaki Sushi Sakura",
+  "name_jp": "弘前鮨さくら",
+  "kind": "restaurant",
+  "cluster_id": "c048",
+  "google_place_id": "ChIJ0YGiVksBm18R379jREUEWXg",
+  "address_jp": "青森県弘前市駅前町6-9 サンズビル1F",
+  "lat": 40.597988,
+  "lng": 140.483093,
+  "coord_source": "gsi",
+  "nearest_hotel_ids": [
+    "hirosaki-plaza-hotel"
+  ],
+  "walk_min_from_hotel": null,
+  "price_band": "mid",
+  "hours_note": "11:30-14:00, 17:00-22:00",
+  "closed_days": "Wed",
+  "reservation_needed": "recommended",
+  "reservation_url": null,
+  "solo_friendly": true,
+  "vegetarian_option": null,
+  "anime_ids": [],
+  "why_pick": "Refined local sushi spot featuring seasonal Tsugaru Strait fish in a clean, approachable setting.",
+  "map_url": "https://www.google.com/maps/search/?api=1&query=%E5%BC%98%E5%89%8D%E9%AE%A8%E3%81%95%E3%81%8F%E3%82%89&query_place_id=ChIJ0YGiVksBm18R379jREUEWXg"
+}

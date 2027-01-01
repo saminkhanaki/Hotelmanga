@@ -1,0 +1,37 @@
+{
+  "id": "c075-05",
+  "type": "venue",
+  "country": "JP",
+  "status": "verified",
+  "sources": [
+    {
+      "url": "http://www.takimikan.jp/publics/index/19/",
+      "supports": "Pages listed in source_urls (checked by Gemini web and Maps search).",
+      "accessed": "2027-01-01"
+    }
+  ],
+  "verified_by": "Samin",
+  "verified_on": "2027-01-01",
+  "updated": "2027-01-01",
+  "name_en": "Takimikan",
+  "name_jp": "滝見館",
+  "kind": "restaurant",
+  "cluster_id": "c075",
+  "google_place_id": "ChIJIdQRZNtdiV8R-tyKshITyj0",
+  "address_jp": "山形県尾花沢市銀山新畑522",
+  "lat": null,
+  "lng": null,
+  "coord_source": "none",
+  "nearest_hotel_ids": [],
+  "walk_min_from_hotel": null,
+  "price_band": "budget",
+  "hours_note": "Mon-Wed, Fri-Sun 11:00-14:00",
+  "closed_days": "Thu",
+  "reservation_needed": "no",
+  "reservation_url": null,
+  "solo_friendly": true,
+  "vegetarian_option": null,
+  "anime_ids": [],
+  "why_pick": "Traditional soba and local lunch stop near the falls in Ginzan Onsen.",
+  "map_url": "https://www.google.com/maps/search/?api=1&query=%E6%BB%9D%E8%A6%8B%E9%A4%A8&query_place_id=ChIJIdQRZNtdiV8R-tyKshITyj0"
+}

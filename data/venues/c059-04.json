@@ -1,0 +1,41 @@
+{
+  "id": "c059-04",
+  "type": "venue",
+  "country": "JP",
+  "status": "verified",
+  "sources": [
+    {
+      "url": "https://frenchnomori.jp/archives/restaurant/larose",
+      "supports": "Pages listed in source_urls (checked by Gemini web and Maps search).",
+      "accessed": "2027-01-01"
+    }
+  ],
+  "verified_by": "Samin",
+  "verified_on": "2027-01-01",
+  "updated": "2027-01-01",
+  "name_en": "Auberge French Forest La Rose",
+  "name_jp": "オーベルジュ フレンチの森 ラ・ローズ",
+  "kind": "restaurant",
+  "cluster_id": "c059",
+  "google_place_id": null,
+  "address_jp": "兵庫県淡路市楠本字場中2593-8",
+  "lat": 34.562889,
+  "lng": 134.991409,
+  "coord_source": "gsi",
+  "nearest_hotel_ids": [
+    "grand-nikko-awaji"
+  ],
+  "walk_min_from_hotel": null,
+  "price_band": "premium",
+  "hours_note": "Mon-Sun 11:30-15:30, 17:30-21:30",
+  "closed_days": "Tue",
+  "reservation_needed": "yes",
+  "reservation_url": null,
+  "solo_friendly": true,
+  "vegetarian_option": null,
+  "anime_ids": [
+    "naruto"
+  ],
+  "why_pick": "Upscale sit-down option in the northern hills for fans wanting a quieter meal near the park.",
+  "map_url": "https://www.google.com/maps/search/?api=1&query=%E3%82%AA%E3%83%BC%E3%83%99%E3%83%AB%E3%82%B8%E3%83%A5%20%E3%83%95%E3%83%AC%E3%83%B3%E3%83%81%E3%81%AE%E6%A3%AE%20%E3%83%A9%E3%83%BB%E3%83%AD%E3%83%BC%E3%82%BA"
+}

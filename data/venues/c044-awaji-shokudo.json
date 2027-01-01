@@ -1,0 +1,39 @@
+{
+  "id": "c044-awaji-shokudo",
+  "type": "venue",
+  "country": "JP",
+  "status": "verified",
+  "sources": [
+    {
+      "url": "https://www.tochinavi.net/spot/home/",
+      "supports": "Pages listed in source_urls (checked by Gemini web and Maps search).",
+      "accessed": "2027-01-01"
+    }
+  ],
+  "verified_by": "Samin",
+  "verified_on": "2027-01-01",
+  "updated": "2027-01-01",
+  "name_en": "Awaji Shokudo",
+  "name_jp": "あわじ食堂",
+  "kind": "restaurant",
+  "cluster_id": "c044",
+  "google_place_id": "ChIJVwxLYTOfH2ARpbg8tEAYytM",
+  "address_jp": "栃木県日光市鬼怒川温泉滝596",
+  "lat": 36.863564,
+  "lng": 139.687332,
+  "coord_source": "gsi",
+  "nearest_hotel_ids": [
+    "kinugawa-onsen-hotel",
+    "kinugawa-kanaya-hotel"
+  ],
+  "walk_min_from_hotel": null,
+  "price_band": "budget",
+  "hours_note": "11:00-15:00",
+  "reservation_needed": "no",
+  "reservation_url": null,
+  "solo_friendly": true,
+  "vegetarian_option": null,
+  "anime_ids": [],
+  "why_pick": "No-frills retro diner beloved for generous daytime set meals on a budget before heading to theme parks.",
+  "map_url": "https://www.google.com/maps/search/?api=1&query=%E3%81%82%E3%82%8F%E3%81%98%E9%A3%9F%E5%A0%82&query_place_id=ChIJVwxLYTOfH2ARpbg8tEAYytM"
+}

@@ -1,0 +1,37 @@
+{
+  "id": "c008-temple-cafe-bakery",
+  "type": "venue",
+  "country": "JP",
+  "status": "verified",
+  "sources": [
+    {
+      "url": "https://www.instagram.com/templecafeandbakery/",
+      "supports": "Pages listed in source_urls (checked by Gemini web and Maps search).",
+      "accessed": "2027-01-01"
+    }
+  ],
+  "verified_by": "Samin",
+  "verified_on": "2027-01-01",
+  "updated": "2027-01-01",
+  "name_en": "TEMPLE cafe",
+  "name_jp": "TEMPLE cafe",
+  "kind": "cafe",
+  "cluster_id": "c008",
+  "google_place_id": "ChIJKYNUaydFGGARG6dJKkOVODk",
+  "address_jp": "〒248-0016 神奈川県鎌倉市長谷1丁目14-18",
+  "lat": 35.312981,
+  "lng": 139.536148,
+  "coord_source": "gsi",
+  "nearest_hotel_ids": [],
+  "walk_min_from_hotel": null,
+  "price_band": "budget",
+  "hours_note": "10:00-17:00",
+  "closed_days": "Thu",
+  "reservation_needed": "no",
+  "reservation_url": null,
+  "solo_friendly": true,
+  "vegetarian_option": null,
+  "anime_ids": [],
+  "why_pick": "Cozy cafe and bakery in Hase perfect for a coffee and pastry break before heading to the beach.",
+  "map_url": "https://www.google.com/maps/search/?api=1&query=TEMPLE%20cafe&query_place_id=ChIJKYNUaydFGGARG6dJKkOVODk"
+}

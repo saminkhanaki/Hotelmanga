@@ -1,0 +1,44 @@
+{
+  "id": "ichiran-asakusa",
+  "type": "venue",
+  "country": "JP",
+  "status": "verified",
+  "sources": [
+    {
+      "url": "https://ichiran.com/shop/tokyo/asakusa/",
+      "supports": "Pages listed in source_urls (checked by Gemini web and Maps search).",
+      "accessed": "2027-01-01"
+    },
+    {
+      "url": "https://jp-travel.williamlion.tw/en/japan/asakusa-local-eateries-guide-2026-en/",
+      "supports": "Pages listed in source_urls (checked by Gemini web and Maps search).",
+      "accessed": "2027-01-01"
+    }
+  ],
+  "verified_by": "Samin",
+  "verified_on": "2027-01-01",
+  "updated": "2027-01-01",
+  "name_en": "Ichiran Asakusa",
+  "name_jp": "一蘭 浅草店",
+  "kind": "ramen",
+  "cluster_id": "c004",
+  "google_place_id": "ChIJ7_4BvsaOGGAR3ulL0uSzNpc",
+  "address_jp": "東京都台東区浅草1丁目1-16",
+  "lat": 35.711182,
+  "lng": 139.797623,
+  "coord_source": "gsi",
+  "nearest_hotel_ids": [
+    "asakusa-tobu-hotel",
+    "saunaland-asakusa"
+  ],
+  "walk_min_from_hotel": null,
+  "price_band": "budget",
+  "hours_note": "morning to late evening",
+  "reservation_needed": "no",
+  "reservation_url": null,
+  "solo_friendly": true,
+  "vegetarian_option": null,
+  "anime_ids": [],
+  "why_pick": "Private solo booths and ticket-machine ordering make tonkotsu ramen easy for foreign fans near Kaminarimon.",
+  "map_url": "https://www.google.com/maps/search/?api=1&query=%E4%B8%80%E8%98%AD%20%E6%B5%85%E8%8D%89%E5%BA%97&query_place_id=ChIJ7_4BvsaOGGAR3ulL0uSzNpc"
+}

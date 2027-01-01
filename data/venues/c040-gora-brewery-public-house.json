@@ -1,0 +1,39 @@
+{
+  "id": "c040-gora-brewery-public-house",
+  "type": "venue",
+  "country": "JP",
+  "status": "verified",
+  "sources": [
+    {
+      "url": "https://itoh-dining.co.jp/publichouse/",
+      "supports": "Pages listed in source_urls (checked by Gemini web and Maps search).",
+      "accessed": "2027-01-01"
+    }
+  ],
+  "verified_by": "Samin",
+  "verified_on": "2027-01-01",
+  "updated": "2027-01-01",
+  "name_en": "GORA BREWERY PUBLIC HOUSE",
+  "name_jp": "強羅ブルワリー パブリックハウス",
+  "kind": "bar",
+  "cluster_id": "c040",
+  "google_place_id": "ChIJzW1gt_ajGWAR18I1gNJa9co",
+  "address_jp": "神奈川県足柄下郡箱根町湯本740",
+  "lat": 35.232712,
+  "lng": 139.099289,
+  "coord_source": "gsi",
+  "nearest_hotel_ids": [
+    "hakone-suimeisou-hotel",
+    "yumoto-station-hotel-mirahakone"
+  ],
+  "walk_min_from_hotel": null,
+  "price_band": "mid",
+  "hours_note": "11:30-21:00",
+  "reservation_needed": "recommended",
+  "reservation_url": null,
+  "solo_friendly": true,
+  "vegetarian_option": null,
+  "anime_ids": [],
+  "why_pick": "Craft beer public house near the station pouring Hakone-brewed pints, a great reward after hiking or completing the Eva stamp rally.",
+  "map_url": "https://www.google.com/maps/search/?api=1&query=%E5%BC%B7%E7%BE%85%E3%83%96%E3%83%AB%E3%83%AF%E3%83%AA%E3%83%BC%20%E3%83%91%E3%83%96%E3%83%AA%E3%83%83%E3%82%AF%E3%83%8F%E3%82%A6%E3%82%B9&query_place_id=ChIJzW1gt_ajGWAR18I1gNJa9co"
+}

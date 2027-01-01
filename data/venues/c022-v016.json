@@ -1,0 +1,36 @@
+{
+  "id": "c022-v016",
+  "type": "venue",
+  "country": "JP",
+  "status": "verified",
+  "sources": [
+    {
+      "url": "https://www.animate.co.jp/shop/avanti_kyoto/",
+      "supports": "Pages listed in source_urls (checked by Gemini web and Maps search).",
+      "accessed": "2027-01-01"
+    }
+  ],
+  "verified_by": "Samin",
+  "verified_on": "2027-01-01",
+  "updated": "2027-01-01",
+  "name_en": "Animate Kyoto Avanti",
+  "name_jp": "アニメイト 京都アバンティ",
+  "kind": "shop-otaku",
+  "cluster_id": "c022",
+  "google_place_id": "ChIJozRQva0IAWARbKVT7EmjCTo",
+  "address_jp": "京都府京都市南区東九条西山王町31 京都アバンティ 6F",
+  "lat": 34.983669,
+  "lng": 135.760468,
+  "coord_source": "gsi",
+  "nearest_hotel_ids": [],
+  "walk_min_from_hotel": null,
+  "price_band": "budget",
+  "hours_note": "10:00-21:00",
+  "reservation_needed": "no",
+  "reservation_url": null,
+  "solo_friendly": true,
+  "vegetarian_option": null,
+  "anime_ids": [],
+  "why_pick": "Anime merchandise shop along the Kyoto Station corridor accessible from the Fushimi line.",
+  "map_url": "https://www.google.com/maps/search/?api=1&query=%E3%82%A2%E3%83%8B%E3%83%A1%E3%82%A4%E3%83%88%20%E4%BA%AC%E9%83%BD%E3%82%A2%E3%83%90%E3%83%B3%E3%83%86%E3%82%A3&query_place_id=ChIJozRQva0IAWARbKVT7EmjCTo"
+}

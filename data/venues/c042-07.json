@@ -1,0 +1,40 @@
+{
+  "id": "c042-07",
+  "type": "venue",
+  "country": "JP",
+  "status": "verified",
+  "sources": [
+    {
+      "url": "https://kono1.net/",
+      "supports": "Pages listed in source_urls (checked by Gemini web and Maps search).",
+      "accessed": "2027-01-01"
+    }
+  ],
+  "verified_by": "Samin",
+  "verified_on": "2027-01-01",
+  "updated": "2027-01-01",
+  "name_en": "Kono Ippai No Tameni",
+  "name_jp": "この一杯のために",
+  "kind": "izakaya",
+  "cluster_id": "c042",
+  "google_place_id": null,
+  "address_jp": "東京都杉並区高円寺南3-70-2",
+  "lat": 35.705254,
+  "lng": 139.648987,
+  "coord_source": "gsi",
+  "nearest_hotel_ids": [
+    "hotel-ark-tower-koenji",
+    "jr-east-hotel-mets-koenji",
+    "top-edge-hostel-koenji"
+  ],
+  "walk_min_from_hotel": null,
+  "price_band": "mid",
+  "hours_note": "Mon-Sun 12:00-23:00",
+  "reservation_needed": "recommended",
+  "reservation_url": null,
+  "solo_friendly": true,
+  "vegetarian_option": null,
+  "anime_ids": [],
+  "why_pick": "Casual daytime-to-late izakaya on the south side suited to flexible otaku schedules.",
+  "map_url": "https://www.google.com/maps/search/?api=1&query=%E3%81%93%E3%81%AE%E4%B8%80%E6%9D%AF%E3%81%AE%E3%81%9F%E3%82%81%E3%81%AB"
+}

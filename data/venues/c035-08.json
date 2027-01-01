@@ -1,0 +1,36 @@
+{
+  "id": "c035-08",
+  "type": "venue",
+  "country": "JP",
+  "status": "verified",
+  "sources": [
+    {
+      "url": "https://restaurant.kushi-tanaka.com/detail/0160",
+      "supports": "Pages listed in source_urls (checked by Gemini web and Maps search).",
+      "accessed": "2027-01-01"
+    }
+  ],
+  "verified_by": "Samin",
+  "verified_on": "2027-01-01",
+  "updated": "2027-01-01",
+  "name_en": "Kushikatsu Tanaka Kotesashi",
+  "name_jp": "串カツ田中 小手指店",
+  "kind": "izakaya",
+  "cluster_id": "c035",
+  "google_place_id": "ChIJb2i9ryrfGGARbFRBSGjz0UA",
+  "address_jp": "埼玉県所沢市小手指町1-5",
+  "lat": 35.801571,
+  "lng": 139.438461,
+  "coord_source": "gsi",
+  "nearest_hotel_ids": [],
+  "walk_min_from_hotel": null,
+  "price_band": "mid",
+  "hours_note": "Mon 17:00-24:00, Tue-Thu 17:00-01:00, Fri 16:00-01:00, Sat 12:00-01:00, Sun 12:00-24:00",
+  "reservation_needed": "recommended",
+  "reservation_url": null,
+  "solo_friendly": true,
+  "vegetarian_option": null,
+  "anime_ids": [],
+  "why_pick": "Fun Osaka-style kushikatsu skewer izakaya right by Kotesashi Station, easy for casual groups or solo visits.",
+  "map_url": "https://www.google.com/maps/search/?api=1&query=%E4%B8%B2%E3%82%AB%E3%83%84%E7%94%B0%E4%B8%AD%20%E5%B0%8F%E6%89%8B%E6%8C%87%E5%BA%97&query_place_id=ChIJb2i9ryrfGGARbFRBSGjz0UA"
+}

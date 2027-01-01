@@ -1,0 +1,36 @@
+{
+  "id": "c022-v011",
+  "type": "venue",
+  "country": "JP",
+  "status": "verified",
+  "sources": [
+    {
+      "url": "https://aboutuscoffee.stores.jp/",
+      "supports": "Pages listed in source_urls (checked by Gemini web and Maps search).",
+      "accessed": "2027-01-01"
+    }
+  ],
+  "verified_by": "Samin",
+  "verified_on": "2027-01-01",
+  "updated": "2027-01-01",
+  "name_en": "ABOUT US COFFEE FUSHIMI INARI",
+  "name_jp": "ABOUT US COFFEE FUSHIMI INARI",
+  "kind": "cafe",
+  "cluster_id": "c022",
+  "google_place_id": "ChIJ03N978APAWARPJQbxndPjSo",
+  "address_jp": "京都府京都市伏見区深草稲荷鳥居前町22-15",
+  "lat": 34.966503,
+  "lng": 135.768738,
+  "coord_source": "gsi",
+  "nearest_hotel_ids": [],
+  "walk_min_from_hotel": null,
+  "price_band": "budget",
+  "hours_note": "08:00-17:00",
+  "reservation_needed": "no",
+  "reservation_url": null,
+  "solo_friendly": true,
+  "vegetarian_option": null,
+  "anime_ids": [],
+  "why_pick": "Specialty coffee stop near the shrine entrance for a quick caffeine reset.",
+  "map_url": "https://www.google.com/maps/search/?api=1&query=ABOUT%20US%20COFFEE%20FUSHIMI%20INARI&query_place_id=ChIJ03N978APAWARPJQbxndPjSo"
+}

@@ -1,0 +1,37 @@
+{
+  "id": "c041-02",
+  "type": "venue",
+  "country": "JP",
+  "status": "verified",
+  "sources": [
+    {
+      "url": "https://www.instagram.com/kaminari_hidatakayama",
+      "supports": "Pages listed in source_urls (checked by Gemini web and Maps search).",
+      "accessed": "2027-01-01"
+    }
+  ],
+  "verified_by": "Samin",
+  "verified_on": "2027-01-01",
+  "updated": "2027-01-01",
+  "name_en": "Kaminari",
+  "name_jp": "Kaminari",
+  "kind": "ramen",
+  "cluster_id": "c041",
+  "google_place_id": "ChIJbSgkHAC7AmARgzPZSnPpQcw",
+  "address_jp": "岐阜県高山市本町3丁目59",
+  "lat": 36.143124,
+  "lng": 137.257278,
+  "coord_source": "gsi",
+  "nearest_hotel_ids": [],
+  "walk_min_from_hotel": null,
+  "price_band": "budget",
+  "hours_note": "11:00-15:00, 17:30-20:00",
+  "closed_days": "Thu",
+  "reservation_needed": "no",
+  "reservation_url": null,
+  "solo_friendly": true,
+  "vegetarian_option": null,
+  "anime_ids": [],
+  "why_pick": "Popular ramen spot on Honmachi shopping street within easy walking distance of the old town.",
+  "map_url": "https://www.google.com/maps/search/?api=1&query=Kaminari&query_place_id=ChIJbSgkHAC7AmARgzPZSnPpQcw"
+}

@@ -1,0 +1,37 @@
+{
+  "id": "c055-006",
+  "type": "venue",
+  "country": "JP",
+  "status": "verified",
+  "sources": [
+    {
+      "url": "https://tabelog.com/en/tokyo/A1331/A133101/13111917/",
+      "supports": "Pages listed in source_urls (checked by Gemini web and Maps search).",
+      "accessed": "2027-01-01"
+    }
+  ],
+  "verified_by": "Samin",
+  "verified_on": "2027-01-01",
+  "updated": "2027-01-01",
+  "name_en": "Ichimine",
+  "name_jp": "一峰",
+  "kind": "restaurant",
+  "cluster_id": "c055",
+  "google_place_id": null,
+  "address_jp": "東京都大島町岡田5 2階",
+  "lat": null,
+  "lng": null,
+  "coord_source": "none",
+  "nearest_hotel_ids": [],
+  "walk_min_from_hotel": null,
+  "price_band": "budget",
+  "hours_note": "Mon-Sun 09:00-16:30",
+  "closed_days": "Thu",
+  "reservation_needed": "no",
+  "reservation_url": null,
+  "solo_friendly": true,
+  "vegetarian_option": null,
+  "anime_ids": [],
+  "why_pick": "Convenient Okada Port dining room for quick regional bowls before boarding.",
+  "map_url": "https://www.google.com/maps/search/?api=1&query=%E4%B8%80%E5%B3%B0"
+}

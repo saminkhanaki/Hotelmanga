@@ -1,0 +1,39 @@
+{
+  "id": "gonpachi-asakusa-azumabashi",
+  "type": "venue",
+  "country": "JP",
+  "status": "verified",
+  "sources": [
+    {
+      "url": "https://gonpachi.jp/asakusa/",
+      "supports": "Pages listed in source_urls (checked by Gemini web and Maps search).",
+      "accessed": "2027-01-01"
+    }
+  ],
+  "verified_by": "Samin",
+  "verified_on": "2027-01-01",
+  "updated": "2027-01-01",
+  "name_en": "Gonpachi Asakusa Azumabashi",
+  "name_jp": "権八 浅草吾妻橋",
+  "kind": "izakaya",
+  "cluster_id": "c004",
+  "google_place_id": "ChIJI4YUh8aOGGAR4Cb78ku6bkc",
+  "address_jp": "東京都台東区雷門2丁目1-15",
+  "lat": 35.70966,
+  "lng": 139.797516,
+  "coord_source": "gsi",
+  "nearest_hotel_ids": [
+    "the-gate-hotel-kaminarimon-by-hulic",
+    "hotel-gracery-asakusa"
+  ],
+  "walk_min_from_hotel": null,
+  "price_band": "mid",
+  "hours_note": "lunch to late evening",
+  "reservation_needed": "recommended",
+  "reservation_url": null,
+  "solo_friendly": true,
+  "vegetarian_option": null,
+  "anime_ids": [],
+  "why_pick": "Atmospheric wood-interior Japanese dining near Azumabashi with accessible menus for international visitors.",
+  "map_url": "https://www.google.com/maps/search/?api=1&query=%E6%A8%A9%E5%85%AB%20%E6%B5%85%E8%8D%89%E5%90%BE%E5%A6%BB%E6%A9%8B&query_place_id=ChIJI4YUh8aOGGAR4Cb78ku6bkc"
+}

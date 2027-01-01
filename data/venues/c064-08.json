@@ -1,0 +1,39 @@
+{
+  "id": "c064-08",
+  "type": "venue",
+  "country": "JP",
+  "status": "verified",
+  "sources": [
+    {
+      "url": "https://tabelog.com/en/kyoto/A2601/A260503/26000358/",
+      "supports": "Pages listed in source_urls (checked by Gemini web and Maps search).",
+      "accessed": "2027-01-01"
+    }
+  ],
+  "verified_by": "Samin",
+  "verified_on": "2027-01-01",
+  "updated": "2027-01-01",
+  "name_en": "Ukeya",
+  "name_jp": "うけや",
+  "kind": "izakaya",
+  "cluster_id": "c064",
+  "google_place_id": null,
+  "address_jp": "京都府京都市左京区一乗寺樋ノ口町8-6",
+  "lat": 35.040085,
+  "lng": 135.792084,
+  "coord_source": "gsi",
+  "nearest_hotel_ids": [
+    "yadoya-lodge"
+  ],
+  "walk_min_from_hotel": null,
+  "price_band": "mid",
+  "hours_note": "Tue-Sun 17:00-23:00",
+  "closed_days": "Mon",
+  "reservation_needed": "recommended",
+  "reservation_url": null,
+  "solo_friendly": true,
+  "vegetarian_option": null,
+  "anime_ids": [],
+  "why_pick": "Hidden-gem izakaya around Ichijoji and Chayama offering budget-friendly evening plates.",
+  "map_url": "https://www.google.com/maps/search/?api=1&query=%E3%81%86%E3%81%91%E3%82%84"
+}

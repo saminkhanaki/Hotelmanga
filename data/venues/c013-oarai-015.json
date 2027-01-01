@@ -1,0 +1,45 @@
+{
+  "id": "c013-oarai-015",
+  "type": "venue",
+  "country": "JP",
+  "status": "verified",
+  "sources": [
+    {
+      "url": "http://oarai-seaside.com/",
+      "supports": "Pages listed in source_urls (checked by Gemini web and Maps search).",
+      "accessed": "2027-01-01"
+    },
+    {
+      "url": "https://watabi.org/en/anime/girls-und-panzer-oarai",
+      "supports": "Pages listed in source_urls (checked by Gemini web and Maps search).",
+      "accessed": "2027-01-01"
+    }
+  ],
+  "verified_by": "Samin",
+  "verified_on": "2027-01-01",
+  "updated": "2027-01-01",
+  "name_en": "Oarai Seaside Station",
+  "name_jp": "大洗シーサイドステーション",
+  "kind": "shop-otaku",
+  "cluster_id": "c013",
+  "google_place_id": null,
+  "address_jp": "〒311-1305 茨城県東茨城郡大洗町港中央１１−２",
+  "lat": 36.309238,
+  "lng": 140.568924,
+  "coord_source": "gsi",
+  "nearest_hotel_ids": [
+    "ryokan-sakanaya-honten"
+  ],
+  "walk_min_from_hotel": null,
+  "price_band": "budget",
+  "hours_note": "Mon-Sun 10:00-19:00",
+  "reservation_needed": "no",
+  "reservation_url": null,
+  "solo_friendly": true,
+  "vegetarian_option": null,
+  "anime_ids": [
+    "girls-und-panzer"
+  ],
+  "why_pick": "Shopping complex known to anime travellers for Girls und Panzer gallery and goods.",
+  "map_url": "https://www.google.com/maps/search/?api=1&query=%E5%A4%A7%E6%B4%97%E3%82%B7%E3%83%BC%E3%82%B5%E3%82%A4%E3%83%89%E3%82%B9%E3%83%86%E3%83%BC%E3%82%B7%E3%83%A7%E3%83%B3"
+}

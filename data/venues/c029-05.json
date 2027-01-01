@@ -1,0 +1,39 @@
+{
+  "id": "c029-05",
+  "type": "venue",
+  "country": "JP",
+  "status": "verified",
+  "sources": [
+    {
+      "url": "https://www.instagram.com/yuramusubi/",
+      "supports": "Pages listed in source_urls (checked by Gemini web and Maps search).",
+      "accessed": "2027-01-01"
+    }
+  ],
+  "verified_by": "Samin",
+  "verified_on": "2027-01-01",
+  "updated": "2027-01-01",
+  "name_en": "Gohan Cafe Yuramusubi",
+  "name_jp": "ごはんカフェ 由良結び",
+  "kind": "restaurant",
+  "cluster_id": "c029",
+  "google_place_id": "ChIJ9Yf5XgB1VjURtCw5KMAenH8",
+  "address_jp": "鳥取県東伯郡北栄町由良宿1158",
+  "lat": 35.493164,
+  "lng": 133.753235,
+  "coord_source": "gsi",
+  "nearest_hotel_ids": [],
+  "walk_min_from_hotel": null,
+  "price_band": "budget",
+  "hours_note": "Wed-Sat 11:30-14:00, 17:00-20:00",
+  "closed_days": "Mon|Tue|Sun",
+  "reservation_needed": "no",
+  "reservation_url": null,
+  "solo_friendly": true,
+  "vegetarian_option": null,
+  "anime_ids": [
+    "detective-conan"
+  ],
+  "why_pick": "Friendly rice-and-cafe eatery in Yurashuku serving warm homestyle plates within walking distance of Beika Shopping Street.",
+  "map_url": "https://www.google.com/maps/search/?api=1&query=%E3%81%94%E3%81%AF%E3%82%93%E3%82%AB%E3%83%95%E3%82%A7%20%E7%94%B1%E8%89%AF%E7%B5%90%E3%81%B3&query_place_id=ChIJ9Yf5XgB1VjURtCw5KMAenH8"
+}

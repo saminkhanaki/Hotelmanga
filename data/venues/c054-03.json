@@ -1,0 +1,37 @@
+{
+  "id": "c054-03",
+  "type": "venue",
+  "country": "JP",
+  "status": "verified",
+  "sources": [
+    {
+      "url": "https://www.instagram.com/ponpokopoko4867/",
+      "supports": "Pages listed in source_urls (checked by Gemini web and Maps search).",
+      "accessed": "2027-01-01"
+    }
+  ],
+  "verified_by": "Samin",
+  "verified_on": "2027-01-01",
+  "updated": "2027-01-01",
+  "name_en": "Ponpoko",
+  "name_jp": "ぽんぽこ",
+  "kind": "restaurant",
+  "cluster_id": "c054",
+  "google_place_id": null,
+  "address_jp": "和歌山県伊都郡高野町高野山756",
+  "lat": 34.21159,
+  "lng": 135.578796,
+  "coord_source": "gsi",
+  "nearest_hotel_ids": [],
+  "walk_min_from_hotel": null,
+  "price_band": "mid",
+  "hours_note": "Mon-Thu, Sat-Sun 12:00-13:30, 17:30-20:00",
+  "closed_days": "Fri",
+  "reservation_needed": "recommended",
+  "reservation_url": null,
+  "solo_friendly": true,
+  "vegetarian_option": null,
+  "anime_ids": [],
+  "why_pick": "Local restaurant serving temple-town meals.",
+  "map_url": "https://www.google.com/maps/search/?api=1&query=%E3%81%BD%E3%82%93%E3%81%BD%E3%81%93"
+}

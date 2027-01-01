@@ -1,0 +1,39 @@
+{
+  "id": "c040-pub-ochiai",
+  "type": "venue",
+  "country": "JP",
+  "status": "verified",
+  "sources": [
+    {
+      "url": "https://www.magical-trip.com/media/top-10-late-night-dining-spots-in-hakone-2026-best-places-to-eat-after-midnight/",
+      "supports": "Pages listed in source_urls (checked by Gemini web and Maps search).",
+      "accessed": "2027-01-01"
+    }
+  ],
+  "verified_by": "Samin",
+  "verified_on": "2027-01-01",
+  "updated": "2027-01-01",
+  "name_en": "Pub Ochiai",
+  "name_jp": "パブ落合",
+  "kind": "bar",
+  "cluster_id": "c040",
+  "google_place_id": "ChIJQTomOgujGWARjB3i0SWvdRk",
+  "address_jp": "神奈川県足柄下郡箱根町湯本474-51",
+  "lat": 35.231049,
+  "lng": 139.102493,
+  "coord_source": "gsi",
+  "nearest_hotel_ids": [
+    "hakone-hotel-kajikaso",
+    "hakoneyumoto-onsen-yaeikan"
+  ],
+  "walk_min_from_hotel": null,
+  "price_band": "mid",
+  "hours_note": "19:00-00:30",
+  "reservation_needed": "no",
+  "reservation_url": null,
+  "solo_friendly": true,
+  "vegetarian_option": null,
+  "anime_ids": [],
+  "why_pick": "Classic late-night Hakone-Yumoto pub where solo travelers can grab a drink long after the rest of the town goes quiet.",
+  "map_url": "https://www.google.com/maps/search/?api=1&query=%E3%83%91%E3%83%96%E8%90%BD%E5%90%88&query_place_id=ChIJQTomOgujGWARjB3i0SWvdRk"
+}

@@ -1,0 +1,36 @@
+{
+  "id": "c021-3bridge",
+  "type": "venue",
+  "country": "JP",
+  "status": "verified",
+  "sources": [
+    {
+      "url": "https://3bridge.jp/",
+      "supports": "Pages listed in source_urls (checked by Gemini web and Maps search).",
+      "accessed": "2027-01-01"
+    }
+  ],
+  "verified_by": "Samin",
+  "verified_on": "2027-01-01",
+  "updated": "2027-01-01",
+  "name_en": "3Bridge Musashikoganei",
+  "name_jp": "3Bridge 武蔵小金井店",
+  "kind": "bar",
+  "cluster_id": "c021",
+  "google_place_id": "ChIJJR_HbgDlGGARL0ki9ju-oyA",
+  "address_jp": "東京都小金井市本町1-19-8",
+  "lat": 35.700867,
+  "lng": 139.507874,
+  "coord_source": "gsi",
+  "nearest_hotel_ids": [],
+  "walk_min_from_hotel": null,
+  "price_band": "mid",
+  "hours_note": "Mon-Sun 11:30-15:00, 19:00-04:00",
+  "reservation_needed": "no",
+  "reservation_url": null,
+  "solo_friendly": true,
+  "vegetarian_option": null,
+  "anime_ids": [],
+  "why_pick": "Late-night bar near Musashi-Koganei Station for unwinding with drinks after a full day of sightseeing.",
+  "map_url": "https://www.google.com/maps/search/?api=1&query=3Bridge%20%E6%AD%A6%E8%94%B5%E5%B0%8F%E9%87%91%E4%BA%95%E5%BA%97&query_place_id=ChIJJR_HbgDlGGARL0ki9ju-oyA"
+}

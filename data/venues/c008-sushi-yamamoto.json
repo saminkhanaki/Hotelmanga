@@ -1,0 +1,37 @@
+{
+  "id": "c008-sushi-yamamoto",
+  "type": "venue",
+  "country": "JP",
+  "status": "verified",
+  "sources": [
+    {
+      "url": "https://kamakurahasesushiyamamoto.com/",
+      "supports": "Pages listed in source_urls (checked by Gemini web and Maps search).",
+      "accessed": "2027-01-01"
+    }
+  ],
+  "verified_by": "Samin",
+  "verified_on": "2027-01-01",
+  "updated": "2027-01-01",
+  "name_en": "Sushi Yamamoto",
+  "name_jp": "鮨 山本",
+  "kind": "restaurant",
+  "cluster_id": "c008",
+  "google_place_id": "ChIJq6oWzvNFGGAR7BJhcZ-CcYU",
+  "address_jp": "〒248-0016 神奈川県鎌倉市長谷1丁目15-13 白朋ビル 2F",
+  "lat": 35.313507,
+  "lng": 139.535172,
+  "coord_source": "gsi",
+  "nearest_hotel_ids": [],
+  "walk_min_from_hotel": null,
+  "price_band": "mid",
+  "hours_note": "12:00-15:00, 18:00-22:00",
+  "closed_days": "Wed",
+  "reservation_needed": "recommended",
+  "reservation_url": null,
+  "solo_friendly": true,
+  "vegetarian_option": null,
+  "anime_ids": [],
+  "why_pick": "Counter-style sushi restaurant in Hase for fresh local catch after a day riding the Enoden.",
+  "map_url": "https://www.google.com/maps/search/?api=1&query=%E9%AE%A8%20%E5%B1%B1%E6%9C%AC&query_place_id=ChIJq6oWzvNFGGAR7BJhcZ-CcYU"
+}

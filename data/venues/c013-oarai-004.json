@@ -1,0 +1,40 @@
+{
+  "id": "c013-oarai-004",
+  "type": "venue",
+  "country": "JP",
+  "status": "verified",
+  "sources": [
+    {
+      "url": "https://www.instagram.com/ooarai_tsukasa/",
+      "supports": "Pages listed in source_urls (checked by Gemini web and Maps search).",
+      "accessed": "2027-01-01"
+    }
+  ],
+  "verified_by": "Samin",
+  "verified_on": "2027-01-01",
+  "updated": "2027-01-01",
+  "name_en": "Oarai Ryori Tsukasa",
+  "name_jp": "大洗料理 つかさ",
+  "kind": "izakaya",
+  "cluster_id": "c013",
+  "google_place_id": null,
+  "address_jp": "〒311-1301 茨城県東茨城郡大洗町磯浜町６８８１−１０５",
+  "lat": 36.311722,
+  "lng": 140.568909,
+  "coord_source": "gsi",
+  "nearest_hotel_ids": [
+    "ryokan-sakanaya-honten"
+  ],
+  "walk_min_from_hotel": null,
+  "price_band": "mid",
+  "hours_note": "Mon-Sun 12:00-13:30, 19:00-22:00",
+  "reservation_needed": "recommended",
+  "reservation_url": null,
+  "solo_friendly": true,
+  "vegetarian_option": null,
+  "anime_ids": [
+    "girls-und-panzer"
+  ],
+  "why_pick": "Evening local dining spot to unwind after touring Oarai town.",
+  "map_url": "https://www.google.com/maps/search/?api=1&query=%E5%A4%A7%E6%B4%97%E6%96%99%E7%90%86%20%E3%81%A4%E3%81%8B%E3%81%95"
+}

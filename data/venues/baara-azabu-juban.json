@@ -1,0 +1,39 @@
+{
+  "id": "baara-azabu-juban",
+  "type": "venue",
+  "country": "JP",
+  "status": "verified",
+  "sources": [
+    {
+      "url": "https://baara.webflow.io/",
+      "supports": "Pages listed in source_urls (checked by Gemini web and Maps search).",
+      "accessed": "2027-01-01"
+    }
+  ],
+  "verified_by": "Samin",
+  "verified_on": "2027-01-01",
+  "updated": "2027-01-01",
+  "name_en": "BAARA Azabu-juban",
+  "name_jp": "BAARA 麻布十番",
+  "kind": "bar",
+  "cluster_id": "c015",
+  "google_place_id": "ChIJXzveAiKLGGAR-sMStnEvcW4",
+  "address_jp": "東京都港区麻布十番1-7-12 麻布十番大宮ビル B1F",
+  "lat": 35.656441,
+  "lng": 139.734726,
+  "coord_source": "gsi",
+  "nearest_hotel_ids": [
+    "the-lively-tokyo-azabujuban",
+    "oakwood-hotel-apartments-azabu-tokyo"
+  ],
+  "walk_min_from_hotel": null,
+  "price_band": "mid",
+  "hours_note": "Mon-Sun 18:00-02:00",
+  "reservation_needed": "no",
+  "reservation_url": null,
+  "solo_friendly": true,
+  "vegetarian_option": null,
+  "anime_ids": [],
+  "why_pick": "An underground lounge-style bar in Azabu-Juban open until 2 AM nightly, handy for late-night debriefs after exploring central Tokyo.",
+  "map_url": "https://www.google.com/maps/search/?api=1&query=BAARA%20%E9%BA%BB%E5%B8%83%E5%8D%81%E7%95%AA&query_place_id=ChIJXzveAiKLGGAR-sMStnEvcW4"
+}

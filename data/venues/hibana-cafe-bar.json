@@ -1,0 +1,39 @@
+{
+  "id": "hibana-cafe-bar",
+  "type": "venue",
+  "country": "JP",
+  "status": "verified",
+  "sources": [
+    {
+      "url": "https://www.instagram.com/hibana.cafe_bar/",
+      "supports": "Pages listed in source_urls (checked by Gemini web and Maps search).",
+      "accessed": "2027-01-01"
+    }
+  ],
+  "verified_by": "Samin",
+  "verified_on": "2027-01-01",
+  "updated": "2027-01-01",
+  "name_en": "HIBANA cafe",
+  "name_jp": "HIBANA cafe",
+  "kind": "cafe",
+  "cluster_id": "c015",
+  "google_place_id": "ChIJv7CBOw-LGGARQDb8fGPTPvU",
+  "address_jp": "東京都港区麻布十番2-17-6 K'sパレス麻布十番",
+  "lat": 35.654034,
+  "lng": 139.735947,
+  "coord_source": "gsi",
+  "nearest_hotel_ids": [
+    "the-lively-tokyo-azabujuban",
+    "oakwood-hotel-apartments-azabu-tokyo"
+  ],
+  "walk_min_from_hotel": null,
+  "price_band": "budget",
+  "hours_note": "Mon-Fri 10:00-17:30; Sat-Sun 07:00-17:30",
+  "reservation_needed": "no",
+  "reservation_url": null,
+  "solo_friendly": true,
+  "vegetarian_option": null,
+  "anime_ids": [],
+  "why_pick": "Opens at 7 AM on weekends, ideal for travellers catching an early start to Akihabara, Ikebukuro, or day-trip pilgrimage trains.",
+  "map_url": "https://www.google.com/maps/search/?api=1&query=HIBANA%20cafe&query_place_id=ChIJv7CBOw-LGGARQDb8fGPTPvU"
+}

@@ -1,0 +1,36 @@
+{
+  "id": "c036-013",
+  "type": "venue",
+  "country": "JP",
+  "status": "verified",
+  "sources": [
+    {
+      "url": "http://www.choice.server-shared.com/",
+      "supports": "Pages listed in source_urls (checked by Gemini web and Maps search).",
+      "accessed": "2027-01-01"
+    }
+  ],
+  "verified_by": "Samin",
+  "verified_on": "2027-01-01",
+  "updated": "2027-01-01",
+  "name_en": "BAR FOOD CHOICE",
+  "name_jp": "BAR＆FOOD CHOICE",
+  "kind": "bar",
+  "cluster_id": "c036",
+  "google_place_id": "ChIJKaqqIavnHWARAjB3oDwn-qk",
+  "address_jp": "群馬県吾妻郡草津町草津23",
+  "lat": 36.619167,
+  "lng": 138.59407,
+  "coord_source": "gsi",
+  "nearest_hotel_ids": [],
+  "walk_min_from_hotel": null,
+  "price_band": "mid",
+  "hours_note": "Mon-Sun 19:00-04:00",
+  "reservation_needed": "no",
+  "reservation_url": null,
+  "solo_friendly": true,
+  "vegetarian_option": null,
+  "anime_ids": [],
+  "why_pick": "Late-night bar and food spot in central Kusatsu for solo nightcaps after onsen time.",
+  "map_url": "https://www.google.com/maps/search/?api=1&query=BAR%EF%BC%86FOOD%20CHOICE&query_place_id=ChIJKaqqIavnHWARAjB3oDwn-qk"
+}

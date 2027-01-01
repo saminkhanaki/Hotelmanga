@@ -1,0 +1,41 @@
+{
+  "id": "c062-13",
+  "type": "venue",
+  "country": "JP",
+  "status": "verified",
+  "sources": [
+    {
+      "url": "https://www.cheerful-nagano.com/child/passport/9891/",
+      "supports": "Pages listed in source_urls (checked by Gemini web and Maps search).",
+      "accessed": "2027-01-01"
+    },
+    {
+      "url": "https://www.am-net.jp/location/profile.cgi?_v=1192098917",
+      "supports": "Pages listed in source_urls (checked by Gemini web and Maps search).",
+      "accessed": "2027-01-01"
+    }
+  ],
+  "verified_by": "Samin",
+  "verified_on": "2027-01-01",
+  "updated": "2027-01-01",
+  "name_en": "Apina Iida",
+  "name_jp": "アピナ飯田店",
+  "kind": "arcade",
+  "cluster_id": "c062",
+  "google_place_id": null,
+  "address_jp": "長野県飯田市座光寺3728-1",
+  "lat": null,
+  "lng": null,
+  "coord_source": "none",
+  "nearest_hotel_ids": [],
+  "walk_min_from_hotel": null,
+  "price_band": "budget",
+  "hours_note": "Mon-Sun 10:00-24:00",
+  "reservation_needed": "no",
+  "reservation_url": null,
+  "solo_friendly": true,
+  "vegetarian_option": null,
+  "anime_ids": [],
+  "why_pick": "A large arcade near Motozenkoji Station with crane games, rhythm machines, and retro titles.",
+  "map_url": "https://www.google.com/maps/search/?api=1&query=%E3%82%A2%E3%83%94%E3%83%8A%E9%A3%AF%E7%94%B0%E5%BA%97"
+}

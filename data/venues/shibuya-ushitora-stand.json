@@ -1,0 +1,38 @@
+{
+  "id": "shibuya-ushitora-stand",
+  "type": "venue",
+  "country": "JP",
+  "status": "verified",
+  "sources": [
+    {
+      "url": "https://shibuya.reload.co.jp/en/gourmet/building/miyashita-park/",
+      "supports": "Pages listed in source_urls (checked by Gemini web and Maps search).",
+      "accessed": "2027-01-01"
+    }
+  ],
+  "verified_by": "Samin",
+  "verified_on": "2027-01-01",
+  "updated": "2027-01-01",
+  "name_en": "Ushitora STAND",
+  "name_jp": "ウシトラスタンド",
+  "kind": "bar",
+  "cluster_id": "c006",
+  "google_place_id": null,
+  "address_jp": "東京都渋谷区神宮前6-20-10 MIYASHITA PARK North 3F",
+  "lat": 35.662376,
+  "lng": 139.702011,
+  "coord_source": "gsi",
+  "nearest_hotel_ids": [
+    "sequence-miyashita-park"
+  ],
+  "walk_min_from_hotel": null,
+  "price_band": "mid",
+  "hours_note": "11:00-23:00 (L.O. 22:30)",
+  "reservation_needed": "no",
+  "reservation_url": null,
+  "solo_friendly": true,
+  "vegetarian_option": null,
+  "anime_ids": [],
+  "why_pick": "Casual craft beer stand on Miyashita Park North 3F pairing Tochigi brews with Tochigi gyoza.",
+  "map_url": "https://www.google.com/maps/search/?api=1&query=%E3%82%A6%E3%82%B7%E3%83%88%E3%83%A9%E3%82%B9%E3%82%BF%E3%83%B3%E3%83%89"
+}

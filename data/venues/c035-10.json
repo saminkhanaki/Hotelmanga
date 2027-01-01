@@ -1,0 +1,36 @@
+{
+  "id": "c035-10",
+  "type": "venue",
+  "country": "JP",
+  "status": "verified",
+  "sources": [
+    {
+      "url": "https://stores.choushimaru.co.jp/139",
+      "supports": "Pages listed in source_urls (checked by Gemini web and Maps search).",
+      "accessed": "2027-01-01"
+    }
+  ],
+  "verified_by": "Samin",
+  "verified_on": "2027-01-01",
+  "updated": "2027-01-01",
+  "name_en": "Sushichoshimaru Tokorozawa",
+  "name_jp": "すし銚子丸 所沢店",
+  "kind": "conveyor-sushi",
+  "cluster_id": "c035",
+  "google_place_id": "ChIJbyDMDendGGARu9SNvX1i9Pw",
+  "address_jp": "埼玉県所沢市宮本町2-21-18",
+  "lat": 35.797523,
+  "lng": 139.460785,
+  "coord_source": "gsi",
+  "nearest_hotel_ids": [],
+  "walk_min_from_hotel": null,
+  "price_band": "mid",
+  "hours_note": "11:00-21:00",
+  "reservation_needed": "no",
+  "reservation_url": null,
+  "solo_friendly": true,
+  "vegetarian_option": null,
+  "anime_ids": [],
+  "why_pick": "Mid-range conveyor sushi spot known for fresh Chiba-sourced toppings and counter seating.",
+  "map_url": "https://www.google.com/maps/search/?api=1&query=%E3%81%99%E3%81%97%E9%8A%9A%E5%AD%90%E4%B8%B8%20%E6%89%80%E6%B2%A2%E5%BA%97&query_place_id=ChIJbyDMDendGGARu9SNvX1i9Pw"
+}

@@ -1,0 +1,41 @@
+{
+  "id": "c057-05",
+  "type": "venue",
+  "country": "JP",
+  "status": "verified",
+  "sources": [
+    {
+      "url": "https://seamore-residence.com/eat/keynoodle/",
+      "supports": "Pages listed in source_urls (checked by Gemini web and Maps search).",
+      "accessed": "2027-01-01"
+    }
+  ],
+  "verified_by": "Samin",
+  "verified_on": "2027-01-01",
+  "updated": "2027-01-01",
+  "name_en": "Dakishimetai",
+  "name_jp": "抱きしめ鯛",
+  "kind": "ramen",
+  "cluster_id": "c057",
+  "google_place_id": "ChIJR98QMsahB2AROrpplGkKHY4",
+  "address_jp": "和歌山県西牟婁郡白浜町1779-10",
+  "lat": 33.674866,
+  "lng": 135.337189,
+  "coord_source": "gsi",
+  "nearest_hotel_ids": [
+    "hotel-sun-resort-shirahama"
+  ],
+  "walk_min_from_hotel": null,
+  "price_band": "budget",
+  "hours_note": "Mon-Sun 11:00-14:30, 17:00-21:30",
+  "closed_days": "Tue",
+  "reservation_needed": "no",
+  "reservation_url": null,
+  "solo_friendly": true,
+  "vegetarian_option": null,
+  "anime_ids": [
+    "laid-back-camp"
+  ],
+  "why_pick": "Coastal-flavored noodle spot in Shirahama Onsen that fits a relaxed anime pilgrimage day.",
+  "map_url": "https://www.google.com/maps/search/?api=1&query=%E6%8A%B1%E3%81%8D%E3%81%97%E3%82%81%E9%AF%9B&query_place_id=ChIJR98QMsahB2AROrpplGkKHY4"
+}

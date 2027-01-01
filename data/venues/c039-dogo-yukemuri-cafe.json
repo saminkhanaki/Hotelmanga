@@ -1,0 +1,41 @@
+{
+  "id": "c039-dogo-yukemuri-cafe",
+  "type": "venue",
+  "country": "JP",
+  "status": "verified",
+  "sources": [
+    {
+      "url": "https://korepano.jp/yukemuricafe/",
+      "supports": "Pages listed in source_urls (checked by Gemini web and Maps search).",
+      "accessed": "2027-01-01"
+    }
+  ],
+  "verified_by": "Samin",
+  "verified_on": "2027-01-01",
+  "updated": "2027-01-01",
+  "name_en": "Dogo Yukemuri Cafe",
+  "name_jp": "道後湯けむりカフェ",
+  "kind": "cafe",
+  "cluster_id": "c039",
+  "google_place_id": "ChIJw_70MmTnTzURiSGEIbSYX2Y",
+  "address_jp": "愛媛県松山市道後湯之町3-16",
+  "lat": 33.850533,
+  "lng": 132.785828,
+  "coord_source": "gsi",
+  "nearest_hotel_ids": [
+    "hotel-patio-dogo",
+    "dogo-onsen-yamatoya-honten"
+  ],
+  "walk_min_from_hotel": null,
+  "price_band": "budget",
+  "hours_note": "Mon-Sun 10:00-19:40",
+  "reservation_needed": "no",
+  "reservation_url": null,
+  "solo_friendly": true,
+  "vegetarian_option": null,
+  "anime_ids": [
+    "spirited-away"
+  ],
+  "why_pick": "Relaxed onsen-town cafe ideal for a citrus dessert or iced coffee while exploring Dogo's atmospheric streets.",
+  "map_url": "https://www.google.com/maps/search/?api=1&query=%E9%81%93%E5%BE%8C%E6%B9%AF%E3%81%91%E3%82%80%E3%82%8A%E3%82%AB%E3%83%95%E3%82%A7&query_place_id=ChIJw_70MmTnTzURiSGEIbSYX2Y"
+}

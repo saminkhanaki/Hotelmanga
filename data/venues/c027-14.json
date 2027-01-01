@@ -1,0 +1,37 @@
+{
+  "id": "c027-14",
+  "type": "venue",
+  "country": "JP",
+  "status": "verified",
+  "sources": [
+    {
+      "url": "https://shop.kurasushi.co.jp/detail/7",
+      "supports": "Pages listed in source_urls (checked by Gemini web and Maps search).",
+      "accessed": "2027-01-01"
+    }
+  ],
+  "verified_by": "Samin",
+  "verified_on": "2027-01-01",
+  "updated": "2027-01-01",
+  "name_en": "Kura Sushi Nagakute",
+  "name_jp": "くら寿司 長久手店",
+  "kind": "conveyor-sushi",
+  "cluster_id": "c027",
+  "google_place_id": "ChIJoS7bHsZlA2ARePyDCoKkrtw",
+  "osm_ref": "node/8910779627",
+  "address_jp": "愛知県長久手市喜婦嶽206",
+  "lat": 35.1976805,
+  "lng": 136.9832944,
+  "coord_source": "osm",
+  "nearest_hotel_ids": [],
+  "walk_min_from_hotel": null,
+  "price_band": "budget",
+  "hours_note": "11:00-23:00",
+  "reservation_needed": "no",
+  "reservation_url": null,
+  "solo_friendly": true,
+  "vegetarian_option": null,
+  "anime_ids": [],
+  "why_pick": "Affordable conveyor-belt sushi chain in Nagakute with tablet ordering and gacha capsule prizes per five plates.",
+  "map_url": "https://www.google.com/maps/search/?api=1&query=%E3%81%8F%E3%82%89%E5%AF%BF%E5%8F%B8%20%E9%95%B7%E4%B9%85%E6%89%8B%E5%BA%97&query_place_id=ChIJoS7bHsZlA2ARePyDCoKkrtw"
+}

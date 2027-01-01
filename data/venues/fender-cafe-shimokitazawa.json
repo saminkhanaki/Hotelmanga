@@ -1,0 +1,38 @@
+{
+  "id": "fender-cafe-shimokitazawa",
+  "type": "venue",
+  "country": "JP",
+  "status": "verified",
+  "sources": [
+    {
+      "url": "https://www.instagram.com/fendercafe/",
+      "supports": "Pages listed in source_urls (checked by Gemini web and Maps search).",
+      "accessed": "2027-01-01"
+    }
+  ],
+  "verified_by": "Samin",
+  "verified_on": "2027-01-01",
+  "updated": "2027-01-01",
+  "name_en": "FENDER CAFE SHIMOKITAZAWA",
+  "name_jp": "FENDER CAFE SHIMOKITAZAWA",
+  "kind": "cafe",
+  "cluster_id": "c007",
+  "google_place_id": "ChIJO_OF1WnzGGAR_Gek5plNkzo",
+  "address_jp": "東京都世田谷区北沢1-40-11 1F",
+  "lat": 35.662346,
+  "lng": 139.670258,
+  "coord_source": "gsi",
+  "nearest_hotel_ids": [
+    "mustard-hotel-shimokitazawa"
+  ],
+  "walk_min_from_hotel": null,
+  "price_band": "mid",
+  "hours_note": "Mon-Sun 09:00-22:00",
+  "reservation_needed": "no",
+  "reservation_url": null,
+  "solo_friendly": true,
+  "vegetarian_option": null,
+  "anime_ids": [],
+  "why_pick": "Guitar-culture themed cafe that resonates strongly with music-anime fans visiting Shimokitazawa.",
+  "map_url": "https://www.google.com/maps/search/?api=1&query=FENDER%20CAFE%20SHIMOKITAZAWA&query_place_id=ChIJO_OF1WnzGGAR_Gek5plNkzo"
+}

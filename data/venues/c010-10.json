@@ -1,0 +1,43 @@
+{
+  "id": "c010-10",
+  "type": "venue",
+  "country": "JP",
+  "status": "verified",
+  "sources": [
+    {
+      "url": "http://loncafe.jp/",
+      "supports": "Pages listed in source_urls (checked by Gemini web and Maps search).",
+      "accessed": "2027-01-01"
+    },
+    {
+      "url": "https://www.timeout.com/tokyo/things-to-do/enoshima-things-to-do-attractions-restaurants-cafes-shops",
+      "supports": "Pages listed in source_urls (checked by Gemini web and Maps search).",
+      "accessed": "2027-01-01"
+    }
+  ],
+  "verified_by": "Samin",
+  "verified_on": "2027-01-01",
+  "updated": "2027-01-01",
+  "name_en": "LONCAFE",
+  "name_jp": "LONCAFE 江の島本店",
+  "kind": "cafe",
+  "cluster_id": "c010",
+  "google_place_id": "ChIJvVsEzuVOGGARkeWyGQg7G7A",
+  "address_jp": "神奈川県藤沢市江の島2-3-38 サムエル・コッキング苑内",
+  "lat": 35.299168,
+  "lng": 139.478638,
+  "coord_source": "gsi",
+  "nearest_hotel_ids": [
+    "iwamotoro-honkan"
+  ],
+  "walk_min_from_hotel": null,
+  "price_band": "mid",
+  "hours_note": "11:00-19:30 (Sat-Sun 10:00-20:00)",
+  "reservation_needed": "no",
+  "reservation_url": null,
+  "solo_friendly": null,
+  "vegetarian_option": null,
+  "anime_ids": [],
+  "why_pick": "Japan's first French toast specialty cafe inside Samuel Cocking Garden with panoramic ocean terrace seating.",
+  "map_url": "https://www.google.com/maps/search/?api=1&query=LONCAFE%20%E6%B1%9F%E3%81%AE%E5%B3%B6%E6%9C%AC%E5%BA%97&query_place_id=ChIJvVsEzuVOGGARkeWyGQg7G7A"
+}

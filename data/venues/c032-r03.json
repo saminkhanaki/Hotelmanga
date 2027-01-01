@@ -1,0 +1,37 @@
+{
+  "id": "c032-r03",
+  "type": "venue",
+  "country": "JP",
+  "status": "verified",
+  "sources": [
+    {
+      "url": "https://www.teppan-ashitaba.jp/",
+      "supports": "Pages listed in source_urls (checked by Gemini web and Maps search).",
+      "accessed": "2027-01-01"
+    }
+  ],
+  "verified_by": "Samin",
+  "verified_on": "2027-01-01",
+  "updated": "2027-01-01",
+  "name_en": "Sumibi Yakitori Ashitaba",
+  "name_jp": "炭火焼鳥あした葉",
+  "kind": "izakaya",
+  "cluster_id": "c032",
+  "google_place_id": "ChIJVYnGCgCFGWARf1yy34RSzhg",
+  "address_jp": "静岡県沼津市高島町7-4",
+  "lat": 35.105183,
+  "lng": 138.859543,
+  "coord_source": "gsi",
+  "nearest_hotel_ids": [],
+  "walk_min_from_hotel": null,
+  "price_band": "mid",
+  "hours_note": "17:00-24:00",
+  "closed_days": "Mon",
+  "reservation_needed": "recommended",
+  "reservation_url": null,
+  "solo_friendly": true,
+  "vegetarian_option": null,
+  "anime_ids": [],
+  "why_pick": "Highly rated charcoal yakitori izakaya steps from Numazu Station's north side.",
+  "map_url": "https://www.google.com/maps/search/?api=1&query=%E7%82%AD%E7%81%AB%E7%84%BC%E9%B3%A5%E3%81%82%E3%81%97%E3%81%9F%E8%91%89&query_place_id=ChIJVYnGCgCFGWARf1yy34RSzhg"
+}

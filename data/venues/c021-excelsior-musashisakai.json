@@ -1,0 +1,38 @@
+{
+  "id": "c021-excelsior-musashisakai",
+  "type": "venue",
+  "country": "JP",
+  "status": "verified",
+  "sources": [
+    {
+      "url": "https://shop.doutor.co.jp/doutor/spot/detail",
+      "supports": "Pages listed in source_urls (checked by Gemini web and Maps search).",
+      "accessed": "2027-01-01"
+    }
+  ],
+  "verified_by": "Samin",
+  "verified_on": "2027-01-01",
+  "updated": "2027-01-01",
+  "name_en": "Excelsior Caffe",
+  "name_jp": "エクセルシオール カフェ ホテルメッツ武蔵境",
+  "kind": "cafe",
+  "cluster_id": "c021",
+  "google_place_id": "ChIJvXuvOpnvGGARO47CV8lXGWE",
+  "address_jp": "東京都武蔵野市境南町2-1-8 ホテルメッツ武蔵境",
+  "lat": 35.701847,
+  "lng": 139.545258,
+  "coord_source": "gsi",
+  "nearest_hotel_ids": [
+    "jr-east-hotel-mets-musashisakai"
+  ],
+  "walk_min_from_hotel": null,
+  "price_band": "budget",
+  "hours_note": "Mon-Sun 06:30-22:00",
+  "reservation_needed": "no",
+  "reservation_url": null,
+  "solo_friendly": true,
+  "vegetarian_option": null,
+  "anime_ids": [],
+  "why_pick": "Convenient cafe directly inside JR-EAST Hotel Mets Musashisakai for an easy morning coffee before commuting to the museum.",
+  "map_url": "https://www.google.com/maps/search/?api=1&query=%E3%82%A8%E3%82%AF%E3%82%BB%E3%83%AB%E3%82%B7%E3%82%AA%E3%83%BC%E3%83%AB%20%E3%82%AB%E3%83%95%E3%82%A7%20%E3%83%9B%E3%83%86%E3%83%AB%E3%83%A1%E3%83%83%E3%83%84%E6%AD%A6%E8%94%B5%E5%A2%83&query_place_id=ChIJvXuvOpnvGGARO47CV8lXGWE"
+}

@@ -1,0 +1,36 @@
+{
+  "id": "c053-10",
+  "type": "venue",
+  "country": "JP",
+  "status": "verified",
+  "sources": [
+    {
+      "url": "https://kuzumochi.com/",
+      "supports": "Pages listed in source_urls (checked by Gemini web and Maps search).",
+      "accessed": "2027-01-01"
+    }
+  ],
+  "verified_by": "Samin",
+  "verified_on": "2027-01-01",
+  "updated": "2027-01-01",
+  "name_en": "Coffee Sabo Mochijin Sumiyoshi",
+  "name_jp": "珈琲茶房 餅陣住吉",
+  "kind": "cafe",
+  "cluster_id": "c053",
+  "google_place_id": null,
+  "address_jp": "神奈川県川崎市川崎区大師町4-47",
+  "lat": 35.534119,
+  "lng": 139.729446,
+  "coord_source": "gsi",
+  "nearest_hotel_ids": [],
+  "walk_min_from_hotel": null,
+  "price_band": "budget",
+  "hours_note": "Mon-Sun 09:00-16:30",
+  "reservation_needed": "no",
+  "reservation_url": null,
+  "solo_friendly": true,
+  "vegetarian_option": null,
+  "anime_ids": [],
+  "why_pick": "Traditional sweets cafe pairing parfaits and coffee right by the Daishi grounds.",
+  "map_url": "https://www.google.com/maps/search/?api=1&query=%E7%8F%88%E7%90%B2%E8%8C%B6%E6%88%BF%20%E9%A4%85%E9%99%A3%E4%BD%8F%E5%90%89"
+}

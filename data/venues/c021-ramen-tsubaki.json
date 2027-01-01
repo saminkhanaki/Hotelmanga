@@ -1,0 +1,36 @@
+{
+  "id": "c021-ramen-tsubaki",
+  "type": "venue",
+  "country": "JP",
+  "status": "verified",
+  "sources": [
+    {
+      "url": "https://www.jalan.net/kankou/spt_13210cc3290030792/gourmet/",
+      "supports": "Pages listed in source_urls (checked by Gemini web and Maps search).",
+      "accessed": "2027-01-01"
+    }
+  ],
+  "verified_by": "Samin",
+  "verified_on": "2027-01-01",
+  "updated": "2027-01-01",
+  "name_en": "Ramen Shop Tsubaki",
+  "name_jp": "ラーメンショップ椿",
+  "kind": "ramen",
+  "cluster_id": "c021",
+  "google_place_id": "ChIJpT1ne8_lGGARj6R-91iYEIc",
+  "address_jp": "東京都小金井市貫井北町3-33-10",
+  "lat": 35.71241,
+  "lng": 139.496643,
+  "coord_source": "gsi",
+  "nearest_hotel_ids": [],
+  "walk_min_from_hotel": null,
+  "price_band": "budget",
+  "hours_note": "Mon-Sun 06:00-21:00",
+  "reservation_needed": "no",
+  "reservation_url": null,
+  "solo_friendly": true,
+  "vegetarian_option": null,
+  "anime_ids": [],
+  "why_pick": "Early-opening classic neighborhood ramen shop ideal for an early start before heading to Koganei Park.",
+  "map_url": "https://www.google.com/maps/search/?api=1&query=%E3%83%A9%E3%83%BC%E3%83%A1%E3%83%B3%E3%82%B7%E3%83%A7%E3%83%83%E3%83%97%E6%A4%BF&query_place_id=ChIJpT1ne8_lGGARj6R-91iYEIc"
+}

@@ -1,0 +1,38 @@
+{
+  "id": "c029-12",
+  "type": "venue",
+  "country": "JP",
+  "status": "verified",
+  "sources": [
+    {
+      "url": "http://www.conanshop.com/",
+      "supports": "Pages listed in source_urls (checked by Gemini web and Maps search).",
+      "accessed": "2027-01-01"
+    }
+  ],
+  "verified_by": "Samin",
+  "verified_on": "2027-01-01",
+  "updated": "2027-01-01",
+  "name_en": "Conan Detective Agency (Conan Shop)",
+  "name_jp": "コナン探偵社",
+  "kind": "shop-otaku",
+  "cluster_id": "c029",
+  "google_place_id": "ChIJ89kHhMh1VjURUE5r_moTNH8",
+  "address_jp": "鳥取県東伯郡北栄町由良宿1414 青山剛昌ふるさと館",
+  "lat": 35.49815,
+  "lng": 133.761383,
+  "coord_source": "gsi",
+  "nearest_hotel_ids": [],
+  "walk_min_from_hotel": null,
+  "price_band": "mid",
+  "hours_note": "Mon-Sun 09:30-17:30",
+  "reservation_needed": "no",
+  "reservation_url": null,
+  "solo_friendly": true,
+  "vegetarian_option": null,
+  "anime_ids": [
+    "detective-conan"
+  ],
+  "why_pick": "Official museum shop at the Gosho Aoyama Manga Factory packed with exclusive Detective Conan apparel, stationery, and collectibles.",
+  "map_url": "https://www.google.com/maps/search/?api=1&query=%E3%82%B3%E3%83%8A%E3%83%B3%E6%8E%A2%E5%81%B5%E7%A4%BE&query_place_id=ChIJ89kHhMh1VjURUE5r_moTNH8"
+}

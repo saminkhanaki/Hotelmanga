@@ -1,0 +1,40 @@
+{
+  "id": "c061-002",
+  "type": "venue",
+  "country": "JP",
+  "status": "verified",
+  "sources": [
+    {
+      "url": "https://s.tabelog.com/en/hokkaido/A0106/A010601/1000939/",
+      "supports": "Pages listed in source_urls (checked by Gemini web and Maps search).",
+      "accessed": "2027-01-01"
+    }
+  ],
+  "verified_by": "Samin",
+  "verified_on": "2027-01-01",
+  "updated": "2027-01-01",
+  "name_en": "Ramen Tokaiya",
+  "name_jp": "らーめん とかいや",
+  "kind": "ramen",
+  "cluster_id": "c061",
+  "google_place_id": "ChIJ4dLeL63hCl8RTvqPHEavmTo",
+  "address_jp": "北海道小樽市稲穂3-7-14",
+  "lat": 43.198605,
+  "lng": 140.995499,
+  "coord_source": "gsi",
+  "nearest_hotel_ids": [
+    "fami-the-green-otaru",
+    "otaru-yado"
+  ],
+  "walk_min_from_hotel": null,
+  "price_band": "budget",
+  "hours_note": "Mon, Wed-Sun 12:00-14:30, 17:00-19:30",
+  "closed_days": "Tue",
+  "reservation_needed": "no",
+  "reservation_url": null,
+  "solo_friendly": true,
+  "vegetarian_option": null,
+  "anime_ids": [],
+  "why_pick": "Counter-style ramen shop near Otaru Station for a quick solo meal between sightseeing hops.",
+  "map_url": "https://www.google.com/maps/search/?api=1&query=%E3%82%89%E3%83%BC%E3%82%81%E3%82%93%20%E3%81%A8%E3%81%8B%E3%81%84%E3%82%84&query_place_id=ChIJ4dLeL63hCl8RTvqPHEavmTo"
+}

@@ -1,0 +1,39 @@
+{
+  "id": "c011-v014",
+  "type": "venue",
+  "country": "JP",
+  "status": "verified",
+  "sources": [
+    {
+      "url": "https://teairigh.com/",
+      "supports": "Pages listed in source_urls (checked by Gemini web and Maps search).",
+      "accessed": "2027-01-01"
+    }
+  ],
+  "verified_by": "Samin",
+  "verified_on": "2027-01-01",
+  "updated": "2027-01-01",
+  "name_en": "BAR Te・Airigh",
+  "name_jp": "バー テ・アリー",
+  "kind": "bar",
+  "cluster_id": "c011",
+  "google_place_id": "ChIJ515hannJHmARVEr6bEGLde8",
+  "address_jp": "埼玉県秩父市宮側町8-4",
+  "lat": 35.999943,
+  "lng": 139.085602,
+  "coord_source": "gsi",
+  "nearest_hotel_ids": [
+    "hotel-38114383"
+  ],
+  "walk_min_from_hotel": null,
+  "price_band": "mid",
+  "hours_note": "Mon-Tue/Thu/Sun 17:00-23:00; Fri 17:00-00:00; Sat 16:00-00:00",
+  "closed_days": "Wed",
+  "reservation_needed": "no",
+  "reservation_url": null,
+  "solo_friendly": true,
+  "vegetarian_option": null,
+  "anime_ids": [],
+  "why_pick": "Well-regarded local cocktail and whisky bar in Miyakawacho for a quiet evening drink.",
+  "map_url": "https://www.google.com/maps/search/?api=1&query=%E3%83%90%E3%83%BC%20%E3%83%86%E3%83%BB%E3%82%A2%E3%83%AA%E3%83%BC&query_place_id=ChIJ515hannJHmARVEr6bEGLde8"
+}

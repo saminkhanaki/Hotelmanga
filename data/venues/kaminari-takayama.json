@@ -1,0 +1,39 @@
+{
+  "id": "kaminari-takayama",
+  "type": "venue",
+  "country": "JP",
+  "status": "verified",
+  "sources": [
+    {
+      "url": "https://www.instagram.com/kaminari_hidatakayama",
+      "supports": "Instagram and Maps listing confirm location and hours",
+      "accessed": "2027-01-01"
+    }
+  ],
+  "verified_by": "Samin",
+  "verified_on": "2027-01-01",
+  "updated": "2027-01-01",
+  "name_en": "Kaminari",
+  "kind": "ramen",
+  "cluster_id": "c002",
+  "google_place_id": "ChIJbSgkHAC7AmARgzPZSnPpQcw",
+  "address_jp": "岐阜県高山市本町3丁目59",
+  "lat": 36.143124,
+  "lng": 137.257278,
+  "coord_source": "gsi",
+  "nearest_hotel_ids": [
+    "hotel-alpha-one-takayama",
+    "honjin-hiranoya-kachoan"
+  ],
+  "walk_min_from_hotel": 5,
+  "price_band": "budget",
+  "hours_note": "lunch and dinner",
+  "closed_days": "Thursdays",
+  "reservation_needed": "no",
+  "reservation_url": null,
+  "solo_friendly": true,
+  "vegetarian_option": null,
+  "anime_ids": [],
+  "why_pick": "Convenient Honmachi noodle option for solo fans walking the old town.",
+  "map_url": "https://www.google.com/maps/search/?api=1&query=Kaminari&query_place_id=ChIJbSgkHAC7AmARgzPZSnPpQcw"
+}

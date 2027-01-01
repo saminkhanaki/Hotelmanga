@@ -1,0 +1,36 @@
+{
+  "id": "c021-kura-sushi-koganei",
+  "type": "venue",
+  "country": "JP",
+  "status": "verified",
+  "sources": [
+    {
+      "url": "https://shop.kurasushi.co.jp/detail/222",
+      "supports": "Pages listed in source_urls (checked by Gemini web and Maps search).",
+      "accessed": "2027-01-01"
+    }
+  ],
+  "verified_by": "Samin",
+  "verified_on": "2027-01-01",
+  "updated": "2027-01-01",
+  "name_en": "Kura Sushi Koganei",
+  "name_jp": "無添くら寿司 小金井店",
+  "kind": "conveyor-sushi",
+  "cluster_id": "c021",
+  "google_place_id": "ChIJISYZPuvlGGARGHwwGmYOz-M",
+  "address_jp": "東京都小金井市桜町3-4-5",
+  "lat": 35.712761,
+  "lng": 139.511032,
+  "coord_source": "gsi",
+  "nearest_hotel_ids": [],
+  "walk_min_from_hotel": null,
+  "price_band": "budget",
+  "hours_note": "Mon-Sun 11:00-23:00",
+  "reservation_needed": "no",
+  "reservation_url": null,
+  "solo_friendly": true,
+  "vegetarian_option": null,
+  "anime_ids": [],
+  "why_pick": "Budget conveyor-belt sushi just a short walk south of the museum, great for solo travelers using touchscreen ordering.",
+  "map_url": "https://www.google.com/maps/search/?api=1&query=%E7%84%A1%E6%B7%BB%E3%81%8F%E3%82%89%E5%AF%BF%E5%8F%B8%20%E5%B0%8F%E9%87%91%E4%BA%95%E5%BA%97&query_place_id=ChIJISYZPuvlGGARGHwwGmYOz-M"
+}

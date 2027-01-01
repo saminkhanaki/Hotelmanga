@@ -1,0 +1,41 @@
+{
+  "id": "c059-03",
+  "type": "venue",
+  "country": "JP",
+  "status": "verified",
+  "sources": [
+    {
+      "url": "https://www.yumebutai.co.jp/restaurant_yumeterasu/",
+      "supports": "Pages listed in source_urls (checked by Gemini web and Maps search).",
+      "accessed": "2027-01-01"
+    }
+  ],
+  "verified_by": "Samin",
+  "verified_on": "2027-01-01",
+  "updated": "2027-01-01",
+  "name_en": "Awaji Gyu Dining Yumeterasu",
+  "name_jp": "淡路牛ダイニング 夢照らす",
+  "kind": "restaurant",
+  "cluster_id": "c059",
+  "google_place_id": null,
+  "address_jp": "兵庫県淡路市夢舞台2番地 1F",
+  "lat": 34.560661,
+  "lng": 135.008362,
+  "coord_source": "gsi",
+  "nearest_hotel_ids": [
+    "grand-nikko-awaji"
+  ],
+  "walk_min_from_hotel": null,
+  "price_band": "mid",
+  "hours_note": "Mon-Sun 11:00-15:00, 17:00-21:00",
+  "closed_days": "Wed",
+  "reservation_needed": "recommended",
+  "reservation_url": null,
+  "solo_friendly": true,
+  "vegetarian_option": null,
+  "anime_ids": [
+    "naruto"
+  ],
+  "why_pick": "Hearty Awaji beef stop near Yumebutai after a full day of anime park walking.",
+  "map_url": "https://www.google.com/maps/search/?api=1&query=%E6%B7%A1%E8%B7%AF%E7%89%9B%E3%83%80%E3%82%A4%E3%83%8B%E3%83%B3%E3%82%B0%20%E5%A4%A2%E7%85%A7%E3%82%89%E3%81%99"
+}

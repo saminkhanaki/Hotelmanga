@@ -1,0 +1,40 @@
+{
+  "id": "c044-sacchan",
+  "type": "venue",
+  "country": "JP",
+  "status": "verified",
+  "sources": [
+    {
+      "url": "https://www.tochinavi.net/",
+      "supports": "Pages listed in source_urls (checked by Gemini web and Maps search).",
+      "accessed": "2027-01-01"
+    }
+  ],
+  "verified_by": "Samin",
+  "verified_on": "2027-01-01",
+  "updated": "2027-01-01",
+  "name_en": "Sacchan",
+  "name_jp": "さっちゃん",
+  "kind": "izakaya",
+  "cluster_id": "c044",
+  "google_place_id": "ChIJm0X1FEefH2AR3pjjTKIi1mg",
+  "address_jp": "栃木県日光市鬼怒川温泉大原731-25",
+  "lat": 36.813065,
+  "lng": 139.708435,
+  "coord_source": "gsi",
+  "nearest_hotel_ids": [
+    "kinugawa-hotel-mikazuki",
+    "kinugawa-kanaya-hotel"
+  ],
+  "walk_min_from_hotel": null,
+  "price_band": "mid",
+  "hours_note": "17:30-21:30",
+  "closed_days": "Sun|Mon",
+  "reservation_needed": "recommended",
+  "reservation_url": null,
+  "solo_friendly": true,
+  "vegetarian_option": null,
+  "anime_ids": [],
+  "why_pick": "Tiny, beloved local izakaya praised for warm hospitality and home-style dishes after a day exploring Nikko.",
+  "map_url": "https://www.google.com/maps/search/?api=1&query=%E3%81%95%E3%81%A3%E3%81%A1%E3%82%83%E3%82%93&query_place_id=ChIJm0X1FEefH2AR3pjjTKIi1mg"
+}

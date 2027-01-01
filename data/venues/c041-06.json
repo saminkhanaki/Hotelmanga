@@ -1,0 +1,36 @@
+{
+  "id": "c041-06",
+  "type": "venue",
+  "country": "JP",
+  "status": "verified",
+  "sources": [
+    {
+      "url": "https://takayama.creative-r.com/hidashi",
+      "supports": "Pages listed in source_urls (checked by Gemini web and Maps search).",
+      "accessed": "2027-01-01"
+    }
+  ],
+  "verified_by": "Samin",
+  "verified_on": "2027-01-01",
+  "updated": "2027-01-01",
+  "name_en": "HIDASHI",
+  "name_jp": "HIDASHI",
+  "kind": "izakaya",
+  "cluster_id": "c041",
+  "google_place_id": "ChIJlYJwLCy7AmARupoxm3JB8fo",
+  "address_jp": "岐阜県高山市花岡町2丁目60 ひだホテルプラザ内 皆美館 1階",
+  "lat": 36.144951,
+  "lng": 137.252274,
+  "coord_source": "gsi",
+  "nearest_hotel_ids": [],
+  "walk_min_from_hotel": null,
+  "price_band": "mid",
+  "hours_note": "17:00-24:00",
+  "reservation_needed": "recommended",
+  "reservation_url": null,
+  "solo_friendly": true,
+  "vegetarian_option": null,
+  "anime_ids": [],
+  "why_pick": "Late-night izakaya inside Hida Hotel Plaza offering a relaxed dinner stop near Takayama Station.",
+  "map_url": "https://www.google.com/maps/search/?api=1&query=HIDASHI&query_place_id=ChIJlYJwLCy7AmARupoxm3JB8fo"
+}

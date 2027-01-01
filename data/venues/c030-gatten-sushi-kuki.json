@@ -1,0 +1,36 @@
+{
+  "id": "c030-gatten-sushi-kuki",
+  "type": "venue",
+  "country": "JP",
+  "status": "verified",
+  "sources": [
+    {
+      "url": "https://www.rdcgroup.co.jp/search/detail/template.html",
+      "supports": "Pages listed in source_urls (checked by Gemini web and Maps search).",
+      "accessed": "2027-01-01"
+    }
+  ],
+  "verified_by": "Samin",
+  "verified_on": "2027-01-01",
+  "updated": "2027-01-01",
+  "name_en": "Gatten Sushi Kuki",
+  "name_jp": "がってん寿司 久喜店",
+  "kind": "conveyor-sushi",
+  "cluster_id": "c030",
+  "google_place_id": "ChIJIVYWVpfJGGAR8RJoXBwwfWM",
+  "address_jp": "埼玉県久喜市本町4-7-1",
+  "lat": 36.068863,
+  "lng": 139.661301,
+  "coord_source": "gsi",
+  "nearest_hotel_ids": [],
+  "walk_min_from_hotel": null,
+  "price_band": "mid",
+  "hours_note": "Mon-Sun 11:00-21:00",
+  "reservation_needed": "no",
+  "reservation_url": null,
+  "solo_friendly": true,
+  "vegetarian_option": null,
+  "anime_ids": [],
+  "why_pick": "Higher-grade Saitama-born conveyor sushi chain for a slightly nicer meal in Kuki.",
+  "map_url": "https://www.google.com/maps/search/?api=1&query=%E3%81%8C%E3%81%A3%E3%81%A6%E3%82%93%E5%AF%BF%E5%8F%B8%20%E4%B9%85%E5%96%9C%E5%BA%97&query_place_id=ChIJIVYWVpfJGGAR8RJoXBwwfWM"
+}

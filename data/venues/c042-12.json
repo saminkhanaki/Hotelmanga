@@ -1,0 +1,40 @@
+{
+  "id": "c042-12",
+  "type": "venue",
+  "country": "JP",
+  "status": "verified",
+  "sources": [
+    {
+      "url": "https://www.timeout.com/tokyo/things-to-do/50-things-to-do-in-koenji",
+      "supports": "Pages listed in source_urls (checked by Gemini web and Maps search).",
+      "accessed": "2027-01-01"
+    }
+  ],
+  "verified_by": "Samin",
+  "verified_on": "2027-01-01",
+  "updated": "2027-01-01",
+  "name_en": "Porta Coffee Stand",
+  "name_jp": "Porta Coffee Stand",
+  "kind": "cafe",
+  "cluster_id": "c042",
+  "google_place_id": null,
+  "address_jp": "東京都杉並区高円寺南3-58-26",
+  "lat": 35.704422,
+  "lng": 139.648956,
+  "coord_source": "gsi",
+  "nearest_hotel_ids": [
+    "hotel-ark-tower-koenji",
+    "jr-east-hotel-mets-koenji",
+    "top-edge-hostel-koenji"
+  ],
+  "walk_min_from_hotel": null,
+  "price_band": "budget",
+  "hours_note": "Mon-Fri 11:00-18:00, Sat-Sun 10:00-18:00",
+  "reservation_needed": "no",
+  "reservation_url": null,
+  "solo_friendly": true,
+  "vegetarian_option": null,
+  "anime_ids": [],
+  "why_pick": "Compact coffee stand on the south side convenient for takeaway before trains.",
+  "map_url": "https://www.google.com/maps/search/?api=1&query=Porta%20Coffee%20Stand"
+}

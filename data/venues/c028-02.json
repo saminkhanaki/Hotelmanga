@@ -1,0 +1,41 @@
+{
+  "id": "c028-02",
+  "type": "venue",
+  "country": "JP",
+  "status": "verified",
+  "sources": [
+    {
+      "url": "http://www.dengakunosato.com/",
+      "supports": "Pages listed in source_urls (checked by Gemini web and Maps search).",
+      "accessed": "2027-01-01"
+    },
+    {
+      "url": "https://www.trip.com/moments/theme/destination-takamori-61008-restaurant-993134/",
+      "supports": "Pages listed in source_urls (checked by Gemini web and Maps search).",
+      "accessed": "2027-01-01"
+    }
+  ],
+  "verified_by": "Samin",
+  "verified_on": "2027-01-01",
+  "updated": "2027-01-01",
+  "name_en": "Takamori Dengaku no Sato",
+  "name_jp": "高森田楽の里",
+  "kind": "restaurant",
+  "cluster_id": "c028",
+  "google_place_id": "ChIJCf_VwHXXQDURX6KwmmLl42o",
+  "address_jp": "熊本県阿蘇郡高森町高森2685-2",
+  "lat": 32.820675,
+  "lng": 131.130829,
+  "coord_source": "gsi",
+  "nearest_hotel_ids": [],
+  "walk_min_from_hotel": null,
+  "price_band": "mid",
+  "hours_note": "Mon-Fri 11:00-20:00, Sat-Sun 10:00-20:00",
+  "reservation_needed": "recommended",
+  "reservation_url": null,
+  "solo_friendly": true,
+  "vegetarian_option": null,
+  "anime_ids": [],
+  "why_pick": "Rustic hearth-cooking dining spot in Takamori offering set meals after visiting the Franky statue.",
+  "map_url": "https://www.google.com/maps/search/?api=1&query=%E9%AB%98%E6%A3%AE%E7%94%B0%E6%A5%BD%E3%81%AE%E9%87%8C&query_place_id=ChIJCf_VwHXXQDURX6KwmmLl42o"
+}

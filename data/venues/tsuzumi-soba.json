@@ -1,0 +1,44 @@
+{
+  "id": "tsuzumi-soba",
+  "type": "venue",
+  "country": "JP",
+  "status": "verified",
+  "sources": [
+    {
+      "url": "https://instagram.com/tuzumisoba",
+      "supports": "Social profile and guide confirm hours and local style",
+      "accessed": "2027-01-01"
+    },
+    {
+      "url": "https://hoshinoresorts.com/en/guide/area/chubu/gifu/hida/okuhida_ramen/",
+      "supports": "Social profile and guide confirm hours and local style",
+      "accessed": "2027-01-01"
+    }
+  ],
+  "verified_by": "Samin",
+  "verified_on": "2027-01-01",
+  "updated": "2027-01-01",
+  "name_en": "Tsuzumi-soba & ramen",
+  "kind": "ramen",
+  "cluster_id": "c002",
+  "google_place_id": "ChIJZ2tkC9e6AmARmbdaoyTgac0",
+  "address_jp": "岐阜県高山市朝日町52",
+  "lat": 36.143005,
+  "lng": 137.256012,
+  "coord_source": "gsi",
+  "nearest_hotel_ids": [
+    "hotel-alpha-one-takayama",
+    "hotel-51371237"
+  ],
+  "walk_min_from_hotel": 6,
+  "price_band": "budget",
+  "hours_note": "lunch and dinner",
+  "closed_days": "Tuesdays",
+  "reservation_needed": "no",
+  "reservation_url": null,
+  "solo_friendly": true,
+  "vegetarian_option": null,
+  "anime_ids": [],
+  "why_pick": "Traditional light soy-sauce Takayama ramen shop near central hotels.",
+  "map_url": "https://www.google.com/maps/search/?api=1&query=Tsuzumi-soba%20%26%20ramen&query_place_id=ChIJZ2tkC9e6AmARmbdaoyTgac0"
+}

@@ -1,0 +1,39 @@
+{
+  "id": "c037-yakigaki-no-hayashi",
+  "type": "venue",
+  "country": "JP",
+  "status": "verified",
+  "sources": [
+    {
+      "url": "https://www.yakigaki-no-hayashi.co.jp/",
+      "supports": "Pages listed in source_urls (checked by Gemini web and Maps search).",
+      "accessed": "2027-01-01"
+    }
+  ],
+  "verified_by": "Samin",
+  "verified_on": "2027-01-01",
+  "updated": "2027-01-01",
+  "name_en": "Yakigaki No Hayashi",
+  "name_jp": "焼がきのはやし",
+  "kind": "restaurant",
+  "cluster_id": "c037",
+  "google_place_id": "ChIJreurM7GwWjURkSBHk12_mHw",
+  "address_jp": "広島県廿日市市宮島町505-1",
+  "lat": 34.298637,
+  "lng": 132.322083,
+  "coord_source": "gsi",
+  "nearest_hotel_ids": [
+    "hotel-miyajima-villa"
+  ],
+  "walk_min_from_hotel": null,
+  "price_band": "mid",
+  "hours_note": "10:30-16:30",
+  "closed_days": "Wed",
+  "reservation_needed": "no",
+  "reservation_url": null,
+  "solo_friendly": true,
+  "vegetarian_option": null,
+  "anime_ids": [],
+  "why_pick": "Long-running oyster and seafood restaurant on Omotesando known for carefully sourced grilled oysters.",
+  "map_url": "https://www.google.com/maps/search/?api=1&query=%E7%84%BC%E3%81%8C%E3%81%8D%E3%81%AE%E3%81%AF%E3%82%84%E3%81%97&query_place_id=ChIJreurM7GwWjURkSBHk12_mHw"
+}

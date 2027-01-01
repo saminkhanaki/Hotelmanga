@@ -1,0 +1,40 @@
+{
+  "id": "c070-10",
+  "type": "venue",
+  "country": "JP",
+  "status": "verified",
+  "sources": [
+    {
+      "url": "https://mobile.twitter.com/kanaenetwork",
+      "supports": "Pages listed in source_urls (checked by Gemini web and Maps search).",
+      "accessed": "2027-01-01"
+    }
+  ],
+  "verified_by": "Samin",
+  "verified_on": "2027-01-01",
+  "updated": "2027-01-01",
+  "name_en": "Cafe Onsenkaku",
+  "name_jp": "カフェ 温泉閣",
+  "kind": "cafe",
+  "cluster_id": "c070",
+  "google_place_id": "ChIJEdFYgaKnRjUR10FzqLgGLtE",
+  "address_jp": "大分県別府市風呂本1組",
+  "lat": 33.316269,
+  "lng": 131.477234,
+  "coord_source": "gsi",
+  "nearest_hotel_ids": [
+    "kannawa-onsen-hotel-sansuikan",
+    "sekiya-resort-bettei-haruki"
+  ],
+  "walk_min_from_hotel": null,
+  "price_band": "budget",
+  "hours_note": "Mon-Tue, Fri-Sun 10:00-15:30",
+  "closed_days": "Wed|Thu",
+  "reservation_needed": "no",
+  "reservation_url": null,
+  "solo_friendly": true,
+  "vegetarian_option": null,
+  "anime_ids": [],
+  "why_pick": "Small daytime cafe in the Kannawa hot spring area offering a quiet rest stop.",
+  "map_url": "https://www.google.com/maps/search/?api=1&query=%E3%82%AB%E3%83%95%E3%82%A7%20%E6%B8%A9%E6%B3%89%E9%96%A3&query_place_id=ChIJEdFYgaKnRjUR10FzqLgGLtE"
+}

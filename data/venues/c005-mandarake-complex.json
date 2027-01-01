@@ -1,0 +1,41 @@
+{
+  "id": "c005-mandarake-complex",
+  "type": "venue",
+  "country": "JP",
+  "status": "verified",
+  "sources": [
+    {
+      "url": "https://www.mandarake.co.jp/dir/cmp/",
+      "supports": "Pages listed in source_urls (checked by Gemini web and Maps search).",
+      "accessed": "2027-01-01"
+    },
+    {
+      "url": "https://japannook.com/en/articles/akihabara-otaku-guide",
+      "supports": "Pages listed in source_urls (checked by Gemini web and Maps search).",
+      "accessed": "2027-01-01"
+    }
+  ],
+  "verified_by": "Samin",
+  "verified_on": "2027-01-01",
+  "updated": "2027-01-01",
+  "name_en": "Mandarake Complex",
+  "name_jp": "まんだらけ コンプレックス",
+  "kind": "shop-otaku",
+  "cluster_id": "c005",
+  "google_place_id": "ChIJm3WItR2MGGAR05t5cpt7U4w",
+  "address_jp": "東京都千代田区外神田3丁目11-12",
+  "lat": 35.70031,
+  "lng": 139.770599,
+  "coord_source": "gsi",
+  "nearest_hotel_ids": [],
+  "walk_min_from_hotel": null,
+  "price_band": "mid",
+  "hours_note": "Mon-Sun 12:00-20:00",
+  "reservation_needed": "no",
+  "reservation_url": null,
+  "solo_friendly": true,
+  "vegetarian_option": null,
+  "anime_ids": [],
+  "why_pick": "Eight-story black building specializing in secondhand manga, doujinshi, vintage toys, and animation cels.",
+  "map_url": "https://www.google.com/maps/search/?api=1&query=%E3%81%BE%E3%82%93%E3%81%A0%E3%82%89%E3%81%91%20%E3%82%B3%E3%83%B3%E3%83%97%E3%83%AC%E3%83%83%E3%82%AF%E3%82%B9&query_place_id=ChIJm3WItR2MGGAR05t5cpt7U4w"
+}

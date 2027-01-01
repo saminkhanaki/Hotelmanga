@@ -1,0 +1,37 @@
+{
+  "id": "c019-inoue-izakaya",
+  "type": "venue",
+  "country": "JP",
+  "status": "verified",
+  "sources": [
+    {
+      "url": "https://s.tabelog.com/en/kyoto/A2601/A260502/R4207/rstLst/izakaya",
+      "supports": "Pages listed in source_urls (checked by Gemini web and Maps search).",
+      "accessed": "2027-01-01"
+    }
+  ],
+  "verified_by": "Samin",
+  "verified_on": "2027-01-01",
+  "updated": "2027-01-01",
+  "name_en": "Inoue",
+  "name_jp": "井上",
+  "kind": "izakaya",
+  "cluster_id": "c019",
+  "google_place_id": "ChIJM9ORo_6pAWAR5iSjWz3Urvo",
+  "address_jp": "京都府京都市右京区嵯峨天龍寺車道町18-4",
+  "lat": 35.019047,
+  "lng": 135.680557,
+  "coord_source": "gsi",
+  "nearest_hotel_ids": [],
+  "walk_min_from_hotel": null,
+  "price_band": "mid",
+  "hours_note": "Mon-Sat 17:00-22:00",
+  "closed_days": "Sun",
+  "reservation_needed": "recommended",
+  "reservation_url": null,
+  "solo_friendly": true,
+  "vegetarian_option": null,
+  "anime_ids": [],
+  "why_pick": "Well-rated local izakaya a short walk from Saga-Arashiyama Station for a relaxed evening meal after crowds clear.",
+  "map_url": "https://www.google.com/maps/search/?api=1&query=%E4%BA%95%E4%B8%8A&query_place_id=ChIJM9ORo_6pAWAR5iSjWz3Urvo"
+}

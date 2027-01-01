@@ -1,0 +1,41 @@
+{
+  "id": "c016-gion-shirakawa-ramen",
+  "type": "venue",
+  "country": "JP",
+  "status": "verified",
+  "sources": [
+    {
+      "url": "https://hitosara.com/0031376311/food.html",
+      "supports": "Pages listed in source_urls (checked by Gemini web and Maps search).",
+      "accessed": "2027-01-01"
+    }
+  ],
+  "verified_by": "Samin",
+  "verified_on": "2027-01-01",
+  "updated": "2027-01-01",
+  "name_en": "Gion Shirakawa Ramen",
+  "name_jp": "祇園白川ラーメン",
+  "kind": "ramen",
+  "cluster_id": "c016",
+  "google_place_id": "ChIJuYkJ9lMJAWARepmiP0uzatw",
+  "address_jp": "京都府京都市東山区稲荷町北組567-26",
+  "lat": 35.00761,
+  "lng": 135.77829,
+  "coord_source": "gsi",
+  "nearest_hotel_ids": [
+    "hotel-legasta-kyoto-shirakawa-sanjo",
+    "tassel-hotel-sanjo-shirakawa",
+    "waka-heian-shirakawa-hotel"
+  ],
+  "walk_min_from_hotel": null,
+  "price_band": "budget",
+  "hours_note": "11:00-15:00, 17:00-21:30",
+  "closed_days": "Mon",
+  "reservation_needed": "no",
+  "reservation_url": null,
+  "solo_friendly": true,
+  "vegetarian_option": null,
+  "anime_ids": [],
+  "why_pick": "Classic neighborhood ramen spot tucked in the retro Furukawacho arcade just steps from Higashiyama Station.",
+  "map_url": "https://www.google.com/maps/search/?api=1&query=%E7%A5%87%E5%9C%92%E7%99%BD%E5%B7%9D%E3%83%A9%E3%83%BC%E3%83%A1%E3%83%B3&query_place_id=ChIJuYkJ9lMJAWARepmiP0uzatw"
+}

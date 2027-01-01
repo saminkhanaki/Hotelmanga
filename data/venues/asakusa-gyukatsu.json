@@ -1,0 +1,39 @@
+{
+  "id": "asakusa-gyukatsu",
+  "type": "venue",
+  "country": "JP",
+  "status": "verified",
+  "sources": [
+    {
+      "url": "https://www.gyukatsu-motomura.com/store/AsakusaGyukatsu",
+      "supports": "Pages listed in source_urls (checked by Gemini web and Maps search).",
+      "accessed": "2027-01-01"
+    }
+  ],
+  "verified_by": "Samin",
+  "verified_on": "2027-01-01",
+  "updated": "2027-01-01",
+  "name_en": "Asakusa Gyukatsu",
+  "name_jp": "浅草 牛かつ",
+  "kind": "restaurant",
+  "cluster_id": "c004",
+  "google_place_id": "ChIJAQBs38aOGGARoOBOR4LoBdI",
+  "address_jp": "東京都台東区雷門2丁目17-10",
+  "lat": 35.710827,
+  "lng": 139.795898,
+  "coord_source": "gsi",
+  "nearest_hotel_ids": [
+    "the-gate-hotel-kaminarimon-by-hulic",
+    "apa-hotel-asakusa-kaminarimon"
+  ],
+  "walk_min_from_hotel": null,
+  "price_band": "mid",
+  "hours_note": "lunch to evening",
+  "reservation_needed": "no",
+  "reservation_url": null,
+  "solo_friendly": true,
+  "vegetarian_option": null,
+  "anime_ids": [],
+  "why_pick": "Famous Kaminarimon beef cutlet shop where you sear slices on a personal stone grill.",
+  "map_url": "https://www.google.com/maps/search/?api=1&query=%E6%B5%85%E8%8D%89%20%E7%89%9B%E3%81%8B%E3%81%A4&query_place_id=ChIJAQBs38aOGGARoOBOR4LoBdI"
+}

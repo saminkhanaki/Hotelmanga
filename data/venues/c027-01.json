@@ -1,0 +1,44 @@
+{
+  "id": "c027-01",
+  "type": "venue",
+  "country": "JP",
+  "status": "verified",
+  "sources": [
+    {
+      "url": "https://ghibli-park.jp/en/food/",
+      "supports": "Pages listed in source_urls (checked by Gemini web and Maps search).",
+      "accessed": "2027-01-01"
+    },
+    {
+      "url": "https://www.gltjp.com/en/article/item/20741/",
+      "supports": "Pages listed in source_urls (checked by Gemini web and Maps search).",
+      "accessed": "2027-01-01"
+    }
+  ],
+  "verified_by": "Samin",
+  "verified_on": "2027-01-01",
+  "updated": "2027-01-01",
+  "name_en": "Transcontinental Flight Cafe",
+  "name_jp": "大陸横断飛行",
+  "kind": "cafe",
+  "cluster_id": "c027",
+  "google_place_id": null,
+  "address_jp": "愛知県長久手市茨ケ廻間乙1533-1 ジブリの大倉庫内",
+  "lat": null,
+  "lng": null,
+  "coord_source": "none",
+  "nearest_hotel_ids": [],
+  "walk_min_from_hotel": null,
+  "price_band": "budget",
+  "hours_note": "Weekdays 11:00-17:00, Weekends 10:30-17:00 (LO 16:30)",
+  "closed_days": "Tue",
+  "reservation_needed": "no",
+  "reservation_url": null,
+  "solo_friendly": true,
+  "vegetarian_option": null,
+  "anime_ids": [
+    "spirited-away"
+  ],
+  "why_pick": "Inside Ghibli's Grand Warehouse serving one-handed sandwiches and pizza inspired by Porco Rosso with collectible Hayao Miyazaki flags.",
+  "map_url": "https://www.google.com/maps/search/?api=1&query=%E5%A4%A7%E9%99%B8%E6%A8%AA%E6%96%AD%E9%A3%9B%E8%A1%8C"
+}

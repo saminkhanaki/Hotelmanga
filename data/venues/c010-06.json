@@ -1,0 +1,39 @@
+{
+  "id": "c010-06",
+  "type": "venue",
+  "country": "JP",
+  "status": "verified",
+  "sources": [
+    {
+      "url": "https://hamasakimura-enoshima.com/",
+      "supports": "Pages listed in source_urls (checked by Gemini web and Maps search).",
+      "accessed": "2027-01-01"
+    }
+  ],
+  "verified_by": "Samin",
+  "verified_on": "2027-01-01",
+  "updated": "2027-01-01",
+  "name_en": "Hamasakimura Enoshima",
+  "name_jp": "しらすト海鮮炉端居酒屋 はまさき村 江ノ島店",
+  "kind": "izakaya",
+  "cluster_id": "c010",
+  "google_place_id": "ChIJLQ48fYtPGGARbAS9QiR9rc8",
+  "address_jp": "神奈川県藤沢市江の島1-5-5",
+  "lat": 35.301056,
+  "lng": 139.481888,
+  "coord_source": "gsi",
+  "nearest_hotel_ids": [
+    "iwamotoro-honkan",
+    "enoshima-hotel"
+  ],
+  "walk_min_from_hotel": null,
+  "price_band": "mid",
+  "hours_note": "11:00-15:00, 17:00-22:00",
+  "reservation_needed": "no",
+  "reservation_url": null,
+  "solo_friendly": null,
+  "vegetarian_option": null,
+  "anime_ids": [],
+  "why_pick": "Lively island robata izakaya serving local shirasu and grilled seafood right in Enoshima's main village.",
+  "map_url": "https://www.google.com/maps/search/?api=1&query=%E3%81%97%E3%82%89%E3%81%99%E3%83%88%E6%B5%B7%E9%AE%AE%E7%82%89%E7%AB%AF%E5%B1%85%E9%85%92%E5%B1%8B%20%E3%81%AF%E3%81%BE%E3%81%95%E3%81%8D%E6%9D%91%20%E6%B1%9F%E3%83%8E%E5%B3%B6%E5%BA%97&query_place_id=ChIJLQ48fYtPGGARbAS9QiR9rc8"
+}

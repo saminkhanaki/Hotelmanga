@@ -1,0 +1,37 @@
+{
+  "id": "c041-07",
+  "type": "venue",
+  "country": "JP",
+  "status": "verified",
+  "sources": [
+    {
+      "url": "https://karumin.hida-ch.com/",
+      "supports": "Pages listed in source_urls (checked by Gemini web and Maps search).",
+      "accessed": "2027-01-01"
+    }
+  ],
+  "verified_by": "Samin",
+  "verified_on": "2027-01-01",
+  "updated": "2027-01-01",
+  "name_en": "Karu Shokudo",
+  "name_jp": "かる食堂",
+  "kind": "izakaya",
+  "cluster_id": "c041",
+  "google_place_id": "ChIJR6PjW0W7AmARprcc0MdjXxo",
+  "address_jp": "岐阜県高山市上三之町22",
+  "lat": 36.141804,
+  "lng": 137.259247,
+  "coord_source": "gsi",
+  "nearest_hotel_ids": [],
+  "walk_min_from_hotel": null,
+  "price_band": "mid",
+  "hours_note": "18:00-23:00",
+  "closed_days": "Tue|Wed",
+  "reservation_needed": "recommended",
+  "reservation_url": null,
+  "solo_friendly": true,
+  "vegetarian_option": null,
+  "anime_ids": [],
+  "why_pick": "Small, well-reviewed izakaya right on Kamisannomachi in the historic old town district.",
+  "map_url": "https://www.google.com/maps/search/?api=1&query=%E3%81%8B%E3%82%8B%E9%A3%9F%E5%A0%82&query_place_id=ChIJR6PjW0W7AmARprcc0MdjXxo"
+}

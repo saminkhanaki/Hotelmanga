@@ -1,0 +1,38 @@
+{
+  "id": "c037-miyajima-rilakkuma-sabo",
+  "type": "venue",
+  "country": "JP",
+  "status": "verified",
+  "sources": [
+    {
+      "url": "https://rilakkumasabo.jp/",
+      "supports": "Pages listed in source_urls (checked by Gemini web and Maps search).",
+      "accessed": "2027-01-01"
+    }
+  ],
+  "verified_by": "Samin",
+  "verified_on": "2027-01-01",
+  "updated": "2027-01-01",
+  "name_en": "MIYAJIMA Rilakkuma Sabo",
+  "name_jp": "宮島 りらっくま茶房",
+  "kind": "themed-cafe",
+  "cluster_id": "c037",
+  "google_place_id": "ChIJG4bjFquxWjURyNDxNPnKhkE",
+  "address_jp": "広島県廿日市市宮島町中之町537",
+  "lat": 34.286751,
+  "lng": 132.321121,
+  "coord_source": "gsi",
+  "nearest_hotel_ids": [
+    "hotel-miyajima-villa"
+  ],
+  "walk_min_from_hotel": null,
+  "price_band": "mid",
+  "hours_note": "10:00-17:30",
+  "reservation_needed": "no",
+  "reservation_url": null,
+  "solo_friendly": true,
+  "vegetarian_option": null,
+  "anime_ids": [],
+  "why_pick": "Character-themed Rilakkuma tea house and goods shop featuring exclusive Miyajima kawaii merchandise.",
+  "map_url": "https://www.google.com/maps/search/?api=1&query=%E5%AE%AE%E5%B3%B6%20%E3%82%8A%E3%82%89%E3%81%A3%E3%81%8F%E3%81%BE%E8%8C%B6%E6%88%BF&query_place_id=ChIJG4bjFquxWjURyNDxNPnKhkE"
+}

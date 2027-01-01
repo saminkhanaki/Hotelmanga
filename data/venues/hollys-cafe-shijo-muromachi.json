@@ -1,0 +1,40 @@
+{
+  "id": "hollys-cafe-shijo-muromachi",
+  "type": "venue",
+  "country": "JP",
+  "status": "verified",
+  "sources": [
+    {
+      "url": "http://www.hollys-corp.jp/store/12605.html",
+      "supports": "Pages listed in source_urls (checked by Gemini web and Maps search).",
+      "accessed": "2027-01-01"
+    }
+  ],
+  "verified_by": "Samin",
+  "verified_on": "2027-01-01",
+  "updated": "2027-01-01",
+  "name_en": "Holly's Cafe Shijo Muromachi",
+  "name_jp": "ホリーズカフェ 四条室町店",
+  "kind": "cafe",
+  "cluster_id": "c014",
+  "google_place_id": "ChIJxcXWnpsIAWARv6TO74MJ9i4",
+  "address_jp": "〒600-8492 京都府京都市下京区月鉾町62 1F",
+  "lat": 35.003906,
+  "lng": 135.757874,
+  "coord_source": "gsi",
+  "nearest_hotel_ids": [
+    "via-inn-kyoto-shijomuromachi-jr-west-group",
+    "hotel-mystays-kyoto-shijo",
+    "toyoko-inn-kyoto-shijo-karasuma"
+  ],
+  "walk_min_from_hotel": null,
+  "price_band": "budget",
+  "hours_note": "Mon-Sun 06:30-23:00",
+  "reservation_needed": "no",
+  "reservation_url": null,
+  "solo_friendly": true,
+  "vegetarian_option": null,
+  "anime_ids": [],
+  "why_pick": "Early-opening retro-style cafe chain just steps from Shijo-Muromachi hotels, handy for planning day trips over morning coffee.",
+  "map_url": "https://www.google.com/maps/search/?api=1&query=%E3%83%9B%E3%83%AA%E3%83%BC%E3%82%BA%E3%82%AB%E3%83%95%E3%82%A7%20%E5%9B%9B%E6%9D%A1%E5%AE%A4%E7%94%BA%E5%BA%97&query_place_id=ChIJxcXWnpsIAWARv6TO74MJ9i4"
+}

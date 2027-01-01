@@ -1,0 +1,36 @@
+{
+  "id": "c063-03",
+  "type": "venue",
+  "country": "JP",
+  "status": "verified",
+  "sources": [
+    {
+      "url": "https://www.instagram.com/soba_yoshida1119/",
+      "supports": "Pages listed in source_urls (checked by Gemini web and Maps search).",
+      "accessed": "2027-01-01"
+    }
+  ],
+  "verified_by": "Samin",
+  "verified_on": "2027-01-01",
+  "updated": "2027-01-01",
+  "name_en": "Soba Yoshida",
+  "kind": "restaurant",
+  "cluster_id": "c063",
+  "google_place_id": "ChIJ20WbciUTHGAReSjTZ-I-PHQ",
+  "address_jp": "山梨県北杜市高根町村山北割76-1",
+  "lat": null,
+  "lng": null,
+  "coord_source": "none",
+  "nearest_hotel_ids": [],
+  "walk_min_from_hotel": null,
+  "price_band": "budget",
+  "hours_note": "Tue-Sat 11:30-14:30",
+  "closed_days": "Mon|Sun",
+  "reservation_needed": "no",
+  "reservation_url": null,
+  "solo_friendly": true,
+  "vegetarian_option": null,
+  "anime_ids": [],
+  "why_pick": "Traditional Japanese noodle spot in Takane for a midday break.",
+  "map_url": "https://www.google.com/maps/search/?api=1&query=Soba%20Yoshida&query_place_id=ChIJ20WbciUTHGAReSjTZ-I-PHQ"
+}

@@ -1,0 +1,46 @@
+{
+  "id": "c050-osawaya-ishidan",
+  "type": "venue",
+  "country": "JP",
+  "status": "verified",
+  "sources": [
+    {
+      "url": "http://osawaya.co.jp/",
+      "supports": "Pages listed in source_urls (checked by Gemini web and Maps search).",
+      "accessed": "2027-01-01"
+    },
+    {
+      "url": "https://wa-gokoro.jp/news/tourism-japanese-hot-springs-1082/",
+      "supports": "Pages listed in source_urls (checked by Gemini web and Maps search).",
+      "accessed": "2027-01-01"
+    }
+  ],
+  "verified_by": "Samin",
+  "verified_on": "2027-01-01",
+  "updated": "2027-01-01",
+  "name_en": "Osawaya Ikaho Stone Steps",
+  "name_jp": "大澤屋 石段店",
+  "kind": "restaurant",
+  "cluster_id": "c050",
+  "google_place_id": "ChIJkeQwoyBjHmARbyUx_0Xq3MI",
+  "address_jp": "群馬県渋川市伊香保町伊香保68 2階",
+  "lat": 36.490005,
+  "lng": 138.922348,
+  "coord_source": "gsi",
+  "nearest_hotel_ids": [
+    "ikaho-onsen-kokuya",
+    "mimatsukan",
+    "hotel-kogure"
+  ],
+  "walk_min_from_hotel": null,
+  "price_band": "mid",
+  "hours_note": "Mon-Wed, Fri 10:30-15:30; Sat-Sun 10:30-16:00",
+  "closed_days": "Thu",
+  "reservation_needed": "no",
+  "reservation_url": null,
+  "solo_friendly": true,
+  "vegetarian_option": null,
+  "anime_ids": [],
+  "why_pick": "Famous Mizusawa udon specialist right on the stone steps for trying Gunma's signature chewy chilled noodles.",
+  "map_url": "https://www.google.com/maps/search/?api=1&query=%E5%A4%A7%E6%BE%A4%E5%B1%8B%20%E7%9F%B3%E6%AE%B5%E5%BA%97&query_place_id=ChIJkeQwoyBjHmARbyUx_0Xq3MI"
+}

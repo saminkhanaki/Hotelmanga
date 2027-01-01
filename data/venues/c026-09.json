@@ -1,0 +1,37 @@
+{
+  "id": "c026-09",
+  "type": "venue",
+  "country": "JP",
+  "status": "verified",
+  "sources": [
+    {
+      "url": "https://ekitan.com/local-info/gourmet/izakaya/city-43441",
+      "supports": "Pages listed in source_urls (checked by Gemini web and Maps search).",
+      "accessed": "2027-01-01"
+    }
+  ],
+  "verified_by": "Samin",
+  "verified_on": "2027-01-01",
+  "updated": "2027-01-01",
+  "name_en": "Potato-mura",
+  "name_jp": "ぽてと村",
+  "kind": "izakaya",
+  "cluster_id": "c026",
+  "google_place_id": "ChIJK5V1gVXtQDURKfeqSIA4t5I",
+  "address_jp": "熊本県上益城郡御船町御船918-1",
+  "lat": 32.710663,
+  "lng": 130.797852,
+  "coord_source": "gsi",
+  "nearest_hotel_ids": [],
+  "walk_min_from_hotel": null,
+  "price_band": "mid",
+  "hours_note": "17:30-22:30",
+  "closed_days": "Mon",
+  "reservation_needed": "recommended",
+  "reservation_url": null,
+  "solo_friendly": true,
+  "vegetarian_option": null,
+  "anime_ids": [],
+  "why_pick": "Neighborhood izakaya near Mifune center for a relaxed evening meal and drinks.",
+  "map_url": "https://www.google.com/maps/search/?api=1&query=%E3%81%BD%E3%81%A6%E3%81%A8%E6%9D%91&query_place_id=ChIJK5V1gVXtQDURKfeqSIA4t5I"
+}

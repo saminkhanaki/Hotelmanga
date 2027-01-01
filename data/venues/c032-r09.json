@@ -1,0 +1,41 @@
+{
+  "id": "c032-r09",
+  "type": "venue",
+  "country": "JP",
+  "status": "verified",
+  "sources": [
+    {
+      "url": "https://www.sushi-no-suke.com/aboutus/",
+      "supports": "Pages listed in source_urls (checked by Gemini web and Maps search).",
+      "accessed": "2027-01-01"
+    },
+    {
+      "url": "https://sa.trip.com/moments/detail/numazu-56511-151954105",
+      "supports": "Pages listed in source_urls (checked by Gemini web and Maps search).",
+      "accessed": "2027-01-01"
+    }
+  ],
+  "verified_by": "Samin",
+  "verified_on": "2027-01-01",
+  "updated": "2027-01-01",
+  "name_en": "Sushi no Suke",
+  "name_jp": "沼津回転寿司 鮨之助",
+  "kind": "conveyor-sushi",
+  "cluster_id": "c032",
+  "google_place_id": "ChIJUXUtaMKPGWARci2zoWfMB7k",
+  "address_jp": "静岡県沼津市下香貫下障子3140-1",
+  "lat": null,
+  "lng": null,
+  "coord_source": "none",
+  "nearest_hotel_ids": [],
+  "walk_min_from_hotel": null,
+  "price_band": "mid",
+  "hours_note": "Mon-Fri 11:30-21:30, Sat-Sun 11:00-21:30",
+  "reservation_needed": "no",
+  "reservation_url": null,
+  "solo_friendly": true,
+  "vegetarian_option": null,
+  "anime_ids": [],
+  "why_pick": "Famous local conveyor-belt sushi spot serving fresh Numazu Port tuna and daily catches.",
+  "map_url": "https://www.google.com/maps/search/?api=1&query=%E6%B2%BC%E6%B4%A5%E5%9B%9E%E8%BB%A2%E5%AF%BF%E5%8F%B8%20%E9%AE%A8%E4%B9%8B%E5%8A%A9&query_place_id=ChIJUXUtaMKPGWARci2zoWfMB7k"
+}

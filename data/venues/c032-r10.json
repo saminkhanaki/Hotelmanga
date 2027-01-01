@@ -1,0 +1,37 @@
+{
+  "id": "c032-r10",
+  "type": "venue",
+  "country": "JP",
+  "status": "verified",
+  "sources": [
+    {
+      "url": "https://www.nasubi-ltd.co.jp/ichifujimaru/",
+      "supports": "Pages listed in source_urls (checked by Gemini web and Maps search).",
+      "accessed": "2027-01-01"
+    }
+  ],
+  "verified_by": "Samin",
+  "verified_on": "2027-01-01",
+  "updated": "2027-01-01",
+  "name_en": "Kaiten Sushi Ichifujimaru",
+  "name_jp": "海天寿司 一富士丸",
+  "kind": "conveyor-sushi",
+  "cluster_id": "c032",
+  "google_place_id": "ChIJf3E8eymPGWARevmHJ3TsfvM",
+  "address_jp": "静岡県沼津市千本港町83番地A",
+  "lat": 35.084049,
+  "lng": 138.858047,
+  "coord_source": "gsi",
+  "nearest_hotel_ids": [],
+  "walk_min_from_hotel": null,
+  "price_band": "mid",
+  "hours_note": "11:00-21:00",
+  "closed_days": "Wed",
+  "reservation_needed": "no",
+  "reservation_url": null,
+  "solo_friendly": true,
+  "vegetarian_option": null,
+  "anime_ids": [],
+  "why_pick": "Locally sourced conveyor-belt sushi in the harbor district, easy to pair with port sightseeing.",
+  "map_url": "https://www.google.com/maps/search/?api=1&query=%E6%B5%B7%E5%A4%A9%E5%AF%BF%E5%8F%B8%20%E4%B8%80%E5%AF%8C%E5%A3%AB%E4%B8%B8&query_place_id=ChIJf3E8eymPGWARevmHJ3TsfvM"
+}

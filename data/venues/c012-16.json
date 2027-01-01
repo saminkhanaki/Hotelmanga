@@ -1,0 +1,40 @@
+{
+  "id": "c012-16",
+  "type": "venue",
+  "country": "JP",
+  "status": "verified",
+  "sources": [
+    {
+      "url": "https://www.300bar.com/8chome-2",
+      "supports": "Pages listed in source_urls (checked by Gemini web and Maps search).",
+      "accessed": "2027-01-01"
+    }
+  ],
+  "verified_by": "Samin",
+  "verified_on": "2027-01-01",
+  "updated": "2027-01-01",
+  "name_en": "Ginza 300 BAR 8-Chome",
+  "name_jp": "銀座300BAR 8丁目店",
+  "kind": "bar",
+  "cluster_id": "c012",
+  "google_place_id": "ChIJg6YANOmLGGARi8EgYIq06lk",
+  "address_jp": "〒104-0061 東京都中央区銀座8丁目3-12 B1F",
+  "lat": 35.669174,
+  "lng": 139.759094,
+  "coord_source": "gsi",
+  "nearest_hotel_ids": [
+    "the-royal-park-canvas-ginza-corridor",
+    "the-blossom-hibiya",
+    "daiwa-roynet-hotel-shimbashi"
+  ],
+  "walk_min_from_hotel": null,
+  "price_band": "budget",
+  "hours_note": "Mon-Thu/Sun 16:30-23:30, Fri-Sat 16:30-02:00",
+  "reservation_needed": "no",
+  "reservation_url": null,
+  "solo_friendly": true,
+  "vegetarian_option": null,
+  "anime_ids": [],
+  "why_pick": "Lively standing bar with flat-rate ticket drinks that keeps Ginza nightlife affordable and approachable for solo or group travelers.",
+  "map_url": "https://www.google.com/maps/search/?api=1&query=%E9%8A%80%E5%BA%A7300BAR%208%E4%B8%81%E7%9B%AE%E5%BA%97&query_place_id=ChIJg6YANOmLGGARi8EgYIq06lk"
+}

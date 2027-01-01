@@ -1,0 +1,43 @@
+{
+  "id": "c024-terrace-cafe-ohge",
+  "type": "venue",
+  "country": "JP",
+  "status": "verified",
+  "sources": [
+    {
+      "url": "https://www.aoawo-naruto.com/pages/156/",
+      "supports": "Pages listed in source_urls (checked by Gemini web and Maps search).",
+      "accessed": "2027-01-01"
+    },
+    {
+      "url": "https://www.naruto-mon.jp/gourmet/terracecafeoge",
+      "supports": "Pages listed in source_urls (checked by Gemini web and Maps search).",
+      "accessed": "2027-01-01"
+    }
+  ],
+  "verified_by": "Samin",
+  "verified_on": "2027-01-01",
+  "updated": "2027-01-01",
+  "name_en": "Terrace Cafe Ohge",
+  "name_jp": "テラスカフェ オーゲ",
+  "kind": "cafe",
+  "cluster_id": "c024",
+  "google_place_id": "ChIJX-p4EqVmUzURkw4KwPlgdwU",
+  "address_jp": "徳島県鳴門市鳴門町土佐泊浦字大毛16-45",
+  "lat": 34.217056,
+  "lng": 134.629395,
+  "coord_source": "gsi",
+  "nearest_hotel_ids": [
+    "naruto-grand-hotel"
+  ],
+  "walk_min_from_hotel": null,
+  "price_band": "mid",
+  "hours_note": "Mon-Sun 10:00-22:00",
+  "reservation_needed": "no",
+  "reservation_url": null,
+  "solo_friendly": true,
+  "vegetarian_option": null,
+  "anime_ids": [],
+  "why_pick": "Late-open seaside resort cafe serving Naruto sweet potato tarts and limited daily Donoura sea bream salt ramen.",
+  "map_url": "https://www.google.com/maps/search/?api=1&query=%E3%83%86%E3%83%A9%E3%82%B9%E3%82%AB%E3%83%95%E3%82%A7%20%E3%82%AA%E3%83%BC%E3%82%B2&query_place_id=ChIJX-p4EqVmUzURkw4KwPlgdwU"
+}

@@ -1,0 +1,38 @@
+{
+  "id": "c037-miyajima-omotesando-street",
+  "type": "venue",
+  "country": "JP",
+  "status": "verified",
+  "sources": [
+    {
+      "url": "https://www.miyajima.or.jp/live/omotesando.html",
+      "supports": "Pages listed in source_urls (checked by Gemini web and Maps search).",
+      "accessed": "2027-01-01"
+    }
+  ],
+  "verified_by": "Samin",
+  "verified_on": "2027-01-01",
+  "updated": "2027-01-01",
+  "name_en": "Miyajima Omotesando Shopping Street",
+  "name_jp": "宮島表参道商店街",
+  "kind": "street-food",
+  "cluster_id": "c037",
+  "google_place_id": "ChIJ1zjNPLGwWjURgwBo1M8ikLw",
+  "address_jp": "広島県廿日市市宮島町535",
+  "lat": 34.298637,
+  "lng": 132.322083,
+  "coord_source": "gsi",
+  "nearest_hotel_ids": [
+    "hotel-miyajima-villa"
+  ],
+  "walk_min_from_hotel": null,
+  "price_band": "budget",
+  "hours_note": "09:00-18:00",
+  "reservation_needed": "no",
+  "reservation_url": null,
+  "solo_friendly": true,
+  "vegetarian_option": null,
+  "anime_ids": [],
+  "why_pick": "Main pedestrian arcade lined with grilled-oyster stalls, momiji manju bakeries, and local souvenirs between the pier and shrine.",
+  "map_url": "https://www.google.com/maps/search/?api=1&query=%E5%AE%AE%E5%B3%B6%E8%A1%A8%E5%8F%82%E9%81%93%E5%95%86%E5%BA%97%E8%A1%97&query_place_id=ChIJ1zjNPLGwWjURgwBo1M8ikLw"
+}

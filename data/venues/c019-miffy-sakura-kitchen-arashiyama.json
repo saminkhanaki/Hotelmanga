@@ -1,0 +1,41 @@
+{
+  "id": "c019-miffy-sakura-kitchen-arashiyama",
+  "type": "venue",
+  "country": "JP",
+  "status": "verified",
+  "sources": [
+    {
+      "url": "https://miffykitchenbakery.jp/",
+      "supports": "Pages listed in source_urls (checked by Gemini web and Maps search).",
+      "accessed": "2027-01-01"
+    },
+    {
+      "url": "https://www.japanrailclub.com/kawaii-and-tasty-3-character-cafes-in-kyoto/",
+      "supports": "Pages listed in source_urls (checked by Gemini web and Maps search).",
+      "accessed": "2027-01-01"
+    }
+  ],
+  "verified_by": "Samin",
+  "verified_on": "2027-01-01",
+  "updated": "2027-01-01",
+  "name_en": "Arashiyama Miffy Sakura Kitchen",
+  "name_jp": "みっふぃー桜きっちん 嵐山店",
+  "kind": "themed-cafe",
+  "cluster_id": "c019",
+  "google_place_id": "ChIJ8VlzFFwJAWARsKyK5lfQDyM",
+  "address_jp": "京都府京都市右京区嵯峨天龍寺造路町20-27",
+  "lat": 35.015362,
+  "lng": 135.677887,
+  "coord_source": "gsi",
+  "nearest_hotel_ids": [],
+  "walk_min_from_hotel": null,
+  "price_band": "budget",
+  "hours_note": "Daily 10:00-17:30",
+  "reservation_needed": "no",
+  "reservation_url": null,
+  "solo_friendly": true,
+  "vegetarian_option": null,
+  "anime_ids": [],
+  "why_pick": "Cute Miffy-themed bakery and kitchen selling sakura-styled pastries and Kyoto-exclusive character souvenirs.",
+  "map_url": "https://www.google.com/maps/search/?api=1&query=%E3%81%BF%E3%81%A3%E3%81%B5%E3%81%83%E3%83%BC%E6%A1%9C%E3%81%8D%E3%81%A3%E3%81%A1%E3%82%93%20%E5%B5%90%E5%B1%B1%E5%BA%97&query_place_id=ChIJ8VlzFFwJAWARsKyK5lfQDyM"
+}

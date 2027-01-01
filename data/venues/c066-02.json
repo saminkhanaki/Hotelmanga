@@ -1,0 +1,37 @@
+{
+  "id": "c066-02",
+  "type": "venue",
+  "country": "JP",
+  "status": "verified",
+  "sources": [
+    {
+      "url": "https://x.com/Kokeshishokudo",
+      "supports": "Pages listed in source_urls (checked by Gemini web and Maps search).",
+      "accessed": "2027-01-01"
+    }
+  ],
+  "verified_by": "Samin",
+  "verified_on": "2027-01-01",
+  "updated": "2027-01-01",
+  "name_en": "Kokeshi Shokudo",
+  "name_jp": "こけし食堂",
+  "kind": "restaurant",
+  "cluster_id": "c066",
+  "google_place_id": "ChIJe5KJJtuViF8RJp01Rfvzuvg",
+  "address_jp": "宮城県気仙沼市田中前1丁目2-7",
+  "lat": 38.89325,
+  "lng": 141.562943,
+  "coord_source": "gsi",
+  "nearest_hotel_ids": [],
+  "walk_min_from_hotel": null,
+  "price_band": "budget",
+  "hours_note": "Mon, Sun 11:00-14:30; Thu-Sat 11:00-14:30, 17:00-19:30",
+  "closed_days": "Tue|Wed",
+  "reservation_needed": "no",
+  "reservation_url": null,
+  "solo_friendly": true,
+  "vegetarian_option": null,
+  "anime_ids": [],
+  "why_pick": "Long-standing local eatery near Kesennuma centre serving casual everyday plates.",
+  "map_url": "https://www.google.com/maps/search/?api=1&query=%E3%81%93%E3%81%91%E3%81%97%E9%A3%9F%E5%A0%82&query_place_id=ChIJe5KJJtuViF8RJp01Rfvzuvg"
+}

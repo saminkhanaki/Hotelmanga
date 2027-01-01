@@ -1,0 +1,39 @@
+{
+  "id": "kamo-to-negi-asakusa",
+  "type": "venue",
+  "country": "JP",
+  "status": "verified",
+  "sources": [
+    {
+      "url": "https://www.kamotonegi.com/",
+      "supports": "Pages listed in source_urls (checked by Gemini web and Maps search).",
+      "accessed": "2027-01-01"
+    }
+  ],
+  "verified_by": "Samin",
+  "verified_on": "2027-01-01",
+  "updated": "2027-01-01",
+  "name_en": "Kamo to Negi",
+  "name_jp": "鴨to葱",
+  "kind": "ramen",
+  "cluster_id": "c004",
+  "google_place_id": "ChIJhcWabwCPGGARisXRNMdI1Wc",
+  "address_jp": "東京都台東区雷門2丁目17-9",
+  "lat": 35.71085,
+  "lng": 139.795731,
+  "coord_source": "gsi",
+  "nearest_hotel_ids": [
+    "the-gate-hotel-kaminarimon-by-hulic",
+    "apa-hotel-asakusa-kaminarimon"
+  ],
+  "walk_min_from_hotel": null,
+  "price_band": "budget",
+  "hours_note": "open 24 hours",
+  "reservation_needed": "no",
+  "reservation_url": null,
+  "solo_friendly": true,
+  "vegetarian_option": null,
+  "anime_ids": [],
+  "why_pick": "Round-the-clock duck-and-scallion ramen right by Kaminarimon for late-night returns from Akihabara.",
+  "map_url": "https://www.google.com/maps/search/?api=1&query=%E9%B4%A8to%E8%91%B1&query_place_id=ChIJhcWabwCPGGARisXRNMdI1Wc"
+}

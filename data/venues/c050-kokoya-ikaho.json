@@ -1,0 +1,41 @@
+{
+  "id": "c050-kokoya-ikaho",
+  "type": "venue",
+  "country": "JP",
+  "status": "verified",
+  "sources": [
+    {
+      "url": "https://dacchism.com/culture/gourmet/ikaho-gourmet",
+      "supports": "Pages listed in source_urls (checked by Gemini web and Maps search).",
+      "accessed": "2027-01-01"
+    }
+  ],
+  "verified_by": "Samin",
+  "verified_on": "2027-01-01",
+  "updated": "2027-01-01",
+  "name_en": "Kokoya",
+  "name_jp": "処々や",
+  "kind": "street-food",
+  "cluster_id": "c050",
+  "google_place_id": "ChIJl3WDnnljHmARuc-I5UzuLGk",
+  "address_jp": "群馬県渋川市伊香保町伊香保10",
+  "lat": 36.494984,
+  "lng": 138.924347,
+  "coord_source": "gsi",
+  "nearest_hotel_ids": [
+    "ikaho-onsen-kokuya",
+    "mimatsukan",
+    "hotel-kogure"
+  ],
+  "walk_min_from_hotel": null,
+  "price_band": "budget",
+  "hours_note": "Mon-Tue, Fri-Sun 10:00-17:00",
+  "closed_days": "Wed|Thu",
+  "reservation_needed": "no",
+  "reservation_url": null,
+  "solo_friendly": true,
+  "vegetarian_option": null,
+  "anime_ids": [],
+  "why_pick": "Upper-step street-food stall known for Ikaho-yaki savory takoyaki-style balls.",
+  "map_url": "https://www.google.com/maps/search/?api=1&query=%E5%87%A6%E3%80%85%E3%82%84&query_place_id=ChIJl3WDnnljHmARuc-I5UzuLGk"
+}

@@ -1,0 +1,44 @@
+{
+  "id": "c046-yamaki",
+  "type": "venue",
+  "country": "JP",
+  "status": "verified",
+  "sources": [
+    {
+      "url": "http://daigo-yamaki.sakura.ne.jp/",
+      "supports": "Pages listed in source_urls (checked by Gemini web and Maps search).",
+      "accessed": "2027-01-01"
+    },
+    {
+      "url": "https://retty.me/area/PRE08/ARE55/SUB36604/STAN2127/",
+      "supports": "Pages listed in source_urls (checked by Gemini web and Maps search).",
+      "accessed": "2027-01-01"
+    }
+  ],
+  "verified_by": "Samin",
+  "verified_on": "2027-01-01",
+  "updated": "2027-01-01",
+  "name_en": "Yamaki",
+  "name_jp": "弥満喜",
+  "kind": "restaurant",
+  "cluster_id": "c046",
+  "google_place_id": "ChIJ6erPFnu_IWARAHzroGmLuQo",
+  "address_jp": "茨城県久慈郡大子町大子741",
+  "lat": 36.770229,
+  "lng": 140.355331,
+  "coord_source": "gsi",
+  "nearest_hotel_ids": [
+    "motomachi"
+  ],
+  "walk_min_from_hotel": null,
+  "price_band": "mid",
+  "hours_note": "11:00-15:00, 17:00-20:00",
+  "closed_days": "Wed",
+  "reservation_needed": "recommended",
+  "reservation_url": null,
+  "solo_friendly": true,
+  "vegetarian_option": null,
+  "anime_ids": [],
+  "why_pick": "Famous for rich Okukuji Shamo chicken oyakodon, giving anime travellers a hearty regional specialty within minutes of the station.",
+  "map_url": "https://www.google.com/maps/search/?api=1&query=%E5%BC%A5%E6%BA%80%E5%96%9C&query_place_id=ChIJ6erPFnu_IWARAHzroGmLuQo"
+}

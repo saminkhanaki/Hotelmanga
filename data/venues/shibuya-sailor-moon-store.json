@@ -1,0 +1,40 @@
+{
+  "id": "shibuya-sailor-moon-store",
+  "type": "venue",
+  "country": "JP",
+  "status": "verified",
+  "sources": [
+    {
+      "url": "https://www.kkday.com/en-sg/blog/55302/asia-japan-tokyo-shopping-spots-for-anime-fans",
+      "supports": "Pages listed in source_urls (checked by Gemini web and Maps search).",
+      "accessed": "2027-01-01"
+    }
+  ],
+  "verified_by": "Samin",
+  "verified_on": "2027-01-01",
+  "updated": "2027-01-01",
+  "name_en": "Sailor Moon Store",
+  "name_jp": "セーラームーンストア",
+  "kind": "shop-otaku",
+  "cluster_id": "c006",
+  "google_place_id": null,
+  "address_jp": "東京都渋谷区神宮前1-11-6 ラフォーレ原宿",
+  "lat": 35.668907,
+  "lng": 139.705551,
+  "coord_source": "gsi",
+  "nearest_hotel_ids": [
+    "trunk"
+  ],
+  "walk_min_from_hotel": null,
+  "price_band": "mid",
+  "hours_note": "11:00-20:00",
+  "reservation_needed": "no",
+  "reservation_url": null,
+  "solo_friendly": true,
+  "vegetarian_option": null,
+  "anime_ids": [
+    "sailor-moon"
+  ],
+  "why_pick": "Official Sailor Moon specialty store inside Laforet Harajuku selling apparel, accessories, bags, and cosmetics.",
+  "map_url": "https://www.google.com/maps/search/?api=1&query=%E3%82%BB%E3%83%BC%E3%83%A9%E3%83%BC%E3%83%A0%E3%83%BC%E3%83%B3%E3%82%B9%E3%83%88%E3%82%A2"
+}

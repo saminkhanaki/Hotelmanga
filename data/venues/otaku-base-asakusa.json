@@ -1,0 +1,39 @@
+{
+  "id": "otaku-base-asakusa",
+  "type": "venue",
+  "country": "JP",
+  "status": "verified",
+  "sources": [
+    {
+      "url": "https://www.google.com/maps/place//data=!4m2!3m1!1s0x60188f16cf0ac8a3:0xc02b314df9a055d2",
+      "supports": "Pages listed in source_urls (checked by Gemini web and Maps search).",
+      "accessed": "2027-01-01"
+    }
+  ],
+  "verified_by": "Samin",
+  "verified_on": "2027-01-01",
+  "updated": "2027-01-01",
+  "name_en": "OTAKU BASE ASAKUSA",
+  "name_jp": "OTAKU BASE ASAKUSA",
+  "kind": "shop-otaku",
+  "cluster_id": "c004",
+  "google_place_id": "ChIJo8gKzxaPGGAR0lWg-U0xK8A",
+  "address_jp": "東京都台東区浅草2丁目11-5",
+  "lat": 35.714111,
+  "lng": 139.792664,
+  "coord_source": "gsi",
+  "nearest_hotel_ids": [
+    "saunaland-asakusa",
+    "ryokan-asakusa-shigetsu"
+  ],
+  "walk_min_from_hotel": null,
+  "price_band": "mid",
+  "hours_note": "morning to late evening",
+  "reservation_needed": "no",
+  "reservation_url": null,
+  "solo_friendly": true,
+  "vegetarian_option": null,
+  "anime_ids": [],
+  "why_pick": "Dedicated anime and otaku merchandise shop in Asakusa open until 10:30 PM.",
+  "map_url": "https://www.google.com/maps/search/?api=1&query=OTAKU%20BASE%20ASAKUSA&query_place_id=ChIJo8gKzxaPGGAR0lWg-U0xK8A"
+}

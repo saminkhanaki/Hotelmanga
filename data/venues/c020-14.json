@@ -1,0 +1,44 @@
+{
+  "id": "c020-14",
+  "type": "venue",
+  "country": "JP",
+  "status": "verified",
+  "sources": [
+    {
+      "url": "https://www.instagram.com/slowcafe.hita/",
+      "supports": "Pages listed in source_urls (checked by Gemini web and Maps search).",
+      "accessed": "2027-01-01"
+    },
+    {
+      "url": "https://smile-pro.net/go-out/20103/",
+      "supports": "Pages listed in source_urls (checked by Gemini web and Maps search).",
+      "accessed": "2027-01-01"
+    }
+  ],
+  "verified_by": "Samin",
+  "verified_on": "2027-01-01",
+  "updated": "2027-01-01",
+  "name_en": "SLOW cafe",
+  "name_jp": "SLOW cafe（スローカフェ）",
+  "kind": "collab-cafe",
+  "cluster_id": "c020",
+  "google_place_id": "ChIJvTM8aotpQTURULmUUVepr28",
+  "address_jp": "大分県日田市丸山2丁目1-26",
+  "lat": 33.332623,
+  "lng": 130.937027,
+  "coord_source": "gsi",
+  "nearest_hotel_ids": [],
+  "walk_min_from_hotel": null,
+  "price_band": "budget",
+  "hours_note": "11:00-16:30",
+  "closed_days": "Mon",
+  "reservation_needed": "no",
+  "reservation_url": null,
+  "solo_friendly": true,
+  "vegetarian_option": null,
+  "anime_ids": [
+    "attack-on-titan"
+  ],
+  "why_pick": "Relaxed Hita cafe featured in local Attack on Titan pilgrimage routes, ideal for an afternoon break.",
+  "map_url": "https://www.google.com/maps/search/?api=1&query=SLOW%20cafe%EF%BC%88%E3%82%B9%E3%83%AD%E3%83%BC%E3%82%AB%E3%83%95%E3%82%A7%EF%BC%89&query_place_id=ChIJvTM8aotpQTURULmUUVepr28"
+}

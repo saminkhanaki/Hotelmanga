@@ -1,0 +1,42 @@
+{
+  "id": "c026-13",
+  "type": "venue",
+  "country": "JP",
+  "status": "verified",
+  "sources": [
+    {
+      "url": "https://www.instagram.com/sand_cafe.poteto/",
+      "supports": "Pages listed in source_urls (checked by Gemini web and Maps search).",
+      "accessed": "2027-01-01"
+    },
+    {
+      "url": "https://kumaon.kumamoto.jp/mifune-hureaihiroba",
+      "supports": "Pages listed in source_urls (checked by Gemini web and Maps search).",
+      "accessed": "2027-01-01"
+    }
+  ],
+  "verified_by": "Samin",
+  "verified_on": "2027-01-01",
+  "updated": "2027-01-01",
+  "name_en": "Poteto Sandwich Cafe",
+  "name_jp": "Poteto Sandwich Cafe",
+  "kind": "cafe",
+  "cluster_id": "c026",
+  "google_place_id": "ChIJn7KKtJjtQDURbc22pW8p3Bw",
+  "address_jp": "熊本県上益城郡御船町辺田見8-1",
+  "lat": 32.710693,
+  "lng": 130.803528,
+  "coord_source": "gsi",
+  "nearest_hotel_ids": [],
+  "walk_min_from_hotel": null,
+  "price_band": "budget",
+  "hours_note": "11:00-17:30",
+  "closed_days": "Mon",
+  "reservation_needed": "no",
+  "reservation_url": null,
+  "solo_friendly": true,
+  "vegetarian_option": null,
+  "anime_ids": [],
+  "why_pick": "Takeout-friendly sandwich cafe right by Brook Statue, ideal for a park picnic.",
+  "map_url": "https://www.google.com/maps/search/?api=1&query=Poteto%20Sandwich%20Cafe&query_place_id=ChIJn7KKtJjtQDURbc22pW8p3Bw"
+}

@@ -1,0 +1,38 @@
+{
+  "id": "c033-007",
+  "type": "venue",
+  "country": "JP",
+  "status": "verified",
+  "sources": [
+    {
+      "url": "https://www.yufuin-wasaku.com/",
+      "supports": "Pages listed in source_urls (checked by Gemini web and Maps search).",
+      "accessed": "2027-01-01"
+    }
+  ],
+  "verified_by": "Samin",
+  "verified_on": "2027-01-01",
+  "updated": "2027-01-01",
+  "name_en": "Takeo",
+  "name_jp": "たけお",
+  "kind": "restaurant",
+  "cluster_id": "c033",
+  "google_place_id": null,
+  "address_jp": "大分県由布市湯布院町川上2931-4",
+  "lat": null,
+  "lng": null,
+  "coord_source": "none",
+  "nearest_hotel_ids": [],
+  "walk_min_from_hotel": null,
+  "price_band": "mid",
+  "hours_note": "11:30-14:00, 17:00-19:00",
+  "reservation_needed": "no",
+  "reservation_url": null,
+  "solo_friendly": true,
+  "vegetarian_option": null,
+  "anime_ids": [
+    "suzume"
+  ],
+  "why_pick": "Quiet sit-down dining option in the broader Yufu municipal area.",
+  "map_url": "https://www.google.com/maps/search/?api=1&query=%E3%81%9F%E3%81%91%E3%81%8A"
+}

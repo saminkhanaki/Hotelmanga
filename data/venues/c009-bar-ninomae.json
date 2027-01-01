@@ -1,0 +1,38 @@
+{
+  "id": "c009-bar-ninomae",
+  "type": "venue",
+  "country": "JP",
+  "status": "verified",
+  "sources": [
+    {
+      "url": "https://www.instagram.com/bar.ninomae",
+      "supports": "Pages listed in source_urls (checked by Gemini web and Maps search).",
+      "accessed": "2027-01-01"
+    }
+  ],
+  "verified_by": "Samin",
+  "verified_on": "2027-01-01",
+  "updated": "2027-01-01",
+  "name_en": "Bar NINOMAE / Guesthouse HANAOKA",
+  "kind": "bar",
+  "cluster_id": "c009",
+  "google_place_id": "ChIJvRPnzRyhAmARtdAIzLXHcLg",
+  "address_jp": "岐阜県飛騨市古川町殿町7-20",
+  "lat": 36.23526,
+  "lng": 137.187637,
+  "coord_source": "gsi",
+  "nearest_hotel_ids": [
+    "hida-tomoe-hotel"
+  ],
+  "walk_min_from_hotel": null,
+  "price_band": "mid",
+  "hours_note": "Fri-Sat 20:00-24:00",
+  "closed_days": "Mon-Thu, Sun",
+  "reservation_needed": "no",
+  "reservation_url": null,
+  "solo_friendly": true,
+  "vegetarian_option": null,
+  "anime_ids": [],
+  "why_pick": "Intimate weekend bar inside Guesthouse HANAOKA for a friendly late drink in town.",
+  "map_url": "https://www.google.com/maps/search/?api=1&query=Bar%20NINOMAE%20%2F%20Guesthouse%20HANAOKA&query_place_id=ChIJvRPnzRyhAmARtdAIzLXHcLg"
+}

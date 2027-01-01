@@ -1,0 +1,41 @@
+{
+  "id": "c011-v010",
+  "type": "venue",
+  "country": "JP",
+  "status": "verified",
+  "sources": [
+    {
+      "url": "https://www.carnet-chichibu.com/",
+      "supports": "Pages listed in source_urls (checked by Gemini web and Maps search).",
+      "accessed": "2027-01-01"
+    }
+  ],
+  "verified_by": "Samin",
+  "verified_on": "2027-01-01",
+  "updated": "2027-01-01",
+  "name_en": "Cafe Carnet",
+  "name_jp": "カフェ カルネ",
+  "kind": "cafe",
+  "cluster_id": "c011",
+  "google_place_id": "ChIJsRbXzX_JHmARzm_CbdaSJYc",
+  "address_jp": "埼玉県秩父市番場町18-7",
+  "lat": 35.99416,
+  "lng": 139.084,
+  "coord_source": "gsi",
+  "nearest_hotel_ids": [
+    "hotel-38114383"
+  ],
+  "walk_min_from_hotel": null,
+  "price_band": "budget",
+  "hours_note": "Mon-Wed/Fri-Sun 10:00-18:00",
+  "closed_days": "Thu",
+  "reservation_needed": "no",
+  "reservation_url": null,
+  "solo_friendly": true,
+  "vegetarian_option": null,
+  "anime_ids": [
+    "anohana"
+  ],
+  "why_pick": "Charming coffee stop directly on Banba-dori with a calm vibe for solo anime pilgrims.",
+  "map_url": "https://www.google.com/maps/search/?api=1&query=%E3%82%AB%E3%83%95%E3%82%A7%20%E3%82%AB%E3%83%AB%E3%83%8D&query_place_id=ChIJsRbXzX_JHmARzm_CbdaSJYc"
+}

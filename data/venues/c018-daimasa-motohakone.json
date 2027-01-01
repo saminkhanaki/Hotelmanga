@@ -1,0 +1,39 @@
+{
+  "id": "c018-daimasa-motohakone",
+  "type": "venue",
+  "country": "JP",
+  "status": "verified",
+  "sources": [
+    {
+      "url": "https://instagram.com/daimasa_motohakone",
+      "supports": "Pages listed in source_urls (checked by Gemini web and Maps search).",
+      "accessed": "2027-01-01"
+    }
+  ],
+  "verified_by": "Samin",
+  "verified_on": "2027-01-01",
+  "updated": "2027-01-01",
+  "name_en": "Daimasa Motohakone",
+  "name_jp": "大政 元箱根",
+  "kind": "restaurant",
+  "cluster_id": "c018",
+  "google_place_id": "ChIJl9MsdeKZGWARXQILm7fP2ck",
+  "address_jp": "神奈川県足柄下郡箱根町元箱根65-2",
+  "lat": 35.203918,
+  "lng": 139.030334,
+  "coord_source": "gsi",
+  "nearest_hotel_ids": [
+    "hakone-shichifukusou"
+  ],
+  "walk_min_from_hotel": null,
+  "price_band": "mid",
+  "hours_note": "Mon-Sat 11:30-15:00",
+  "closed_days": "Sun",
+  "reservation_needed": "no",
+  "reservation_url": null,
+  "solo_friendly": true,
+  "vegetarian_option": null,
+  "anime_ids": [],
+  "why_pick": "Highly rated small local restaurant in central Motohakone ideal for a relaxed midday Japanese meal.",
+  "map_url": "https://www.google.com/maps/search/?api=1&query=%E5%A4%A7%E6%94%BF%20%E5%85%83%E7%AE%B1%E6%A0%B9&query_place_id=ChIJl9MsdeKZGWARXQILm7fP2ck"
+}

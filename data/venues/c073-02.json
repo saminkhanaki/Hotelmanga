@@ -1,0 +1,41 @@
+{
+  "id": "c073-02",
+  "type": "venue",
+  "country": "JP",
+  "status": "verified",
+  "sources": [
+    {
+      "url": "https://www.hida-kankou.jp/spot/372",
+      "supports": "Pages listed in source_urls (checked by Gemini web and Maps search).",
+      "accessed": "2027-01-01"
+    },
+    {
+      "url": "https://www.kankou-gifu.jp/spot/detail_6684.html",
+      "supports": "Pages listed in source_urls (checked by Gemini web and Maps search).",
+      "accessed": "2027-01-01"
+    }
+  ],
+  "verified_by": "Samin",
+  "verified_on": "2027-01-01",
+  "updated": "2027-01-01",
+  "name_en": "FabCafe Hida",
+  "name_jp": "FabCafe Hida",
+  "kind": "cafe",
+  "cluster_id": "c073",
+  "google_place_id": null,
+  "address_jp": "岐阜県飛騨市古川町弐之町6-17",
+  "lat": null,
+  "lng": null,
+  "coord_source": "none",
+  "nearest_hotel_ids": [],
+  "walk_min_from_hotel": null,
+  "price_band": "mid",
+  "hours_note": "Mon-Sun 11:00-16:00",
+  "reservation_needed": "recommended",
+  "reservation_url": null,
+  "solo_friendly": true,
+  "vegetarian_option": null,
+  "anime_ids": [],
+  "why_pick": "Renovated kominka cafe and creative space in Hida-Furukawa offering craft drinks and workshops.",
+  "map_url": "https://www.google.com/maps/search/?api=1&query=FabCafe%20Hida"
+}

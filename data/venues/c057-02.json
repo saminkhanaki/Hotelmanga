@@ -1,0 +1,46 @@
+{
+  "id": "c057-02",
+  "type": "venue",
+  "country": "JP",
+  "status": "verified",
+  "sources": [
+    {
+      "url": "https://toretore.com/sushi/",
+      "supports": "Pages listed in source_urls (checked by Gemini web and Maps search).",
+      "accessed": "2027-01-01"
+    },
+    {
+      "url": "https://www.nankishirahama.jp/spot/637/",
+      "supports": "Pages listed in source_urls (checked by Gemini web and Maps search).",
+      "accessed": "2027-01-01"
+    }
+  ],
+  "verified_by": "Samin",
+  "verified_on": "2027-01-01",
+  "updated": "2027-01-01",
+  "name_en": "Kaisen Sushi Toretore Ichiba",
+  "name_jp": "海鮮寿司とれとれ市場",
+  "kind": "conveyor-sushi",
+  "cluster_id": "c057",
+  "google_place_id": "ChIJ19kdJhykB2AR6hqnpRGWjZU",
+  "address_jp": "和歌山県西牟婁郡白浜町堅田2523-1",
+  "lat": 33.680492,
+  "lng": 135.377899,
+  "coord_source": "gsi",
+  "nearest_hotel_ids": [
+    "toretore-village-nanki-shirahama"
+  ],
+  "walk_min_from_hotel": null,
+  "price_band": "mid",
+  "hours_note": "Mon-Sun 11:00-21:15",
+  "closed_days": "Wed",
+  "reservation_needed": "no",
+  "reservation_url": null,
+  "solo_friendly": true,
+  "vegetarian_option": null,
+  "anime_ids": [
+    "laid-back-camp"
+  ],
+  "why_pick": "Fast counter-friendly sushi stop near Toretore Village for solo anime travelers craving fresh coastal fare.",
+  "map_url": "https://www.google.com/maps/search/?api=1&query=%E6%B5%B7%E9%AE%AE%E5%AF%BF%E5%8F%B8%E3%81%A8%E3%82%8C%E3%81%A8%E3%82%8C%E5%B8%82%E5%A0%B4&query_place_id=ChIJ19kdJhykB2AR6hqnpRGWjZU"
+}

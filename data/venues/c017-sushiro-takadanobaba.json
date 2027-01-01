@@ -1,0 +1,36 @@
+{
+  "id": "c017-sushiro-takadanobaba",
+  "type": "venue",
+  "country": "JP",
+  "status": "verified",
+  "sources": [
+    {
+      "url": "https://www.akindo-sushiro.co.jp/shop/detail.php",
+      "supports": "Pages listed in source_urls (checked by Gemini web and Maps search).",
+      "accessed": "2027-01-01"
+    }
+  ],
+  "verified_by": "Samin",
+  "verified_on": "2027-01-01",
+  "updated": "2027-01-01",
+  "name_en": "Sushiro BIGBOX Takadanobaba",
+  "name_jp": "スシロー BIGBOX高田馬場店",
+  "kind": "conveyor-sushi",
+  "cluster_id": "c017",
+  "google_place_id": "ChIJ51GJHSeNGGARS-KIeUk0Gi4",
+  "address_jp": "東京都新宿区高田馬場１丁目３５−３ BIGBOX高田馬場 9階",
+  "lat": 35.712494,
+  "lng": 139.703873,
+  "coord_source": "gsi",
+  "nearest_hotel_ids": [],
+  "walk_min_from_hotel": null,
+  "price_band": "budget",
+  "hours_note": "11:00-23:00 (Sat-Sun 10:30-23:00)",
+  "reservation_needed": "no",
+  "reservation_url": null,
+  "solo_friendly": true,
+  "vegetarian_option": null,
+  "anime_ids": [],
+  "why_pick": "Convenient BIGBOX conveyor-belt sushi stop with tablet ordering and budget-friendly plates.",
+  "map_url": "https://www.google.com/maps/search/?api=1&query=%E3%82%B9%E3%82%B7%E3%83%AD%E3%83%BC%20BIGBOX%E9%AB%98%E7%94%B0%E9%A6%AC%E5%A0%B4%E5%BA%97&query_place_id=ChIJ51GJHSeNGGARS-KIeUk0Gi4"
+}

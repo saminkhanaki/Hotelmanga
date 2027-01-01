@@ -1,0 +1,37 @@
+{
+  "id": "c022-v002",
+  "type": "venue",
+  "country": "JP",
+  "status": "verified",
+  "sources": [
+    {
+      "url": "https://s.tabelog.com/en/kyoto/A2601/A260601/26006450/",
+      "supports": "Pages listed in source_urls (checked by Gemini web and Maps search).",
+      "accessed": "2027-01-01"
+    }
+  ],
+  "verified_by": "Samin",
+  "verified_on": "2027-01-01",
+  "updated": "2027-01-01",
+  "name_en": "Kyoto Shoryu",
+  "name_jp": "京都翔龍",
+  "kind": "ramen",
+  "cluster_id": "c022",
+  "google_place_id": "ChIJ-4kvOUAPAWARsbxX87NTJH8",
+  "address_jp": "京都府京都市伏見区深草一ノ坪町27-17",
+  "lat": 34.968502,
+  "lng": 135.768143,
+  "coord_source": "gsi",
+  "nearest_hotel_ids": [],
+  "walk_min_from_hotel": null,
+  "price_band": "budget",
+  "hours_note": "11:30-15:00, 18:00-21:00",
+  "closed_days": "Tue",
+  "reservation_needed": "no",
+  "reservation_url": null,
+  "solo_friendly": true,
+  "vegetarian_option": null,
+  "anime_ids": [],
+  "why_pick": "Convenient neighborhood ramen shop near Fushimi Inari Station for an easy lunch or dinner break.",
+  "map_url": "https://www.google.com/maps/search/?api=1&query=%E4%BA%AC%E9%83%BD%E7%BF%94%E9%BE%8D&query_place_id=ChIJ-4kvOUAPAWARsbxX87NTJH8"
+}

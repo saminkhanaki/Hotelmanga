@@ -1,0 +1,40 @@
+{
+  "id": "c057-06",
+  "type": "venue",
+  "country": "JP",
+  "status": "verified",
+  "sources": [
+    {
+      "url": "https://www.makotofood.co.jp/location/",
+      "supports": "Pages listed in source_urls (checked by Gemini web and Maps search).",
+      "accessed": "2027-01-01"
+    }
+  ],
+  "verified_by": "Samin",
+  "verified_on": "2027-01-01",
+  "updated": "2027-01-01",
+  "name_en": "Nakau Shirahama",
+  "name_jp": "なか卯 白浜店",
+  "kind": "restaurant",
+  "cluster_id": "c057",
+  "google_place_id": "ChIJLZvqLUGhB2ARAli0x8glgvM",
+  "address_jp": "和歌山県西牟婁郡白浜町3122-4",
+  "lat": null,
+  "lng": null,
+  "coord_source": "none",
+  "nearest_hotel_ids": [
+    "shirahama-no-yado-ran"
+  ],
+  "walk_min_from_hotel": null,
+  "price_band": "budget",
+  "hours_note": "Mon-Sun 10:30-21:00",
+  "reservation_needed": "no",
+  "reservation_url": null,
+  "solo_friendly": true,
+  "vegetarian_option": null,
+  "anime_ids": [
+    "laid-back-camp"
+  ],
+  "why_pick": "Reliable ticket-style donburi and udon counter for budget-minded solo travelers.",
+  "map_url": "https://www.google.com/maps/search/?api=1&query=%E3%81%AA%E3%81%8B%E5%8D%AF%20%E7%99%BD%E6%B5%9C%E5%BA%97&query_place_id=ChIJLZvqLUGhB2ARAli0x8glgvM"
+}

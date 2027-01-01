@@ -1,0 +1,45 @@
+{
+  "id": "c050-cafe-sen-ikaho",
+  "type": "venue",
+  "country": "JP",
+  "status": "verified",
+  "sources": [
+    {
+      "url": "https://gh6u900.gorp.jp/",
+      "supports": "Pages listed in source_urls (checked by Gemini web and Maps search).",
+      "accessed": "2027-01-01"
+    },
+    {
+      "url": "https://wa-gokoro.jp/news/tourism-japanese-hot-springs-1082/",
+      "supports": "Pages listed in source_urls (checked by Gemini web and Maps search).",
+      "accessed": "2027-01-01"
+    }
+  ],
+  "verified_by": "Samin",
+  "verified_on": "2027-01-01",
+  "updated": "2027-01-01",
+  "name_en": "Cafe Sen",
+  "name_jp": "茶楼 千",
+  "kind": "cafe",
+  "cluster_id": "c050",
+  "google_place_id": "ChIJ5_yKH0ZjHmARCO67YP0LdRw",
+  "address_jp": "群馬県渋川市伊香保町伊香保12",
+  "lat": 36.496384,
+  "lng": 138.916794,
+  "coord_source": "gsi",
+  "nearest_hotel_ids": [
+    "ikaho-onsen-kokuya",
+    "mimatsukan",
+    "hotel-kogure"
+  ],
+  "walk_min_from_hotel": null,
+  "price_band": "budget",
+  "hours_note": "Mon-Sun 10:00-17:00",
+  "reservation_needed": "no",
+  "reservation_url": null,
+  "solo_friendly": true,
+  "vegetarian_option": null,
+  "anime_ids": [],
+  "why_pick": "Stylish Japanese cafe near the top of the steps famous for customizable soft-serve ice cream and matcha treats.",
+  "map_url": "https://www.google.com/maps/search/?api=1&query=%E8%8C%B6%E6%A5%BC%20%E5%8D%83&query_place_id=ChIJ5_yKH0ZjHmARCO67YP0LdRw"
+}

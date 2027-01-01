@@ -1,0 +1,36 @@
+{
+  "id": "c027-13",
+  "type": "venue",
+  "country": "JP",
+  "status": "verified",
+  "sources": [
+    {
+      "url": "https://tsurukamedo.jp/",
+      "supports": "Pages listed in source_urls (checked by Gemini web and Maps search).",
+      "accessed": "2027-01-01"
+    }
+  ],
+  "verified_by": "Samin",
+  "verified_on": "2027-01-01",
+  "updated": "2027-01-01",
+  "name_en": "Tsurukamedo Nisshin",
+  "name_jp": "鶴亀堂 日進店",
+  "kind": "ramen",
+  "cluster_id": "c027",
+  "google_place_id": "ChIJQclXMj5kA2ARNk-6jlAzQVw",
+  "address_jp": "愛知県日進市岩崎町大廻間2-1",
+  "lat": null,
+  "lng": null,
+  "coord_source": "none",
+  "nearest_hotel_ids": [],
+  "walk_min_from_hotel": null,
+  "price_band": "budget",
+  "hours_note": "Weekdays 11:00-14:00, 18:00-21:00; Weekends 11:00-21:00",
+  "reservation_needed": "no",
+  "reservation_url": null,
+  "solo_friendly": true,
+  "vegetarian_option": null,
+  "anime_ids": [],
+  "why_pick": "Popular local Hakata-style tonkotsu ramen shop a short ride from Nagakute with rich broth and fast counter service.",
+  "map_url": "https://www.google.com/maps/search/?api=1&query=%E9%B6%B4%E4%BA%80%E5%A0%82%20%E6%97%A5%E9%80%B2%E5%BA%97&query_place_id=ChIJQclXMj5kA2ARNk-6jlAzQVw"
+}

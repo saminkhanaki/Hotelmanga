@@ -1,0 +1,41 @@
+{
+  "id": "c054-05",
+  "type": "venue",
+  "country": "JP",
+  "status": "verified",
+  "sources": [
+    {
+      "url": "http://www.hanabishi-web.jp/",
+      "supports": "Pages listed in source_urls (checked by Gemini web and Maps search).",
+      "accessed": "2027-01-01"
+    },
+    {
+      "url": "https://koya36.com/en/gastronomy_shopping/",
+      "supports": "Pages listed in source_urls (checked by Gemini web and Maps search).",
+      "accessed": "2027-01-01"
+    }
+  ],
+  "verified_by": "Samin",
+  "verified_on": "2027-01-01",
+  "updated": "2027-01-01",
+  "name_en": "Hanabishi",
+  "name_jp": "花菱",
+  "kind": "restaurant",
+  "cluster_id": "c054",
+  "google_place_id": null,
+  "address_jp": "和歌山県伊都郡高野町高野山769",
+  "lat": 34.212765,
+  "lng": 135.586945,
+  "coord_source": "gsi",
+  "nearest_hotel_ids": [],
+  "walk_min_from_hotel": null,
+  "price_band": "premium",
+  "hours_note": "Mon-Sun 11:00-18:00",
+  "reservation_needed": "yes",
+  "reservation_url": null,
+  "solo_friendly": true,
+  "vegetarian_option": null,
+  "anime_ids": [],
+  "why_pick": "Long-established shojin ryori (temple cuisine) restaurant.",
+  "map_url": "https://www.google.com/maps/search/?api=1&query=%E8%8A%B1%E8%8F%B1"
+}

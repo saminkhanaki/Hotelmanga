@@ -1,0 +1,40 @@
+{
+  "id": "ramen-san",
+  "type": "venue",
+  "country": "JP",
+  "status": "verified",
+  "sources": [
+    {
+      "url": "https://www.google.com/maps/place//data=!4m2!3m1!1s0x6002bb8918a6a743:0x7113b1d77fb263f2?entry=gemini&utm_source=gemini&utm_campaign=gem-default",
+      "supports": "Maps listing proves address, hours, and closed day",
+      "accessed": "2027-01-01"
+    }
+  ],
+  "verified_by": "Samin",
+  "verified_on": "2027-01-01",
+  "updated": "2027-01-01",
+  "name_en": "らぁ麺 燦",
+  "name_jp": "らぁ麺 燦",
+  "kind": "ramen",
+  "cluster_id": "c002",
+  "google_place_id": "ChIJQ6emGIm7AmAR8mOyf9exE3E",
+  "address_jp": "岐阜県高山市朝日町53-6",
+  "lat": 36.143005,
+  "lng": 137.256012,
+  "coord_source": "gsi",
+  "nearest_hotel_ids": [
+    "hotel-alpha-one-takayama",
+    "hotel-51371237"
+  ],
+  "walk_min_from_hotel": 6,
+  "price_band": "budget",
+  "hours_note": "lunch and dinner",
+  "closed_days": "Wednesdays",
+  "reservation_needed": "no",
+  "reservation_url": null,
+  "solo_friendly": true,
+  "vegetarian_option": null,
+  "anime_ids": [],
+  "why_pick": "Highly rated local ramen stop near central Takayama for a quick bowl between sightseeing.",
+  "map_url": "https://www.google.com/maps/search/?api=1&query=%E3%82%89%E3%81%81%E9%BA%BA%20%E7%87%A6&query_place_id=ChIJQ6emGIm7AmAR8mOyf9exE3E"
+}

@@ -1,0 +1,36 @@
+{
+  "id": "c030-sakabar-kame",
+  "type": "venue",
+  "country": "JP",
+  "status": "verified",
+  "sources": [
+    {
+      "url": "https://sakabar-kame.jimdosite.com/",
+      "supports": "Pages listed in source_urls (checked by Gemini web and Maps search).",
+      "accessed": "2027-01-01"
+    }
+  ],
+  "verified_by": "Samin",
+  "verified_on": "2027-01-01",
+  "updated": "2027-01-01",
+  "name_en": "Sakabar Kame",
+  "name_jp": "酒Bar 亀",
+  "kind": "bar",
+  "cluster_id": "c030",
+  "google_place_id": "ChIJT2PpTsHJGGAR0tlsYxzfd5k",
+  "address_jp": "埼玉県久喜市久喜中央3-1-62",
+  "lat": 36.066399,
+  "lng": 139.675018,
+  "coord_source": "gsi",
+  "nearest_hotel_ids": [],
+  "walk_min_from_hotel": null,
+  "price_band": "mid",
+  "hours_note": "Mon-Sun 19:00-01:00",
+  "reservation_needed": "no",
+  "reservation_url": null,
+  "solo_friendly": true,
+  "vegetarian_option": null,
+  "anime_ids": [],
+  "why_pick": "Friendly late-night bar in central Kuki open every day until 1 AM.",
+  "map_url": "https://www.google.com/maps/search/?api=1&query=%E9%85%92Bar%20%E4%BA%80&query_place_id=ChIJT2PpTsHJGGAR0tlsYxzfd5k"
+}

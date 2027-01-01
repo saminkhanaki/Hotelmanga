@@ -1,0 +1,39 @@
+{
+  "id": "c065-08",
+  "type": "venue",
+  "country": "JP",
+  "status": "verified",
+  "sources": [
+    {
+      "url": "https://www.saint-marc-hd.com/kurashiki/shop/35/",
+      "supports": "Pages listed in source_urls (checked by Gemini web and Maps search).",
+      "accessed": "2027-01-01"
+    }
+  ],
+  "verified_by": "Samin",
+  "verified_on": "2027-01-01",
+  "updated": "2027-01-01",
+  "name_en": "Kurashiki Coffee Lusca Hiratsuka",
+  "name_jp": "倉式珈琲店 ラスカ平塚",
+  "kind": "cafe",
+  "cluster_id": "c065",
+  "google_place_id": "ChIJKRKEfCStGWARmj07WCakwXc",
+  "address_jp": "神奈川県平塚市宝町1-1 ラスカ平塚 2F",
+  "lat": 35.328316,
+  "lng": 139.350952,
+  "coord_source": "gsi",
+  "nearest_hotel_ids": [
+    "toyoko-inn-shonan-hiratsuka-eki-kita-guchi-no-1",
+    "toyoko-inn-shonan-hiratsuka-eki-kita-guchi-no-2"
+  ],
+  "walk_min_from_hotel": null,
+  "price_band": "budget",
+  "hours_note": "Mon-Sun 10:00-20:00",
+  "reservation_needed": "no",
+  "reservation_url": null,
+  "solo_friendly": true,
+  "vegetarian_option": null,
+  "anime_ids": [],
+  "why_pick": "Easy station-connected siphon coffee cafe for daytime breaks.",
+  "map_url": "https://www.google.com/maps/search/?api=1&query=%E5%80%89%E5%BC%8F%E7%8F%88%E7%90%B2%E5%BA%97%20%E3%83%A9%E3%82%B9%E3%82%AB%E5%B9%B3%E5%A1%9A&query_place_id=ChIJKRKEfCStGWARmj07WCakwXc"
+}

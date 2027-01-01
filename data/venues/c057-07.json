@@ -1,0 +1,46 @@
+{
+  "id": "c057-07",
+  "type": "venue",
+  "country": "JP",
+  "status": "verified",
+  "sources": [
+    {
+      "url": "https://izakayamon.com/",
+      "supports": "Pages listed in source_urls (checked by Gemini web and Maps search).",
+      "accessed": "2027-01-01"
+    },
+    {
+      "url": "https://www.nap-camp.com/mag/24593",
+      "supports": "Pages listed in source_urls (checked by Gemini web and Maps search).",
+      "accessed": "2027-01-01"
+    }
+  ],
+  "verified_by": "Samin",
+  "verified_on": "2027-01-01",
+  "updated": "2027-01-01",
+  "name_en": "IZAKAYA Mon",
+  "name_jp": "IZAKAYAもん",
+  "kind": "izakaya",
+  "cluster_id": "c057",
+  "google_place_id": "ChIJh48VYhuhB2AR8oo_jyAqI5o",
+  "address_jp": "和歌山県西牟婁郡白浜町1570-1",
+  "lat": null,
+  "lng": null,
+  "coord_source": "none",
+  "nearest_hotel_ids": [
+    "hotel-sun-resort-shirahama"
+  ],
+  "walk_min_from_hotel": null,
+  "price_band": "mid",
+  "hours_note": "Mon-Sun 17:00-21:30",
+  "closed_days": "Mon",
+  "reservation_needed": "recommended",
+  "reservation_url": null,
+  "solo_friendly": true,
+  "vegetarian_option": null,
+  "anime_ids": [
+    "laid-back-camp"
+  ],
+  "why_pick": "Compact Shirahama izakaya serving local seafood and beef plates for evening wind-downs.",
+  "map_url": "https://www.google.com/maps/search/?api=1&query=IZAKAYA%E3%82%82%E3%82%93&query_place_id=ChIJh48VYhuhB2AR8oo_jyAqI5o"
+}

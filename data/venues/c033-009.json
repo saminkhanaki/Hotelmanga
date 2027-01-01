@@ -1,0 +1,39 @@
+{
+  "id": "c033-009",
+  "type": "venue",
+  "country": "JP",
+  "status": "verified",
+  "sources": [
+    {
+      "url": "https://www.instagram.com/kazenooka_yufu/",
+      "supports": "Pages listed in source_urls (checked by Gemini web and Maps search).",
+      "accessed": "2027-01-01"
+    }
+  ],
+  "verified_by": "Samin",
+  "verified_on": "2027-01-01",
+  "updated": "2027-01-01",
+  "name_en": "Kaze no Oka Cafe",
+  "name_jp": "風の丘 カフェ",
+  "kind": "cafe",
+  "cluster_id": "c033",
+  "google_place_id": null,
+  "address_jp": "大分県由布市湯布院町川上2485-3",
+  "lat": null,
+  "lng": null,
+  "coord_source": "none",
+  "nearest_hotel_ids": [],
+  "walk_min_from_hotel": null,
+  "price_band": "budget",
+  "hours_note": "09:00-16:00",
+  "closed_days": "Tue",
+  "reservation_needed": "no",
+  "reservation_url": null,
+  "solo_friendly": true,
+  "vegetarian_option": null,
+  "anime_ids": [
+    "suzume"
+  ],
+  "why_pick": "Scenic hillside cafe break on a broader Yufu anime-route detour.",
+  "map_url": "https://www.google.com/maps/search/?api=1&query=%E9%A2%A8%E3%81%AE%E4%B8%98%20%E3%82%AB%E3%83%95%E3%82%A7"
+}

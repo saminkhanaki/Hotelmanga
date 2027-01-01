@@ -1,0 +1,36 @@
+{
+  "id": "musashi-sushi",
+  "type": "venue",
+  "country": "JP",
+  "status": "verified",
+  "sources": [
+    {
+      "url": "https://sushinomusashi.com/",
+      "supports": "Pages listed in source_urls (checked by Gemini web and Maps search).",
+      "accessed": "2027-01-01"
+    }
+  ],
+  "verified_by": "Samin",
+  "verified_on": "2027-01-01",
+  "updated": "2027-01-01",
+  "name_en": "Musashi Sushi",
+  "name_jp": "回転寿し むさし 三条本店",
+  "kind": "conveyor-sushi",
+  "cluster_id": "c014",
+  "google_place_id": "ChIJE7K8AJMIAWARFvW9Xldtpbc",
+  "address_jp": "〒604-8005 京都府京都市中京区恵比須町440",
+  "lat": 35.009235,
+  "lng": 135.768784,
+  "coord_source": "gsi",
+  "nearest_hotel_ids": [],
+  "walk_min_from_hotel": null,
+  "price_band": "budget",
+  "hours_note": "Mon-Sun 11:00-21:20",
+  "reservation_needed": "no",
+  "reservation_url": null,
+  "solo_friendly": true,
+  "vegetarian_option": null,
+  "anime_ids": [],
+  "why_pick": "Longstanding local conveyor-belt sushi spot with fast counter turnover and English-friendly ordering in central Kyoto.",
+  "map_url": "https://www.google.com/maps/search/?api=1&query=%E5%9B%9E%E8%BB%A2%E5%AF%BF%E3%81%97%20%E3%82%80%E3%81%95%E3%81%97%20%E4%B8%89%E6%9D%A1%E6%9C%AC%E5%BA%97&query_place_id=ChIJE7K8AJMIAWARFvW9Xldtpbc"
+}

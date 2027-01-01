@@ -1,0 +1,40 @@
+{
+  "id": "c069-09",
+  "type": "venue",
+  "country": "JP",
+  "status": "verified",
+  "sources": [
+    {
+      "url": "https://www.instagram.com/bubble_cafe__bbc/",
+      "supports": "Pages listed in source_urls (checked by Gemini web and Maps search).",
+      "accessed": "2027-01-01"
+    }
+  ],
+  "verified_by": "Samin",
+  "verified_on": "2027-01-01",
+  "updated": "2027-01-01",
+  "name_en": "BUBBLE CAFE",
+  "name_jp": "バブルカフェ",
+  "kind": "cafe",
+  "cluster_id": "c069",
+  "google_place_id": "ChIJO_hS2EGBQzURliVzKmI4d5U",
+  "address_jp": "山口県宇部市松島町11-22",
+  "lat": 33.95657,
+  "lng": 131.244781,
+  "coord_source": "gsi",
+  "nearest_hotel_ids": [
+    "international-hotel-ube",
+    "business-hotel-access"
+  ],
+  "walk_min_from_hotel": null,
+  "price_band": "budget",
+  "hours_note": "Mon, Thu, Sun 11:00-19:00; Fri-Sat 11:00-22:00",
+  "closed_days": "Tue|Wed",
+  "reservation_needed": "no",
+  "reservation_url": null,
+  "solo_friendly": true,
+  "vegetarian_option": null,
+  "anime_ids": [],
+  "why_pick": "Casual Matsushimacho cafe with extended weekend evenings.",
+  "map_url": "https://www.google.com/maps/search/?api=1&query=%E3%83%90%E3%83%96%E3%83%AB%E3%82%AB%E3%83%95%E3%82%A7&query_place_id=ChIJO_hS2EGBQzURliVzKmI4d5U"
+}

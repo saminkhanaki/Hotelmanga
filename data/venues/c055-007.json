@@ -1,0 +1,37 @@
+{
+  "id": "c055-007",
+  "type": "venue",
+  "country": "JP",
+  "status": "verified",
+  "sources": [
+    {
+      "url": "https://www.instagram.com/a_hama_syokudo/",
+      "supports": "Pages listed in source_urls (checked by Gemini web and Maps search).",
+      "accessed": "2027-01-01"
+    }
+  ],
+  "verified_by": "Samin",
+  "verified_on": "2027-01-01",
+  "updated": "2027-01-01",
+  "name_en": "A-Hama Shokudo",
+  "name_jp": "あーはま食堂",
+  "kind": "restaurant",
+  "cluster_id": "c055",
+  "google_place_id": null,
+  "address_jp": "東京都大島町岡田1番地",
+  "lat": null,
+  "lng": null,
+  "coord_source": "none",
+  "nearest_hotel_ids": [],
+  "walk_min_from_hotel": null,
+  "price_band": "mid",
+  "hours_note": "Sun 11:00-14:00",
+  "closed_days": "Mon|Tue|Wed|Thu|Fri|Sat",
+  "reservation_needed": "no",
+  "reservation_url": null,
+  "solo_friendly": true,
+  "vegetarian_option": null,
+  "anime_ids": [],
+  "why_pick": "Weekend-only Okada Port eatery for fans timing a Sunday island detour.",
+  "map_url": "https://www.google.com/maps/search/?api=1&query=%E3%81%82%E3%83%BC%E3%81%AF%E3%81%BE%E9%A3%9F%E5%A0%82"
+}

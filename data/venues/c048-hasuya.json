@@ -1,0 +1,41 @@
+{
+  "id": "c048-hasuya",
+  "type": "venue",
+  "country": "JP",
+  "status": "verified",
+  "sources": [
+    {
+      "url": "https://www.navitime.co.jp/category/0308001/02202139000/",
+      "supports": "Pages listed in source_urls (checked by Gemini web and Maps search).",
+      "accessed": "2027-01-01"
+    }
+  ],
+  "verified_by": "Samin",
+  "verified_on": "2027-01-01",
+  "updated": "2027-01-01",
+  "name_en": "Hasuya",
+  "name_jp": "はすや",
+  "kind": "izakaya",
+  "cluster_id": "c048",
+  "google_place_id": "ChIJgbufWO4Bm18RiThBpdeMOj4",
+  "address_jp": "青森県弘前市上瓦ケ町1-1",
+  "lat": 40.59948,
+  "lng": 140.476257,
+  "coord_source": "gsi",
+  "nearest_hotel_ids": [
+    "hotel-hyper-hills-hirosaki-bbh-hotel-group",
+    "smile-hotel-hirosaki",
+    "hirosaki-park-hotel"
+  ],
+  "walk_min_from_hotel": null,
+  "price_band": "mid",
+  "hours_note": "18:00-24:00",
+  "closed_days": "Sun",
+  "reservation_needed": "recommended",
+  "reservation_url": null,
+  "solo_friendly": true,
+  "vegetarian_option": null,
+  "anime_ids": [],
+  "why_pick": "Well-reviewed local izakaya close to the central hotel cluster for relaxed evening dining.",
+  "map_url": "https://www.google.com/maps/search/?api=1&query=%E3%81%AF%E3%81%99%E3%82%84&query_place_id=ChIJgbufWO4Bm18RiThBpdeMOj4"
+}

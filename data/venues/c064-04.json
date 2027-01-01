@@ -1,0 +1,40 @@
+{
+  "id": "c064-04",
+  "type": "venue",
+  "country": "JP",
+  "status": "verified",
+  "sources": [
+    {
+      "url": "https://tabelog.com/en/kyoto/A2601/A260303/26032420/",
+      "supports": "Pages listed in source_urls (checked by Gemini web and Maps search).",
+      "accessed": "2027-01-01"
+    }
+  ],
+  "verified_by": "Samin",
+  "verified_on": "2027-01-01",
+  "updated": "2027-01-01",
+  "name_en": "UMBER46",
+  "name_jp": "UMBER46",
+  "kind": "cafe",
+  "cluster_id": "c064",
+  "google_place_id": null,
+  "address_jp": "京都府京都市左京区一乗寺西閉川原町2-1 1F",
+  "lat": 35.047932,
+  "lng": 135.787613,
+  "coord_source": "gsi",
+  "nearest_hotel_ids": [
+    "yadoya-lodge",
+    "heihachi-tea-house-inn"
+  ],
+  "walk_min_from_hotel": null,
+  "price_band": "budget",
+  "hours_note": "Tue-Sat 10:00-18:00",
+  "closed_days": "Mon|Sun",
+  "reservation_needed": "no",
+  "reservation_url": null,
+  "solo_friendly": true,
+  "vegetarian_option": null,
+  "anime_ids": [],
+  "why_pick": "Bakery-cafe a short walk from Shugakuin Station focused on chewy whole-grain loaves.",
+  "map_url": "https://www.google.com/maps/search/?api=1&query=UMBER46"
+}

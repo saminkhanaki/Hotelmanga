@@ -1,0 +1,38 @@
+{
+  "id": "bar-sosanji",
+  "type": "venue",
+  "country": "JP",
+  "status": "verified",
+  "sources": [
+    {
+      "url": "http://www.sosanji.com/",
+      "supports": "Pages listed in source_urls (checked by Gemini web and Maps search).",
+      "accessed": "2027-01-01"
+    }
+  ],
+  "verified_by": "Samin",
+  "verified_on": "2027-01-01",
+  "updated": "2027-01-01",
+  "name_en": "BAR SOSANJI",
+  "name_jp": "BAR SOSANJI",
+  "kind": "bar",
+  "cluster_id": "c007",
+  "google_place_id": "ChIJq0DcQ2rzGGARyc541E5mzf8",
+  "address_jp": "東京都世田谷区北沢2-9-20 佐藤店舗2F 西側",
+  "lat": 35.6623,
+  "lng": 139.669235,
+  "coord_source": "gsi",
+  "nearest_hotel_ids": [
+    "mustard-hotel-shimokitazawa"
+  ],
+  "walk_min_from_hotel": null,
+  "price_band": "mid",
+  "hours_note": "Mon-Sun 20:00-05:00",
+  "reservation_needed": "no",
+  "reservation_url": null,
+  "solo_friendly": true,
+  "vegetarian_option": null,
+  "anime_ids": [],
+  "why_pick": "Intimate late-night Kitazawa bar open until 5 AM for solo travellers or small groups.",
+  "map_url": "https://www.google.com/maps/search/?api=1&query=BAR%20SOSANJI&query_place_id=ChIJq0DcQ2rzGGARyc541E5mzf8"
+}

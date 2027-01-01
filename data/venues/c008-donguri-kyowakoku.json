@@ -1,0 +1,45 @@
+{
+  "id": "c008-donguri-kyowakoku",
+  "type": "venue",
+  "country": "JP",
+  "status": "verified",
+  "sources": [
+    {
+      "url": "https://www.donguri-sora.com/",
+      "supports": "Pages listed in source_urls (checked by Gemini web and Maps search).",
+      "accessed": "2027-01-01"
+    },
+    {
+      "url": "https://www.kanpai-japan.com/travel-guide/donguri-official-ghibli-shops",
+      "supports": "Pages listed in source_urls (checked by Gemini web and Maps search).",
+      "accessed": "2027-01-01"
+    }
+  ],
+  "verified_by": "Samin",
+  "verified_on": "2027-01-01",
+  "updated": "2027-01-01",
+  "name_en": "Donguri Kyowakoku (Ghibli Store)",
+  "name_jp": "どんぐり共和国 鎌倉店",
+  "kind": "shop-otaku",
+  "cluster_id": "c008",
+  "google_place_id": "ChIJpVzT18NFGGARnVQVi1yjj-M",
+  "address_jp": "〒248-0006 神奈川県鎌倉市小町1丁目5-6 松秀ビル 1階・2階",
+  "lat": 35.319435,
+  "lng": 139.551346,
+  "coord_source": "gsi",
+  "nearest_hotel_ids": [],
+  "walk_min_from_hotel": null,
+  "price_band": "mid",
+  "hours_note": "10:00-19:00",
+  "reservation_needed": "no",
+  "reservation_url": null,
+  "solo_friendly": true,
+  "vegetarian_option": null,
+  "anime_ids": [
+    "my-neighbor-totoro",
+    "spirited-away",
+    "princess-mononoke"
+  ],
+  "why_pick": "Official Studio Ghibli merchandise store at the entrance of Komachi Street with a life-size Totoro out front.",
+  "map_url": "https://www.google.com/maps/search/?api=1&query=%E3%81%A9%E3%82%93%E3%81%90%E3%82%8A%E5%85%B1%E5%92%8C%E5%9B%BD%20%E9%8E%8C%E5%80%89%E5%BA%97&query_place_id=ChIJpVzT18NFGGARnVQVi1yjj-M"
+}

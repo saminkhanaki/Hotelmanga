@@ -1,0 +1,44 @@
+{
+  "id": "c047-starbucks-hakodate-bayside",
+  "type": "venue",
+  "country": "JP",
+  "status": "verified",
+  "sources": [
+    {
+      "url": "https://store.starbucks.co.jp/detail-1012/",
+      "supports": "Pages listed in source_urls (checked by Gemini web and Maps search).",
+      "accessed": "2027-01-01"
+    },
+    {
+      "url": "https://s.tabelog.com/en/hokkaido/A0105/A010501/1030138/",
+      "supports": "Pages listed in source_urls (checked by Gemini web and Maps search).",
+      "accessed": "2027-01-01"
+    }
+  ],
+  "verified_by": "Samin",
+  "verified_on": "2027-01-01",
+  "updated": "2027-01-01",
+  "name_en": "Starbucks Coffee Hakodate Bayside",
+  "name_jp": "スターバックス コーヒー 函館ベイサイド店",
+  "kind": "cafe",
+  "cluster_id": "c047",
+  "google_place_id": "ChIJS3_Oi6jznl8Rb_T1sUkR9lk",
+  "address_jp": "北海道函館市末広町24-6 函館西波止場",
+  "lat": 41.766296,
+  "lng": 140.715057,
+  "coord_source": "gsi",
+  "nearest_hotel_ids": [
+    "hakoba-hakodate-by-the-share-hotels",
+    "portside-inn-hakodate"
+  ],
+  "walk_min_from_hotel": null,
+  "price_band": "budget",
+  "hours_note": "07:00-22:00",
+  "reservation_needed": "no",
+  "reservation_url": null,
+  "solo_friendly": true,
+  "vegetarian_option": null,
+  "anime_ids": [],
+  "why_pick": "Spacious converted warehouse cafe overlooking the harbor with reliable Wi-Fi and power for trip-planning breaks.",
+  "map_url": "https://www.google.com/maps/search/?api=1&query=%E3%82%B9%E3%82%BF%E3%83%BC%E3%83%90%E3%83%83%E3%82%AF%E3%82%B9%20%E3%82%B3%E3%83%BC%E3%83%92%E3%83%BC%20%E5%87%BD%E9%A4%A8%E3%83%99%E3%82%A4%E3%82%B5%E3%82%A4%E3%83%89%E5%BA%97&query_place_id=ChIJS3_Oi6jznl8Rb_T1sUkR9lk"
+}

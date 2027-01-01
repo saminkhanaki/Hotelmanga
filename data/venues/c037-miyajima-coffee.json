@@ -1,0 +1,38 @@
+{
+  "id": "c037-miyajima-coffee",
+  "type": "venue",
+  "country": "JP",
+  "status": "verified",
+  "sources": [
+    {
+      "url": "http://miyajimacoffee.com/",
+      "supports": "Pages listed in source_urls (checked by Gemini web and Maps search).",
+      "accessed": "2027-01-01"
+    }
+  ],
+  "verified_by": "Samin",
+  "verified_on": "2027-01-01",
+  "updated": "2027-01-01",
+  "name_en": "Miyajima Coffee",
+  "name_jp": "宮島珈琲",
+  "kind": "cafe",
+  "cluster_id": "c037",
+  "google_place_id": "ChIJPQSxubawWjURUAHNttpT2d0",
+  "address_jp": "広島県廿日市市宮島町464-3",
+  "lat": 34.297665,
+  "lng": 132.321121,
+  "coord_source": "gsi",
+  "nearest_hotel_ids": [
+    "hotel-miyajima-villa"
+  ],
+  "walk_min_from_hotel": null,
+  "price_band": "budget",
+  "hours_note": "09:00-18:00",
+  "reservation_needed": "no",
+  "reservation_url": null,
+  "solo_friendly": true,
+  "vegetarian_option": null,
+  "anime_ids": [],
+  "why_pick": "Popular specialty coffee roaster in a renovated machiya offering espresso and soft-serve breaks mid-walk.",
+  "map_url": "https://www.google.com/maps/search/?api=1&query=%E5%AE%AE%E5%B3%B6%E7%8F%88%E7%90%B2&query_place_id=ChIJPQSxubawWjURUAHNttpT2d0"
+}

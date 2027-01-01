@@ -1,0 +1,38 @@
+{
+  "id": "c009-bubu-coffee",
+  "type": "venue",
+  "country": "JP",
+  "status": "verified",
+  "sources": [
+    {
+      "url": "https://japoncompany.business/hida/574600-bubu-coffee-shop",
+      "supports": "Pages listed in source_urls (checked by Gemini web and Maps search).",
+      "accessed": "2027-01-01"
+    }
+  ],
+  "verified_by": "Samin",
+  "verified_on": "2027-01-01",
+  "updated": "2027-01-01",
+  "name_en": "BUBU Coffee Shop",
+  "kind": "cafe",
+  "cluster_id": "c009",
+  "google_place_id": "ChIJn9MUywOhAmARajMjfAqnwZs",
+  "address_jp": "岐阜県飛騨市古川町金森町6-20",
+  "lat": 36.235847,
+  "lng": 137.189774,
+  "coord_source": "gsi",
+  "nearest_hotel_ids": [
+    "hida-tomoe-hotel"
+  ],
+  "walk_min_from_hotel": null,
+  "price_band": "budget",
+  "hours_note": "Mon-Wed, Sat-Sun 09:00-16:00",
+  "closed_days": "Thu, Fri",
+  "reservation_needed": "no",
+  "reservation_url": null,
+  "solo_friendly": true,
+  "vegetarian_option": null,
+  "anime_ids": [],
+  "why_pick": "Small, welcoming coffee shop near the station for an early caffeine stop before heading to the library.",
+  "map_url": "https://www.google.com/maps/search/?api=1&query=BUBU%20Coffee%20Shop&query_place_id=ChIJn9MUywOhAmARajMjfAqnwZs"
+}

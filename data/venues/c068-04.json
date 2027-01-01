@@ -1,0 +1,42 @@
+{
+  "id": "c068-04",
+  "type": "venue",
+  "country": "JP",
+  "status": "verified",
+  "sources": [
+    {
+      "url": "https://tsumago-otokichi.jp/store/",
+      "supports": "Pages listed in source_urls (checked by Gemini web and Maps search).",
+      "accessed": "2027-01-01"
+    },
+    {
+      "url": "https://nagiso.jp/topics/otokichi/",
+      "supports": "Pages listed in source_urls (checked by Gemini web and Maps search).",
+      "accessed": "2027-01-01"
+    }
+  ],
+  "verified_by": "Samin",
+  "verified_on": "2027-01-01",
+  "updated": "2027-01-01",
+  "name_en": "Otokichi",
+  "name_jp": "御食事処 音吉",
+  "kind": "restaurant",
+  "cluster_id": "c068",
+  "google_place_id": "ChIJg0vDP--3HGARrm7M34dez_Q",
+  "address_jp": "長野県木曽郡南木曽町吾妻1223-1",
+  "lat": 35.565105,
+  "lng": 137.603958,
+  "coord_source": "gsi",
+  "nearest_hotel_ids": [],
+  "walk_min_from_hotel": null,
+  "price_band": "mid",
+  "hours_note": "Mon, Wed-Fri 11:00-13:30; Sat-Sun 11:00-14:00",
+  "closed_days": "Tue",
+  "reservation_needed": "recommended",
+  "reservation_url": null,
+  "solo_friendly": true,
+  "vegetarian_option": null,
+  "anime_ids": [],
+  "why_pick": "Cypress-built dining room serving Kiso mountain cuisine with dinner available by reservation.",
+  "map_url": "https://www.google.com/maps/search/?api=1&query=%E5%BE%A1%E9%A3%9F%E4%BA%8B%E5%87%A6%20%E9%9F%B3%E5%90%89&query_place_id=ChIJg0vDP--3HGARrm7M34dez_Q"
+}

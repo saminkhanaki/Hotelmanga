@@ -1,0 +1,40 @@
+{
+  "id": "c069-01",
+  "type": "venue",
+  "country": "JP",
+  "status": "verified",
+  "sources": [
+    {
+      "url": "https://ys-holdings.co.jp/tonkou/",
+      "supports": "Pages listed in source_urls (checked by Gemini web and Maps search).",
+      "accessed": "2027-01-01"
+    }
+  ],
+  "verified_by": "Samin",
+  "verified_on": "2027-01-01",
+  "updated": "2027-01-01",
+  "name_en": "TONKOU Yamaguchi Ube",
+  "name_jp": "とんこう 山口宇部店",
+  "kind": "ramen",
+  "cluster_id": "c069",
+  "google_place_id": "ChIJyzrfu9aAQzURCd6AimIAXtM",
+  "address_jp": "山口県宇部市相生町8-1",
+  "lat": 33.954903,
+  "lng": 131.245712,
+  "coord_source": "gsi",
+  "nearest_hotel_ids": [
+    "international-hotel-ube",
+    "hotel-new-gaea-ube"
+  ],
+  "walk_min_from_hotel": null,
+  "price_band": "budget",
+  "hours_note": "Mon-Tue, Thu-Sun 11:30-15:00, 17:00-22:00",
+  "closed_days": "Wed",
+  "reservation_needed": "no",
+  "reservation_url": null,
+  "solo_friendly": true,
+  "vegetarian_option": null,
+  "anime_ids": [],
+  "why_pick": "Regional tonkotsu ramen spot close to central Ube hotels with clear daytime and evening hours.",
+  "map_url": "https://www.google.com/maps/search/?api=1&query=%E3%81%A8%E3%82%93%E3%81%93%E3%81%86%20%E5%B1%B1%E5%8F%A3%E5%AE%87%E9%83%A8%E5%BA%97&query_place_id=ChIJyzrfu9aAQzURCd6AimIAXtM"
+}

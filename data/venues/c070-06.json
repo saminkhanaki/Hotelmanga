@@ -1,0 +1,40 @@
+{
+  "id": "c070-06",
+  "type": "venue",
+  "country": "JP",
+  "status": "verified",
+  "sources": [
+    {
+      "url": "https://www.hotpepper.jp/strJ001142308/",
+      "supports": "Pages listed in source_urls (checked by Gemini web and Maps search).",
+      "accessed": "2027-01-01"
+    }
+  ],
+  "verified_by": "Samin",
+  "verified_on": "2027-01-01",
+  "updated": "2027-01-01",
+  "name_en": "Washokudo Kiippon Beppu Ekimae",
+  "name_jp": "和食処きいっぽん 別府駅前店",
+  "kind": "izakaya",
+  "cluster_id": "c070",
+  "google_place_id": "ChIJ1wf4P92mRjURTkhAY1lzotU",
+  "address_jp": "大分県別府市駅前本町1-5",
+  "lat": 33.279648,
+  "lng": 131.502228,
+  "coord_source": "gsi",
+  "nearest_hotel_ids": [
+    "hotel-beppu-pastoral",
+    "rex-hotel-beppu"
+  ],
+  "walk_min_from_hotel": null,
+  "price_band": "mid",
+  "hours_note": "Mon-Wed, Fri-Sun 17:00-23:30",
+  "closed_days": "Thu",
+  "reservation_needed": "recommended",
+  "reservation_url": null,
+  "solo_friendly": true,
+  "vegetarian_option": null,
+  "anime_ids": [],
+  "why_pick": "Convenient station-front Japanese dining tavern suited to group dinners and casual small plates.",
+  "map_url": "https://www.google.com/maps/search/?api=1&query=%E5%92%8C%E9%A3%9F%E5%87%A6%E3%81%8D%E3%81%84%E3%81%A3%E3%81%BD%E3%82%93%20%E5%88%A5%E5%BA%9C%E9%A7%85%E5%89%8D%E5%BA%97&query_place_id=ChIJ1wf4P92mRjURTkhAY1lzotU"
+}

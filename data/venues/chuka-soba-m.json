@@ -1,0 +1,44 @@
+{
+  "id": "chuka-soba-m",
+  "type": "venue",
+  "country": "JP",
+  "status": "verified",
+  "sources": [
+    {
+      "url": "http://www.le-midi.jp/m/",
+      "supports": "Official page and guide prove specialty ramen offering and hours",
+      "accessed": "2027-01-01"
+    },
+    {
+      "url": "https://hoshinoresorts.com/en/guide/area/chubu/gifu/hida/okuhida_ramen/",
+      "supports": "Official page and guide prove specialty ramen offering and hours",
+      "accessed": "2027-01-01"
+    }
+  ],
+  "verified_by": "Samin",
+  "verified_on": "2027-01-01",
+  "updated": "2027-01-01",
+  "name_en": "Chuka Soba Senmon Ten M",
+  "kind": "ramen",
+  "cluster_id": "c002",
+  "google_place_id": "ChIJndstJ9q6AmARvVVQzq_lWJw",
+  "address_jp": "岐阜県高山市本町2丁目10",
+  "lat": 36.141575,
+  "lng": 137.258331,
+  "coord_source": "gsi",
+  "nearest_hotel_ids": [
+    "honjin-hiranoya-kachoan",
+    "honjin-hiranoya-kofukan"
+  ],
+  "walk_min_from_hotel": 4,
+  "price_band": "budget",
+  "hours_note": "lunch and dinner",
+  "closed_days": "Thursdays",
+  "reservation_needed": "no",
+  "reservation_url": null,
+  "solo_friendly": true,
+  "vegetarian_option": null,
+  "anime_ids": [],
+  "why_pick": "Known for Hida beef and wild boar broth options in central Takayama.",
+  "map_url": "https://www.google.com/maps/search/?api=1&query=Chuka%20Soba%20Senmon%20Ten%20M&query_place_id=ChIJndstJ9q6AmARvVVQzq_lWJw"
+}

@@ -1,0 +1,38 @@
+{
+  "id": "c031-kawachiya-shokudo",
+  "type": "venue",
+  "country": "JP",
+  "status": "verified",
+  "sources": [
+    {
+      "url": "https://www.porta-y.jp/gourmet/minobu_parking",
+      "supports": "Pages listed in source_urls (checked by Gemini web and Maps search).",
+      "accessed": "2027-01-01"
+    }
+  ],
+  "verified_by": "Samin",
+  "verified_on": "2027-01-01",
+  "updated": "2027-01-01",
+  "name_en": "Kawachiya Shokudo",
+  "name_jp": "河内屋食堂",
+  "kind": "restaurant",
+  "cluster_id": "c031",
+  "google_place_id": "ChIJscexmFbsG2ARWyyNTo0pZp8",
+  "address_jp": "山梨県南巨摩郡身延町上町3694",
+  "lat": null,
+  "lng": null,
+  "coord_source": "none",
+  "nearest_hotel_ids": [
+    "yamadaya-hotel"
+  ],
+  "walk_min_from_hotel": null,
+  "price_band": "budget",
+  "hours_note": "11:00-15:00",
+  "reservation_needed": "no",
+  "reservation_url": null,
+  "solo_friendly": true,
+  "vegetarian_option": null,
+  "anime_ids": [],
+  "why_pick": "A Showa-era temple-town diner specializing in thick local shiitake rice bowls and Minobu yuba plates.",
+  "map_url": "https://www.google.com/maps/search/?api=1&query=%E6%B2%B3%E5%86%85%E5%B1%8B%E9%A3%9F%E5%A0%82&query_place_id=ChIJscexmFbsG2ARWyyNTo0pZp8"
+}

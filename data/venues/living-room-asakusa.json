@@ -1,0 +1,39 @@
+{
+  "id": "living-room-asakusa",
+  "type": "venue",
+  "country": "JP",
+  "status": "verified",
+  "sources": [
+    {
+      "url": "https://www.google.com/maps/place//data=!4m2!3m1!1s0x60188f4ddf975045:0x6652e5d184a336c9",
+      "supports": "Pages listed in source_urls (checked by Gemini web and Maps search).",
+      "accessed": "2027-01-01"
+    }
+  ],
+  "verified_by": "Samin",
+  "verified_on": "2027-01-01",
+  "updated": "2027-01-01",
+  "name_en": "Living Room Asakusa Cocktail Bar",
+  "name_jp": "Living Room Asakusa Cocktail Bar",
+  "kind": "bar",
+  "cluster_id": "c004",
+  "google_place_id": "ChIJRVCX302PGGARyTajhNHlUmY",
+  "address_jp": "東京都台東区浅草1丁目34-10",
+  "lat": 35.712116,
+  "lng": 139.797668,
+  "coord_source": "gsi",
+  "nearest_hotel_ids": [
+    "ryokan-asakusa-mikawaya-honten",
+    "asakusa-tobu-hotel"
+  ],
+  "walk_min_from_hotel": null,
+  "price_band": "mid",
+  "hours_note": "evenings until late",
+  "reservation_needed": "no",
+  "reservation_url": null,
+  "solo_friendly": true,
+  "vegetarian_option": null,
+  "anime_ids": [],
+  "why_pick": "Cozy second-floor cocktail bar near Nakamise suited for calm late-night solo drinks.",
+  "map_url": "https://www.google.com/maps/search/?api=1&query=Living%20Room%20Asakusa%20Cocktail%20Bar&query_place_id=ChIJRVCX302PGGARyTajhNHlUmY"
+}

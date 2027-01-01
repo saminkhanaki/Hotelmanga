@@ -1,0 +1,44 @@
+{
+  "id": "c032-c01",
+  "type": "venue",
+  "country": "JP",
+  "status": "verified",
+  "sources": [
+    {
+      "url": "https://twitter.com/kawara_oranda",
+      "supports": "Pages listed in source_urls (checked by Gemini web and Maps search).",
+      "accessed": "2027-01-01"
+    },
+    {
+      "url": "https://love-live.fandom.com/wiki/User_blog:LuciaHunter/Love_Live!_Sunshine!!_Pilgrimage_Guide",
+      "supports": "Pages listed in source_urls (checked by Gemini web and Maps search).",
+      "accessed": "2027-01-01"
+    }
+  ],
+  "verified_by": "Samin",
+  "verified_on": "2027-01-01",
+  "updated": "2027-01-01",
+  "name_en": "Orandakan Shimogawara Shop",
+  "name_jp": "欧蘭陀館 下河原店",
+  "kind": "cafe",
+  "cluster_id": "c032",
+  "google_place_id": "ChIJs3WCWIyPGWARTnJ5pevb5to",
+  "address_jp": "静岡県沼津市下河原町1-1146-33",
+  "lat": 35.090935,
+  "lng": 138.854584,
+  "coord_source": "gsi",
+  "nearest_hotel_ids": [],
+  "walk_min_from_hotel": null,
+  "price_band": "budget",
+  "hours_note": "Tue-Sat 09:00-19:15, Sun 10:00-19:15",
+  "closed_days": "Mon",
+  "reservation_needed": "no",
+  "reservation_url": null,
+  "solo_friendly": true,
+  "vegetarian_option": null,
+  "anime_ids": [
+    "love-live-sunshine"
+  ],
+  "why_pick": "Iconic Love Live! Sunshine!! pilgrimage kissaten modeled as You Watanabe's home, featuring fan memorabilia and classic curry.",
+  "map_url": "https://www.google.com/maps/search/?api=1&query=%E6%AC%A7%E8%98%AD%E9%99%80%E9%A4%A8%20%E4%B8%8B%E6%B2%B3%E5%8E%9F%E5%BA%97&query_place_id=ChIJs3WCWIyPGWARTnJ5pevb5to"
+}

@@ -1,0 +1,41 @@
+{
+  "id": "msb-tamachi-uokin",
+  "type": "venue",
+  "country": "JP",
+  "status": "verified",
+  "sources": [
+    {
+      "url": "https://uokingroup.jp/",
+      "supports": "Pages listed in source_urls (checked by Gemini web and Maps search).",
+      "accessed": "2027-01-01"
+    }
+  ],
+  "verified_by": "Samin",
+  "verified_on": "2027-01-01",
+  "updated": "2027-01-01",
+  "name_en": "msb Tamachi Uokin",
+  "name_jp": "msb Tamachi 魚金",
+  "kind": "izakaya",
+  "cluster_id": "c015",
+  "google_place_id": "ChIJrW35W0iLGGAR1hDhMGaTfko",
+  "address_jp": "東京都港区芝浦3-1-21 Tamachi Station Tower S 1F",
+  "lat": 35.644985,
+  "lng": 139.748886,
+  "coord_source": "gsi",
+  "nearest_hotel_ids": [
+    "pullman-tokyo-tamachi",
+    "hotel-villa-fontaine-grand-tokyo-tamachi",
+    "shizutetsu-hotel-prezio-tokyo-tamachi",
+    "sotetsu-fresa-inn-tokyo-tamachi"
+  ],
+  "walk_min_from_hotel": null,
+  "price_band": "mid",
+  "hours_note": "Mon-Sun 11:30-23:00",
+  "reservation_needed": "recommended",
+  "reservation_url": null,
+  "solo_friendly": true,
+  "vegetarian_option": null,
+  "anime_ids": [],
+  "why_pick": "Located right inside Tamachi Station Tower S, this dependable seafood izakaya is a zero-hassle dinner spot right off the Yamanote Line.",
+  "map_url": "https://www.google.com/maps/search/?api=1&query=msb%20Tamachi%20%E9%AD%9A%E9%87%91&query_place_id=ChIJrW35W0iLGGAR1hDhMGaTfko"
+}

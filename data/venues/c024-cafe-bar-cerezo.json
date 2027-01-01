@@ -1,0 +1,37 @@
+{
+  "id": "c024-cafe-bar-cerezo",
+  "type": "venue",
+  "country": "JP",
+  "status": "verified",
+  "sources": [
+    {
+      "url": "https://www.naruto-mon.jp/gourmet/cerezo/",
+      "supports": "Pages listed in source_urls (checked by Gemini web and Maps search).",
+      "accessed": "2027-01-01"
+    }
+  ],
+  "verified_by": "Samin",
+  "verified_on": "2027-01-01",
+  "updated": "2027-01-01",
+  "name_en": "Cafe CeReZo",
+  "name_jp": "カフェ＆バー セレッソ",
+  "kind": "bar",
+  "cluster_id": "c024",
+  "google_place_id": "ChIJPyxNTcllUzURgl7PxCArgBQ",
+  "address_jp": "徳島県鳴門市撫養町斎田大堤228 ホテルファーストシーズン1F",
+  "lat": 34.176788,
+  "lng": 134.607529,
+  "coord_source": "gsi",
+  "nearest_hotel_ids": [],
+  "walk_min_from_hotel": null,
+  "price_band": "mid",
+  "hours_note": "Mon-Sat 18:00-01:00",
+  "closed_days": "Sun",
+  "reservation_needed": "no",
+  "reservation_url": null,
+  "solo_friendly": true,
+  "vegetarian_option": null,
+  "anime_ids": [],
+  "why_pick": "Late-night cafe and bar on the 1F of Hotel First Season in Naruto, good for winding down after sightseeing.",
+  "map_url": "https://www.google.com/maps/search/?api=1&query=%E3%82%AB%E3%83%95%E3%82%A7%EF%BC%86%E3%83%90%E3%83%BC%20%E3%82%BB%E3%83%AC%E3%83%83%E3%82%BD&query_place_id=ChIJPyxNTcllUzURgl7PxCArgBQ"
+}

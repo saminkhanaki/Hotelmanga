@@ -1,0 +1,38 @@
+{
+  "id": "c048-taisho-roman-tea-room",
+  "type": "venue",
+  "country": "JP",
+  "status": "verified",
+  "sources": [
+    {
+      "url": "https://www.hirosaki-kanko.or.jp/edit.html",
+      "supports": "Pages listed in source_urls (checked by Gemini web and Maps search).",
+      "accessed": "2027-01-01"
+    }
+  ],
+  "verified_by": "Samin",
+  "verified_on": "2027-01-01",
+  "updated": "2027-01-01",
+  "name_en": "Taisho Roman Tea Room",
+  "name_jp": "大正浪漫喫茶室",
+  "kind": "cafe",
+  "cluster_id": "c048",
+  "google_place_id": "ChIJDcqXzdwBm18RuZqQhIzyVhk",
+  "address_jp": "青森県弘前市上白銀町8-1 1F 藤田記念庭園洋館",
+  "lat": 40.60376,
+  "lng": 140.460983,
+  "coord_source": "gsi",
+  "nearest_hotel_ids": [
+    "ishiba-ryokan"
+  ],
+  "walk_min_from_hotel": null,
+  "price_band": "budget",
+  "hours_note": "09:30-16:30",
+  "reservation_needed": "no",
+  "reservation_url": null,
+  "solo_friendly": true,
+  "vegetarian_option": null,
+  "anime_ids": [],
+  "why_pick": "Retro Taisho-era Western mansion tea room inside Fujita Memorial Garden serving local apple pies.",
+  "map_url": "https://www.google.com/maps/search/?api=1&query=%E5%A4%A7%E6%AD%A3%E6%B5%AA%E6%BC%AB%E5%96%AB%E8%8C%B6%E5%AE%A4&query_place_id=ChIJDcqXzdwBm18RuZqQhIzyVhk"
+}

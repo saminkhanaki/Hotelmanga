@@ -1,0 +1,43 @@
+{
+  "id": "c032-s01",
+  "type": "venue",
+  "country": "JP",
+  "status": "verified",
+  "sources": [
+    {
+      "url": "https://www.gamers.co.jp/",
+      "supports": "Pages listed in source_urls (checked by Gemini web and Maps search).",
+      "accessed": "2027-01-01"
+    },
+    {
+      "url": "https://love-live.fandom.com/wiki/User_blog:LuciaHunter/Love_Live!_Sunshine!!_Pilgrimage_Guide",
+      "supports": "Pages listed in source_urls (checked by Gemini web and Maps search).",
+      "accessed": "2027-01-01"
+    }
+  ],
+  "verified_by": "Samin",
+  "verified_on": "2027-01-01",
+  "updated": "2027-01-01",
+  "name_en": "Gamers Numazu",
+  "name_jp": "ゲーマーズ沼津店",
+  "kind": "shop-otaku",
+  "cluster_id": "c032",
+  "google_place_id": "ChIJkVEg0maFGWAR6xxqsNwO7HQ",
+  "address_jp": "静岡県沼津市添地町72 青秀ビル1F",
+  "lat": 35.101505,
+  "lng": 138.856827,
+  "coord_source": "gsi",
+  "nearest_hotel_ids": [],
+  "walk_min_from_hotel": null,
+  "price_band": "budget",
+  "hours_note": "11:00-20:00",
+  "reservation_needed": "no",
+  "reservation_url": null,
+  "solo_friendly": true,
+  "vegetarian_option": null,
+  "anime_ids": [
+    "love-live-sunshine"
+  ],
+  "why_pick": "Official Love Live! Sunshine!! tie-up store with Yoshiko Tsushima as poster girl, packed with exclusive Aqours merch.",
+  "map_url": "https://www.google.com/maps/search/?api=1&query=%E3%82%B2%E3%83%BC%E3%83%9E%E3%83%BC%E3%82%BA%E6%B2%BC%E6%B4%A5%E5%BA%97&query_place_id=ChIJkVEg0maFGWAR6xxqsNwO7HQ"
+}

@@ -1,0 +1,48 @@
+{
+  "id": "uchiura-gyokyou-ikesuya",
+  "type": "venue",
+  "country": "JP",
+  "status": "verified",
+  "sources": [
+    {
+      "url": "http://ikesuya.com/",
+      "supports": "Official site, Maps listing, and stamp rally guide confirm address, hours, and tie-in",
+      "accessed": "2027-01-01"
+    },
+    {
+      "url": "https://www.llsunshine-numazu.jp/worldwide/index.html",
+      "supports": "Official site, Maps listing, and stamp rally guide confirm address, hours, and tie-in",
+      "accessed": "2027-01-01"
+    }
+  ],
+  "verified_by": "Samin",
+  "verified_on": "2027-01-01",
+  "updated": "2027-01-01",
+  "name_en": "Uchiura Gyokyou IKESUYA",
+  "name_jp": "内浦漁協直営 いけすや",
+  "kind": "restaurant",
+  "cluster_id": "c003",
+  "google_place_id": "ChIJwwZMGBWSGWAR1BZ4p0EqQeo",
+  "address_jp": "静岡県沼津市内浦小海30-103",
+  "lat": 35.026806,
+  "lng": 138.896164,
+  "coord_source": "gsi",
+  "nearest_hotel_ids": [
+    "shotokan-izu-mitohama",
+    "hama-no-ya",
+    "tosawaya-hotel"
+  ],
+  "walk_min_from_hotel": null,
+  "price_band": "budget",
+  "hours_note": "daytime lunch only",
+  "closed_days": "Wednesdays|Thursdays|Fridays",
+  "reservation_needed": "no",
+  "reservation_url": null,
+  "solo_friendly": true,
+  "vegetarian_option": null,
+  "anime_ids": [
+    "love-live-sunshine"
+  ],
+  "why_pick": "Fishery-run seafood diner on the Uchiura bayfront featured on the official Love Live! Sunshine!! stamp rally.",
+  "map_url": "https://www.google.com/maps/search/?api=1&query=%E5%86%85%E6%B5%A6%E6%BC%81%E5%8D%94%E7%9B%B4%E5%96%B6%20%E3%81%84%E3%81%91%E3%81%99%E3%82%84&query_place_id=ChIJwwZMGBWSGWAR1BZ4p0EqQeo"
+}

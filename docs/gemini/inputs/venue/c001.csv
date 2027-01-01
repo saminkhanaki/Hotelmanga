@@ -1,0 +1,5 @@
+# CLUSTER,cluster_id,name,area,wave,centre_lat,centre_lng
+#,c001,Kyoto / Uji - 平等院,urban,1,34.89148,135.8057
+# HOTELS OF OUR BANK NEAR THIS CLUSTER (use these ids in nearest_hotel_ids),hotel_id,name_en,lat,lng,km_from_centre
+#,hotel-trend-jr-uji-ekimae,Hotel Trend JR Uji Ekimae,34.8887637,135.8008653,0.8
+#,uji-cha-ganju-tei,Uji Cha Ganju Tei,34.887727399999996,135.8008645,0.9

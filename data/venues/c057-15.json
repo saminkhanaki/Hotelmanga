@@ -1,0 +1,41 @@
+{
+  "id": "c057-15",
+  "type": "venue",
+  "country": "JP",
+  "status": "verified",
+  "sources": [
+    {
+      "url": "https://www.energyland.jp/",
+      "supports": "Pages listed in source_urls (checked by Gemini web and Maps search).",
+      "accessed": "2027-01-01"
+    }
+  ],
+  "verified_by": "Samin",
+  "verified_on": "2027-01-01",
+  "updated": "2027-01-01",
+  "name_en": "Shirahama Energy Land",
+  "name_jp": "白浜エネルギーランド",
+  "kind": "arcade",
+  "cluster_id": "c057",
+  "google_place_id": "ChIJbZVLrRyhB2ARfhcoImE0dIQ",
+  "osm_ref": "node/4837886782",
+  "address_jp": "和歌山県西牟婁郡白浜町3083",
+  "lat": 33.6809983,
+  "lng": 135.3460858,
+  "coord_source": "osm",
+  "nearest_hotel_ids": [
+    "shirahama-no-yado-ran"
+  ],
+  "walk_min_from_hotel": null,
+  "price_band": "mid",
+  "hours_note": "Mon-Sun 10:00-16:30",
+  "reservation_needed": "no",
+  "reservation_url": null,
+  "solo_friendly": true,
+  "vegetarian_option": null,
+  "anime_ids": [
+    "laid-back-camp"
+  ],
+  "why_pick": "Quirky optical-illusion and interactive attraction near the onsen area for lighthearted breaks.",
+  "map_url": "https://www.google.com/maps/search/?api=1&query=%E7%99%BD%E6%B5%9C%E3%82%A8%E3%83%8D%E3%83%AB%E3%82%AE%E3%83%BC%E3%83%A9%E3%83%B3%E3%83%89&query_place_id=ChIJbZVLrRyhB2ARfhcoImE0dIQ"
+}

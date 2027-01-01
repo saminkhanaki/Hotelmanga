@@ -1,0 +1,45 @@
+{
+  "id": "c031-onrin-minobu",
+  "type": "venue",
+  "country": "JP",
+  "status": "verified",
+  "sources": [
+    {
+      "url": "https://www.instagram.com/onrin_ryokanyamadaya",
+      "supports": "Pages listed in source_urls (checked by Gemini web and Maps search).",
+      "accessed": "2027-01-01"
+    },
+    {
+      "url": "https://www.porta-y.jp/gourmet/minobu_parking",
+      "supports": "Pages listed in source_urls (checked by Gemini web and Maps search).",
+      "accessed": "2027-01-01"
+    }
+  ],
+  "verified_by": "Samin",
+  "verified_on": "2027-01-01",
+  "updated": "2027-01-01",
+  "name_en": "Onrin",
+  "name_jp": "喫茶室 園林",
+  "kind": "cafe",
+  "cluster_id": "c031",
+  "google_place_id": "ChIJlfJ5XOzqG2ARx9AkRq446jU",
+  "address_jp": "山梨県南巨摩郡身延町身延3722",
+  "lat": null,
+  "lng": null,
+  "coord_source": "none",
+  "nearest_hotel_ids": [
+    "yamadaya-hotel"
+  ],
+  "walk_min_from_hotel": null,
+  "price_band": "budget",
+  "hours_note": "09:00-17:00",
+  "reservation_needed": "no",
+  "reservation_url": null,
+  "solo_friendly": true,
+  "vegetarian_option": null,
+  "anime_ids": [
+    "laid-back-camp"
+  ],
+  "why_pick": "A cozy cafe along the road to Kuon-ji known for spice curry, grape milk, and coffee from Kyoto beans.",
+  "map_url": "https://www.google.com/maps/search/?api=1&query=%E5%96%AB%E8%8C%B6%E5%AE%A4%20%E5%9C%92%E6%9E%97&query_place_id=ChIJlfJ5XOzqG2ARx9AkRq446jU"
+}

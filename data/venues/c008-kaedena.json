@@ -1,0 +1,36 @@
+{
+  "id": "c008-kaedena",
+  "type": "venue",
+  "country": "JP",
+  "status": "verified",
+  "sources": [
+    {
+      "url": "https://instagram.com/kaedena3770",
+      "supports": "Pages listed in source_urls (checked by Gemini web and Maps search).",
+      "accessed": "2027-01-01"
+    }
+  ],
+  "verified_by": "Samin",
+  "verified_on": "2027-01-01",
+  "updated": "2027-01-01",
+  "name_en": "Kaedena",
+  "name_jp": "かへでな",
+  "kind": "restaurant",
+  "cluster_id": "c008",
+  "google_place_id": "ChIJx8iI0PNFGGARkbl3CgnaGTI",
+  "address_jp": "〒248-0016 神奈川県鎌倉市長谷3丁目8-13",
+  "lat": 35.313286,
+  "lng": 139.53511,
+  "coord_source": "gsi",
+  "nearest_hotel_ids": [],
+  "walk_min_from_hotel": null,
+  "price_band": "mid",
+  "hours_note": "11:00-15:00",
+  "reservation_needed": "no",
+  "reservation_url": null,
+  "solo_friendly": true,
+  "vegetarian_option": null,
+  "anime_ids": [],
+  "why_pick": "Clay-pot rice restaurant near Hase-dera temple offering seafood and pork kamameshi lunches.",
+  "map_url": "https://www.google.com/maps/search/?api=1&query=%E3%81%8B%E3%81%B8%E3%81%A7%E3%81%AA&query_place_id=ChIJx8iI0PNFGGARkbl3CgnaGTI"
+}

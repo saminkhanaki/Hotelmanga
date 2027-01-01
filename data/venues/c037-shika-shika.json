@@ -1,0 +1,39 @@
+{
+  "id": "c037-shika-shika",
+  "type": "venue",
+  "country": "JP",
+  "status": "verified",
+  "sources": [
+    {
+      "url": "https://www.instagram.com/shikashika_hiroshima/",
+      "supports": "Pages listed in source_urls (checked by Gemini web and Maps search).",
+      "accessed": "2027-01-01"
+    }
+  ],
+  "verified_by": "Samin",
+  "verified_on": "2027-01-01",
+  "updated": "2027-01-01",
+  "name_en": "Shika shika",
+  "name_jp": "Shika shika",
+  "kind": "restaurant",
+  "cluster_id": "c037",
+  "google_place_id": "ChIJ7XRVVMGxWjURiSPfefSl0eU",
+  "address_jp": "広島県廿日市市宮島町553-25",
+  "lat": 34.272606,
+  "lng": 132.309982,
+  "coord_source": "gsi",
+  "nearest_hotel_ids": [
+    "hotel-miyajima-villa"
+  ],
+  "walk_min_from_hotel": null,
+  "price_band": "mid",
+  "hours_note": "11:00-16:00, 17:00-21:00",
+  "closed_days": "Mon",
+  "reservation_needed": "no",
+  "reservation_url": null,
+  "solo_friendly": true,
+  "vegetarian_option": null,
+  "anime_ids": [],
+  "why_pick": "Top-rated casual dining spot near Omotesando offering evening hours when many island eateries have closed.",
+  "map_url": "https://www.google.com/maps/search/?api=1&query=Shika%20shika&query_place_id=ChIJ7XRVVMGxWjURiSPfefSl0eU"
+}

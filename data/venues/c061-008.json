@@ -1,0 +1,44 @@
+{
+  "id": "c061-008",
+  "type": "venue",
+  "country": "JP",
+  "status": "verified",
+  "sources": [
+    {
+      "url": "https://ten-uni.com/",
+      "supports": "Pages listed in source_urls (checked by Gemini web and Maps search).",
+      "accessed": "2027-01-01"
+    },
+    {
+      "url": "https://www.tablecheck.com/en/ten-uni",
+      "supports": "Pages listed in source_urls (checked by Gemini web and Maps search).",
+      "accessed": "2027-01-01"
+    }
+  ],
+  "verified_by": "Samin",
+  "verified_on": "2027-01-01",
+  "updated": "2027-01-01",
+  "name_en": "Ten-uni Otaru Tendon Specialty Restaurant",
+  "name_jp": "天うに 小樽天丼専門店 本店",
+  "kind": "street-food",
+  "cluster_id": "c061",
+  "google_place_id": "ChIJacBeKQDhCl8R7TOYGY5-69g",
+  "address_jp": "北海道小樽市堺町2-18 2階",
+  "lat": 43.195522,
+  "lng": 141.003235,
+  "coord_source": "gsi",
+  "nearest_hotel_ids": [
+    "tabist-kaihorow-otaru"
+  ],
+  "walk_min_from_hotel": null,
+  "price_band": "mid",
+  "hours_note": "Tue-Wed, Sun 10:00-17:00; Thu-Sat 10:00-20:00",
+  "closed_days": "Mon",
+  "reservation_needed": "recommended",
+  "reservation_url": null,
+  "solo_friendly": true,
+  "vegetarian_option": null,
+  "anime_ids": [],
+  "why_pick": "Sakaimachi tendon stop ideal for a hearty midday break while exploring glass and music-box shops.",
+  "map_url": "https://www.google.com/maps/search/?api=1&query=%E5%A4%A9%E3%81%86%E3%81%AB%20%E5%B0%8F%E6%A8%BD%E5%A4%A9%E4%B8%BC%E5%B0%82%E9%96%80%E5%BA%97%20%E6%9C%AC%E5%BA%97&query_place_id=ChIJacBeKQDhCl8R7TOYGY5-69g"
+}

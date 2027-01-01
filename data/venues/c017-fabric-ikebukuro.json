@@ -1,0 +1,36 @@
+{
+  "id": "c017-fabric-ikebukuro",
+  "type": "venue",
+  "country": "JP",
+  "status": "verified",
+  "sources": [
+    {
+      "url": "http://www.fabric-coffee-sandwich.com/",
+      "supports": "Pages listed in source_urls (checked by Gemini web and Maps search).",
+      "accessed": "2027-01-01"
+    }
+  ],
+  "verified_by": "Samin",
+  "verified_on": "2027-01-01",
+  "updated": "2027-01-01",
+  "name_en": "FABRIC",
+  "name_jp": "FABRIC（ファブリック）",
+  "kind": "cafe",
+  "cluster_id": "c017",
+  "google_place_id": "ChIJI2Hcn26NGGARsrDgOZs_-l0",
+  "address_jp": "東京都豊島区南池袋２丁目４３−１６",
+  "lat": 35.72641,
+  "lng": 139.718109,
+  "coord_source": "gsi",
+  "nearest_hotel_ids": [],
+  "walk_min_from_hotel": null,
+  "price_band": "budget",
+  "hours_note": "08:00-19:00 (Sat-Sun 09:30-19:00)",
+  "reservation_needed": "no",
+  "reservation_url": null,
+  "solo_friendly": true,
+  "vegetarian_option": null,
+  "anime_ids": [],
+  "why_pick": "Compact textile-themed coffee shop serving specialty brews and sandwiches in a bright space.",
+  "map_url": "https://www.google.com/maps/search/?api=1&query=FABRIC%EF%BC%88%E3%83%95%E3%82%A1%E3%83%96%E3%83%AA%E3%83%83%E3%82%AF%EF%BC%89&query_place_id=ChIJI2Hcn26NGGARsrDgOZs_-l0"
+}

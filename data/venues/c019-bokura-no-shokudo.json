@@ -1,0 +1,42 @@
+{
+  "id": "c019-bokura-no-shokudo",
+  "type": "venue",
+  "country": "JP",
+  "status": "verified",
+  "sources": [
+    {
+      "url": "https://kyoto-fujimoto.com/",
+      "supports": "Pages listed in source_urls (checked by Gemini web and Maps search).",
+      "accessed": "2027-01-01"
+    },
+    {
+      "url": "https://s.tabelog.com/en/kyoto/A2601/A260502/R4207/rstLst/izakaya",
+      "supports": "Pages listed in source_urls (checked by Gemini web and Maps search).",
+      "accessed": "2027-01-01"
+    }
+  ],
+  "verified_by": "Samin",
+  "verified_on": "2027-01-01",
+  "updated": "2027-01-01",
+  "name_en": "Bokura no Shokudo",
+  "name_jp": "ぼくらの食堂",
+  "kind": "izakaya",
+  "cluster_id": "c019",
+  "google_place_id": "ChIJjSrRgvipAWARxKYyKk2lLe8",
+  "address_jp": "京都府京都市右京区嵯峨天龍寺瀬戸川町17-25 コスモプラザ小松102",
+  "lat": 35.019524,
+  "lng": 135.676987,
+  "coord_source": "gsi",
+  "nearest_hotel_ids": [],
+  "walk_min_from_hotel": null,
+  "price_band": "mid",
+  "hours_note": "Wed-Fri 17:30-21:00; Sat-Sun 17:00-21:00",
+  "closed_days": "Mon|Tue",
+  "reservation_needed": "recommended",
+  "reservation_url": null,
+  "solo_friendly": true,
+  "vegetarian_option": null,
+  "anime_ids": [],
+  "why_pick": "Cozy seafood-leaning izakaya near Saga Torokko Station for winding down after an Arashiyama sightseeing day.",
+  "map_url": "https://www.google.com/maps/search/?api=1&query=%E3%81%BC%E3%81%8F%E3%82%89%E3%81%AE%E9%A3%9F%E5%A0%82&query_place_id=ChIJjSrRgvipAWARxKYyKk2lLe8"
+}

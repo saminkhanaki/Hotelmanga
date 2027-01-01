@@ -1,0 +1,39 @@
+{
+  "id": "kyoto-ramen-kairikiya-shijo-karasuma",
+  "type": "venue",
+  "country": "JP",
+  "status": "verified",
+  "sources": [
+    {
+      "url": "https://www.kairikiya.co.jp/",
+      "supports": "Pages listed in source_urls (checked by Gemini web and Maps search).",
+      "accessed": "2027-01-01"
+    }
+  ],
+  "verified_by": "Samin",
+  "verified_on": "2027-01-01",
+  "updated": "2027-01-01",
+  "name_en": "Kyoto Ramen Kairikiya Shijo Karasuma",
+  "name_jp": "京都北白川ラーメン魁力屋 四条烏丸店",
+  "kind": "ramen",
+  "cluster_id": "c014",
+  "google_place_id": "ChIJbXk4c5oIAWARqWuHHrEVovM",
+  "address_jp": "〒604-8143 京都府京都市中京区阪東屋町657-3",
+  "lat": 35.004517,
+  "lng": 135.761276,
+  "coord_source": "gsi",
+  "nearest_hotel_ids": [
+    "hotel-monterey-kyoto",
+    "candeo-hotels-kyoto-karasuma-rokkaku"
+  ],
+  "walk_min_from_hotel": null,
+  "price_band": "budget",
+  "hours_note": "Mon-Sun 10:30-24:00",
+  "reservation_needed": "no",
+  "reservation_url": null,
+  "solo_friendly": true,
+  "vegetarian_option": null,
+  "anime_ids": [],
+  "why_pick": "Local Kyoto-style shoyu ramen chain open until midnight, convenient for late-night refuelling after arcade runs.",
+  "map_url": "https://www.google.com/maps/search/?api=1&query=%E4%BA%AC%E9%83%BD%E5%8C%97%E7%99%BD%E5%B7%9D%E3%83%A9%E3%83%BC%E3%83%A1%E3%83%B3%E9%AD%81%E5%8A%9B%E5%B1%8B%20%E5%9B%9B%E6%9D%A1%E7%83%8F%E4%B8%B8%E5%BA%97&query_place_id=ChIJbXk4c5oIAWARqWuHHrEVovM"
+}

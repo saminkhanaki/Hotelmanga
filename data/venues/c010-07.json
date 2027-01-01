@@ -1,0 +1,38 @@
+{
+  "id": "c010-07",
+  "type": "venue",
+  "country": "JP",
+  "status": "verified",
+  "sources": [
+    {
+      "url": "http://www.enoshimatei.com/",
+      "supports": "Pages listed in source_urls (checked by Gemini web and Maps search).",
+      "accessed": "2027-01-01"
+    }
+  ],
+  "verified_by": "Samin",
+  "verified_on": "2027-01-01",
+  "updated": "2027-01-01",
+  "name_en": "Enoshima-tei",
+  "name_jp": "江之島亭",
+  "kind": "restaurant",
+  "cluster_id": "c010",
+  "google_place_id": "ChIJA3KO9eVOGGARAqorawfvozA",
+  "address_jp": "神奈川県藤沢市江の島2-6-5",
+  "lat": 35.299606,
+  "lng": 139.477127,
+  "coord_source": "gsi",
+  "nearest_hotel_ids": [
+    "iwamotoro-honkan"
+  ],
+  "walk_min_from_hotel": null,
+  "price_band": "mid",
+  "hours_note": "10:30-17:30 (Sat-Sun 10:30-18:30)",
+  "reservation_needed": "no",
+  "reservation_url": null,
+  "solo_friendly": null,
+  "vegetarian_option": null,
+  "anime_ids": [],
+  "why_pick": "Historic cliffside seafood restaurant with sweeping Sagami Bay views along the upper Enoshima walking route.",
+  "map_url": "https://www.google.com/maps/search/?api=1&query=%E6%B1%9F%E4%B9%8B%E5%B3%B6%E4%BA%AD&query_place_id=ChIJA3KO9eVOGGARAqorawfvozA"
+}

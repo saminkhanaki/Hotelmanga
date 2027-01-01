@@ -1,0 +1,41 @@
+{
+  "id": "c039-dogo-uotake",
+  "type": "venue",
+  "country": "JP",
+  "status": "verified",
+  "sources": [
+    {
+      "url": "http://www.dogo-uotake.com/",
+      "supports": "Pages listed in source_urls (checked by Gemini web and Maps search).",
+      "accessed": "2027-01-01"
+    }
+  ],
+  "verified_by": "Samin",
+  "verified_on": "2027-01-01",
+  "updated": "2027-01-01",
+  "name_en": "Dogo Uotake",
+  "name_jp": "道後 魚武",
+  "kind": "restaurant",
+  "cluster_id": "c039",
+  "google_place_id": "ChIJk3Gvg3jmTzURGiYi87PaQrk",
+  "address_jp": "愛媛県松山市道後湯之町13-19",
+  "lat": 33.85202,
+  "lng": 132.78595,
+  "coord_source": "gsi",
+  "nearest_hotel_ids": [
+    "hotel-patio-dogo",
+    "dogo-onsen-yamatoya-honten"
+  ],
+  "walk_min_from_hotel": null,
+  "price_band": "mid",
+  "hours_note": "Mon-Thu/Sun 11:00-15:00, 17:00-22:00; Fri-Sat until 23:00",
+  "reservation_needed": "recommended",
+  "reservation_url": null,
+  "solo_friendly": true,
+  "vegetarian_option": null,
+  "anime_ids": [
+    "spirited-away"
+  ],
+  "why_pick": "Classic local seafood, sashimi, and udon restaurant steps from Dogo Onsen Honkan with a lively traditional atmosphere.",
+  "map_url": "https://www.google.com/maps/search/?api=1&query=%E9%81%93%E5%BE%8C%20%E9%AD%9A%E6%AD%A6&query_place_id=ChIJk3Gvg3jmTzURGiYi87PaQrk"
+}

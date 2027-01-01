@@ -1,0 +1,39 @@
+{
+  "id": "c040-box-burger",
+  "type": "venue",
+  "country": "JP",
+  "status": "verified",
+  "sources": [
+    {
+      "url": "https://linktr.ee/boxburger.hakoneyumoto",
+      "supports": "Pages listed in source_urls (checked by Gemini web and Maps search).",
+      "accessed": "2027-01-01"
+    }
+  ],
+  "verified_by": "Samin",
+  "verified_on": "2027-01-01",
+  "updated": "2027-01-01",
+  "name_en": "BOX BURGER Hakone Yumoto",
+  "name_jp": "BOX BURGER 箱根湯本店",
+  "kind": "restaurant",
+  "cluster_id": "c040",
+  "google_place_id": "ChIJ-2ntbNijGWAR7KrI0QBwG9U",
+  "address_jp": "神奈川県足柄下郡箱根町湯本474-37",
+  "lat": 35.231049,
+  "lng": 139.102493,
+  "coord_source": "gsi",
+  "nearest_hotel_ids": [
+    "hakone-hotel-kajikaso",
+    "hakoneyumoto-onsen-yaeikan"
+  ],
+  "walk_min_from_hotel": null,
+  "price_band": "mid",
+  "hours_note": "11:00-15:30, 17:30-20:00",
+  "reservation_needed": "recommended",
+  "reservation_url": null,
+  "solo_friendly": true,
+  "vegetarian_option": null,
+  "anime_ids": [],
+  "why_pick": "Popular burger joint along the main drag ideal when you want hearty Western-style comfort food after a long day of anime pilgrimage walking.",
+  "map_url": "https://www.google.com/maps/search/?api=1&query=BOX%20BURGER%20%E7%AE%B1%E6%A0%B9%E6%B9%AF%E6%9C%AC%E5%BA%97&query_place_id=ChIJ-2ntbNijGWAR7KrI0QBwG9U"
+}

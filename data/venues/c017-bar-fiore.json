@@ -1,0 +1,37 @@
+{
+  "id": "c017-bar-fiore",
+  "type": "venue",
+  "country": "JP",
+  "status": "verified",
+  "sources": [
+    {
+      "url": "https://bar-fiore.com/",
+      "supports": "Pages listed in source_urls (checked by Gemini web and Maps search).",
+      "accessed": "2027-01-01"
+    }
+  ],
+  "verified_by": "Samin",
+  "verified_on": "2027-01-01",
+  "updated": "2027-01-01",
+  "name_en": "BAR FIORE",
+  "name_jp": "BAR FIORE",
+  "kind": "bar",
+  "cluster_id": "c017",
+  "google_place_id": "ChIJUUGlt_aNGGAR_SyijcfGmWA",
+  "address_jp": "東京都豊島区南池袋２丁目４７−７ サンハイツ池袋 １階",
+  "lat": 35.726501,
+  "lng": 139.716003,
+  "coord_source": "gsi",
+  "nearest_hotel_ids": [],
+  "walk_min_from_hotel": null,
+  "price_band": "mid",
+  "hours_note": "19:00-04:00",
+  "closed_days": "Mon",
+  "reservation_needed": "no",
+  "reservation_url": null,
+  "solo_friendly": true,
+  "vegetarian_option": null,
+  "anime_ids": [],
+  "why_pick": "Late-night neighborhood bar in Minami-Ikebukuro open until 4 AM for night owls exploring Toshima.",
+  "map_url": "https://www.google.com/maps/search/?api=1&query=BAR%20FIORE&query_place_id=ChIJUUGlt_aNGGAR_SyijcfGmWA"
+}

@@ -1,0 +1,40 @@
+{
+  "id": "c012-20",
+  "type": "venue",
+  "country": "JP",
+  "status": "verified",
+  "sources": [
+    {
+      "url": "https://www.hakuhinkan.co.jp/toypark/",
+      "supports": "Pages listed in source_urls (checked by Gemini web and Maps search).",
+      "accessed": "2027-01-01"
+    }
+  ],
+  "verified_by": "Samin",
+  "verified_on": "2027-01-01",
+  "updated": "2027-01-01",
+  "name_en": "HAKUHINKAN TOY PARK",
+  "name_jp": "博品館TOY PARK 銀座本店",
+  "kind": "shop-otaku",
+  "cluster_id": "c012",
+  "google_place_id": "ChIJ3YrfXuiLGGARBY7VHh2WK9g",
+  "address_jp": "〒104-8132 東京都中央区銀座8丁目8-11",
+  "lat": 35.667744,
+  "lng": 139.761063,
+  "coord_source": "gsi",
+  "nearest_hotel_ids": [
+    "karaksa-hotel-premier-tokyo-ginza",
+    "the-royal-park-canvas-ginza-8",
+    "hotel-the-celestine-ginza"
+  ],
+  "walk_min_from_hotel": null,
+  "price_band": "mid",
+  "hours_note": "Daily 11:00-20:00",
+  "reservation_needed": "no",
+  "reservation_url": null,
+  "solo_friendly": true,
+  "vegetarian_option": null,
+  "anime_ids": [],
+  "why_pick": "Multi-floor Ginza toy emporium packed with anime figures, character plushies, gachapon, and Japanese pop-culture souvenirs.",
+  "map_url": "https://www.google.com/maps/search/?api=1&query=%E5%8D%9A%E5%93%81%E9%A4%A8TOY%20PARK%20%E9%8A%80%E5%BA%A7%E6%9C%AC%E5%BA%97&query_place_id=ChIJ3YrfXuiLGGARBY7VHh2WK9g"
+}

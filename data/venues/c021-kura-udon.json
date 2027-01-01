@@ -1,0 +1,41 @@
+{
+  "id": "c021-kura-udon",
+  "type": "venue",
+  "country": "JP",
+  "status": "verified",
+  "sources": [
+    {
+      "url": "https://www.tatemonoen.jp/english/shisetsu/shop.php",
+      "supports": "Pages listed in source_urls (checked by Gemini web and Maps search).",
+      "accessed": "2027-01-01"
+    },
+    {
+      "url": "https://shakujiipurari.blog/udonkura/",
+      "supports": "Pages listed in source_urls (checked by Gemini web and Maps search).",
+      "accessed": "2027-01-01"
+    }
+  ],
+  "verified_by": "Samin",
+  "verified_on": "2027-01-01",
+  "updated": "2027-01-01",
+  "name_en": "Kura",
+  "name_jp": "たべもの処 蔵",
+  "kind": "restaurant",
+  "cluster_id": "c021",
+  "google_place_id": "ChIJW-0rdezlGGARNJJd0Pb1ZVc",
+  "address_jp": "東京都小金井市桜町3-7-1 2F 江戸東京たてもの園内",
+  "lat": 35.716274,
+  "lng": 139.512238,
+  "coord_source": "gsi",
+  "nearest_hotel_ids": [],
+  "walk_min_from_hotel": null,
+  "price_band": "budget",
+  "hours_note": "Mon-Fri 11:00-15:30; Sat-Sun 11:00-16:00",
+  "reservation_needed": "no",
+  "reservation_url": null,
+  "solo_friendly": true,
+  "vegetarian_option": null,
+  "anime_ids": [],
+  "why_pick": "Inside the Edo-Tokyo Open Air Architectural Museum east zone, ideal for a quick Musashino udon lunch between Spirited Away-reminiscent buildings.",
+  "map_url": "https://www.google.com/maps/search/?api=1&query=%E3%81%9F%E3%81%B9%E3%82%82%E3%81%AE%E5%87%A6%20%E8%94%B5&query_place_id=ChIJW-0rdezlGGARNJJd0Pb1ZVc"
+}

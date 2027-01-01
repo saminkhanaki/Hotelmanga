@@ -1,0 +1,36 @@
+{
+  "id": "c032-r01",
+  "type": "venue",
+  "country": "JP",
+  "status": "verified",
+  "sources": [
+    {
+      "url": "http://www.shofuku.jp/",
+      "supports": "Pages listed in source_urls (checked by Gemini web and Maps search).",
+      "accessed": "2027-01-01"
+    }
+  ],
+  "verified_by": "Samin",
+  "verified_on": "2027-01-01",
+  "updated": "2027-01-01",
+  "name_en": "Shofuku Ramen Main Store",
+  "name_jp": "松福 本店",
+  "kind": "ramen",
+  "cluster_id": "c032",
+  "google_place_id": "ChIJzSQaE5OPGWARh-GOLPhvr50",
+  "address_jp": "静岡県沼津市千本港町57-1",
+  "lat": 35.085033,
+  "lng": 138.857971,
+  "coord_source": "gsi",
+  "nearest_hotel_ids": [],
+  "walk_min_from_hotel": null,
+  "price_band": "budget",
+  "hours_note": "11:00-15:00, 18:00-23:00",
+  "reservation_needed": "no",
+  "reservation_url": null,
+  "solo_friendly": true,
+  "vegetarian_option": null,
+  "anime_ids": [],
+  "why_pick": "Beloved Numazu tonkotsu-shoyu ramen landmark near the port, great after a Love Live! harbor walk.",
+  "map_url": "https://www.google.com/maps/search/?api=1&query=%E6%9D%BE%E7%A6%8F%20%E6%9C%AC%E5%BA%97&query_place_id=ChIJzSQaE5OPGWARh-GOLPhvr50"
+}

@@ -1,0 +1,37 @@
+{
+  "id": "c054-13",
+  "type": "venue",
+  "country": "JP",
+  "status": "verified",
+  "sources": [
+    {
+      "url": "https://www.instagram.com/gokuraku_bar/",
+      "supports": "Pages listed in source_urls (checked by Gemini web and Maps search).",
+      "accessed": "2027-01-01"
+    }
+  ],
+  "verified_by": "Samin",
+  "verified_on": "2027-01-01",
+  "updated": "2027-01-01",
+  "name_en": "5969 World Heritage BAR",
+  "name_jp": "5969 ~World heritage BAR~",
+  "kind": "bar",
+  "cluster_id": "c054",
+  "google_place_id": null,
+  "address_jp": "和歌山県伊都郡高野町高野山448-10",
+  "lat": 34.211948,
+  "lng": 135.587448,
+  "coord_source": "gsi",
+  "nearest_hotel_ids": [],
+  "walk_min_from_hotel": null,
+  "price_band": "mid",
+  "hours_note": "Mon-Tue, Fri-Sun 18:00-22:00",
+  "closed_days": "Wed|Thu",
+  "reservation_needed": "no",
+  "reservation_url": null,
+  "solo_friendly": true,
+  "vegetarian_option": null,
+  "anime_ids": [],
+  "why_pick": "Late-evening bar in the temple town.",
+  "map_url": "https://www.google.com/maps/search/?api=1&query=5969%20~World%20heritage%20BAR~"
+}

@@ -1,0 +1,40 @@
+{
+  "id": "c013-oarai-012",
+  "type": "venue",
+  "country": "JP",
+  "status": "verified",
+  "sources": [
+    {
+      "url": "https://www.saza.co.jp/",
+      "supports": "Pages listed in source_urls (checked by Gemini web and Maps search).",
+      "accessed": "2027-01-01"
+    }
+  ],
+  "verified_by": "Samin",
+  "verified_on": "2027-01-01",
+  "updated": "2027-01-01",
+  "name_en": "Saza Coffee Oarai",
+  "name_jp": "サザコーヒー大洗店",
+  "kind": "cafe",
+  "cluster_id": "c013",
+  "google_place_id": null,
+  "address_jp": "〒311-1305 茨城県東茨城郡大洗町磯浜町６８９０ 大洗磯前神社 境内",
+  "lat": 36.315758,
+  "lng": 140.587097,
+  "coord_source": "gsi",
+  "nearest_hotel_ids": [
+    "ryokan-sakanaya-honten"
+  ],
+  "walk_min_from_hotel": null,
+  "price_band": "budget",
+  "hours_note": "Mon-Sun 08:00-17:00",
+  "reservation_needed": "no",
+  "reservation_url": null,
+  "solo_friendly": true,
+  "vegetarian_option": null,
+  "anime_ids": [
+    "girls-und-panzer"
+  ],
+  "why_pick": "Early-morning coffee stop near Oarai Isosaki Shrine before starting a route.",
+  "map_url": "https://www.google.com/maps/search/?api=1&query=%E3%82%B5%E3%82%B6%E3%82%B3%E3%83%BC%E3%83%92%E3%83%BC%E5%A4%A7%E6%B4%97%E5%BA%97"
+}

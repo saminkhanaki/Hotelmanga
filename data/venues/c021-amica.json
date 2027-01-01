@@ -1,0 +1,37 @@
+{
+  "id": "c021-amica",
+  "type": "venue",
+  "country": "JP",
+  "status": "verified",
+  "sources": [
+    {
+      "url": "http://amica-cafe.jugem.jp/",
+      "supports": "Pages listed in source_urls (checked by Gemini web and Maps search).",
+      "accessed": "2027-01-01"
+    }
+  ],
+  "verified_by": "Samin",
+  "verified_on": "2027-01-01",
+  "updated": "2027-01-01",
+  "name_en": "amica",
+  "name_jp": "amica",
+  "kind": "cafe",
+  "cluster_id": "c021",
+  "google_place_id": "ChIJiQpFL-TlGGARoJ_iTj8ED6w",
+  "address_jp": "東京都小平市花小金井南町1-19-27 JTKビル",
+  "lat": 35.724384,
+  "lng": 139.513092,
+  "coord_source": "gsi",
+  "nearest_hotel_ids": [],
+  "walk_min_from_hotel": null,
+  "price_band": "budget",
+  "hours_note": "Wed-Sun 12:00-18:30",
+  "closed_days": "Mon|Tue",
+  "reservation_needed": "no",
+  "reservation_url": null,
+  "solo_friendly": true,
+  "vegetarian_option": null,
+  "anime_ids": [],
+  "why_pick": "Cozy owner-run cafe near Hanakoganei Station known for rotating homemade cakes and curry.",
+  "map_url": "https://www.google.com/maps/search/?api=1&query=amica&query_place_id=ChIJiQpFL-TlGGARoJ_iTj8ED6w"
+}

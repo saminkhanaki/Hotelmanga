@@ -1,0 +1,42 @@
+{
+  "id": "c039-dogo-kimono-bar-chaharu",
+  "type": "venue",
+  "country": "JP",
+  "status": "verified",
+  "sources": [
+    {
+      "url": "https://kimonobarchaharu.com/",
+      "supports": "Pages listed in source_urls (checked by Gemini web and Maps search).",
+      "accessed": "2027-01-01"
+    }
+  ],
+  "verified_by": "Samin",
+  "verified_on": "2027-01-01",
+  "updated": "2027-01-01",
+  "name_en": "Kimono Bar CHAHARU",
+  "name_jp": "きものバー CHAHARU",
+  "kind": "bar",
+  "cluster_id": "c039",
+  "google_place_id": "ChIJVxQCngfnTzUROjghyskz8Vc",
+  "address_jp": "愛媛県松山市道後湯月町4-4 ホテル茶玻瑠1F",
+  "lat": 33.851822,
+  "lng": 132.787125,
+  "coord_source": "gsi",
+  "nearest_hotel_ids": [
+    "hanayuzuki",
+    "katsuragi-kotononiwa"
+  ],
+  "walk_min_from_hotel": null,
+  "price_band": "mid",
+  "hours_note": "Wed-Sun 19:30-00:00",
+  "closed_days": "Mon|Tue",
+  "reservation_needed": "no",
+  "reservation_url": null,
+  "solo_friendly": true,
+  "vegetarian_option": null,
+  "anime_ids": [
+    "spirited-away"
+  ],
+  "why_pick": "Atmospheric Japanese-style bar inside Hotel Chaharu that pairs nicely with wearing a yukata around Dogo.",
+  "map_url": "https://www.google.com/maps/search/?api=1&query=%E3%81%8D%E3%82%82%E3%81%AE%E3%83%90%E3%83%BC%20CHAHARU&query_place_id=ChIJVxQCngfnTzUROjghyskz8Vc"
+}

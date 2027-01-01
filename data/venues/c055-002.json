@@ -1,0 +1,42 @@
+{
+  "id": "c055-002",
+  "type": "venue",
+  "country": "JP",
+  "status": "verified",
+  "sources": [
+    {
+      "url": "https://www.oshima-bussan.com/sushikou/",
+      "supports": "Pages listed in source_urls (checked by Gemini web and Maps search).",
+      "accessed": "2027-01-01"
+    },
+    {
+      "url": "https://s.tabelog.com/en/tokyo/A1331/A133101/13039244/",
+      "supports": "Pages listed in source_urls (checked by Gemini web and Maps search).",
+      "accessed": "2027-01-01"
+    }
+  ],
+  "verified_by": "Samin",
+  "verified_on": "2027-01-01",
+  "updated": "2027-01-01",
+  "name_en": "Sushikou",
+  "name_jp": "寿し光",
+  "kind": "restaurant",
+  "cluster_id": "c055",
+  "google_place_id": null,
+  "address_jp": "東京都大島町元町1-4-7",
+  "lat": null,
+  "lng": null,
+  "coord_source": "none",
+  "nearest_hotel_ids": [],
+  "walk_min_from_hotel": null,
+  "price_band": "mid",
+  "hours_note": "Mon-Sun 11:00-14:00, 17:00-21:00",
+  "closed_days": "Thu",
+  "reservation_needed": "recommended",
+  "reservation_url": null,
+  "solo_friendly": true,
+  "vegetarian_option": null,
+  "anime_ids": [],
+  "why_pick": "Classic Motomachi seafood spot where fans can refuel on island sushi between ferry runs.",
+  "map_url": "https://www.google.com/maps/search/?api=1&query=%E5%AF%BF%E3%81%97%E5%85%89"
+}

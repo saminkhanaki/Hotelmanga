@@ -1,0 +1,38 @@
+{
+  "id": "c037-momijido-main-store",
+  "type": "venue",
+  "country": "JP",
+  "status": "verified",
+  "sources": [
+    {
+      "url": "http://momijido.shop-pro.jp/",
+      "supports": "Pages listed in source_urls (checked by Gemini web and Maps search).",
+      "accessed": "2027-01-01"
+    }
+  ],
+  "verified_by": "Samin",
+  "verified_on": "2027-01-01",
+  "updated": "2027-01-01",
+  "name_en": "Momijido Main Store",
+  "name_jp": "紅葉堂 本店",
+  "kind": "street-food",
+  "cluster_id": "c037",
+  "google_place_id": "ChIJAa56vLawWjURtGbpkHEhmrY",
+  "address_jp": "広島県廿日市市宮島町448-1",
+  "lat": 34.297665,
+  "lng": 132.321121,
+  "coord_source": "gsi",
+  "nearest_hotel_ids": [
+    "hotel-miyajima-villa"
+  ],
+  "walk_min_from_hotel": null,
+  "price_band": "budget",
+  "hours_note": "09:00-17:30",
+  "reservation_needed": "no",
+  "reservation_url": null,
+  "solo_friendly": true,
+  "vegetarian_option": null,
+  "anime_ids": [],
+  "why_pick": "Signature deep-fried momiji manju street-food stall perfect for snacking while exploring Miyajima's shrine district.",
+  "map_url": "https://www.google.com/maps/search/?api=1&query=%E7%B4%85%E8%91%89%E5%A0%82%20%E6%9C%AC%E5%BA%97&query_place_id=ChIJAa56vLawWjURtGbpkHEhmrY"
+}

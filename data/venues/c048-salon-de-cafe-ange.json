@@ -1,0 +1,38 @@
+{
+  "id": "c048-salon-de-cafe-ange",
+  "type": "venue",
+  "country": "JP",
+  "status": "verified",
+  "sources": [
+    {
+      "url": "https://www.hirosaki-kanko.or.jp/edit.html",
+      "supports": "Pages listed in source_urls (checked by Gemini web and Maps search).",
+      "accessed": "2027-01-01"
+    }
+  ],
+  "verified_by": "Samin",
+  "verified_on": "2027-01-01",
+  "updated": "2027-01-01",
+  "name_en": "Salon de Cafe Ange",
+  "name_jp": "サロン・ド・カフェ・アンジュ",
+  "kind": "cafe",
+  "cluster_id": "c048",
+  "google_place_id": "ChIJrY6An8IBm18RTfjhdueR-q8",
+  "address_jp": "青森県弘前市下白銀町2-1 旧東奥義塾外人教師館1F",
+  "lat": 40.602921,
+  "lng": 140.465607,
+  "coord_source": "gsi",
+  "nearest_hotel_ids": [
+    "ishiba-ryokan"
+  ],
+  "walk_min_from_hotel": null,
+  "price_band": "budget",
+  "hours_note": "09:30-18:00",
+  "reservation_needed": "no",
+  "reservation_url": null,
+  "solo_friendly": true,
+  "vegetarian_option": null,
+  "anime_ids": [],
+  "why_pick": "Quiet heritage cafe inside the former missionary residence with classic Western-style interiors.",
+  "map_url": "https://www.google.com/maps/search/?api=1&query=%E3%82%B5%E3%83%AD%E3%83%B3%E3%83%BB%E3%83%89%E3%83%BB%E3%82%AB%E3%83%95%E3%82%A7%E3%83%BB%E3%82%A2%E3%83%B3%E3%82%B8%E3%83%A5&query_place_id=ChIJrY6An8IBm18RTfjhdueR-q8"
+}

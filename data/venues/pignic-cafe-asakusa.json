@@ -1,0 +1,39 @@
+{
+  "id": "pignic-cafe-asakusa",
+  "type": "venue",
+  "country": "JP",
+  "status": "verified",
+  "sources": [
+    {
+      "url": "https://cafe.pignic.jp/shop/asakusa",
+      "supports": "Pages listed in source_urls (checked by Gemini web and Maps search).",
+      "accessed": "2027-01-01"
+    }
+  ],
+  "verified_by": "Samin",
+  "verified_on": "2027-01-01",
+  "updated": "2027-01-01",
+  "name_en": "pignic cafe Asakusa",
+  "name_jp": "pignic cafe 浅草店",
+  "kind": "themed-cafe",
+  "cluster_id": "c004",
+  "google_place_id": "ChIJsxHWKQCPGGAR9GBpWov0sAI",
+  "address_jp": "東京都台東区浅草1丁目17-4",
+  "lat": 35.711468,
+  "lng": 139.794876,
+  "coord_source": "gsi",
+  "nearest_hotel_ids": [
+    "the-gate-hotel-kaminarimon-by-hulic",
+    "asakusa-tobu-hotel"
+  ],
+  "walk_min_from_hotel": null,
+  "price_band": "mid",
+  "hours_note": "morning to evening",
+  "reservation_needed": "recommended",
+  "reservation_url": null,
+  "solo_friendly": true,
+  "vegetarian_option": null,
+  "anime_ids": [],
+  "why_pick": "Popular mini-pig themed cafe near Kaminarimon for a memorable non-anime animal cafe break.",
+  "map_url": "https://www.google.com/maps/search/?api=1&query=pignic%20cafe%20%E6%B5%85%E8%8D%89%E5%BA%97&query_place_id=ChIJsxHWKQCPGGAR9GBpWov0sAI"
+}

@@ -1,0 +1,40 @@
+{
+  "id": "c051-03",
+  "type": "venue",
+  "country": "JP",
+  "status": "verified",
+  "sources": [
+    {
+      "url": "https://japanactivity.com/iya-valley-dining-logistics",
+      "supports": "Pages listed in source_urls (checked by Gemini web and Maps search).",
+      "accessed": "2027-01-01"
+    }
+  ],
+  "verified_by": "Samin",
+  "verified_on": "2027-01-01",
+  "updated": "2027-01-01",
+  "name_en": "Takibi Shokudo",
+  "name_jp": "滝美食堂",
+  "kind": "restaurant",
+  "cluster_id": "c051",
+  "google_place_id": "ChIJGUk9o88mUjURhfnoHWy5tQI",
+  "address_jp": "徳島県三好市西祖谷山村善徳161",
+  "lat": 33.895092,
+  "lng": 133.845047,
+  "coord_source": "gsi",
+  "nearest_hotel_ids": [
+    "guesthouse-kazurabashi",
+    "iya-kankou-ryokan"
+  ],
+  "walk_min_from_hotel": null,
+  "price_band": "mid",
+  "hours_note": "17:00-21:00",
+  "closed_days": "Sun",
+  "reservation_needed": "recommended",
+  "reservation_url": null,
+  "solo_friendly": true,
+  "vegetarian_option": null,
+  "anime_ids": [],
+  "why_pick": "Rare evening stop in Nishi-Iya where solo travellers can unwind after remote sightseeing.",
+  "map_url": "https://www.google.com/maps/search/?api=1&query=%E6%BB%9D%E7%BE%8E%E9%A3%9F%E5%A0%82&query_place_id=ChIJGUk9o88mUjURhfnoHWy5tQI"
+}

@@ -1,0 +1,40 @@
+{
+  "id": "c040-808-monsmare",
+  "type": "venue",
+  "country": "JP",
+  "status": "verified",
+  "sources": [
+    {
+      "url": "https://808monsmare.com/",
+      "supports": "Pages listed in source_urls (checked by Gemini web and Maps search).",
+      "accessed": "2027-01-01"
+    }
+  ],
+  "verified_by": "Samin",
+  "verified_on": "2027-01-01",
+  "updated": "2027-01-01",
+  "name_en": "808 Monsmare",
+  "name_jp": "808 モンズマーレ",
+  "kind": "restaurant",
+  "cluster_id": "c040",
+  "google_place_id": "ChIJ62Ee6vikGWAR-TkxmHsMFo0",
+  "address_jp": "神奈川県足柄下郡箱根町湯本698-10",
+  "lat": 35.231842,
+  "lng": 139.102356,
+  "coord_source": "gsi",
+  "nearest_hotel_ids": [
+    "hakone-suimeisou-hotel",
+    "yumoto-station-hotel-mirahakone"
+  ],
+  "walk_min_from_hotel": null,
+  "price_band": "mid",
+  "hours_note": "11:00-14:30, 17:00-20:30",
+  "closed_days": "Thu|Fri",
+  "reservation_needed": "recommended",
+  "reservation_url": null,
+  "solo_friendly": true,
+  "vegetarian_option": null,
+  "anime_ids": [],
+  "why_pick": "Laid-back wood-fired pizza spot close to the station offering creative pies and a casual vibe for solo or group trips.",
+  "map_url": "https://www.google.com/maps/search/?api=1&query=808%20%E3%83%A2%E3%83%B3%E3%82%BA%E3%83%9E%E3%83%BC%E3%83%AC&query_place_id=ChIJ62Ee6vikGWAR-TkxmHsMFo0"
+}

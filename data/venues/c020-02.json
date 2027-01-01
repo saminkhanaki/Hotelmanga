@@ -1,0 +1,37 @@
+{
+  "id": "c020-02",
+  "type": "venue",
+  "country": "JP",
+  "status": "verified",
+  "sources": [
+    {
+      "url": "http://www.sofuren.com/",
+      "supports": "Pages listed in source_urls (checked by Gemini web and Maps search).",
+      "accessed": "2027-01-01"
+    }
+  ],
+  "verified_by": "Samin",
+  "verified_on": "2027-01-01",
+  "updated": "2027-01-01",
+  "name_en": "Sofuren Oyama",
+  "name_jp": "想夫恋 大山店",
+  "kind": "ramen",
+  "cluster_id": "c020",
+  "google_place_id": "ChIJlfR9KhBAQTURukn6LS_qKxg",
+  "address_jp": "大分県日田市大山町西大山3754",
+  "lat": 33.224724,
+  "lng": 130.964523,
+  "coord_source": "gsi",
+  "nearest_hotel_ids": [],
+  "walk_min_from_hotel": null,
+  "price_band": "budget",
+  "hours_note": "11:00-14:30",
+  "closed_days": "Wed",
+  "reservation_needed": "no",
+  "reservation_url": null,
+  "solo_friendly": true,
+  "vegetarian_option": null,
+  "anime_ids": [],
+  "why_pick": "Convenient Hita yakisoba lunch stop in Oyama near the Attack on Titan in HITA Museum.",
+  "map_url": "https://www.google.com/maps/search/?api=1&query=%E6%83%B3%E5%A4%AB%E6%81%8B%20%E5%A4%A7%E5%B1%B1%E5%BA%97&query_place_id=ChIJlfR9KhBAQTURukn6LS_qKxg"
+}

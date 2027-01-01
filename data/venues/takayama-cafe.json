@@ -1,0 +1,38 @@
+{
+  "id": "takayama-cafe",
+  "type": "venue",
+  "country": "JP",
+  "status": "verified",
+  "sources": [
+    {
+      "url": "https://www.takayama-cafe.jp/",
+      "supports": "Official site and Maps listing verify address and hours",
+      "accessed": "2027-01-01"
+    }
+  ],
+  "verified_by": "Samin",
+  "verified_on": "2027-01-01",
+  "updated": "2027-01-01",
+  "name_en": "TAKAYAMA Cafe",
+  "kind": "cafe",
+  "cluster_id": "c002",
+  "google_place_id": "ChIJbTUHwwK7AmARCNXZIjqVPZM",
+  "address_jp": "岐阜県高山市上三之町69",
+  "lat": 36.142883,
+  "lng": 137.259216,
+  "coord_source": "gsi",
+  "nearest_hotel_ids": [
+    "honjin-hiranoya-kachoan",
+    "rikka-baba"
+  ],
+  "walk_min_from_hotel": 5,
+  "price_band": "budget",
+  "hours_note": "morning to early evening",
+  "reservation_needed": "no",
+  "reservation_url": null,
+  "solo_friendly": true,
+  "vegetarian_option": null,
+  "anime_ids": [],
+  "why_pick": "Accessible daytime cafe along Kamisannomachi for resting between stops.",
+  "map_url": "https://www.google.com/maps/search/?api=1&query=TAKAYAMA%20Cafe&query_place_id=ChIJbTUHwwK7AmARCNXZIjqVPZM"
+}

@@ -1,0 +1,41 @@
+{
+  "id": "c021-gigo-musashikoganei",
+  "type": "venue",
+  "country": "JP",
+  "status": "verified",
+  "sources": [
+    {
+      "url": "https://www.gigo.co.jp/shops/musashi-koganei",
+      "supports": "Pages listed in source_urls (checked by Gemini web and Maps search).",
+      "accessed": "2027-01-01"
+    },
+    {
+      "url": "https://segaplaza.jp/location/4669/",
+      "supports": "Pages listed in source_urls (checked by Gemini web and Maps search).",
+      "accessed": "2027-01-01"
+    }
+  ],
+  "verified_by": "Samin",
+  "verified_on": "2027-01-01",
+  "updated": "2027-01-01",
+  "name_en": "GiGO Ito-Yokado Musashikoganei",
+  "name_jp": "GiGOイトーヨーカドー武蔵小金井",
+  "kind": "arcade",
+  "cluster_id": "c021",
+  "google_place_id": "ChIJ3Rud0LzlGGAR8RXSZuqTfB0",
+  "address_jp": "東京都小金井市本町6-14-9 イトーヨーカドー武蔵小金井店 4F",
+  "lat": 35.700085,
+  "lng": 139.505447,
+  "coord_source": "gsi",
+  "nearest_hotel_ids": [],
+  "walk_min_from_hotel": null,
+  "price_band": "budget",
+  "hours_note": "Mon-Sun 10:00-21:00",
+  "reservation_needed": "no",
+  "reservation_url": null,
+  "solo_friendly": true,
+  "vegetarian_option": null,
+  "anime_ids": [],
+  "why_pick": "Standard Japanese arcade with crane games and rhythm cabinets on the 4th floor of Ito-Yokado near Musashi-Koganei Station.",
+  "map_url": "https://www.google.com/maps/search/?api=1&query=GiGO%E3%82%A4%E3%83%88%E3%83%BC%E3%83%A8%E3%83%BC%E3%82%AB%E3%83%89%E3%83%BC%E6%AD%A6%E8%94%B5%E5%B0%8F%E9%87%91%E4%BA%95&query_place_id=ChIJ3Rud0LzlGGAR8RXSZuqTfB0"
+}

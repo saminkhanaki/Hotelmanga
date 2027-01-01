@@ -1,0 +1,43 @@
+{
+  "id": "c031-rengean-minobu",
+  "type": "venue",
+  "country": "JP",
+  "status": "verified",
+  "sources": [
+    {
+      "url": "https://www.porta-y.jp/gourmet/minobu_parking",
+      "supports": "Pages listed in source_urls (checked by Gemini web and Maps search).",
+      "accessed": "2027-01-01"
+    },
+    {
+      "url": "https://oterastay.com/area/minobu/food/",
+      "supports": "Pages listed in source_urls (checked by Gemini web and Maps search).",
+      "accessed": "2027-01-01"
+    }
+  ],
+  "verified_by": "Samin",
+  "verified_on": "2027-01-01",
+  "updated": "2027-01-01",
+  "name_en": "Rengean",
+  "name_jp": "蓮華庵",
+  "kind": "cafe",
+  "cluster_id": "c031",
+  "google_place_id": "ChIJFf0lBOzqG2ARreN4Z3UdJ-A",
+  "address_jp": "山梨県南巨摩郡身延町身延3664",
+  "lat": null,
+  "lng": null,
+  "coord_source": "none",
+  "nearest_hotel_ids": [
+    "yamadaya-hotel"
+  ],
+  "walk_min_from_hotel": null,
+  "price_band": "budget",
+  "hours_note": "09:00-17:00",
+  "reservation_needed": "no",
+  "reservation_url": null,
+  "solo_friendly": true,
+  "vegetarian_option": null,
+  "anime_ids": [],
+  "why_pick": "A nostalgic Japanese sweets cafe offering handmade cream anmitsu, tokoroten, and soda floats for a mid-walk break.",
+  "map_url": "https://www.google.com/maps/search/?api=1&query=%E8%93%AE%E8%8F%AF%E5%BA%B5&query_place_id=ChIJFf0lBOzqG2ARreN4Z3UdJ-A"
+}

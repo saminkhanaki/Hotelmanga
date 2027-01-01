@@ -1,0 +1,37 @@
+{
+  "id": "c032-c04",
+  "type": "venue",
+  "country": "JP",
+  "status": "verified",
+  "sources": [
+    {
+      "url": "https://sumacoffee.jimdofree.com/",
+      "supports": "Pages listed in source_urls (checked by Gemini web and Maps search).",
+      "accessed": "2027-01-01"
+    }
+  ],
+  "verified_by": "Samin",
+  "verified_on": "2027-01-01",
+  "updated": "2027-01-01",
+  "name_en": "Suma Coffee",
+  "name_jp": "スマコーヒー",
+  "kind": "cafe",
+  "cluster_id": "c032",
+  "google_place_id": "ChIJoUYAxmeFGWARtcNej6Ji7Zg",
+  "address_jp": "静岡県沼津市高島町27-2",
+  "lat": 35.10545,
+  "lng": 138.858017,
+  "coord_source": "gsi",
+  "nearest_hotel_ids": [],
+  "walk_min_from_hotel": null,
+  "price_band": "budget",
+  "hours_note": "10:00-19:00",
+  "closed_days": "Wed",
+  "reservation_needed": "no",
+  "reservation_url": null,
+  "solo_friendly": true,
+  "vegetarian_option": null,
+  "anime_ids": [],
+  "why_pick": "Cozy specialty coffee shop just north of Numazu Station for recharging before heading out to Uchiura.",
+  "map_url": "https://www.google.com/maps/search/?api=1&query=%E3%82%B9%E3%83%9E%E3%82%B3%E3%83%BC%E3%83%92%E3%83%BC&query_place_id=ChIJoUYAxmeFGWARtcNej6Ji7Zg"
+}

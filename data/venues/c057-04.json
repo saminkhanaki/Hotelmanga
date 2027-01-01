@@ -1,0 +1,45 @@
+{
+  "id": "c057-04",
+  "type": "venue",
+  "country": "JP",
+  "status": "verified",
+  "sources": [
+    {
+      "url": "https://men-bakumatsu.com/",
+      "supports": "Pages listed in source_urls (checked by Gemini web and Maps search).",
+      "accessed": "2027-01-01"
+    },
+    {
+      "url": "https://www.nankishirahama.jp/spot/689/",
+      "supports": "Pages listed in source_urls (checked by Gemini web and Maps search).",
+      "accessed": "2027-01-01"
+    }
+  ],
+  "verified_by": "Samin",
+  "verified_on": "2027-01-01",
+  "updated": "2027-01-01",
+  "name_en": "Ramen Bakumatsu Nanki Shirahama",
+  "name_jp": "らーめん幕末 南紀白浜店",
+  "kind": "ramen",
+  "cluster_id": "c057",
+  "google_place_id": "ChIJhfuu69qhB2ARzBR1kpvTqnc",
+  "address_jp": "和歌山県西牟婁郡白浜町1384-50",
+  "lat": 33.665424,
+  "lng": 135.351639,
+  "coord_source": "gsi",
+  "nearest_hotel_ids": [
+    "hotel-sun-resort-shirahama"
+  ],
+  "walk_min_from_hotel": null,
+  "price_band": "budget",
+  "hours_note": "Mon-Sun 11:00-14:30, 17:00-21:00",
+  "reservation_needed": "no",
+  "reservation_url": null,
+  "solo_friendly": true,
+  "vegetarian_option": null,
+  "anime_ids": [
+    "laid-back-camp"
+  ],
+  "why_pick": "Casual noodle stop in Shirahama Onsen with counter and table seating for solo ramen hunters.",
+  "map_url": "https://www.google.com/maps/search/?api=1&query=%E3%82%89%E3%83%BC%E3%82%81%E3%82%93%E5%B9%95%E6%9C%AB%20%E5%8D%97%E7%B4%80%E7%99%BD%E6%B5%9C%E5%BA%97&query_place_id=ChIJhfuu69qhB2ARzBR1kpvTqnc"
+}

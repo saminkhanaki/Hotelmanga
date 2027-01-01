@@ -1,0 +1,36 @@
+{
+  "id": "c010-18",
+  "type": "venue",
+  "country": "JP",
+  "status": "verified",
+  "sources": [
+    {
+      "url": "https://www.a-bowl.jp/enoshima_bowl/",
+      "supports": "Pages listed in source_urls (checked by Gemini web and Maps search).",
+      "accessed": "2027-01-01"
+    }
+  ],
+  "verified_by": "Samin",
+  "verified_on": "2027-01-01",
+  "updated": "2027-01-01",
+  "name_en": "Enoshima Bowl",
+  "name_jp": "江の島ボウル",
+  "kind": "arcade",
+  "cluster_id": "c010",
+  "google_place_id": "ChIJ7Zfr-ftOGGARni7vnbrIi2s",
+  "address_jp": "神奈川県藤沢市片瀬海岸2-15-22 江の島ボウル",
+  "lat": 35.309433,
+  "lng": 139.481552,
+  "coord_source": "gsi",
+  "nearest_hotel_ids": [],
+  "walk_min_from_hotel": null,
+  "price_band": "budget",
+  "hours_note": "08:00-23:00 (Tue, Thu, Sun 09:30-23:00)",
+  "reservation_needed": "no",
+  "reservation_url": null,
+  "solo_friendly": null,
+  "vegetarian_option": null,
+  "anime_ids": [],
+  "why_pick": "Retro seaside bowling alley and game center in Katasekaigan, the closest arcade-style evening hangout to Enoshima.",
+  "map_url": "https://www.google.com/maps/search/?api=1&query=%E6%B1%9F%E3%81%AE%E5%B3%B6%E3%83%9C%E3%82%A6%E3%83%AB&query_place_id=ChIJ7Zfr-ftOGGARni7vnbrIi2s"
+}

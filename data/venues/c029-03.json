@@ -1,0 +1,39 @@
+{
+  "id": "c029-03",
+  "type": "venue",
+  "country": "JP",
+  "status": "verified",
+  "sources": [
+    {
+      "url": "https://hitosara.com/tottori/LC190/ST26910/",
+      "supports": "Pages listed in source_urls (checked by Gemini web and Maps search).",
+      "accessed": "2027-01-01"
+    }
+  ],
+  "verified_by": "Samin",
+  "verified_on": "2027-01-01",
+  "updated": "2027-01-01",
+  "name_en": "Tanaka",
+  "name_jp": "たなか",
+  "kind": "restaurant",
+  "cluster_id": "c029",
+  "google_place_id": "ChIJ8Td_edF1VjURut5dJayVgSI",
+  "address_jp": "鳥取県東伯郡北栄町由良宿487-1",
+  "lat": 35.490692,
+  "lng": 133.757462,
+  "coord_source": "gsi",
+  "nearest_hotel_ids": [],
+  "walk_min_from_hotel": null,
+  "price_band": "mid",
+  "hours_note": "Mon-Sat 10:00-19:00",
+  "closed_days": "Sun",
+  "reservation_needed": "no",
+  "reservation_url": null,
+  "solo_friendly": true,
+  "vegetarian_option": null,
+  "anime_ids": [
+    "detective-conan"
+  ],
+  "why_pick": "Traditional Japanese restaurant near Yura Station serving set meals along the route to Beika Shopping Street.",
+  "map_url": "https://www.google.com/maps/search/?api=1&query=%E3%81%9F%E3%81%AA%E3%81%8B&query_place_id=ChIJ8Td_edF1VjURut5dJayVgSI"
+}

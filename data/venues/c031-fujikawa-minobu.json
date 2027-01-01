@@ -1,0 +1,42 @@
+{
+  "id": "c031-fujikawa-minobu",
+  "type": "venue",
+  "country": "JP",
+  "status": "verified",
+  "sources": [
+    {
+      "url": "https://www.jalan.net/gourmet/sta_011870/g1_3G014/",
+      "supports": "Pages listed in source_urls (checked by Gemini web and Maps search).",
+      "accessed": "2027-01-01"
+    },
+    {
+      "url": "https://www.porta-y.jp/gourmet/minobu_parking",
+      "supports": "Pages listed in source_urls (checked by Gemini web and Maps search).",
+      "accessed": "2027-01-01"
+    }
+  ],
+  "verified_by": "Samin",
+  "verified_on": "2027-01-01",
+  "updated": "2027-01-01",
+  "name_en": "Fujikawa",
+  "name_jp": "藤川",
+  "kind": "restaurant",
+  "cluster_id": "c031",
+  "google_place_id": "ChIJYY_tkdvrG2ARssEzRjz2u7Y",
+  "address_jp": "山梨県南巨摩郡身延町常葉7052-14",
+  "lat": null,
+  "lng": null,
+  "coord_source": "none",
+  "nearest_hotel_ids": [],
+  "walk_min_from_hotel": null,
+  "price_band": "mid",
+  "hours_note": "11:00-14:00, 17:00-20:00",
+  "closed_days": "Thu",
+  "reservation_needed": "no",
+  "reservation_url": null,
+  "solo_friendly": true,
+  "vegetarian_option": null,
+  "anime_ids": [],
+  "why_pick": "A renovated Showa-era teppan and cafe restaurant offering Koshu beef and calm atmosphere near Shimobe-Onsen Station.",
+  "map_url": "https://www.google.com/maps/search/?api=1&query=%E8%97%A4%E5%B7%9D&query_place_id=ChIJYY_tkdvrG2ARssEzRjz2u7Y"
+}

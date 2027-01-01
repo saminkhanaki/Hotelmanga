@@ -1,0 +1,37 @@
+{
+  "id": "c036-011",
+  "type": "venue",
+  "country": "JP",
+  "status": "verified",
+  "sources": [
+    {
+      "url": "https://www.instagram.com/moritakoffee",
+      "supports": "Pages listed in source_urls (checked by Gemini web and Maps search).",
+      "accessed": "2027-01-01"
+    }
+  ],
+  "verified_by": "Samin",
+  "verified_on": "2027-01-01",
+  "updated": "2027-01-01",
+  "name_en": "Morita Coffee",
+  "name_jp": "Morita Coffee",
+  "kind": "cafe",
+  "cluster_id": "c036",
+  "google_place_id": "ChIJXdQlSFvnHWARbdcOmmm-Qu8",
+  "address_jp": "群馬県吾妻郡草津町草津454-6",
+  "lat": 36.618572,
+  "lng": 138.591995,
+  "coord_source": "gsi",
+  "nearest_hotel_ids": [],
+  "walk_min_from_hotel": null,
+  "price_band": "budget",
+  "hours_note": "Mon-Tue, Thu 08:00-18:00; Fri-Sun 09:00-17:00",
+  "closed_days": "Wed",
+  "reservation_needed": "no",
+  "reservation_url": null,
+  "solo_friendly": true,
+  "vegetarian_option": null,
+  "anime_ids": [],
+  "why_pick": "Early-opening coffee stop suited for solo travellers starting a scenic loop early.",
+  "map_url": "https://www.google.com/maps/search/?api=1&query=Morita%20Coffee&query_place_id=ChIJXdQlSFvnHWARbdcOmmm-Qu8"
+}

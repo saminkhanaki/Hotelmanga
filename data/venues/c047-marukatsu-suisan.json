@@ -1,0 +1,45 @@
+{
+  "id": "c047-marukatsu-suisan",
+  "type": "venue",
+  "country": "JP",
+  "status": "verified",
+  "sources": [
+    {
+      "url": "https://www.hakodate.travel/en/sightseeing-spots/food-drink-sushi-seafood-rice-bowl/kaiten-zushi-hakodate-marukatsu-suisan/",
+      "supports": "Pages listed in source_urls (checked by Gemini web and Maps search).",
+      "accessed": "2027-01-01"
+    },
+    {
+      "url": "https://marukatsusuisan-hakodate.gorp.jp/",
+      "supports": "Pages listed in source_urls (checked by Gemini web and Maps search).",
+      "accessed": "2027-01-01"
+    }
+  ],
+  "verified_by": "Samin",
+  "verified_on": "2027-01-01",
+  "updated": "2027-01-01",
+  "name_en": "Kaiten-zushi Hakodate Marukatsu Suisan",
+  "name_jp": "回転寿司 函館まるかつ水産 本店",
+  "kind": "conveyor-sushi",
+  "cluster_id": "c047",
+  "google_place_id": "ChIJNaqGvKfznl8RriNIHmc56QI",
+  "address_jp": "北海道函館市豊川町12-10 函館ベイ美食倶楽部",
+  "lat": 41.767075,
+  "lng": 140.720032,
+  "coord_source": "gsi",
+  "nearest_hotel_ids": [
+    "la-vista-hakodate-bay-kyoritsu-resort",
+    "hakodate-kokusai-hotel"
+  ],
+  "walk_min_from_hotel": null,
+  "price_band": "mid",
+  "hours_note": "11:30-15:00, 16:30-21:00",
+  "closed_days": "Wed",
+  "reservation_needed": "no",
+  "reservation_url": null,
+  "solo_friendly": true,
+  "vegetarian_option": null,
+  "anime_ids": [],
+  "why_pick": "Wholesaler-run conveyor belt sushi in the Bay Area offering fresh Hokkaido catches at accessible prices.",
+  "map_url": "https://www.google.com/maps/search/?api=1&query=%E5%9B%9E%E8%BB%A2%E5%AF%BF%E5%8F%B8%20%E5%87%BD%E9%A4%A8%E3%81%BE%E3%82%8B%E3%81%8B%E3%81%A4%E6%B0%B4%E7%94%A3%20%E6%9C%AC%E5%BA%97&query_place_id=ChIJNaqGvKfznl8RriNIHmc56QI"
+}

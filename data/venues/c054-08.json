@@ -1,0 +1,37 @@
+{
+  "id": "c054-08",
+  "type": "venue",
+  "country": "JP",
+  "status": "verified",
+  "sources": [
+    {
+      "url": "https://www.instagram.com/imachan_koyasan_wakayama",
+      "supports": "Pages listed in source_urls (checked by Gemini web and Maps search).",
+      "accessed": "2027-01-01"
+    }
+  ],
+  "verified_by": "Samin",
+  "verified_on": "2027-01-01",
+  "updated": "2027-01-01",
+  "name_en": "Ima-chan",
+  "name_jp": "いまちゃん",
+  "kind": "izakaya",
+  "cluster_id": "c054",
+  "google_place_id": null,
+  "address_jp": "和歌山県伊都郡高野町高野山678",
+  "lat": 34.215714,
+  "lng": 135.582108,
+  "coord_source": "gsi",
+  "nearest_hotel_ids": [],
+  "walk_min_from_hotel": null,
+  "price_band": "mid",
+  "hours_note": "Mon, Wed-Sun 17:30-21:00",
+  "closed_days": "Tue",
+  "reservation_needed": "no",
+  "reservation_url": null,
+  "solo_friendly": true,
+  "vegetarian_option": null,
+  "anime_ids": [],
+  "why_pick": "Small izakaya for evening drinks after temple visits.",
+  "map_url": "https://www.google.com/maps/search/?api=1&query=%E3%81%84%E3%81%BE%E3%81%A1%E3%82%83%E3%82%93"
+}

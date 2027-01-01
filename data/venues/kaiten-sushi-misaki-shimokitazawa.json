@@ -1,0 +1,38 @@
+{
+  "id": "kaiten-sushi-misaki-shimokitazawa",
+  "type": "venue",
+  "country": "JP",
+  "status": "verified",
+  "sources": [
+    {
+      "url": "https://www.kyotaru.co.jp/shopsearch/shop/17850.html",
+      "supports": "Pages listed in source_urls (checked by Gemini web and Maps search).",
+      "accessed": "2027-01-01"
+    }
+  ],
+  "verified_by": "Samin",
+  "verified_on": "2027-01-01",
+  "updated": "2027-01-01",
+  "name_en": "Kaiten Sushi Misaki Shimokitazawa",
+  "name_jp": "回転寿司みさき 下北沢店",
+  "kind": "conveyor-sushi",
+  "cluster_id": "c007",
+  "google_place_id": "ChIJVVWZYmnzGGARLpOQC7BE8iM",
+  "address_jp": "東京都世田谷区北沢2-14-7",
+  "lat": 35.660149,
+  "lng": 139.667374,
+  "coord_source": "gsi",
+  "nearest_hotel_ids": [
+    "mustard-hotel-shimokitazawa"
+  ],
+  "walk_min_from_hotel": null,
+  "price_band": "budget",
+  "hours_note": "Mon-Sun 11:00-22:00",
+  "reservation_needed": "no",
+  "reservation_url": null,
+  "solo_friendly": true,
+  "vegetarian_option": null,
+  "anime_ids": [],
+  "why_pick": "Convenient conveyor-belt sushi stop right near the South Ticket Gate for an easy solo lunch.",
+  "map_url": "https://www.google.com/maps/search/?api=1&query=%E5%9B%9E%E8%BB%A2%E5%AF%BF%E5%8F%B8%E3%81%BF%E3%81%95%E3%81%8D%20%E4%B8%8B%E5%8C%97%E6%B2%A2%E5%BA%97&query_place_id=ChIJVVWZYmnzGGARLpOQC7BE8iM"
+}

@@ -1,0 +1,15 @@
+# CLUSTER,cluster_id,name,area,wave,centre_lat,centre_lng
+#,c010,Kanagawa / Fujisawa - 江ノ島,urban,2,35.30563,139.49154
+# HOTELS OF OUR BANK NEAR THIS CLUSTER (use these ids in nearest_hotel_ids),hotel_id,name_en,lat,lng,km_from_centre
+#,hotel-1399168,船宿秋田屋,35.3073227,139.49407829999998,0.4
+#,hotel-shiosai,Hotel Shiosai,35.308482399999995,139.4886358,0.6
+#,kakiya,Kakiya,35.3096797,139.4912301,0.7
+#,kkr-enoshima-new-koyo,KKR Enoshima New Koyo,35.3093661,139.4887314,0.7
+#,trawl,Trawl,35.310062099999996,139.4927511,0.8
+#,hotel-16365040,ほてる彩夏,35.3083805,139.4858065,0.9
+#,iza,IZA,35.3092374,139.4864038,0.9
+#,kinokuniya-ryokan,Kinokuniya Ryokan,35.3084458,139.4852189,1
+#,aqa-art,AQA ART,35.3094955,139.4834575,1.3
+#,ebisuya,Ebisuya,35.3017678,139.4814284,1.5
+#,enoshima-hotel,Enoshima Hotel,35.3016222,139.4820454,1.5
+#,iwamotoro-honkan,Iwamotoro Honkan,35.3013082,139.4801914,1.7

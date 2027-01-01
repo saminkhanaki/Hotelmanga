@@ -1,0 +1,46 @@
+{
+  "id": "c050-taisho-roman-kurofuneya",
+  "type": "venue",
+  "country": "JP",
+  "status": "verified",
+  "sources": [
+    {
+      "url": "http://kurofuneya.jpn.com/",
+      "supports": "Pages listed in source_urls (checked by Gemini web and Maps search).",
+      "accessed": "2027-01-01"
+    },
+    {
+      "url": "https://taptrip.jp/7692/",
+      "supports": "Pages listed in source_urls (checked by Gemini web and Maps search).",
+      "accessed": "2027-01-01"
+    }
+  ],
+  "verified_by": "Samin",
+  "verified_on": "2027-01-01",
+  "updated": "2027-01-01",
+  "name_en": "Taisho Roman Kurofuneya",
+  "name_jp": "大正浪漫 黒船屋",
+  "kind": "restaurant",
+  "cluster_id": "c050",
+  "google_place_id": "ChIJsVF0n3ljHmAROHGevk9LTQE",
+  "address_jp": "群馬県渋川市伊香保町伊香保20",
+  "lat": 36.496731,
+  "lng": 138.916885,
+  "coord_source": "gsi",
+  "nearest_hotel_ids": [
+    "ikaho-onsen-kokuya",
+    "mimatsukan",
+    "hotel-kogure"
+  ],
+  "walk_min_from_hotel": null,
+  "price_band": "budget",
+  "hours_note": "Mon-Wed 11:00-15:30; Fri-Sun 11:00-15:30, 16:30-19:30",
+  "closed_days": "Thu",
+  "reservation_needed": "no",
+  "reservation_url": null,
+  "solo_friendly": true,
+  "vegetarian_option": null,
+  "anime_ids": [],
+  "why_pick": "Taisho-era retro eatery along the stone steps serving hearty curry and ramen in a nostalgic atmosphere that feels straight out of a historical anime.",
+  "map_url": "https://www.google.com/maps/search/?api=1&query=%E5%A4%A7%E6%AD%A3%E6%B5%AA%E6%BC%AB%20%E9%BB%92%E8%88%B9%E5%B1%8B&query_place_id=ChIJsVF0n3ljHmAROHGevk9LTQE"
+}

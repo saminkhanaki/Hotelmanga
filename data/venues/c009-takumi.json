@@ -1,0 +1,37 @@
+{
+  "id": "c009-takumi",
+  "type": "venue",
+  "country": "JP",
+  "status": "verified",
+  "sources": [
+    {
+      "url": "https://www.hida-kankou.jp/product/122",
+      "supports": "Pages listed in source_urls (checked by Gemini web and Maps search).",
+      "accessed": "2027-01-01"
+    }
+  ],
+  "verified_by": "Samin",
+  "verified_on": "2027-01-01",
+  "updated": "2027-01-01",
+  "name_en": "Takumi",
+  "kind": "restaurant",
+  "cluster_id": "c009",
+  "google_place_id": "ChIJB9H8xu-gAmARaVLT6ND8TjI",
+  "address_jp": "岐阜県飛騨市古川町本町2-18",
+  "lat": 36.237217,
+  "lng": 137.185852,
+  "coord_source": "gsi",
+  "nearest_hotel_ids": [
+    "hida-tomoe-hotel"
+  ],
+  "walk_min_from_hotel": null,
+  "price_band": "budget",
+  "hours_note": "Daily 11:30-16:30",
+  "reservation_needed": "no",
+  "reservation_url": null,
+  "solo_friendly": true,
+  "vegetarian_option": null,
+  "anime_ids": [],
+  "why_pick": "Convenient daytime restaurant a few doors from Hida City Library for a quick bite between photo spots.",
+  "map_url": "https://www.google.com/maps/search/?api=1&query=Takumi&query_place_id=ChIJB9H8xu-gAmARaVLT6ND8TjI"
+}

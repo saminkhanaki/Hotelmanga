@@ -1,0 +1,39 @@
+{
+  "id": "c018-shinsho-soba",
+  "type": "venue",
+  "country": "JP",
+  "status": "verified",
+  "sources": [
+    {
+      "url": "https://shinshou-soba.gorp.jp/",
+      "supports": "Pages listed in source_urls (checked by Gemini web and Maps search).",
+      "accessed": "2027-01-01"
+    }
+  ],
+  "verified_by": "Samin",
+  "verified_on": "2027-01-01",
+  "updated": "2027-01-01",
+  "name_en": "Shinsho Soba",
+  "name_jp": "深生そば",
+  "kind": "restaurant",
+  "cluster_id": "c018",
+  "google_place_id": "ChIJ74oPS2OYGWARbUQtomxLBDM",
+  "address_jp": "神奈川県足柄下郡箱根町元箱根6-17",
+  "lat": 35.201691,
+  "lng": 139.031448,
+  "coord_source": "gsi",
+  "nearest_hotel_ids": [
+    "hakone-shichifukusou"
+  ],
+  "walk_min_from_hotel": null,
+  "price_band": "budget",
+  "hours_note": "Mon-Tue, Thu-Sun 11:00-15:00",
+  "closed_days": "Wed",
+  "reservation_needed": "no",
+  "reservation_url": null,
+  "solo_friendly": true,
+  "vegetarian_option": null,
+  "anime_ids": [],
+  "why_pick": "Relaxed lakeside soba shop with views over Lake Ashi serving handmade buckwheat noodles paired with seasonal tempura.",
+  "map_url": "https://www.google.com/maps/search/?api=1&query=%E6%B7%B1%E7%94%9F%E3%81%9D%E3%81%B0&query_place_id=ChIJ74oPS2OYGWARbUQtomxLBDM"
+}

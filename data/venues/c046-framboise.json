@@ -1,0 +1,42 @@
+{
+  "id": "c046-framboise",
+  "type": "venue",
+  "country": "JP",
+  "status": "verified",
+  "sources": [
+    {
+      "url": "http://framboise-gardencafe.jp/",
+      "supports": "Pages listed in source_urls (checked by Gemini web and Maps search).",
+      "accessed": "2027-01-01"
+    },
+    {
+      "url": "https://daigo-cafe.net/cafe/",
+      "supports": "Pages listed in source_urls (checked by Gemini web and Maps search).",
+      "accessed": "2027-01-01"
+    }
+  ],
+  "verified_by": "Samin",
+  "verified_on": "2027-01-01",
+  "updated": "2027-01-01",
+  "name_en": "FRAMBOISE",
+  "name_jp": "フランボワーズ",
+  "kind": "cafe",
+  "cluster_id": "c046",
+  "google_place_id": "ChIJG-SeFkS_IWARqnq_wZPhx1U",
+  "address_jp": "茨城県久慈郡大子町池田738-2",
+  "lat": 36.782001,
+  "lng": 140.367523,
+  "coord_source": "gsi",
+  "nearest_hotel_ids": [],
+  "walk_min_from_hotel": null,
+  "price_band": "mid",
+  "hours_note": "11:00-16:30 (Mon until 14:30)",
+  "closed_days": "Tue",
+  "reservation_needed": "no",
+  "reservation_url": null,
+  "solo_friendly": true,
+  "vegetarian_option": null,
+  "anime_ids": [],
+  "why_pick": "An antique-and-floral garden cafe serving handmade sweets and pasta, making a charming detour if you venture slightly south of the station.",
+  "map_url": "https://www.google.com/maps/search/?api=1&query=%E3%83%95%E3%83%A9%E3%83%B3%E3%83%9C%E3%83%AF%E3%83%BC%E3%82%BA&query_place_id=ChIJG-SeFkS_IWARqnq_wZPhx1U"
+}

@@ -1,0 +1,40 @@
+{
+  "id": "c065-04",
+  "type": "venue",
+  "country": "JP",
+  "status": "verified",
+  "sources": [
+    {
+      "url": "https://junestry.com/kintaro/shops/hiratsuka/",
+      "supports": "Pages listed in source_urls (checked by Gemini web and Maps search).",
+      "accessed": "2027-01-01"
+    }
+  ],
+  "verified_by": "Samin",
+  "verified_on": "2027-01-01",
+  "updated": "2027-01-01",
+  "name_en": "Kintaro Hiratsuka",
+  "name_jp": "コスパ系居酒屋 均タロー 平塚店",
+  "kind": "izakaya",
+  "cluster_id": "c065",
+  "google_place_id": "ChIJi9321MStGWARqrGshZU_Q_I",
+  "address_jp": "神奈川県平塚市紅谷町4-12 紅谷町ダイアビル 2F",
+  "lat": 35.329208,
+  "lng": 139.348587,
+  "coord_source": "gsi",
+  "nearest_hotel_ids": [
+    "miss-morgan-hotel",
+    "toyoko-inn-shonan-hiratsuka-eki-kita-guchi-no-1",
+    "toyoko-inn-shonan-hiratsuka-eki-kita-guchi-no-2"
+  ],
+  "walk_min_from_hotel": null,
+  "price_band": "mid",
+  "hours_note": "Mon-Sun 16:00-01:00",
+  "reservation_needed": "recommended",
+  "reservation_url": null,
+  "solo_friendly": true,
+  "vegetarian_option": null,
+  "anime_ids": [],
+  "why_pick": "High-value late-night izakaya in Beniyacho well suited for post-event groups.",
+  "map_url": "https://www.google.com/maps/search/?api=1&query=%E3%82%B3%E3%82%B9%E3%83%91%E7%B3%BB%E5%B1%85%E9%85%92%E5%B1%8B%20%E5%9D%87%E3%82%BF%E3%83%AD%E3%83%BC%20%E5%B9%B3%E5%A1%9A%E5%BA%97&query_place_id=ChIJi9321MStGWARqrGshZU_Q_I"
+}

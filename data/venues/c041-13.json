@@ -1,0 +1,37 @@
+{
+  "id": "c041-13",
+  "type": "venue",
+  "country": "JP",
+  "status": "verified",
+  "sources": [
+    {
+      "url": "https://ninja-takayama.com/en/",
+      "supports": "Pages listed in source_urls (checked by Gemini web and Maps search).",
+      "accessed": "2027-01-01"
+    }
+  ],
+  "verified_by": "Samin",
+  "verified_on": "2027-01-01",
+  "updated": "2027-01-01",
+  "name_en": "Ninja Experience Cafe Takayama",
+  "name_jp": "忍者カフェ高山",
+  "kind": "themed-cafe",
+  "cluster_id": "c041",
+  "google_place_id": "ChIJXQBGhzu7AmARZ9VmtzIJZ_w",
+  "address_jp": "岐阜県高山市本町3丁目58",
+  "lat": 36.143585,
+  "lng": 137.257156,
+  "coord_source": "gsi",
+  "nearest_hotel_ids": [],
+  "walk_min_from_hotel": null,
+  "price_band": "mid",
+  "hours_note": "10:00-18:00",
+  "closed_days": "Wed",
+  "reservation_needed": "recommended",
+  "reservation_url": null,
+  "solo_friendly": true,
+  "vegetarian_option": null,
+  "anime_ids": [],
+  "why_pick": "Ninja-themed entertainment cafe offering themed drinks, shuriken throwing, and VR games.",
+  "map_url": "https://www.google.com/maps/search/?api=1&query=%E5%BF%8D%E8%80%85%E3%82%AB%E3%83%95%E3%82%A7%E9%AB%98%E5%B1%B1&query_place_id=ChIJXQBGhzu7AmARZ9VmtzIJZ_w"
+}

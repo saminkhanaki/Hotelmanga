@@ -1,0 +1,37 @@
+{
+  "id": "c022-v003",
+  "type": "venue",
+  "country": "JP",
+  "status": "verified",
+  "sources": [
+    {
+      "url": "http://tamazo.tank.jp/",
+      "supports": "Pages listed in source_urls (checked by Gemini web and Maps search).",
+      "accessed": "2027-01-01"
+    }
+  ],
+  "verified_by": "Samin",
+  "verified_on": "2027-01-01",
+  "updated": "2027-01-01",
+  "name_en": "Ramen-dokoro Katsukyo",
+  "name_jp": "ラーメン処 勝京",
+  "kind": "ramen",
+  "cluster_id": "c022",
+  "google_place_id": "ChIJ02Xx0uMPAWARMtBqaF0p-tA",
+  "address_jp": "京都府京都市伏見区深草ススハキ町24-3",
+  "lat": 34.96534,
+  "lng": 135.769531,
+  "coord_source": "gsi",
+  "nearest_hotel_ids": [],
+  "walk_min_from_hotel": null,
+  "price_band": "budget",
+  "hours_note": "11:00-15:00, 17:30-22:00",
+  "closed_days": "Sat",
+  "reservation_needed": "no",
+  "reservation_url": null,
+  "solo_friendly": true,
+  "vegetarian_option": null,
+  "anime_ids": [],
+  "why_pick": "Local ramen spot in Fukakusa offering seafood and pork broths after exploring the torii gates.",
+  "map_url": "https://www.google.com/maps/search/?api=1&query=%E3%83%A9%E3%83%BC%E3%83%A1%E3%83%B3%E5%87%A6%20%E5%8B%9D%E4%BA%AC&query_place_id=ChIJ02Xx0uMPAWARMtBqaF0p-tA"
+}

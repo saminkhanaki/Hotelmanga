@@ -1,0 +1,41 @@
+{
+  "id": "c005-super-potato",
+  "type": "venue",
+  "country": "JP",
+  "status": "verified",
+  "sources": [
+    {
+      "url": "http://superpotatoakiba.jp/",
+      "supports": "Pages listed in source_urls (checked by Gemini web and Maps search).",
+      "accessed": "2027-01-01"
+    },
+    {
+      "url": "https://japannook.com/en/articles/akihabara-otaku-guide",
+      "supports": "Pages listed in source_urls (checked by Gemini web and Maps search).",
+      "accessed": "2027-01-01"
+    }
+  ],
+  "verified_by": "Samin",
+  "verified_on": "2027-01-01",
+  "updated": "2027-01-01",
+  "name_en": "Super Potato",
+  "name_jp": "スーパーポテト 秋葉原店",
+  "kind": "shop-otaku",
+  "cluster_id": "c005",
+  "google_place_id": "ChIJcUJuHqeOGGARd-7iN1Ijt2k",
+  "address_jp": "東京都千代田区外神田1丁目11-2 北林ビル3F-5F",
+  "lat": 35.699394,
+  "lng": 139.770645,
+  "coord_source": "gsi",
+  "nearest_hotel_ids": [],
+  "walk_min_from_hotel": null,
+  "price_band": "mid",
+  "hours_note": "Mon-Sun 11:00-20:00",
+  "reservation_needed": "no",
+  "reservation_url": null,
+  "solo_friendly": true,
+  "vegetarian_option": null,
+  "anime_ids": [],
+  "why_pick": "Essential retro video game shop spanning three floors of Famicom-to-PS2 classics plus a top-floor arcade.",
+  "map_url": "https://www.google.com/maps/search/?api=1&query=%E3%82%B9%E3%83%BC%E3%83%91%E3%83%BC%E3%83%9D%E3%83%86%E3%83%88%20%E7%A7%8B%E8%91%89%E5%8E%9F%E5%BA%97&query_place_id=ChIJcUJuHqeOGGARd-7iN1Ijt2k"
+}

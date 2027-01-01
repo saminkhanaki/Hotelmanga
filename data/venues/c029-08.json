@@ -1,0 +1,44 @@
+{
+  "id": "c029-08",
+  "type": "venue",
+  "country": "JP",
+  "status": "verified",
+  "sources": [
+    {
+      "url": "https://www.gamf.jp/2401.html",
+      "supports": "Pages listed in source_urls (checked by Gemini web and Maps search).",
+      "accessed": "2027-01-01"
+    },
+    {
+      "url": "https://conan-town.jp/free/beika",
+      "supports": "Pages listed in source_urls (checked by Gemini web and Maps search).",
+      "accessed": "2027-01-01"
+    }
+  ],
+  "verified_by": "Samin",
+  "verified_on": "2027-01-01",
+  "updated": "2027-01-01",
+  "name_en": "Cafe Poirot",
+  "name_jp": "喫茶ポアロ",
+  "kind": "themed-cafe",
+  "cluster_id": "c029",
+  "google_place_id": "ChIJuQDAHYV1VjURYeOg4bbYsR0",
+  "address_jp": "鳥取県東伯郡北栄町由良宿1293 コナンの家 米花商店街",
+  "lat": 35.488014,
+  "lng": 133.751785,
+  "coord_source": "gsi",
+  "nearest_hotel_ids": [],
+  "walk_min_from_hotel": null,
+  "price_band": "mid",
+  "hours_note": "Tue-Sun 10:00-16:30 (LO)",
+  "closed_days": "Mon",
+  "reservation_needed": "no",
+  "reservation_url": null,
+  "solo_friendly": true,
+  "vegetarian_option": null,
+  "anime_ids": [
+    "detective-conan"
+  ],
+  "why_pick": "Faithful recreation of the iconic Cafe Poirot inside Beika Shopping Street serving Amuro's famous ham sandwich and Napolitan pasta.",
+  "map_url": "https://www.google.com/maps/search/?api=1&query=%E5%96%AB%E8%8C%B6%E3%83%9D%E3%82%A2%E3%83%AD&query_place_id=ChIJuQDAHYV1VjURYeOg4bbYsR0"
+}

@@ -1,0 +1,38 @@
+{
+  "id": "c048-animate-hirosaki",
+  "type": "venue",
+  "country": "JP",
+  "status": "verified",
+  "sources": [
+    {
+      "url": "https://www.animate.co.jp/shop/hirosaki/",
+      "supports": "Pages listed in source_urls (checked by Gemini web and Maps search).",
+      "accessed": "2027-01-01"
+    }
+  ],
+  "verified_by": "Samin",
+  "verified_on": "2027-01-01",
+  "updated": "2027-01-01",
+  "name_en": "Animate Hirosaki",
+  "name_jp": "アニメイト弘前",
+  "kind": "shop-otaku",
+  "cluster_id": "c048",
+  "google_place_id": "ChIJl1dNgvEBm18RLi9ZPoDXz4U",
+  "address_jp": "青森県弘前市大字駅前町9番地20 ヒロロ4F",
+  "lat": 40.597374,
+  "lng": 140.481659,
+  "coord_source": "gsi",
+  "nearest_hotel_ids": [
+    "hirosaki-plaza-hotel"
+  ],
+  "walk_min_from_hotel": null,
+  "price_band": "budget",
+  "hours_note": "10:00-20:00",
+  "reservation_needed": "no",
+  "reservation_url": null,
+  "solo_friendly": true,
+  "vegetarian_option": null,
+  "anime_ids": [],
+  "why_pick": "Main anime goods, manga, CD, and trading card store inside Hiroro 4F near Hirosaki Station.",
+  "map_url": "https://www.google.com/maps/search/?api=1&query=%E3%82%A2%E3%83%8B%E3%83%A1%E3%82%A4%E3%83%88%E5%BC%98%E5%89%8D&query_place_id=ChIJl1dNgvEBm18RLi9ZPoDXz4U"
+}

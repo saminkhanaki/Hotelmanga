@@ -1,0 +1,39 @@
+{
+  "id": "c070-05",
+  "type": "venue",
+  "country": "JP",
+  "status": "verified",
+  "sources": [
+    {
+      "url": "http://robata-jin.com/",
+      "supports": "Pages listed in source_urls (checked by Gemini web and Maps search).",
+      "accessed": "2027-01-01"
+    }
+  ],
+  "verified_by": "Samin",
+  "verified_on": "2027-01-01",
+  "updated": "2027-01-01",
+  "name_en": "Robata Jin",
+  "name_jp": "ろばた仁",
+  "kind": "izakaya",
+  "cluster_id": "c070",
+  "google_place_id": "ChIJGYBihtymRjURkCSTd3qHDGY",
+  "address_jp": "大分県別府市北浜1-15-7",
+  "lat": 33.279408,
+  "lng": 131.505814,
+  "coord_source": "gsi",
+  "nearest_hotel_ids": [
+    "amane-resort-gahama",
+    "beppu-nagomitsuki"
+  ],
+  "walk_min_from_hotel": null,
+  "price_band": "mid",
+  "hours_note": "Mon-Sun 17:00-23:00",
+  "reservation_needed": "recommended",
+  "reservation_url": null,
+  "solo_friendly": true,
+  "vegetarian_option": null,
+  "anime_ids": [],
+  "why_pick": "Lively hearth-style tavern near Kitahama featuring seafood, tempura, and regional drinks.",
+  "map_url": "https://www.google.com/maps/search/?api=1&query=%E3%82%8D%E3%81%B0%E3%81%9F%E4%BB%81&query_place_id=ChIJGYBihtymRjURkCSTd3qHDGY"
+}

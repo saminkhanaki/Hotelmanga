@@ -1,0 +1,39 @@
+{
+  "id": "c065-03",
+  "type": "venue",
+  "country": "JP",
+  "status": "verified",
+  "sources": [
+    {
+      "url": "https://www.kyotaru.co.jp/shopsearch/shop/15404.html",
+      "supports": "Pages listed in source_urls (checked by Gemini web and Maps search).",
+      "accessed": "2027-01-01"
+    }
+  ],
+  "verified_by": "Samin",
+  "verified_on": "2027-01-01",
+  "updated": "2027-01-01",
+  "name_en": "Kaiten Sushi Misaki Lusca Hiratsuka",
+  "name_jp": "回転寿司みさき ラスカ平塚店",
+  "kind": "conveyor-sushi",
+  "cluster_id": "c065",
+  "google_place_id": "ChIJxchEvKStGWAR-XQcKKcqQBU",
+  "address_jp": "神奈川県平塚市宝町1-1 ラスカ平塚 5F",
+  "lat": 35.328316,
+  "lng": 139.350952,
+  "coord_source": "gsi",
+  "nearest_hotel_ids": [
+    "toyoko-inn-shonan-hiratsuka-eki-kita-guchi-no-1",
+    "toyoko-inn-shonan-hiratsuka-eki-kita-guchi-no-2"
+  ],
+  "walk_min_from_hotel": null,
+  "price_band": "mid",
+  "hours_note": "Mon-Sun 11:00-21:00",
+  "reservation_needed": "no",
+  "reservation_url": null,
+  "solo_friendly": true,
+  "vegetarian_option": null,
+  "anime_ids": [],
+  "why_pick": "Convenient station-building conveyor sushi option inside Lusca Hiratsuka.",
+  "map_url": "https://www.google.com/maps/search/?api=1&query=%E5%9B%9E%E8%BB%A2%E5%AF%BF%E5%8F%B8%E3%81%BF%E3%81%95%E3%81%8D%20%E3%83%A9%E3%82%B9%E3%82%AB%E5%B9%B3%E5%A1%9A%E5%BA%97&query_place_id=ChIJxchEvKStGWAR-XQcKKcqQBU"
+}

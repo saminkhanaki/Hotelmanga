@@ -1,0 +1,40 @@
+{
+  "id": "c070-11",
+  "type": "venue",
+  "country": "JP",
+  "status": "verified",
+  "sources": [
+    {
+      "url": "https://www.instagram.com/beppuspiritsbar.lamp/",
+      "supports": "Pages listed in source_urls (checked by Gemini web and Maps search).",
+      "accessed": "2027-01-01"
+    }
+  ],
+  "verified_by": "Samin",
+  "verified_on": "2027-01-01",
+  "updated": "2027-01-01",
+  "name_en": "Beppu Spirits Bar LAMP",
+  "name_jp": "Beppu Spirits Bar LAMP",
+  "kind": "bar",
+  "cluster_id": "c070",
+  "google_place_id": "ChIJSVSBw4SnRjURfKIA3dRonn4",
+  "address_jp": "大分県別府市北浜1-10-9",
+  "lat": 33.279285,
+  "lng": 131.504745,
+  "coord_source": "gsi",
+  "nearest_hotel_ids": [
+    "amane-resort-gahama",
+    "beppu-nagomitsuki"
+  ],
+  "walk_min_from_hotel": null,
+  "price_band": "mid",
+  "hours_note": "Mon-Tue, Thu-Sun 19:00-00:00",
+  "closed_days": "Wed",
+  "reservation_needed": "no",
+  "reservation_url": null,
+  "solo_friendly": true,
+  "vegetarian_option": null,
+  "anime_ids": [],
+  "why_pick": "Evening spirits bar in Kitahama with a focused selection of pours for solo or small-group nights.",
+  "map_url": "https://www.google.com/maps/search/?api=1&query=Beppu%20Spirits%20Bar%20LAMP&query_place_id=ChIJSVSBw4SnRjURfKIA3dRonn4"
+}

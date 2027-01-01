@@ -1,0 +1,46 @@
+{
+  "id": "c013-oarai-013",
+  "type": "venue",
+  "country": "JP",
+  "status": "verified",
+  "sources": [
+    {
+      "url": "https://twitter.com/bt42kizk",
+      "supports": "Pages listed in source_urls (checked by Gemini web and Maps search).",
+      "accessed": "2027-01-01"
+    },
+    {
+      "url": "https://s.tabelog.com/en/ibaraki/A0801/A080102/8020556/",
+      "supports": "Pages listed in source_urls (checked by Gemini web and Maps search).",
+      "accessed": "2027-01-01"
+    }
+  ],
+  "verified_by": "Samin",
+  "verified_on": "2027-01-01",
+  "updated": "2027-01-01",
+  "name_en": "Dolphin",
+  "name_jp": "ドルフィン",
+  "kind": "bar",
+  "cluster_id": "c013",
+  "google_place_id": null,
+  "address_jp": "〒311-1311 茨城県東茨城郡大洗町大貫町６４−３１０",
+  "lat": 36.30452,
+  "lng": 140.562378,
+  "coord_source": "gsi",
+  "nearest_hotel_ids": [
+    "ryokan-sakanaya-honten"
+  ],
+  "walk_min_from_hotel": null,
+  "price_band": "mid",
+  "hours_note": "Mon-Sat 19:30-01:00",
+  "closed_days": "Sun",
+  "reservation_needed": "no",
+  "reservation_url": null,
+  "solo_friendly": true,
+  "vegetarian_option": null,
+  "anime_ids": [
+    "girls-und-panzer"
+  ],
+  "why_pick": "Late-night bar in Onukimachi for winding down after an Oarai anime day.",
+  "map_url": "https://www.google.com/maps/search/?api=1&query=%E3%83%89%E3%83%AB%E3%83%95%E3%82%A3%E3%83%B3"
+}

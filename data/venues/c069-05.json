@@ -1,0 +1,40 @@
+{
+  "id": "c069-05",
+  "type": "venue",
+  "country": "JP",
+  "status": "verified",
+  "sources": [
+    {
+      "url": "https://chikara-shokai.co.jp/shop/ichiriki/",
+      "supports": "Pages listed in source_urls (checked by Gemini web and Maps search).",
+      "accessed": "2027-01-01"
+    }
+  ],
+  "verified_by": "Samin",
+  "verified_on": "2027-01-01",
+  "updated": "2027-01-01",
+  "name_en": "Ichiriki Ube",
+  "name_jp": "一力 宇部",
+  "kind": "izakaya",
+  "cluster_id": "c069",
+  "google_place_id": "ChIJl-xoOtaAQzURuUZBMElnxqo",
+  "address_jp": "山口県宇部市中央町1丁目10-7 中央ビル 1F",
+  "lat": 33.956989,
+  "lng": 131.241531,
+  "coord_source": "gsi",
+  "nearest_hotel_ids": [
+    "international-hotel-ube",
+    "hotel-new-gaea-ube"
+  ],
+  "walk_min_from_hotel": null,
+  "price_band": "mid",
+  "hours_note": "Mon-Tue, Thu-Sun 17:00-23:00",
+  "closed_days": "Wed",
+  "reservation_needed": "recommended",
+  "reservation_url": null,
+  "solo_friendly": true,
+  "vegetarian_option": null,
+  "anime_ids": [],
+  "why_pick": "Popular local izakaya in Chuocho for evening regional dishes and drinks.",
+  "map_url": "https://www.google.com/maps/search/?api=1&query=%E4%B8%80%E5%8A%9B%20%E5%AE%87%E9%83%A8&query_place_id=ChIJl-xoOtaAQzURuUZBMElnxqo"
+}

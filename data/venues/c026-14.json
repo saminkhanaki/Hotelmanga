@@ -1,0 +1,37 @@
+{
+  "id": "c026-14",
+  "type": "venue",
+  "country": "JP",
+  "status": "verified",
+  "sources": [
+    {
+      "url": "https://tiger-cub.jp/",
+      "supports": "Pages listed in source_urls (checked by Gemini web and Maps search).",
+      "accessed": "2027-01-01"
+    }
+  ],
+  "verified_by": "Samin",
+  "verified_on": "2027-01-01",
+  "updated": "2027-01-01",
+  "name_en": "Dozo Cafe Tiger Cub",
+  "name_jp": "土蔵cafe タイガーカブ",
+  "kind": "cafe",
+  "cluster_id": "c026",
+  "google_place_id": "ChIJsTxHU2ftQDURUq551ymazA8",
+  "address_jp": "熊本県上益城郡御船町御船910-6",
+  "lat": 32.710663,
+  "lng": 130.797852,
+  "coord_source": "gsi",
+  "nearest_hotel_ids": [],
+  "walk_min_from_hotel": null,
+  "price_band": "budget",
+  "hours_note": "11:00-18:00",
+  "closed_days": "Fri",
+  "reservation_needed": "no",
+  "reservation_url": null,
+  "solo_friendly": true,
+  "vegetarian_option": null,
+  "anime_ids": [],
+  "why_pick": "Atmospheric converted storehouse cafe offering a calm break after sightseeing.",
+  "map_url": "https://www.google.com/maps/search/?api=1&query=%E5%9C%9F%E8%94%B5cafe%20%E3%82%BF%E3%82%A4%E3%82%AC%E3%83%BC%E3%82%AB%E3%83%96&query_place_id=ChIJsTxHU2ftQDURUq551ymazA8"
+}

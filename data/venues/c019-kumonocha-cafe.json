@@ -1,0 +1,36 @@
+{
+  "id": "c019-kumonocha-cafe",
+  "type": "venue",
+  "country": "JP",
+  "status": "verified",
+  "sources": [
+    {
+      "url": "https://tabelog.com/kyoto/A2601/A260403/26038471/",
+      "supports": "Pages listed in source_urls (checked by Gemini web and Maps search).",
+      "accessed": "2027-01-01"
+    }
+  ],
+  "verified_by": "Samin",
+  "verified_on": "2027-01-01",
+  "updated": "2027-01-01",
+  "name_en": "Kumonocha Cafe",
+  "name_jp": "雲ノ茶カフェ 嵐山店",
+  "kind": "cafe",
+  "cluster_id": "c019",
+  "google_place_id": "ChIJy0BScC2pAWARGg9B9w6aQ7Q",
+  "address_jp": "京都府京都市右京区嵯峨天龍寺造路町20-13",
+  "lat": 35.015362,
+  "lng": 135.677887,
+  "coord_source": "gsi",
+  "nearest_hotel_ids": [],
+  "walk_min_from_hotel": null,
+  "price_band": "budget",
+  "hours_note": "Mon-Fri 10:00-18:00; Sat-Sun 10:00-18:30",
+  "reservation_needed": "no",
+  "reservation_url": null,
+  "solo_friendly": true,
+  "vegetarian_option": null,
+  "anime_ids": [],
+  "why_pick": "Cloud-shaped mousse and matcha cafe popular for photogenic anime-esque sweets near Randen Arashiyama Station.",
+  "map_url": "https://www.google.com/maps/search/?api=1&query=%E9%9B%B2%E3%83%8E%E8%8C%B6%E3%82%AB%E3%83%95%E3%82%A7%20%E5%B5%90%E5%B1%B1%E5%BA%97&query_place_id=ChIJy0BScC2pAWARGg9B9w6aQ7Q"
+}

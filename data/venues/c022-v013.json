@@ -1,0 +1,37 @@
+{
+  "id": "c022-v013",
+  "type": "venue",
+  "country": "JP",
+  "status": "verified",
+  "sources": [
+    {
+      "url": "https://the-ansonia-cafe.jimdofree.com/",
+      "supports": "Pages listed in source_urls (checked by Gemini web and Maps search).",
+      "accessed": "2027-01-01"
+    }
+  ],
+  "verified_by": "Samin",
+  "verified_on": "2027-01-01",
+  "updated": "2027-01-01",
+  "name_en": "The ANSONIA CAFE",
+  "name_jp": "The ANSONIA CAFE",
+  "kind": "bar",
+  "cluster_id": "c022",
+  "google_place_id": "ChIJO5ebpkEPAWARSe0SxNt64ZA",
+  "address_jp": "京都府京都市伏見区深草一ノ坪町41 1F",
+  "lat": 34.968502,
+  "lng": 135.768143,
+  "coord_source": "gsi",
+  "nearest_hotel_ids": [],
+  "walk_min_from_hotel": null,
+  "price_band": "mid",
+  "hours_note": "16:00-23:00",
+  "closed_days": "Tue",
+  "reservation_needed": "no",
+  "reservation_url": null,
+  "solo_friendly": true,
+  "vegetarian_option": null,
+  "anime_ids": [],
+  "why_pick": "Evening cafe-bar near Fushimi Inari for winding down after a full day of walking.",
+  "map_url": "https://www.google.com/maps/search/?api=1&query=The%20ANSONIA%20CAFE&query_place_id=ChIJO5ebpkEPAWARSe0SxNt64ZA"
+}

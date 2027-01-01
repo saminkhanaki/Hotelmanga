@@ -1,0 +1,40 @@
+{
+  "id": "karu-shokudo",
+  "type": "venue",
+  "country": "JP",
+  "status": "verified",
+  "sources": [
+    {
+      "url": "https://karumin.hida-ch.com/",
+      "supports": "Venue site and Maps listing confirm hours and closed days",
+      "accessed": "2027-01-01"
+    }
+  ],
+  "verified_by": "Samin",
+  "verified_on": "2027-01-01",
+  "updated": "2027-01-01",
+  "name_en": "かる食堂",
+  "name_jp": "かる食堂",
+  "kind": "restaurant",
+  "cluster_id": "c002",
+  "google_place_id": "ChIJR6PjW0W7AmARprcc0MdjXxo",
+  "address_jp": "岐阜県高山市上三之町22",
+  "lat": 36.141804,
+  "lng": 137.259247,
+  "coord_source": "gsi",
+  "nearest_hotel_ids": [
+    "honjin-hiranoya-kachoan",
+    "rikka-baba"
+  ],
+  "walk_min_from_hotel": 6,
+  "price_band": "mid",
+  "hours_note": "evenings until late",
+  "closed_days": "Tuesdays|Wednesdays",
+  "reservation_needed": "recommended",
+  "reservation_url": null,
+  "solo_friendly": true,
+  "vegetarian_option": null,
+  "anime_ids": [],
+  "why_pick": "Small old-town diner in Kamisannomachi for evening comfort food.",
+  "map_url": "https://www.google.com/maps/search/?api=1&query=%E3%81%8B%E3%82%8B%E9%A3%9F%E5%A0%82&query_place_id=ChIJR6PjW0W7AmARprcc0MdjXxo"
+}

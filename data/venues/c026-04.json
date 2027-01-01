@@ -1,0 +1,42 @@
+{
+  "id": "c026-04",
+  "type": "venue",
+  "country": "JP",
+  "status": "verified",
+  "sources": [
+    {
+      "url": "https://www.instagram.com/tashiroshokudo",
+      "supports": "Pages listed in source_urls (checked by Gemini web and Maps search).",
+      "accessed": "2027-01-01"
+    },
+    {
+      "url": "https://kumamoto.guide/look/detail/117",
+      "supports": "Pages listed in source_urls (checked by Gemini web and Maps search).",
+      "accessed": "2027-01-01"
+    }
+  ],
+  "verified_by": "Samin",
+  "verified_on": "2027-01-01",
+  "updated": "2027-01-01",
+  "name_en": "Tashiro Shokudo",
+  "name_jp": "たしろ食堂",
+  "kind": "restaurant",
+  "cluster_id": "c026",
+  "google_place_id": "ChIJQ-YcgaryQDUR7VK1r_1PulQ",
+  "address_jp": "熊本県上益城郡御船町御船797-2",
+  "lat": 32.710888,
+  "lng": 130.79686,
+  "coord_source": "gsi",
+  "nearest_hotel_ids": [],
+  "walk_min_from_hotel": null,
+  "price_band": "budget",
+  "hours_note": "12:00-15:00",
+  "closed_days": "Sun",
+  "reservation_needed": "no",
+  "reservation_url": null,
+  "solo_friendly": true,
+  "vegetarian_option": null,
+  "anime_ids": [],
+  "why_pick": "Beloved local diner known for generous set meals, curry, and noodles at affordable prices.",
+  "map_url": "https://www.google.com/maps/search/?api=1&query=%E3%81%9F%E3%81%97%E3%82%8D%E9%A3%9F%E5%A0%82&query_place_id=ChIJQ-YcgaryQDUR7VK1r_1PulQ"
+}

@@ -1,0 +1,40 @@
+{
+  "id": "c044-ichifuji",
+  "type": "venue",
+  "country": "JP",
+  "status": "verified",
+  "sources": [
+    {
+      "url": "http://ichifuji-shokujidokoro.net/",
+      "supports": "Pages listed in source_urls (checked by Gemini web and Maps search).",
+      "accessed": "2027-01-01"
+    }
+  ],
+  "verified_by": "Samin",
+  "verified_on": "2027-01-01",
+  "updated": "2027-01-01",
+  "name_en": "Ichifuji",
+  "name_jp": "食事処 いち藤",
+  "kind": "izakaya",
+  "cluster_id": "c044",
+  "google_place_id": "ChIJB5DA8syYH2ARox77HNT4dEw",
+  "address_jp": "栃木県日光市鬼怒川温泉滝804",
+  "lat": 36.834751,
+  "lng": 139.710266,
+  "coord_source": "gsi",
+  "nearest_hotel_ids": [
+    "kinugawa-onsen-hotel",
+    "ryokan-marukyo"
+  ],
+  "walk_min_from_hotel": null,
+  "price_band": "mid",
+  "hours_note": "18:00-24:00",
+  "closed_days": "Wed|Thu",
+  "reservation_needed": "no",
+  "reservation_url": null,
+  "solo_friendly": true,
+  "vegetarian_option": null,
+  "anime_ids": [],
+  "why_pick": "Late-night local izakaya in the waterfall district serving hearty comfort dishes ideal after an evening onsen soak.",
+  "map_url": "https://www.google.com/maps/search/?api=1&query=%E9%A3%9F%E4%BA%8B%E5%87%A6%20%E3%81%84%E3%81%A1%E8%97%A4&query_place_id=ChIJB5DA8syYH2ARox77HNT4dEw"
+}

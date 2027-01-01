@@ -1,0 +1,37 @@
+{
+  "id": "c062-12",
+  "type": "venue",
+  "country": "JP",
+  "status": "verified",
+  "sources": [
+    {
+      "url": "https://umihana-merge.com/en",
+      "supports": "Pages listed in source_urls (checked by Gemini web and Maps search).",
+      "accessed": "2027-01-01"
+    }
+  ],
+  "verified_by": "Samin",
+  "verified_on": "2027-01-01",
+  "updated": "2027-01-01",
+  "name_en": "Spanish Bar Merge",
+  "name_jp": "スペインバル マージ",
+  "kind": "bar",
+  "cluster_id": "c062",
+  "google_place_id": null,
+  "address_jp": "長野県飯田市江戸町4-282-1",
+  "lat": null,
+  "lng": null,
+  "coord_source": "none",
+  "nearest_hotel_ids": [],
+  "walk_min_from_hotel": null,
+  "price_band": "mid",
+  "hours_note": "Wed-Sun 11:30-15:00, 17:00-23:00",
+  "closed_days": "Mon|Tue",
+  "reservation_needed": "recommended",
+  "reservation_url": null,
+  "solo_friendly": true,
+  "vegetarian_option": null,
+  "anime_ids": [],
+  "why_pick": "A stylish daytime cafe and evening Spanish bar serving tapas, ajillo, paella, and wine.",
+  "map_url": "https://www.google.com/maps/search/?api=1&query=%E3%82%B9%E3%83%9A%E3%82%A4%E3%83%B3%E3%83%90%E3%83%AB%20%E3%83%9E%E3%83%BC%E3%82%B8"
+}

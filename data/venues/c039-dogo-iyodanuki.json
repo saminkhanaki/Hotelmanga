@@ -1,0 +1,41 @@
+{
+  "id": "c039-dogo-iyodanuki",
+  "type": "venue",
+  "country": "JP",
+  "status": "verified",
+  "sources": [
+    {
+      "url": "https://s569300.gorp.jp/",
+      "supports": "Pages listed in source_urls (checked by Gemini web and Maps search).",
+      "accessed": "2027-01-01"
+    }
+  ],
+  "verified_by": "Samin",
+  "verified_on": "2027-01-01",
+  "updated": "2027-01-01",
+  "name_en": "IYODANUKI",
+  "name_jp": "IYODANUKI",
+  "kind": "izakaya",
+  "cluster_id": "c039",
+  "google_place_id": "ChIJT5Qns9flTzURHs2SX_D79sE",
+  "address_jp": "愛媛県松山市道後湯之町18-2",
+  "lat": 33.852158,
+  "lng": 132.784332,
+  "coord_source": "gsi",
+  "nearest_hotel_ids": [
+    "hotel-patio-dogo",
+    "dogo-onsen-yamatoya-honten"
+  ],
+  "walk_min_from_hotel": null,
+  "price_band": "mid",
+  "hours_note": "Mon-Sun 18:00-01:00",
+  "reservation_needed": "no",
+  "reservation_url": null,
+  "solo_friendly": true,
+  "vegetarian_option": null,
+  "anime_ids": [
+    "spirited-away"
+  ],
+  "why_pick": "Late-night izakaya open until 1 AM, great for anime fans looking for food and drinks after an evening soak.",
+  "map_url": "https://www.google.com/maps/search/?api=1&query=IYODANUKI&query_place_id=ChIJT5Qns9flTzURHs2SX_D79sE"
+}

@@ -1,0 +1,38 @@
+{
+  "id": "c024-irodori",
+  "type": "venue",
+  "country": "JP",
+  "status": "verified",
+  "sources": [
+    {
+      "url": "https://www.aoawo-naruto.com/pages/94/",
+      "supports": "Pages listed in source_urls (checked by Gemini web and Maps search).",
+      "accessed": "2027-01-01"
+    }
+  ],
+  "verified_by": "Samin",
+  "verified_on": "2027-01-01",
+  "updated": "2027-01-01",
+  "name_en": "IRODORI",
+  "name_jp": "彩",
+  "kind": "restaurant",
+  "cluster_id": "c024",
+  "google_place_id": "ChIJX-p4EqVmUzUROiZfdT_qP1M",
+  "address_jp": "徳島県鳴門市鳴門町土佐泊浦字大毛16-45",
+  "lat": 34.217056,
+  "lng": 134.629395,
+  "coord_source": "gsi",
+  "nearest_hotel_ids": [
+    "naruto-grand-hotel"
+  ],
+  "walk_min_from_hotel": null,
+  "price_band": "mid",
+  "hours_note": "Mon-Sun 7:00-10:00, 11:30-14:30, 17:30-21:00",
+  "reservation_needed": "recommended",
+  "reservation_url": null,
+  "solo_friendly": true,
+  "vegetarian_option": null,
+  "anime_ids": [],
+  "why_pick": "All-day resort restaurant serving Tokushima local specialties across breakfast, lunch, and dinner near the park.",
+  "map_url": "https://www.google.com/maps/search/?api=1&query=%E5%BD%A9&query_place_id=ChIJX-p4EqVmUzUROiZfdT_qP1M"
+}

@@ -1,0 +1,39 @@
+{
+  "id": "c030-jungle-kinenbi",
+  "type": "venue",
+  "country": "JP",
+  "status": "verified",
+  "sources": [
+    {
+      "url": "https://s.tabelog.com/en/saitama/A1104/A110402/11027971/",
+      "supports": "Pages listed in source_urls (checked by Gemini web and Maps search).",
+      "accessed": "2027-01-01"
+    }
+  ],
+  "verified_by": "Samin",
+  "verified_on": "2027-01-01",
+  "updated": "2027-01-01",
+  "name_en": "Jungle Kinenbi",
+  "name_jp": "ジャングル記念日",
+  "kind": "izakaya",
+  "cluster_id": "c030",
+  "google_place_id": null,
+  "address_jp": "埼玉県久喜市鷲宮中央2-4-6",
+  "lat": 36.097397,
+  "lng": 139.656204,
+  "coord_source": "gsi",
+  "nearest_hotel_ids": [],
+  "walk_min_from_hotel": null,
+  "price_band": "mid",
+  "hours_note": "Sat-Sun 19:00-23:00",
+  "closed_days": "Mon|Tue|Wed|Thu",
+  "reservation_needed": "recommended",
+  "reservation_url": null,
+  "solo_friendly": true,
+  "vegetarian_option": null,
+  "anime_ids": [
+    "lucky-star"
+  ],
+  "why_pick": "Iconic Lucky Star fan gathering spot covered in fan murals, 1 minute from Washinomiya Station east exit.",
+  "map_url": "https://www.google.com/maps/search/?api=1&query=%E3%82%B8%E3%83%A3%E3%83%B3%E3%82%B0%E3%83%AB%E8%A8%98%E5%BF%B5%E6%97%A5"
+}

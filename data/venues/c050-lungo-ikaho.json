@@ -1,0 +1,45 @@
+{
+  "id": "c050-lungo-ikaho",
+  "type": "venue",
+  "country": "JP",
+  "status": "verified",
+  "sources": [
+    {
+      "url": "http://www.lungo.life/",
+      "supports": "Pages listed in source_urls (checked by Gemini web and Maps search).",
+      "accessed": "2027-01-01"
+    },
+    {
+      "url": "https://www.mapple.net/region/a0301110101_g03040000/spot/",
+      "supports": "Pages listed in source_urls (checked by Gemini web and Maps search).",
+      "accessed": "2027-01-01"
+    }
+  ],
+  "verified_by": "Samin",
+  "verified_on": "2027-01-01",
+  "updated": "2027-01-01",
+  "name_en": "Lungo",
+  "name_jp": "るんご",
+  "kind": "cafe",
+  "cluster_id": "c050",
+  "google_place_id": "ChIJe6w5qChjHmARpSsx7qecve4",
+  "address_jp": "群馬県渋川市伊香保町伊香保66-6",
+  "lat": 36.497356,
+  "lng": 138.916809,
+  "coord_source": "gsi",
+  "nearest_hotel_ids": [
+    "ikaho-onsen-kokuya",
+    "mimatsukan",
+    "hotel-kogure"
+  ],
+  "walk_min_from_hotel": null,
+  "price_band": "budget",
+  "hours_note": "Mon-Wed 10:00-17:00; Thu-Sun 10:00-16:00",
+  "reservation_needed": "no",
+  "reservation_url": null,
+  "solo_friendly": true,
+  "vegetarian_option": null,
+  "anime_ids": [],
+  "why_pick": "Cozy stone-steps cafe serving espresso, sweets, and light bites, great for resting tired legs between sightseeing stops.",
+  "map_url": "https://www.google.com/maps/search/?api=1&query=%E3%82%8B%E3%82%93%E3%81%94&query_place_id=ChIJe6w5qChjHmARpSsx7qecve4"
+}

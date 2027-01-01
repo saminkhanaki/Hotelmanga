@@ -1,0 +1,39 @@
+{
+  "id": "the-lively-bar-tokyo-azabujuban",
+  "type": "venue",
+  "country": "JP",
+  "status": "verified",
+  "sources": [
+    {
+      "url": "https://www.livelyhotels.com/thelivelyazabu/thelivelybar/",
+      "supports": "Pages listed in source_urls (checked by Gemini web and Maps search).",
+      "accessed": "2027-01-01"
+    }
+  ],
+  "verified_by": "Samin",
+  "verified_on": "2027-01-01",
+  "updated": "2027-01-01",
+  "name_en": "THE LIVELY BAR TOKYO AZABUJUBAN",
+  "name_jp": "THE LIVELY BAR 東京麻布十番",
+  "kind": "bar",
+  "cluster_id": "c015",
+  "google_place_id": "ChIJje2SFp-LGGAR4zrh2ePkhpg",
+  "address_jp": "東京都港区麻布十番1-5-23 THE LIVELY 東京麻布十番 9階",
+  "lat": 35.65749,
+  "lng": 139.732513,
+  "coord_source": "gsi",
+  "nearest_hotel_ids": [
+    "the-lively-tokyo-azabujuban",
+    "oakwood-hotel-apartments-azabu-tokyo"
+  ],
+  "walk_min_from_hotel": null,
+  "price_band": "mid",
+  "hours_note": "Mon-Sun 18:00-24:00",
+  "reservation_needed": "no",
+  "reservation_url": null,
+  "solo_friendly": true,
+  "vegetarian_option": null,
+  "anime_ids": [],
+  "why_pick": "A rooftop hotel bar right inside The Lively Tokyo Azabujuban, convenient for a relaxed nightcap with city views after a busy day out.",
+  "map_url": "https://www.google.com/maps/search/?api=1&query=THE%20LIVELY%20BAR%20%E6%9D%B1%E4%BA%AC%E9%BA%BB%E5%B8%83%E5%8D%81%E7%95%AA&query_place_id=ChIJje2SFp-LGGAR4zrh2ePkhpg"
+}

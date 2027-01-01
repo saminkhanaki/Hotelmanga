@@ -1,0 +1,39 @@
+{
+  "id": "c069-12",
+  "type": "venue",
+  "country": "JP",
+  "status": "verified",
+  "sources": [
+    {
+      "url": "https://www.instagram.com/yurins_beer_ube/",
+      "supports": "Pages listed in source_urls (checked by Gemini web and Maps search).",
+      "accessed": "2027-01-01"
+    }
+  ],
+  "verified_by": "Samin",
+  "verified_on": "2027-01-01",
+  "updated": "2027-01-01",
+  "name_en": "YURIN'S BEER",
+  "name_jp": "ユリンズビア",
+  "kind": "bar",
+  "cluster_id": "c069",
+  "google_place_id": "ChIJoSAULB2BQzURGLY_SImW8w0",
+  "address_jp": "山口県宇部市中央町3丁目4-25",
+  "lat": 33.954254,
+  "lng": 131.24147,
+  "coord_source": "gsi",
+  "nearest_hotel_ids": [
+    "business-hotel-shinkawa-ube",
+    "super-hotel-ube-kosan-street"
+  ],
+  "walk_min_from_hotel": null,
+  "price_band": "mid",
+  "hours_note": "Mon-Fri 15:00-22:00; Sat 12:00-22:00; Sun 12:00-20:00",
+  "reservation_needed": "no",
+  "reservation_url": null,
+  "solo_friendly": true,
+  "vegetarian_option": null,
+  "anime_ids": [],
+  "why_pick": "Craft-leaning beer bar opening early on weekends near the Shinkawa hotels.",
+  "map_url": "https://www.google.com/maps/search/?api=1&query=%E3%83%A6%E3%83%AA%E3%83%B3%E3%82%BA%E3%83%93%E3%82%A2&query_place_id=ChIJoSAULB2BQzURGLY_SImW8w0"
+}

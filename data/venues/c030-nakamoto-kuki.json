@@ -1,0 +1,41 @@
+{
+  "id": "c030-nakamoto-kuki",
+  "type": "venue",
+  "country": "JP",
+  "status": "verified",
+  "sources": [
+    {
+      "url": "https://www.moukotanmen-nakamoto.com/",
+      "supports": "Pages listed in source_urls (checked by Gemini web and Maps search).",
+      "accessed": "2027-01-01"
+    },
+    {
+      "url": "https://tabelog.com/en/saitama/A1104/A110402/R3408/rstLst/MC/",
+      "supports": "Pages listed in source_urls (checked by Gemini web and Maps search).",
+      "accessed": "2027-01-01"
+    }
+  ],
+  "verified_by": "Samin",
+  "verified_on": "2027-01-01",
+  "updated": "2027-01-01",
+  "name_en": "Mouko Tanmen Nakamoto Kuki",
+  "name_jp": "蒙古タンメン中本 久喜",
+  "kind": "ramen",
+  "cluster_id": "c030",
+  "google_place_id": "ChIJS1mnHd_JGGARIzB49Hk9AKg",
+  "address_jp": "埼玉県久喜市久喜中央4-9-83",
+  "lat": 36.070816,
+  "lng": 139.675644,
+  "coord_source": "gsi",
+  "nearest_hotel_ids": [],
+  "walk_min_from_hotel": null,
+  "price_band": "budget",
+  "hours_note": "Mon-Sun 11:00-21:00",
+  "reservation_needed": "no",
+  "reservation_url": null,
+  "solo_friendly": true,
+  "vegetarian_option": null,
+  "anime_ids": [],
+  "why_pick": "Cult-favorite spicy ramen chain within walking distance of Kuki Station.",
+  "map_url": "https://www.google.com/maps/search/?api=1&query=%E8%92%99%E5%8F%A4%E3%82%BF%E3%83%B3%E3%83%A1%E3%83%B3%E4%B8%AD%E6%9C%AC%20%E4%B9%85%E5%96%9C&query_place_id=ChIJS1mnHd_JGGARIzB49Hk9AKg"
+}

@@ -1,0 +1,6 @@
+# CLUSTER,cluster_id,name,area,wave,centre_lat,centre_lng
+#,c034,Osaka / Osaka - 道頓堀,urban,2,34.68181,135.68085
+# HOTELS OF OUR BANK NEAR THIS CLUSTER (use these ids in nearest_hotel_ids),hotel_id,name_en,lat,lng,km_from_centre
+#,monzen-okagero,Monzen Okagero,34.6847938,135.6890036,1.2
+#,kannabi-ikomayama-hotel,Kannabi Ikomayama Hotel,34.6848879,135.6892085,1.3
+#,shiroyama-ryokan,Shiroyama Ryokan,34.685009099999995,135.6897126,1.3

@@ -1,0 +1,39 @@
+{
+  "id": "c047-hakodate-dining-gaya",
+  "type": "venue",
+  "country": "JP",
+  "status": "verified",
+  "sources": [
+    {
+      "url": "https://hakodatehokuei-gaya.com/",
+      "supports": "Pages listed in source_urls (checked by Gemini web and Maps search).",
+      "accessed": "2027-01-01"
+    }
+  ],
+  "verified_by": "Samin",
+  "verified_on": "2027-01-01",
+  "updated": "2027-01-01",
+  "name_en": "Hakodate Dining GAYA",
+  "name_jp": "函館ダイニング雅家",
+  "kind": "izakaya",
+  "cluster_id": "c047",
+  "google_place_id": "ChIJfSCK4qHznl8Rsub932KwyjQ",
+  "address_jp": "北海道函館市若松町8-14",
+  "lat": 41.772472,
+  "lng": 140.726303,
+  "coord_source": "gsi",
+  "nearest_hotel_ids": [
+    "hakodate-kokusai-hotel",
+    "century-marina-hakodate"
+  ],
+  "walk_min_from_hotel": null,
+  "price_band": "mid",
+  "hours_note": "11:30-15:00, 17:00-23:30",
+  "reservation_needed": "recommended",
+  "reservation_url": null,
+  "solo_friendly": true,
+  "vegetarian_option": null,
+  "anime_ids": [],
+  "why_pick": "Spacious curved-counter dining spot near the bayfront hotels serving late-night seafood, sake, and crab dishes.",
+  "map_url": "https://www.google.com/maps/search/?api=1&query=%E5%87%BD%E9%A4%A8%E3%83%80%E3%82%A4%E3%83%8B%E3%83%B3%E3%82%B0%E9%9B%85%E5%AE%B6&query_place_id=ChIJfSCK4qHznl8Rsub932KwyjQ"
+}

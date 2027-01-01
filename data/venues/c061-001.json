@@ -1,0 +1,46 @@
+{
+  "id": "c061-001",
+  "type": "venue",
+  "country": "JP",
+  "status": "verified",
+  "sources": [
+    {
+      "url": "https://otaru.mypl.net/shop/00000367626/",
+      "supports": "Pages listed in source_urls (checked by Gemini web and Maps search).",
+      "accessed": "2027-01-01"
+    },
+    {
+      "url": "https://s.tabelog.com/en/hokkaido/A0106/A010601/1076190/",
+      "supports": "Pages listed in source_urls (checked by Gemini web and Maps search).",
+      "accessed": "2027-01-01"
+    }
+  ],
+  "verified_by": "Samin",
+  "verified_on": "2027-01-01",
+  "updated": "2027-01-01",
+  "name_en": "Otaru Ramen UTA",
+  "name_jp": "小樽らーめん 宇多",
+  "kind": "ramen",
+  "cluster_id": "c061",
+  "google_place_id": "ChIJP0ChbQ_hCl8RzxMOoSifJFc",
+  "address_jp": "北海道小樽市稲穂1-4-15 小樽屋台村レンガ横丁内",
+  "lat": 43.194885,
+  "lng": 140.99826,
+  "coord_source": "gsi",
+  "nearest_hotel_ids": [
+    "etchuya-ryokan",
+    "fami-the-green-otaru",
+    "otaru-yado"
+  ],
+  "walk_min_from_hotel": null,
+  "price_band": "budget",
+  "hours_note": "Mon-Wed, Fri-Sun 11:00-14:30, 18:00-22:00",
+  "closed_days": "Thu",
+  "reservation_needed": "no",
+  "reservation_url": null,
+  "solo_friendly": true,
+  "vegetarian_option": null,
+  "anime_ids": [],
+  "why_pick": "Warm bowl inside Renga Yokocho alley that fits an evening anime-stroll stop in central Otaru.",
+  "map_url": "https://www.google.com/maps/search/?api=1&query=%E5%B0%8F%E6%A8%BD%E3%82%89%E3%83%BC%E3%82%81%E3%82%93%20%E5%AE%87%E5%A4%9A&query_place_id=ChIJP0ChbQ_hCl8RzxMOoSifJFc"
+}

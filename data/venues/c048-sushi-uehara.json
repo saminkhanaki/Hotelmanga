@@ -1,0 +1,40 @@
+{
+  "id": "c048-sushi-uehara",
+  "type": "venue",
+  "country": "JP",
+  "status": "verified",
+  "sources": [
+    {
+      "url": "https://www.navitime.co.jp/category/0308001/02202139000/",
+      "supports": "Pages listed in source_urls (checked by Gemini web and Maps search).",
+      "accessed": "2027-01-01"
+    }
+  ],
+  "verified_by": "Samin",
+  "verified_on": "2027-01-01",
+  "updated": "2027-01-01",
+  "name_en": "Sushi Uehara",
+  "name_jp": "すし処 上原",
+  "kind": "restaurant",
+  "cluster_id": "c048",
+  "google_place_id": "ChIJjwPBbekBm18RH_vSAM1x4Jo",
+  "address_jp": "青森県弘前市土手町31 B館ごちそうプラザ6番",
+  "lat": 40.602383,
+  "lng": 140.47142,
+  "coord_source": "gsi",
+  "nearest_hotel_ids": [
+    "asahi-sauna-capsule-inn-hirosaki",
+    "dormy-inn-hirosaki-natural-hot-spring"
+  ],
+  "walk_min_from_hotel": null,
+  "price_band": "mid",
+  "hours_note": "11:30-13:00, 17:30-21:30",
+  "closed_days": "Mon|Sun",
+  "reservation_needed": "recommended",
+  "reservation_url": null,
+  "solo_friendly": true,
+  "vegetarian_option": null,
+  "anime_ids": [],
+  "why_pick": "Counter-style sushi restaurant inside Dotemachi Gochisou Plaza ideal for a solo meal.",
+  "map_url": "https://www.google.com/maps/search/?api=1&query=%E3%81%99%E3%81%97%E5%87%A6%20%E4%B8%8A%E5%8E%9F&query_place_id=ChIJjwPBbekBm18RH_vSAM1x4Jo"
+}

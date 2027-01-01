@@ -1,0 +1,39 @@
+{
+  "id": "pronto-shijo-karasuma-jeugia",
+  "type": "venue",
+  "country": "JP",
+  "status": "verified",
+  "sources": [
+    {
+      "url": "https://www.pronto.co.jp/",
+      "supports": "Pages listed in source_urls (checked by Gemini web and Maps search).",
+      "accessed": "2027-01-01"
+    }
+  ],
+  "verified_by": "Samin",
+  "verified_on": "2027-01-01",
+  "updated": "2027-01-01",
+  "name_en": "PRONTO Shijo Karasuma by JEUGIA",
+  "name_jp": "PRONTO 四条烏丸byJEUGIA",
+  "kind": "cafe",
+  "cluster_id": "c014",
+  "google_place_id": "ChIJI-P4dpwIAWARf5MGPyVe_A0",
+  "address_jp": "〒600-8008 京都府京都市下京区長刀鉾町33 京都フコク生命四条烏丸ビル",
+  "lat": 35.003937,
+  "lng": 135.76033,
+  "coord_source": "gsi",
+  "nearest_hotel_ids": [
+    "hotel-check-in-shijokarasuma",
+    "toyoko-inn-kyoto-shijo-karasuma"
+  ],
+  "walk_min_from_hotel": null,
+  "price_band": "budget",
+  "hours_note": "Mon-Sun 07:30-22:00",
+  "reservation_needed": "no",
+  "reservation_url": null,
+  "solo_friendly": true,
+  "vegetarian_option": null,
+  "anime_ids": [],
+  "why_pick": "Hybrid daytime cafe and evening kissaten-bar right at the station exit, offering Wi-Fi and casual pasta plates.",
+  "map_url": "https://www.google.com/maps/search/?api=1&query=PRONTO%20%E5%9B%9B%E6%9D%A1%E7%83%8F%E4%B8%B8byJEUGIA&query_place_id=ChIJI-P4dpwIAWARf5MGPyVe_A0"
+}

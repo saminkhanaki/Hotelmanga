@@ -1,0 +1,43 @@
+{
+  "id": "c024-uzurhythm",
+  "type": "venue",
+  "country": "JP",
+  "status": "verified",
+  "sources": [
+    {
+      "url": "https://uzurhythm.jp/",
+      "supports": "Pages listed in source_urls (checked by Gemini web and Maps search).",
+      "accessed": "2027-01-01"
+    },
+    {
+      "url": "https://naruto-tourism.jp/jp/spot/15395",
+      "supports": "Pages listed in source_urls (checked by Gemini web and Maps search).",
+      "accessed": "2027-01-01"
+    }
+  ],
+  "verified_by": "Samin",
+  "verified_on": "2027-01-01",
+  "updated": "2027-01-01",
+  "name_en": "UzuRhythm",
+  "name_jp": "ウズリズム",
+  "kind": "cafe",
+  "cluster_id": "c024",
+  "google_place_id": "ChIJkV_Fs0dhUzUR-KlD261J_Ks",
+  "address_jp": "徳島県鳴門市鳴門町土佐泊浦字福池65-3",
+  "lat": 34.232246,
+  "lng": 134.637192,
+  "coord_source": "gsi",
+  "nearest_hotel_ids": [
+    "naruto-grand-hotel"
+  ],
+  "walk_min_from_hotel": null,
+  "price_band": "budget",
+  "hours_note": "Mon-Sun 10:00-16:00",
+  "reservation_needed": "no",
+  "reservation_url": null,
+  "solo_friendly": true,
+  "vegetarian_option": null,
+  "anime_ids": [],
+  "why_pick": "Ocean-view cafe and souvenir shop right in front of Senjojiki Observatory with seasonal matcha collab sweets and sudachi drinks.",
+  "map_url": "https://www.google.com/maps/search/?api=1&query=%E3%82%A6%E3%82%BA%E3%83%AA%E3%82%BA%E3%83%A0&query_place_id=ChIJkV_Fs0dhUzUR-KlD261J_Ks"
+}

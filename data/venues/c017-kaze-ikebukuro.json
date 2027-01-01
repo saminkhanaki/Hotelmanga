@@ -1,0 +1,36 @@
+{
+  "id": "c017-kaze-ikebukuro",
+  "type": "venue",
+  "country": "JP",
+  "status": "verified",
+  "sources": [
+    {
+      "url": "https://tabelog.com/tokyo/A1305/A130501/13051165/",
+      "supports": "Pages listed in source_urls (checked by Gemini web and Maps search).",
+      "accessed": "2027-01-01"
+    }
+  ],
+  "verified_by": "Samin",
+  "verified_on": "2027-01-01",
+  "updated": "2027-01-01",
+  "name_en": "Dining Bar KAZE Ikebukuro",
+  "name_jp": "創作居酒屋 池袋の風 - Dining Bar KAZE",
+  "kind": "izakaya",
+  "cluster_id": "c017",
+  "google_place_id": "ChIJl12Fl2mNGGAR7GuoMjy4uwE",
+  "address_jp": "東京都豊島区南池袋３丁目１６−１０ サンライズ南池袋 1F",
+  "lat": 35.72562,
+  "lng": 139.713486,
+  "coord_source": "gsi",
+  "nearest_hotel_ids": [],
+  "walk_min_from_hotel": null,
+  "price_band": "mid",
+  "hours_note": "15:00-24:00",
+  "reservation_needed": "recommended",
+  "reservation_url": null,
+  "solo_friendly": true,
+  "vegetarian_option": null,
+  "anime_ids": [],
+  "why_pick": "Relaxed izakaya pairing hearty meat dishes with craft beers and a wide Japanese sake menu.",
+  "map_url": "https://www.google.com/maps/search/?api=1&query=%E5%89%B5%E4%BD%9C%E5%B1%85%E9%85%92%E5%B1%8B%20%E6%B1%A0%E8%A2%8B%E3%81%AE%E9%A2%A8%20-%20Dining%20Bar%20KAZE&query_place_id=ChIJl12Fl2mNGGAR7GuoMjy4uwE"
+}

@@ -1,0 +1,42 @@
+{
+  "id": "c031-maruichi-shokudo",
+  "type": "venue",
+  "country": "JP",
+  "status": "verified",
+  "sources": [
+    {
+      "url": "https://r.goope.jp/sr-19-193651s0033",
+      "supports": "Pages listed in source_urls (checked by Gemini web and Maps search).",
+      "accessed": "2027-01-01"
+    },
+    {
+      "url": "https://www.porta-y.jp/gourmet/minobu_parking",
+      "supports": "Pages listed in source_urls (checked by Gemini web and Maps search).",
+      "accessed": "2027-01-01"
+    }
+  ],
+  "verified_by": "Samin",
+  "verified_on": "2027-01-01",
+  "updated": "2027-01-01",
+  "name_en": "Maruichi Shokudo",
+  "name_jp": "丸一食堂",
+  "kind": "restaurant",
+  "cluster_id": "c031",
+  "google_place_id": "ChIJmwpqGn3pG2ARjoy6VcTeZ_k",
+  "address_jp": "山梨県南巨摩郡身延町下部7052-15",
+  "lat": null,
+  "lng": null,
+  "coord_source": "none",
+  "nearest_hotel_ids": [],
+  "walk_min_from_hotel": null,
+  "price_band": "budget",
+  "hours_note": "11:00-14:00, 17:00-20:30",
+  "closed_days": "Wed",
+  "reservation_needed": "no",
+  "reservation_url": null,
+  "solo_friendly": true,
+  "vegetarian_option": null,
+  "anime_ids": [],
+  "why_pick": "A beloved local eatery serving hearty Fuji Sakura pork cutlets at traveler-friendly prices.",
+  "map_url": "https://www.google.com/maps/search/?api=1&query=%E4%B8%B8%E4%B8%80%E9%A3%9F%E5%A0%82&query_place_id=ChIJmwpqGn3pG2ARjoy6VcTeZ_k"
+}

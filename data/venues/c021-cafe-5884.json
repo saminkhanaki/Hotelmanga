@@ -1,0 +1,37 @@
+{
+  "id": "c021-cafe-5884",
+  "type": "venue",
+  "country": "JP",
+  "status": "verified",
+  "sources": [
+    {
+      "url": "http://www.facebook.com/cafe5884",
+      "supports": "Pages listed in source_urls (checked by Gemini web and Maps search).",
+      "accessed": "2027-01-01"
+    }
+  ],
+  "verified_by": "Samin",
+  "verified_on": "2027-01-01",
+  "updated": "2027-01-01",
+  "name_en": "Cafe 5884",
+  "name_jp": "Cafe 5884",
+  "kind": "cafe",
+  "cluster_id": "c021",
+  "google_place_id": "ChIJnZ8wUuvlGGARb0Bqe5pCnJ4",
+  "address_jp": "東京都小金井市桜町1-11-21",
+  "lat": 35.712402,
+  "lng": 139.512375,
+  "coord_source": "gsi",
+  "nearest_hotel_ids": [],
+  "walk_min_from_hotel": null,
+  "price_band": "budget",
+  "hours_note": "Mon, Thu-Fri 11:00-14:00, 15:00-17:30; Sat-Sun 11:00-17:30",
+  "closed_days": "Tue|Wed",
+  "reservation_needed": "no",
+  "reservation_url": null,
+  "solo_friendly": true,
+  "vegetarian_option": null,
+  "anime_ids": [],
+  "why_pick": "Quiet neighborhood cafe near Koganei Park for a relaxed coffee break outside the museum grounds.",
+  "map_url": "https://www.google.com/maps/search/?api=1&query=Cafe%205884&query_place_id=ChIJnZ8wUuvlGGARb0Bqe5pCnJ4"
+}

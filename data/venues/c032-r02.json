@@ -1,0 +1,37 @@
+{
+  "id": "c032-r02",
+  "type": "venue",
+  "country": "JP",
+  "status": "verified",
+  "sources": [
+    {
+      "url": "https://www.instagram.com/mangetsu_ramen",
+      "supports": "Pages listed in source_urls (checked by Gemini web and Maps search).",
+      "accessed": "2027-01-01"
+    }
+  ],
+  "verified_by": "Samin",
+  "verified_on": "2027-01-01",
+  "updated": "2027-01-01",
+  "name_en": "Ramen Mangetsu",
+  "name_jp": "ラーメン屋さん 満月",
+  "kind": "ramen",
+  "cluster_id": "c032",
+  "google_place_id": "ChIJrf1Ocl6FGWARYmmTZh689qU",
+  "address_jp": "静岡県沼津市大手町1-2-7 祇園小路",
+  "lat": 35.102646,
+  "lng": 138.861328,
+  "coord_source": "gsi",
+  "nearest_hotel_ids": [],
+  "walk_min_from_hotel": null,
+  "price_band": "budget",
+  "hours_note": "17:00-23:00",
+  "closed_days": "Sun",
+  "reservation_needed": "no",
+  "reservation_url": null,
+  "solo_friendly": true,
+  "vegetarian_option": null,
+  "anime_ids": [],
+  "why_pick": "Tucked in Gion Koji just off Numazu Station, ideal for a late-night solo bowl after shopping.",
+  "map_url": "https://www.google.com/maps/search/?api=1&query=%E3%83%A9%E3%83%BC%E3%83%A1%E3%83%B3%E5%B1%8B%E3%81%95%E3%82%93%20%E6%BA%80%E6%9C%88&query_place_id=ChIJrf1Ocl6FGWARYmmTZh689qU"
+}

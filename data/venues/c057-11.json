@@ -1,0 +1,41 @@
+{
+  "id": "c057-11",
+  "type": "venue",
+  "country": "JP",
+  "status": "verified",
+  "sources": [
+    {
+      "url": "https://99shirahama.com/",
+      "supports": "Pages listed in source_urls (checked by Gemini web and Maps search).",
+      "accessed": "2027-01-01"
+    }
+  ],
+  "verified_by": "Samin",
+  "verified_on": "2027-01-01",
+  "updated": "2027-01-01",
+  "name_en": "Mame no Yu",
+  "name_jp": "豆の湯",
+  "kind": "cafe",
+  "cluster_id": "c057",
+  "google_place_id": "ChIJB7W2LB2hB2ARjtfU-0ECWSw",
+  "address_jp": "和歌山県西牟婁郡白浜町1384-15",
+  "lat": 33.665424,
+  "lng": 135.351639,
+  "coord_source": "gsi",
+  "nearest_hotel_ids": [
+    "hotel-sun-resort-shirahama"
+  ],
+  "walk_min_from_hotel": null,
+  "price_band": "mid",
+  "hours_note": "Mon-Sun 08:00-17:00",
+  "closed_days": "Wed",
+  "reservation_needed": "no",
+  "reservation_url": null,
+  "solo_friendly": true,
+  "vegetarian_option": null,
+  "anime_ids": [
+    "laid-back-camp"
+  ],
+  "why_pick": "Warm specialty-coffee and breakfast spot in Shirahama Onsen for early-start fans.",
+  "map_url": "https://www.google.com/maps/search/?api=1&query=%E8%B1%86%E3%81%AE%E6%B9%AF&query_place_id=ChIJB7W2LB2hB2ARjtfU-0ECWSw"
+}

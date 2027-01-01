@@ -1,0 +1,45 @@
+{
+  "id": "restaurant-rikyuu",
+  "type": "venue",
+  "country": "JP",
+  "status": "verified",
+  "sources": [
+    {
+      "url": "http://www.marinepark.jp/",
+      "supports": "Park official site and Maps listing confirm location and daytime hours",
+      "accessed": "2027-01-01"
+    },
+    {
+      "url": "https://www.google.com/maps/place//data=!4m2!3m1!1s0x6019921cc653ffff:0xd61892f0bf8b53d6",
+      "supports": "Park official site and Maps listing confirm location and daytime hours",
+      "accessed": "2027-01-01"
+    }
+  ],
+  "verified_by": "Samin",
+  "verified_on": "2027-01-01",
+  "updated": "2027-01-01",
+  "name_en": "Restaurant Rikyuu",
+  "name_jp": "レストラン 離宮",
+  "kind": "restaurant",
+  "cluster_id": "c003",
+  "google_place_id": "ChIJ__9TxhySGWAR1lOLv_CSGNY",
+  "address_jp": "静岡県沼津市内浦重寺186",
+  "lat": 35.033142,
+  "lng": 138.888184,
+  "coord_source": "gsi",
+  "nearest_hotel_ids": [
+    "awashima-hotel"
+  ],
+  "walk_min_from_hotel": null,
+  "price_band": "mid",
+  "hours_note": "lunchtime only",
+  "reservation_needed": "no",
+  "reservation_url": null,
+  "solo_friendly": true,
+  "vegetarian_option": null,
+  "anime_ids": [
+    "love-live-sunshine"
+  ],
+  "why_pick": "On-island restaurant inside Awashima Marine Park overlooking Suruga Bay during the Aqours pilgrimage.",
+  "map_url": "https://www.google.com/maps/search/?api=1&query=%E3%83%AC%E3%82%B9%E3%83%88%E3%83%A9%E3%83%B3%20%E9%9B%A2%E5%AE%AE&query_place_id=ChIJ__9TxhySGWAR1lOLv_CSGNY"
+}

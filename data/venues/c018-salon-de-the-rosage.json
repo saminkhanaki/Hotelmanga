@@ -1,0 +1,38 @@
+{
+  "id": "c018-salon-de-the-rosage",
+  "type": "venue",
+  "country": "JP",
+  "status": "verified",
+  "sources": [
+    {
+      "url": "https://www.hakone-hoteldeyama.jp/restaurant/rosage/",
+      "supports": "Pages listed in source_urls (checked by Gemini web and Maps search).",
+      "accessed": "2027-01-01"
+    }
+  ],
+  "verified_by": "Samin",
+  "verified_on": "2027-01-01",
+  "updated": "2027-01-01",
+  "name_en": "Salon de the Rosage",
+  "name_jp": "サロン・ド・テ ロザージュ",
+  "kind": "cafe",
+  "cluster_id": "c018",
+  "google_place_id": "ChIJQ5wu_YqYGWARbadGRBjmRlo",
+  "address_jp": "神奈川県足柄下郡箱根町元箱根80 山のホテル別館",
+  "lat": 35.207062,
+  "lng": 139.021118,
+  "coord_source": "gsi",
+  "nearest_hotel_ids": [
+    "hakone-shichifukusou"
+  ],
+  "walk_min_from_hotel": null,
+  "price_band": "mid",
+  "hours_note": "Mon-Sun 10:00-16:00",
+  "reservation_needed": "no",
+  "reservation_url": null,
+  "solo_friendly": true,
+  "vegetarian_option": null,
+  "anime_ids": [],
+  "why_pick": "Scenic lakeside tea salon at the Hotel de Yama annex known for its picturesque apple pie and serene Lake Ashi terrace views.",
+  "map_url": "https://www.google.com/maps/search/?api=1&query=%E3%82%B5%E3%83%AD%E3%83%B3%E3%83%BB%E3%83%89%E3%83%BB%E3%83%86%20%E3%83%AD%E3%82%B6%E3%83%BC%E3%82%B8%E3%83%A5&query_place_id=ChIJQ5wu_YqYGWARbadGRBjmRlo"
+}
