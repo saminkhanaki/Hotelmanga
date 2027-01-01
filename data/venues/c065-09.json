@@ -1,0 +1,40 @@
+{
+  "id": "c065-09",
+  "type": "venue",
+  "country": "JP",
+  "status": "verified",
+  "sources": [
+    {
+      "url": "http://cintajawacafe.jp/about/",
+      "supports": "Pages listed in source_urls (checked by Gemini web and Maps search).",
+      "accessed": "2027-01-01"
+    }
+  ],
+  "verified_by": "Samin",
+  "verified_on": "2027-01-01",
+  "updated": "2027-01-01",
+  "name_en": "Cinta Jawa Cafe Hiratsuka",
+  "name_jp": "Cinta Jawa Cafe 平塚",
+  "kind": "cafe",
+  "cluster_id": "c065",
+  "google_place_id": "ChIJfQttUyGtGWARnBW9ltd5ek0",
+  "address_jp": "神奈川県平塚市紅谷町14-1 2F",
+  "lat": 35.327774,
+  "lng": 139.347687,
+  "coord_source": "gsi",
+  "nearest_hotel_ids": [
+    "miss-morgan-hotel",
+    "toyoko-inn-shonan-hiratsuka-eki-kita-guchi-no-1",
+    "toyoko-inn-shonan-hiratsuka-eki-kita-guchi-no-2"
+  ],
+  "walk_min_from_hotel": null,
+  "price_band": "mid",
+  "hours_note": "Mon-Sun 11:00-22:00",
+  "reservation_needed": "no",
+  "reservation_url": null,
+  "solo_friendly": true,
+  "vegetarian_option": null,
+  "anime_ids": [],
+  "why_pick": "Long-running independent cafe in Beniyacho open into the evening.",
+  "map_url": "https://www.google.com/maps/search/?api=1&query=Cinta%20Jawa%20Cafe%20%E5%B9%B3%E5%A1%9A&query_place_id=ChIJfQttUyGtGWARnBW9ltd5ek0"
+}

@@ -1,0 +1,37 @@
+{
+  "id": "c066-10",
+  "type": "venue",
+  "country": "JP",
+  "status": "verified",
+  "sources": [
+    {
+      "url": "https://prism.bar/",
+      "supports": "Pages listed in source_urls (checked by Gemini web and Maps search).",
+      "accessed": "2027-01-01"
+    }
+  ],
+  "verified_by": "Samin",
+  "verified_on": "2027-01-01",
+  "updated": "2027-01-01",
+  "name_en": "Whisky bar PRISM",
+  "name_jp": "ウィスキーバーPRISM",
+  "kind": "bar",
+  "cluster_id": "c066",
+  "google_place_id": "ChIJIdVmDBKViF8R7h3f59YrzZE",
+  "address_jp": "宮城県気仙沼市魚市場前4-5 みしおね横丁",
+  "lat": null,
+  "lng": null,
+  "coord_source": "none",
+  "nearest_hotel_ids": [],
+  "walk_min_from_hotel": null,
+  "price_band": "mid",
+  "hours_note": "Mon-Wed, Fri-Sun 17:00-24:00",
+  "closed_days": "Thu",
+  "reservation_needed": "recommended",
+  "reservation_url": null,
+  "solo_friendly": true,
+  "vegetarian_option": null,
+  "anime_ids": [],
+  "why_pick": "Dedicated whisky bar in Mishione Yokocho for focused evening tastings.",
+  "map_url": "https://www.google.com/maps/search/?api=1&query=%E3%82%A6%E3%82%A3%E3%82%B9%E3%82%AD%E3%83%BC%E3%83%90%E3%83%BCPRISM&query_place_id=ChIJIdVmDBKViF8R7h3f59YrzZE"
+}

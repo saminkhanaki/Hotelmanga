@@ -1,0 +1,44 @@
+{
+  "id": "c047-lucky-pierrot-bay-area",
+  "type": "venue",
+  "country": "JP",
+  "status": "verified",
+  "sources": [
+    {
+      "url": "https://luckypierrot.jp/en/shop/",
+      "supports": "Pages listed in source_urls (checked by Gemini web and Maps search).",
+      "accessed": "2027-01-01"
+    },
+    {
+      "url": "http://luckypierrot.jp/shop/bayarea",
+      "supports": "Pages listed in source_urls (checked by Gemini web and Maps search).",
+      "accessed": "2027-01-01"
+    }
+  ],
+  "verified_by": "Samin",
+  "verified_on": "2027-01-01",
+  "updated": "2027-01-01",
+  "name_en": "Lucky Pierrot Bay Area Main Shop",
+  "name_jp": "ラッキーピエロ ベイエリア本店",
+  "kind": "street-food",
+  "cluster_id": "c047",
+  "google_place_id": "ChIJL_ypUKjznl8RO_ABCovmrvU",
+  "address_jp": "北海道函館市末広町23-18",
+  "lat": 41.765759,
+  "lng": 140.715103,
+  "coord_source": "gsi",
+  "nearest_hotel_ids": [
+    "hakoba-hakodate-by-the-share-hotels",
+    "portside-inn-hakodate"
+  ],
+  "walk_min_from_hotel": null,
+  "price_band": "budget",
+  "hours_note": "10:00-21:00",
+  "reservation_needed": "no",
+  "reservation_url": null,
+  "solo_friendly": true,
+  "vegetarian_option": null,
+  "anime_ids": [],
+  "why_pick": "The original Bay Area branch featuring swing seats and retro Americana decor ideal for a casual solo lunch break.",
+  "map_url": "https://www.google.com/maps/search/?api=1&query=%E3%83%A9%E3%83%83%E3%82%AD%E3%83%BC%E3%83%94%E3%82%A8%E3%83%AD%20%E3%83%99%E3%82%A4%E3%82%A8%E3%83%AA%E3%82%A2%E6%9C%AC%E5%BA%97&query_place_id=ChIJL_ypUKjznl8RO_ABCovmrvU"
+}

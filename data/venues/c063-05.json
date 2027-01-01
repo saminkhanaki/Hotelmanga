@@ -1,0 +1,36 @@
+{
+  "id": "c063-05",
+  "type": "venue",
+  "country": "JP",
+  "status": "verified",
+  "sources": [
+    {
+      "url": "https://villa-afghan.com/",
+      "supports": "Pages listed in source_urls (checked by Gemini web and Maps search).",
+      "accessed": "2027-01-01"
+    }
+  ],
+  "verified_by": "Samin",
+  "verified_on": "2027-01-01",
+  "updated": "2027-01-01",
+  "name_en": "Villa Afghan",
+  "kind": "restaurant",
+  "cluster_id": "c063",
+  "google_place_id": "ChIJqQF0DUgVHGARKho_csSlfwY",
+  "address_jp": "山梨県北杜市大泉町西井出8240-3510",
+  "lat": null,
+  "lng": null,
+  "coord_source": "none",
+  "nearest_hotel_ids": [],
+  "walk_min_from_hotel": null,
+  "price_band": "mid",
+  "hours_note": "Mon 11:30-14:00; Wed-Sun 11:30-14:00, 17:00-19:00",
+  "closed_days": "Tue",
+  "reservation_needed": "no",
+  "reservation_url": null,
+  "solo_friendly": true,
+  "vegetarian_option": null,
+  "anime_ids": [],
+  "why_pick": "Well-known Oizumi restaurant offering hearty meals along the Yatsugatake route.",
+  "map_url": "https://www.google.com/maps/search/?api=1&query=Villa%20Afghan&query_place_id=ChIJqQF0DUgVHGARKho_csSlfwY"
+}

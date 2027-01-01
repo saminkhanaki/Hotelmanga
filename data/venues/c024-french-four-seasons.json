@@ -1,0 +1,38 @@
+{
+  "id": "c024-french-four-seasons",
+  "type": "venue",
+  "country": "JP",
+  "status": "verified",
+  "sources": [
+    {
+      "url": "https://www.aoawo-naruto.com/publics/index/153/",
+      "supports": "Pages listed in source_urls (checked by Gemini web and Maps search).",
+      "accessed": "2027-01-01"
+    }
+  ],
+  "verified_by": "Samin",
+  "verified_on": "2027-01-01",
+  "updated": "2027-01-01",
+  "name_en": "French FOUR SEASONS",
+  "name_jp": "フォーシーズン",
+  "kind": "restaurant",
+  "cluster_id": "c024",
+  "google_place_id": "ChIJdYpt8NllUzURW7SpZpP6Ang",
+  "address_jp": "徳島県鳴門市鳴門町土佐泊浦字大毛16-45 アオアヲナルトリゾート8F",
+  "lat": 34.217056,
+  "lng": 134.629395,
+  "coord_source": "gsi",
+  "nearest_hotel_ids": [
+    "naruto-grand-hotel"
+  ],
+  "walk_min_from_hotel": null,
+  "price_band": "premium",
+  "hours_note": "Mon-Sun 17:30-21:30",
+  "reservation_needed": "recommended",
+  "reservation_url": null,
+  "solo_friendly": true,
+  "vegetarian_option": null,
+  "anime_ids": [],
+  "why_pick": "8th-floor French dining with panoramic sea views inside AoAwo Naruto Resort for a special evening meal.",
+  "map_url": "https://www.google.com/maps/search/?api=1&query=%E3%83%95%E3%82%A9%E3%83%BC%E3%82%B7%E3%83%BC%E3%82%BA%E3%83%B3&query_place_id=ChIJdYpt8NllUzURW7SpZpP6Ang"
+}

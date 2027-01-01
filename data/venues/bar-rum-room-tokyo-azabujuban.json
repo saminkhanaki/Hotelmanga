@@ -1,0 +1,39 @@
+{
+  "id": "bar-rum-room-tokyo-azabujuban",
+  "type": "venue",
+  "country": "JP",
+  "status": "verified",
+  "sources": [
+    {
+      "url": "https://rumroomtokyo.com/",
+      "supports": "Pages listed in source_urls (checked by Gemini web and Maps search).",
+      "accessed": "2027-01-01"
+    }
+  ],
+  "verified_by": "Samin",
+  "verified_on": "2027-01-01",
+  "updated": "2027-01-01",
+  "name_en": "Bar Rum Room Tokyo Azabu Juban",
+  "name_jp": "ラムルームトウキョウ 麻布十番",
+  "kind": "bar",
+  "cluster_id": "c015",
+  "google_place_id": "ChIJPe-Dz7SLGGAR6zbDjru3jmI",
+  "address_jp": "東京都港区元麻布3-11-3 Century Roppongi",
+  "lat": 35.656761,
+  "lng": 139.732819,
+  "coord_source": "gsi",
+  "nearest_hotel_ids": [
+    "oakwood-hotel-apartments-azabu-tokyo",
+    "the-lively-tokyo-azabujuban"
+  ],
+  "walk_min_from_hotel": null,
+  "price_band": "mid",
+  "hours_note": "Mon 13:00-01:00; Tue, Sun 17:00-23:30; Wed-Thu 17:00-01:00; Fri-Sat 13:00-02:00",
+  "reservation_needed": "no",
+  "reservation_url": null,
+  "solo_friendly": true,
+  "vegetarian_option": null,
+  "anime_ids": [],
+  "why_pick": "A high-rated Motoazabu specialty bar with late weekend hours for fans who want a calm, characterful drink near Azabu-Juban.",
+  "map_url": "https://www.google.com/maps/search/?api=1&query=%E3%83%A9%E3%83%A0%E3%83%AB%E3%83%BC%E3%83%A0%E3%83%88%E3%82%A6%E3%82%AD%E3%83%A7%E3%82%A6%20%E9%BA%BB%E5%B8%83%E5%8D%81%E7%95%AA&query_place_id=ChIJPe-Dz7SLGGAR6zbDjru3jmI"
+}

@@ -1,0 +1,38 @@
+{
+  "id": "look-up-coffee",
+  "type": "venue",
+  "country": "JP",
+  "status": "verified",
+  "sources": [
+    {
+      "url": "https://instagram.com/lookup_coffee",
+      "supports": "Pages listed in source_urls (checked by Gemini web and Maps search).",
+      "accessed": "2027-01-01"
+    }
+  ],
+  "verified_by": "Samin",
+  "verified_on": "2027-01-01",
+  "updated": "2027-01-01",
+  "name_en": "LOOK UP COFFEE",
+  "name_jp": "LOOK UP COFFEE",
+  "kind": "cafe",
+  "cluster_id": "c007",
+  "google_place_id": "ChIJJ6C2wQLzGGARoQemuRU2V9A",
+  "address_jp": "東京都世田谷区北沢2-36-14 ガーデンテラス下北沢 1F",
+  "lat": 35.663857,
+  "lng": 139.667953,
+  "coord_source": "gsi",
+  "nearest_hotel_ids": [
+    "mustard-hotel-shimokitazawa"
+  ],
+  "walk_min_from_hotel": null,
+  "price_band": "budget",
+  "hours_note": "Mon-Sun 08:00-19:00",
+  "reservation_needed": "no",
+  "reservation_url": null,
+  "solo_friendly": true,
+  "vegetarian_option": null,
+  "anime_ids": [],
+  "why_pick": "Early-opening specialty coffee stop in Kitazawa before heading to Shiro-Hige's or Village Vanguard.",
+  "map_url": "https://www.google.com/maps/search/?api=1&query=LOOK%20UP%20COFFEE&query_place_id=ChIJJ6C2wQLzGGARoQemuRU2V9A"
+}

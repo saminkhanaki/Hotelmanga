@@ -1,0 +1,36 @@
+{
+  "id": "c036-004",
+  "type": "venue",
+  "country": "JP",
+  "status": "verified",
+  "sources": [
+    {
+      "url": "https://kushiyaki-manten.com/free.php",
+      "supports": "Pages listed in source_urls (checked by Gemini web and Maps search).",
+      "accessed": "2027-01-01"
+    }
+  ],
+  "verified_by": "Samin",
+  "verified_on": "2027-01-01",
+  "updated": "2027-01-01",
+  "name_en": "Kusatsu Yubatake Manten",
+  "name_jp": "草津湯畑 満天",
+  "kind": "izakaya",
+  "cluster_id": "c036",
+  "google_place_id": "ChIJu7dnylTnHWARqCeX2gDyaU8",
+  "address_jp": "群馬県吾妻郡草津町草津116-2 2F",
+  "lat": 36.62254,
+  "lng": 138.597092,
+  "coord_source": "gsi",
+  "nearest_hotel_ids": [],
+  "walk_min_from_hotel": null,
+  "price_band": "mid",
+  "hours_note": "Mon-Sun 11:00-15:00, 17:00-22:00",
+  "reservation_needed": "recommended",
+  "reservation_url": null,
+  "solo_friendly": true,
+  "vegetarian_option": null,
+  "anime_ids": [],
+  "why_pick": "Central kushiyaki izakaya near Yubatake for unwinding with skewers after a full day of sightseeing.",
+  "map_url": "https://www.google.com/maps/search/?api=1&query=%E8%8D%89%E6%B4%A5%E6%B9%AF%E7%95%91%20%E6%BA%80%E5%A4%A9&query_place_id=ChIJu7dnylTnHWARqCeX2gDyaU8"
+}

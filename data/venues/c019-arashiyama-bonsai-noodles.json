@@ -1,0 +1,37 @@
+{
+  "id": "c019-arashiyama-bonsai-noodles",
+  "type": "venue",
+  "country": "JP",
+  "status": "verified",
+  "sources": [
+    {
+      "url": "https://tabelog.com/en/kyoto/A2601/A260403/rstLst/MC0101/",
+      "supports": "Pages listed in source_urls (checked by Gemini web and Maps search).",
+      "accessed": "2027-01-01"
+    }
+  ],
+  "verified_by": "Samin",
+  "verified_on": "2027-01-01",
+  "updated": "2027-01-01",
+  "name_en": "Arashiyama bonsai noodles",
+  "name_jp": "嵐山ぼんさい麺",
+  "kind": "ramen",
+  "cluster_id": "c019",
+  "google_place_id": "ChIJFbvHpeyrAWARvpldgmMA6_A",
+  "address_jp": "京都府京都市右京区嵯峨釈迦堂門前南中院町17-2",
+  "lat": 35.022141,
+  "lng": 135.673538,
+  "coord_source": "gsi",
+  "nearest_hotel_ids": [],
+  "walk_min_from_hotel": null,
+  "price_band": "budget",
+  "hours_note": "Mon, Thu-Sun 11:00-16:00",
+  "closed_days": "Tue|Wed",
+  "reservation_needed": "no",
+  "reservation_url": null,
+  "solo_friendly": true,
+  "vegetarian_option": null,
+  "anime_ids": [],
+  "why_pick": "Aesthetic small noodle shop on the quiet northern approach past the bamboo grove.",
+  "map_url": "https://www.google.com/maps/search/?api=1&query=%E5%B5%90%E5%B1%B1%E3%81%BC%E3%82%93%E3%81%95%E3%81%84%E9%BA%BA&query_place_id=ChIJFbvHpeyrAWARvpldgmMA6_A"
+}

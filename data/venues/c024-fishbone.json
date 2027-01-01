@@ -1,0 +1,36 @@
+{
+  "id": "c024-fishbone",
+  "type": "venue",
+  "country": "JP",
+  "status": "verified",
+  "sources": [
+    {
+      "url": "https://moana.co.jp/meal/",
+      "supports": "Pages listed in source_urls (checked by Gemini web and Maps search).",
+      "accessed": "2027-01-01"
+    }
+  ],
+  "verified_by": "Samin",
+  "verified_on": "2027-01-01",
+  "updated": "2027-01-01",
+  "name_en": "Italian ristorante Fishbone",
+  "name_jp": "リストランテ フィッシュボーン",
+  "kind": "restaurant",
+  "cluster_id": "c024",
+  "google_place_id": "ChIJudopiypkUzURYCCqmTroGfk",
+  "address_jp": "徳島県鳴門市鳴門町土佐泊浦字高砂186-16",
+  "lat": 34.200176,
+  "lng": 134.624039,
+  "coord_source": "gsi",
+  "nearest_hotel_ids": [],
+  "walk_min_from_hotel": null,
+  "price_band": "mid",
+  "hours_note": "Mon-Sun 11:30-16:30, 17:30-21:30",
+  "reservation_needed": "recommended",
+  "reservation_url": null,
+  "solo_friendly": true,
+  "vegetarian_option": null,
+  "anime_ids": [],
+  "why_pick": "Highly rated Italian restaurant on the Tosadomariura coast showcasing seasonal Tokushima seafood.",
+  "map_url": "https://www.google.com/maps/search/?api=1&query=%E3%83%AA%E3%82%B9%E3%83%88%E3%83%A9%E3%83%B3%E3%83%86%20%E3%83%95%E3%82%A3%E3%83%83%E3%82%B7%E3%83%A5%E3%83%9C%E3%83%BC%E3%83%B3&query_place_id=ChIJudopiypkUzURYCCqmTroGfk"
+}

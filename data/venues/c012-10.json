@@ -1,0 +1,39 @@
+{
+  "id": "c012-10",
+  "type": "venue",
+  "country": "JP",
+  "status": "verified",
+  "sources": [
+    {
+      "url": "https://www.noacafe.jp/",
+      "supports": "Pages listed in source_urls (checked by Gemini web and Maps search).",
+      "accessed": "2027-01-01"
+    }
+  ],
+  "verified_by": "Samin",
+  "verified_on": "2027-01-01",
+  "updated": "2027-01-01",
+  "name_en": "NOA CAFE Ginza",
+  "name_jp": "ノアカフェ 銀座店",
+  "kind": "cafe",
+  "cluster_id": "c012",
+  "google_place_id": "ChIJs0Np9eaLGGARjnZOVkTUWZI",
+  "address_jp": "〒104-0061 東京都中央区銀座5丁目8-5 ニュー銀座ビル 10号館 B1F",
+  "lat": 35.670677,
+  "lng": 139.765366,
+  "coord_source": "gsi",
+  "nearest_hotel_ids": [
+    "hotel-gracery-ginza",
+    "hyatt-centric-ginza-tokyo"
+  ],
+  "walk_min_from_hotel": null,
+  "price_band": "budget",
+  "hours_note": "Daily 08:00-21:00",
+  "reservation_needed": "no",
+  "reservation_url": null,
+  "solo_friendly": true,
+  "vegetarian_option": null,
+  "anime_ids": [],
+  "why_pick": "Bright basement waffle and coffee shop ideal for an early morning recharge before heading to Asahi Inari Shrine and Ginza shops.",
+  "map_url": "https://www.google.com/maps/search/?api=1&query=%E3%83%8E%E3%82%A2%E3%82%AB%E3%83%95%E3%82%A7%20%E9%8A%80%E5%BA%A7%E5%BA%97&query_place_id=ChIJs0Np9eaLGGARjnZOVkTUWZI"
+}

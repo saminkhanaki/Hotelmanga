@@ -1,0 +1,41 @@
+{
+  "id": "c048-ga-gaah",
+  "type": "venue",
+  "country": "JP",
+  "status": "verified",
+  "sources": [
+    {
+      "url": "https://qazsed.wixsite.com/style/untitled-c1mgd",
+      "supports": "Pages listed in source_urls (checked by Gemini web and Maps search).",
+      "accessed": "2027-01-01"
+    }
+  ],
+  "verified_by": "Samin",
+  "verified_on": "2027-01-01",
+  "updated": "2027-01-01",
+  "name_en": "GA-GAAH",
+  "name_jp": "ガ・ガアー",
+  "kind": "bar",
+  "cluster_id": "c048",
+  "google_place_id": "ChIJsV2G3OgBm18R9f7YjSwYbwk",
+  "address_jp": "青森県弘前市新鍛冶町54 カネヨセンター1F",
+  "lat": 40.600883,
+  "lng": 140.470871,
+  "coord_source": "gsi",
+  "nearest_hotel_ids": [
+    "dormy-inn-hirosaki-natural-hot-spring",
+    "asahi-sauna-capsule-inn-hirosaki",
+    "hirosaki-park-hotel"
+  ],
+  "walk_min_from_hotel": null,
+  "price_band": "mid",
+  "hours_note": "20:00-03:00",
+  "closed_days": "Sun",
+  "reservation_needed": "no",
+  "reservation_url": null,
+  "solo_friendly": true,
+  "vegetarian_option": null,
+  "anime_ids": [],
+  "why_pick": "Friendly late-night bar in Shinkajimachi popular with locals and solo travellers until 3 AM.",
+  "map_url": "https://www.google.com/maps/search/?api=1&query=%E3%82%AC%E3%83%BB%E3%82%AC%E3%82%A2%E3%83%BC&query_place_id=ChIJsV2G3OgBm18R9f7YjSwYbwk"
+}

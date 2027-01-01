@@ -1,0 +1,40 @@
+{
+  "id": "c042-14",
+  "type": "venue",
+  "country": "JP",
+  "status": "verified",
+  "sources": [
+    {
+      "url": "https://tabelog.com/tokyo/A1319/A131904/13169928/",
+      "supports": "Pages listed in source_urls (checked by Gemini web and Maps search).",
+      "accessed": "2027-01-01"
+    }
+  ],
+  "verified_by": "Samin",
+  "verified_on": "2027-01-01",
+  "updated": "2027-01-01",
+  "name_en": "Bar tail",
+  "name_jp": "Bar tail",
+  "kind": "bar",
+  "cluster_id": "c042",
+  "google_place_id": null,
+  "address_jp": "東京都杉並区高円寺南4-49-1",
+  "lat": 35.705395,
+  "lng": 139.651398,
+  "coord_source": "gsi",
+  "nearest_hotel_ids": [
+    "hotel-ark-tower-koenji",
+    "jr-east-hotel-mets-koenji",
+    "top-edge-hostel-koenji"
+  ],
+  "walk_min_from_hotel": null,
+  "price_band": "mid",
+  "hours_note": "Mon-Sun 17:00-04:00",
+  "reservation_needed": "no",
+  "reservation_url": null,
+  "solo_friendly": true,
+  "vegetarian_option": null,
+  "anime_ids": [],
+  "why_pick": "Late-night bar on the south side close to the Weather Shrine walk.",
+  "map_url": "https://www.google.com/maps/search/?api=1&query=Bar%20tail"
+}

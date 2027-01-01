@@ -1,0 +1,44 @@
+{
+  "id": "c029-09",
+  "type": "venue",
+  "country": "JP",
+  "status": "verified",
+  "sources": [
+    {
+      "url": "https://conan-town.jp/free/beika",
+      "supports": "Pages listed in source_urls (checked by Gemini web and Maps search).",
+      "accessed": "2027-01-01"
+    },
+    {
+      "url": "https://retty.me/area/PRE31/ARE389/SUB28802/LND7656/",
+      "supports": "Pages listed in source_urls (checked by Gemini web and Maps search).",
+      "accessed": "2027-01-01"
+    }
+  ],
+  "verified_by": "Samin",
+  "verified_on": "2027-01-01",
+  "updated": "2027-01-01",
+  "name_en": "Conan's Kitchen",
+  "name_jp": "コナンズキッチン",
+  "kind": "themed-cafe",
+  "cluster_id": "c029",
+  "google_place_id": "ChIJI2zW1xx1VjUR6OIrfLnJsyQ",
+  "address_jp": "鳥取県東伯郡北栄町由良宿1293 コナンの家 米花商店街",
+  "lat": 35.488014,
+  "lng": 133.751785,
+  "coord_source": "gsi",
+  "nearest_hotel_ids": [],
+  "walk_min_from_hotel": null,
+  "price_band": "budget",
+  "hours_note": "Mon-Tue, Thu-Sun 10:00-17:00",
+  "closed_days": "Wed",
+  "reservation_needed": "no",
+  "reservation_url": null,
+  "solo_friendly": true,
+  "vegetarian_option": null,
+  "anime_ids": [
+    "detective-conan"
+  ],
+  "why_pick": "Detective Conan-themed bakery cafe in Beika Shopping Street offering character breads, local curry, and themed interior decor.",
+  "map_url": "https://www.google.com/maps/search/?api=1&query=%E3%82%B3%E3%83%8A%E3%83%B3%E3%82%BA%E3%82%AD%E3%83%83%E3%83%81%E3%83%B3&query_place_id=ChIJI2zW1xx1VjUR6OIrfLnJsyQ"
+}

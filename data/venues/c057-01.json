@@ -1,0 +1,45 @@
+{
+  "id": "c057-01",
+  "type": "venue",
+  "country": "JP",
+  "status": "verified",
+  "sources": [
+    {
+      "url": "https://toretore.com/ichiba/",
+      "supports": "Pages listed in source_urls (checked by Gemini web and Maps search).",
+      "accessed": "2027-01-01"
+    },
+    {
+      "url": "https://www.nap-camp.com/mag/58100",
+      "supports": "Pages listed in source_urls (checked by Gemini web and Maps search).",
+      "accessed": "2027-01-01"
+    }
+  ],
+  "verified_by": "Samin",
+  "verified_on": "2027-01-01",
+  "updated": "2027-01-01",
+  "name_en": "Toretore Ichiba",
+  "name_jp": "とれとれ市場",
+  "kind": "street-food",
+  "cluster_id": "c057",
+  "google_place_id": "ChIJAQDA2sqmB2ARJIXxTvkBu4c",
+  "address_jp": "和歌山県西牟婁郡白浜町堅田2521",
+  "lat": 33.681129,
+  "lng": 135.374832,
+  "coord_source": "gsi",
+  "nearest_hotel_ids": [
+    "toretore-village-nanki-shirahama"
+  ],
+  "walk_min_from_hotel": null,
+  "price_band": "budget",
+  "hours_note": "Mon-Sun 08:30-18:30",
+  "reservation_needed": "no",
+  "reservation_url": null,
+  "solo_friendly": true,
+  "vegetarian_option": null,
+  "anime_ids": [
+    "laid-back-camp"
+  ],
+  "why_pick": "Great for grabbing quick seafood snacks and camping-style provisions before heading to your ryokan.",
+  "map_url": "https://www.google.com/maps/search/?api=1&query=%E3%81%A8%E3%82%8C%E3%81%A8%E3%82%8C%E5%B8%82%E5%A0%B4&query_place_id=ChIJAQDA2sqmB2ARJIXxTvkBu4c"
+}

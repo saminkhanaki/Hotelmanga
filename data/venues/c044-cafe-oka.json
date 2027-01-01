@@ -1,0 +1,40 @@
+{
+  "id": "c044-cafe-oka",
+  "type": "venue",
+  "country": "JP",
+  "status": "verified",
+  "sources": [
+    {
+      "url": "https://hoshinoresorts.com/jp/guide/area/kanto/tochigi/kinugawa/cafe-2/",
+      "supports": "Pages listed in source_urls (checked by Gemini web and Maps search).",
+      "accessed": "2027-01-01"
+    }
+  ],
+  "verified_by": "Samin",
+  "verified_on": "2027-01-01",
+  "updated": "2027-01-01",
+  "name_en": "Cafe Salon de The OKA",
+  "name_jp": "Café Salon de Thé OKA",
+  "kind": "cafe",
+  "cluster_id": "c044",
+  "google_place_id": "ChIJ6RlVRzOfH2AR7IH3kG3Rf_s",
+  "address_jp": "栃木県日光市鬼怒川温泉滝525",
+  "lat": 36.832466,
+  "lng": 139.717789,
+  "coord_source": "gsi",
+  "nearest_hotel_ids": [
+    "kinugawa-onsen-hotel",
+    "ryokan-marukyo"
+  ],
+  "walk_min_from_hotel": null,
+  "price_band": "mid",
+  "hours_note": "11:30-14:30, 18:00-20:00",
+  "closed_days": "Wed|Thu",
+  "reservation_needed": "recommended",
+  "reservation_url": null,
+  "solo_friendly": true,
+  "vegetarian_option": null,
+  "anime_ids": [],
+  "why_pick": "Atmospheric tea salon in the waterfall district, ideal for a slow afternoon dessert break between hot-spring walks.",
+  "map_url": "https://www.google.com/maps/search/?api=1&query=Caf%C3%A9%20Salon%20de%20Th%C3%A9%20OKA&query_place_id=ChIJ6RlVRzOfH2AR7IH3kG3Rf_s"
+}

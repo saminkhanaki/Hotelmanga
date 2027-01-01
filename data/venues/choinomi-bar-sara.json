@@ -1,0 +1,40 @@
+{
+  "id": "choinomi-bar-sara",
+  "type": "venue",
+  "country": "JP",
+  "status": "verified",
+  "sources": [
+    {
+      "url": "https://www.google.com/maps/place//data=!4m2!3m1!1s0x6002bbc4cbdaa0bb:0x2539005cb40bebc8",
+      "supports": "Maps listing verifies address and late hours",
+      "accessed": "2027-01-01"
+    }
+  ],
+  "verified_by": "Samin",
+  "verified_on": "2027-01-01",
+  "updated": "2027-01-01",
+  "name_en": "ちょい飲みbarSARA",
+  "name_jp": "ちょい飲みbarSARA",
+  "kind": "bar",
+  "cluster_id": "c002",
+  "google_place_id": "ChIJu6Day8S7AmARyOsLtFwAOSU",
+  "address_jp": "岐阜県高山市総和町1丁目20",
+  "lat": 36.143425,
+  "lng": 137.254959,
+  "coord_source": "gsi",
+  "nearest_hotel_ids": [
+    "hotel-51371237",
+    "hotel-alpha-one-takayama"
+  ],
+  "walk_min_from_hotel": 7,
+  "price_band": "mid",
+  "hours_note": "evenings until late",
+  "closed_days": "Sundays",
+  "reservation_needed": "no",
+  "reservation_url": null,
+  "solo_friendly": true,
+  "vegetarian_option": null,
+  "anime_ids": [],
+  "why_pick": "Compact evening drink stop suited for short solo visits.",
+  "map_url": "https://www.google.com/maps/search/?api=1&query=%E3%81%A1%E3%82%87%E3%81%84%E9%A3%B2%E3%81%BFbarSARA&query_place_id=ChIJu6Day8S7AmARyOsLtFwAOSU"
+}

@@ -1,0 +1,42 @@
+{
+  "id": "iki-tamachi",
+  "type": "venue",
+  "country": "JP",
+  "status": "verified",
+  "sources": [
+    {
+      "url": "https://tabelog.com/tokyo/A1314/A131402/13289973/",
+      "supports": "Pages listed in source_urls (checked by Gemini web and Maps search).",
+      "accessed": "2027-01-01"
+    }
+  ],
+  "verified_by": "Samin",
+  "verified_on": "2027-01-01",
+  "updated": "2027-01-01",
+  "name_en": "Iki Tamachi",
+  "name_jp": "粋 田町",
+  "kind": "izakaya",
+  "cluster_id": "c015",
+  "google_place_id": "ChIJ3SW9o92LGGARX-MkYVSuM-s",
+  "address_jp": "東京都港区芝浦3-7-15 チトセビル 3F",
+  "lat": 35.644112,
+  "lng": 139.750198,
+  "coord_source": "gsi",
+  "nearest_hotel_ids": [
+    "pullman-tokyo-tamachi",
+    "hotel-villa-fontaine-grand-tokyo-tamachi",
+    "shizutetsu-hotel-prezio-tokyo-tamachi",
+    "sotetsu-fresa-inn-tokyo-tamachi"
+  ],
+  "walk_min_from_hotel": null,
+  "price_band": "mid",
+  "hours_note": "Mon-Sat 16:00-23:30",
+  "closed_days": "Sun",
+  "reservation_needed": "recommended",
+  "reservation_url": null,
+  "solo_friendly": true,
+  "vegetarian_option": null,
+  "anime_ids": [],
+  "why_pick": "A convenient Shibaura-side izakaya near Tamachi Station for travelers staying around the bayfront or Yamanote Line corridor.",
+  "map_url": "https://www.google.com/maps/search/?api=1&query=%E7%B2%8B%20%E7%94%B0%E7%94%BA&query_place_id=ChIJ3SW9o92LGGARX-MkYVSuM-s"
+}

@@ -1,0 +1,39 @@
+{
+  "id": "c010-12",
+  "type": "venue",
+  "country": "JP",
+  "status": "verified",
+  "sources": [
+    {
+      "url": "https://www.enospa.jp/dining/enocafe",
+      "supports": "Pages listed in source_urls (checked by Gemini web and Maps search).",
+      "accessed": "2027-01-01"
+    }
+  ],
+  "verified_by": "Samin",
+  "verified_on": "2027-01-01",
+  "updated": "2027-01-01",
+  "name_en": "Enoshima Cafe",
+  "name_jp": "えのしまカフェ",
+  "kind": "cafe",
+  "cluster_id": "c010",
+  "google_place_id": "ChIJBY2wXuROGGARkssa2QkxZzc",
+  "address_jp": "神奈川県藤沢市江の島2-1-6",
+  "lat": 35.302174,
+  "lng": 139.481079,
+  "coord_source": "gsi",
+  "nearest_hotel_ids": [
+    "enoshima-hotel",
+    "iwamotoro-honkan"
+  ],
+  "walk_min_from_hotel": null,
+  "price_band": "budget",
+  "hours_note": "11:00-18:00 (Sat-Sun 11:00-19:00)",
+  "reservation_needed": "no",
+  "reservation_url": null,
+  "solo_friendly": null,
+  "vegetarian_option": null,
+  "anime_ids": [],
+  "why_pick": "Relaxed cafe near Enoshima Island Spa for light snacks and drinks between island shrine climbs.",
+  "map_url": "https://www.google.com/maps/search/?api=1&query=%E3%81%88%E3%81%AE%E3%81%97%E3%81%BE%E3%82%AB%E3%83%95%E3%82%A7&query_place_id=ChIJBY2wXuROGGARkssa2QkxZzc"
+}

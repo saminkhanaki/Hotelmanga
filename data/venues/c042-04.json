@@ -1,0 +1,40 @@
+{
+  "id": "c042-04",
+  "type": "venue",
+  "country": "JP",
+  "status": "verified",
+  "sources": [
+    {
+      "url": "https://s.tabelog.com/en/tokyo/A1319/A131904/R5136/rstLst/MC0101/",
+      "supports": "Pages listed in source_urls (checked by Gemini web and Maps search).",
+      "accessed": "2027-01-01"
+    }
+  ],
+  "verified_by": "Samin",
+  "verified_on": "2027-01-01",
+  "updated": "2027-01-01",
+  "name_en": "Tonkotsu Ramen Sazanami",
+  "name_jp": "とんこつ拉麺 漣",
+  "kind": "ramen",
+  "cluster_id": "c042",
+  "google_place_id": null,
+  "address_jp": "東京都杉並区高円寺南3-58-26",
+  "lat": 35.704422,
+  "lng": 139.648956,
+  "coord_source": "gsi",
+  "nearest_hotel_ids": [
+    "hotel-ark-tower-koenji",
+    "jr-east-hotel-mets-koenji",
+    "top-edge-hostel-koenji"
+  ],
+  "walk_min_from_hotel": null,
+  "price_band": "budget",
+  "hours_note": "Mon-Sun 11:00-23:00",
+  "reservation_needed": "no",
+  "reservation_url": null,
+  "solo_friendly": true,
+  "vegetarian_option": null,
+  "anime_ids": [],
+  "why_pick": "Reliable tonkotsu ramen counter on the south side near Koenji Station.",
+  "map_url": "https://www.google.com/maps/search/?api=1&query=%E3%81%A8%E3%82%93%E3%81%93%E3%81%A4%E6%8B%89%E9%BA%BA%20%E6%BC%A3"
+}

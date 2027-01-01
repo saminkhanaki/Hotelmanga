@@ -1,0 +1,39 @@
+{
+  "id": "c016-hideout-kick-kyoto",
+  "type": "venue",
+  "country": "JP",
+  "status": "verified",
+  "sources": [
+    {
+      "url": "https://www.instagram.com/kick_kyoto0629",
+      "supports": "Pages listed in source_urls (checked by Gemini web and Maps search).",
+      "accessed": "2027-01-01"
+    }
+  ],
+  "verified_by": "Samin",
+  "verified_on": "2027-01-01",
+  "updated": "2027-01-01",
+  "name_en": "Hideout KICK Kyoto",
+  "name_jp": "Hideout KICK Kyoto",
+  "kind": "bar",
+  "cluster_id": "c016",
+  "google_place_id": "ChIJUcX8EkYJAWARdc4yNYJ1k1c",
+  "address_jp": "京都府京都市東山区祇園町北側347-9 サンシステム祇園ソーシャルビル2階D号室",
+  "lat": 35.00478,
+  "lng": 135.775681,
+  "coord_source": "gsi",
+  "nearest_hotel_ids": [
+    "hiz-hotel-gion-shirakawa",
+    "gion-ryokan-karaku"
+  ],
+  "walk_min_from_hotel": null,
+  "price_band": "mid",
+  "hours_note": "17:00-02:00",
+  "reservation_needed": "recommended",
+  "reservation_url": null,
+  "solo_friendly": true,
+  "vegetarian_option": null,
+  "anime_ids": [],
+  "why_pick": "Tucked-away speakeasy cocktail bar on the second floor in Gion for a moody nightcap after dinner.",
+  "map_url": "https://www.google.com/maps/search/?api=1&query=Hideout%20KICK%20Kyoto&query_place_id=ChIJUcX8EkYJAWARdc4yNYJ1k1c"
+}

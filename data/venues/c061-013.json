@@ -1,0 +1,44 @@
+{
+  "id": "c061-013",
+  "type": "venue",
+  "country": "JP",
+  "status": "verified",
+  "sources": [
+    {
+      "url": "https://www.livelyhotels.com/en/unwindotaru/barignis/",
+      "supports": "Pages listed in source_urls (checked by Gemini web and Maps search).",
+      "accessed": "2027-01-01"
+    },
+    {
+      "url": "https://s.tabelog.com/en/hokkaido/A0106/A010601/1064130/",
+      "supports": "Pages listed in source_urls (checked by Gemini web and Maps search).",
+      "accessed": "2027-01-01"
+    }
+  ],
+  "verified_by": "Samin",
+  "verified_on": "2027-01-01",
+  "updated": "2027-01-01",
+  "name_en": "Bar Ignis Otaru",
+  "name_jp": "Bar Ignis 小樽",
+  "kind": "bar",
+  "cluster_id": "c061",
+  "google_place_id": "ChIJbdzc4X7hCl8RZh1iaWqbhpA",
+  "address_jp": "北海道小樽市色内1-8-25 Unwind HOTEL & BAR 小樽 1F",
+  "lat": 43.197346,
+  "lng": 141.000793,
+  "coord_source": "gsi",
+  "nearest_hotel_ids": [
+    "fami-the-green-otaru",
+    "otaru-yado"
+  ],
+  "walk_min_from_hotel": null,
+  "price_band": "mid",
+  "hours_note": "Mon-Sun 19:30-23:30",
+  "reservation_needed": "recommended",
+  "reservation_url": null,
+  "solo_friendly": true,
+  "vegetarian_option": null,
+  "anime_ids": [],
+  "why_pick": "Atmospheric hotel lobby bar in Ironai welcoming solo walk-ins for Hokkaido whisky and cocktails.",
+  "map_url": "https://www.google.com/maps/search/?api=1&query=Bar%20Ignis%20%E5%B0%8F%E6%A8%BD&query_place_id=ChIJbdzc4X7hCl8RZh1iaWqbhpA"
+}

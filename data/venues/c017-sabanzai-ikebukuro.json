@@ -1,0 +1,36 @@
+{
+  "id": "c017-sabanzai-ikebukuro",
+  "type": "venue",
+  "country": "JP",
+  "status": "verified",
+  "sources": [
+    {
+      "url": "https://non-sabanzai.com/",
+      "supports": "Pages listed in source_urls (checked by Gemini web and Maps search).",
+      "accessed": "2027-01-01"
+    }
+  ],
+  "verified_by": "Samin",
+  "verified_on": "2027-01-01",
+  "updated": "2027-01-01",
+  "name_en": "Shu-an Sabanzai",
+  "name_jp": "酒庵 鯖・番・彩 ‐サバンザイ‐",
+  "kind": "izakaya",
+  "cluster_id": "c017",
+  "google_place_id": "ChIJczBKA-SNGGARkNScexIUouY",
+  "address_jp": "東京都豊島区東池袋１丁目１３−１ 1F",
+  "lat": 35.729034,
+  "lng": 139.715271,
+  "coord_source": "gsi",
+  "nearest_hotel_ids": [],
+  "walk_min_from_hotel": null,
+  "price_band": "mid",
+  "hours_note": "17:00-24:00 (Sat-Sun 14:00-24:00)",
+  "reservation_needed": "recommended",
+  "reservation_url": null,
+  "solo_friendly": true,
+  "vegetarian_option": null,
+  "anime_ids": [],
+  "why_pick": "Casual Higashi-Ikebukuro izakaya specializing in mackerel dishes and sake, open early on weekends.",
+  "map_url": "https://www.google.com/maps/search/?api=1&query=%E9%85%92%E5%BA%B5%20%E9%AF%96%E3%83%BB%E7%95%AA%E3%83%BB%E5%BD%A9%20%E2%80%90%E3%82%B5%E3%83%90%E3%83%B3%E3%82%B6%E3%82%A4%E2%80%90&query_place_id=ChIJczBKA-SNGGARkNScexIUouY"
+}

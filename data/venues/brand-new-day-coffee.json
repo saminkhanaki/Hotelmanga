@@ -1,0 +1,38 @@
+{
+  "id": "brand-new-day-coffee",
+  "type": "venue",
+  "country": "JP",
+  "status": "verified",
+  "sources": [
+    {
+      "url": "https://brand-new-day-coffee.jp/",
+      "supports": "Official site and Maps listing verify address and hours",
+      "accessed": "2027-01-01"
+    }
+  ],
+  "verified_by": "Samin",
+  "verified_on": "2027-01-01",
+  "updated": "2027-01-01",
+  "name_en": "Brand New Day Coffee",
+  "kind": "cafe",
+  "cluster_id": "c002",
+  "google_place_id": "ChIJK87MfhO7AmARO30TKkdIGfg",
+  "address_jp": "岐阜県高山市花里町5丁目13-13",
+  "lat": 36.141132,
+  "lng": 137.252975,
+  "coord_source": "gsi",
+  "nearest_hotel_ids": [
+    "hotel-51371237",
+    "hotel-alpha-one-takayama"
+  ],
+  "walk_min_from_hotel": 6,
+  "price_band": "budget",
+  "hours_note": "early morning to afternoon",
+  "reservation_needed": "no",
+  "reservation_url": null,
+  "solo_friendly": true,
+  "vegetarian_option": null,
+  "anime_ids": [],
+  "why_pick": "Early-opening coffee shop convenient before starting a pilgrimage route.",
+  "map_url": "https://www.google.com/maps/search/?api=1&query=Brand%20New%20Day%20Coffee&query_place_id=ChIJK87MfhO7AmARO30TKkdIGfg"
+}

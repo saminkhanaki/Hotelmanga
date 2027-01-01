@@ -1,0 +1,43 @@
+{
+  "id": "c016-donguri-kyowakoku-ninenzaka",
+  "type": "venue",
+  "country": "JP",
+  "status": "verified",
+  "sources": [
+    {
+      "url": "https://www.telacoya.co.jp/company/shop_detail/shop_detail-525/",
+      "supports": "Pages listed in source_urls (checked by Gemini web and Maps search).",
+      "accessed": "2027-01-01"
+    }
+  ],
+  "verified_by": "Samin",
+  "verified_on": "2027-01-01",
+  "updated": "2027-01-01",
+  "name_en": "Donguri Kyowakoku Ninenzaka",
+  "name_jp": "どんぐり共和国 二寧坂店",
+  "kind": "shop-otaku",
+  "cluster_id": "c016",
+  "google_place_id": "ChIJWffg_88IAWARKbtckVK0ct0",
+  "address_jp": "京都府京都市東山区桝屋町363-22",
+  "lat": 34.998562,
+  "lng": 135.780441,
+  "coord_source": "gsi",
+  "nearest_hotel_ids": [
+    "hotel-yuraku-kyo-yasaka",
+    "gion-ryokan-q-beh"
+  ],
+  "walk_min_from_hotel": null,
+  "price_band": "mid",
+  "hours_note": "10:30-18:30",
+  "reservation_needed": "no",
+  "reservation_url": null,
+  "solo_friendly": true,
+  "vegetarian_option": null,
+  "anime_ids": [
+    "my-neighbor-totoro",
+    "spirited-away",
+    "princess-mononoke"
+  ],
+  "why_pick": "Official Studio Ghibli goods shop nestled on Ninenzaka slope, ideal for Totoro and Spirited Away souvenirs.",
+  "map_url": "https://www.google.com/maps/search/?api=1&query=%E3%81%A9%E3%82%93%E3%81%90%E3%82%8A%E5%85%B1%E5%92%8C%E5%9B%BD%20%E4%BA%8C%E5%AF%A7%E5%9D%82%E5%BA%97&query_place_id=ChIJWffg_88IAWARKbtckVK0ct0"
+}

@@ -1,0 +1,48 @@
+{
+  "id": "osakana-shokudo-yamaya",
+  "type": "venue",
+  "country": "JP",
+  "status": "verified",
+  "sources": [
+    {
+      "url": "https://www.llsunshine-numazu.jp/worldwide/index.html",
+      "supports": "Stamp rally page and Maps listing confirm address, closed days, and tie-in",
+      "accessed": "2027-01-01"
+    },
+    {
+      "url": "https://www.google.com/maps/place//data=!4m2!3m1!1s0x6019921572ea26e1:0x70fe5f83aafef389",
+      "supports": "Stamp rally page and Maps listing confirm address, closed days, and tie-in",
+      "accessed": "2027-01-01"
+    }
+  ],
+  "verified_by": "Samin",
+  "verified_on": "2027-01-01",
+  "updated": "2027-01-01",
+  "name_en": "Osakana Shokudo YAMAYA",
+  "name_jp": "おさかな食堂 やまや",
+  "kind": "restaurant",
+  "cluster_id": "c003",
+  "google_place_id": "ChIJ4SbqchWSGWARifP-qoNf_nA",
+  "address_jp": "静岡県沼津市内浦三津199-4",
+  "lat": 35.024467,
+  "lng": 138.899017,
+  "coord_source": "gsi",
+  "nearest_hotel_ids": [
+    "tosawaya-hotel",
+    "hama-no-ya",
+    "shotokan-izu-mitohama"
+  ],
+  "walk_min_from_hotel": null,
+  "price_band": "mid",
+  "hours_note": "lunch and early dinner",
+  "closed_days": "Tuesdays|Wednesdays",
+  "reservation_needed": "recommended",
+  "reservation_url": null,
+  "solo_friendly": true,
+  "vegetarian_option": null,
+  "anime_ids": [
+    "love-live-sunshine"
+  ],
+  "why_pick": "Casual seafood restaurant in Uchiura Mito listed as a Ruby Kurosawa stop on the official Love Live! Sunshine!! stamp rally.",
+  "map_url": "https://www.google.com/maps/search/?api=1&query=%E3%81%8A%E3%81%95%E3%81%8B%E3%81%AA%E9%A3%9F%E5%A0%82%20%E3%82%84%E3%81%BE%E3%82%84&query_place_id=ChIJ4SbqchWSGWARifP-qoNf_nA"
+}

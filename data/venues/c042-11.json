@@ -1,0 +1,41 @@
+{
+  "id": "c042-11",
+  "type": "venue",
+  "country": "JP",
+  "status": "verified",
+  "sources": [
+    {
+      "url": "https://chl3.sa-kon.net/coffee/",
+      "supports": "Pages listed in source_urls (checked by Gemini web and Maps search).",
+      "accessed": "2027-01-01"
+    }
+  ],
+  "verified_by": "Samin",
+  "verified_on": "2027-01-01",
+  "updated": "2027-01-01",
+  "name_en": "Poppins Coffee and Tea",
+  "name_jp": "ポピンズ珈琲",
+  "kind": "cafe",
+  "cluster_id": "c042",
+  "google_place_id": null,
+  "address_jp": "東京都杉並区高円寺南4-27-17",
+  "lat": 35.704105,
+  "lng": 139.650177,
+  "coord_source": "gsi",
+  "nearest_hotel_ids": [
+    "hotel-ark-tower-koenji",
+    "jr-east-hotel-mets-koenji",
+    "top-edge-hostel-koenji"
+  ],
+  "walk_min_from_hotel": null,
+  "price_band": "budget",
+  "hours_note": "Mon-Wed, Fri-Sun 09:30-19:00",
+  "closed_days": "Thu",
+  "reservation_needed": "no",
+  "reservation_url": null,
+  "solo_friendly": true,
+  "vegetarian_option": null,
+  "anime_ids": [],
+  "why_pick": "Early-opening cafe near the south side for fueling up before shrine visits.",
+  "map_url": "https://www.google.com/maps/search/?api=1&query=%E3%83%9D%E3%83%94%E3%83%B3%E3%82%BA%E7%8F%88%E7%90%B2"
+}

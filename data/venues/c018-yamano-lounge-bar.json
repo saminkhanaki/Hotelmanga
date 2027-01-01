@@ -1,0 +1,38 @@
+{
+  "id": "c018-yamano-lounge-bar",
+  "type": "venue",
+  "country": "JP",
+  "status": "verified",
+  "sources": [
+    {
+      "url": "https://www.hakone-hoteldeyama.jp/restaurant/lounge/",
+      "supports": "Pages listed in source_urls (checked by Gemini web and Maps search).",
+      "accessed": "2027-01-01"
+    }
+  ],
+  "verified_by": "Samin",
+  "verified_on": "2027-01-01",
+  "updated": "2027-01-01",
+  "name_en": "Yamano Lounge Bar",
+  "name_jp": "山のホテル ラウンジバー",
+  "kind": "bar",
+  "cluster_id": "c018",
+  "google_place_id": "ChIJQ5wu_YqYGWARj79QBCInJyU",
+  "address_jp": "神奈川県足柄下郡箱根町元箱根80 1F",
+  "lat": 35.207062,
+  "lng": 139.021118,
+  "coord_source": "gsi",
+  "nearest_hotel_ids": [
+    "hakone-shichifukusou"
+  ],
+  "walk_min_from_hotel": null,
+  "price_band": "mid",
+  "hours_note": "Mon-Sun 09:30-18:00",
+  "reservation_needed": "no",
+  "reservation_url": null,
+  "solo_friendly": true,
+  "vegetarian_option": null,
+  "anime_ids": [],
+  "why_pick": "Refined lounge bar inside Hotel de Yama with classic lakeside ambiance for an afternoon cocktail or coffee.",
+  "map_url": "https://www.google.com/maps/search/?api=1&query=%E5%B1%B1%E3%81%AE%E3%83%9B%E3%83%86%E3%83%AB%20%E3%83%A9%E3%82%A6%E3%83%B3%E3%82%B8%E3%83%90%E3%83%BC&query_place_id=ChIJQ5wu_YqYGWARj79QBCInJyU"
+}

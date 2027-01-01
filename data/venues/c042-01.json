@@ -1,0 +1,40 @@
+{
+  "id": "c042-01",
+  "type": "venue",
+  "country": "JP",
+  "status": "verified",
+  "sources": [
+    {
+      "url": "https://twitter.com/bantam26",
+      "supports": "Pages listed in source_urls (checked by Gemini web and Maps search).",
+      "accessed": "2027-01-01"
+    }
+  ],
+  "verified_by": "Samin",
+  "verified_on": "2027-01-01",
+  "updated": "2027-01-01",
+  "name_en": "Koenji Tomochin Ramen",
+  "name_jp": "高円寺ともちんラーメン",
+  "kind": "ramen",
+  "cluster_id": "c042",
+  "google_place_id": null,
+  "address_jp": "東京都杉並区高円寺北2-21-4",
+  "lat": 35.706978,
+  "lng": 139.649872,
+  "coord_source": "gsi",
+  "nearest_hotel_ids": [
+    "guest-house-koenji-junjo-hotel",
+    "hotel-ark-tower-koenji",
+    "jr-east-hotel-mets-koenji"
+  ],
+  "walk_min_from_hotel": null,
+  "price_band": "budget",
+  "hours_note": "24 hours",
+  "reservation_needed": "no",
+  "reservation_url": null,
+  "solo_friendly": true,
+  "vegetarian_option": null,
+  "anime_ids": [],
+  "why_pick": "Late-night ramen stop near Koenji Station after a day of anime sightseeing.",
+  "map_url": "https://www.google.com/maps/search/?api=1&query=%E9%AB%98%E5%86%86%E5%AF%BA%E3%81%A8%E3%82%82%E3%81%A1%E3%82%93%E3%83%A9%E3%83%BC%E3%83%A1%E3%83%B3"
+}

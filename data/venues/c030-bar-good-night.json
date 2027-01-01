@@ -1,0 +1,37 @@
+{
+  "id": "c030-bar-good-night",
+  "type": "venue",
+  "country": "JP",
+  "status": "verified",
+  "sources": [
+    {
+      "url": "http://www.bar-gn.com/index.htm",
+      "supports": "Pages listed in source_urls (checked by Gemini web and Maps search).",
+      "accessed": "2027-01-01"
+    }
+  ],
+  "verified_by": "Samin",
+  "verified_on": "2027-01-01",
+  "updated": "2027-01-01",
+  "name_en": "Bar Good Night",
+  "name_jp": "BAR Good Night",
+  "kind": "bar",
+  "cluster_id": "c030",
+  "google_place_id": "ChIJR-gY-MDJGGAR49FAfqST6pg",
+  "address_jp": "埼玉県久喜市久喜中央3-9-47",
+  "lat": 36.067429,
+  "lng": 139.672791,
+  "coord_source": "gsi",
+  "nearest_hotel_ids": [],
+  "walk_min_from_hotel": null,
+  "price_band": "mid",
+  "hours_note": "Mon-Sat 19:00-03:00",
+  "closed_days": "Sun",
+  "reservation_needed": "no",
+  "reservation_url": null,
+  "solo_friendly": true,
+  "vegetarian_option": null,
+  "anime_ids": [],
+  "why_pick": "Classic cocktail bar in Kukichuo staying open until 3 AM for nightcaps.",
+  "map_url": "https://www.google.com/maps/search/?api=1&query=BAR%20Good%20Night&query_place_id=ChIJR-gY-MDJGGAR49FAfqST6pg"
+}

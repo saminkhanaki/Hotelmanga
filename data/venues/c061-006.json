@@ -1,0 +1,44 @@
+{
+  "id": "c061-006",
+  "type": "venue",
+  "country": "JP",
+  "status": "verified",
+  "sources": [
+    {
+      "url": "https://otaru.gr.jp/shop/izakaya-otarumura",
+      "supports": "Pages listed in source_urls (checked by Gemini web and Maps search).",
+      "accessed": "2027-01-01"
+    },
+    {
+      "url": "https://s.tabelog.com/tw/hokkaido/A0106/A010601/1064960/",
+      "supports": "Pages listed in source_urls (checked by Gemini web and Maps search).",
+      "accessed": "2027-01-01"
+    }
+  ],
+  "verified_by": "Samin",
+  "verified_on": "2027-01-01",
+  "updated": "2027-01-01",
+  "name_en": "Otarumura",
+  "name_jp": "居酒屋 おたる村",
+  "kind": "izakaya",
+  "cluster_id": "c061",
+  "google_place_id": null,
+  "address_jp": "北海道小樽市花園1-1-11",
+  "lat": 43.194111,
+  "lng": 140.999603,
+  "coord_source": "gsi",
+  "nearest_hotel_ids": [
+    "tabist-kaihorow-otaru",
+    "plum-house"
+  ],
+  "walk_min_from_hotel": null,
+  "price_band": "mid",
+  "hours_note": "Mon-Sun 16:00-24:00",
+  "reservation_needed": "no",
+  "reservation_url": null,
+  "solo_friendly": true,
+  "vegetarian_option": null,
+  "anime_ids": [],
+  "why_pick": "Late-evening izakaya near Hanazono for unwinding after canal photos and merch hunting.",
+  "map_url": "https://www.google.com/maps/search/?api=1&query=%E5%B1%85%E9%85%92%E5%B1%8B%20%E3%81%8A%E3%81%9F%E3%82%8B%E6%9D%91"
+}

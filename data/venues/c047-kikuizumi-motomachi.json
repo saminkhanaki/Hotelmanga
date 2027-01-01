@@ -1,0 +1,39 @@
+{
+  "id": "c047-kikuizumi-motomachi",
+  "type": "venue",
+  "country": "JP",
+  "status": "verified",
+  "sources": [
+    {
+      "url": "https://www.sabokikuizumi.com/",
+      "supports": "Pages listed in source_urls (checked by Gemini web and Maps search).",
+      "accessed": "2027-01-01"
+    }
+  ],
+  "verified_by": "Samin",
+  "verified_on": "2027-01-01",
+  "updated": "2027-01-01",
+  "name_en": "Kikuizumi",
+  "name_jp": "茶房 菊泉",
+  "kind": "cafe",
+  "cluster_id": "c047",
+  "google_place_id": "ChIJRztNKqrznl8REBjaq1v0uHU",
+  "address_jp": "北海道函館市元町14-5",
+  "lat": 41.764168,
+  "lng": 140.710907,
+  "coord_source": "gsi",
+  "nearest_hotel_ids": [
+    "hakodate-motomachi-hotel",
+    "portside-inn-hakodate"
+  ],
+  "walk_min_from_hotel": null,
+  "price_band": "budget",
+  "hours_note": "10:00-17:00",
+  "reservation_needed": "no",
+  "reservation_url": null,
+  "solo_friendly": true,
+  "vegetarian_option": null,
+  "anime_ids": [],
+  "why_pick": "Traditional wooden machiya tea house in Motomachi serving matcha sweets in a calm Taisho-era setting.",
+  "map_url": "https://www.google.com/maps/search/?api=1&query=%E8%8C%B6%E6%88%BF%20%E8%8F%8A%E6%B3%89&query_place_id=ChIJRztNKqrznl8REBjaq1v0uHU"
+}

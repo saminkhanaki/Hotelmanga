@@ -1,0 +1,41 @@
+{
+  "id": "c026-08",
+  "type": "venue",
+  "country": "JP",
+  "status": "verified",
+  "sources": [
+    {
+      "url": "https://www.sougawa.com/",
+      "supports": "Pages listed in source_urls (checked by Gemini web and Maps search).",
+      "accessed": "2027-01-01"
+    },
+    {
+      "url": "https://retty.me/area/PRE43/ARE142/SUB14201/LND8730/",
+      "supports": "Pages listed in source_urls (checked by Gemini web and Maps search).",
+      "accessed": "2027-01-01"
+    }
+  ],
+  "verified_by": "Samin",
+  "verified_on": "2027-01-01",
+  "updated": "2027-01-01",
+  "name_en": "Higo Sougawa Tenobemen Honten",
+  "name_jp": "肥後そう川手延べ麺 本店",
+  "kind": "restaurant",
+  "cluster_id": "c026",
+  "google_place_id": "ChIJ8xoCcaeSQDURjnUtRn2LFmA",
+  "address_jp": "熊本県上益城郡御船町辺田見1670-1",
+  "lat": 32.699661,
+  "lng": 130.798248,
+  "coord_source": "gsi",
+  "nearest_hotel_ids": [],
+  "walk_min_from_hotel": null,
+  "price_band": "budget",
+  "hours_note": "09:00-17:00",
+  "reservation_needed": "no",
+  "reservation_url": null,
+  "solo_friendly": true,
+  "vegetarian_option": null,
+  "anime_ids": [],
+  "why_pick": "Local noodle workshop and eatery serving hand-stretched somen including burdock nyumen.",
+  "map_url": "https://www.google.com/maps/search/?api=1&query=%E8%82%A5%E5%BE%8C%E3%81%9D%E3%81%86%E5%B7%9D%E6%89%8B%E5%BB%B6%E3%81%B9%E9%BA%BA%20%E6%9C%AC%E5%BA%97&query_place_id=ChIJ8xoCcaeSQDURjnUtRn2LFmA"
+}

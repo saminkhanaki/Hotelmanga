@@ -1,0 +1,37 @@
+{
+  "id": "c019-jizake-isaribi",
+  "type": "venue",
+  "country": "JP",
+  "status": "verified",
+  "sources": [
+    {
+      "url": "http://www.jizakeisaribi.com/",
+      "supports": "Pages listed in source_urls (checked by Gemini web and Maps search).",
+      "accessed": "2027-01-01"
+    }
+  ],
+  "verified_by": "Samin",
+  "verified_on": "2027-01-01",
+  "updated": "2027-01-01",
+  "name_en": "Jizake",
+  "name_jp": "地酒 漁火",
+  "kind": "izakaya",
+  "cluster_id": "c019",
+  "google_place_id": "ChIJLbD-hVkHAWAR21IHGs74SNk",
+  "address_jp": "京都府京都市右京区嵯峨中通町13-36 ロイヤルコート嵯峨",
+  "lat": 35.015072,
+  "lng": 135.686646,
+  "coord_source": "gsi",
+  "nearest_hotel_ids": [],
+  "walk_min_from_hotel": null,
+  "price_band": "mid",
+  "hours_note": "Mon, Wed-Sun 17:00-23:00",
+  "closed_days": "Tue",
+  "reservation_needed": "no",
+  "reservation_url": null,
+  "solo_friendly": true,
+  "vegetarian_option": null,
+  "anime_ids": [],
+  "why_pick": "Late-opening local sake izakaya near Arashiyama for sampling Kyoto brews in the evening.",
+  "map_url": "https://www.google.com/maps/search/?api=1&query=%E5%9C%B0%E9%85%92%20%E6%BC%81%E7%81%AB&query_place_id=ChIJLbD-hVkHAWAR21IHGs74SNk"
+}

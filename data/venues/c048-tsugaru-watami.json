@@ -1,0 +1,38 @@
+{
+  "id": "c048-tsugaru-watami",
+  "type": "venue",
+  "country": "JP",
+  "status": "verified",
+  "sources": [
+    {
+      "url": "https://watamishopsearch.jp/detail/",
+      "supports": "Pages listed in source_urls (checked by Gemini web and Maps search).",
+      "accessed": "2027-01-01"
+    }
+  ],
+  "verified_by": "Samin",
+  "verified_on": "2027-01-01",
+  "updated": "2027-01-01",
+  "name_en": "Tsugaru no Sakedokoro Watami",
+  "name_jp": "津軽の酒処 和民 弘前駅前店",
+  "kind": "izakaya",
+  "cluster_id": "c048",
+  "google_place_id": "ChIJxSM1RvIBm18RZGrLrID343g",
+  "address_jp": "青森県弘前市駅前町6-3",
+  "lat": 40.597988,
+  "lng": 140.483093,
+  "coord_source": "gsi",
+  "nearest_hotel_ids": [
+    "hirosaki-plaza-hotel"
+  ],
+  "walk_min_from_hotel": null,
+  "price_band": "mid",
+  "hours_note": "16:00-24:00",
+  "reservation_needed": "no",
+  "reservation_url": null,
+  "solo_friendly": true,
+  "vegetarian_option": null,
+  "anime_ids": [],
+  "why_pick": "Accessible regional izakaya near Hirosaki Plaza Hotel with late-night hours and local Aomori drinks.",
+  "map_url": "https://www.google.com/maps/search/?api=1&query=%E6%B4%A5%E8%BB%BD%E3%81%AE%E9%85%92%E5%87%A6%20%E5%92%8C%E6%B0%91%20%E5%BC%98%E5%89%8D%E9%A7%85%E5%89%8D%E5%BA%97&query_place_id=ChIJxSM1RvIBm18RZGrLrID343g"
+}

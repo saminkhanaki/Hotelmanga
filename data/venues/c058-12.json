@@ -1,0 +1,37 @@
+{
+  "id": "c058-12",
+  "type": "venue",
+  "country": "JP",
+  "status": "verified",
+  "sources": [
+    {
+      "url": "https://nagi.or.jp/gourmet/",
+      "supports": "Pages listed in source_urls (checked by Gemini web and Maps search).",
+      "accessed": "2027-01-01"
+    }
+  ],
+  "verified_by": "Samin",
+  "verified_on": "2027-01-01",
+  "updated": "2027-01-01",
+  "name_en": "Lindenbaum",
+  "name_jp": "リンデンバーム",
+  "kind": "cafe",
+  "cluster_id": "c058",
+  "google_place_id": null,
+  "address_jp": "岡山県勝田郡奈義町行方402-1",
+  "lat": 35.129589,
+  "lng": 134.196411,
+  "coord_source": "gsi",
+  "nearest_hotel_ids": [],
+  "walk_min_from_hotel": null,
+  "price_band": "budget",
+  "hours_note": "Mon-Sun 08:00-18:30",
+  "closed_days": "Tue",
+  "reservation_needed": "no",
+  "reservation_url": null,
+  "solo_friendly": true,
+  "vegetarian_option": null,
+  "anime_ids": [],
+  "why_pick": "Classic Route 53 kissaten-style cafe offering early breakfasts and katsu curry for long days.",
+  "map_url": "https://www.google.com/maps/search/?api=1&query=%E3%83%AA%E3%83%B3%E3%83%87%E3%83%B3%E3%83%90%E3%83%BC%E3%83%A0"
+}

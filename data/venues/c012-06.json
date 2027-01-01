@@ -1,0 +1,39 @@
+{
+  "id": "c012-06",
+  "type": "venue",
+  "country": "JP",
+  "status": "verified",
+  "sources": [
+    {
+      "url": "https://shop.kurasushi.co.jp/detail/641",
+      "supports": "Pages listed in source_urls (checked by Gemini web and Maps search).",
+      "accessed": "2027-01-01"
+    }
+  ],
+  "verified_by": "Samin",
+  "verified_on": "2027-01-01",
+  "updated": "2027-01-01",
+  "name_en": "Kura Sushi Ginza",
+  "name_jp": "くら寿司 銀座店",
+  "kind": "conveyor-sushi",
+  "cluster_id": "c012",
+  "google_place_id": "ChIJoWc0a7yLGGARhItMlJx8SYI",
+  "address_jp": "〒104-0061 東京都中央区銀座3丁目2-1 マロニエゲート銀座2 7F",
+  "lat": 35.674038,
+  "lng": 139.765167,
+  "coord_source": "gsi",
+  "nearest_hotel_ids": [
+    "hyatt-centric-ginza-tokyo",
+    "ginza-bellevue-hotel"
+  ],
+  "walk_min_from_hotel": null,
+  "price_band": "budget",
+  "hours_note": "Mon-Fri 11:00-23:00, Sat-Sun 10:20-23:00",
+  "reservation_needed": "no",
+  "reservation_url": null,
+  "solo_friendly": true,
+  "vegetarian_option": null,
+  "anime_ids": [],
+  "why_pick": "Flagship conveyor-belt sushi in Marronnier Gate Ginza 2 featuring Bikkura Pon capsule-toy prize games that frequently run anime collaborations.",
+  "map_url": "https://www.google.com/maps/search/?api=1&query=%E3%81%8F%E3%82%89%E5%AF%BF%E5%8F%B8%20%E9%8A%80%E5%BA%A7%E5%BA%97&query_place_id=ChIJoWc0a7yLGGARhItMlJx8SYI"
+}

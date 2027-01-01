@@ -1,0 +1,39 @@
+{
+  "id": "c037-miyajima-kissa-voyage",
+  "type": "venue",
+  "country": "JP",
+  "status": "verified",
+  "sources": [
+    {
+      "url": "https://www.instagram.com/voyage.miyajima",
+      "supports": "Pages listed in source_urls (checked by Gemini web and Maps search).",
+      "accessed": "2027-01-01"
+    }
+  ],
+  "verified_by": "Samin",
+  "verified_on": "2027-01-01",
+  "updated": "2027-01-01",
+  "name_en": "Miyajima Kissa VOYAGE",
+  "name_jp": "みやじま喫茶 VOYAGE",
+  "kind": "cafe",
+  "cluster_id": "c037",
+  "google_place_id": "ChIJD1e4pD2xWjURFUzJAuP_n8Q",
+  "address_jp": "広島県廿日市市宮島町334-7",
+  "lat": 34.272606,
+  "lng": 132.309982,
+  "coord_source": "gsi",
+  "nearest_hotel_ids": [
+    "hotel-miyajima-villa"
+  ],
+  "walk_min_from_hotel": null,
+  "price_band": "budget",
+  "hours_note": "09:30-16:30",
+  "closed_days": "Mon|Tue",
+  "reservation_needed": "no",
+  "reservation_url": null,
+  "solo_friendly": true,
+  "vegetarian_option": null,
+  "anime_ids": [],
+  "why_pick": "Small, quiet kissaten-style cafe offering a restful break off the main tourist thoroughfare.",
+  "map_url": "https://www.google.com/maps/search/?api=1&query=%E3%81%BF%E3%82%84%E3%81%98%E3%81%BE%E5%96%AB%E8%8C%B6%20VOYAGE&query_place_id=ChIJD1e4pD2xWjURFUzJAuP_n8Q"
+}

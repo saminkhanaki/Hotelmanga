@@ -1,0 +1,39 @@
+{
+  "id": "c012-05",
+  "type": "venue",
+  "country": "JP",
+  "status": "verified",
+  "sources": [
+    {
+      "url": "https://j-silver.co.jp/ramen/",
+      "supports": "Pages listed in source_urls (checked by Gemini web and Maps search).",
+      "accessed": "2027-01-01"
+    }
+  ],
+  "verified_by": "Samin",
+  "verified_on": "2027-01-01",
+  "updated": "2027-01-01",
+  "name_en": "Ginza Ramen Shiraishi",
+  "name_jp": "銀座 ラーメン 白石",
+  "kind": "ramen",
+  "cluster_id": "c012",
+  "google_place_id": "ChIJCRpm-UeLGGARjXawX-UtYk0",
+  "address_jp": "〒104-0061 東京都中央区銀座8丁目6-8 片桐ビル IV 1F",
+  "lat": 35.668484,
+  "lng": 139.760742,
+  "coord_source": "gsi",
+  "nearest_hotel_ids": [
+    "karaksa-hotel-premier-tokyo-ginza",
+    "the-royal-park-canvas-ginza-8"
+  ],
+  "walk_min_from_hotel": null,
+  "price_band": "budget",
+  "hours_note": "Mon 11:30-24:00, Tue-Thu 12:00-06:00/11:30-24:00, Fri 12:00-06:00/11:30-22:00, Sat-Sun 11:30-22:00",
+  "reservation_needed": "no",
+  "reservation_url": null,
+  "solo_friendly": true,
+  "vegetarian_option": null,
+  "anime_ids": [],
+  "why_pick": "Late-night friendly Ginza 8-chome ramen spot near Shimbashi-side hotels for travelers returning late from Akihabara or Shinjuku.",
+  "map_url": "https://www.google.com/maps/search/?api=1&query=%E9%8A%80%E5%BA%A7%20%E3%83%A9%E3%83%BC%E3%83%A1%E3%83%B3%20%E7%99%BD%E7%9F%B3&query_place_id=ChIJCRpm-UeLGGARjXawX-UtYk0"
+}

@@ -1,0 +1,44 @@
+{
+  "id": "c031-apple-minobu",
+  "type": "venue",
+  "country": "JP",
+  "status": "verified",
+  "sources": [
+    {
+      "url": "http://minobu-shokokai.jp/entry.html",
+      "supports": "Pages listed in source_urls (checked by Gemini web and Maps search).",
+      "accessed": "2027-01-01"
+    },
+    {
+      "url": "https://retty.me/area/PRE19/ARE378/SUB37801/LND3986/LCAT9/",
+      "supports": "Pages listed in source_urls (checked by Gemini web and Maps search).",
+      "accessed": "2027-01-01"
+    }
+  ],
+  "verified_by": "Samin",
+  "verified_on": "2027-01-01",
+  "updated": "2027-01-01",
+  "name_en": "Apple",
+  "name_jp": "あっぷる",
+  "kind": "ramen",
+  "cluster_id": "c031",
+  "google_place_id": "ChIJQcwJvNvBG2ARNrr7hrMPNJc",
+  "address_jp": "山梨県南巨摩郡身延町角打3019",
+  "lat": null,
+  "lng": null,
+  "coord_source": "none",
+  "nearest_hotel_ids": [],
+  "walk_min_from_hotel": null,
+  "price_band": "budget",
+  "hours_note": "11:00-17:30",
+  "closed_days": "Tue",
+  "reservation_needed": "no",
+  "reservation_url": null,
+  "solo_friendly": true,
+  "vegetarian_option": null,
+  "anime_ids": [
+    "laid-back-camp"
+  ],
+  "why_pick": "A retro station-front diner serving Minobu's famous creamy nama-yuba ramen just steps from the Laid-Back Camp pilgrimage hub.",
+  "map_url": "https://www.google.com/maps/search/?api=1&query=%E3%81%82%E3%81%A3%E3%81%B7%E3%82%8B&query_place_id=ChIJQcwJvNvBG2ARNrr7hrMPNJc"
+}

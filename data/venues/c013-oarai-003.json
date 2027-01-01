@@ -1,0 +1,40 @@
+{
+  "id": "c013-oarai-003",
+  "type": "venue",
+  "country": "JP",
+  "status": "verified",
+  "sources": [
+    {
+      "url": "https://www.osakana-tengoku.com/",
+      "supports": "Pages listed in source_urls (checked by Gemini web and Maps search).",
+      "accessed": "2027-01-01"
+    }
+  ],
+  "verified_by": "Samin",
+  "verified_on": "2027-01-01",
+  "updated": "2027-01-01",
+  "name_en": "Oarai Osakana Tengoku",
+  "name_jp": "大洗お魚天国 海鮮食事処・回転寿司",
+  "kind": "conveyor-sushi",
+  "cluster_id": "c013",
+  "google_place_id": null,
+  "address_jp": "〒311-1301 茨城県東茨城郡大洗町磯浜町８２５３−１８",
+  "lat": 36.31226,
+  "lng": 140.579666,
+  "coord_source": "gsi",
+  "nearest_hotel_ids": [
+    "ryokan-sakanaya-honten"
+  ],
+  "walk_min_from_hotel": null,
+  "price_band": "mid",
+  "hours_note": "Mon-Fri 11:00-19:00, Sat-Sun 10:30-20:00",
+  "reservation_needed": "no",
+  "reservation_url": null,
+  "solo_friendly": true,
+  "vegetarian_option": null,
+  "anime_ids": [
+    "girls-und-panzer"
+  ],
+  "why_pick": "Quick conveyor sushi and seafood stop right by the harbor area.",
+  "map_url": "https://www.google.com/maps/search/?api=1&query=%E5%A4%A7%E6%B4%97%E3%81%8A%E9%AD%9A%E5%A4%A9%E5%9B%BD%20%E6%B5%B7%E9%AE%AE%E9%A3%9F%E4%BA%8B%E5%87%A6%E3%83%BB%E5%9B%9E%E8%BB%A2%E5%AF%BF%E5%8F%B8"
+}

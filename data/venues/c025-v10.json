@@ -1,0 +1,44 @@
+{
+  "id": "c025-v10",
+  "type": "venue",
+  "country": "JP",
+  "status": "verified",
+  "sources": [
+    {
+      "url": "https://www.instagram.com/yakushima_kodama_8948",
+      "supports": "Pages listed in source_urls (checked by Gemini web and Maps search).",
+      "accessed": "2027-01-01"
+    },
+    {
+      "url": "https://www.marisaroundtheworld.com/yakushima-itinerary-travel-overview/",
+      "supports": "Pages listed in source_urls (checked by Gemini web and Maps search).",
+      "accessed": "2027-01-01"
+    }
+  ],
+  "verified_by": "Samin",
+  "verified_on": "2027-01-01",
+  "updated": "2027-01-01",
+  "name_en": "Yakushima Chaya Kodama",
+  "name_jp": "屋久島茶屋 こだま",
+  "kind": "themed-cafe",
+  "cluster_id": "c025",
+  "google_place_id": "ChIJlTNoNJ0gPTURhd41bpSQIjI",
+  "address_jp": "〒891-4311 鹿児島県熊毛郡屋久島町安房2617-3",
+  "lat": 30.291986,
+  "lng": 130.639832,
+  "coord_source": "gsi",
+  "nearest_hotel_ids": [],
+  "walk_min_from_hotel": null,
+  "price_band": "budget",
+  "hours_note": "Mon-Wed/Fri-Sun 11:30-14:00/17:30-21:30",
+  "closed_days": "Thu",
+  "reservation_needed": "no",
+  "reservation_url": null,
+  "solo_friendly": true,
+  "vegetarian_option": null,
+  "anime_ids": [
+    "princess-mononoke"
+  ],
+  "why_pick": "Princess Mononoke and kodama-inspired cafe in Anbo celebrating Yakushima's ancient forest lore.",
+  "map_url": "https://www.google.com/maps/search/?api=1&query=%E5%B1%8B%E4%B9%85%E5%B3%B6%E8%8C%B6%E5%B1%8B%20%E3%81%93%E3%81%A0%E3%81%BE&query_place_id=ChIJlTNoNJ0gPTURhd41bpSQIjI"
+}

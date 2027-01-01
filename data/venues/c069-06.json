@@ -1,0 +1,39 @@
+{
+  "id": "c069-06",
+  "type": "venue",
+  "country": "JP",
+  "status": "verified",
+  "sources": [
+    {
+      "url": "https://www.instagram.com/kurayoshi_ubeshinkawa/",
+      "supports": "Pages listed in source_urls (checked by Gemini web and Maps search).",
+      "accessed": "2027-01-01"
+    }
+  ],
+  "verified_by": "Samin",
+  "verified_on": "2027-01-01",
+  "updated": "2027-01-01",
+  "name_en": "Kurayoshi Uoshokuryori",
+  "name_jp": "くらよし魚料理",
+  "kind": "izakaya",
+  "cluster_id": "c069",
+  "google_place_id": "ChIJ7Xf5xdeAQzURmVfP2GC-Efs",
+  "address_jp": "山口県宇部市上町1-8-5",
+  "lat": 33.958214,
+  "lng": 131.241684,
+  "coord_source": "gsi",
+  "nearest_hotel_ids": [
+    "business-hotel-access",
+    "ab-hotel-ubeshinkawa"
+  ],
+  "walk_min_from_hotel": null,
+  "price_band": "mid",
+  "hours_note": "Mon-Sat 17:30-23:00; Sun 18:00-20:00",
+  "reservation_needed": "recommended",
+  "reservation_url": null,
+  "solo_friendly": true,
+  "vegetarian_option": null,
+  "anime_ids": [],
+  "why_pick": "Seafood-focused tavern near Ube-Shinkawa suited for travelers wanting local coastal fare.",
+  "map_url": "https://www.google.com/maps/search/?api=1&query=%E3%81%8F%E3%82%89%E3%82%88%E3%81%97%E9%AD%9A%E6%96%99%E7%90%86&query_place_id=ChIJ7Xf5xdeAQzURmVfP2GC-Efs"
+}

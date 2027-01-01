@@ -1,0 +1,40 @@
+{
+  "id": "c044-lune-bleue",
+  "type": "venue",
+  "country": "JP",
+  "status": "verified",
+  "sources": [
+    {
+      "url": "https://yu-ingplaza.com/lunebleue/",
+      "supports": "Pages listed in source_urls (checked by Gemini web and Maps search).",
+      "accessed": "2027-01-01"
+    }
+  ],
+  "verified_by": "Samin",
+  "verified_on": "2027-01-01",
+  "updated": "2027-01-01",
+  "name_en": "Lune Bleue",
+  "name_jp": "LUNE BLEUE",
+  "kind": "cafe",
+  "cluster_id": "c044",
+  "google_place_id": "ChIJ6cz5FVKfH2ARAsx8_qDkti0",
+  "address_jp": "栃木県日光市鬼怒川温泉大原1453-3",
+  "lat": 36.813736,
+  "lng": 139.717804,
+  "coord_source": "gsi",
+  "nearest_hotel_ids": [
+    "kinugawa-hotel-mikazuki",
+    "kinugawa-park-hotels"
+  ],
+  "walk_min_from_hotel": null,
+  "price_band": "budget",
+  "hours_note": "09:00-16:30",
+  "closed_days": "Wed",
+  "reservation_needed": "no",
+  "reservation_url": null,
+  "solo_friendly": true,
+  "vegetarian_option": null,
+  "anime_ids": [],
+  "why_pick": "Bright, relaxing bakery-cafe attached to Yu-ing Plaza for an easy pastry break before catching the Tobu express.",
+  "map_url": "https://www.google.com/maps/search/?api=1&query=LUNE%20BLEUE&query_place_id=ChIJ6cz5FVKfH2ARAsx8_qDkti0"
+}

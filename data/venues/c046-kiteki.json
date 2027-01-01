@@ -1,0 +1,44 @@
+{
+  "id": "c046-kiteki",
+  "type": "venue",
+  "country": "JP",
+  "status": "verified",
+  "sources": [
+    {
+      "url": "https://www.instagram.com/kiteki_ekisoba/",
+      "supports": "Pages listed in source_urls (checked by Gemini web and Maps search).",
+      "accessed": "2027-01-01"
+    },
+    {
+      "url": "https://retty.me/area/PRE08/ARE55/SUB36604/STAN2127/",
+      "supports": "Pages listed in source_urls (checked by Gemini web and Maps search).",
+      "accessed": "2027-01-01"
+    }
+  ],
+  "verified_by": "Samin",
+  "verified_on": "2027-01-01",
+  "updated": "2027-01-01",
+  "name_en": "Ekimae Shokudo Kiteki",
+  "name_jp": "駅前食堂 来て喜",
+  "kind": "restaurant",
+  "cluster_id": "c046",
+  "google_place_id": "ChIJX7MaAuG_IWAR8Eu-v6QMErk",
+  "address_jp": "茨城県久慈郡大子町大子987",
+  "lat": 36.765858,
+  "lng": 140.349854,
+  "coord_source": "gsi",
+  "nearest_hotel_ids": [
+    "motomachi"
+  ],
+  "walk_min_from_hotel": null,
+  "price_band": "budget",
+  "hours_note": "08:00-15:00 (Sat-Sun until 19:00)",
+  "closed_days": "Tue",
+  "reservation_needed": "no",
+  "reservation_url": null,
+  "solo_friendly": true,
+  "vegetarian_option": null,
+  "anime_ids": [],
+  "why_pick": "Convenient morning-to-afternoon station-front soba and set-meal shop perfect for fueling up before exploring Daigo's rural sights.",
+  "map_url": "https://www.google.com/maps/search/?api=1&query=%E9%A7%85%E5%89%8D%E9%A3%9F%E5%A0%82%20%E6%9D%A5%E3%81%A6%E5%96%9C&query_place_id=ChIJX7MaAuG_IWAR8Eu-v6QMErk"
+}

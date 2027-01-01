@@ -1,0 +1,39 @@
+{
+  "id": "c016-music-bar-universe-gion",
+  "type": "venue",
+  "country": "JP",
+  "status": "verified",
+  "sources": [
+    {
+      "url": "https://www.universe-gion.com/",
+      "supports": "Pages listed in source_urls (checked by Gemini web and Maps search).",
+      "accessed": "2027-01-01"
+    }
+  ],
+  "verified_by": "Samin",
+  "verified_on": "2027-01-01",
+  "updated": "2027-01-01",
+  "name_en": "MUSIC BAR universe GION",
+  "name_jp": "ミュージックバー ユニバース 祇園",
+  "kind": "bar",
+  "cluster_id": "c016",
+  "google_place_id": "ChIJiXkTP9EJAWARvaD4yfG1FlQ",
+  "address_jp": "京都府京都市東山区祇園町北側347-26 ピッケルビル3F",
+  "lat": 35.00478,
+  "lng": 135.775681,
+  "coord_source": "gsi",
+  "nearest_hotel_ids": [
+    "hiz-hotel-gion-shirakawa",
+    "gion-ryokan-karaku"
+  ],
+  "walk_min_from_hotel": null,
+  "price_band": "mid",
+  "hours_note": "16:00-02:00",
+  "reservation_needed": "no",
+  "reservation_url": null,
+  "solo_friendly": true,
+  "vegetarian_option": null,
+  "anime_ids": [],
+  "why_pick": "Welcoming Gion music bar with late hours and a relaxed vibe for solo travelers winding down.",
+  "map_url": "https://www.google.com/maps/search/?api=1&query=%E3%83%9F%E3%83%A5%E3%83%BC%E3%82%B8%E3%83%83%E3%82%AF%E3%83%90%E3%83%BC%20%E3%83%A6%E3%83%8B%E3%83%90%E3%83%BC%E3%82%B9%20%E7%A5%87%E5%9C%92&query_place_id=ChIJiXkTP9EJAWARvaD4yfG1FlQ"
+}

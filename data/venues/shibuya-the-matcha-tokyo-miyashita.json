@@ -1,0 +1,38 @@
+{
+  "id": "shibuya-the-matcha-tokyo-miyashita",
+  "type": "venue",
+  "country": "JP",
+  "status": "verified",
+  "sources": [
+    {
+      "url": "https://shibuya.reload.co.jp/en/gourmet/building/miyashita-park/",
+      "supports": "Pages listed in source_urls (checked by Gemini web and Maps search).",
+      "accessed": "2027-01-01"
+    }
+  ],
+  "verified_by": "Samin",
+  "verified_on": "2027-01-01",
+  "updated": "2027-01-01",
+  "name_en": "THE MATCHA TOKYO (MIYASHITA PARK)",
+  "name_jp": "THE MATCHA TOKYO MIYASHITA PARK",
+  "kind": "cafe",
+  "cluster_id": "c006",
+  "google_place_id": null,
+  "address_jp": "東京都渋谷区神宮前6-20-10 MIYASHITA PARK South 2F",
+  "lat": 35.662376,
+  "lng": 139.702011,
+  "coord_source": "gsi",
+  "nearest_hotel_ids": [
+    "sequence-miyashita-park"
+  ],
+  "walk_min_from_hotel": null,
+  "price_band": "budget",
+  "hours_note": "11:00-21:00 (L.O. 20:45)",
+  "reservation_needed": "no",
+  "reservation_url": null,
+  "solo_friendly": true,
+  "vegetarian_option": null,
+  "anime_ids": [],
+  "why_pick": "Quick organic matcha cafe stop on Miyashita Park South 2F before or after browsing Shibuya character shops.",
+  "map_url": "https://www.google.com/maps/search/?api=1&query=THE%20MATCHA%20TOKYO%20MIYASHITA%20PARK"
+}

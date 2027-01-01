@@ -1,0 +1,36 @@
+{
+  "id": "guf-kyoto",
+  "type": "venue",
+  "country": "JP",
+  "status": "verified",
+  "sources": [
+    {
+      "url": "https://www.bb-guf.co.jp/",
+      "supports": "Pages listed in source_urls (checked by Gemini web and Maps search).",
+      "accessed": "2027-01-01"
+    }
+  ],
+  "verified_by": "Samin",
+  "verified_on": "2027-01-01",
+  "updated": "2027-01-01",
+  "name_en": "Guf Kyoto",
+  "name_jp": "Guf 京都店",
+  "kind": "shop-otaku",
+  "cluster_id": "c014",
+  "google_place_id": "ChIJ64xvnM4JAWARTjV7mh_5zzI",
+  "address_jp": "〒600-8032 京都府京都市下京区中之町571 1F-2F",
+  "lat": 35.00193,
+  "lng": 135.76709,
+  "coord_source": "gsi",
+  "nearest_hotel_ids": [],
+  "walk_min_from_hotel": null,
+  "price_band": "budget",
+  "hours_note": "Mon-Sun 10:00-22:30",
+  "reservation_needed": "no",
+  "reservation_url": null,
+  "solo_friendly": true,
+  "vegetarian_option": null,
+  "anime_ids": [],
+  "why_pick": "Two-floor hobby and figure shop in central Shimogyo great for hunting anime collectibles and capsule merchandise late into the evening.",
+  "map_url": "https://www.google.com/maps/search/?api=1&query=Guf%20%E4%BA%AC%E9%83%BD%E5%BA%97&query_place_id=ChIJ64xvnM4JAWARTjV7mh_5zzI"
+}

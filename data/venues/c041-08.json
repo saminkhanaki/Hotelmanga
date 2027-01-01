@@ -1,0 +1,37 @@
+{
+  "id": "c041-08",
+  "type": "venue",
+  "country": "JP",
+  "status": "verified",
+  "sources": [
+    {
+      "url": "http://takayama-kotteushi.jp/",
+      "supports": "Pages listed in source_urls (checked by Gemini web and Maps search).",
+      "accessed": "2027-01-01"
+    }
+  ],
+  "verified_by": "Samin",
+  "verified_on": "2027-01-01",
+  "updated": "2027-01-01",
+  "name_en": "Hida Kotte Ushi",
+  "name_jp": "飛騨 こって牛",
+  "kind": "street-food",
+  "cluster_id": "c041",
+  "google_place_id": "ChIJGzPYPtq6AmARuNlsMDUleuw",
+  "address_jp": "岐阜県高山市上三之町82",
+  "lat": 36.141979,
+  "lng": 137.259567,
+  "coord_source": "gsi",
+  "nearest_hotel_ids": [],
+  "walk_min_from_hotel": null,
+  "price_band": "budget",
+  "hours_note": "10:00-17:00",
+  "closed_days": "Tue",
+  "reservation_needed": "no",
+  "reservation_url": null,
+  "solo_friendly": true,
+  "vegetarian_option": null,
+  "anime_ids": [],
+  "why_pick": "Iconic old-town street-food counter serving Hida beef sushi on crispy rice crackers to eat while strolling.",
+  "map_url": "https://www.google.com/maps/search/?api=1&query=%E9%A3%9B%E9%A8%A8%20%E3%81%93%E3%81%A3%E3%81%A6%E7%89%9B&query_place_id=ChIJGzPYPtq6AmARuNlsMDUleuw"
+}

@@ -1,0 +1,41 @@
+{
+  "id": "c059-09",
+  "type": "venue",
+  "country": "JP",
+  "status": "verified",
+  "sources": [
+    {
+      "url": "https://koharubiyori2017.com/",
+      "supports": "Pages listed in source_urls (checked by Gemini web and Maps search).",
+      "accessed": "2027-01-01"
+    }
+  ],
+  "verified_by": "Samin",
+  "verified_on": "2027-01-01",
+  "updated": "2027-01-01",
+  "name_en": "Plants Cafe Koharubiyori",
+  "name_jp": "プランツカフェ こはるびより",
+  "kind": "cafe",
+  "cluster_id": "c059",
+  "google_place_id": null,
+  "address_jp": "兵庫県淡路市久留麻3-1",
+  "lat": 34.532879,
+  "lng": 134.991531,
+  "coord_source": "gsi",
+  "nearest_hotel_ids": [
+    "grand-nikko-awaji"
+  ],
+  "walk_min_from_hotel": null,
+  "price_band": "mid",
+  "hours_note": "Mon, Thu-Fri 08:00-16:00; Sat-Sun 08:00-17:00",
+  "closed_days": "Tue|Wed",
+  "reservation_needed": "no",
+  "reservation_url": null,
+  "solo_friendly": true,
+  "vegetarian_option": null,
+  "anime_ids": [
+    "naruto"
+  ],
+  "why_pick": "Early-opening cafe in northern Awaji for coffee before heading to Shinobi Village.",
+  "map_url": "https://www.google.com/maps/search/?api=1&query=%E3%83%97%E3%83%A9%E3%83%B3%E3%83%84%E3%82%AB%E3%83%95%E3%82%A7%20%E3%81%93%E3%81%AF%E3%82%8B%E3%81%B3%E3%82%88%E3%82%8A"
+}

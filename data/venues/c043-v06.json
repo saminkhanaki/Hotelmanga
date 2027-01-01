@@ -1,0 +1,38 @@
+{
+  "id": "c043-v06",
+  "type": "venue",
+  "country": "JP",
+  "status": "verified",
+  "sources": [
+    {
+      "url": "https://www.jalan.net/gourmet/cit_034820000/",
+      "supports": "Pages listed in source_urls (checked by Gemini web and Maps search).",
+      "accessed": "2027-01-01"
+    }
+  ],
+  "verified_by": "Samin",
+  "verified_on": "2027-01-01",
+  "updated": "2027-01-01",
+  "name_en": "Shinko Gourmet House",
+  "name_jp": "シンコーグルメハウス",
+  "kind": "cafe",
+  "cluster_id": "c043",
+  "google_place_id": "ChIJScoZRoXZhV8RevlUYDMKhdw",
+  "address_jp": "岩手県下閉伊郡山田町川向町7-5",
+  "lat": 39.464863,
+  "lng": 141.950089,
+  "coord_source": "gsi",
+  "nearest_hotel_ids": [],
+  "walk_min_from_hotel": null,
+  "price_band": "budget",
+  "hours_note": "11:00-15:00, 17:00-21:00",
+  "reservation_needed": "no",
+  "reservation_url": null,
+  "solo_friendly": true,
+  "vegetarian_option": null,
+  "anime_ids": [
+    "suzume"
+  ],
+  "why_pick": "Local cafe and eatery serving all-day meals and coffee near Yamada Bay.",
+  "map_url": "https://www.google.com/maps/search/?api=1&query=%E3%82%B7%E3%83%B3%E3%82%B3%E3%83%BC%E3%82%B0%E3%83%AB%E3%83%A1%E3%83%8F%E3%82%A6%E3%82%B9&query_place_id=ChIJScoZRoXZhV8RevlUYDMKhdw"
+}

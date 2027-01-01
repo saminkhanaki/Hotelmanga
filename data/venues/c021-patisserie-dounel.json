@@ -1,0 +1,36 @@
+{
+  "id": "c021-patisserie-dounel",
+  "type": "venue",
+  "country": "JP",
+  "status": "verified",
+  "sources": [
+    {
+      "url": "https://dounel.com/",
+      "supports": "Pages listed in source_urls (checked by Gemini web and Maps search).",
+      "accessed": "2027-01-01"
+    }
+  ],
+  "verified_by": "Samin",
+  "verified_on": "2027-01-01",
+  "updated": "2027-01-01",
+  "name_en": "Patisserie Dounel",
+  "name_jp": "Pâtisserie Dounel",
+  "kind": "cafe",
+  "cluster_id": "c021",
+  "google_place_id": "ChIJl95Kv_7lGGARusZm3bX9_FY",
+  "address_jp": "東京都小平市鈴木町2-865-19",
+  "lat": 35.718731,
+  "lng": 139.508499,
+  "coord_source": "gsi",
+  "nearest_hotel_ids": [],
+  "walk_min_from_hotel": null,
+  "price_band": "budget",
+  "hours_note": "Mon-Sun 10:30-19:30",
+  "reservation_needed": "no",
+  "reservation_url": null,
+  "solo_friendly": true,
+  "vegetarian_option": null,
+  "anime_ids": [],
+  "why_pick": "Local patisserie with eat-in space offering cakes, gelato, and coffee on the walk toward Hanakoganei Station.",
+  "map_url": "https://www.google.com/maps/search/?api=1&query=P%C3%A2tisserie%20Dounel&query_place_id=ChIJl95Kv_7lGGARusZm3bX9_FY"
+}

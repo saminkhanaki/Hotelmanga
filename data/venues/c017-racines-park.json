@@ -1,0 +1,36 @@
+{
+  "id": "c017-racines-park",
+  "type": "venue",
+  "country": "JP",
+  "status": "verified",
+  "sources": [
+    {
+      "url": "https://racines-park.com/",
+      "supports": "Pages listed in source_urls (checked by Gemini web and Maps search).",
+      "accessed": "2027-01-01"
+    }
+  ],
+  "verified_by": "Samin",
+  "verified_on": "2027-01-01",
+  "updated": "2027-01-01",
+  "name_en": "RACINES FARM TO PARK",
+  "name_jp": "ラシーヌ ファーム トゥー パーク",
+  "kind": "cafe",
+  "cluster_id": "c017",
+  "google_place_id": "ChIJC_855WiNGGARfaBuyKa-IUI",
+  "address_jp": "東京都豊島区南池袋２丁目２１−１",
+  "lat": 35.727013,
+  "lng": 139.714264,
+  "coord_source": "gsi",
+  "nearest_hotel_ids": [],
+  "walk_min_from_hotel": null,
+  "price_band": "mid",
+  "hours_note": "08:00-22:00 (Sat-Sun 09:00-22:00)",
+  "reservation_needed": "no",
+  "reservation_url": null,
+  "solo_friendly": true,
+  "vegetarian_option": null,
+  "anime_ids": [],
+  "why_pick": "Airy parkside cafe with a lawn terrace and casual farm-to-table fare, great for sorting photos between stops.",
+  "map_url": "https://www.google.com/maps/search/?api=1&query=%E3%83%A9%E3%82%B7%E3%83%BC%E3%83%8C%20%E3%83%95%E3%82%A1%E3%83%BC%E3%83%A0%20%E3%83%88%E3%82%A5%E3%83%BC%20%E3%83%91%E3%83%BC%E3%82%AF&query_place_id=ChIJC_855WiNGGARfaBuyKa-IUI"
+}

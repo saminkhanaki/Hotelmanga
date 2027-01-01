@@ -1,0 +1,38 @@
+{
+  "id": "c037-kakiya",
+  "type": "venue",
+  "country": "JP",
+  "status": "verified",
+  "sources": [
+    {
+      "url": "http://www.kaki-ya.jp/",
+      "supports": "Pages listed in source_urls (checked by Gemini web and Maps search).",
+      "accessed": "2027-01-01"
+    }
+  ],
+  "verified_by": "Samin",
+  "verified_on": "2027-01-01",
+  "updated": "2027-01-01",
+  "name_en": "Kakiya",
+  "name_jp": "牡蠣屋",
+  "kind": "restaurant",
+  "cluster_id": "c037",
+  "google_place_id": "ChIJX4xKFx6xWjURzZSe0kvIX8s",
+  "address_jp": "広島県廿日市市宮島町539",
+  "lat": 34.298637,
+  "lng": 132.322083,
+  "coord_source": "gsi",
+  "nearest_hotel_ids": [
+    "hotel-miyajima-villa"
+  ],
+  "walk_min_from_hotel": null,
+  "price_band": "mid",
+  "hours_note": "10:00-18:00",
+  "reservation_needed": "no",
+  "reservation_url": null,
+  "solo_friendly": true,
+  "vegetarian_option": null,
+  "anime_ids": [],
+  "why_pick": "Dedicated oyster specialty house on the main shopping street offering grilled, fried, and raw Hiroshima oysters.",
+  "map_url": "https://www.google.com/maps/search/?api=1&query=%E7%89%A1%E8%A0%A3%E5%B1%8B&query_place_id=ChIJX4xKFx6xWjURzZSe0kvIX8s"
+}

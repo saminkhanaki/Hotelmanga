@@ -1,0 +1,38 @@
+{
+  "id": "c020-13",
+  "type": "venue",
+  "country": "JP",
+  "status": "verified",
+  "sources": [
+    {
+      "url": "https://sci-japan.jp/service",
+      "supports": "Pages listed in source_urls (checked by Gemini web and Maps search).",
+      "accessed": "2027-01-01"
+    }
+  ],
+  "verified_by": "Samin",
+  "verified_on": "2027-01-01",
+  "updated": "2027-01-01",
+  "name_en": "Casa Cuomo Burger",
+  "name_jp": "カーサクオモ・バーガー",
+  "kind": "cafe",
+  "cluster_id": "c020",
+  "google_place_id": "ChIJE9LfYABBQTURa0rm7qlHDCc",
+  "address_jp": "大分県日田市大山町西大山4106",
+  "lat": 33.224724,
+  "lng": 130.964523,
+  "coord_source": "gsi",
+  "nearest_hotel_ids": [],
+  "walk_min_from_hotel": null,
+  "price_band": "budget",
+  "hours_note": "10:00-17:00",
+  "reservation_needed": "no",
+  "reservation_url": null,
+  "solo_friendly": true,
+  "vegetarian_option": null,
+  "anime_ids": [
+    "attack-on-titan"
+  ],
+  "why_pick": "Cafe-restaurant located right at the Michi-no-Eki Mizube-no-Sato Oyama complex beside the museum.",
+  "map_url": "https://www.google.com/maps/search/?api=1&query=%E3%82%AB%E3%83%BC%E3%82%B5%E3%82%AF%E3%82%AA%E3%83%A2%E3%83%BB%E3%83%90%E3%83%BC%E3%82%AC%E3%83%BC&query_place_id=ChIJE9LfYABBQTURa0rm7qlHDCc"
+}

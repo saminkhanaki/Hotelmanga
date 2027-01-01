@@ -1,0 +1,42 @@
+{
+  "id": "c044-oogiya-kinugawa",
+  "type": "venue",
+  "country": "JP",
+  "status": "verified",
+  "sources": [
+    {
+      "url": "https://www.oogiya.com/tenpo/f14-kinugawa.html",
+      "supports": "Pages listed in source_urls (checked by Gemini web and Maps search).",
+      "accessed": "2027-01-01"
+    },
+    {
+      "url": "https://www.jalan.net/gourmet/sta_016518/g2_3g130/",
+      "supports": "Pages listed in source_urls (checked by Gemini web and Maps search).",
+      "accessed": "2027-01-01"
+    }
+  ],
+  "verified_by": "Samin",
+  "verified_on": "2027-01-01",
+  "updated": "2027-01-01",
+  "name_en": "Oogiya Ramen Kinugawa",
+  "name_jp": "おおぎやラーメン 鬼怒川店",
+  "kind": "ramen",
+  "cluster_id": "c044",
+  "google_place_id": "ChIJLVGocGufH2ARdzHraQ7NCu0",
+  "address_jp": "栃木県日光市鬼怒川温泉大原202",
+  "lat": 36.808334,
+  "lng": 139.709854,
+  "coord_source": "gsi",
+  "nearest_hotel_ids": [],
+  "walk_min_from_hotel": null,
+  "price_band": "budget",
+  "hours_note": "11:00-15:00, 18:00-20:00",
+  "closed_days": "Tue",
+  "reservation_needed": "no",
+  "reservation_url": null,
+  "solo_friendly": true,
+  "vegetarian_option": null,
+  "anime_ids": [],
+  "why_pick": "Dependable regional chain famous for piping-hot negi miso ramen and free rice servings that fuel long sightseeing days.",
+  "map_url": "https://www.google.com/maps/search/?api=1&query=%E3%81%8A%E3%81%8A%E3%81%8E%E3%82%84%E3%83%A9%E3%83%BC%E3%83%A1%E3%83%B3%20%E9%AC%BC%E6%80%92%E5%B7%9D%E5%BA%97&query_place_id=ChIJLVGocGufH2ARdzHraQ7NCu0"
+}

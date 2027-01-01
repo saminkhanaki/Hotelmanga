@@ -1,0 +1,41 @@
+{
+  "id": "c039-dogo-tempura-goten",
+  "type": "venue",
+  "country": "JP",
+  "status": "verified",
+  "sources": [
+    {
+      "url": "https://tempura-goten.com/",
+      "supports": "Pages listed in source_urls (checked by Gemini web and Maps search).",
+      "accessed": "2027-01-01"
+    }
+  ],
+  "verified_by": "Samin",
+  "verified_on": "2027-01-01",
+  "updated": "2027-01-01",
+  "name_en": "Dogo Tempura Goten Main",
+  "name_jp": "道後天ぷらご天 本店",
+  "kind": "restaurant",
+  "cluster_id": "c039",
+  "google_place_id": "ChIJJfP_a4bnTzURNsuTNIydDzo",
+  "address_jp": "愛媛県松山市道後湯之町20-13",
+  "lat": 33.852276,
+  "lng": 132.786224,
+  "coord_source": "gsi",
+  "nearest_hotel_ids": [
+    "hotel-patio-dogo",
+    "dogo-onsen-yamatoya-honten"
+  ],
+  "walk_min_from_hotel": null,
+  "price_band": "mid",
+  "hours_note": "Mon-Sun 11:00-21:00",
+  "reservation_needed": "no",
+  "reservation_url": null,
+  "solo_friendly": true,
+  "vegetarian_option": null,
+  "anime_ids": [
+    "spirited-away"
+  ],
+  "why_pick": "Fresh local Ehime tempura served right in the heart of Dogo Haikara Street, ideal for a warm post-bath meal.",
+  "map_url": "https://www.google.com/maps/search/?api=1&query=%E9%81%93%E5%BE%8C%E5%A4%A9%E3%81%B7%E3%82%89%E3%81%94%E5%A4%A9%20%E6%9C%AC%E5%BA%97&query_place_id=ChIJJfP_a4bnTzURNsuTNIydDzo"
+}

@@ -1,0 +1,42 @@
+{
+  "id": "c045-001",
+  "type": "venue",
+  "country": "JP",
+  "status": "verified",
+  "sources": [
+    {
+      "url": "http://verterebrew.com/shoplist/",
+      "supports": "Pages listed in source_urls (checked by Gemini web and Maps search).",
+      "accessed": "2027-01-01"
+    },
+    {
+      "url": "https://s.tabelog.com/en/tokyo/A1330/A133004/13184284/",
+      "supports": "Pages listed in source_urls (checked by Gemini web and Maps search).",
+      "accessed": "2027-01-01"
+    }
+  ],
+  "verified_by": "Samin",
+  "verified_on": "2027-01-01",
+  "updated": "2027-01-01",
+  "name_en": "VERTERE Okutama Taproom",
+  "name_jp": "VERTERE Okutama Taproom",
+  "kind": "bar",
+  "cluster_id": "c045",
+  "google_place_id": null,
+  "address_jp": "東京都西多摩郡奥多摩町氷川212",
+  "lat": null,
+  "lng": null,
+  "coord_source": "none",
+  "nearest_hotel_ids": [],
+  "walk_min_from_hotel": null,
+  "price_band": "mid",
+  "hours_note": "Sat-Sun 11:00-19:30",
+  "closed_days": "Mon|Tue|Wed|Thu|Fri",
+  "reservation_needed": "no",
+  "reservation_url": null,
+  "solo_friendly": true,
+  "vegetarian_option": null,
+  "anime_ids": [],
+  "why_pick": "A laid-back craft beer taproom and cafe right by Okutama Station with a leafy terrace, great for relaxing after hiking the mountain trails.",
+  "map_url": "https://www.google.com/maps/search/?api=1&query=VERTERE%20Okutama%20Taproom"
+}

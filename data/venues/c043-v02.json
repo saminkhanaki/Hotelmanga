@@ -1,0 +1,45 @@
+{
+  "id": "c043-v02",
+  "type": "venue",
+  "country": "JP",
+  "status": "verified",
+  "sources": [
+    {
+      "url": "http://kamaageya.kawasai.net/",
+      "supports": "Pages listed in source_urls (checked by Gemini web and Maps search).",
+      "accessed": "2027-01-01"
+    },
+    {
+      "url": "https://www.jalan.net/gourmet/cit_034820000/",
+      "supports": "Pages listed in source_urls (checked by Gemini web and Maps search).",
+      "accessed": "2027-01-01"
+    }
+  ],
+  "verified_by": "Samin",
+  "verified_on": "2027-01-01",
+  "updated": "2027-01-01",
+  "name_en": "Kamaageya",
+  "name_jp": "釜揚げ屋",
+  "kind": "restaurant",
+  "cluster_id": "c043",
+  "google_place_id": "ChIJoYdkwLZfcEARjaAr1B2VY80",
+  "osm_ref": "node/4275643656",
+  "address_jp": "岩手県下閉伊郡山田町4丁目5-1",
+  "lat": 39.4762132,
+  "lng": 141.9515872,
+  "coord_source": "osm",
+  "nearest_hotel_ids": [],
+  "walk_min_from_hotel": null,
+  "price_band": "budget",
+  "hours_note": "11:00-14:30",
+  "closed_days": "Mon",
+  "reservation_needed": "no",
+  "reservation_url": null,
+  "solo_friendly": true,
+  "vegetarian_option": null,
+  "anime_ids": [
+    "suzume"
+  ],
+  "why_pick": "Popular handmade udon shop serving Iwate flour noodles and seasonal Yamada Bay seaweed on a Suzume pilgrimage.",
+  "map_url": "https://www.google.com/maps/search/?api=1&query=%E9%87%9C%E6%8F%9A%E3%81%92%E5%B1%8B&query_place_id=ChIJoYdkwLZfcEARjaAr1B2VY80"
+}

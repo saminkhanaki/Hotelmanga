@@ -1,0 +1,39 @@
+{
+  "id": "c037-coffee-bakery-shima",
+  "type": "venue",
+  "country": "JP",
+  "status": "verified",
+  "sources": [
+    {
+      "url": "http://kissa-shima.com/",
+      "supports": "Pages listed in source_urls (checked by Gemini web and Maps search).",
+      "accessed": "2027-01-01"
+    }
+  ],
+  "verified_by": "Samin",
+  "verified_on": "2027-01-01",
+  "updated": "2027-01-01",
+  "name_en": "Coffee Bakery Shima",
+  "name_jp": "Coffee Bakery Shima",
+  "kind": "cafe",
+  "cluster_id": "c037",
+  "google_place_id": "ChIJxQeRG7GwWjURu_jbf9JgcEY",
+  "address_jp": "広島県廿日市市宮島町588",
+  "lat": 34.272606,
+  "lng": 132.309982,
+  "coord_source": "gsi",
+  "nearest_hotel_ids": [
+    "hotel-miyajima-villa"
+  ],
+  "walk_min_from_hotel": null,
+  "price_band": "budget",
+  "hours_note": "08:30-17:00",
+  "closed_days": "Wed",
+  "reservation_needed": "no",
+  "reservation_url": null,
+  "solo_friendly": true,
+  "vegetarian_option": null,
+  "anime_ids": [],
+  "why_pick": "Cozy morning bakery and cafe ideal for an early breakfast before ferry crowds arrive at Itsukushima Shrine.",
+  "map_url": "https://www.google.com/maps/search/?api=1&query=Coffee%20Bakery%20Shima&query_place_id=ChIJxQeRG7GwWjURu_jbf9JgcEY"
+}

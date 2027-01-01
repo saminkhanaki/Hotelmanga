@@ -1,0 +1,42 @@
+{
+  "id": "cafe-umi-no-stage",
+  "type": "venue",
+  "country": "JP",
+  "status": "verified",
+  "sources": [
+    {
+      "url": "https://www.google.com/maps/place//data=!4m2!3m1!1s0x60198df6039c16c5:0x90015076e2bab2ac",
+      "supports": "Maps listing verifies address, hours, and closed day",
+      "accessed": "2027-01-01"
+    }
+  ],
+  "verified_by": "Samin",
+  "verified_on": "2027-01-01",
+  "updated": "2027-01-01",
+  "name_en": "Cafe Umi no Stage",
+  "name_jp": "カフェ 海のステージ",
+  "kind": "cafe",
+  "cluster_id": "c003",
+  "google_place_id": "ChIJxRacA_aNGWARrLK64nZQAZA",
+  "address_jp": "静岡県沼津市西浦木負768-9",
+  "lat": 35.019749,
+  "lng": 138.88002,
+  "coord_source": "gsi",
+  "nearest_hotel_ids": [
+    "shotokan-izu-mitohama",
+    "hama-no-ya"
+  ],
+  "walk_min_from_hotel": null,
+  "price_band": "budget",
+  "hours_note": "daytime until late afternoon",
+  "closed_days": "Thursdays",
+  "reservation_needed": "no",
+  "reservation_url": null,
+  "solo_friendly": true,
+  "vegetarian_option": null,
+  "anime_ids": [
+    "love-live-sunshine"
+  ],
+  "why_pick": "Waterfront cafe along the Nishiura coast near Uchiura for coffee with bay views.",
+  "map_url": "https://www.google.com/maps/search/?api=1&query=%E3%82%AB%E3%83%95%E3%82%A7%20%E6%B5%B7%E3%81%AE%E3%82%B9%E3%83%86%E3%83%BC%E3%82%B8&query_place_id=ChIJxRacA_aNGWARrLK64nZQAZA"
+}

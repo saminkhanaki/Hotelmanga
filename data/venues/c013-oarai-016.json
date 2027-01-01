@@ -1,0 +1,41 @@
+{
+  "id": "c013-oarai-016",
+  "type": "venue",
+  "country": "JP",
+  "status": "verified",
+  "sources": [
+    {
+      "url": "https://linktr.ee/todaioarai",
+      "supports": "Pages listed in source_urls (checked by Gemini web and Maps search).",
+      "accessed": "2027-01-01"
+    }
+  ],
+  "verified_by": "Samin",
+  "verified_on": "2027-01-01",
+  "updated": "2027-01-01",
+  "name_en": "Street Food Coffee Todai",
+  "name_jp": "STREET FOOD COFFEE TODAI",
+  "kind": "street-food",
+  "cluster_id": "c013",
+  "google_place_id": null,
+  "address_jp": "〒311-1301 茨城県東茨城郡大洗町磯浜町３４７６−２",
+  "lat": 36.319382,
+  "lng": 140.570236,
+  "coord_source": "gsi",
+  "nearest_hotel_ids": [
+    "ryokan-sakanaya-honten"
+  ],
+  "walk_min_from_hotel": null,
+  "price_band": "budget",
+  "hours_note": "Mon, Thu-Sat 09:00-18:00; Sun 09:00-17:00",
+  "closed_days": "Tue|Wed",
+  "reservation_needed": "no",
+  "reservation_url": null,
+  "solo_friendly": true,
+  "vegetarian_option": null,
+  "anime_ids": [
+    "girls-und-panzer"
+  ],
+  "why_pick": "Grab-and-go street food and coffee stop between Oarai coastal spots.",
+  "map_url": "https://www.google.com/maps/search/?api=1&query=STREET%20FOOD%20COFFEE%20TODAI"
+}

@@ -1,0 +1,44 @@
+{
+  "id": "c041-12",
+  "type": "venue",
+  "country": "JP",
+  "status": "verified",
+  "sources": [
+    {
+      "url": "http://www.wdo-kao.jp/",
+      "supports": "Pages listed in source_urls (checked by Gemini web and Maps search).",
+      "accessed": "2027-01-01"
+    },
+    {
+      "url": "http://mikehattsu.blogspot.com/2016/12/hyouka-cafes.html",
+      "supports": "Pages listed in source_urls (checked by Gemini web and Maps search).",
+      "accessed": "2027-01-01"
+    }
+  ],
+  "verified_by": "Samin",
+  "verified_on": "2027-01-01",
+  "updated": "2027-01-01",
+  "name_en": "Kissako Katsute",
+  "name_jp": "喫茶去 かつて",
+  "kind": "cafe",
+  "cluster_id": "c041",
+  "google_place_id": "ChIJ69Q_Sdq6AmAR0x4xJvgovNA",
+  "address_jp": "岐阜県高山市上三之町92",
+  "lat": 36.141979,
+  "lng": 137.259567,
+  "coord_source": "gsi",
+  "nearest_hotel_ids": [],
+  "walk_min_from_hotel": null,
+  "price_band": "budget",
+  "hours_note": "10:00-17:00",
+  "closed_days": "Wed",
+  "reservation_needed": "no",
+  "reservation_url": null,
+  "solo_friendly": true,
+  "vegetarian_option": null,
+  "anime_ids": [
+    "hyouka"
+  ],
+  "why_pick": "Real-life model for Cafe Hifumi in Hyouka Episode 10, tucked inside the Sanmachi old town alleyways.",
+  "map_url": "https://www.google.com/maps/search/?api=1&query=%E5%96%AB%E8%8C%B6%E5%8E%BB%20%E3%81%8B%E3%81%A4%E3%81%A6&query_place_id=ChIJ69Q_Sdq6AmAR0x4xJvgovNA"
+}

@@ -1,0 +1,37 @@
+{
+  "id": "c067-04",
+  "type": "venue",
+  "country": "JP",
+  "status": "verified",
+  "sources": [
+    {
+      "url": "https://www.instagram.com/diningbar__fukufuku/",
+      "supports": "Pages listed in source_urls (checked by Gemini web and Maps search).",
+      "accessed": "2027-01-01"
+    }
+  ],
+  "verified_by": "Samin",
+  "verified_on": "2027-01-01",
+  "updated": "2027-01-01",
+  "name_en": "FukuFuku",
+  "name_jp": "FukuFuku",
+  "kind": "izakaya",
+  "cluster_id": "c067",
+  "google_place_id": "ChIJexKB823WA2AR5ha1iSdnbJQ",
+  "address_jp": "滋賀県犬上郡豊郷町吉田60-1",
+  "lat": 35.185673,
+  "lng": 136.231445,
+  "coord_source": "gsi",
+  "nearest_hotel_ids": [],
+  "walk_min_from_hotel": null,
+  "price_band": "mid",
+  "hours_note": "Tue-Thu, Sun 11:30-14:00; Fri-Sat 11:30-14:00, 21:00-23:30",
+  "closed_days": "Mon",
+  "reservation_needed": "recommended",
+  "reservation_url": null,
+  "solo_friendly": true,
+  "vegetarian_option": null,
+  "anime_ids": [],
+  "why_pick": "Dining bar in Toyosato offering lunch service and late Friday/Saturday evening hours.",
+  "map_url": "https://www.google.com/maps/search/?api=1&query=FukuFuku&query_place_id=ChIJexKB823WA2AR5ha1iSdnbJQ"
+}

@@ -1,0 +1,46 @@
+{
+  "id": "c050-saboutemari-ikaho",
+  "type": "venue",
+  "country": "JP",
+  "status": "verified",
+  "sources": [
+    {
+      "url": "https://r.goope.jp/saboutemari/",
+      "supports": "Pages listed in source_urls (checked by Gemini web and Maps search).",
+      "accessed": "2027-01-01"
+    },
+    {
+      "url": "https://wa-gokoro.jp/news/tourism-japanese-hot-springs-1082/",
+      "supports": "Pages listed in source_urls (checked by Gemini web and Maps search).",
+      "accessed": "2027-01-01"
+    }
+  ],
+  "verified_by": "Samin",
+  "verified_on": "2027-01-01",
+  "updated": "2027-01-01",
+  "name_en": "Sabo Temari",
+  "name_jp": "茶房 てまり",
+  "kind": "cafe",
+  "cluster_id": "c050",
+  "google_place_id": "ChIJBzXvFXljHmAR2TpnkrHLK5U",
+  "address_jp": "群馬県渋川市伊香保町伊香保76-2",
+  "lat": 36.498024,
+  "lng": 138.917191,
+  "coord_source": "gsi",
+  "nearest_hotel_ids": [
+    "ikaho-onsen-kokuya",
+    "mimatsukan",
+    "hotel-kogure"
+  ],
+  "walk_min_from_hotel": null,
+  "price_band": "budget",
+  "hours_note": "Mon-Tue, Thu-Sun 10:00-17:30",
+  "closed_days": "Wed",
+  "reservation_needed": "no",
+  "reservation_url": null,
+  "solo_friendly": true,
+  "vegetarian_option": null,
+  "anime_ids": [],
+  "why_pick": "Nostalgic retro-style cafe offering cakes and coffee in a quiet space along the stone steps.",
+  "map_url": "https://www.google.com/maps/search/?api=1&query=%E8%8C%B6%E6%88%BF%20%E3%81%A6%E3%81%BE%E3%82%8A&query_place_id=ChIJBzXvFXljHmAR2TpnkrHLK5U"
+}

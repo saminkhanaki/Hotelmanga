@@ -1,0 +1,42 @@
+{
+  "id": "c058-01",
+  "type": "venue",
+  "country": "JP",
+  "status": "verified",
+  "sources": [
+    {
+      "url": "https://www.town.nagi.okayama.jp/kankou/kankou_spot/taberu/ichiran.html",
+      "supports": "Pages listed in source_urls (checked by Gemini web and Maps search).",
+      "accessed": "2027-01-01"
+    },
+    {
+      "url": "https://nagi.or.jp/gourmet/",
+      "supports": "Pages listed in source_urls (checked by Gemini web and Maps search).",
+      "accessed": "2027-01-01"
+    }
+  ],
+  "verified_by": "Samin",
+  "verified_on": "2027-01-01",
+  "updated": "2027-01-01",
+  "name_en": "Nakaya Ramen",
+  "name_jp": "仲屋",
+  "kind": "ramen",
+  "cluster_id": "c058",
+  "google_place_id": "ChIJFyGIbu20VTUR14YxrIypFCg",
+  "address_jp": "岡山県勝田郡奈義町滝本1522",
+  "lat": 35.140877,
+  "lng": 134.156372,
+  "coord_source": "gsi",
+  "nearest_hotel_ids": [],
+  "walk_min_from_hotel": null,
+  "price_band": "budget",
+  "hours_note": "Tue-Sat 11:00-15:00, 17:00-23:00; Sun 16:00-22:00",
+  "closed_days": "Mon",
+  "reservation_needed": "no",
+  "reservation_url": null,
+  "solo_friendly": true,
+  "vegetarian_option": null,
+  "anime_ids": [],
+  "why_pick": "Quick, hearty local ramen stop in Nagi for refueling between museum visits and bus rides.",
+  "map_url": "https://www.google.com/maps/search/?api=1&query=%E4%BB%B2%E5%B1%8B&query_place_id=ChIJFyGIbu20VTUR14YxrIypFCg"
+}

@@ -1,0 +1,39 @@
+{
+  "id": "c065-05",
+  "type": "venue",
+  "country": "JP",
+  "status": "verified",
+  "sources": [
+    {
+      "url": "https://ebisu-hiratsuka.owst.jp/",
+      "supports": "Pages listed in source_urls (checked by Gemini web and Maps search).",
+      "accessed": "2027-01-01"
+    }
+  ],
+  "verified_by": "Samin",
+  "verified_on": "2027-01-01",
+  "updated": "2027-01-01",
+  "name_en": "Ebisu Hiratsuka Sohon-ten",
+  "name_jp": "九州うまかもんエビス 平塚総本店",
+  "kind": "izakaya",
+  "cluster_id": "c065",
+  "google_place_id": "ChIJO_c5y5atGWARbciVIFxxWcQ",
+  "address_jp": "神奈川県平塚市紅谷町2-7",
+  "lat": 35.329258,
+  "lng": 139.34964,
+  "coord_source": "gsi",
+  "nearest_hotel_ids": [
+    "toyoko-inn-shonan-hiratsuka-eki-kita-guchi-no-1",
+    "toyoko-inn-shonan-hiratsuka-eki-kita-guchi-no-2"
+  ],
+  "walk_min_from_hotel": null,
+  "price_band": "mid",
+  "hours_note": "Mon-Sun 12:00-23:00",
+  "reservation_needed": "recommended",
+  "reservation_url": null,
+  "solo_friendly": true,
+  "vegetarian_option": null,
+  "anime_ids": [],
+  "why_pick": "Kyushu-style tavern near the station offering lunch-through-dinner service.",
+  "map_url": "https://www.google.com/maps/search/?api=1&query=%E4%B9%9D%E5%B7%9E%E3%81%86%E3%81%BE%E3%81%8B%E3%82%82%E3%82%93%E3%82%A8%E3%83%93%E3%82%B9%20%E5%B9%B3%E5%A1%9A%E7%B7%8F%E6%9C%AC%E5%BA%97&query_place_id=ChIJO_c5y5atGWARbciVIFxxWcQ"
+}

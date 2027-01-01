@@ -1,0 +1,39 @@
+{
+  "id": "c027-06",
+  "type": "venue",
+  "country": "JP",
+  "status": "verified",
+  "sources": [
+    {
+      "url": "https://ghibli-park.jp/en/about/mononoke.html",
+      "supports": "Pages listed in source_urls (checked by Gemini web and Maps search).",
+      "accessed": "2027-01-01"
+    }
+  ],
+  "verified_by": "Samin",
+  "verified_on": "2027-01-01",
+  "updated": "2027-01-01",
+  "name_en": "Mononoke Village Tatara-ba",
+  "name_jp": "タタラ場",
+  "kind": "street-food",
+  "cluster_id": "c027",
+  "google_place_id": null,
+  "address_jp": "愛知県長久手市茨ケ廻間乙1533-1 もののけの里内",
+  "lat": null,
+  "lng": null,
+  "coord_source": "none",
+  "nearest_hotel_ids": [],
+  "walk_min_from_hotel": null,
+  "price_band": "budget",
+  "hours_note": "Weekdays 10:00-16:00, Weekends 09:00-16:00",
+  "closed_days": "Tue",
+  "reservation_needed": "no",
+  "reservation_url": null,
+  "solo_friendly": true,
+  "vegetarian_option": null,
+  "anime_ids": [
+    "princess-mononoke"
+  ],
+  "why_pick": "Hands-on Iron Town building where fans grill skewered gohei-mochi rice cakes over charcoal with walnut miso or soy sauce.",
+  "map_url": "https://www.google.com/maps/search/?api=1&query=%E3%82%BF%E3%82%BF%E3%83%A9%E5%A0%B4"
+}

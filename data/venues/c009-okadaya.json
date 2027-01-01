@@ -1,0 +1,37 @@
+{
+  "id": "c009-okadaya",
+  "type": "venue",
+  "country": "JP",
+  "status": "verified",
+  "sources": [
+    {
+      "url": "https://www.hida-kankou.jp/product/185",
+      "supports": "Pages listed in source_urls (checked by Gemini web and Maps search).",
+      "accessed": "2027-01-01"
+    }
+  ],
+  "verified_by": "Samin",
+  "verified_on": "2027-01-01",
+  "updated": "2027-01-01",
+  "name_en": "Okadaya",
+  "kind": "shop-otaku",
+  "cluster_id": "c009",
+  "google_place_id": "ChIJaTc65--gAmARfPmkZBGlWgk",
+  "address_jp": "岐阜県飛騨市古川町壱之町12-34",
+  "lat": 36.236477,
+  "lng": 137.185486,
+  "coord_source": "gsi",
+  "nearest_hotel_ids": [
+    "hida-tomoe-hotel"
+  ],
+  "walk_min_from_hotel": null,
+  "price_band": "budget",
+  "hours_note": "Daily 10:00-16:00",
+  "reservation_needed": "no",
+  "reservation_url": null,
+  "solo_friendly": true,
+  "vegetarian_option": null,
+  "anime_ids": [],
+  "why_pick": "Traditional Ichinomachi gift shop convenient for browsing regional goods while walking the town.",
+  "map_url": "https://www.google.com/maps/search/?api=1&query=Okadaya&query_place_id=ChIJaTc65--gAmARfPmkZBGlWgk"
+}

@@ -1,0 +1,38 @@
+{
+  "id": "c072-02",
+  "type": "venue",
+  "country": "JP",
+  "status": "verified",
+  "sources": [
+    {
+      "url": "https://7-men.com/",
+      "supports": "Pages listed in source_urls (checked by Gemini web and Maps search).",
+      "accessed": "2027-01-01"
+    }
+  ],
+  "verified_by": "Samin",
+  "verified_on": "2027-01-01",
+  "updated": "2027-01-01",
+  "name_en": "Tokushima Ramen Men-o Mizushima",
+  "name_jp": "徳島ラーメン麺王 水島店",
+  "kind": "ramen",
+  "cluster_id": "c072",
+  "google_place_id": "ChIJfTVfCgBZUTURQ0uMmbr8Edc",
+  "address_jp": "岡山県倉敷市東塚1-2-40",
+  "lat": 34.523232,
+  "lng": 133.757431,
+  "coord_source": "gsi",
+  "nearest_hotel_ids": [
+    "comfort-inn-kurashiki-mizushima"
+  ],
+  "walk_min_from_hotel": null,
+  "price_band": "budget",
+  "hours_note": "Mon-Sun 11:00-22:00",
+  "reservation_needed": "no",
+  "reservation_url": null,
+  "solo_friendly": true,
+  "vegetarian_option": null,
+  "anime_ids": [],
+  "why_pick": "Casual ramen shop on Higashizuka offering a quick bowl near the hotel.",
+  "map_url": "https://www.google.com/maps/search/?api=1&query=%E5%BE%B3%E5%B3%B6%E3%83%A9%E3%83%BC%E3%83%A1%E3%83%B3%E9%BA%BA%E7%8E%8B%20%E6%B0%B4%E5%B3%B6%E5%BA%97&query_place_id=ChIJfTVfCgBZUTURQ0uMmbr8Edc"
+}

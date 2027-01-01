@@ -1,0 +1,36 @@
+{
+  "id": "c010-17",
+  "type": "venue",
+  "country": "JP",
+  "status": "verified",
+  "sources": [
+    {
+      "url": "https://garb-enoshima.com/",
+      "supports": "Pages listed in source_urls (checked by Gemini web and Maps search).",
+      "accessed": "2027-01-01"
+    }
+  ],
+  "verified_by": "Samin",
+  "verified_on": "2027-01-01",
+  "updated": "2027-01-01",
+  "name_en": "Garb Enoshima",
+  "name_jp": "GARB 江ノ島",
+  "kind": "bar",
+  "cluster_id": "c010",
+  "google_place_id": "ChIJ8QLciftOGGARgqZUOkzbIfg",
+  "address_jp": "神奈川県藤沢市片瀬海岸2-17-23 THE BEACH HOUSE 2F",
+  "lat": 35.308487,
+  "lng": 139.481888,
+  "coord_source": "gsi",
+  "nearest_hotel_ids": [],
+  "walk_min_from_hotel": null,
+  "price_band": "mid",
+  "hours_note": "11:30-21:00 (Sat 11:00-22:00, Sun 11:00-21:00)",
+  "reservation_needed": "no",
+  "reservation_url": null,
+  "solo_friendly": null,
+  "vegetarian_option": null,
+  "anime_ids": [],
+  "why_pick": "Sea-facing terrace bar and restaurant on Katasekaigan with views directly toward Enoshima Island.",
+  "map_url": "https://www.google.com/maps/search/?api=1&query=GARB%20%E6%B1%9F%E3%83%8E%E5%B3%B6&query_place_id=ChIJ8QLciftOGGARgqZUOkzbIfg"
+}

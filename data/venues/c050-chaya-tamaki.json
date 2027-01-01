@@ -1,0 +1,41 @@
+{
+  "id": "c050-chaya-tamaki",
+  "type": "venue",
+  "country": "JP",
+  "status": "verified",
+  "sources": [
+    {
+      "url": "https://wa-gokoro.jp/news/tourism-japanese-hot-springs-1082/",
+      "supports": "Pages listed in source_urls (checked by Gemini web and Maps search).",
+      "accessed": "2027-01-01"
+    }
+  ],
+  "verified_by": "Samin",
+  "verified_on": "2027-01-01",
+  "updated": "2027-01-01",
+  "name_en": "Chaya Tamaki",
+  "name_jp": "茶屋たまき 伊香保本店",
+  "kind": "cafe",
+  "cluster_id": "c050",
+  "google_place_id": "ChIJ6eST4nhjHmARexAqibvrXlA",
+  "address_jp": "群馬県渋川市伊香保町伊香保100-1",
+  "lat": 36.50256,
+  "lng": 138.919083,
+  "coord_source": "gsi",
+  "nearest_hotel_ids": [
+    "ikaho-onsen-kokuya",
+    "mimatsukan",
+    "hotel-kogure"
+  ],
+  "walk_min_from_hotel": null,
+  "price_band": "budget",
+  "hours_note": "Mon, Wed-Sun 10:00-17:00",
+  "closed_days": "Tue",
+  "reservation_needed": "no",
+  "reservation_url": null,
+  "solo_friendly": true,
+  "vegetarian_option": null,
+  "anime_ids": [],
+  "why_pick": "Old-house Japanese sweets cafe near the bus stop serving mochi tasting flights, shaved ice, and seasonal Mont Blanc.",
+  "map_url": "https://www.google.com/maps/search/?api=1&query=%E8%8C%B6%E5%B1%8B%E3%81%9F%E3%81%BE%E3%81%8D%20%E4%BC%8A%E9%A6%99%E4%BF%9D%E6%9C%AC%E5%BA%97&query_place_id=ChIJ6eST4nhjHmARexAqibvrXlA"
+}

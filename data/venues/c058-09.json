@@ -1,0 +1,37 @@
+{
+  "id": "c058-09",
+  "type": "venue",
+  "country": "JP",
+  "status": "verified",
+  "sources": [
+    {
+      "url": "https://nagi.or.jp/gourmet/",
+      "supports": "Pages listed in source_urls (checked by Gemini web and Maps search).",
+      "accessed": "2027-01-01"
+    }
+  ],
+  "verified_by": "Samin",
+  "verified_on": "2027-01-01",
+  "updated": "2027-01-01",
+  "name_en": "Cafe & Deli CHURRO",
+  "name_jp": "Cafe CHURRO",
+  "kind": "cafe",
+  "cluster_id": "c058",
+  "google_place_id": "ChIJp2xQSoSzVTURj2L0lNBw9og",
+  "address_jp": "岡山県勝田郡奈義町豊沢292-17",
+  "lat": 35.124622,
+  "lng": 134.174881,
+  "coord_source": "gsi",
+  "nearest_hotel_ids": [],
+  "walk_min_from_hotel": null,
+  "price_band": "mid",
+  "hours_note": "Mon-Sun 11:30-14:00, 18:00-21:00",
+  "closed_days": "Thu",
+  "reservation_needed": "recommended",
+  "reservation_url": null,
+  "solo_friendly": true,
+  "vegetarian_option": null,
+  "anime_ids": [],
+  "why_pick": "Stylish Toyosawa cafe near the town center serving Nagi beef plates and desserts for photo breaks.",
+  "map_url": "https://www.google.com/maps/search/?api=1&query=Cafe%20CHURRO&query_place_id=ChIJp2xQSoSzVTURj2L0lNBw9og"
+}

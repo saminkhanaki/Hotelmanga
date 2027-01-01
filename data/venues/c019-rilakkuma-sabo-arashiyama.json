@@ -1,0 +1,41 @@
+{
+  "id": "c019-rilakkuma-sabo-arashiyama",
+  "type": "venue",
+  "country": "JP",
+  "status": "verified",
+  "sources": [
+    {
+      "url": "https://rilakkumasabo.jp/",
+      "supports": "Pages listed in source_urls (checked by Gemini web and Maps search).",
+      "accessed": "2027-01-01"
+    },
+    {
+      "url": "https://www.japanrailclub.com/kawaii-and-tasty-3-character-cafes-in-kyoto/",
+      "supports": "Pages listed in source_urls (checked by Gemini web and Maps search).",
+      "accessed": "2027-01-01"
+    }
+  ],
+  "verified_by": "Samin",
+  "verified_on": "2027-01-01",
+  "updated": "2027-01-01",
+  "name_en": "Arashiyama Rilakkuma Tea House",
+  "name_jp": "嵐山りらっくま茶房",
+  "kind": "themed-cafe",
+  "cluster_id": "c019",
+  "google_place_id": "ChIJ3d3Gdv-pAWARqKxDpUyVfKo",
+  "address_jp": "京都府京都市右京区嵯峨天龍寺北造路町15",
+  "lat": 35.016617,
+  "lng": 135.677979,
+  "coord_source": "gsi",
+  "nearest_hotel_ids": [],
+  "walk_min_from_hotel": null,
+  "price_band": "mid",
+  "hours_note": "Daily 10:30-17:00",
+  "reservation_needed": "no",
+  "reservation_url": null,
+  "solo_friendly": true,
+  "vegetarian_option": null,
+  "anime_ids": [],
+  "why_pick": "Two-story character cafe with Rilakkuma-themed Kyoto dishes upstairs and an exclusive character goods shop downstairs.",
+  "map_url": "https://www.google.com/maps/search/?api=1&query=%E5%B5%90%E5%B1%B1%E3%82%8A%E3%82%89%E3%81%A3%E3%81%8F%E3%81%BE%E8%8C%B6%E6%88%BF&query_place_id=ChIJ3d3Gdv-pAWARqKxDpUyVfKo"
+}

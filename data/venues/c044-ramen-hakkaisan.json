@@ -1,0 +1,40 @@
+{
+  "id": "c044-ramen-hakkaisan",
+  "type": "venue",
+  "country": "JP",
+  "status": "verified",
+  "sources": [
+    {
+      "url": "https://www.nap-camp.com/mag/66345",
+      "supports": "Pages listed in source_urls (checked by Gemini web and Maps search).",
+      "accessed": "2027-01-01"
+    }
+  ],
+  "verified_by": "Samin",
+  "verified_on": "2027-01-01",
+  "updated": "2027-01-01",
+  "name_en": "Ramen Hakkaisan",
+  "name_jp": "ラーメン 八海山",
+  "kind": "ramen",
+  "cluster_id": "c044",
+  "google_place_id": "ChIJb7KHQjefH2ARLtfBzIUS4xg",
+  "address_jp": "栃木県日光市鬼怒川温泉大原1403-11",
+  "lat": 36.823879,
+  "lng": 139.714966,
+  "coord_source": "gsi",
+  "nearest_hotel_ids": [
+    "kinugawa-hotel-mikazuki",
+    "kinugawa-park-hotels"
+  ],
+  "walk_min_from_hotel": null,
+  "price_band": "budget",
+  "hours_note": "Fri-Sat 11:00-14:30, 17:30-22:00; Sun 11:00-17:00",
+  "closed_days": "Mon|Tue|Wed|Thu",
+  "reservation_needed": "no",
+  "reservation_url": null,
+  "solo_friendly": true,
+  "vegetarian_option": null,
+  "anime_ids": [],
+  "why_pick": "Convenient weekend ramen shop right by Kinugawa Onsen Station for a quick hot bowl between trains.",
+  "map_url": "https://www.google.com/maps/search/?api=1&query=%E3%83%A9%E3%83%BC%E3%83%A1%E3%83%B3%20%E5%85%AB%E6%B5%B7%E5%B1%B1&query_place_id=ChIJb7KHQjefH2ARLtfBzIUS4xg"
+}

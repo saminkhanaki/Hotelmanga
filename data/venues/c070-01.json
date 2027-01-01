@@ -1,0 +1,40 @@
+{
+  "id": "c070-01",
+  "type": "venue",
+  "country": "JP",
+  "status": "verified",
+  "sources": [
+    {
+      "url": "https://s.tabelog.com/en/oita/A4402/A440202/44001457/",
+      "supports": "Pages listed in source_urls (checked by Gemini web and Maps search).",
+      "accessed": "2027-01-01"
+    }
+  ],
+  "verified_by": "Samin",
+  "verified_on": "2027-01-01",
+  "updated": "2027-01-01",
+  "name_en": "Ganso Beppu Ramen",
+  "name_jp": "元祖別府ラーメン",
+  "kind": "ramen",
+  "cluster_id": "c070",
+  "google_place_id": "ChIJJfca7dymRjUR_3jsGZKMzlM",
+  "address_jp": "大分県別府市北浜1-10-10",
+  "lat": 33.279301,
+  "lng": 131.504852,
+  "coord_source": "gsi",
+  "nearest_hotel_ids": [
+    "amane-resort-gahama",
+    "beppu-nagomitsuki"
+  ],
+  "walk_min_from_hotel": null,
+  "price_band": "budget",
+  "hours_note": "Mon-Tue, Thu-Sun 12:00-15:00",
+  "closed_days": "Wed",
+  "reservation_needed": "no",
+  "reservation_url": null,
+  "solo_friendly": true,
+  "vegetarian_option": null,
+  "anime_ids": [],
+  "why_pick": "Compact local ramen spot near Kitahama serving classic Beppu-style broth for a quick lunch.",
+  "map_url": "https://www.google.com/maps/search/?api=1&query=%E5%85%83%E7%A5%96%E5%88%A5%E5%BA%9C%E3%83%A9%E3%83%BC%E3%83%A1%E3%83%B3&query_place_id=ChIJJfca7dymRjUR_3jsGZKMzlM"
+}

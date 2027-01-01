@@ -1,0 +1,37 @@
+{
+  "id": "c055-001",
+  "type": "venue",
+  "country": "JP",
+  "status": "verified",
+  "sources": [
+    {
+      "url": "https://www.oshima-bussan.com/waka/",
+      "supports": "Pages listed in source_urls (checked by Gemini web and Maps search).",
+      "accessed": "2027-01-01"
+    }
+  ],
+  "verified_by": "Samin",
+  "verified_on": "2027-01-01",
+  "updated": "2027-01-01",
+  "name_en": "Restaurant Waka",
+  "name_jp": "わかの店",
+  "kind": "restaurant",
+  "cluster_id": "c055",
+  "google_place_id": null,
+  "address_jp": "東京都大島町元町1-4-7",
+  "lat": null,
+  "lng": null,
+  "coord_source": "none",
+  "nearest_hotel_ids": [],
+  "walk_min_from_hotel": null,
+  "price_band": "mid",
+  "hours_note": "Mon-Fri 11:00-15:30",
+  "closed_days": "Sat|Sun",
+  "reservation_needed": "no",
+  "reservation_url": null,
+  "solo_friendly": true,
+  "vegetarian_option": null,
+  "anime_ids": [],
+  "why_pick": "Coastal diner near Motomachi Port for an unhurried anime-trip lunch break.",
+  "map_url": "https://www.google.com/maps/search/?api=1&query=%E3%82%8F%E3%81%8B%E3%81%AE%E5%BA%97"
+}

@@ -1,0 +1,41 @@
+{
+  "id": "c050-ikeya-ikaho",
+  "type": "venue",
+  "country": "JP",
+  "status": "verified",
+  "sources": [
+    {
+      "url": "https://wa-gokoro.jp/news/tourism-japanese-hot-springs-1082/",
+      "supports": "Pages listed in source_urls (checked by Gemini web and Maps search).",
+      "accessed": "2027-01-01"
+    }
+  ],
+  "verified_by": "Samin",
+  "verified_on": "2027-01-01",
+  "updated": "2027-01-01",
+  "name_en": "Ikeya",
+  "name_jp": "手打ちそば いけや",
+  "kind": "restaurant",
+  "cluster_id": "c050",
+  "google_place_id": "ChIJp8lijYNjHmARdQdtT4zDRcY",
+  "address_jp": "群馬県渋川市伊香保町伊香保378-1",
+  "lat": 36.501846,
+  "lng": 138.92453,
+  "coord_source": "gsi",
+  "nearest_hotel_ids": [
+    "ikaho-onsen-kokuya",
+    "mimatsukan",
+    "hotel-kogure"
+  ],
+  "walk_min_from_hotel": null,
+  "price_band": "mid",
+  "hours_note": "Mon-Wed, Fri-Sun 11:00-15:00, 17:00-19:30",
+  "closed_days": "Thu",
+  "reservation_needed": "no",
+  "reservation_url": null,
+  "solo_friendly": true,
+  "vegetarian_option": null,
+  "anime_ids": [],
+  "why_pick": "Handmade soba restaurant near the stone steps offering tasting comparisons of freshly milled buckwheat noodles.",
+  "map_url": "https://www.google.com/maps/search/?api=1&query=%E6%89%8B%E6%89%93%E3%81%A1%E3%81%9D%E3%81%B0%20%E3%81%84%E3%81%91%E3%82%84&query_place_id=ChIJp8lijYNjHmARdQdtT4zDRcY"
+}

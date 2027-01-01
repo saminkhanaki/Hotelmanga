@@ -1,0 +1,40 @@
+{
+  "id": "c040-haikara-nisshintei",
+  "type": "venue",
+  "country": "JP",
+  "status": "verified",
+  "sources": [
+    {
+      "url": "http://www.hakone-yumoto.com/",
+      "supports": "Pages listed in source_urls (checked by Gemini web and Maps search).",
+      "accessed": "2027-01-01"
+    }
+  ],
+  "verified_by": "Samin",
+  "verified_on": "2027-01-01",
+  "updated": "2027-01-01",
+  "name_en": "Haikara Chinese Nisshintei",
+  "name_jp": "ハイカラ中華 日清亭",
+  "kind": "ramen",
+  "cluster_id": "c040",
+  "google_place_id": "ChIJ__9LzAqjGWARN_w8H08PQgc",
+  "address_jp": "神奈川県足柄下郡箱根町湯本703",
+  "lat": 35.23193,
+  "lng": 139.101532,
+  "coord_source": "gsi",
+  "nearest_hotel_ids": [
+    "hakone-suimeisou-hotel",
+    "posada-suimei"
+  ],
+  "walk_min_from_hotel": null,
+  "price_band": "budget",
+  "hours_note": "11:00-15:00, 17:00-20:00",
+  "closed_days": "Mon|Tue",
+  "reservation_needed": "no",
+  "reservation_url": null,
+  "solo_friendly": true,
+  "vegetarian_option": null,
+  "anime_ids": [],
+  "why_pick": "Long-running shop near the station serving housemade noodles and dumplings, great for a solo otaku meal between train transfers.",
+  "map_url": "https://www.google.com/maps/search/?api=1&query=%E3%83%8F%E3%82%A4%E3%82%AB%E3%83%A9%E4%B8%AD%E8%8F%AF%20%E6%97%A5%E6%B8%85%E4%BA%AD&query_place_id=ChIJ__9LzAqjGWARN_w8H08PQgc"
+}

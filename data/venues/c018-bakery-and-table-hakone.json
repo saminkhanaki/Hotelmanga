@@ -1,0 +1,38 @@
+{
+  "id": "c018-bakery-and-table-hakone",
+  "type": "venue",
+  "country": "JP",
+  "status": "verified",
+  "sources": [
+    {
+      "url": "http://www.bthjapan.com/",
+      "supports": "Pages listed in source_urls (checked by Gemini web and Maps search).",
+      "accessed": "2027-01-01"
+    }
+  ],
+  "verified_by": "Samin",
+  "verified_on": "2027-01-01",
+  "updated": "2027-01-01",
+  "name_en": "Bakery and Table Hakone",
+  "name_jp": "ベーカリー＆テーブル箱根",
+  "kind": "cafe",
+  "cluster_id": "c018",
+  "google_place_id": "ChIJ10rntXyYGWARz9ZcBQYInMg",
+  "address_jp": "神奈川県足柄下郡箱根町元箱根9-1",
+  "lat": 35.202366,
+  "lng": 139.031174,
+  "coord_source": "gsi",
+  "nearest_hotel_ids": [
+    "hakone-shichifukusou"
+  ],
+  "walk_min_from_hotel": null,
+  "price_band": "budget",
+  "hours_note": "Mon-Sun 09:00-17:00",
+  "reservation_needed": "no",
+  "reservation_url": null,
+  "solo_friendly": true,
+  "vegetarian_option": null,
+  "anime_ids": [],
+  "why_pick": "Multi-story lakeside bakery and cafe with footbath seating and panoramic views of Lake Ashi, ideal for an early morning coffee stop.",
+  "map_url": "https://www.google.com/maps/search/?api=1&query=%E3%83%99%E3%83%BC%E3%82%AB%E3%83%AA%E3%83%BC%EF%BC%86%E3%83%86%E3%83%BC%E3%83%96%E3%83%AB%E7%AE%B1%E6%A0%B9&query_place_id=ChIJ10rntXyYGWARz9ZcBQYInMg"
+}

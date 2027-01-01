@@ -1,0 +1,39 @@
+{
+  "id": "c061-005",
+  "type": "venue",
+  "country": "JP",
+  "status": "verified",
+  "sources": [
+    {
+      "url": "https://toppi-sushi-otaru.com/",
+      "supports": "Pages listed in source_urls (checked by Gemini web and Maps search).",
+      "accessed": "2027-01-01"
+    }
+  ],
+  "verified_by": "Samin",
+  "verified_on": "2027-01-01",
+  "updated": "2027-01-01",
+  "name_en": "Kaiten Sushi Toppi Otaru Canal Street",
+  "name_jp": "回転寿し とっぴー 小樽運河通店",
+  "kind": "conveyor-sushi",
+  "cluster_id": "c061",
+  "google_place_id": "ChIJD-Sac07gCl8R-vV5heC5gPs",
+  "address_jp": "北海道小樽市港町6-4",
+  "lat": 43.197392,
+  "lng": 141.004288,
+  "coord_source": "gsi",
+  "nearest_hotel_ids": [
+    "etchuya-ryokan",
+    "tabist-kaihorow-otaru"
+  ],
+  "walk_min_from_hotel": null,
+  "price_band": "mid",
+  "hours_note": "Mon-Sun 11:00-21:00",
+  "reservation_needed": "no",
+  "reservation_url": null,
+  "solo_friendly": true,
+  "vegetarian_option": null,
+  "anime_ids": [],
+  "why_pick": "Convenient canal-side conveyor sushi stop for flexible meal timing on a pilgrimage day.",
+  "map_url": "https://www.google.com/maps/search/?api=1&query=%E5%9B%9E%E8%BB%A2%E5%AF%BF%E3%81%97%20%E3%81%A8%E3%81%A3%E3%81%B4%E3%83%BC%20%E5%B0%8F%E6%A8%BD%E9%81%8B%E6%B2%B3%E9%80%9A%E5%BA%97&query_place_id=ChIJD-Sac07gCl8R-vV5heC5gPs"
+}

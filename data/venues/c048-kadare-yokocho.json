@@ -1,0 +1,40 @@
+{
+  "id": "c048-kadare-yokocho",
+  "type": "venue",
+  "country": "JP",
+  "status": "verified",
+  "sources": [
+    {
+      "url": "https://kadareyokocho-hirosaki.happytry.org/",
+      "supports": "Pages listed in source_urls (checked by Gemini web and Maps search).",
+      "accessed": "2027-01-01"
+    }
+  ],
+  "verified_by": "Samin",
+  "verified_on": "2027-01-01",
+  "updated": "2027-01-01",
+  "name_en": "Kadare Yokocho",
+  "name_jp": "かだれ横丁",
+  "kind": "izakaya",
+  "cluster_id": "c048",
+  "google_place_id": "ChIJwxTJh-kBm18Radh08PhhcRQ",
+  "address_jp": "青森県弘前市百石町2-1 弘前商事ビル1F",
+  "lat": 40.603596,
+  "lng": 140.472214,
+  "coord_source": "gsi",
+  "nearest_hotel_ids": [
+    "hirosaki-grand-hotel-bbh-hotel-group",
+    "asahi-sauna-capsule-inn-hirosaki",
+    "dormy-inn-hirosaki-natural-hot-spring"
+  ],
+  "walk_min_from_hotel": null,
+  "price_band": "mid",
+  "hours_note": "11:30-22:30",
+  "reservation_needed": "no",
+  "reservation_url": null,
+  "solo_friendly": true,
+  "vegetarian_option": null,
+  "anime_ids": [],
+  "why_pick": "Indoor yokocho food alley with multiple small counters serving Tsugaru local dishes and casual drinks.",
+  "map_url": "https://www.google.com/maps/search/?api=1&query=%E3%81%8B%E3%81%A0%E3%82%8C%E6%A8%AA%E4%B8%81&query_place_id=ChIJwxTJh-kBm18Radh08PhhcRQ"
+}

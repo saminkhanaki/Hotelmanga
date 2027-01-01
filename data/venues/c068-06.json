@@ -1,0 +1,42 @@
+{
+  "id": "c068-06",
+  "type": "venue",
+  "country": "JP",
+  "status": "verified",
+  "sources": [
+    {
+      "url": "https://tsumago.jp/eat/kozuchiya/",
+      "supports": "Pages listed in source_urls (checked by Gemini web and Maps search).",
+      "accessed": "2027-01-01"
+    },
+    {
+      "url": "https://nagiso.jp/topics/kozuchiya/",
+      "supports": "Pages listed in source_urls (checked by Gemini web and Maps search).",
+      "accessed": "2027-01-01"
+    }
+  ],
+  "verified_by": "Samin",
+  "verified_on": "2027-01-01",
+  "updated": "2027-01-01",
+  "name_en": "Kozuchiya",
+  "name_jp": "こづちや",
+  "kind": "cafe",
+  "cluster_id": "c068",
+  "google_place_id": "ChIJp7nFuOS3HGARNyt1KEIFkwg",
+  "address_jp": "長野県木曽郡南木曽町吾妻2179-3",
+  "lat": 35.565105,
+  "lng": 137.603958,
+  "coord_source": "gsi",
+  "nearest_hotel_ids": [],
+  "walk_min_from_hotel": null,
+  "price_band": "budget",
+  "hours_note": "Mon 13:00-16:00; Tue-Wed, Fri-Sun 11:00-16:00",
+  "closed_days": "Thu",
+  "reservation_needed": "recommended",
+  "reservation_url": null,
+  "solo_friendly": true,
+  "vegetarian_option": null,
+  "anime_ids": [],
+  "why_pick": "Renovated heritage cafe offering local snacks and small gifts, with advance notice for groups of five or more.",
+  "map_url": "https://www.google.com/maps/search/?api=1&query=%E3%81%93%E3%81%A5%E3%81%A1%E3%82%84&query_place_id=ChIJp7nFuOS3HGARNyt1KEIFkwg"
+}

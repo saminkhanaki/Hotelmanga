@@ -1,0 +1,38 @@
+{
+  "id": "c011-v015",
+  "type": "venue",
+  "country": "JP",
+  "status": "verified",
+  "sources": [
+    {
+      "url": "https://jiba.or.jp/",
+      "supports": "Pages listed in source_urls (checked by Gemini web and Maps search).",
+      "accessed": "2027-01-01"
+    }
+  ],
+  "verified_by": "Samin",
+  "verified_on": "2027-01-01",
+  "updated": "2027-01-01",
+  "name_en": "CHICHIBU BAR",
+  "name_jp": "チチブバル",
+  "kind": "bar",
+  "cluster_id": "c011",
+  "google_place_id": "ChIJHfaPdVjJHmARadRhWp272_U",
+  "address_jp": "埼玉県秩父市宮側町1-7",
+  "lat": 35.998589,
+  "lng": 139.085617,
+  "coord_source": "gsi",
+  "nearest_hotel_ids": [
+    "hotel-38114383"
+  ],
+  "walk_min_from_hotel": null,
+  "price_band": "mid",
+  "hours_note": "11:00-21:00",
+  "reservation_needed": "no",
+  "reservation_url": null,
+  "solo_friendly": true,
+  "vegetarian_option": null,
+  "anime_ids": [],
+  "why_pick": "Day-to-evening casual bar in Miyakawacho convenient for sampling local Chichibu drinks.",
+  "map_url": "https://www.google.com/maps/search/?api=1&query=%E3%83%81%E3%83%81%E3%83%96%E3%83%90%E3%83%AB&query_place_id=ChIJHfaPdVjJHmARadRhWp272_U"
+}

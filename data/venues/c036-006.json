@@ -1,0 +1,37 @@
+{
+  "id": "c036-006",
+  "type": "venue",
+  "country": "JP",
+  "status": "verified",
+  "sources": [
+    {
+      "url": "https://www.instagram.com/izakaya_sui_sui",
+      "supports": "Pages listed in source_urls (checked by Gemini web and Maps search).",
+      "accessed": "2027-01-01"
+    }
+  ],
+  "verified_by": "Samin",
+  "verified_on": "2027-01-01",
+  "updated": "2027-01-01",
+  "name_en": "Izakaya Sui Sui",
+  "name_jp": "IZAKAYA酔酔",
+  "kind": "izakaya",
+  "cluster_id": "c036",
+  "google_place_id": "ChIJJwCMRwDnHWARXeO2UZe5xdI",
+  "address_jp": "群馬県吾妻郡草津町草津433",
+  "lat": 36.622986,
+  "lng": 138.594788,
+  "coord_source": "gsi",
+  "nearest_hotel_ids": [],
+  "walk_min_from_hotel": null,
+  "price_band": "mid",
+  "hours_note": "Tue-Sat 17:00-23:00, Sun 15:00-23:00",
+  "closed_days": "Mon",
+  "reservation_needed": "recommended",
+  "reservation_url": null,
+  "solo_friendly": true,
+  "vegetarian_option": null,
+  "anime_ids": [],
+  "why_pick": "Compact local izakaya in central Kusatsu for quiet solo evening drinks.",
+  "map_url": "https://www.google.com/maps/search/?api=1&query=IZAKAYA%E9%85%94%E9%85%94&query_place_id=ChIJJwCMRwDnHWARXeO2UZe5xdI"
+}

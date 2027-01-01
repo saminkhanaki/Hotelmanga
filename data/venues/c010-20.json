@@ -1,0 +1,38 @@
+{
+  "id": "c010-20",
+  "type": "venue",
+  "country": "JP",
+  "status": "verified",
+  "sources": [
+    {
+      "url": "https://enoshima-seacandle.com/21days/",
+      "supports": "Pages listed in source_urls (checked by Gemini web and Maps search).",
+      "accessed": "2027-01-01"
+    }
+  ],
+  "verified_by": "Samin",
+  "verified_on": "2027-01-01",
+  "updated": "2027-01-01",
+  "name_en": "21days SOUVENIR(S) ENOSHIMA",
+  "name_jp": "21days SOUVENIR(S) ENOSHIMA",
+  "kind": "shop-otaku",
+  "cluster_id": "c010",
+  "google_place_id": "ChIJK6Y1peJPGGARgxhywXQNOUc",
+  "address_jp": "神奈川県藤沢市江の島2-3-28",
+  "lat": 35.299046,
+  "lng": 139.480179,
+  "coord_source": "gsi",
+  "nearest_hotel_ids": [
+    "iwamotoro-honkan"
+  ],
+  "walk_min_from_hotel": null,
+  "price_band": "budget",
+  "hours_note": "10:00-19:30",
+  "reservation_needed": "no",
+  "reservation_url": null,
+  "solo_friendly": null,
+  "vegetarian_option": null,
+  "anime_ids": [],
+  "why_pick": "Souvenir and lifestyle goods shop at the Enoshima Sea Candle complex offering local Enoshima-themed keepsakes and postcards.",
+  "map_url": "https://www.google.com/maps/search/?api=1&query=21days%20SOUVENIR(S)%20ENOSHIMA&query_place_id=ChIJK6Y1peJPGGARgxhywXQNOUc"
+}

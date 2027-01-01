@@ -1,0 +1,37 @@
+{
+  "id": "c054-14",
+  "type": "venue",
+  "country": "JP",
+  "status": "verified",
+  "sources": [
+    {
+      "url": "https://www.ichinohashi.co.jp/terrace.html",
+      "supports": "Pages listed in source_urls (checked by Gemini web and Maps search).",
+      "accessed": "2027-01-01"
+    }
+  ],
+  "verified_by": "Samin",
+  "verified_on": "2027-01-01",
+  "updated": "2027-01-01",
+  "name_en": "Tempu Terrace",
+  "name_jp": "天風テラス",
+  "kind": "cafe",
+  "cluster_id": "c054",
+  "google_place_id": null,
+  "address_jp": "和歌山県伊都郡高野町高野山53-3",
+  "lat": 34.213387,
+  "lng": 135.599976,
+  "coord_source": "gsi",
+  "nearest_hotel_ids": [],
+  "walk_min_from_hotel": null,
+  "price_band": "mid",
+  "hours_note": "Mon, Wed-Sun 11:00-15:00",
+  "closed_days": "Tue",
+  "reservation_needed": "no",
+  "reservation_url": null,
+  "solo_friendly": true,
+  "vegetarian_option": null,
+  "anime_ids": [],
+  "why_pick": "Terrace cafe with a view over the temple grounds.",
+  "map_url": "https://www.google.com/maps/search/?api=1&query=%E5%A4%A9%E9%A2%A8%E3%83%86%E3%83%A9%E3%82%B9"
+}

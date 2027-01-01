@@ -1,0 +1,42 @@
+{
+  "id": "c058-05",
+  "type": "venue",
+  "country": "JP",
+  "status": "verified",
+  "sources": [
+    {
+      "url": "https://pizza-lagita.com/",
+      "supports": "Pages listed in source_urls (checked by Gemini web and Maps search).",
+      "accessed": "2027-01-01"
+    },
+    {
+      "url": "https://nagi.or.jp/gourmet/",
+      "supports": "Pages listed in source_urls (checked by Gemini web and Maps search).",
+      "accessed": "2027-01-01"
+    }
+  ],
+  "verified_by": "Samin",
+  "verified_on": "2027-01-01",
+  "updated": "2027-01-01",
+  "name_en": "PIZZERIA La gita",
+  "name_jp": "PIZZERIA La gita",
+  "kind": "restaurant",
+  "cluster_id": "c058",
+  "google_place_id": "ChIJUxKE_4lJVDURBIHPRwytKRo",
+  "address_jp": "岡山県勝田郡奈義町豊沢438-1",
+  "lat": 35.124622,
+  "lng": 134.174881,
+  "coord_source": "gsi",
+  "nearest_hotel_ids": [],
+  "walk_min_from_hotel": null,
+  "price_band": "mid",
+  "hours_note": "Tue-Wed, Sun 11:30-15:00; Thu-Sat 11:30-15:00, 18:00-21:30",
+  "closed_days": "Mon",
+  "reservation_needed": "recommended",
+  "reservation_url": null,
+  "solo_friendly": true,
+  "vegetarian_option": null,
+  "anime_ids": [],
+  "why_pick": "Wood-fired pies in Toyosawa giving fans a dependable sit-down meal near Nagi MOCA.",
+  "map_url": "https://www.google.com/maps/search/?api=1&query=PIZZERIA%20La%20gita&query_place_id=ChIJUxKE_4lJVDURBIHPRwytKRo"
+}

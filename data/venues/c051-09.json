@@ -1,0 +1,38 @@
+{
+  "id": "c051-09",
+  "type": "venue",
+  "country": "JP",
+  "status": "verified",
+  "sources": [
+    {
+      "url": "https://www.kazurabashi.co.jp/lg_en/contents/",
+      "supports": "Pages listed in source_urls (checked by Gemini web and Maps search).",
+      "accessed": "2027-01-01"
+    }
+  ],
+  "verified_by": "Samin",
+  "verified_on": "2027-01-01",
+  "updated": "2027-01-01",
+  "name_en": "Iya Bijin",
+  "name_jp": "祖谷美人",
+  "kind": "restaurant",
+  "cluster_id": "c051",
+  "google_place_id": "ChIJy00-2i0nUjURd4LKVbP7BFE",
+  "address_jp": "徳島県三好市西祖谷山村善徳33-1",
+  "lat": 33.895092,
+  "lng": 133.845047,
+  "coord_source": "gsi",
+  "nearest_hotel_ids": [
+    "iya-onsen-hotel-kazurabashi"
+  ],
+  "walk_min_from_hotel": null,
+  "price_band": "premium",
+  "hours_note": "18:00-21:00",
+  "reservation_needed": "recommended",
+  "reservation_url": null,
+  "solo_friendly": true,
+  "vegetarian_option": null,
+  "anime_ids": [],
+  "why_pick": "Hearthside ayu and Iya soba meals that match traditional Taisho-era mountain aesthetics.",
+  "map_url": "https://www.google.com/maps/search/?api=1&query=%E7%A5%96%E8%B0%B7%E7%BE%8E%E4%BA%BA&query_place_id=ChIJy00-2i0nUjURd4LKVbP7BFE"
+}

@@ -1,0 +1,44 @@
+{
+  "id": "kyo-no-zen-kuruma-shijo-karasuma",
+  "type": "venue",
+  "country": "JP",
+  "status": "verified",
+  "sources": [
+    {
+      "url": "https://kyonozen-shijokarasuma.com/en_us/",
+      "supports": "Pages listed in source_urls (checked by Gemini web and Maps search).",
+      "accessed": "2027-01-01"
+    },
+    {
+      "url": "https://kyonozen-shijokarasuma.com/en_us/lunch/",
+      "supports": "Pages listed in source_urls (checked by Gemini web and Maps search).",
+      "accessed": "2027-01-01"
+    }
+  ],
+  "verified_by": "Samin",
+  "verified_on": "2027-01-01",
+  "updated": "2027-01-01",
+  "name_en": "Kyo-no-Zen Kuruma Shijo Karasuma",
+  "name_jp": "京の膳 くるま 四条烏丸店",
+  "kind": "izakaya",
+  "cluster_id": "c014",
+  "google_place_id": "ChIJhfNcIKYIAWAR7Rh6QK_MRl4",
+  "address_jp": "〒600-8083 京都府京都市下京区西前町372",
+  "lat": 35.001652,
+  "lng": 135.762543,
+  "coord_source": "gsi",
+  "nearest_hotel_ids": [
+    "hotel-check-in-shijokarasuma",
+    "toyoko-inn-kyoto-shijo-karasuma"
+  ],
+  "walk_min_from_hotel": null,
+  "price_band": "mid",
+  "hours_note": "Mon-Sun 17:00-23:00",
+  "reservation_needed": "recommended",
+  "reservation_url": null,
+  "solo_friendly": true,
+  "vegetarian_option": null,
+  "anime_ids": [],
+  "why_pick": "Atmospheric izakaya housed in a Taisho-era townhouse serving Kyoto-style seasonal dishes and Kagura chicken shabu-shabu.",
+  "map_url": "https://www.google.com/maps/search/?api=1&query=%E4%BA%AC%E3%81%AE%E8%86%B3%20%E3%81%8F%E3%82%8B%E3%81%BE%20%E5%9B%9B%E6%9D%A1%E7%83%8F%E4%B8%B8%E5%BA%97&query_place_id=ChIJhfNcIKYIAWAR7Rh6QK_MRl4"
+}

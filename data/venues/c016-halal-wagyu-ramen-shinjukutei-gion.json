@@ -1,0 +1,40 @@
+{
+  "id": "c016-halal-wagyu-ramen-shinjukutei-gion",
+  "type": "venue",
+  "country": "JP",
+  "status": "verified",
+  "sources": [
+    {
+      "url": "https://www.halal-shinjukutei.com/gion-kyoto",
+      "supports": "Pages listed in source_urls (checked by Gemini web and Maps search).",
+      "accessed": "2027-01-01"
+    }
+  ],
+  "verified_by": "Samin",
+  "verified_on": "2027-01-01",
+  "updated": "2027-01-01",
+  "name_en": "Halal Wagyu Ramen Shinjuku-tei Gion Kyoto",
+  "name_jp": "ハラール和牛ラーメン新宿亭 祇園京都",
+  "kind": "ramen",
+  "cluster_id": "c016",
+  "google_place_id": "ChIJUcA4RI8JAWARw-P1pE5aX0w",
+  "address_jp": "京都府京都市東山区祇園町北側288 四条通祇園ビル B1F D区画",
+  "lat": 35.004135,
+  "lng": 135.776825,
+  "coord_source": "gsi",
+  "nearest_hotel_ids": [
+    "hiz-hotel-gion-shirakawa",
+    "gion-ryokan-karaku"
+  ],
+  "walk_min_from_hotel": null,
+  "price_band": "mid",
+  "hours_note": "12:00-21:00",
+  "closed_days": "Wed",
+  "reservation_needed": "no",
+  "reservation_url": null,
+  "solo_friendly": true,
+  "vegetarian_option": null,
+  "anime_ids": [],
+  "why_pick": "Convenient basement ramen shop in Gion offering halal-certified wagyu bowls for travelers with dietary needs.",
+  "map_url": "https://www.google.com/maps/search/?api=1&query=%E3%83%8F%E3%83%A9%E3%83%BC%E3%83%AB%E5%92%8C%E7%89%9B%E3%83%A9%E3%83%BC%E3%83%A1%E3%83%B3%E6%96%B0%E5%AE%BF%E4%BA%AD%20%E7%A5%87%E5%9C%92%E4%BA%AC%E9%83%BD&query_place_id=ChIJUcA4RI8JAWARw-P1pE5aX0w"
+}

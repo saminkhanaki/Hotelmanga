@@ -1,0 +1,44 @@
+{
+  "id": "c043-v07",
+  "type": "venue",
+  "country": "JP",
+  "status": "verified",
+  "sources": [
+    {
+      "url": "https://ippuku.co/",
+      "supports": "Pages listed in source_urls (checked by Gemini web and Maps search).",
+      "accessed": "2027-01-01"
+    },
+    {
+      "url": "https://retty.me/area/PRE03/ARE257/SUB25701/STAN826/",
+      "supports": "Pages listed in source_urls (checked by Gemini web and Maps search).",
+      "accessed": "2027-01-01"
+    }
+  ],
+  "verified_by": "Samin",
+  "verified_on": "2027-01-01",
+  "updated": "2027-01-01",
+  "name_en": "Wami Ajidokoro Ippuku",
+  "name_jp": "和海味処いっぷく",
+  "kind": "izakaya",
+  "cluster_id": "c043",
+  "google_place_id": "ChIJNc4QSoXZhV8Re3qlfV56PV8",
+  "address_jp": "岩手県下閉伊郡山田町中央町6-17",
+  "lat": 39.467487,
+  "lng": 141.952148,
+  "coord_source": "gsi",
+  "nearest_hotel_ids": [],
+  "walk_min_from_hotel": null,
+  "price_band": "mid",
+  "hours_note": "17:00-22:00",
+  "closed_days": "Mon",
+  "reservation_needed": "recommended",
+  "reservation_url": null,
+  "solo_friendly": true,
+  "vegetarian_option": null,
+  "anime_ids": [
+    "suzume"
+  ],
+  "why_pick": "Well-known Sanriku seafood izakaya ideal for evening drinks and local fish after a day at Orikasa Station.",
+  "map_url": "https://www.google.com/maps/search/?api=1&query=%E5%92%8C%E6%B5%B7%E5%91%B3%E5%87%A6%E3%81%84%E3%81%A3%E3%81%B7%E3%81%8F&query_place_id=ChIJNc4QSoXZhV8Re3qlfV56PV8"
+}

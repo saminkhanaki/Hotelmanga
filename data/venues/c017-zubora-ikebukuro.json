@@ -1,0 +1,37 @@
+{
+  "id": "c017-zubora-ikebukuro",
+  "type": "venue",
+  "country": "JP",
+  "status": "verified",
+  "sources": [
+    {
+      "url": "http://www.hotpepper.jp/strJ000145585/",
+      "supports": "Pages listed in source_urls (checked by Gemini web and Maps search).",
+      "accessed": "2027-01-01"
+    }
+  ],
+  "verified_by": "Samin",
+  "verified_on": "2027-01-01",
+  "updated": "2027-01-01",
+  "name_en": "Sakaba Zubora",
+  "name_jp": "酒場 ずぼら",
+  "kind": "izakaya",
+  "cluster_id": "c017",
+  "google_place_id": "ChIJmaW8uWiNGGARNLjs_bRfSa8",
+  "address_jp": "東京都豊島区東池袋１丁目２３−１１ 小野ビル",
+  "lat": 35.729259,
+  "lng": 139.716064,
+  "coord_source": "gsi",
+  "nearest_hotel_ids": [],
+  "walk_min_from_hotel": null,
+  "price_band": "mid",
+  "hours_note": "11:00-14:30, 17:00-22:30",
+  "closed_days": "Sun",
+  "reservation_needed": "no",
+  "reservation_url": null,
+  "solo_friendly": true,
+  "vegetarian_option": null,
+  "anime_ids": [],
+  "why_pick": "Old-school Tokyo tavern in Higashi-Ikebukuro offering lunch sets and evening izakaya plates.",
+  "map_url": "https://www.google.com/maps/search/?api=1&query=%E9%85%92%E5%A0%B4%20%E3%81%9A%E3%81%BC%E3%82%89&query_place_id=ChIJmaW8uWiNGGARNLjs_bRfSa8"
+}

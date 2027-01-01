@@ -1,0 +1,44 @@
+{
+  "id": "c010-04",
+  "type": "venue",
+  "country": "JP",
+  "status": "verified",
+  "sources": [
+    {
+      "url": "http://tobiccho.com/shops/tobiccho",
+      "supports": "Pages listed in source_urls (checked by Gemini web and Maps search).",
+      "accessed": "2027-01-01"
+    },
+    {
+      "url": "https://www.timeout.com/tokyo/things-to-do/enoshima-things-to-do-attractions-restaurants-cafes-shops",
+      "supports": "Pages listed in source_urls (checked by Gemini web and Maps search).",
+      "accessed": "2027-01-01"
+    }
+  ],
+  "verified_by": "Samin",
+  "verified_on": "2027-01-01",
+  "updated": "2027-01-01",
+  "name_en": "Tobiccho Main Branch",
+  "name_jp": "とびっちょ 本店",
+  "kind": "restaurant",
+  "cluster_id": "c010",
+  "google_place_id": "ChIJKz4R-ONOGGARQwQw-m-ogEM",
+  "address_jp": "神奈川県藤沢市江の島1-6-7",
+  "lat": 35.301357,
+  "lng": 139.482269,
+  "coord_source": "gsi",
+  "nearest_hotel_ids": [
+    "iwamotoro-honkan",
+    "enoshima-hotel"
+  ],
+  "walk_min_from_hotel": null,
+  "price_band": "mid",
+  "hours_note": "11:00-20:00 (Sat-Sun 11:00-20:30)",
+  "reservation_needed": "no",
+  "reservation_url": null,
+  "solo_friendly": null,
+  "vegetarian_option": null,
+  "anime_ids": [],
+  "why_pick": "Enoshima's iconic shirasu-don (whitebait rice bowl) restaurant featured in countless Shonan pilgrimage guides.",
+  "map_url": "https://www.google.com/maps/search/?api=1&query=%E3%81%A8%E3%81%B3%E3%81%A3%E3%81%A1%E3%82%87%20%E6%9C%AC%E5%BA%97&query_place_id=ChIJKz4R-ONOGGARQwQw-m-ogEM"
+}

@@ -1,0 +1,40 @@
+{
+  "id": "c040-dosukoi-chachacha",
+  "type": "venue",
+  "country": "JP",
+  "status": "verified",
+  "sources": [
+    {
+      "url": "https://www.instagram.com/dosukoichachacha/",
+      "supports": "Pages listed in source_urls (checked by Gemini web and Maps search).",
+      "accessed": "2027-01-01"
+    }
+  ],
+  "verified_by": "Samin",
+  "verified_on": "2027-01-01",
+  "updated": "2027-01-01",
+  "name_en": "DOSUKOI Chachacha in coco-Hakone",
+  "name_jp": "DOSUKOI茶茶茶 in coco-Hakone",
+  "kind": "cafe",
+  "cluster_id": "c040",
+  "google_place_id": "ChIJ2Y42gRyjGWARmUg7nLMeSlY",
+  "address_jp": "神奈川県足柄下郡箱根町湯本475-8",
+  "lat": 35.230171,
+  "lng": 139.100952,
+  "coord_source": "gsi",
+  "nearest_hotel_ids": [
+    "hakone-hotel-kajikaso",
+    "hakoneyumoto-onsen-yaeikan"
+  ],
+  "walk_min_from_hotel": null,
+  "price_band": "budget",
+  "hours_note": "Wed/Sat 11:00-19:00, Fri 15:00-19:00",
+  "closed_days": "Mon|Tue|Thu|Sun",
+  "reservation_needed": "no",
+  "reservation_url": null,
+  "solo_friendly": true,
+  "vegetarian_option": null,
+  "anime_ids": [],
+  "why_pick": "Quirky, high-rated local tea and cafe spot tucked in Yumoto that makes a memorable detour between shopping street stops.",
+  "map_url": "https://www.google.com/maps/search/?api=1&query=DOSUKOI%E8%8C%B6%E8%8C%B6%E8%8C%B6%20in%20coco-Hakone&query_place_id=ChIJ2Y42gRyjGWARmUg7nLMeSlY"
+}

@@ -1,0 +1,36 @@
+{
+  "id": "c005-akihabara-gamers",
+  "type": "venue",
+  "country": "JP",
+  "status": "verified",
+  "sources": [
+    {
+      "url": "https://www.gamers.co.jp/",
+      "supports": "Pages listed in source_urls (checked by Gemini web and Maps search).",
+      "accessed": "2027-01-01"
+    }
+  ],
+  "verified_by": "Samin",
+  "verified_on": "2027-01-01",
+  "updated": "2027-01-01",
+  "name_en": "Akihabara Gamers",
+  "name_jp": "AKIHABARAゲーマーズ本店",
+  "kind": "shop-otaku",
+  "cluster_id": "c005",
+  "google_place_id": "ChIJS6eXQB2MGGAR9W0Xk2Q7B3Y",
+  "address_jp": "東京都千代田区外神田1丁目14-7",
+  "lat": 35.698284,
+  "lng": 139.771698,
+  "coord_source": "gsi",
+  "nearest_hotel_ids": [],
+  "walk_min_from_hotel": null,
+  "price_band": "mid",
+  "hours_note": "Mon-Fri 10:00-22:00; Sat-Sun 10:00-21:00",
+  "reservation_needed": "no",
+  "reservation_url": null,
+  "solo_friendly": true,
+  "vegetarian_option": null,
+  "anime_ids": [],
+  "why_pick": "Station-front specialty store for light novels, idol/voice-actor media, and anime character goods.",
+  "map_url": "https://www.google.com/maps/search/?api=1&query=AKIHABARA%E3%82%B2%E3%83%BC%E3%83%9E%E3%83%BC%E3%82%BA%E6%9C%AC%E5%BA%97&query_place_id=ChIJS6eXQB2MGGAR9W0Xk2Q7B3Y"
+}

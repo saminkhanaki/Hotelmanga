@@ -1,0 +1,39 @@
+{
+  "id": "c040-hakone-no-ichi",
+  "type": "venue",
+  "country": "JP",
+  "status": "verified",
+  "sources": [
+    {
+      "url": "https://www.hakonenavi.jp/spot/1139",
+      "supports": "Pages listed in source_urls (checked by Gemini web and Maps search).",
+      "accessed": "2027-01-01"
+    }
+  ],
+  "verified_by": "Samin",
+  "verified_on": "2027-01-01",
+  "updated": "2027-01-01",
+  "name_en": "Hakone-no-ichi",
+  "name_jp": "箱根の市",
+  "kind": "shop-otaku",
+  "cluster_id": "c040",
+  "google_place_id": "ChIJ1yakFHWjGWARD9f1BXLI-Rs",
+  "address_jp": "神奈川県足柄下郡箱根町湯本707",
+  "lat": 35.236618,
+  "lng": 139.104691,
+  "coord_source": "gsi",
+  "nearest_hotel_ids": [
+    "hakone-suimeisou-hotel",
+    "yumoto-station-hotel-mirahakone"
+  ],
+  "walk_min_from_hotel": null,
+  "price_band": "budget",
+  "hours_note": "09:00-20:00",
+  "reservation_needed": "no",
+  "reservation_url": null,
+  "solo_friendly": true,
+  "vegetarian_option": null,
+  "anime_ids": [],
+  "why_pick": "Station souvenir market where anime travelers can pick up regional character goods, snacks, and local crafts right before hopping on the Romancecar.",
+  "map_url": "https://www.google.com/maps/search/?api=1&query=%E7%AE%B1%E6%A0%B9%E3%81%AE%E5%B8%82&query_place_id=ChIJ1yakFHWjGWARD9f1BXLI-Rs"
+}

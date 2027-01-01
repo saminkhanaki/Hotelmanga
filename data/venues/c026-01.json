@@ -1,0 +1,41 @@
+{
+  "id": "c026-01",
+  "type": "venue",
+  "country": "JP",
+  "status": "verified",
+  "sources": [
+    {
+      "url": "http://www.aji1000.co.jp/",
+      "supports": "Pages listed in source_urls (checked by Gemini web and Maps search).",
+      "accessed": "2027-01-01"
+    },
+    {
+      "url": "https://retty.me/area/PRE43/LCAT5/CAT290/city/43441/",
+      "supports": "Pages listed in source_urls (checked by Gemini web and Maps search).",
+      "accessed": "2027-01-01"
+    }
+  ],
+  "verified_by": "Samin",
+  "verified_on": "2027-01-01",
+  "updated": "2027-01-01",
+  "name_en": "Ajisen Ramen Mifune",
+  "name_jp": "味千ラーメン 御船店",
+  "kind": "ramen",
+  "cluster_id": "c026",
+  "google_place_id": "ChIJcT-MY1TtQDUR7xAALi6v61I",
+  "address_jp": "熊本県上益城郡御船町辺田見364-2",
+  "lat": 32.710094,
+  "lng": 130.800919,
+  "coord_source": "gsi",
+  "nearest_hotel_ids": [],
+  "walk_min_from_hotel": null,
+  "price_band": "budget",
+  "hours_note": "11:00-14:00, 17:30-21:30",
+  "reservation_needed": "no",
+  "reservation_url": null,
+  "solo_friendly": true,
+  "vegetarian_option": null,
+  "anime_ids": [],
+  "why_pick": "Casual Kumamoto tonkotsu ramen chain right near Brook Statue for a quick post-pilgrimage bowl.",
+  "map_url": "https://www.google.com/maps/search/?api=1&query=%E5%91%B3%E5%8D%83%E3%83%A9%E3%83%BC%E3%83%A1%E3%83%B3%20%E5%BE%A1%E8%88%B9%E5%BA%97&query_place_id=ChIJcT-MY1TtQDUR7xAALi6v61I"
+}

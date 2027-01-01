@@ -1,0 +1,36 @@
+{
+  "id": "c063-09",
+  "type": "venue",
+  "country": "JP",
+  "status": "verified",
+  "sources": [
+    {
+      "url": "https://www.instagram.com/kitchen087/",
+      "supports": "Pages listed in source_urls (checked by Gemini web and Maps search).",
+      "accessed": "2027-01-01"
+    }
+  ],
+  "verified_by": "Samin",
+  "verified_on": "2027-01-01",
+  "updated": "2027-01-01",
+  "name_en": "Kitchen Ohana",
+  "kind": "cafe",
+  "cluster_id": "c063",
+  "google_place_id": "ChIJfQHL_TYTHGARdzbaQW_bkzQ",
+  "address_jp": "山梨県北杜市高根町箕輪新町1140",
+  "lat": 35.841522,
+  "lng": 138.434464,
+  "coord_source": "gsi",
+  "nearest_hotel_ids": [],
+  "walk_min_from_hotel": null,
+  "price_band": "budget",
+  "hours_note": "Wed-Sat 12:00-17:00",
+  "closed_days": "Mon|Tue|Sun",
+  "reservation_needed": "no",
+  "reservation_url": null,
+  "solo_friendly": true,
+  "vegetarian_option": null,
+  "anime_ids": [],
+  "why_pick": "Neighborhood cafe in Takane offering an informal afternoon stop.",
+  "map_url": "https://www.google.com/maps/search/?api=1&query=Kitchen%20Ohana&query_place_id=ChIJfQHL_TYTHGARdzbaQW_bkzQ"
+}

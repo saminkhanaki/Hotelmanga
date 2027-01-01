@@ -1,0 +1,38 @@
+{
+  "id": "c009-kanokoya",
+  "type": "venue",
+  "country": "JP",
+  "status": "verified",
+  "sources": [
+    {
+      "url": "https://www.kanokoya.com/",
+      "supports": "Pages listed in source_urls (checked by Gemini web and Maps search).",
+      "accessed": "2027-01-01"
+    }
+  ],
+  "verified_by": "Samin",
+  "verified_on": "2027-01-01",
+  "updated": "2027-01-01",
+  "name_en": "Kanokoya",
+  "kind": "cafe",
+  "cluster_id": "c009",
+  "google_place_id": "ChIJkbZJU-SgAmARE-tKSP0EQNQ",
+  "address_jp": "岐阜県飛騨市古川町弐之町3-1",
+  "lat": 36.233913,
+  "lng": 137.187805,
+  "coord_source": "gsi",
+  "nearest_hotel_ids": [
+    "hida-tomoe-hotel"
+  ],
+  "walk_min_from_hotel": null,
+  "price_band": "budget",
+  "hours_note": "Tue-Sat 09:00-17:00",
+  "closed_days": "Mon, Sun",
+  "reservation_needed": "no",
+  "reservation_url": null,
+  "solo_friendly": true,
+  "vegetarian_option": null,
+  "anime_ids": [],
+  "why_pick": "Beloved morning-to-afternoon cafe on Ninomachi for coffee and a break between Your Name. photo spots.",
+  "map_url": "https://www.google.com/maps/search/?api=1&query=Kanokoya&query_place_id=ChIJkbZJU-SgAmARE-tKSP0EQNQ"
+}

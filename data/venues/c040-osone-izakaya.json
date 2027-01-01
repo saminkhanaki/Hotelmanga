@@ -1,0 +1,40 @@
+{
+  "id": "c040-osone-izakaya",
+  "type": "venue",
+  "country": "JP",
+  "status": "verified",
+  "sources": [
+    {
+      "url": "https://s.tabelog.com/en/kanagawa/A1401/A140103/R7864/rstLst/izakaya",
+      "supports": "Pages listed in source_urls (checked by Gemini web and Maps search).",
+      "accessed": "2027-01-01"
+    }
+  ],
+  "verified_by": "Samin",
+  "verified_on": "2027-01-01",
+  "updated": "2027-01-01",
+  "name_en": "Osone Izakaya",
+  "name_jp": "おおそね",
+  "kind": "izakaya",
+  "cluster_id": "c040",
+  "google_place_id": "ChIJq6oDM3WjGWARF-jm37LswDc",
+  "address_jp": "神奈川県足柄下郡箱根町湯本703",
+  "lat": 35.23193,
+  "lng": 139.101532,
+  "coord_source": "gsi",
+  "nearest_hotel_ids": [
+    "hakone-suimeisou-hotel",
+    "posada-suimei"
+  ],
+  "walk_min_from_hotel": null,
+  "price_band": "budget",
+  "hours_note": "17:00-20:30",
+  "closed_days": "Wed|Thu",
+  "reservation_needed": "no",
+  "reservation_url": null,
+  "solo_friendly": true,
+  "vegetarian_option": null,
+  "anime_ids": [],
+  "why_pick": "Casual, budget-friendly station-side izakaya suited for unwinding with simple drinks and plates after evening onsen time.",
+  "map_url": "https://www.google.com/maps/search/?api=1&query=%E3%81%8A%E3%81%8A%E3%81%9D%E3%81%AD&query_place_id=ChIJq6oDM3WjGWARF-jm37LswDc"
+}

@@ -1,0 +1,40 @@
+{
+  "id": "c027-20",
+  "type": "venue",
+  "country": "JP",
+  "status": "verified",
+  "sources": [
+    {
+      "url": "https://www.donguri-sora.com/",
+      "supports": "Pages listed in source_urls (checked by Gemini web and Maps search).",
+      "accessed": "2027-01-01"
+    }
+  ],
+  "verified_by": "Samin",
+  "verified_on": "2027-01-01",
+  "updated": "2027-01-01",
+  "name_en": "Donguri Republic JR Gate Tower",
+  "name_jp": "どんぐり共和国 JRゲートタワー店",
+  "kind": "shop-otaku",
+  "cluster_id": "c027",
+  "google_place_id": "ChIJR_Bj9-d2A2ARmdvPRbrYM1s",
+  "address_jp": "愛知県名古屋市中村区名駅1-1-3 JRゲートタワー1F",
+  "lat": 35.171558,
+  "lng": 136.883072,
+  "coord_source": "gsi",
+  "nearest_hotel_ids": [],
+  "walk_min_from_hotel": null,
+  "price_band": "mid",
+  "hours_note": "10:00-20:00",
+  "reservation_needed": "no",
+  "reservation_url": null,
+  "solo_friendly": true,
+  "vegetarian_option": null,
+  "anime_ids": [
+    "my-neighbor-totoro",
+    "princess-mononoke",
+    "spirited-away"
+  ],
+  "why_pick": "Official Studio Ghibli store at Nagoya Station for fans who want extra Totoro and Mononoke merch before or after visiting Nagakute.",
+  "map_url": "https://www.google.com/maps/search/?api=1&query=%E3%81%A9%E3%82%93%E3%81%90%E3%82%8A%E5%85%B1%E5%92%8C%E5%9B%BD%20JR%E3%82%B2%E3%83%BC%E3%83%88%E3%82%BF%E3%83%AF%E3%83%BC%E5%BA%97&query_place_id=ChIJR_Bj9-d2A2ARmdvPRbrYM1s"
+}

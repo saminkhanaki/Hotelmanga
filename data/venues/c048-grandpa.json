@@ -1,0 +1,41 @@
+{
+  "id": "c048-grandpa",
+  "type": "venue",
+  "country": "JP",
+  "status": "verified",
+  "sources": [
+    {
+      "url": "https://m.facebook.com/Pub-Grandpa-%E3%83%91%E3%83%96-%E3%82%B0%E3%83%A9%E3%83%B3%E3%83%91-164654996935665/",
+      "supports": "Pages listed in source_urls (checked by Gemini web and Maps search).",
+      "accessed": "2027-01-01"
+    }
+  ],
+  "verified_by": "Samin",
+  "verified_on": "2027-01-01",
+  "updated": "2027-01-01",
+  "name_en": "Grandpa",
+  "name_jp": "パブ グランパ",
+  "kind": "bar",
+  "cluster_id": "c048",
+  "google_place_id": "ChIJr8CvNekBm18Re3PwBPgq2Ag",
+  "address_jp": "青森県弘前市土手町66-12",
+  "lat": 40.600407,
+  "lng": 140.473434,
+  "coord_source": "gsi",
+  "nearest_hotel_ids": [
+    "asahi-sauna-capsule-inn-hirosaki",
+    "smile-hotel-hirosaki",
+    "hotel-hyper-hills-hirosaki-bbh-hotel-group"
+  ],
+  "walk_min_from_hotel": null,
+  "price_band": "mid",
+  "hours_note": "17:00-24:00",
+  "closed_days": "Sun",
+  "reservation_needed": "no",
+  "reservation_url": null,
+  "solo_friendly": true,
+  "vegetarian_option": null,
+  "anime_ids": [],
+  "why_pick": "Long-running Dotemachi pub welcoming solo guests with drinks and casual pub plates.",
+  "map_url": "https://www.google.com/maps/search/?api=1&query=%E3%83%91%E3%83%96%20%E3%82%B0%E3%83%A9%E3%83%B3%E3%83%91&query_place_id=ChIJr8CvNekBm18Re3PwBPgq2Ag"
+}

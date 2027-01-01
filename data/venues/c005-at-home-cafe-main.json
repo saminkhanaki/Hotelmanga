@@ -1,0 +1,41 @@
+{
+  "id": "c005-at-home-cafe-main",
+  "type": "venue",
+  "country": "JP",
+  "status": "verified",
+  "sources": [
+    {
+      "url": "https://www.maidcafe-athome.com/links",
+      "supports": "Pages listed in source_urls (checked by Gemini web and Maps search).",
+      "accessed": "2027-01-01"
+    },
+    {
+      "url": "https://thestandardjapan.com/guide/akihabara-travel-guide",
+      "supports": "Pages listed in source_urls (checked by Gemini web and Maps search).",
+      "accessed": "2027-01-01"
+    }
+  ],
+  "verified_by": "Samin",
+  "verified_on": "2027-01-01",
+  "updated": "2027-01-01",
+  "name_en": "at-home cafe Akihabara Main",
+  "name_jp": "あっとほぉーむカフェ 秋葉原本店",
+  "kind": "maid-cafe",
+  "cluster_id": "c005",
+  "google_place_id": "ChIJFw0-qR2MGGARK8G9zFZx69w",
+  "address_jp": "東京都千代田区外神田1丁目11-4 ミツワビル3-7F",
+  "lat": 35.699604,
+  "lng": 139.770737,
+  "coord_source": "gsi",
+  "nearest_hotel_ids": [],
+  "walk_min_from_hotel": null,
+  "price_band": "mid",
+  "hours_note": "Mon-Fri 11:00-21:20; Sat-Sun 10:00-21:20",
+  "reservation_needed": "no",
+  "reservation_url": null,
+  "solo_friendly": true,
+  "vegetarian_option": null,
+  "anime_ids": [],
+  "why_pick": "Long-running flagship Akihabara maid cafe across five floors with English menus and clear, beginner-friendly pricing.",
+  "map_url": "https://www.google.com/maps/search/?api=1&query=%E3%81%82%E3%81%A3%E3%81%A8%E3%81%BB%E3%81%89%E3%83%BC%E3%82%80%E3%82%AB%E3%83%95%E3%82%A7%20%E7%A7%8B%E8%91%89%E5%8E%9F%E6%9C%AC%E5%BA%97&query_place_id=ChIJFw0-qR2MGGARK8G9zFZx69w"
+}

@@ -1,0 +1,43 @@
+{
+  "id": "c024-ogata-syouten",
+  "type": "venue",
+  "country": "JP",
+  "status": "verified",
+  "sources": [
+    {
+      "url": "https://ogata-syouten.jimdofree.com/",
+      "supports": "Pages listed in source_urls (checked by Gemini web and Maps search).",
+      "accessed": "2027-01-01"
+    },
+    {
+      "url": "https://retty.me/area/PRE36/LCAT9/city/362027720053/",
+      "supports": "Pages listed in source_urls (checked by Gemini web and Maps search).",
+      "accessed": "2027-01-01"
+    }
+  ],
+  "verified_by": "Samin",
+  "verified_on": "2027-01-01",
+  "updated": "2027-01-01",
+  "name_en": "Ogata-syouten",
+  "name_jp": "おがた商店",
+  "kind": "shop-otaku",
+  "cluster_id": "c024",
+  "google_place_id": "ChIJlaMnU0ZhUzURM0JznWZkUnM",
+  "address_jp": "徳島県鳴門市鳴門町土佐泊浦字福池65-6",
+  "lat": 34.232246,
+  "lng": 134.637192,
+  "coord_source": "gsi",
+  "nearest_hotel_ids": [
+    "naruto-grand-hotel"
+  ],
+  "walk_min_from_hotel": null,
+  "price_band": "budget",
+  "hours_note": "Mon-Sun 9:00-17:00",
+  "reservation_needed": "no",
+  "reservation_url": null,
+  "solo_friendly": true,
+  "vegetarian_option": null,
+  "anime_ids": [],
+  "why_pick": "Souvenir and snack shop right under the Naruto Bridge where you can pick up local gifts and quick Tokushima ramen.",
+  "map_url": "https://www.google.com/maps/search/?api=1&query=%E3%81%8A%E3%81%8C%E3%81%9F%E5%95%86%E5%BA%97&query_place_id=ChIJlaMnU0ZhUzURM0JznWZkUnM"
+}

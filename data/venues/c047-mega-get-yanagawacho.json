@@ -1,0 +1,36 @@
+{
+  "id": "c047-mega-get-yanagawacho",
+  "type": "venue",
+  "country": "JP",
+  "status": "verified",
+  "sources": [
+    {
+      "url": "http://texas-hakodate.jp/tenant/megaget.html",
+      "supports": "Pages listed in source_urls (checked by Gemini web and Maps search).",
+      "accessed": "2027-01-01"
+    }
+  ],
+  "verified_by": "Samin",
+  "verified_on": "2027-01-01",
+  "updated": "2027-01-01",
+  "name_en": "Mega Get",
+  "name_jp": "メガゲット",
+  "kind": "arcade",
+  "cluster_id": "c047",
+  "google_place_id": "ChIJ08xbwnb0nl8RACdel6-BtIo",
+  "address_jp": "北海道函館市梁川町9-3",
+  "lat": 41.789299,
+  "lng": 140.74382,
+  "coord_source": "gsi",
+  "nearest_hotel_ids": [],
+  "walk_min_from_hotel": null,
+  "price_band": "budget",
+  "hours_note": "10:00-24:00",
+  "reservation_needed": "no",
+  "reservation_url": null,
+  "solo_friendly": true,
+  "vegetarian_option": null,
+  "anime_ids": [],
+  "why_pick": "Late-night crane game and amusement arcade in central Hakodate for winning anime prize figures and plushies.",
+  "map_url": "https://www.google.com/maps/search/?api=1&query=%E3%83%A1%E3%82%AC%E3%82%B2%E3%83%83%E3%83%88&query_place_id=ChIJ08xbwnb0nl8RACdel6-BtIo"
+}

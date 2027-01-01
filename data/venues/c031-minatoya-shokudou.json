@@ -1,0 +1,38 @@
+{
+  "id": "c031-minatoya-shokudou",
+  "type": "venue",
+  "country": "JP",
+  "status": "verified",
+  "sources": [
+    {
+      "url": "https://oterastay.com/area/minobu/food/",
+      "supports": "Pages listed in source_urls (checked by Gemini web and Maps search).",
+      "accessed": "2027-01-01"
+    }
+  ],
+  "verified_by": "Samin",
+  "verified_on": "2027-01-01",
+  "updated": "2027-01-01",
+  "name_en": "Minatoya Shokudou",
+  "name_jp": "みなとや食堂",
+  "kind": "restaurant",
+  "cluster_id": "c031",
+  "google_place_id": "ChIJBdbXqe7qG2ARvuoatIX6Mfw",
+  "address_jp": "山梨県南巨摩郡身延町身延3647",
+  "lat": null,
+  "lng": null,
+  "coord_source": "none",
+  "nearest_hotel_ids": [
+    "yamadaya-hotel"
+  ],
+  "walk_min_from_hotel": null,
+  "price_band": "budget",
+  "hours_note": "11:00-15:00",
+  "reservation_needed": "no",
+  "reservation_url": null,
+  "solo_friendly": true,
+  "vegetarian_option": null,
+  "anime_ids": [],
+  "why_pick": "A casual, no-frills daytime diner in the Minobusan temple approach area serving comforting Japanese staples.",
+  "map_url": "https://www.google.com/maps/search/?api=1&query=%E3%81%BF%E3%81%AA%E3%81%A8%E3%82%84%E9%A3%9F%E5%A0%82&query_place_id=ChIJBdbXqe7qG2ARvuoatIX6Mfw"
+}

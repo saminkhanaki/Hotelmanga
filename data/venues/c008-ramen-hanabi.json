@@ -1,0 +1,37 @@
+{
+  "id": "c008-ramen-hanabi",
+  "type": "venue",
+  "country": "JP",
+  "status": "verified",
+  "sources": [
+    {
+      "url": "https://ramenhanabi.studio.site/",
+      "supports": "Pages listed in source_urls (checked by Gemini web and Maps search).",
+      "accessed": "2027-01-01"
+    }
+  ],
+  "verified_by": "Samin",
+  "verified_on": "2027-01-01",
+  "updated": "2027-01-01",
+  "name_en": "Ramen Hanabi",
+  "name_jp": "らーめん花び",
+  "kind": "ramen",
+  "cluster_id": "c008",
+  "google_place_id": "ChIJJ3S-X-5FGGAR8ncBp__Ex4M",
+  "address_jp": "〒248-0016 神奈川県鎌倉市長谷1丁目2-5",
+  "lat": 35.313782,
+  "lng": 139.54068,
+  "coord_source": "gsi",
+  "nearest_hotel_ids": [],
+  "walk_min_from_hotel": null,
+  "price_band": "budget",
+  "hours_note": "11:30-15:00, 18:00-21:00 (Sat to 21:30)",
+  "closed_days": "Mon|Tue",
+  "reservation_needed": "no",
+  "reservation_url": null,
+  "solo_friendly": true,
+  "vegetarian_option": null,
+  "anime_ids": [],
+  "why_pick": "Casual ramen shop a short walk from Hase Station for a quick hot bowl after visiting the Slam Dunk crossing.",
+  "map_url": "https://www.google.com/maps/search/?api=1&query=%E3%82%89%E3%83%BC%E3%82%81%E3%82%93%E8%8A%B1%E3%81%B3&query_place_id=ChIJJ3S-X-5FGGAR8ncBp__Ex4M"
+}

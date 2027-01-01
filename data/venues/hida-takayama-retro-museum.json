@@ -1,0 +1,38 @@
+{
+  "id": "hida-takayama-retro-museum",
+  "type": "venue",
+  "country": "JP",
+  "status": "verified",
+  "sources": [
+    {
+      "url": "https://retromuseum.jp/",
+      "supports": "Official museum site and Maps listing verify address and hours",
+      "accessed": "2027-01-01"
+    }
+  ],
+  "verified_by": "Samin",
+  "verified_on": "2027-01-01",
+  "updated": "2027-01-01",
+  "name_en": "Hida Takayama Retro Museum",
+  "kind": "arcade",
+  "cluster_id": "c002",
+  "google_place_id": "ChIJg5TjDKO7AmARi_2VPbxE2xE",
+  "address_jp": "岐阜県高山市神明町4丁目7",
+  "lat": 36.139313,
+  "lng": 137.259796,
+  "coord_source": "gsi",
+  "nearest_hotel_ids": [
+    "hotel-alpha-one-takayama",
+    "honjin-hiranoya-kofukan"
+  ],
+  "walk_min_from_hotel": 8,
+  "price_band": "budget",
+  "hours_note": "daytime until late afternoon",
+  "reservation_needed": "no",
+  "reservation_url": null,
+  "solo_friendly": true,
+  "vegetarian_option": null,
+  "anime_ids": [],
+  "why_pick": "Nostalgic Showa-era attraction with retro displays and old-school games.",
+  "map_url": "https://www.google.com/maps/search/?api=1&query=Hida%20Takayama%20Retro%20Museum&query_place_id=ChIJg5TjDKO7AmARi_2VPbxE2xE"
+}

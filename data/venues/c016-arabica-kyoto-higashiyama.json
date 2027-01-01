@@ -1,0 +1,39 @@
+{
+  "id": "c016-arabica-kyoto-higashiyama",
+  "type": "venue",
+  "country": "JP",
+  "status": "verified",
+  "sources": [
+    {
+      "url": "https://arabica.com/en/location/arabica-kyoto-higashiyama/",
+      "supports": "Pages listed in source_urls (checked by Gemini web and Maps search).",
+      "accessed": "2027-01-01"
+    }
+  ],
+  "verified_by": "Samin",
+  "verified_on": "2027-01-01",
+  "updated": "2027-01-01",
+  "name_en": "% ARABICA Kyoto Higashiyama",
+  "name_jp": "アラビカ 京都東山",
+  "kind": "cafe",
+  "cluster_id": "c016",
+  "google_place_id": "ChIJnW0DdsUIAWAROy9GuxW9QVI",
+  "address_jp": "京都府京都市東山区星野町87-5",
+  "lat": 34.99831,
+  "lng": 135.778214,
+  "coord_source": "gsi",
+  "nearest_hotel_ids": [
+    "hotel-yuraku-kyo-yasaka",
+    "gion-ryokan-q-beh"
+  ],
+  "walk_min_from_hotel": null,
+  "price_band": "budget",
+  "hours_note": "09:00-18:00",
+  "reservation_needed": "no",
+  "reservation_url": null,
+  "solo_friendly": true,
+  "vegetarian_option": null,
+  "anime_ids": [],
+  "why_pick": "Iconic minimalist coffee stand near Yasaka Pagoda that pairs well with a scenic Higashiyama photo walk.",
+  "map_url": "https://www.google.com/maps/search/?api=1&query=%E3%82%A2%E3%83%A9%E3%83%93%E3%82%AB%20%E4%BA%AC%E9%83%BD%E6%9D%B1%E5%B1%B1&query_place_id=ChIJnW0DdsUIAWAROy9GuxW9QVI"
+}

@@ -1,0 +1,40 @@
+{
+  "id": "c070-02",
+  "type": "venue",
+  "country": "JP",
+  "status": "verified",
+  "sources": [
+    {
+      "url": "http://ramentei-1ban.net/",
+      "supports": "Pages listed in source_urls (checked by Gemini web and Maps search).",
+      "accessed": "2027-01-01"
+    }
+  ],
+  "verified_by": "Samin",
+  "verified_on": "2027-01-01",
+  "updated": "2027-01-01",
+  "name_en": "Beppu Reimen Ichiban",
+  "name_jp": "別府冷麺一番",
+  "kind": "ramen",
+  "cluster_id": "c070",
+  "google_place_id": "ChIJ0TrDgsKmRjURA6_6Nb60aUM",
+  "address_jp": "大分県別府市中央町8-31",
+  "lat": 33.277214,
+  "lng": 131.501465,
+  "coord_source": "gsi",
+  "nearest_hotel_ids": [
+    "hotel-beppu-pastoral",
+    "rex-hotel-beppu"
+  ],
+  "walk_min_from_hotel": null,
+  "price_band": "budget",
+  "hours_note": "Mon-Sat 11:00-15:00",
+  "closed_days": "Sun",
+  "reservation_needed": "no",
+  "reservation_url": null,
+  "solo_friendly": true,
+  "vegetarian_option": null,
+  "anime_ids": [],
+  "why_pick": "Well-known downtown noodle shop specializing in chewy Beppu cold noodles in savory dashi broth.",
+  "map_url": "https://www.google.com/maps/search/?api=1&query=%E5%88%A5%E5%BA%9C%E5%86%B7%E9%BA%BA%E4%B8%80%E7%95%AA&query_place_id=ChIJ0TrDgsKmRjURA6_6Nb60aUM"
+}

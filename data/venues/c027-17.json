@@ -1,0 +1,41 @@
+{
+  "id": "c027-17",
+  "type": "venue",
+  "country": "JP",
+  "status": "verified",
+  "sources": [
+    {
+      "url": "https://ghibli-park.jp/shop/",
+      "supports": "Pages listed in source_urls (checked by Gemini web and Maps search).",
+      "accessed": "2027-01-01"
+    }
+  ],
+  "verified_by": "Samin",
+  "verified_on": "2027-01-01",
+  "updated": "2027-01-01",
+  "name_en": "Shop Adventurous Flying Squadron",
+  "name_jp": "冒険飛行団",
+  "kind": "shop-otaku",
+  "cluster_id": "c027",
+  "google_place_id": "ChIJv0eZh-tnA2ARG3BfSjRp8Tw",
+  "address_jp": "愛知県長久手市茨ケ廻間乙1533-1 ジブリの大倉庫内",
+  "lat": null,
+  "lng": null,
+  "coord_source": "none",
+  "nearest_hotel_ids": [],
+  "walk_min_from_hotel": null,
+  "price_band": "mid",
+  "hours_note": "Weekdays 10:30-17:00, Weekends 09:30-17:00",
+  "closed_days": "Tue",
+  "reservation_needed": "no",
+  "reservation_url": null,
+  "solo_friendly": true,
+  "vegetarian_option": null,
+  "anime_ids": [
+    "my-neighbor-totoro",
+    "princess-mononoke",
+    "spirited-away"
+  ],
+  "why_pick": "Flagship souvenir shop inside Ghibli's Grand Warehouse packed with exclusive park merch, plushies, and art books.",
+  "map_url": "https://www.google.com/maps/search/?api=1&query=%E5%86%92%E9%99%BA%E9%A3%9B%E8%A1%8C%E5%9B%A3&query_place_id=ChIJv0eZh-tnA2ARG3BfSjRp8Tw"
+}

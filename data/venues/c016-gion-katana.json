@@ -1,0 +1,39 @@
+{
+  "id": "c016-gion-katana",
+  "type": "venue",
+  "country": "JP",
+  "status": "verified",
+  "sources": [
+    {
+      "url": "https://www.gionkatana.jp/",
+      "supports": "Pages listed in source_urls (checked by Gemini web and Maps search).",
+      "accessed": "2027-01-01"
+    }
+  ],
+  "verified_by": "Samin",
+  "verified_on": "2027-01-01",
+  "updated": "2027-01-01",
+  "name_en": "Gion Katana",
+  "name_jp": "ぎおん刀",
+  "kind": "izakaya",
+  "cluster_id": "c016",
+  "google_place_id": "ChIJVTJQYHYJAWARqxEu5iaitxM",
+  "address_jp": "京都府京都市東山区元吉町69-2",
+  "lat": 35.00565,
+  "lng": 135.773514,
+  "coord_source": "gsi",
+  "nearest_hotel_ids": [
+    "hiz-hotel-gion-shirakawa",
+    "gion-ryokan-karaku"
+  ],
+  "walk_min_from_hotel": null,
+  "price_band": "mid",
+  "hours_note": "12:00-16:00, 17:00-23:00",
+  "reservation_needed": "recommended",
+  "reservation_url": null,
+  "solo_friendly": true,
+  "vegetarian_option": null,
+  "anime_ids": [],
+  "why_pick": "Stylish Gion izakaya near Shirakawa offering small plates and drinks for a relaxed evening dinner.",
+  "map_url": "https://www.google.com/maps/search/?api=1&query=%E3%81%8E%E3%81%8A%E3%82%93%E5%88%80&query_place_id=ChIJVTJQYHYJAWARqxEu5iaitxM"
+}

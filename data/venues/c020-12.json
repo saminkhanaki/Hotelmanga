@@ -1,0 +1,38 @@
+{
+  "id": "c020-12",
+  "type": "venue",
+  "country": "JP",
+  "status": "verified",
+  "sources": [
+    {
+      "url": "https://shingeki-hita.com/spot/021.html",
+      "supports": "Pages listed in source_urls (checked by Gemini web and Maps search).",
+      "accessed": "2027-01-01"
+    }
+  ],
+  "verified_by": "Samin",
+  "verified_on": "2027-01-01",
+  "updated": "2027-01-01",
+  "name_en": "Attack on Hita Cafe",
+  "name_jp": "進撃の日田カフェ",
+  "kind": "themed-cafe",
+  "cluster_id": "c020",
+  "google_place_id": "ChIJn5rg0MFrQTURrjjcF3AnFSY",
+  "address_jp": "大分県日田市中央1丁目1-16",
+  "lat": 33.318569,
+  "lng": 130.936493,
+  "coord_source": "gsi",
+  "nearest_hotel_ids": [],
+  "walk_min_from_hotel": null,
+  "price_band": "budget",
+  "hours_note": "10:00-18:00",
+  "reservation_needed": "no",
+  "reservation_url": null,
+  "solo_friendly": true,
+  "vegetarian_option": null,
+  "anime_ids": [
+    "attack-on-titan"
+  ],
+  "why_pick": "Official Attack on Titan cafe a 3-minute walk from Hita Station with character sleeve drinks, photo spots, and collab goods.",
+  "map_url": "https://www.google.com/maps/search/?api=1&query=%E9%80%B2%E6%92%83%E3%81%AE%E6%97%A5%E7%94%B0%E3%82%AB%E3%83%95%E3%82%A7&query_place_id=ChIJn5rg0MFrQTURrjjcF3AnFSY"
+}

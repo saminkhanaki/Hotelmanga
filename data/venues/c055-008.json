@@ -1,0 +1,37 @@
+{
+  "id": "c055-008",
+  "type": "venue",
+  "country": "JP",
+  "status": "verified",
+  "sources": [
+    {
+      "url": "https://www.youhoumaru.com/",
+      "supports": "Pages listed in source_urls (checked by Gemini web and Maps search).",
+      "accessed": "2027-01-01"
+    }
+  ],
+  "verified_by": "Samin",
+  "verified_on": "2027-01-01",
+  "updated": "2027-01-01",
+  "name_en": "Sushi Youhoumaru",
+  "name_jp": "寿し洋芳丸",
+  "kind": "restaurant",
+  "cluster_id": "c055",
+  "google_place_id": null,
+  "address_jp": "東京都大島町岡田60",
+  "lat": null,
+  "lng": null,
+  "coord_source": "none",
+  "nearest_hotel_ids": [],
+  "walk_min_from_hotel": null,
+  "price_band": "mid",
+  "hours_note": "Mon-Sun 11:00-15:00, 17:00-21:00",
+  "closed_days": "Mon",
+  "reservation_needed": "recommended",
+  "reservation_url": null,
+  "solo_friendly": true,
+  "vegetarian_option": null,
+  "anime_ids": [],
+  "why_pick": "Sit-down sushi stop by Okada Port for a hearty coastal meal on an anime pilgrimage.",
+  "map_url": "https://www.google.com/maps/search/?api=1&query=%E5%AF%BF%E3%81%97%E6%B4%8B%E8%8A%B3%E4%B8%B8"
+}

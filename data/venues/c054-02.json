@@ -1,0 +1,37 @@
+{
+  "id": "c054-02",
+  "type": "venue",
+  "country": "JP",
+  "status": "verified",
+  "sources": [
+    {
+      "url": "https://instagram.com/koyasan.cafe.marutaka",
+      "supports": "Pages listed in source_urls (checked by Gemini web and Maps search).",
+      "accessed": "2027-01-01"
+    }
+  ],
+  "verified_by": "Samin",
+  "verified_on": "2027-01-01",
+  "updated": "2027-01-01",
+  "name_en": "Cafe & Izakaya Marutaka",
+  "name_jp": "カフェ＆居酒屋 まるたか",
+  "kind": "izakaya",
+  "cluster_id": "c054",
+  "google_place_id": null,
+  "address_jp": "和歌山県伊都郡高野町高野山756 レジデンス松岡",
+  "lat": 34.21159,
+  "lng": 135.578796,
+  "coord_source": "gsi",
+  "nearest_hotel_ids": [],
+  "walk_min_from_hotel": null,
+  "price_band": "mid",
+  "hours_note": "Mon-Fri 11:30-15:00, 17:30-21:00",
+  "closed_days": "Sat|Sun",
+  "reservation_needed": "no",
+  "reservation_url": null,
+  "solo_friendly": true,
+  "vegetarian_option": null,
+  "anime_ids": [],
+  "why_pick": "Casual izakaya and cafe on the main street of the temple town.",
+  "map_url": "https://www.google.com/maps/search/?api=1&query=%E3%82%AB%E3%83%95%E3%82%A7%EF%BC%86%E5%B1%85%E9%85%92%E5%B1%8B%20%E3%81%BE%E3%82%8B%E3%81%9F%E3%81%8B"
+}

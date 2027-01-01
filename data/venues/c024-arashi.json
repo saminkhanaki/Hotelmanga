@@ -1,0 +1,37 @@
+{
+  "id": "c024-arashi",
+  "type": "venue",
+  "country": "JP",
+  "status": "verified",
+  "sources": [
+    {
+      "url": "http://www.arashi-naruto.co.jp/",
+      "supports": "Pages listed in source_urls (checked by Gemini web and Maps search).",
+      "accessed": "2027-01-01"
+    }
+  ],
+  "verified_by": "Samin",
+  "verified_on": "2027-01-01",
+  "updated": "2027-01-01",
+  "name_en": "Arashi",
+  "name_jp": "味処 あらし",
+  "kind": "restaurant",
+  "cluster_id": "c024",
+  "google_place_id": "ChIJFRu2vJVlUzURnrxDCTVuYyU",
+  "address_jp": "徳島県鳴門市撫養町大桑島北ノ浜51-1",
+  "lat": 34.189278,
+  "lng": 134.603821,
+  "coord_source": "gsi",
+  "nearest_hotel_ids": [],
+  "walk_min_from_hotel": null,
+  "price_band": "mid",
+  "hours_note": "Mon-Tue, Thu-Sun 11:00-21:00",
+  "closed_days": "Wed",
+  "reservation_needed": "no",
+  "reservation_url": null,
+  "solo_friendly": true,
+  "vegetarian_option": null,
+  "anime_ids": [],
+  "why_pick": "Famous local fish joint serving morning-catch sashimi and seafood bowls; popular with solo travelers and groups.",
+  "map_url": "https://www.google.com/maps/search/?api=1&query=%E5%91%B3%E5%87%A6%20%E3%81%82%E3%82%89%E3%81%97&query_place_id=ChIJFRu2vJVlUzURnrxDCTVuYyU"
+}

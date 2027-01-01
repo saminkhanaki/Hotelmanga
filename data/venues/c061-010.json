@@ -1,0 +1,43 @@
+{
+  "id": "c061-010",
+  "type": "venue",
+  "country": "JP",
+  "status": "verified",
+  "sources": [
+    {
+      "url": "https://how-art-you.jp/",
+      "supports": "Pages listed in source_urls (checked by Gemini web and Maps search).",
+      "accessed": "2027-01-01"
+    },
+    {
+      "url": "https://otaru.mypl.net/shop/00000383646/",
+      "supports": "Pages listed in source_urls (checked by Gemini web and Maps search).",
+      "accessed": "2027-01-01"
+    }
+  ],
+  "verified_by": "Samin",
+  "verified_on": "2027-01-01",
+  "updated": "2027-01-01",
+  "name_en": "How Art You OTARU",
+  "name_jp": "How Art You OTARU",
+  "kind": "cafe",
+  "cluster_id": "c061",
+  "google_place_id": "ChIJo6JVO8bhCl8R3JNZwXUTge8",
+  "address_jp": "北海道小樽市堺町2-14 KAKUMARU堂 2階",
+  "lat": 43.195522,
+  "lng": 141.003235,
+  "coord_source": "gsi",
+  "nearest_hotel_ids": [
+    "tabist-kaihorow-otaru"
+  ],
+  "walk_min_from_hotel": null,
+  "price_band": "budget",
+  "hours_note": "Mon-Sun 10:30-17:30",
+  "reservation_needed": "no",
+  "reservation_url": null,
+  "solo_friendly": true,
+  "vegetarian_option": null,
+  "anime_ids": [],
+  "why_pick": "Art-focused Sakaimachi cafe and gallery space for a visual reset between stops.",
+  "map_url": "https://www.google.com/maps/search/?api=1&query=How%20Art%20You%20OTARU&query_place_id=ChIJo6JVO8bhCl8R3JNZwXUTge8"
+}

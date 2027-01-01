@@ -1,0 +1,36 @@
+{
+  "id": "c062-09",
+  "type": "venue",
+  "country": "JP",
+  "status": "verified",
+  "sources": [
+    {
+      "url": "https://tabelog.com/en/nagano/A2006/A200603/20019505/",
+      "supports": "Pages listed in source_urls (checked by Gemini web and Maps search).",
+      "accessed": "2027-01-01"
+    }
+  ],
+  "verified_by": "Samin",
+  "verified_on": "2027-01-01",
+  "updated": "2027-01-01",
+  "name_en": "Hirano Ya",
+  "name_jp": "ひらのや",
+  "kind": "cafe",
+  "cluster_id": "c062",
+  "google_place_id": null,
+  "address_jp": "長野県飯田市通り町1-12",
+  "lat": null,
+  "lng": null,
+  "coord_source": "none",
+  "nearest_hotel_ids": [],
+  "walk_min_from_hotel": null,
+  "price_band": "mid",
+  "hours_note": "Mon-Sat 11:00-21:30; Sun 11:00-18:00",
+  "reservation_needed": "no",
+  "reservation_url": null,
+  "solo_friendly": true,
+  "vegetarian_option": null,
+  "anime_ids": [],
+  "why_pick": "A renovated traditional-house cafe in central Iida popular for waffles, bread, and cakes.",
+  "map_url": "https://www.google.com/maps/search/?api=1&query=%E3%81%B2%E3%82%89%E3%81%AE%E3%82%84"
+}

@@ -1,0 +1,38 @@
+{
+  "id": "michiya-sushi-okimuraya",
+  "type": "venue",
+  "country": "JP",
+  "status": "verified",
+  "sources": [
+    {
+      "url": "https://n149400.gorp.jp/",
+      "supports": "Listing confirms address and split lunch/dinner hours",
+      "accessed": "2027-01-01"
+    }
+  ],
+  "verified_by": "Samin",
+  "verified_on": "2027-01-01",
+  "updated": "2027-01-01",
+  "name_en": "Michiya Sushi Okimuraya",
+  "kind": "restaurant",
+  "cluster_id": "c002",
+  "google_place_id": "ChIJtQYUXte6AmARMCR4_9tmsp4",
+  "address_jp": "岐阜県高山市相生町25",
+  "lat": 36.142445,
+  "lng": 137.257156,
+  "coord_source": "gsi",
+  "nearest_hotel_ids": [
+    "hotel-alpha-one-takayama",
+    "honjin-hiranoya-kofukan"
+  ],
+  "walk_min_from_hotel": 5,
+  "price_band": "mid",
+  "hours_note": "lunch and dinner",
+  "reservation_needed": "recommended",
+  "reservation_url": null,
+  "solo_friendly": true,
+  "vegetarian_option": null,
+  "anime_ids": [],
+  "why_pick": "Traditional sushi restaurant near central Takayama for lunch or dinner.",
+  "map_url": "https://www.google.com/maps/search/?api=1&query=Michiya%20Sushi%20Okimuraya&query_place_id=ChIJtQYUXte6AmARMCR4_9tmsp4"
+}

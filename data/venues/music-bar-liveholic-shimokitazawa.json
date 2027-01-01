@@ -1,0 +1,38 @@
+{
+  "id": "music-bar-liveholic-shimokitazawa",
+  "type": "venue",
+  "country": "JP",
+  "status": "verified",
+  "sources": [
+    {
+      "url": "https://bar-rockaholic.jp/shimokita/",
+      "supports": "Pages listed in source_urls (checked by Gemini web and Maps search).",
+      "accessed": "2027-01-01"
+    }
+  ],
+  "verified_by": "Samin",
+  "verified_on": "2027-01-01",
+  "updated": "2027-01-01",
+  "name_en": "Music Bar LIVEHOLIC Shimokitazawa",
+  "name_jp": "Music Bar LIVEHOLIC 下北沢",
+  "kind": "bar",
+  "cluster_id": "c007",
+  "google_place_id": "ChIJSwA4O2rzGGARtc32odqr0nE",
+  "address_jp": "東京都世田谷区北沢2-6-5",
+  "lat": 35.661591,
+  "lng": 139.669006,
+  "coord_source": "gsi",
+  "nearest_hotel_ids": [
+    "mustard-hotel-shimokitazawa"
+  ],
+  "walk_min_from_hotel": null,
+  "price_band": "mid",
+  "hours_note": "Mon-Sun 19:00-04:00",
+  "reservation_needed": "no",
+  "reservation_url": null,
+  "solo_friendly": true,
+  "vegetarian_option": null,
+  "anime_ids": [],
+  "why_pick": "Late-night rock and music bar in Shimokitazawa capturing the live-music energy featured in local anime.",
+  "map_url": "https://www.google.com/maps/search/?api=1&query=Music%20Bar%20LIVEHOLIC%20%E4%B8%8B%E5%8C%97%E6%B2%A2&query_place_id=ChIJSwA4O2rzGGARtc32odqr0nE"
+}

@@ -1,0 +1,42 @@
+{
+  "id": "c028-05",
+  "type": "venue",
+  "country": "JP",
+  "status": "verified",
+  "sources": [
+    {
+      "url": "https://aso-chigira.wixsite.com/home",
+      "supports": "Pages listed in source_urls (checked by Gemini web and Maps search).",
+      "accessed": "2027-01-01"
+    },
+    {
+      "url": "https://retty.me/area/PRE43/LCAT1/CAT350/city/43428/",
+      "supports": "Pages listed in source_urls (checked by Gemini web and Maps search).",
+      "accessed": "2027-01-01"
+    }
+  ],
+  "verified_by": "Samin",
+  "verified_on": "2027-01-01",
+  "updated": "2027-01-01",
+  "name_en": "Chigira",
+  "name_jp": "お食事処 ちぎら",
+  "kind": "izakaya",
+  "cluster_id": "c028",
+  "google_place_id": "ChIJsRSn41_XQDURE7yKHuSgdhs",
+  "address_jp": "熊本県阿蘇郡高森町高森1978-1",
+  "lat": 32.820675,
+  "lng": 131.130829,
+  "coord_source": "gsi",
+  "nearest_hotel_ids": [],
+  "walk_min_from_hotel": null,
+  "price_band": "mid",
+  "hours_note": "Mon 11:00-14:00, Thu-Sun 11:00-14:00 18:00-21:30",
+  "closed_days": "Tue|Wed",
+  "reservation_needed": "no",
+  "reservation_url": null,
+  "solo_friendly": true,
+  "vegetarian_option": null,
+  "anime_ids": [],
+  "why_pick": "Casual local diner and izakaya near Takamori Station for hearty set meals and evening plates.",
+  "map_url": "https://www.google.com/maps/search/?api=1&query=%E3%81%8A%E9%A3%9F%E4%BA%8B%E5%87%A6%20%E3%81%A1%E3%81%8E%E3%82%89&query_place_id=ChIJsRSn41_XQDURE7yKHuSgdhs"
+}

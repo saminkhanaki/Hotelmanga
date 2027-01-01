@@ -1,0 +1,42 @@
+{
+  "id": "c054-12",
+  "type": "venue",
+  "country": "JP",
+  "status": "verified",
+  "sources": [
+    {
+      "url": "https://yumekoya-seikeiin.com/",
+      "supports": "Pages listed in source_urls (checked by Gemini web and Maps search).",
+      "accessed": "2027-01-01"
+    },
+    {
+      "url": "https://tabelog.com/en/wakayama/A3001/A300103/30011567/",
+      "supports": "Pages listed in source_urls (checked by Gemini web and Maps search).",
+      "accessed": "2027-01-01"
+    }
+  ],
+  "verified_by": "Samin",
+  "verified_on": "2027-01-01",
+  "updated": "2027-01-01",
+  "name_en": "Terakafe Seikeiin",
+  "name_jp": "寺カフェ 清浄心院",
+  "kind": "cafe",
+  "cluster_id": "c054",
+  "google_place_id": null,
+  "address_jp": "和歌山県伊都郡高野町高野山293",
+  "lat": 34.21159,
+  "lng": 135.578796,
+  "coord_source": "gsi",
+  "nearest_hotel_ids": [],
+  "walk_min_from_hotel": null,
+  "price_band": "mid",
+  "hours_note": "Mon-Tue, Thu-Sun 11:00-15:00",
+  "closed_days": "Wed",
+  "reservation_needed": "recommended",
+  "reservation_url": null,
+  "solo_friendly": true,
+  "vegetarian_option": null,
+  "anime_ids": [],
+  "why_pick": "Temple cafe inside a Koyasan lodging temple.",
+  "map_url": "https://www.google.com/maps/search/?api=1&query=%E5%AF%BA%E3%82%AB%E3%83%95%E3%82%A7%20%E6%B8%85%E6%B5%84%E5%BF%83%E9%99%A2"
+}

@@ -1,0 +1,37 @@
+{
+  "id": "c035-16",
+  "type": "venue",
+  "country": "JP",
+  "status": "verified",
+  "sources": [
+    {
+      "url": "https://www.instagram.com/zip_2123",
+      "supports": "Pages listed in source_urls (checked by Gemini web and Maps search).",
+      "accessed": "2027-01-01"
+    }
+  ],
+  "verified_by": "Samin",
+  "verified_on": "2027-01-01",
+  "updated": "2027-01-01",
+  "name_en": "TAVERN ZiP",
+  "name_jp": "TAVERN ZiP（BAR）",
+  "kind": "bar",
+  "cluster_id": "c035",
+  "google_place_id": "ChIJ1S07USvdGGARrrTrW_e72uo",
+  "address_jp": "埼玉県所沢市松葉町3-8 S-Kビル1F",
+  "lat": 35.806381,
+  "lng": 139.457275,
+  "coord_source": "gsi",
+  "nearest_hotel_ids": [],
+  "walk_min_from_hotel": null,
+  "price_band": "mid",
+  "hours_note": "Mon-Tue/Thu-Sun 20:00-02:00",
+  "closed_days": "Wed",
+  "reservation_needed": "no",
+  "reservation_url": null,
+  "solo_friendly": true,
+  "vegetarian_option": null,
+  "anime_ids": [],
+  "why_pick": "Casual late-night bar in Matsubacho, a short Seibu Line hop from Kotesashi.",
+  "map_url": "https://www.google.com/maps/search/?api=1&query=TAVERN%20ZiP%EF%BC%88BAR%EF%BC%89&query_place_id=ChIJ1S07USvdGGARrrTrW_e72uo"
+}

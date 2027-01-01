@@ -1,0 +1,38 @@
+{
+  "id": "sushi-sho-takayama",
+  "type": "venue",
+  "country": "JP",
+  "status": "verified",
+  "sources": [
+    {
+      "url": "https://www.google.com/maps/place//data=!4m2!3m1!1s0x6002bad91edc59d1:0xab819eefa1f33153",
+      "supports": "Maps listing verifies address and evening hours",
+      "accessed": "2027-01-01"
+    }
+  ],
+  "verified_by": "Samin",
+  "verified_on": "2027-01-01",
+  "updated": "2027-01-01",
+  "name_en": "Sushi Sho",
+  "kind": "restaurant",
+  "cluster_id": "c002",
+  "google_place_id": "ChIJ0VncHtm6AmARUzHzoe-egas",
+  "address_jp": "岐阜県高山市八軒町2丁目67-2",
+  "lat": 36.138912,
+  "lng": 137.256088,
+  "coord_source": "gsi",
+  "nearest_hotel_ids": [
+    "honjin-hiranoya-kachoan",
+    "honjin-hiranoya-kofukan"
+  ],
+  "walk_min_from_hotel": 5,
+  "price_band": "mid",
+  "hours_note": "evenings until late",
+  "reservation_needed": "recommended",
+  "reservation_url": null,
+  "solo_friendly": true,
+  "vegetarian_option": null,
+  "anime_ids": [],
+  "why_pick": "Evening sushi stop in central Takayama for a sit-down meal.",
+  "map_url": "https://www.google.com/maps/search/?api=1&query=Sushi%20Sho&query_place_id=ChIJ0VncHtm6AmARUzHzoe-egas"
+}

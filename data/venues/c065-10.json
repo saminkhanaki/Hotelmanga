@@ -1,0 +1,41 @@
+{
+  "id": "c065-10",
+  "type": "venue",
+  "country": "JP",
+  "status": "verified",
+  "sources": [
+    {
+      "url": "https://www.instagram.com/cafe_ringo0322/",
+      "supports": "Pages listed in source_urls (checked by Gemini web and Maps search).",
+      "accessed": "2027-01-01"
+    }
+  ],
+  "verified_by": "Samin",
+  "verified_on": "2027-01-01",
+  "updated": "2027-01-01",
+  "name_en": "cafe ringo",
+  "name_jp": "cafe ringo",
+  "kind": "cafe",
+  "cluster_id": "c065",
+  "google_place_id": "ChIJN1Y1xdytGWARHwzeHflWerU",
+  "address_jp": "神奈川県平塚市天沼2-40 1F",
+  "lat": 35.333015,
+  "lng": 139.356308,
+  "coord_source": "gsi",
+  "nearest_hotel_ids": [
+    "miss-morgan-hotel",
+    "toyoko-inn-shonan-hiratsuka-eki-kita-guchi-no-1",
+    "toyoko-inn-shonan-hiratsuka-eki-kita-guchi-no-2"
+  ],
+  "walk_min_from_hotel": null,
+  "price_band": "budget",
+  "hours_note": "Tue-Sun 10:00-18:00",
+  "closed_days": "Mon",
+  "reservation_needed": "no",
+  "reservation_url": null,
+  "solo_friendly": true,
+  "vegetarian_option": null,
+  "anime_ids": [],
+  "why_pick": "Neighborhood cafe in Amanuma suited for a quiet afternoon stop.",
+  "map_url": "https://www.google.com/maps/search/?api=1&query=cafe%20ringo&query_place_id=ChIJN1Y1xdytGWARHwzeHflWerU"
+}

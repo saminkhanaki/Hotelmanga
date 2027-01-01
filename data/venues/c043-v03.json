@@ -1,0 +1,39 @@
+{
+  "id": "c043-v03",
+  "type": "venue",
+  "country": "JP",
+  "status": "verified",
+  "sources": [
+    {
+      "url": "https://www.jalan.net/gourmet/cit_034820000/",
+      "supports": "Pages listed in source_urls (checked by Gemini web and Maps search).",
+      "accessed": "2027-01-01"
+    }
+  ],
+  "verified_by": "Samin",
+  "verified_on": "2027-01-01",
+  "updated": "2027-01-01",
+  "name_en": "Umenoya",
+  "name_jp": "梅乃家",
+  "kind": "izakaya",
+  "cluster_id": "c043",
+  "google_place_id": "ChIJH3o-zITZhV8RbNyYmcxzvEM",
+  "address_jp": "岩手県下閉伊郡山田町八幡町7-5",
+  "lat": 39.467167,
+  "lng": 141.949066,
+  "coord_source": "gsi",
+  "nearest_hotel_ids": [],
+  "walk_min_from_hotel": null,
+  "price_band": "mid",
+  "hours_note": "11:30-13:30, 18:00-22:00",
+  "closed_days": "Wed|Sun",
+  "reservation_needed": "recommended",
+  "reservation_url": null,
+  "solo_friendly": true,
+  "vegetarian_option": null,
+  "anime_ids": [
+    "suzume"
+  ],
+  "why_pick": "Welcoming local restaurant and evening spot serving regional dishes in central Yamada.",
+  "map_url": "https://www.google.com/maps/search/?api=1&query=%E6%A2%85%E4%B9%83%E5%AE%B6&query_place_id=ChIJH3o-zITZhV8RbNyYmcxzvEM"
+}

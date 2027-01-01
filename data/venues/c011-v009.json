@@ -1,0 +1,41 @@
+{
+  "id": "c011-v009",
+  "type": "venue",
+  "country": "JP",
+  "status": "verified",
+  "sources": [
+    {
+      "url": "http://blog.livedoor.jp/taizandocafe/",
+      "supports": "Pages listed in source_urls (checked by Gemini web and Maps search).",
+      "accessed": "2027-01-01"
+    }
+  ],
+  "verified_by": "Samin",
+  "verified_on": "2027-01-01",
+  "updated": "2027-01-01",
+  "name_en": "Taizando Cafe",
+  "name_jp": "泰山堂カフェ",
+  "kind": "cafe",
+  "cluster_id": "c011",
+  "google_place_id": "ChIJabsXE3_JHmARGmPNJnwjQH0",
+  "address_jp": "埼玉県秩父市番場町11-6",
+  "lat": 35.996147,
+  "lng": 139.08316,
+  "coord_source": "gsi",
+  "nearest_hotel_ids": [
+    "hotel-38114383"
+  ],
+  "walk_min_from_hotel": null,
+  "price_band": "budget",
+  "hours_note": "Mon/Thu-Sun 12:00-16:30",
+  "closed_days": "Tue|Wed",
+  "reservation_needed": "no",
+  "reservation_url": null,
+  "solo_friendly": true,
+  "vegetarian_option": null,
+  "anime_ids": [
+    "anohana"
+  ],
+  "why_pick": "Relaxed Banba-dori cafe ideal for a midday break while photographing the historic Anohana streetscape.",
+  "map_url": "https://www.google.com/maps/search/?api=1&query=%E6%B3%B0%E5%B1%B1%E5%A0%82%E3%82%AB%E3%83%95%E3%82%A7&query_place_id=ChIJabsXE3_JHmARGmPNJnwjQH0"
+}

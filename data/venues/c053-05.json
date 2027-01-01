@@ -1,0 +1,36 @@
+{
+  "id": "c053-05",
+  "type": "venue",
+  "country": "JP",
+  "status": "verified",
+  "sources": [
+    {
+      "url": "https://www.akindo-sushiro.co.jp/shop/detail.php",
+      "supports": "Pages listed in source_urls (checked by Gemini web and Maps search).",
+      "accessed": "2027-01-01"
+    }
+  ],
+  "verified_by": "Samin",
+  "verified_on": "2027-01-01",
+  "updated": "2027-01-01",
+  "name_en": "Sushiro Kawasaki Dai-Ichi Keihin",
+  "name_jp": "スシロー 川崎第一京浜店",
+  "kind": "conveyor-sushi",
+  "cluster_id": "c053",
+  "google_place_id": null,
+  "address_jp": "神奈川県川崎市川崎区堀之内町10-14",
+  "lat": 35.532291,
+  "lng": 139.705826,
+  "coord_source": "gsi",
+  "nearest_hotel_ids": [],
+  "walk_min_from_hotel": null,
+  "price_band": "mid",
+  "hours_note": "Mon-Fri 11:00-23:00; Sat-Sun 10:30-23:00",
+  "reservation_needed": "recommended",
+  "reservation_url": null,
+  "solo_friendly": true,
+  "vegetarian_option": null,
+  "anime_ids": [],
+  "why_pick": "Conveyor-belt sushi chain for an easy solo meal.",
+  "map_url": "https://www.google.com/maps/search/?api=1&query=%E3%82%B9%E3%82%B7%E3%83%AD%E3%83%BC%20%E5%B7%9D%E5%B4%8E%E7%AC%AC%E4%B8%80%E4%BA%AC%E6%B5%9C%E5%BA%97"
+}

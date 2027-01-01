@@ -1,0 +1,42 @@
+{
+  "id": "c068-03",
+  "type": "venue",
+  "country": "JP",
+  "status": "verified",
+  "sources": [
+    {
+      "url": "https://nagiso.jp/topics/yamagiri-shokudo/",
+      "supports": "Pages listed in source_urls (checked by Gemini web and Maps search).",
+      "accessed": "2027-01-01"
+    },
+    {
+      "url": "http://www.nagiso.com/tsumago/44.html",
+      "supports": "Pages listed in source_urls (checked by Gemini web and Maps search).",
+      "accessed": "2027-01-01"
+    }
+  ],
+  "verified_by": "Samin",
+  "verified_on": "2027-01-01",
+  "updated": "2027-01-01",
+  "name_en": "Yamagiri Shokudo",
+  "name_jp": "やまぎり食堂",
+  "kind": "restaurant",
+  "cluster_id": "c068",
+  "google_place_id": "ChIJb83hU-O3HGAR3dottKBE210",
+  "address_jp": "長野県木曽郡南木曽町吾妻2179-1",
+  "lat": 35.565105,
+  "lng": 137.603958,
+  "coord_source": "gsi",
+  "nearest_hotel_ids": [],
+  "walk_min_from_hotel": null,
+  "price_band": "budget",
+  "hours_note": "Mon, Wed-Sun 09:00-17:00",
+  "closed_days": "Tue",
+  "reservation_needed": "no",
+  "reservation_url": null,
+  "solo_friendly": true,
+  "vegetarian_option": null,
+  "anime_ids": [],
+  "why_pick": "Casual diner offering soba and gohei-mochi with eclectic retro decor inside the post town.",
+  "map_url": "https://www.google.com/maps/search/?api=1&query=%E3%82%84%E3%81%BE%E3%81%8E%E3%82%8A%E9%A3%9F%E5%A0%82&query_place_id=ChIJb83hU-O3HGAR3dottKBE210"
+}

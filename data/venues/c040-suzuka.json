@@ -1,0 +1,40 @@
+{
+  "id": "c040-suzuka",
+  "type": "venue",
+  "country": "JP",
+  "status": "verified",
+  "sources": [
+    {
+      "url": "http://www.hakoneyumoto.com/eat/32",
+      "supports": "Pages listed in source_urls (checked by Gemini web and Maps search).",
+      "accessed": "2027-01-01"
+    }
+  ],
+  "verified_by": "Samin",
+  "verified_on": "2027-01-01",
+  "updated": "2027-01-01",
+  "name_en": "Suzuka",
+  "name_jp": "すずか",
+  "kind": "izakaya",
+  "cluster_id": "c040",
+  "google_place_id": "ChIJ77McM3WjGWAR60eZave-u2I",
+  "address_jp": "神奈川県足柄下郡箱根町湯本703-12",
+  "lat": 35.23193,
+  "lng": 139.101532,
+  "coord_source": "gsi",
+  "nearest_hotel_ids": [
+    "hakone-suimeisou-hotel",
+    "posada-suimei"
+  ],
+  "walk_min_from_hotel": null,
+  "price_band": "mid",
+  "hours_note": "17:00-21:30",
+  "closed_days": "Wed|Thu",
+  "reservation_needed": "recommended",
+  "reservation_url": null,
+  "solo_friendly": true,
+  "vegetarian_option": null,
+  "anime_ids": [],
+  "why_pick": "Cozy neighborhood izakaya near Hakone-Yumoto Station for trying local Japanese pub fare before the night winds down.",
+  "map_url": "https://www.google.com/maps/search/?api=1&query=%E3%81%99%E3%81%9A%E3%81%8B&query_place_id=ChIJ77McM3WjGWAR60eZave-u2I"
+}

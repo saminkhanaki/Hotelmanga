@@ -1,0 +1,36 @@
+{
+  "id": "c062-10",
+  "type": "venue",
+  "country": "JP",
+  "status": "verified",
+  "sources": [
+    {
+      "url": "https://www.nap-camp.com/mag/56569",
+      "supports": "Pages listed in source_urls (checked by Gemini web and Maps search).",
+      "accessed": "2027-01-01"
+    }
+  ],
+  "verified_by": "Samin",
+  "verified_on": "2027-01-01",
+  "updated": "2027-01-01",
+  "name_en": "Cafe Dining e",
+  "name_jp": "cafe dining e",
+  "kind": "cafe",
+  "cluster_id": "c062",
+  "google_place_id": null,
+  "address_jp": "長野県飯田市東和町2-32",
+  "lat": null,
+  "lng": null,
+  "coord_source": "none",
+  "nearest_hotel_ids": [],
+  "walk_min_from_hotel": null,
+  "price_band": "mid",
+  "hours_note": "Mon-Sun 11:30-15:00, 18:00-22:00",
+  "reservation_needed": "no",
+  "reservation_url": null,
+  "solo_friendly": true,
+  "vegetarian_option": null,
+  "anime_ids": [],
+  "why_pick": "A casual cafe-dining spot in central Iida open for both daytime coffee and evening meals.",
+  "map_url": "https://www.google.com/maps/search/?api=1&query=cafe%20dining%20e"
+}

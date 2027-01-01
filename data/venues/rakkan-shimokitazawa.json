@@ -1,0 +1,38 @@
+{
+  "id": "rakkan-shimokitazawa",
+  "type": "venue",
+  "country": "JP",
+  "status": "verified",
+  "sources": [
+    {
+      "url": "https://rakkaninc.com/",
+      "supports": "Pages listed in source_urls (checked by Gemini web and Maps search).",
+      "accessed": "2027-01-01"
+    }
+  ],
+  "verified_by": "Samin",
+  "verified_on": "2027-01-01",
+  "updated": "2027-01-01",
+  "name_en": "Rakkan Shimokitazawa",
+  "name_jp": "RAKKAN 下北沢",
+  "kind": "ramen",
+  "cluster_id": "c007",
+  "google_place_id": "ChIJF-EnYeHzGGARNO_oKBCSRGs",
+  "address_jp": "東京都世田谷区北沢2-10-20 ミカン下北 D202",
+  "lat": 35.661556,
+  "lng": 139.66835,
+  "coord_source": "gsi",
+  "nearest_hotel_ids": [
+    "mustard-hotel-shimokitazawa"
+  ],
+  "walk_min_from_hotel": null,
+  "price_band": "budget",
+  "hours_note": "Mon-Sun 11:00-23:00",
+  "reservation_needed": "no",
+  "reservation_url": null,
+  "solo_friendly": true,
+  "vegetarian_option": null,
+  "anime_ids": [],
+  "why_pick": "Modern ramen shop inside Mikan Shimokita, a complex featured on local Bocchi the Rock! walking routes.",
+  "map_url": "https://www.google.com/maps/search/?api=1&query=RAKKAN%20%E4%B8%8B%E5%8C%97%E6%B2%A2&query_place_id=ChIJF-EnYeHzGGARNO_oKBCSRGs"
+}

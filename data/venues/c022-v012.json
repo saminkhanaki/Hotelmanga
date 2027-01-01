@@ -1,0 +1,37 @@
+{
+  "id": "c022-v012",
+  "type": "venue",
+  "country": "JP",
+  "status": "verified",
+  "sources": [
+    {
+      "url": "https://tsubakido.kyoto/",
+      "supports": "Pages listed in source_urls (checked by Gemini web and Maps search).",
+      "accessed": "2027-01-01"
+    }
+  ],
+  "verified_by": "Samin",
+  "verified_on": "2027-01-01",
+  "updated": "2027-01-01",
+  "name_en": "Inari Saryo",
+  "name_jp": "稲荷茶寮",
+  "kind": "cafe",
+  "cluster_id": "c022",
+  "google_place_id": "ChIJLWZvoxUPAWARQ6u-_RVVRsI",
+  "address_jp": "京都府京都市伏見区深草藪之内町68",
+  "lat": 34.967037,
+  "lng": 135.773499,
+  "coord_source": "gsi",
+  "nearest_hotel_ids": [],
+  "walk_min_from_hotel": null,
+  "price_band": "mid",
+  "hours_note": "10:30-16:00",
+  "closed_days": "Wed",
+  "reservation_needed": "no",
+  "reservation_url": null,
+  "solo_friendly": true,
+  "vegetarian_option": null,
+  "anime_ids": [],
+  "why_pick": "Japanese tea and sweets cafe on the shrine grounds for resting mid-climb.",
+  "map_url": "https://www.google.com/maps/search/?api=1&query=%E7%A8%B2%E8%8D%B7%E8%8C%B6%E5%AF%AE&query_place_id=ChIJLWZvoxUPAWARQ6u-_RVVRsI"
+}

@@ -1,0 +1,36 @@
+{
+  "id": "c054-10",
+  "type": "venue",
+  "country": "JP",
+  "status": "verified",
+  "sources": [
+    {
+      "url": "https://www.tairakoyasan.com/",
+      "supports": "Pages listed in source_urls (checked by Gemini web and Maps search).",
+      "accessed": "2027-01-01"
+    }
+  ],
+  "verified_by": "Samin",
+  "verified_on": "2027-01-01",
+  "updated": "2027-01-01",
+  "name_en": "Tairaku TAIRA Koyasan",
+  "name_jp": "大楽 TAIRA Koyasan",
+  "kind": "cafe",
+  "cluster_id": "c054",
+  "google_place_id": null,
+  "address_jp": "和歌山県伊都郡高野町高野山734",
+  "lat": 34.213318,
+  "lng": 135.594147,
+  "coord_source": "gsi",
+  "nearest_hotel_ids": [],
+  "walk_min_from_hotel": null,
+  "price_band": "mid",
+  "hours_note": "Mon-Sun 13:00-17:00, 18:30-21:30",
+  "reservation_needed": "recommended",
+  "reservation_url": null,
+  "solo_friendly": true,
+  "vegetarian_option": null,
+  "anime_ids": [],
+  "why_pick": "Stylish cafe with an evening dinner service.",
+  "map_url": "https://www.google.com/maps/search/?api=1&query=%E5%A4%A7%E6%A5%BD%20TAIRA%20Koyasan"
+}

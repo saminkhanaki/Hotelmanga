@@ -1,0 +1,38 @@
+{
+  "id": "c072-03",
+  "type": "venue",
+  "country": "JP",
+  "status": "verified",
+  "sources": [
+    {
+      "url": "https://yakitorimugen.com/",
+      "supports": "Pages listed in source_urls (checked by Gemini web and Maps search).",
+      "accessed": "2027-01-01"
+    }
+  ],
+  "verified_by": "Samin",
+  "verified_on": "2027-01-01",
+  "updated": "2027-01-01",
+  "name_en": "Yakitori Mugen Mizushima",
+  "name_jp": "焼き鳥ムゲン∞水島店",
+  "kind": "izakaya",
+  "cluster_id": "c072",
+  "google_place_id": "ChIJeVXaOC5ZUTURvKzIo8Kpb00",
+  "address_jp": "岡山県倉敷市水島東常盤町10-23",
+  "lat": 34.534668,
+  "lng": 133.742279,
+  "coord_source": "gsi",
+  "nearest_hotel_ids": [
+    "comfort-inn-kurashiki-mizushima"
+  ],
+  "walk_min_from_hotel": null,
+  "price_band": "mid",
+  "hours_note": "Mon-Sun 18:00-24:00",
+  "reservation_needed": "recommended",
+  "reservation_url": null,
+  "solo_friendly": true,
+  "vegetarian_option": null,
+  "anime_ids": [],
+  "why_pick": "Evening yakitori izakaya in the Mizushima area for grilled skewers and drinks.",
+  "map_url": "https://www.google.com/maps/search/?api=1&query=%E7%84%BC%E3%81%8D%E9%B3%A5%E3%83%A0%E3%82%B2%E3%83%B3%E2%88%9E%E6%B0%B4%E5%B3%B6%E5%BA%97&query_place_id=ChIJeVXaOC5ZUTURvKzIo8Kpb00"
+}

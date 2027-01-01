@@ -1,0 +1,42 @@
+{
+  "id": "c026-03",
+  "type": "venue",
+  "country": "JP",
+  "status": "verified",
+  "sources": [
+    {
+      "url": "https://www.menya-daisen.com/",
+      "supports": "Pages listed in source_urls (checked by Gemini web and Maps search).",
+      "accessed": "2027-01-01"
+    },
+    {
+      "url": "https://retty.me/area/PRE43/ARE142/SUB14201/LND8730/",
+      "supports": "Pages listed in source_urls (checked by Gemini web and Maps search).",
+      "accessed": "2027-01-01"
+    }
+  ],
+  "verified_by": "Samin",
+  "verified_on": "2027-01-01",
+  "updated": "2027-01-01",
+  "name_en": "Menya Daisen",
+  "name_jp": "めん屋大仙",
+  "kind": "ramen",
+  "cluster_id": "c026",
+  "google_place_id": "ChIJ62qeRGLtQDURPRycbr71Mdo",
+  "address_jp": "熊本県上益城郡御船町高木2845-1",
+  "lat": 32.738457,
+  "lng": 130.794571,
+  "coord_source": "gsi",
+  "nearest_hotel_ids": [],
+  "walk_min_from_hotel": null,
+  "price_band": "budget",
+  "hours_note": "11:00-15:00 (Fri also 18:00-21:00)",
+  "closed_days": "Mon",
+  "reservation_needed": "no",
+  "reservation_url": null,
+  "solo_friendly": true,
+  "vegetarian_option": null,
+  "anime_ids": [],
+  "why_pick": "Famous Jiro-style ramen shop in Mifune with thick noodles and hearty portions.",
+  "map_url": "https://www.google.com/maps/search/?api=1&query=%E3%82%81%E3%82%93%E5%B1%8B%E5%A4%A7%E4%BB%99&query_place_id=ChIJ62qeRGLtQDURPRycbr71Mdo"
+}

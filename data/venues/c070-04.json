@@ -1,0 +1,39 @@
+{
+  "id": "c070-04",
+  "type": "venue",
+  "country": "JP",
+  "status": "verified",
+  "sources": [
+    {
+      "url": "https://shop.kurasushi.co.jp/detail/564",
+      "supports": "Pages listed in source_urls (checked by Gemini web and Maps search).",
+      "accessed": "2027-01-01"
+    }
+  ],
+  "verified_by": "Samin",
+  "verified_on": "2027-01-01",
+  "updated": "2027-01-01",
+  "name_en": "KURA SUSHI Beppu Branch",
+  "name_jp": "くら寿司 別府店",
+  "kind": "conveyor-sushi",
+  "cluster_id": "c070",
+  "google_place_id": "ChIJcbyehDGnRjURlxd6CsRic-w",
+  "address_jp": "大分県別府市弓ヶ浜町5-12",
+  "lat": 33.28582,
+  "lng": 131.504272,
+  "coord_source": "gsi",
+  "nearest_hotel_ids": [
+    "amane-resort-gahama",
+    "rex-hotel-beppu"
+  ],
+  "walk_min_from_hotel": null,
+  "price_band": "budget",
+  "hours_note": "Mon-Sun 11:00-23:00",
+  "reservation_needed": "recommended",
+  "reservation_url": null,
+  "solo_friendly": true,
+  "vegetarian_option": null,
+  "anime_ids": [],
+  "why_pick": "Accessible revolving sushi chain with touch-panel ordering, nigiri, and side dishes for travelers.",
+  "map_url": "https://www.google.com/maps/search/?api=1&query=%E3%81%8F%E3%82%89%E5%AF%BF%E5%8F%B8%20%E5%88%A5%E5%BA%9C%E5%BA%97&query_place_id=ChIJcbyehDGnRjURlxd6CsRic-w"
+}

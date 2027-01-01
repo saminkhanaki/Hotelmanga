@@ -1,0 +1,39 @@
+{
+  "id": "c024-shiokaze",
+  "type": "venue",
+  "country": "JP",
+  "status": "verified",
+  "sources": [
+    {
+      "url": "https://instagram.com/shiokaze_naruto",
+      "supports": "Pages listed in source_urls (checked by Gemini web and Maps search).",
+      "accessed": "2027-01-01"
+    }
+  ],
+  "verified_by": "Samin",
+  "verified_on": "2027-01-01",
+  "updated": "2027-01-01",
+  "name_en": "SHIOKAZE",
+  "name_jp": "潮風",
+  "kind": "restaurant",
+  "cluster_id": "c024",
+  "google_place_id": "ChIJ5XElsEdhUzURz1JudO97fWw",
+  "address_jp": "徳島県鳴門市鳴門町土佐泊浦字福池65-49",
+  "lat": 34.232246,
+  "lng": 134.637192,
+  "coord_source": "gsi",
+  "nearest_hotel_ids": [
+    "naruto-grand-hotel",
+    "seaside-hotel-taimaru-kaigetsu"
+  ],
+  "walk_min_from_hotel": null,
+  "price_band": "mid",
+  "hours_note": "Mon-Sun 10:00-14:30",
+  "reservation_needed": "no",
+  "reservation_url": null,
+  "solo_friendly": true,
+  "vegetarian_option": null,
+  "anime_ids": [],
+  "why_pick": "Popular daytime spot inside Naruto Park offering regional dishes within easy walking distance of the Senjojiki viewpoint.",
+  "map_url": "https://www.google.com/maps/search/?api=1&query=%E6%BD%AE%E9%A2%A8&query_place_id=ChIJ5XElsEdhUzURz1JudO97fWw"
+}

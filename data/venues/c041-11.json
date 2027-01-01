@@ -1,0 +1,43 @@
+{
+  "id": "c041-11",
+  "type": "venue",
+  "country": "JP",
+  "status": "verified",
+  "sources": [
+    {
+      "url": "https://oveldas.home.blog/2020/05/05/discovering-atmospheric-takayama-the-setting-of-hyouka/",
+      "supports": "Pages listed in source_urls (checked by Gemini web and Maps search).",
+      "accessed": "2027-01-01"
+    },
+    {
+      "url": "http://mikehattsu.blogspot.com/2016/12/hyouka-cafes.html",
+      "supports": "Pages listed in source_urls (checked by Gemini web and Maps search).",
+      "accessed": "2027-01-01"
+    }
+  ],
+  "verified_by": "Samin",
+  "verified_on": "2027-01-01",
+  "updated": "2027-01-01",
+  "name_en": "Bagpipe",
+  "name_jp": "バグパイプ",
+  "kind": "cafe",
+  "cluster_id": "c041",
+  "google_place_id": "ChIJ3cpfM9q6AmAR315_rgq30wk",
+  "address_jp": "岐阜県高山市片原町75",
+  "lat": 36.140694,
+  "lng": 137.259262,
+  "coord_source": "gsi",
+  "nearest_hotel_ids": [],
+  "walk_min_from_hotel": null,
+  "price_band": "budget",
+  "hours_note": "09:30-17:30",
+  "reservation_needed": "no",
+  "reservation_url": null,
+  "solo_friendly": true,
+  "vegetarian_option": null,
+  "anime_ids": [
+    "hyouka"
+  ],
+  "why_pick": "Must-visit Hyouka pilgrimage cafe featured prominently in Episode 2 where Houtarou and Chitanda meet.",
+  "map_url": "https://www.google.com/maps/search/?api=1&query=%E3%83%90%E3%82%B0%E3%83%91%E3%82%A4%E3%83%97&query_place_id=ChIJ3cpfM9q6AmAR315_rgq30wk"
+}

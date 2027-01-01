@@ -1,0 +1,36 @@
+{
+  "id": "c030-barisugo-kuki",
+  "type": "venue",
+  "country": "JP",
+  "status": "verified",
+  "sources": [
+    {
+      "url": "https://urabayashi-afk.github.io/238github/barisugo/",
+      "supports": "Pages listed in source_urls (checked by Gemini web and Maps search).",
+      "accessed": "2027-01-01"
+    }
+  ],
+  "verified_by": "Samin",
+  "verified_on": "2027-01-01",
+  "updated": "2027-01-01",
+  "name_en": "Hakata Taishu Sakaba Barisugo",
+  "name_jp": "博多大衆酒場 バリすご",
+  "kind": "izakaya",
+  "cluster_id": "c030",
+  "google_place_id": "ChIJ5_cWvCrJGGARfP1LtSfroTI",
+  "address_jp": "埼玉県久喜市久喜中央2-9-40",
+  "lat": 36.066162,
+  "lng": 139.675476,
+  "coord_source": "gsi",
+  "nearest_hotel_ids": [],
+  "walk_min_from_hotel": null,
+  "price_band": "mid",
+  "hours_note": "Mon-Thu 16:00-22:30; Fri 16:00-24:00; Sat 12:00-24:00; Sun 12:00-22:30",
+  "reservation_needed": "recommended",
+  "reservation_url": null,
+  "solo_friendly": true,
+  "vegetarian_option": null,
+  "anime_ids": [],
+  "why_pick": "Lively Hakata-style izakaya steps from Kuki Station west exit with weekend daytime hours.",
+  "map_url": "https://www.google.com/maps/search/?api=1&query=%E5%8D%9A%E5%A4%9A%E5%A4%A7%E8%A1%86%E9%85%92%E5%A0%B4%20%E3%83%90%E3%83%AA%E3%81%99%E3%81%94&query_place_id=ChIJ5_cWvCrJGGARfP1LtSfroTI"
+}

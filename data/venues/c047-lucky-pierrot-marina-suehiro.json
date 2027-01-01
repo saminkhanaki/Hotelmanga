@@ -1,0 +1,44 @@
+{
+  "id": "c047-lucky-pierrot-marina-suehiro",
+  "type": "venue",
+  "country": "JP",
+  "status": "verified",
+  "sources": [
+    {
+      "url": "https://luckypierrot.jp/en/shop/",
+      "supports": "Pages listed in source_urls (checked by Gemini web and Maps search).",
+      "accessed": "2027-01-01"
+    },
+    {
+      "url": "https://japantravel.navitime.com/en/area/jp/spot/02301-1503280/",
+      "supports": "Pages listed in source_urls (checked by Gemini web and Maps search).",
+      "accessed": "2027-01-01"
+    }
+  ],
+  "verified_by": "Samin",
+  "verified_on": "2027-01-01",
+  "updated": "2027-01-01",
+  "name_en": "Lucky Pierrot Marina Suehiro",
+  "name_jp": "ラッキーピエロ マリーナ末広店",
+  "kind": "street-food",
+  "cluster_id": "c047",
+  "google_place_id": "ChIJPQvehqjznl8RyEQMC8tEj9k",
+  "address_jp": "北海道函館市末広町14-17",
+  "lat": 41.766663,
+  "lng": 140.716293,
+  "coord_source": "gsi",
+  "nearest_hotel_ids": [
+    "hakoba-hakodate-by-the-share-hotels",
+    "la-vista-hakodate-bay-kyoritsu-resort"
+  ],
+  "walk_min_from_hotel": null,
+  "price_band": "budget",
+  "hours_note": "09:30-22:00 (LO 21:30)",
+  "reservation_needed": "no",
+  "reservation_url": null,
+  "solo_friendly": true,
+  "vegetarian_option": null,
+  "anime_ids": [],
+  "why_pick": "Iconic Hakodate-only burger chain with loud pop-art interiors and huge Chinese Chicken Burgers right on the bayfront.",
+  "map_url": "https://www.google.com/maps/search/?api=1&query=%E3%83%A9%E3%83%83%E3%82%AD%E3%83%BC%E3%83%94%E3%82%A8%E3%83%AD%20%E3%83%9E%E3%83%AA%E3%83%BC%E3%83%8A%E6%9C%AB%E5%BA%83%E5%BA%97&query_place_id=ChIJPQvehqjznl8RyEQMC8tEj9k"
+}

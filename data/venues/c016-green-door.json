@@ -1,0 +1,41 @@
+{
+  "id": "c016-green-door",
+  "type": "venue",
+  "country": "JP",
+  "status": "verified",
+  "sources": [
+    {
+      "url": "https://www.cafe-green-door.com/",
+      "supports": "Pages listed in source_urls (checked by Gemini web and Maps search).",
+      "accessed": "2027-01-01"
+    }
+  ],
+  "verified_by": "Samin",
+  "verified_on": "2027-01-01",
+  "updated": "2027-01-01",
+  "name_en": "Green Door",
+  "name_jp": "グリーンドア",
+  "kind": "cafe",
+  "cluster_id": "c016",
+  "google_place_id": "ChIJWa2aQugIAWARK1hhwK7IFJs",
+  "address_jp": "京都府京都市東山区八軒町448",
+  "lat": 35.00898,
+  "lng": 135.77919,
+  "coord_source": "gsi",
+  "nearest_hotel_ids": [
+    "hotel-mastay-jingumichi",
+    "tassel-hotel-sanjo-shirakawa",
+    "the-westin-miyako-kyoto"
+  ],
+  "walk_min_from_hotel": null,
+  "price_band": "budget",
+  "hours_note": "08:00-12:00 (Tue-Wed, Fri -16:00)",
+  "closed_days": "Sat|Sun",
+  "reservation_needed": "no",
+  "reservation_url": null,
+  "solo_friendly": true,
+  "vegetarian_option": null,
+  "anime_ids": [],
+  "why_pick": "Relaxed weekday neighborhood cafe in Higashiyama for a quiet coffee break off the main tourist drags.",
+  "map_url": "https://www.google.com/maps/search/?api=1&query=%E3%82%B0%E3%83%AA%E3%83%BC%E3%83%B3%E3%83%89%E3%82%A2&query_place_id=ChIJWa2aQugIAWARK1hhwK7IFJs"
+}

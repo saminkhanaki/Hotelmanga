@@ -1,0 +1,39 @@
+{
+  "id": "c016-tori-to-gion",
+  "type": "venue",
+  "country": "JP",
+  "status": "verified",
+  "sources": [
+    {
+      "url": "https://ramen.kss-cloud.com/m",
+      "supports": "Pages listed in source_urls (checked by Gemini web and Maps search).",
+      "accessed": "2027-01-01"
+    }
+  ],
+  "verified_by": "Samin",
+  "verified_on": "2027-01-01",
+  "updated": "2027-01-01",
+  "name_en": "Kyoto Ramen TORI TO GION",
+  "name_jp": "鶏と祇園",
+  "kind": "ramen",
+  "cluster_id": "c016",
+  "google_place_id": "ChIJj5deJyUJAWAR13yMasYpKy0",
+  "address_jp": "京都府京都市東山区祇園町北側347-154 祇園はんなりビル1階B",
+  "lat": 35.00478,
+  "lng": 135.775681,
+  "coord_source": "gsi",
+  "nearest_hotel_ids": [
+    "hiz-hotel-gion-shirakawa",
+    "gion-ryokan-karaku"
+  ],
+  "walk_min_from_hotel": null,
+  "price_band": "budget",
+  "hours_note": "11:00-22:00",
+  "reservation_needed": "no",
+  "reservation_url": null,
+  "solo_friendly": true,
+  "vegetarian_option": null,
+  "anime_ids": [],
+  "why_pick": "Rich chicken-broth ramen right in Gionmachi Kitagawa for a quick solo meal between shrines and anime shops.",
+  "map_url": "https://www.google.com/maps/search/?api=1&query=%E9%B6%8F%E3%81%A8%E7%A5%87%E5%9C%92&query_place_id=ChIJj5deJyUJAWAR13yMasYpKy0"
+}

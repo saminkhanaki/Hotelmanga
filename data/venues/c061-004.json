@@ -1,0 +1,38 @@
+{
+  "id": "c061-004",
+  "type": "venue",
+  "country": "JP",
+  "status": "verified",
+  "sources": [
+    {
+      "url": "http://www.waraku1.jp/shop/05/",
+      "supports": "Pages listed in source_urls (checked by Gemini web and Maps search).",
+      "accessed": "2027-01-01"
+    }
+  ],
+  "verified_by": "Samin",
+  "verified_on": "2027-01-01",
+  "updated": "2027-01-01",
+  "name_en": "Waraku Kaiten Sushi Otaru",
+  "name_jp": "回転寿司 和楽 小樽店",
+  "kind": "conveyor-sushi",
+  "cluster_id": "c061",
+  "google_place_id": "ChIJ6coiCU7gCl8Rmd5EA3uEuiI",
+  "address_jp": "北海道小樽市堺町3-1",
+  "lat": 43.195637,
+  "lng": 141.004776,
+  "coord_source": "gsi",
+  "nearest_hotel_ids": [
+    "tabist-kaihorow-otaru"
+  ],
+  "walk_min_from_hotel": null,
+  "price_band": "mid",
+  "hours_note": "Mon-Sun 11:00-15:30, 17:00-21:30",
+  "reservation_needed": "no",
+  "reservation_url": null,
+  "solo_friendly": true,
+  "vegetarian_option": null,
+  "anime_ids": [],
+  "why_pick": "Conveyor-belt sushi in a stone storehouse along Sakaimachi for easy solo seafood sampling.",
+  "map_url": "https://www.google.com/maps/search/?api=1&query=%E5%9B%9E%E8%BB%A2%E5%AF%BF%E5%8F%B8%20%E5%92%8C%E6%A5%BD%20%E5%B0%8F%E6%A8%BD%E5%BA%97&query_place_id=ChIJ6coiCU7gCl8Rmd5EA3uEuiI"
+}

@@ -1,0 +1,38 @@
+{
+  "id": "c010-14",
+  "type": "venue",
+  "country": "JP",
+  "status": "verified",
+  "sources": [
+    {
+      "url": "https://www.enoshimapancake.com/",
+      "supports": "Pages listed in source_urls (checked by Gemini web and Maps search).",
+      "accessed": "2027-01-01"
+    }
+  ],
+  "verified_by": "Samin",
+  "verified_on": "2027-01-01",
+  "updated": "2027-01-01",
+  "name_en": "Enoshima Pancakes",
+  "name_jp": "江の島パンケーキ",
+  "kind": "cafe",
+  "cluster_id": "c010",
+  "google_place_id": "ChIJlQmY4n1PGGAR1txcC5TzkyU",
+  "address_jp": "神奈川県藤沢市江の島2-5-3",
+  "lat": 35.299217,
+  "lng": 139.474823,
+  "coord_source": "gsi",
+  "nearest_hotel_ids": [
+    "iwamotoro-honkan"
+  ],
+  "walk_min_from_hotel": null,
+  "price_band": "budget",
+  "hours_note": "12:00-17:00",
+  "reservation_needed": "no",
+  "reservation_url": null,
+  "solo_friendly": null,
+  "vegetarian_option": null,
+  "anime_ids": [],
+  "why_pick": "Compact pancake shop on the island offering a sweet afternoon stop during a coastal pilgrimage stroll.",
+  "map_url": "https://www.google.com/maps/search/?api=1&query=%E6%B1%9F%E3%81%AE%E5%B3%B6%E3%83%91%E3%83%B3%E3%82%B1%E3%83%BC%E3%82%AD&query_place_id=ChIJlQmY4n1PGGAR1txcC5TzkyU"
+}

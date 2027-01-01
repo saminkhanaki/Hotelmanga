@@ -1,0 +1,40 @@
+{
+  "id": "c064-05",
+  "type": "venue",
+  "country": "JP",
+  "status": "verified",
+  "sources": [
+    {
+      "url": "https://tabelog.com/en/kyoto/A2601/A260303/26021233/",
+      "supports": "Pages listed in source_urls (checked by Gemini web and Maps search).",
+      "accessed": "2027-01-01"
+    }
+  ],
+  "verified_by": "Samin",
+  "verified_on": "2027-01-01",
+  "updated": "2027-01-01",
+  "name_en": "CAFE Uchi",
+  "name_jp": "カフェ ウチ",
+  "kind": "cafe",
+  "cluster_id": "c064",
+  "google_place_id": null,
+  "address_jp": "京都府京都市左京区山端森本町21-4 北原ハイツ 1F",
+  "lat": 35.051853,
+  "lng": 135.791122,
+  "coord_source": "gsi",
+  "nearest_hotel_ids": [
+    "yadoya-lodge",
+    "heihachi-tea-house-inn"
+  ],
+  "walk_min_from_hotel": null,
+  "price_band": "budget",
+  "hours_note": "Thu-Sun 11:00-18:00",
+  "closed_days": "Mon|Tue|Wed",
+  "reservation_needed": "no",
+  "reservation_url": null,
+  "solo_friendly": true,
+  "vegetarian_option": null,
+  "anime_ids": [],
+  "why_pick": "Quiet eight-seat counter cafe near Shugakuin serving coffee and handmade bread for solo guests.",
+  "map_url": "https://www.google.com/maps/search/?api=1&query=%E3%82%AB%E3%83%95%E3%82%A7%20%E3%82%A6%E3%83%81"
+}

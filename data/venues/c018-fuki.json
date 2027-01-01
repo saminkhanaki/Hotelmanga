@@ -1,0 +1,39 @@
+{
+  "id": "c018-fuki",
+  "type": "venue",
+  "country": "JP",
+  "status": "verified",
+  "sources": [
+    {
+      "url": "https://chy4.maeda-keiji.com/cafe/",
+      "supports": "Pages listed in source_urls (checked by Gemini web and Maps search).",
+      "accessed": "2027-01-01"
+    }
+  ],
+  "verified_by": "Samin",
+  "verified_on": "2027-01-01",
+  "updated": "2027-01-01",
+  "name_en": "Fuki",
+  "name_jp": "ふき",
+  "kind": "cafe",
+  "cluster_id": "c018",
+  "google_place_id": "ChIJi684zXyYGWARpUyl0y-UCWY",
+  "address_jp": "神奈川県足柄下郡箱根町元箱根13-1",
+  "lat": 35.201691,
+  "lng": 139.031448,
+  "coord_source": "gsi",
+  "nearest_hotel_ids": [
+    "hakone-shichifukusou"
+  ],
+  "walk_min_from_hotel": null,
+  "price_band": "budget",
+  "hours_note": "Mon, Wed-Sun 10:30-16:00",
+  "closed_days": "Tue",
+  "reservation_needed": "no",
+  "reservation_url": null,
+  "solo_friendly": true,
+  "vegetarian_option": null,
+  "anime_ids": [],
+  "why_pick": "Quiet, well-loved neighborhood cafe in Motohakone offering a peaceful break away from the main pirate-ship pier crowds.",
+  "map_url": "https://www.google.com/maps/search/?api=1&query=%E3%81%B5%E3%81%8D&query_place_id=ChIJi684zXyYGWARpUyl0y-UCWY"
+}

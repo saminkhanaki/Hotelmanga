@@ -1,0 +1,42 @@
+{
+  "id": "c023-10",
+  "type": "venue",
+  "country": "JP",
+  "status": "verified",
+  "sources": [
+    {
+      "url": "https://www.raygarden.jp/cafe/",
+      "supports": "Pages listed in source_urls (checked by Gemini web and Maps search).",
+      "accessed": "2027-01-01"
+    },
+    {
+      "url": "https://www.torican.jp/feature/dune-gourmet",
+      "supports": "Pages listed in source_urls (checked by Gemini web and Maps search).",
+      "accessed": "2027-01-01"
+    }
+  ],
+  "verified_by": "Samin",
+  "verified_on": "2027-01-01",
+  "updated": "2027-01-01",
+  "name_en": "Ray Garden",
+  "name_jp": "レイガーデンカフェ",
+  "kind": "cafe",
+  "cluster_id": "c023",
+  "google_place_id": "ChIJGTqr4k2PVTURi7TAW0V1-d0",
+  "address_jp": "鳥取県鳥取市福部町湯山2164-804",
+  "lat": 35.542038,
+  "lng": 134.234375,
+  "coord_source": "gsi",
+  "nearest_hotel_ids": [],
+  "walk_min_from_hotel": null,
+  "price_band": "mid",
+  "hours_note": "Mon-Tue, Thu-Fri 11:00-15:00; Sat-Sun 11:00-17:00",
+  "closed_days": "Wed",
+  "reservation_needed": "no",
+  "reservation_url": null,
+  "solo_friendly": true,
+  "vegetarian_option": null,
+  "anime_ids": [],
+  "why_pick": "Bright glass-walled resort cafe a short walk from the dunes serving local vegetable lunches, hamburger plates, and desserts.",
+  "map_url": "https://www.google.com/maps/search/?api=1&query=%E3%83%AC%E3%82%A4%E3%82%AC%E3%83%BC%E3%83%87%E3%83%B3%E3%82%AB%E3%83%95%E3%82%A7&query_place_id=ChIJGTqr4k2PVTURi7TAW0V1-d0"
+}

@@ -1,0 +1,39 @@
+{
+  "id": "hollys-cafe-nishiki-karasuma",
+  "type": "venue",
+  "country": "JP",
+  "status": "verified",
+  "sources": [
+    {
+      "url": "https://hollys-corp.jp/",
+      "supports": "Pages listed in source_urls (checked by Gemini web and Maps search).",
+      "accessed": "2027-01-01"
+    }
+  ],
+  "verified_by": "Samin",
+  "verified_on": "2027-01-01",
+  "updated": "2027-01-01",
+  "name_en": "Holly's Cafe Nishiki Karasuma",
+  "name_jp": "ホリーズカフェ 錦烏丸店",
+  "kind": "cafe",
+  "cluster_id": "c014",
+  "google_place_id": "ChIJ78zOw5gJAWAR-5yUJ_z5Hkw",
+  "address_jp": "〒604-8155 京都府京都市中京区占出山町318 1階",
+  "lat": 35.004749,
+  "lng": 135.75885,
+  "coord_source": "gsi",
+  "nearest_hotel_ids": [
+    "hotel-monterey-kyoto",
+    "candeo-hotels-kyoto-karasuma-rokkaku"
+  ],
+  "walk_min_from_hotel": null,
+  "price_band": "budget",
+  "hours_note": "Mon-Sun 07:00-23:00",
+  "reservation_needed": "no",
+  "reservation_url": null,
+  "solo_friendly": true,
+  "vegetarian_option": null,
+  "anime_ids": [],
+  "why_pick": "Spacious casual cafe right near Nishiki Market entrance, open late for sorting shopping hauls and sketching itineraries.",
+  "map_url": "https://www.google.com/maps/search/?api=1&query=%E3%83%9B%E3%83%AA%E3%83%BC%E3%82%BA%E3%82%AB%E3%83%95%E3%82%A7%20%E9%8C%A6%E7%83%8F%E4%B8%B8%E5%BA%97&query_place_id=ChIJ78zOw5gJAWAR-5yUJ_z5Hkw"
+}

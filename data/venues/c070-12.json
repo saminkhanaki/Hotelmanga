@@ -1,0 +1,40 @@
+{
+  "id": "c070-12",
+  "type": "venue",
+  "country": "JP",
+  "status": "verified",
+  "sources": [
+    {
+      "url": "https://www.instagram.com/casualbarbell/",
+      "supports": "Pages listed in source_urls (checked by Gemini web and Maps search).",
+      "accessed": "2027-01-01"
+    }
+  ],
+  "verified_by": "Samin",
+  "verified_on": "2027-01-01",
+  "updated": "2027-01-01",
+  "name_en": "Casual Bar Bell",
+  "name_jp": "Casual Bar Bell",
+  "kind": "bar",
+  "cluster_id": "c070",
+  "google_place_id": "ChIJayiK752nRjURQ4tyBuYcS7Y",
+  "address_jp": "大分県別府市北浜1-2-14",
+  "lat": 33.279118,
+  "lng": 131.503204,
+  "coord_source": "gsi",
+  "nearest_hotel_ids": [
+    "amane-resort-gahama",
+    "rex-hotel-beppu"
+  ],
+  "walk_min_from_hotel": null,
+  "price_band": "mid",
+  "hours_note": "Tue-Sat 20:00-00:00",
+  "closed_days": "Sun|Mon",
+  "reservation_needed": "no",
+  "reservation_url": null,
+  "solo_friendly": true,
+  "vegetarian_option": null,
+  "anime_ids": [],
+  "why_pick": "Intimate Kitahama bar suited to low-key nightcaps near the waterfront and station corridor.",
+  "map_url": "https://www.google.com/maps/search/?api=1&query=Casual%20Bar%20Bell&query_place_id=ChIJayiK752nRjURQ4tyBuYcS7Y"
+}

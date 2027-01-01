@@ -1,0 +1,45 @@
+{
+  "id": "c050-ukigumo-ikaho",
+  "type": "venue",
+  "country": "JP",
+  "status": "verified",
+  "sources": [
+    {
+      "url": "https://ukigumo-ikaho.com/",
+      "supports": "Pages listed in source_urls (checked by Gemini web and Maps search).",
+      "accessed": "2027-01-01"
+    },
+    {
+      "url": "https://oshitabi.net/spots/qmsd46eW6W7JTT3twFuP",
+      "supports": "Pages listed in source_urls (checked by Gemini web and Maps search).",
+      "accessed": "2027-01-01"
+    }
+  ],
+  "verified_by": "Samin",
+  "verified_on": "2027-01-01",
+  "updated": "2027-01-01",
+  "name_en": "Ukigumo",
+  "name_jp": "浮曇",
+  "kind": "izakaya",
+  "cluster_id": "c050",
+  "google_place_id": "ChIJbze6ZtFjHmAR-XbFRQ5bT40",
+  "address_jp": "群馬県渋川市伊香保町伊香保61-6",
+  "lat": 36.497356,
+  "lng": 138.916809,
+  "coord_source": "gsi",
+  "nearest_hotel_ids": [
+    "ikaho-onsen-kokuya",
+    "mimatsukan",
+    "hotel-kogure"
+  ],
+  "walk_min_from_hotel": null,
+  "price_band": "mid",
+  "hours_note": "Mon-Fri 17:00-24:00; Sat-Sun 11:00-16:00, 17:00-24:00",
+  "reservation_needed": "no",
+  "reservation_url": null,
+  "solo_friendly": true,
+  "vegetarian_option": null,
+  "anime_ids": [],
+  "why_pick": "Lively izakaya halfway up the stone steps serving ramen, local dishes, and late-night drinks, ideal after an evening bath walk.",
+  "map_url": "https://www.google.com/maps/search/?api=1&query=%E6%B5%AE%E6%9B%87&query_place_id=ChIJbze6ZtFjHmAR-XbFRQ5bT40"
+}

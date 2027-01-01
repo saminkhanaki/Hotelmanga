@@ -1,0 +1,39 @@
+{
+  "id": "cinq-takayama",
+  "type": "venue",
+  "country": "JP",
+  "status": "verified",
+  "sources": [
+    {
+      "url": "https://www.google.com/maps/place//data=!4m2!3m1!1s0x6002bb34c530ed1f:0x48e670a208e48d0d",
+      "supports": "Maps listing verifies late-evening hours and closed day",
+      "accessed": "2027-01-01"
+    }
+  ],
+  "verified_by": "Samin",
+  "verified_on": "2027-01-01",
+  "updated": "2027-01-01",
+  "name_en": "Cinq",
+  "kind": "bar",
+  "cluster_id": "c002",
+  "google_place_id": "ChIJH-0wxTS7AmARDY3kCKJw5kg",
+  "address_jp": "岐阜県高山市花岡町3丁目2-13",
+  "lat": 36.147537,
+  "lng": 137.25174,
+  "coord_source": "gsi",
+  "nearest_hotel_ids": [
+    "hotel-51371237",
+    "hotel-alpha-one-takayama"
+  ],
+  "walk_min_from_hotel": 8,
+  "price_band": "mid",
+  "hours_note": "late evening until late",
+  "closed_days": "Tuesdays",
+  "reservation_needed": "no",
+  "reservation_url": null,
+  "solo_friendly": true,
+  "vegetarian_option": null,
+  "anime_ids": [],
+  "why_pick": "Quiet late-night bar option in central Takayama for solo travellers.",
+  "map_url": "https://www.google.com/maps/search/?api=1&query=Cinq&query_place_id=ChIJH-0wxTS7AmARDY3kCKJw5kg"
+}

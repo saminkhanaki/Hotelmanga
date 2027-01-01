@@ -1,0 +1,36 @@
+{
+  "id": "c026-05",
+  "type": "venue",
+  "country": "JP",
+  "status": "verified",
+  "sources": [
+    {
+      "url": "https://ichi-niko.com/",
+      "supports": "Pages listed in source_urls (checked by Gemini web and Maps search).",
+      "accessed": "2027-01-01"
+    }
+  ],
+  "verified_by": "Samin",
+  "verified_on": "2027-01-01",
+  "updated": "2027-01-01",
+  "name_en": "Ichiniko Shokudo Kumamoto Mifune",
+  "name_jp": "イチニコ食堂 熊本御船本店",
+  "kind": "restaurant",
+  "cluster_id": "c026",
+  "google_place_id": "ChIJ-wDvNUftQDURcUcWx3XItwI",
+  "address_jp": "熊本県上益城郡御船町辺田見12-3",
+  "lat": 32.710693,
+  "lng": 130.803528,
+  "coord_source": "gsi",
+  "nearest_hotel_ids": [],
+  "walk_min_from_hotel": null,
+  "price_band": "budget",
+  "hours_note": "11:00-14:45, 17:30-20:30 (Wed lunch only)",
+  "reservation_needed": "no",
+  "reservation_url": null,
+  "solo_friendly": true,
+  "vegetarian_option": null,
+  "anime_ids": [],
+  "why_pick": "Approachable everyday diner just steps from Brook Statue serving lunch and dinner.",
+  "map_url": "https://www.google.com/maps/search/?api=1&query=%E3%82%A4%E3%83%81%E3%83%8B%E3%82%B3%E9%A3%9F%E5%A0%82%20%E7%86%8A%E6%9C%AC%E5%BE%A1%E8%88%B9%E6%9C%AC%E5%BA%97&query_place_id=ChIJ-wDvNUftQDURcUcWx3XItwI"
+}

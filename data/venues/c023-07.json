@@ -1,0 +1,37 @@
+{
+  "id": "c023-07",
+  "type": "venue",
+  "country": "JP",
+  "status": "verified",
+  "sources": [
+    {
+      "url": "https://r.gnavi.co.jp/landmark/0001570/rs/",
+      "supports": "Pages listed in source_urls (checked by Gemini web and Maps search).",
+      "accessed": "2027-01-01"
+    }
+  ],
+  "verified_by": "Samin",
+  "verified_on": "2027-01-01",
+  "updated": "2027-01-01",
+  "name_en": "Drive in Sakyu",
+  "name_jp": "ドライブイン砂丘",
+  "kind": "restaurant",
+  "cluster_id": "c023",
+  "google_place_id": "ChIJi0enRViPVTURon1-PiCVXqo",
+  "address_jp": "鳥取県鳥取市福部町湯山1524-1",
+  "lat": 35.542202,
+  "lng": 134.244781,
+  "coord_source": "gsi",
+  "nearest_hotel_ids": [],
+  "walk_min_from_hotel": null,
+  "price_band": "budget",
+  "hours_note": "Wed-Sat 11:00-19:00; Sun 11:00-14:00",
+  "closed_days": "Mon|Tue",
+  "reservation_needed": "no",
+  "reservation_url": null,
+  "solo_friendly": true,
+  "vegetarian_option": null,
+  "anime_ids": [],
+  "why_pick": "Classic roadside diner near the dunes serving hearty, affordable Japanese comfort meals with early-evening hours Wed-Sat.",
+  "map_url": "https://www.google.com/maps/search/?api=1&query=%E3%83%89%E3%83%A9%E3%82%A4%E3%83%96%E3%82%A4%E3%83%B3%E7%A0%82%E4%B8%98&query_place_id=ChIJi0enRViPVTURon1-PiCVXqo"
+}

@@ -1,0 +1,44 @@
+{
+  "id": "c046-daigo-cafe",
+  "type": "venue",
+  "country": "JP",
+  "status": "verified",
+  "sources": [
+    {
+      "url": "https://www.facebook.com/daigocafe/",
+      "supports": "Pages listed in source_urls (checked by Gemini web and Maps search).",
+      "accessed": "2027-01-01"
+    },
+    {
+      "url": "https://daigo-depart.com/shop-list.html",
+      "supports": "Pages listed in source_urls (checked by Gemini web and Maps search).",
+      "accessed": "2027-01-01"
+    }
+  ],
+  "verified_by": "Samin",
+  "verified_on": "2027-01-01",
+  "updated": "2027-01-01",
+  "name_en": "daigo cafe",
+  "name_jp": "daigo cafe",
+  "kind": "cafe",
+  "cluster_id": "c046",
+  "google_place_id": "ChIJA_vHUnu_IWARG2QeLOdtfiQ",
+  "address_jp": "茨城県久慈郡大子町大子688",
+  "lat": 36.771175,
+  "lng": 140.353729,
+  "coord_source": "gsi",
+  "nearest_hotel_ids": [
+    "motomachi"
+  ],
+  "walk_min_from_hotel": null,
+  "price_band": "budget",
+  "hours_note": "11:00-18:00",
+  "closed_days": "Wed",
+  "reservation_needed": "no",
+  "reservation_url": null,
+  "solo_friendly": true,
+  "vegetarian_option": null,
+  "anime_ids": [],
+  "why_pick": "A century-old Taisho-era merchant house turned retro cafe, offering a nostalgic setting plus apple sweets and hand-drip coffee.",
+  "map_url": "https://www.google.com/maps/search/?api=1&query=daigo%20cafe&query_place_id=ChIJA_vHUnu_IWARG2QeLOdtfiQ"
+}

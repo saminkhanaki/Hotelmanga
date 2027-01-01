@@ -1,0 +1,37 @@
+{
+  "id": "c027-15",
+  "type": "venue",
+  "country": "JP",
+  "status": "verified",
+  "sources": [
+    {
+      "url": "https://www.akindo-sushiro.co.jp/shop/detail.php",
+      "supports": "Pages listed in source_urls (checked by Gemini web and Maps search).",
+      "accessed": "2027-01-01"
+    }
+  ],
+  "verified_by": "Samin",
+  "verified_on": "2027-01-01",
+  "updated": "2027-01-01",
+  "name_en": "Sushiro Nagakute",
+  "name_jp": "スシロー 長久手店",
+  "kind": "conveyor-sushi",
+  "cluster_id": "c027",
+  "google_place_id": "ChIJMV2YPJllA2ARiQoL4E6my7U",
+  "osm_ref": "way/668164205",
+  "address_jp": "愛知県長久手市熊田205",
+  "lat": 35.1830803,
+  "lng": 136.9604598,
+  "coord_source": "osm",
+  "nearest_hotel_ids": [],
+  "walk_min_from_hotel": null,
+  "price_band": "budget",
+  "hours_note": "Weekdays 11:00-23:00, Weekends 10:30-23:00",
+  "reservation_needed": "no",
+  "reservation_url": null,
+  "solo_friendly": true,
+  "vegetarian_option": null,
+  "anime_ids": [],
+  "why_pick": "Major conveyor-belt sushi spot in Nagakute offering easy touch-screen ordering and cheap late-evening dining after Ghibli Park.",
+  "map_url": "https://www.google.com/maps/search/?api=1&query=%E3%82%B9%E3%82%B7%E3%83%AD%E3%83%BC%20%E9%95%B7%E4%B9%85%E6%89%8B%E5%BA%97&query_place_id=ChIJMV2YPJllA2ARiQoL4E6my7U"
+}

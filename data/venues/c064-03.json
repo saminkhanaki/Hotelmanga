@@ -1,0 +1,39 @@
+{
+  "id": "c064-03",
+  "type": "venue",
+  "country": "JP",
+  "status": "verified",
+  "sources": [
+    {
+      "url": "https://tabelog.com/en/kyoto/A2601/A260303/26028749/",
+      "supports": "Pages listed in source_urls (checked by Gemini web and Maps search).",
+      "accessed": "2027-01-01"
+    }
+  ],
+  "verified_by": "Samin",
+  "verified_on": "2027-01-01",
+  "updated": "2027-01-01",
+  "name_en": "Ramen Jiro Kyoto",
+  "name_jp": "ラーメン二郎 京都店",
+  "kind": "ramen",
+  "cluster_id": "c064",
+  "google_place_id": null,
+  "address_jp": "京都府京都市左京区一乗寺里ノ前町4番",
+  "lat": 35.043465,
+  "lng": 135.787445,
+  "coord_source": "gsi",
+  "nearest_hotel_ids": [
+    "yadoya-lodge"
+  ],
+  "walk_min_from_hotel": null,
+  "price_band": "budget",
+  "hours_note": "Mon-Tue, Thu-Fri 17:00-23:00; Sat 11:00-14:30, 17:30-21:30; Sun 11:00-14:30, 17:30-20:30",
+  "closed_days": "Wed",
+  "reservation_needed": "no",
+  "reservation_url": null,
+  "solo_friendly": true,
+  "vegetarian_option": null,
+  "anime_ids": [],
+  "why_pick": "High-volume Eizan Main Line counter spot known for massive bowls near Ichijoji Station.",
+  "map_url": "https://www.google.com/maps/search/?api=1&query=%E3%83%A9%E3%83%BC%E3%83%A1%E3%83%B3%E4%BA%8C%E9%83%8E%20%E4%BA%AC%E9%83%BD%E5%BA%97"
+}

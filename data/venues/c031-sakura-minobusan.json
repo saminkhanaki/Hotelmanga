@@ -1,0 +1,39 @@
+{
+  "id": "c031-sakura-minobusan",
+  "type": "venue",
+  "country": "JP",
+  "status": "verified",
+  "sources": [
+    {
+      "url": "https://www.porta-y.jp/gourmet/minobu_parking",
+      "supports": "Pages listed in source_urls (checked by Gemini web and Maps search).",
+      "accessed": "2027-01-01"
+    }
+  ],
+  "verified_by": "Samin",
+  "verified_on": "2027-01-01",
+  "updated": "2027-01-01",
+  "name_en": "Sakura",
+  "name_jp": "そば・うどん さくら",
+  "kind": "restaurant",
+  "cluster_id": "c031",
+  "google_place_id": "ChIJwzoCx0zrG2ARjHyP7s3z6W0",
+  "osm_ref": "node/7620337002",
+  "address_jp": "山梨県南巨摩郡身延町身延4252",
+  "lat": 35.4433534,
+  "lng": 138.6003033,
+  "coord_source": "osm",
+  "nearest_hotel_ids": [
+    "yamadaya-hotel"
+  ],
+  "walk_min_from_hotel": null,
+  "price_band": "budget",
+  "hours_note": "11:00-14:00",
+  "reservation_needed": "no",
+  "reservation_url": null,
+  "solo_friendly": true,
+  "vegetarian_option": null,
+  "anime_ids": [],
+  "why_pick": "The closest soba and udon shop to the Minobusan Ropeway base, featuring local yuba and Akebono soybean dishes.",
+  "map_url": "https://www.google.com/maps/search/?api=1&query=%E3%81%9D%E3%81%B0%E3%83%BB%E3%81%86%E3%81%A9%E3%82%93%20%E3%81%95%E3%81%8F%E3%82%89&query_place_id=ChIJwzoCx0zrG2ARjHyP7s3z6W0"
+}

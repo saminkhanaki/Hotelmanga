@@ -1,0 +1,42 @@
+{
+  "id": "c039-dogo-no-machiya",
+  "type": "venue",
+  "country": "JP",
+  "status": "verified",
+  "sources": [
+    {
+      "url": "https://www.dogonomachiya.com/",
+      "supports": "Pages listed in source_urls (checked by Gemini web and Maps search).",
+      "accessed": "2027-01-01"
+    }
+  ],
+  "verified_by": "Samin",
+  "verified_on": "2027-01-01",
+  "updated": "2027-01-01",
+  "name_en": "Dogo no Machiya",
+  "name_jp": "道後の町屋",
+  "kind": "cafe",
+  "cluster_id": "c039",
+  "google_place_id": "ChIJ5_EFztflTzURSTZElOsK3AA",
+  "address_jp": "愛媛県松山市道後湯之町14-26",
+  "lat": 33.851669,
+  "lng": 132.785187,
+  "coord_source": "gsi",
+  "nearest_hotel_ids": [
+    "hotel-patio-dogo",
+    "dogo-onsen-yamatoya-honten"
+  ],
+  "walk_min_from_hotel": null,
+  "price_band": "budget",
+  "hours_note": "Mon/Thu-Sun 07:00-19:00",
+  "closed_days": "Tue|Wed",
+  "reservation_needed": "no",
+  "reservation_url": null,
+  "solo_friendly": true,
+  "vegetarian_option": null,
+  "anime_ids": [
+    "spirited-away"
+  ],
+  "why_pick": "Renovated historic townhouse cafe serving creative burgers, sandwiches, and local drinks in a cozy retro setting.",
+  "map_url": "https://www.google.com/maps/search/?api=1&query=%E9%81%93%E5%BE%8C%E3%81%AE%E7%94%BA%E5%B1%8B&query_place_id=ChIJ5_EFztflTzURSTZElOsK3AA"
+}

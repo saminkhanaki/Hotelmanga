@@ -1,0 +1,36 @@
+{
+  "id": "c010-08",
+  "type": "venue",
+  "country": "JP",
+  "status": "verified",
+  "sources": [
+    {
+      "url": "https://gdk5105.gorp.jp/",
+      "supports": "Pages listed in source_urls (checked by Gemini web and Maps search).",
+      "accessed": "2027-01-01"
+    }
+  ],
+  "verified_by": "Samin",
+  "verified_on": "2027-01-01",
+  "updated": "2027-01-01",
+  "name_en": "Enoshima Osakana Center",
+  "name_jp": "江の島おさかなセンター",
+  "kind": "restaurant",
+  "cluster_id": "c010",
+  "google_place_id": "ChIJA65raE1PGGARRTmmqaBBCsE",
+  "address_jp": "神奈川県藤沢市片瀬海岸2-8-17",
+  "lat": 35.309017,
+  "lng": 139.483856,
+  "coord_source": "gsi",
+  "nearest_hotel_ids": [],
+  "walk_min_from_hotel": null,
+  "price_band": "mid",
+  "hours_note": "10:00-20:30",
+  "reservation_needed": "no",
+  "reservation_url": null,
+  "solo_friendly": null,
+  "vegetarian_option": null,
+  "anime_ids": [],
+  "why_pick": "Casual seaside seafood market-style diner near Katase-Enoshima Station, easy for solo travelers wanting fresh fish.",
+  "map_url": "https://www.google.com/maps/search/?api=1&query=%E6%B1%9F%E3%81%AE%E5%B3%B6%E3%81%8A%E3%81%95%E3%81%8B%E3%81%AA%E3%82%BB%E3%83%B3%E3%82%BF%E3%83%BC&query_place_id=ChIJA65raE1PGGARRTmmqaBBCsE"
+}

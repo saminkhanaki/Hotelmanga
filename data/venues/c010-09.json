@@ -1,0 +1,39 @@
+{
+  "id": "c010-09",
+  "type": "venue",
+  "country": "JP",
+  "status": "verified",
+  "sources": [
+    {
+      "url": "https://enoshima-kaisaku.owst.jp/",
+      "supports": "Pages listed in source_urls (checked by Gemini web and Maps search).",
+      "accessed": "2027-01-01"
+    }
+  ],
+  "verified_by": "Samin",
+  "verified_on": "2027-01-01",
+  "updated": "2027-01-01",
+  "name_en": "Kaisaku",
+  "name_jp": "江の島 海作",
+  "kind": "restaurant",
+  "cluster_id": "c010",
+  "google_place_id": "ChIJOTfBceROGGARmsvbibHbZ2s",
+  "address_jp": "神奈川県藤沢市江の島1-3-20",
+  "lat": 35.302258,
+  "lng": 139.481247,
+  "coord_source": "gsi",
+  "nearest_hotel_ids": [
+    "enoshima-hotel",
+    "iwamotoro-honkan"
+  ],
+  "walk_min_from_hotel": null,
+  "price_band": "mid",
+  "hours_note": "11:15-19:00 (Sat-Sun 10:15-19:30)",
+  "reservation_needed": "no",
+  "reservation_url": null,
+  "solo_friendly": null,
+  "vegetarian_option": null,
+  "anime_ids": [],
+  "why_pick": "Spacious multi-floor seafood restaurant at the entrance of Enoshima Island, convenient for groups or quick lunches.",
+  "map_url": "https://www.google.com/maps/search/?api=1&query=%E6%B1%9F%E3%81%AE%E5%B3%B6%20%E6%B5%B7%E4%BD%9C&query_place_id=ChIJOTfBceROGGARmsvbibHbZ2s"
+}

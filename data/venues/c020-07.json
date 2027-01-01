@@ -1,0 +1,37 @@
+{
+  "id": "c020-07",
+  "type": "venue",
+  "country": "JP",
+  "status": "verified",
+  "sources": [
+    {
+      "url": "https://www.instagram.com/kotetu.48/",
+      "supports": "Pages listed in source_urls (checked by Gemini web and Maps search).",
+      "accessed": "2027-01-01"
+    }
+  ],
+  "verified_by": "Samin",
+  "verified_on": "2027-01-01",
+  "updated": "2027-01-01",
+  "name_en": "Kotetsu",
+  "name_jp": "こてつ",
+  "kind": "restaurant",
+  "cluster_id": "c020",
+  "google_place_id": "ChIJ22S11MFBQTURHo81Of15jdc",
+  "address_jp": "大分県日田市大山町西大山4336-2",
+  "lat": 33.224724,
+  "lng": 130.964523,
+  "coord_source": "gsi",
+  "nearest_hotel_ids": [],
+  "walk_min_from_hotel": null,
+  "price_band": "mid",
+  "hours_note": "11:00-15:00",
+  "closed_days": "Mon|Tue|Fri",
+  "reservation_needed": "no",
+  "reservation_url": null,
+  "solo_friendly": true,
+  "vegetarian_option": null,
+  "anime_ids": [],
+  "why_pick": "Well-rated midday restaurant in Oyama close to Michi-no-Eki Mizube-no-Sato Oyama and the museum.",
+  "map_url": "https://www.google.com/maps/search/?api=1&query=%E3%81%93%E3%81%A6%E3%81%A4&query_place_id=ChIJ22S11MFBQTURHo81Of15jdc"
+}

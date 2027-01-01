@@ -1,0 +1,36 @@
+{
+  "id": "c032-r07",
+  "type": "venue",
+  "country": "JP",
+  "status": "verified",
+  "sources": [
+    {
+      "url": "https://iroriya-numazu.owst.jp/",
+      "supports": "Pages listed in source_urls (checked by Gemini web and Maps search).",
+      "accessed": "2027-01-01"
+    }
+  ],
+  "verified_by": "Samin",
+  "verified_on": "2027-01-01",
+  "updated": "2027-01-01",
+  "name_en": "Iroriya Numazu",
+  "name_jp": "いろり家 沼津店",
+  "kind": "izakaya",
+  "cluster_id": "c032",
+  "google_place_id": "ChIJMYOWZaaFGWAR_CKubgG-Ebk",
+  "address_jp": "静岡県沼津市大手町1-1-2 FDIビルディング3F",
+  "lat": 35.103424,
+  "lng": 138.861343,
+  "coord_source": "gsi",
+  "nearest_hotel_ids": [],
+  "walk_min_from_hotel": null,
+  "price_band": "mid",
+  "hours_note": "Mon-Fri 17:00-24:00, Sat-Sun 12:00-24:00",
+  "reservation_needed": "recommended",
+  "reservation_url": null,
+  "solo_friendly": true,
+  "vegetarian_option": null,
+  "anime_ids": [],
+  "why_pick": "Convenient weekend daytime izakaya near the station for groups or solo travelers.",
+  "map_url": "https://www.google.com/maps/search/?api=1&query=%E3%81%84%E3%82%8D%E3%82%8A%E5%AE%B6%20%E6%B2%BC%E6%B4%A5%E5%BA%97&query_place_id=ChIJMYOWZaaFGWAR_CKubgG-Ebk"
+}

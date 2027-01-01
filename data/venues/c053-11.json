@@ -1,0 +1,41 @@
+{
+  "id": "c053-11",
+  "type": "venue",
+  "country": "JP",
+  "status": "verified",
+  "sources": [
+    {
+      "url": "https://abqt.onasake.com/cafe/",
+      "supports": "Pages listed in source_urls (checked by Gemini web and Maps search).",
+      "accessed": "2027-01-01"
+    },
+    {
+      "url": "https://retty.me/area/PRE14/ARE37/SUB58502/100001221238/",
+      "supports": "Pages listed in source_urls (checked by Gemini web and Maps search).",
+      "accessed": "2027-01-01"
+    }
+  ],
+  "verified_by": "Samin",
+  "verified_on": "2027-01-01",
+  "updated": "2027-01-01",
+  "name_en": "Moon Rize",
+  "name_jp": "ムーンライズ",
+  "kind": "cafe",
+  "cluster_id": "c053",
+  "google_place_id": null,
+  "address_jp": "神奈川県川崎市川崎区大師駅前1-7-16",
+  "lat": 35.53463,
+  "lng": 139.727203,
+  "coord_source": "gsi",
+  "nearest_hotel_ids": [],
+  "walk_min_from_hotel": null,
+  "price_band": "budget",
+  "hours_note": "Mon-Sun 07:00-19:00",
+  "reservation_needed": "no",
+  "reservation_url": null,
+  "solo_friendly": true,
+  "vegetarian_option": null,
+  "anime_ids": [],
+  "why_pick": "Early-opening retro kissaten near the station suited for pre-route morning coffee.",
+  "map_url": "https://www.google.com/maps/search/?api=1&query=%E3%83%A0%E3%83%BC%E3%83%B3%E3%83%A9%E3%82%A4%E3%82%BA"
+}

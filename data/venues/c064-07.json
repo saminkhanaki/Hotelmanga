@@ -1,0 +1,39 @@
+{
+  "id": "c064-07",
+  "type": "venue",
+  "country": "JP",
+  "status": "verified",
+  "sources": [
+    {
+      "url": "https://tabelog.com/en/kyoto/A2601/A260303/26004312/",
+      "supports": "Pages listed in source_urls (checked by Gemini web and Maps search).",
+      "accessed": "2027-01-01"
+    }
+  ],
+  "verified_by": "Samin",
+  "verified_on": "2027-01-01",
+  "updated": "2027-01-01",
+  "name_en": "Izubon",
+  "name_jp": "いずぼん",
+  "kind": "izakaya",
+  "cluster_id": "c064",
+  "google_place_id": null,
+  "address_jp": "京都府京都市左京区一乗寺払殿町7-2",
+  "lat": 35.043808,
+  "lng": 135.784286,
+  "coord_source": "gsi",
+  "nearest_hotel_ids": [
+    "yadoya-lodge"
+  ],
+  "walk_min_from_hotel": null,
+  "price_band": "mid",
+  "hours_note": "Mon, Thu-Sun 18:00-24:00",
+  "closed_days": "Tue|Wed",
+  "reservation_needed": "yes",
+  "reservation_url": null,
+  "solo_friendly": true,
+  "vegetarian_option": null,
+  "anime_ids": [],
+  "why_pick": "Casual Ichijoji tavern with online booking and card acceptance for group dinner stops.",
+  "map_url": "https://www.google.com/maps/search/?api=1&query=%E3%81%84%E3%81%9A%E3%81%BC%E3%82%93"
+}

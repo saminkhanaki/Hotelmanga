@@ -1,0 +1,43 @@
+{
+  "id": "yokamaki-tamachi",
+  "type": "venue",
+  "country": "JP",
+  "status": "verified",
+  "sources": [
+    {
+      "url": "https://yokamaki-tamachi.foodre.jp/",
+      "supports": "Pages listed in source_urls (checked by Gemini web and Maps search).",
+      "accessed": "2027-01-01"
+    }
+  ],
+  "verified_by": "Samin",
+  "verified_on": "2027-01-01",
+  "updated": "2027-01-01",
+  "name_en": "Yokamaki Tamachi",
+  "name_jp": "よかまき 田町店",
+  "kind": "izakaya",
+  "cluster_id": "c015",
+  "google_place_id": "ChIJH2cAAUaLGGARdLJVSFDSORA",
+  "address_jp": "東京都港区芝5-20-20 2F",
+  "lat": 35.647655,
+  "lng": 139.747101,
+  "coord_source": "gsi",
+  "nearest_hotel_ids": [
+    "apa-hotel-mita-ekimae",
+    "hotel-livemax-mita-ekimae",
+    "pullman-tokyo-tamachi",
+    "shizutetsu-hotel-prezio-tokyo-tamachi",
+    "sotetsu-fresa-inn-tokyo-tamachi",
+    "hotel-villa-fontaine-grand-tokyo-tamachi"
+  ],
+  "walk_min_from_hotel": null,
+  "price_band": "mid",
+  "hours_note": "Mon-Thu, Sat-Sun 12:00-02:00; Fri 12:00-05:00",
+  "reservation_needed": "recommended",
+  "reservation_url": null,
+  "solo_friendly": true,
+  "vegetarian_option": null,
+  "anime_ids": [],
+  "why_pick": "A lively Tamachi izakaya open very late near Mita and Tamachi stations, great for unwinding after a full day of anime sightseeing.",
+  "map_url": "https://www.google.com/maps/search/?api=1&query=%E3%82%88%E3%81%8B%E3%81%BE%E3%81%8D%20%E7%94%B0%E7%94%BA%E5%BA%97&query_place_id=ChIJH2cAAUaLGGARdLJVSFDSORA"
+}

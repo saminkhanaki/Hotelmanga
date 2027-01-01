@@ -1,0 +1,39 @@
+{
+  "id": "c011-v005",
+  "type": "venue",
+  "country": "JP",
+  "status": "verified",
+  "sources": [
+    {
+      "url": "https://gdr1800.gorp.jp/",
+      "supports": "Pages listed in source_urls (checked by Gemini web and Maps search).",
+      "accessed": "2027-01-01"
+    }
+  ],
+  "verified_by": "Samin",
+  "verified_on": "2027-01-01",
+  "updated": "2027-01-01",
+  "name_en": "Chinbata",
+  "name_jp": "ちんばた",
+  "kind": "restaurant",
+  "cluster_id": "c011",
+  "google_place_id": "ChIJC4pihmPJHmARvoQWjMZ6EXA",
+  "address_jp": "埼玉県秩父市大宮5919",
+  "lat": 36.003216,
+  "lng": 139.093933,
+  "coord_source": "gsi",
+  "nearest_hotel_ids": [
+    "hotel-route-inn-grand-chichibu"
+  ],
+  "walk_min_from_hotel": null,
+  "price_band": "mid",
+  "hours_note": "Tue-Thu 11:00-14:00, 17:30-21:00; Fri-Sun 11:00-15:00, 17:30-22:00",
+  "closed_days": "Mon",
+  "reservation_needed": "recommended",
+  "reservation_url": null,
+  "solo_friendly": true,
+  "vegetarian_option": null,
+  "anime_ids": [],
+  "why_pick": "Popular local restaurant serving Chichibu pork miso and breaded pork cutlet sets.",
+  "map_url": "https://www.google.com/maps/search/?api=1&query=%E3%81%A1%E3%82%93%E3%81%B0%E3%81%9F&query_place_id=ChIJC4pihmPJHmARvoQWjMZ6EXA"
+}

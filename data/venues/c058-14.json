@@ -1,0 +1,37 @@
+{
+  "id": "c058-14",
+  "type": "venue",
+  "country": "JP",
+  "status": "verified",
+  "sources": [
+    {
+      "url": "https://nagi.or.jp/gourmet/",
+      "supports": "Pages listed in source_urls (checked by Gemini web and Maps search).",
+      "accessed": "2027-01-01"
+    }
+  ],
+  "verified_by": "Samin",
+  "verified_on": "2027-01-01",
+  "updated": "2027-01-01",
+  "name_en": "Keiko Farm",
+  "name_jp": "けいこ農園",
+  "kind": "bar",
+  "cluster_id": "c058",
+  "google_place_id": "ChIJ_UPjgp8fVTURV8lmtd7ro2Y",
+  "address_jp": "岡山県勝田郡奈義町宮内837-4",
+  "lat": 35.134296,
+  "lng": 134.171646,
+  "coord_source": "gsi",
+  "nearest_hotel_ids": [],
+  "walk_min_from_hotel": null,
+  "price_band": "mid",
+  "hours_note": "Sat 11:30-21:00, Sun 11:30-14:00",
+  "closed_days": "Mon|Tue|Wed|Thu|Fri",
+  "reservation_needed": "recommended",
+  "reservation_url": null,
+  "solo_friendly": true,
+  "vegetarian_option": null,
+  "anime_ids": [],
+  "why_pick": "Weekend farm-to-table spot in Miyauchi for evening drinks and egg-focused plates.",
+  "map_url": "https://www.google.com/maps/search/?api=1&query=%E3%81%91%E3%81%84%E3%81%93%E8%BE%B2%E5%9C%92&query_place_id=ChIJ_UPjgp8fVTURV8lmtd7ro2Y"
+}

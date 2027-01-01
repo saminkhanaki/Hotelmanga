@@ -1,0 +1,40 @@
+{
+  "id": "c064-01",
+  "type": "venue",
+  "country": "JP",
+  "status": "verified",
+  "sources": [
+    {
+      "url": "https://tousugu2020.thebase.in/",
+      "supports": "Pages listed in source_urls (checked by Gemini web and Maps search).",
+      "accessed": "2027-01-01"
+    }
+  ],
+  "verified_by": "Samin",
+  "verified_on": "2027-01-01",
+  "updated": "2027-01-01",
+  "name_en": "Ramen Touhichi",
+  "name_jp": "麺屋 とうひち",
+  "kind": "ramen",
+  "cluster_id": "c064",
+  "google_place_id": "ChIJkw8PTRCoAWAReJtuZpIHKLQ",
+  "address_jp": "京都府京都市左京区山端壱町田町8-6 京福修学院マンション 1F",
+  "lat": 35.049969,
+  "lng": 135.791031,
+  "coord_source": "gsi",
+  "nearest_hotel_ids": [
+    "yadoya-lodge",
+    "heihachi-tea-house-inn"
+  ],
+  "walk_min_from_hotel": null,
+  "price_band": "budget",
+  "hours_note": "Mon, Wed-Sun 11:00-14:30, 18:00-21:00",
+  "closed_days": "Tue",
+  "reservation_needed": "no",
+  "reservation_url": null,
+  "solo_friendly": true,
+  "vegetarian_option": null,
+  "anime_ids": [],
+  "why_pick": "Refined counter ramen near Shugakuin serving clear chicken, soy, and sardine broths.",
+  "map_url": "https://www.google.com/maps/search/?api=1&query=%E9%BA%BA%E5%B1%8B%20%E3%81%A8%E3%81%86%E3%81%B2%E3%81%A1&query_place_id=ChIJkw8PTRCoAWAReJtuZpIHKLQ"
+}

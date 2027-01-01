@@ -1,0 +1,39 @@
+{
+  "id": "c012-04",
+  "type": "venue",
+  "country": "JP",
+  "status": "verified",
+  "sources": [
+    {
+      "url": "http://takahashi-ramen.com/",
+      "supports": "Pages listed in source_urls (checked by Gemini web and Maps search).",
+      "accessed": "2027-01-01"
+    }
+  ],
+  "verified_by": "Samin",
+  "verified_on": "2027-01-01",
+  "updated": "2027-01-01",
+  "name_en": "Ramen Takahashi",
+  "name_jp": "焼きあご塩らー麺 たかはし 銀座店",
+  "kind": "ramen",
+  "cluster_id": "c012",
+  "google_place_id": "ChIJUfwH_-aLGGARqmg1zoW2XDE",
+  "address_jp": "〒104-0061 東京都中央区銀座5丁目10-10",
+  "lat": 35.669788,
+  "lng": 139.76532,
+  "coord_source": "gsi",
+  "nearest_hotel_ids": [
+    "hotel-gracery-ginza",
+    "hyatt-centric-ginza-tokyo"
+  ],
+  "walk_min_from_hotel": null,
+  "price_band": "budget",
+  "hours_note": "Daily 11:00-04:30",
+  "reservation_needed": "no",
+  "reservation_url": null,
+  "solo_friendly": true,
+  "vegetarian_option": null,
+  "anime_ids": [],
+  "why_pick": "Open until 4:30 AM, ideal for a late-night grilled flying-fish broth ramen fix after evening bar hopping or shopping in Ginza.",
+  "map_url": "https://www.google.com/maps/search/?api=1&query=%E7%84%BC%E3%81%8D%E3%81%82%E3%81%94%E5%A1%A9%E3%82%89%E3%83%BC%E9%BA%BA%20%E3%81%9F%E3%81%8B%E3%81%AF%E3%81%97%20%E9%8A%80%E5%BA%A7%E5%BA%97&query_place_id=ChIJUfwH_-aLGGARqmg1zoW2XDE"
+}

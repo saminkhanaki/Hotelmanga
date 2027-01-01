@@ -1,0 +1,41 @@
+{
+  "id": "c039-dogo-beer-bar",
+  "type": "venue",
+  "country": "JP",
+  "status": "verified",
+  "sources": [
+    {
+      "url": "https://minakuchi-shuzo.jp/pages/shoplist",
+      "supports": "Pages listed in source_urls (checked by Gemini web and Maps search).",
+      "accessed": "2027-01-01"
+    }
+  ],
+  "verified_by": "Samin",
+  "verified_on": "2027-01-01",
+  "updated": "2027-01-01",
+  "name_en": "Dogo Beer Bar",
+  "name_jp": "道後ビールバー",
+  "kind": "bar",
+  "cluster_id": "c039",
+  "google_place_id": "ChIJU2IZYdnnTzURCVWIJhRKcE8",
+  "address_jp": "愛媛県松山市道後湯之町20-13",
+  "lat": 33.852276,
+  "lng": 132.786224,
+  "coord_source": "gsi",
+  "nearest_hotel_ids": [
+    "hotel-patio-dogo",
+    "dogo-onsen-yamatoya-honten"
+  ],
+  "walk_min_from_hotel": null,
+  "price_band": "budget",
+  "hours_note": "Mon-Sun 15:00-21:00",
+  "reservation_needed": "no",
+  "reservation_url": null,
+  "solo_friendly": true,
+  "vegetarian_option": null,
+  "anime_ids": [
+    "spirited-away"
+  ],
+  "why_pick": "Craft beer bar by Minakuchi Shuzo where you can sample famous Dogo Beer brewed locally since the Meiji era.",
+  "map_url": "https://www.google.com/maps/search/?api=1&query=%E9%81%93%E5%BE%8C%E3%83%93%E3%83%BC%E3%83%AB%E3%83%90%E3%83%BC&query_place_id=ChIJU2IZYdnnTzURCVWIJhRKcE8"
+}

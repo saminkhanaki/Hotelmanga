@@ -1,0 +1,40 @@
+{
+  "id": "c042-06",
+  "type": "venue",
+  "country": "JP",
+  "status": "verified",
+  "sources": [
+    {
+      "url": "https://tabelog.com/tokyo/A1319/A131904/13287345/",
+      "supports": "Pages listed in source_urls (checked by Gemini web and Maps search).",
+      "accessed": "2027-01-01"
+    }
+  ],
+  "verified_by": "Samin",
+  "verified_on": "2027-01-01",
+  "updated": "2027-01-01",
+  "name_en": "Izakaya Koenji Tokimeki",
+  "name_jp": "大衆酒場 高円寺トキメキ",
+  "kind": "izakaya",
+  "cluster_id": "c042",
+  "google_place_id": null,
+  "address_jp": "東京都杉並区高円寺北2-21-1 リリーベル高円寺スクエアビル B1F",
+  "lat": 35.70681,
+  "lng": 139.650146,
+  "coord_source": "gsi",
+  "nearest_hotel_ids": [
+    "guest-house-koenji-junjo-hotel",
+    "hotel-ark-tower-koenji",
+    "jr-east-hotel-mets-koenji"
+  ],
+  "walk_min_from_hotel": null,
+  "price_band": "mid",
+  "hours_note": "Mon-Thu 16:00-23:00, Fri-Sat 16:00-24:00, Sun 13:00-23:00",
+  "reservation_needed": "recommended",
+  "reservation_url": null,
+  "solo_friendly": true,
+  "vegetarian_option": null,
+  "anime_ids": [],
+  "why_pick": "Lively retro-leaning izakaya near Koenji North Square for evening recharge.",
+  "map_url": "https://www.google.com/maps/search/?api=1&query=%E5%A4%A7%E8%A1%86%E9%85%92%E5%A0%B4%20%E9%AB%98%E5%86%86%E5%AF%BA%E3%83%88%E3%82%AD%E3%83%A1%E3%82%AD"
+}

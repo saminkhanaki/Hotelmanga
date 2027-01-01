@@ -1,0 +1,38 @@
+{
+  "id": "c032-s02",
+  "type": "venue",
+  "country": "JP",
+  "status": "verified",
+  "sources": [
+    {
+      "url": "https://www.animate.co.jp/shop/numazu/",
+      "supports": "Pages listed in source_urls (checked by Gemini web and Maps search).",
+      "accessed": "2027-01-01"
+    }
+  ],
+  "verified_by": "Samin",
+  "verified_on": "2027-01-01",
+  "updated": "2027-01-01",
+  "name_en": "Animate Numazu",
+  "name_jp": "アニメイト沼津",
+  "kind": "shop-otaku",
+  "cluster_id": "c032",
+  "google_place_id": "ChIJ38wUzmCFGWARZ0_2ugeueFw",
+  "address_jp": "静岡県沼津市大手町5-9-21 マルトモビル1F",
+  "lat": 35.10178,
+  "lng": 138.858093,
+  "coord_source": "gsi",
+  "nearest_hotel_ids": [],
+  "walk_min_from_hotel": null,
+  "price_band": "budget",
+  "hours_note": "Mon-Fri 10:00-20:00, Sat-Sun 10:00-19:00",
+  "reservation_needed": "no",
+  "reservation_url": null,
+  "solo_friendly": true,
+  "vegetarian_option": null,
+  "anime_ids": [
+    "love-live-sunshine"
+  ],
+  "why_pick": "Central anime goods, manga, and CD shop just off Numazu Nakamise Shopping Street.",
+  "map_url": "https://www.google.com/maps/search/?api=1&query=%E3%82%A2%E3%83%8B%E3%83%A1%E3%82%A4%E3%83%88%E6%B2%BC%E6%B4%A5&query_place_id=ChIJ38wUzmCFGWARZ0_2ugeueFw"
+}

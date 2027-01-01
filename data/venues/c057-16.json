@@ -1,0 +1,40 @@
+{
+  "id": "c057-16",
+  "type": "venue",
+  "country": "JP",
+  "status": "verified",
+  "sources": [
+    {
+      "url": "http://ikoraparks.jp/",
+      "supports": "Pages listed in source_urls (checked by Gemini web and Maps search).",
+      "accessed": "2027-01-01"
+    }
+  ],
+  "verified_by": "Samin",
+  "verified_on": "2027-01-01",
+  "updated": "2027-01-01",
+  "name_en": "IKORA PARKS",
+  "name_jp": "IKORA PARKS",
+  "kind": "arcade",
+  "cluster_id": "c057",
+  "google_place_id": "ChIJKVWl5BqhB2AROS6-JmEcwbk",
+  "address_jp": "和歌山県西牟婁郡白浜町2846",
+  "lat": null,
+  "lng": null,
+  "coord_source": "none",
+  "nearest_hotel_ids": [
+    "shirahama-no-yado-ran"
+  ],
+  "walk_min_from_hotel": null,
+  "price_band": "budget",
+  "hours_note": "Mon-Sun 10:00-17:00",
+  "reservation_needed": "no",
+  "reservation_url": null,
+  "solo_friendly": true,
+  "vegetarian_option": null,
+  "anime_ids": [
+    "laid-back-camp"
+  ],
+  "why_pick": "Casual activity spot in Shirahama for filling time between bus transfers and hotel check-in.",
+  "map_url": "https://www.google.com/maps/search/?api=1&query=IKORA%20PARKS&query_place_id=ChIJKVWl5BqhB2AROS6-JmEcwbk"
+}

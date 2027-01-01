@@ -1,0 +1,39 @@
+{
+  "id": "c064-02",
+  "type": "venue",
+  "country": "JP",
+  "status": "verified",
+  "sources": [
+    {
+      "url": "https://tabelog.com/en/kyoto/A2601/A260303/26017677/",
+      "supports": "Pages listed in source_urls (checked by Gemini web and Maps search).",
+      "accessed": "2027-01-01"
+    }
+  ],
+  "verified_by": "Samin",
+  "verified_on": "2027-01-01",
+  "updated": "2027-01-01",
+  "name_en": "Ikeda Ya Ichijoji",
+  "name_jp": "池田屋 一乗寺店",
+  "kind": "ramen",
+  "cluster_id": "c064",
+  "google_place_id": null,
+  "address_jp": "京都府京都市左京区高野玉岡町33-9",
+  "lat": 35.045246,
+  "lng": 135.784607,
+  "coord_source": "gsi",
+  "nearest_hotel_ids": [
+    "yadoya-lodge"
+  ],
+  "walk_min_from_hotel": null,
+  "price_band": "budget",
+  "hours_note": "Mon-Wed, Fri-Sun 11:30-15:00, 18:00-23:00",
+  "closed_days": "Thu",
+  "reservation_needed": "no",
+  "reservation_url": null,
+  "solo_friendly": true,
+  "vegetarian_option": null,
+  "anime_ids": [],
+  "why_pick": "Hearty Ichijoji ramen shop with ticket-machine ordering and customizable garlic and fat levels.",
+  "map_url": "https://www.google.com/maps/search/?api=1&query=%E6%B1%A0%E7%94%B0%E5%B1%8B%20%E4%B8%80%E4%B9%97%E5%AF%BA%E5%BA%97"
+}

@@ -1,0 +1,41 @@
+{
+  "id": "c050-gosto-coffee-ikaho",
+  "type": "venue",
+  "country": "JP",
+  "status": "verified",
+  "sources": [
+    {
+      "url": "https://www.instagram.com/gostocoffee_ikaho",
+      "supports": "Pages listed in source_urls (checked by Gemini web and Maps search).",
+      "accessed": "2027-01-01"
+    }
+  ],
+  "verified_by": "Samin",
+  "verified_on": "2027-01-01",
+  "updated": "2027-01-01",
+  "name_en": "Gosto Coffee Ikaho",
+  "name_jp": "語洲燈珈琲 伊香保店",
+  "kind": "cafe",
+  "cluster_id": "c050",
+  "google_place_id": "ChIJWRb-d6xjHmARg4UE-crwyvo",
+  "address_jp": "群馬県渋川市伊香保町伊香保48 石段街212段目",
+  "lat": 36.497017,
+  "lng": 138.915863,
+  "coord_source": "gsi",
+  "nearest_hotel_ids": [
+    "ikaho-onsen-kokuya",
+    "mimatsukan",
+    "hotel-kogure"
+  ],
+  "walk_min_from_hotel": null,
+  "price_band": "budget",
+  "hours_note": "Mon-Tue, Fri-Sun 10:00-16:00",
+  "closed_days": "Wed|Thu",
+  "reservation_needed": "no",
+  "reservation_url": null,
+  "solo_friendly": true,
+  "vegetarian_option": null,
+  "anime_ids": [],
+  "why_pick": "Small specialty coffee shop perched at step 212 offering a calm pause on the way up to Ikaho Shrine.",
+  "map_url": "https://www.google.com/maps/search/?api=1&query=%E8%AA%9E%E6%B4%B2%E7%87%88%E7%8F%88%E7%90%B2%20%E4%BC%8A%E9%A6%99%E4%BF%9D%E5%BA%97&query_place_id=ChIJWRb-d6xjHmARg4UE-crwyvo"
+}

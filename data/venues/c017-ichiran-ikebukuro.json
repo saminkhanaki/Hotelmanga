@@ -1,0 +1,36 @@
+{
+  "id": "c017-ichiran-ikebukuro",
+  "type": "venue",
+  "country": "JP",
+  "status": "verified",
+  "sources": [
+    {
+      "url": "https://ichiran.com/shop/tokyo/ikebukuro/",
+      "supports": "Pages listed in source_urls (checked by Gemini web and Maps search).",
+      "accessed": "2027-01-01"
+    }
+  ],
+  "verified_by": "Samin",
+  "verified_on": "2027-01-01",
+  "updated": "2027-01-01",
+  "name_en": "Ichiran Ikebukuro",
+  "name_jp": "一蘭 池袋店",
+  "kind": "ramen",
+  "cluster_id": "c017",
+  "google_place_id": "ChIJDcUa4maNGGARG1wk_ydOozI",
+  "address_jp": "東京都豊島区東池袋１丁目３９−１１ サニーサイドビル",
+  "lat": 35.732574,
+  "lng": 139.714111,
+  "coord_source": "gsi",
+  "nearest_hotel_ids": [],
+  "walk_min_from_hotel": null,
+  "price_band": "budget",
+  "hours_note": "09:30-22:45",
+  "reservation_needed": "no",
+  "reservation_url": null,
+  "solo_friendly": true,
+  "vegetarian_option": null,
+  "anime_ids": [],
+  "why_pick": "Private partitioned counter booths for tonkotsu ramen make it the easiest solo recharge stop in Ikebukuro.",
+  "map_url": "https://www.google.com/maps/search/?api=1&query=%E4%B8%80%E8%98%AD%20%E6%B1%A0%E8%A2%8B%E5%BA%97&query_place_id=ChIJDcUa4maNGGARG1wk_ydOozI"
+}

@@ -1,0 +1,39 @@
+{
+  "id": "c069-07",
+  "type": "venue",
+  "country": "JP",
+  "status": "verified",
+  "sources": [
+    {
+      "url": "https://shop.monteroza.co.jp/detail/802654/",
+      "supports": "Pages listed in source_urls (checked by Gemini web and Maps search).",
+      "accessed": "2027-01-01"
+    }
+  ],
+  "verified_by": "Samin",
+  "verified_on": "2027-01-01",
+  "updated": "2027-01-01",
+  "name_en": "Uotami Ubeshinkawa Station",
+  "name_jp": "魚民 宇部新川駅前店",
+  "kind": "izakaya",
+  "cluster_id": "c069",
+  "google_place_id": "ChIJVVXlyM6AQzURUW35sda2_C4",
+  "address_jp": "山口県宇部市上町1丁目7-9 1階",
+  "lat": 33.958298,
+  "lng": 131.242371,
+  "coord_source": "gsi",
+  "nearest_hotel_ids": [
+    "business-hotel-access",
+    "ab-hotel-ubeshinkawa"
+  ],
+  "walk_min_from_hotel": null,
+  "price_band": "mid",
+  "hours_note": "Mon-Thu, Sun 17:00-02:00; Fri-Sat 17:00-04:00",
+  "reservation_needed": "recommended",
+  "reservation_url": null,
+  "solo_friendly": true,
+  "vegetarian_option": null,
+  "anime_ids": [],
+  "why_pick": "Chain izakaya with late hours and broad menu items convenient for groups.",
+  "map_url": "https://www.google.com/maps/search/?api=1&query=%E9%AD%9A%E6%B0%91%20%E5%AE%87%E9%83%A8%E6%96%B0%E5%B7%9D%E9%A7%85%E5%89%8D%E5%BA%97&query_place_id=ChIJVVXlyM6AQzURUW35sda2_C4"
+}

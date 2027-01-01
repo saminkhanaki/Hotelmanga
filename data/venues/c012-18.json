@@ -1,0 +1,39 @@
+{
+  "id": "c012-18",
+  "type": "venue",
+  "country": "JP",
+  "status": "verified",
+  "sources": [
+    {
+      "url": "https://www.popinn.tokyo/",
+      "supports": "Pages listed in source_urls (checked by Gemini web and Maps search).",
+      "accessed": "2027-01-01"
+    }
+  ],
+  "verified_by": "Samin",
+  "verified_on": "2027-01-01",
+  "updated": "2027-01-01",
+  "name_en": "POP INN.GINZA",
+  "name_jp": "POP INN.GINZA",
+  "kind": "bar",
+  "cluster_id": "c012",
+  "google_place_id": "ChIJu0FGzuWLGGARZjTEryU65CY",
+  "address_jp": "〒104-0061 東京都中央区銀座4丁目3-5 ハトリビル 4F",
+  "lat": 35.672298,
+  "lng": 139.764786,
+  "coord_source": "gsi",
+  "nearest_hotel_ids": [
+    "hyatt-centric-ginza-tokyo",
+    "ginza-bellevue-hotel"
+  ],
+  "walk_min_from_hotel": null,
+  "price_band": "mid",
+  "hours_note": "Mon 19:00-24:00, Tue 14:00-18:00/19:00-24:00, Wed-Thu 14:00-18:00/19:00-03:00, Fri-Sat 14:00-18:00/19:00-05:00, Sun 19:00-23:30",
+  "reservation_needed": "no",
+  "reservation_url": null,
+  "solo_friendly": true,
+  "vegetarian_option": null,
+  "anime_ids": [],
+  "why_pick": "Top-rated cozy Ginza 4-chome bar open until 5 AM on weekends, great for unwinding after a full day of Tokyo anime sightseeing.",
+  "map_url": "https://www.google.com/maps/search/?api=1&query=POP%20INN.GINZA&query_place_id=ChIJu0FGzuWLGGARZjTEryU65CY"
+}

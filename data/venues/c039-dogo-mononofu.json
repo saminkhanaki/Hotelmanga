@@ -1,0 +1,42 @@
+{
+  "id": "c039-dogo-mononofu",
+  "type": "venue",
+  "country": "JP",
+  "status": "verified",
+  "sources": [
+    {
+      "url": "https://www.instagram.com/mononofu._",
+      "supports": "Pages listed in source_urls (checked by Gemini web and Maps search).",
+      "accessed": "2027-01-01"
+    }
+  ],
+  "verified_by": "Samin",
+  "verified_on": "2027-01-01",
+  "updated": "2027-01-01",
+  "name_en": "mononofu.",
+  "name_jp": "mononofu.",
+  "kind": "cafe",
+  "cluster_id": "c039",
+  "google_place_id": "ChIJjUL01dflTzURBSb8wL73Hmc",
+  "address_jp": "愛媛県松山市道後湯之町6-22",
+  "lat": 33.851475,
+  "lng": 132.785721,
+  "coord_source": "gsi",
+  "nearest_hotel_ids": [
+    "hotel-patio-dogo",
+    "dogo-onsen-yamatoya-honten"
+  ],
+  "walk_min_from_hotel": null,
+  "price_band": "budget",
+  "hours_note": "Mon/Wed-Fri 10:00-18:00; Sat-Sun 09:00-18:00",
+  "closed_days": "Tue",
+  "reservation_needed": "no",
+  "reservation_url": null,
+  "solo_friendly": true,
+  "vegetarian_option": null,
+  "anime_ids": [
+    "spirited-away"
+  ],
+  "why_pick": "Stylish modern cafe close to the main bathhouse, offering a calm break and photogenic sweets.",
+  "map_url": "https://www.google.com/maps/search/?api=1&query=mononofu.&query_place_id=ChIJjUL01dflTzURBSb8wL73Hmc"
+}

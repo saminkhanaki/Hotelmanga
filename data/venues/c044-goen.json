@@ -1,0 +1,40 @@
+{
+  "id": "c044-goen",
+  "type": "venue",
+  "country": "JP",
+  "status": "verified",
+  "sources": [
+    {
+      "url": "https://www.instagram.com/_izakaya_goen/",
+      "supports": "Pages listed in source_urls (checked by Gemini web and Maps search).",
+      "accessed": "2027-01-01"
+    }
+  ],
+  "verified_by": "Samin",
+  "verified_on": "2027-01-01",
+  "updated": "2027-01-01",
+  "name_en": "Goen",
+  "name_jp": "居酒屋 ごえん",
+  "kind": "izakaya",
+  "cluster_id": "c044",
+  "google_place_id": "ChIJg3elSjefH2AR9h2cJVmy5Uw",
+  "address_jp": "栃木県日光市鬼怒川温泉大原1395",
+  "lat": 36.825409,
+  "lng": 139.716614,
+  "coord_source": "gsi",
+  "nearest_hotel_ids": [
+    "kinugawa-hotel-mikazuki",
+    "kinugawa-park-hotels"
+  ],
+  "walk_min_from_hotel": null,
+  "price_band": "mid",
+  "hours_note": "Mon-Wed,Fri 18:00-24:00; Sat-Sun 11:00-24:00",
+  "closed_days": "Thu",
+  "reservation_needed": "no",
+  "reservation_url": null,
+  "solo_friendly": true,
+  "vegetarian_option": null,
+  "anime_ids": [],
+  "why_pick": "Lively station-side izakaya offering both weekend lunch and late-night drinks for solo or group anime travellers.",
+  "map_url": "https://www.google.com/maps/search/?api=1&query=%E5%B1%85%E9%85%92%E5%B1%8B%20%E3%81%94%E3%81%88%E3%82%93&query_place_id=ChIJg3elSjefH2AR9h2cJVmy5Uw"
+}

@@ -1,0 +1,39 @@
+{
+  "id": "kura-sushi-plus-kyoto",
+  "type": "venue",
+  "country": "JP",
+  "status": "verified",
+  "sources": [
+    {
+      "url": "https://shop.kurasushi.co.jp/detail/598/",
+      "supports": "Pages listed in source_urls (checked by Gemini web and Maps search).",
+      "accessed": "2027-01-01"
+    }
+  ],
+  "verified_by": "Samin",
+  "verified_on": "2027-01-01",
+  "updated": "2027-01-01",
+  "name_en": "Kura Sushi Plus Kyoto",
+  "name_jp": "くら寿司 京都店",
+  "kind": "conveyor-sushi",
+  "cluster_id": "c014",
+  "google_place_id": "ChIJtzlktVYJAWARAkwEl_5RVrs",
+  "address_jp": "〒604-8035 京都府京都市中京区桜之町415 京都松竹座ビル B1F",
+  "lat": 35.007889,
+  "lng": 135.76767,
+  "coord_source": "gsi",
+  "nearest_hotel_ids": [
+    "en-hotel-kyoto",
+    "hotel-check-in-shijokarasuma"
+  ],
+  "walk_min_from_hotel": null,
+  "price_band": "budget",
+  "hours_note": "Mon-Fri 11:00-23:00, Sat-Sun 10:20-23:00",
+  "reservation_needed": "no",
+  "reservation_url": null,
+  "solo_friendly": true,
+  "vegetarian_option": null,
+  "anime_ids": [],
+  "why_pick": "Fun conveyor-belt sushi chain featuring capsule-toy gacha games per five plates, a staple interactive stop for anime fans.",
+  "map_url": "https://www.google.com/maps/search/?api=1&query=%E3%81%8F%E3%82%89%E5%AF%BF%E5%8F%B8%20%E4%BA%AC%E9%83%BD%E5%BA%97&query_place_id=ChIJtzlktVYJAWARAkwEl_5RVrs"
+}

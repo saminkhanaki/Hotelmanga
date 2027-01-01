@@ -1,0 +1,38 @@
+{
+  "id": "sanmachi-ramen",
+  "type": "venue",
+  "country": "JP",
+  "status": "verified",
+  "sources": [
+    {
+      "url": "https://hida-surugaya.com/",
+      "supports": "Venue link and Maps listing confirm location and daytime hours",
+      "accessed": "2027-01-01"
+    }
+  ],
+  "verified_by": "Samin",
+  "verified_on": "2027-01-01",
+  "updated": "2027-01-01",
+  "name_en": "Sanmachi",
+  "kind": "ramen",
+  "cluster_id": "c002",
+  "google_place_id": "ChIJbeKfaFy7AmAR1DyDoUYRQGM",
+  "address_jp": "岐阜県高山市上三之町106-3",
+  "lat": 36.140747,
+  "lng": 137.259735,
+  "coord_source": "gsi",
+  "nearest_hotel_ids": [
+    "honjin-hiranoya-kachoan",
+    "rikka-baba"
+  ],
+  "walk_min_from_hotel": 5,
+  "price_band": "budget",
+  "hours_note": "morning to early afternoon",
+  "reservation_needed": "no",
+  "reservation_url": null,
+  "solo_friendly": true,
+  "vegetarian_option": null,
+  "anime_ids": [],
+  "why_pick": "Good daytime ramen stop right in the historic Sanmachi preservation area.",
+  "map_url": "https://www.google.com/maps/search/?api=1&query=Sanmachi&query_place_id=ChIJbeKfaFy7AmAR1DyDoUYRQGM"
+}

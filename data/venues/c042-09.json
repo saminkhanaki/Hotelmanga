@@ -1,0 +1,41 @@
+{
+  "id": "c042-09",
+  "type": "venue",
+  "country": "JP",
+  "status": "verified",
+  "sources": [
+    {
+      "url": "https://x.com/kissamederu",
+      "supports": "Pages listed in source_urls (checked by Gemini web and Maps search).",
+      "accessed": "2027-01-01"
+    }
+  ],
+  "verified_by": "Samin",
+  "verified_on": "2027-01-01",
+  "updated": "2027-01-01",
+  "name_en": "Kissa Mederu",
+  "name_jp": "喫茶めでる",
+  "kind": "cafe",
+  "cluster_id": "c042",
+  "google_place_id": null,
+  "address_jp": "東京都杉並区高円寺南3-21-19 蔵店舗 B号室",
+  "lat": 35.699696,
+  "lng": 139.6474,
+  "coord_source": "gsi",
+  "nearest_hotel_ids": [
+    "hotel-ark-tower-koenji",
+    "jr-east-hotel-mets-koenji",
+    "top-edge-hostel-koenji"
+  ],
+  "walk_min_from_hotel": null,
+  "price_band": "budget",
+  "hours_note": "Mon, Wed-Sun 11:30-22:30",
+  "closed_days": "Tue",
+  "reservation_needed": "no",
+  "reservation_url": null,
+  "solo_friendly": true,
+  "vegetarian_option": null,
+  "anime_ids": [],
+  "why_pick": "Intimate kissaten-style cafe in Koenji-minami for quiet post-pilgrimage coffee.",
+  "map_url": "https://www.google.com/maps/search/?api=1&query=%E5%96%AB%E8%8C%B6%E3%82%81%E3%81%A7%E3%82%8B"
+}

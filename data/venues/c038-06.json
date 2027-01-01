@@ -1,0 +1,37 @@
+{
+  "id": "c038-06",
+  "type": "venue",
+  "country": "JP",
+  "status": "verified",
+  "sources": [
+    {
+      "url": "https://jp.visitozu.com/story/gourmet",
+      "supports": "Pages listed in source_urls (checked by Gemini web and Maps search).",
+      "accessed": "2027-01-01"
+    }
+  ],
+  "verified_by": "Samin",
+  "verified_on": "2027-01-01",
+  "updated": "2027-01-01",
+  "name_en": "Yonezawa",
+  "name_jp": "米沢",
+  "kind": "restaurant",
+  "cluster_id": "c038",
+  "google_place_id": "ChIJLRaHEdx_RTUR_8cx8kiu20c",
+  "address_jp": "愛媛県大洲市大洲610",
+  "lat": 33.50555,
+  "lng": 132.542618,
+  "coord_source": "gsi",
+  "nearest_hotel_ids": [],
+  "walk_min_from_hotel": null,
+  "price_band": "mid",
+  "hours_note": "11:00-21:00",
+  "closed_days": "Sat|Sun",
+  "reservation_needed": "no",
+  "reservation_url": null,
+  "solo_friendly": true,
+  "vegetarian_option": null,
+  "anime_ids": [],
+  "why_pick": "Weekday central Ozu eatery useful for an unhurried lunch break during a Shikoku rail stop.",
+  "map_url": "https://www.google.com/maps/search/?api=1&query=%E7%B1%B3%E6%B2%A2&query_place_id=ChIJLRaHEdx_RTUR_8cx8kiu20c"
+}

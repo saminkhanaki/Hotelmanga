@@ -1,0 +1,42 @@
+{
+  "id": "c058-06",
+  "type": "venue",
+  "country": "JP",
+  "status": "verified",
+  "sources": [
+    {
+      "url": "https://s.tabelog.com/en/okayama/A3304/A330401/33007485/",
+      "supports": "Pages listed in source_urls (checked by Gemini web and Maps search).",
+      "accessed": "2027-01-01"
+    },
+    {
+      "url": "https://nagi.or.jp/gourmet/",
+      "supports": "Pages listed in source_urls (checked by Gemini web and Maps search).",
+      "accessed": "2027-01-01"
+    }
+  ],
+  "verified_by": "Samin",
+  "verified_on": "2027-01-01",
+  "updated": "2027-01-01",
+  "name_en": "Nagi Sanroku Yama no Eki",
+  "name_jp": "那岐山麓 山の駅",
+  "kind": "restaurant",
+  "cluster_id": "c058",
+  "google_place_id": "ChIJT-CR3KlrVzURddTL5tLVcpw",
+  "address_jp": "岡山県勝田郡奈義町高円591-1",
+  "lat": 35.148697,
+  "lng": 134.187607,
+  "coord_source": "gsi",
+  "nearest_hotel_ids": [],
+  "walk_min_from_hotel": null,
+  "price_band": "budget",
+  "hours_note": "Mon-Sun 08:30-17:00 (Dec-Feb until 16:00)",
+  "closed_days": "Wed|Thu",
+  "reservation_needed": "no",
+  "reservation_url": null,
+  "solo_friendly": true,
+  "vegetarian_option": null,
+  "anime_ids": [],
+  "why_pick": "Mountain-base farm restaurant serving local pork and soft serve after exploring Nagi's outdoor spots.",
+  "map_url": "https://www.google.com/maps/search/?api=1&query=%E9%82%A3%E5%B2%90%E5%B1%B1%E9%BA%93%20%E5%B1%B1%E3%81%AE%E9%A7%85&query_place_id=ChIJT-CR3KlrVzURddTL5tLVcpw"
+}

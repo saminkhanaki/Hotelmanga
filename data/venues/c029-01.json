@@ -1,0 +1,44 @@
+{
+  "id": "c029-01",
+  "type": "venue",
+  "country": "JP",
+  "status": "verified",
+  "sources": [
+    {
+      "url": "https://www.jalan.net/gourmet/sta_022138/g2_3g130/",
+      "supports": "Pages listed in source_urls (checked by Gemini web and Maps search).",
+      "accessed": "2027-01-01"
+    },
+    {
+      "url": "https://retty.me/area/PRE31/ARE389/SUB28802/LND7656/",
+      "supports": "Pages listed in source_urls (checked by Gemini web and Maps search).",
+      "accessed": "2027-01-01"
+    }
+  ],
+  "verified_by": "Samin",
+  "verified_on": "2027-01-01",
+  "updated": "2027-01-01",
+  "name_en": "Kamitoku Yura",
+  "name_jp": "香味徳 由良店",
+  "kind": "ramen",
+  "cluster_id": "c029",
+  "google_place_id": "ChIJofq2cNN1VjUR9Hjnb6zgf4I",
+  "address_jp": "鳥取県東伯郡北栄町由良宿801",
+  "lat": 35.491295,
+  "lng": 133.754608,
+  "coord_source": "gsi",
+  "nearest_hotel_ids": [],
+  "walk_min_from_hotel": null,
+  "price_band": "budget",
+  "hours_note": "Tue-Sat 11:00-14:00, 17:00-20:00; Sun 11:00-14:00, 17:00-19:00",
+  "closed_days": "Mon",
+  "reservation_needed": "no",
+  "reservation_url": null,
+  "solo_friendly": true,
+  "vegetarian_option": null,
+  "anime_ids": [
+    "detective-conan"
+  ],
+  "why_pick": "Classic Tottori beef-bone ramen shop located right by Yura (Conan) Station, ideal for a quick bowl on your pilgrimage.",
+  "map_url": "https://www.google.com/maps/search/?api=1&query=%E9%A6%99%E5%91%B3%E5%BE%B3%20%E7%94%B1%E8%89%AF%E5%BA%97&query_place_id=ChIJofq2cNN1VjUR9Hjnb6zgf4I"
+}

@@ -1,0 +1,39 @@
+{
+  "id": "c012-03",
+  "type": "venue",
+  "country": "JP",
+  "status": "verified",
+  "sources": [
+    {
+      "url": "https://kyushujangara.co.jp/shops/ginza/",
+      "supports": "Pages listed in source_urls (checked by Gemini web and Maps search).",
+      "accessed": "2027-01-01"
+    }
+  ],
+  "verified_by": "Samin",
+  "verified_on": "2027-01-01",
+  "updated": "2027-01-01",
+  "name_en": "Kyushu Jangara Ginza",
+  "name_jp": "九州じゃんがら 銀座店",
+  "kind": "ramen",
+  "cluster_id": "c012",
+  "google_place_id": "ChIJ7YW0VOaLGGARhGuFEiGbqS0",
+  "address_jp": "〒104-0061 東京都中央区銀座6丁目12-17",
+  "lat": 35.669449,
+  "lng": 139.764877,
+  "coord_source": "gsi",
+  "nearest_hotel_ids": [
+    "hotel-gracery-ginza",
+    "the-royal-park-canvas-ginza-8"
+  ],
+  "walk_min_from_hotel": null,
+  "price_band": "budget",
+  "hours_note": "Daily 11:00-22:15",
+  "reservation_needed": "no",
+  "reservation_url": null,
+  "solo_friendly": true,
+  "vegetarian_option": null,
+  "anime_ids": [],
+  "why_pick": "Reliable tonkotsu ramen stop in central Ginza with fast counter seating that works well for solo anime fans exploring the district.",
+  "map_url": "https://www.google.com/maps/search/?api=1&query=%E4%B9%9D%E5%B7%9E%E3%81%98%E3%82%83%E3%82%93%E3%81%8C%E3%82%89%20%E9%8A%80%E5%BA%A7%E5%BA%97&query_place_id=ChIJ7YW0VOaLGGARhGuFEiGbqS0"
+}

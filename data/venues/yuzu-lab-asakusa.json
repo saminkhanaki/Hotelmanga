@@ -1,0 +1,39 @@
+{
+  "id": "yuzu-lab-asakusa",
+  "type": "venue",
+  "country": "JP",
+  "status": "verified",
+  "sources": [
+    {
+      "url": "https://yuzulab.jp/",
+      "supports": "Pages listed in source_urls (checked by Gemini web and Maps search).",
+      "accessed": "2027-01-01"
+    }
+  ],
+  "verified_by": "Samin",
+  "verified_on": "2027-01-01",
+  "updated": "2027-01-01",
+  "name_en": "Yuzu Lab.",
+  "name_jp": "Yuzu Lab.",
+  "kind": "ramen",
+  "cluster_id": "c004",
+  "google_place_id": "ChIJvYJZazSPGGARkXYsgiOy4ZY",
+  "address_jp": "東京都台東区浅草1丁目18-12",
+  "lat": 35.711491,
+  "lng": 139.796432,
+  "coord_source": "gsi",
+  "nearest_hotel_ids": [
+    "the-gate-hotel-kaminarimon-by-hulic",
+    "asakusa-tobu-hotel"
+  ],
+  "walk_min_from_hotel": null,
+  "price_band": "budget",
+  "hours_note": "lunch to evening",
+  "reservation_needed": "no",
+  "reservation_url": null,
+  "solo_friendly": true,
+  "vegetarian_option": null,
+  "anime_ids": [],
+  "why_pick": "Yuzu-flavored ramen shop right by Kaminarimon Gate offering a lighter broth option.",
+  "map_url": "https://www.google.com/maps/search/?api=1&query=Yuzu%20Lab.&query_place_id=ChIJvYJZazSPGGARkXYsgiOy4ZY"
+}

@@ -1,0 +1,46 @@
+{
+  "id": "c057-03",
+  "type": "venue",
+  "country": "JP",
+  "status": "verified",
+  "sources": [
+    {
+      "url": "https://www.chukasoba.com/tenpo",
+      "supports": "Pages listed in source_urls (checked by Gemini web and Maps search).",
+      "accessed": "2027-01-01"
+    },
+    {
+      "url": "https://r.gnavi.co.jp/du3tun3z0000/",
+      "supports": "Pages listed in source_urls (checked by Gemini web and Maps search).",
+      "accessed": "2027-01-01"
+    }
+  ],
+  "verified_by": "Samin",
+  "verified_on": "2027-01-01",
+  "updated": "2027-01-01",
+  "name_en": "Chukasoba Marutaya Nanki Shirahama",
+  "name_jp": "中華そば 丸田屋 南紀白浜店",
+  "kind": "ramen",
+  "cluster_id": "c057",
+  "google_place_id": "ChIJ8YCiSWWnB2ARTKjb5EhZg1M",
+  "address_jp": "和歌山県西牟婁郡白浜町堅田2498-1",
+  "lat": 33.678493,
+  "lng": 135.375229,
+  "coord_source": "gsi",
+  "nearest_hotel_ids": [
+    "toretore-village-nanki-shirahama"
+  ],
+  "walk_min_from_hotel": null,
+  "price_band": "budget",
+  "hours_note": "Mon-Sun 11:00-15:00, 17:00-22:00",
+  "closed_days": "Mon",
+  "reservation_needed": "no",
+  "reservation_url": null,
+  "solo_friendly": true,
+  "vegetarian_option": null,
+  "anime_ids": [
+    "laid-back-camp"
+  ],
+  "why_pick": "Classic Wakayama soy-pork ramen close to Toretore Village for an easy solo recharge.",
+  "map_url": "https://www.google.com/maps/search/?api=1&query=%E4%B8%AD%E8%8F%AF%E3%81%9D%E3%81%B0%20%E4%B8%B8%E7%94%B0%E5%B1%8B%20%E5%8D%97%E7%B4%80%E7%99%BD%E6%B5%9C%E5%BA%97&query_place_id=ChIJ8YCiSWWnB2ARTKjb5EhZg1M"
+}

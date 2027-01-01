@@ -1,0 +1,36 @@
+{
+  "id": "c005-akiba-zettai-ryoiki",
+  "type": "venue",
+  "country": "JP",
+  "status": "verified",
+  "sources": [
+    {
+      "url": "https://akibazettai.com/",
+      "supports": "Pages listed in source_urls (checked by Gemini web and Maps search).",
+      "accessed": "2027-01-01"
+    }
+  ],
+  "verified_by": "Samin",
+  "verified_on": "2027-01-01",
+  "updated": "2027-01-01",
+  "name_en": "Akiba Zettai Ryoiki A.D.2045",
+  "name_jp": "アキバ絶対領域 A.D.2045",
+  "kind": "maid-cafe",
+  "cluster_id": "c005",
+  "google_place_id": "ChIJuw7vrrmNGGARnU__id_cQbM",
+  "address_jp": "東京都千代田区外神田4丁目2-7 TIT秋葉原2F",
+  "lat": 35.700077,
+  "lng": 139.772034,
+  "coord_source": "gsi",
+  "nearest_hotel_ids": [],
+  "walk_min_from_hotel": null,
+  "price_band": "mid",
+  "hours_note": "Mon-Sun 12:00-22:00",
+  "reservation_needed": "no",
+  "reservation_url": null,
+  "solo_friendly": true,
+  "vegetarian_option": null,
+  "anime_ids": [],
+  "why_pick": "Sci-fi futuristic themed maid cafe right off Chuo-dori for fans wanting a more niche Akiba concept.",
+  "map_url": "https://www.google.com/maps/search/?api=1&query=%E3%82%A2%E3%82%AD%E3%83%90%E7%B5%B6%E5%AF%BE%E9%A0%98%E5%9F%9F%20A.D.2045&query_place_id=ChIJuw7vrrmNGGARnU__id_cQbM"
+}

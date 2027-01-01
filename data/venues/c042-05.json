@@ -1,0 +1,40 @@
+{
+  "id": "c042-05",
+  "type": "venue",
+  "country": "JP",
+  "status": "verified",
+  "sources": [
+    {
+      "url": "https://www.kyotaru.co.jp/shopsearch/shop/1107.html",
+      "supports": "Pages listed in source_urls (checked by Gemini web and Maps search).",
+      "accessed": "2027-01-01"
+    }
+  ],
+  "verified_by": "Samin",
+  "verified_on": "2027-01-01",
+  "updated": "2027-01-01",
+  "name_en": "Kaitenzushi Misaki",
+  "name_jp": "海鮮三崎港 高円寺店",
+  "kind": "conveyor-sushi",
+  "cluster_id": "c042",
+  "google_place_id": null,
+  "address_jp": "東京都杉並区高円寺北2-4-5",
+  "lat": 35.70602,
+  "lng": 139.650513,
+  "coord_source": "gsi",
+  "nearest_hotel_ids": [
+    "guest-house-koenji-junjo-hotel",
+    "hotel-ark-tower-koenji",
+    "jr-east-hotel-mets-koenji"
+  ],
+  "walk_min_from_hotel": null,
+  "price_band": "mid",
+  "hours_note": "Mon-Sun 11:00-22:30",
+  "reservation_needed": "no",
+  "reservation_url": null,
+  "solo_friendly": true,
+  "vegetarian_option": null,
+  "anime_ids": [],
+  "why_pick": "Fast conveyor sushi right by Koenji North Exit for quick meals between shops.",
+  "map_url": "https://www.google.com/maps/search/?api=1&query=%E6%B5%B7%E9%AE%AE%E4%B8%89%E5%B4%8E%E6%B8%AF%20%E9%AB%98%E5%86%86%E5%AF%BA%E5%BA%97"
+}

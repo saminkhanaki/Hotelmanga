@@ -1,0 +1,43 @@
+{
+  "id": "c031-kanyoutei-kaki",
+  "type": "venue",
+  "country": "JP",
+  "status": "verified",
+  "sources": [
+    {
+      "url": "http://www.kanyoutei.com/",
+      "supports": "Pages listed in source_urls (checked by Gemini web and Maps search).",
+      "accessed": "2027-01-01"
+    },
+    {
+      "url": "https://www.porta-y.jp/gourmet/minobu_parking",
+      "supports": "Pages listed in source_urls (checked by Gemini web and Maps search).",
+      "accessed": "2027-01-01"
+    }
+  ],
+  "verified_by": "Samin",
+  "verified_on": "2027-01-01",
+  "updated": "2027-01-01",
+  "name_en": "Kanyoutei Kaki",
+  "name_jp": "祈寿菓子司 甘養亭河喜",
+  "kind": "street-food",
+  "cluster_id": "c031",
+  "google_place_id": "ChIJmz0RG-zqG2ARExt_mr1T0bA",
+  "address_jp": "山梨県南巨摩郡身延町身延3678",
+  "lat": null,
+  "lng": null,
+  "coord_source": "none",
+  "nearest_hotel_ids": [
+    "yamadaya-hotel"
+  ],
+  "walk_min_from_hotel": null,
+  "price_band": "budget",
+  "hours_note": "09:00-17:00",
+  "reservation_needed": "no",
+  "reservation_url": null,
+  "solo_friendly": true,
+  "vegetarian_option": null,
+  "anime_ids": [],
+  "why_pick": "A 400-year-old historic purveyor of Minobu manju to Kuon-ji Temple, ideal for comparing traditional sweets on a pilgrimage walk.",
+  "map_url": "https://www.google.com/maps/search/?api=1&query=%E7%A5%88%E5%AF%BF%E8%8F%93%E5%AD%90%E5%8F%B8%20%E7%94%98%E9%A4%8A%E4%BA%AD%E6%B2%B3%E5%96%9C&query_place_id=ChIJmz0RG-zqG2ARExt_mr1T0bA"
+}

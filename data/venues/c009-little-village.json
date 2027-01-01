@@ -1,0 +1,39 @@
+{
+  "id": "c009-little-village",
+  "type": "venue",
+  "country": "JP",
+  "status": "verified",
+  "sources": [
+    {
+      "url": "https://www.facebook.com/share/1Am5mvw1Xu/",
+      "supports": "Pages listed in source_urls (checked by Gemini web and Maps search).",
+      "accessed": "2027-01-01"
+    }
+  ],
+  "verified_by": "Samin",
+  "verified_on": "2027-01-01",
+  "updated": "2027-01-01",
+  "name_en": "Little Village",
+  "name_jp": "リトルビレッジ",
+  "kind": "bar",
+  "cluster_id": "c009",
+  "google_place_id": "ChIJDdk0dO-gAmARszvMarJJlWY",
+  "address_jp": "岐阜県飛騨市古川町金森町14-30",
+  "lat": 36.237175,
+  "lng": 137.187881,
+  "coord_source": "gsi",
+  "nearest_hotel_ids": [
+    "hida-tomoe-hotel"
+  ],
+  "walk_min_from_hotel": null,
+  "price_band": "mid",
+  "hours_note": "Fri-Sat 18:00-01:00",
+  "closed_days": "Mon-Thu, Sun",
+  "reservation_needed": "no",
+  "reservation_url": null,
+  "solo_friendly": true,
+  "vegetarian_option": null,
+  "anime_ids": [],
+  "why_pick": "Weekend-only bar in Kanamoricho open past midnight for travellers staying near the station.",
+  "map_url": "https://www.google.com/maps/search/?api=1&query=%E3%83%AA%E3%83%88%E3%83%AB%E3%83%93%E3%83%AC%E3%83%83%E3%82%B8&query_place_id=ChIJDdk0dO-gAmARszvMarJJlWY"
+}

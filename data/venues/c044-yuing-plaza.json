@@ -1,0 +1,39 @@
+{
+  "id": "c044-yuing-plaza",
+  "type": "venue",
+  "country": "JP",
+  "status": "verified",
+  "sources": [
+    {
+      "url": "https://yu-ingplaza.com/",
+      "supports": "Pages listed in source_urls (checked by Gemini web and Maps search).",
+      "accessed": "2027-01-01"
+    }
+  ],
+  "verified_by": "Samin",
+  "verified_on": "2027-01-01",
+  "updated": "2027-01-01",
+  "name_en": "Yu-ing Plaza Machi no Eki",
+  "name_jp": "遊ingPLAZA まちの駅",
+  "kind": "shop-otaku",
+  "cluster_id": "c044",
+  "google_place_id": "ChIJnXG0eiSfH2ARIHqtNzfS9lc",
+  "address_jp": "栃木県日光市鬼怒川温泉大原1435-3",
+  "lat": 36.820408,
+  "lng": 139.71051,
+  "coord_source": "gsi",
+  "nearest_hotel_ids": [
+    "kinugawa-hotel-mikazuki",
+    "kinugawa-park-hotels"
+  ],
+  "walk_min_from_hotel": null,
+  "price_band": "budget",
+  "hours_note": "09:30-18:00",
+  "reservation_needed": "no",
+  "reservation_url": null,
+  "solo_friendly": true,
+  "vegetarian_option": null,
+  "anime_ids": [],
+  "why_pick": "Station-adjacent souvenir hub stocking Nikko character goods, local snacks, and travel essentials in one easy stop.",
+  "map_url": "https://www.google.com/maps/search/?api=1&query=%E9%81%8AingPLAZA%20%E3%81%BE%E3%81%A1%E3%81%AE%E9%A7%85&query_place_id=ChIJnXG0eiSfH2ARIHqtNzfS9lc"
+}

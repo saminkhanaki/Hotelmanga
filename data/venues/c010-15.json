@@ -1,0 +1,37 @@
+{
+  "id": "c010-15",
+  "type": "venue",
+  "country": "JP",
+  "status": "verified",
+  "sources": [
+    {
+      "url": "https://bar134.com/",
+      "supports": "Pages listed in source_urls (checked by Gemini web and Maps search).",
+      "accessed": "2027-01-01"
+    }
+  ],
+  "verified_by": "Samin",
+  "verified_on": "2027-01-01",
+  "updated": "2027-01-01",
+  "name_en": "BAR134.ENOSHIMA",
+  "name_jp": "BAR134.ENOSHIMA",
+  "kind": "bar",
+  "cluster_id": "c010",
+  "google_place_id": "ChIJV1AL9MFPGGAR068qtlM5vlY",
+  "address_jp": "神奈川県藤沢市片瀬海岸1-12-17 江の島ビュータワー2階",
+  "lat": 35.30756,
+  "lng": 139.484879,
+  "coord_source": "gsi",
+  "nearest_hotel_ids": [],
+  "walk_min_from_hotel": null,
+  "price_band": "mid",
+  "hours_note": "20:00-02:00",
+  "closed_days": "Wed",
+  "reservation_needed": "no",
+  "reservation_url": null,
+  "solo_friendly": null,
+  "vegetarian_option": null,
+  "anime_ids": [],
+  "why_pick": "Late-night coastal bar in the Enoshima View Tower overlooking Route 134, great for winding down after sunset photography.",
+  "map_url": "https://www.google.com/maps/search/?api=1&query=BAR134.ENOSHIMA&query_place_id=ChIJV1AL9MFPGGAR068qtlM5vlY"
+}

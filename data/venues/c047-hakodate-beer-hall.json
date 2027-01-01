@@ -1,0 +1,44 @@
+{
+  "id": "c047-hakodate-beer-hall",
+  "type": "venue",
+  "country": "JP",
+  "status": "verified",
+  "sources": [
+    {
+      "url": "https://www.hakodate.travel/en/sightseeing-spots/food-drink-izakaya-beer-hall/hakodate-beer-hall/",
+      "supports": "Pages listed in source_urls (checked by Gemini web and Maps search).",
+      "accessed": "2027-01-01"
+    },
+    {
+      "url": "https://www.gltjp.com/en/directory/item/13860/",
+      "supports": "Pages listed in source_urls (checked by Gemini web and Maps search).",
+      "accessed": "2027-01-01"
+    }
+  ],
+  "verified_by": "Samin",
+  "verified_on": "2027-01-01",
+  "updated": "2027-01-01",
+  "name_en": "Hakodate Beer Hall",
+  "name_jp": "函館ビヤホール",
+  "kind": "izakaya",
+  "cluster_id": "c047",
+  "google_place_id": "ChIJYXuCYajznl8RnzOU4TyKo7Q",
+  "address_jp": "北海道函館市末広町14-12 函館ヒストリープラザ内",
+  "lat": 41.766277,
+  "lng": 140.715546,
+  "coord_source": "gsi",
+  "nearest_hotel_ids": [
+    "hakoba-hakodate-by-the-share-hotels",
+    "la-vista-hakodate-bay-kyoritsu-resort"
+  ],
+  "walk_min_from_hotel": null,
+  "price_band": "mid",
+  "hours_note": "Mon-Fri 11:30-21:30, Sat-Sun 11:00-21:30",
+  "reservation_needed": "recommended",
+  "reservation_url": null,
+  "solo_friendly": true,
+  "vegetarian_option": null,
+  "anime_ids": [],
+  "why_pick": "Atmospheric red-brick warehouse beer hall pouring fresh Hokkaido draft beer alongside sausages and potato dishes.",
+  "map_url": "https://www.google.com/maps/search/?api=1&query=%E5%87%BD%E9%A4%A8%E3%83%93%E3%83%A4%E3%83%9B%E3%83%BC%E3%83%AB&query_place_id=ChIJYXuCYajznl8RnzOU4TyKo7Q"
+}

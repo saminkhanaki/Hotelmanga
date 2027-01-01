@@ -1,0 +1,47 @@
+{
+  "id": "c012-14",
+  "type": "venue",
+  "country": "JP",
+  "status": "verified",
+  "sources": [
+    {
+      "url": "https://www.ufotable.co.jp/bar/mocktail_bar_ginza/",
+      "supports": "Pages listed in source_urls (checked by Gemini web and Maps search).",
+      "accessed": "2027-01-01"
+    },
+    {
+      "url": "https://cakeswithfaces.co.uk/japan/pop-up-theme-cafes-japan/",
+      "supports": "Pages listed in source_urls (checked by Gemini web and Maps search).",
+      "accessed": "2027-01-01"
+    }
+  ],
+  "verified_by": "Samin",
+  "verified_on": "2027-01-01",
+  "updated": "2027-01-01",
+  "name_en": "ufotable MOCKTAIL BAR GINZA",
+  "name_jp": "ufotable MOCKTAIL BAR GINZA",
+  "kind": "collab-cafe",
+  "cluster_id": "c012",
+  "google_place_id": "ChIJk_30LACLGGAR_f2WenRrqUs",
+  "address_jp": "〒104-0061 東京都中央区銀座2丁目4-18 アルボーレ銀座 7F",
+  "lat": 35.674328,
+  "lng": 139.766403,
+  "coord_source": "gsi",
+  "nearest_hotel_ids": [
+    "hyatt-centric-ginza-tokyo",
+    "ginza-bellevue-hotel"
+  ],
+  "walk_min_from_hotel": null,
+  "price_band": "mid",
+  "hours_note": "Mon-Wed/Fri-Sun 10:00-20:30",
+  "closed_days": "Thu",
+  "reservation_needed": "yes",
+  "reservation_url": null,
+  "solo_friendly": true,
+  "vegetarian_option": null,
+  "anime_ids": [
+    "demon-slayer"
+  ],
+  "why_pick": "Official Demon Slayer-themed mocktail bar operated by ufotable right in Ginza 2-chome; advance lottery reservation is required.",
+  "map_url": "https://www.google.com/maps/search/?api=1&query=ufotable%20MOCKTAIL%20BAR%20GINZA&query_place_id=ChIJk_30LACLGGAR_f2WenRrqUs"
+}

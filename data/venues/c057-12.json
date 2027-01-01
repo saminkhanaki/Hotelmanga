@@ -1,0 +1,40 @@
+{
+  "id": "c057-12",
+  "type": "venue",
+  "country": "JP",
+  "status": "verified",
+  "sources": [
+    {
+      "url": "https://miwacolor.wixsite.com/artist-and-m",
+      "supports": "Pages listed in source_urls (checked by Gemini web and Maps search).",
+      "accessed": "2027-01-01"
+    }
+  ],
+  "verified_by": "Samin",
+  "verified_on": "2027-01-01",
+  "updated": "2027-01-01",
+  "name_en": "Atelier & Art Cafe m.",
+  "name_jp": "Atelier & Art cafe m.",
+  "kind": "cafe",
+  "cluster_id": "c057",
+  "google_place_id": "ChIJVVWl5BqhB2ARXFi6yvLmCp0",
+  "address_jp": "和歌山県西牟婁郡白浜町1729-16",
+  "lat": 33.672703,
+  "lng": 135.334183,
+  "coord_source": "gsi",
+  "nearest_hotel_ids": [
+    "hotel-sun-resort-shirahama"
+  ],
+  "walk_min_from_hotel": null,
+  "price_band": "mid",
+  "hours_note": "Mon-Sun 10:30-18:30",
+  "reservation_needed": "no",
+  "reservation_url": null,
+  "solo_friendly": true,
+  "vegetarian_option": null,
+  "anime_ids": [
+    "laid-back-camp"
+  ],
+  "why_pick": "Art-focused cafe stop in Shirahama that appeals to visual-reference and illustration fans.",
+  "map_url": "https://www.google.com/maps/search/?api=1&query=Atelier%20%26%20Art%20cafe%20m.&query_place_id=ChIJVVWl5BqhB2ARXFi6yvLmCp0"
+}

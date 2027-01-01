@@ -1,0 +1,45 @@
+{
+  "id": "c048-jiraiya-hirosaki",
+  "type": "venue",
+  "country": "JP",
+  "status": "verified",
+  "sources": [
+    {
+      "url": "https://ta43000.gorp.jp/",
+      "supports": "Pages listed in source_urls (checked by Gemini web and Maps search).",
+      "accessed": "2027-01-01"
+    },
+    {
+      "url": "https://ta43001.gorp.jp/",
+      "supports": "Pages listed in source_urls (checked by Gemini web and Maps search).",
+      "accessed": "2027-01-01"
+    }
+  ],
+  "verified_by": "Samin",
+  "verified_on": "2027-01-01",
+  "updated": "2027-01-01",
+  "name_en": "Sushi Local Sake Jiraiya Hirosaki",
+  "name_jp": "すしと地酒 地雷也 弘前店",
+  "kind": "izakaya",
+  "cluster_id": "c048",
+  "google_place_id": "ChIJo5JECpcBm18RQHxW1RF6jaM",
+  "address_jp": "青森県弘前市土手町21-1",
+  "lat": 40.603062,
+  "lng": 140.471283,
+  "coord_source": "gsi",
+  "nearest_hotel_ids": [
+    "asahi-sauna-capsule-inn-hirosaki",
+    "dormy-inn-hirosaki-natural-hot-spring",
+    "smile-hotel-hirosaki"
+  ],
+  "walk_min_from_hotel": null,
+  "price_band": "mid",
+  "hours_note": "17:00-01:00",
+  "reservation_needed": "recommended",
+  "reservation_url": null,
+  "solo_friendly": true,
+  "vegetarian_option": null,
+  "anime_ids": [],
+  "why_pick": "Lively late-night izakaya on Dotemachi pairing Aomori seafood with local sake until 1 AM.",
+  "map_url": "https://www.google.com/maps/search/?api=1&query=%E3%81%99%E3%81%97%E3%81%A8%E5%9C%B0%E9%85%92%20%E5%9C%B0%E9%9B%B7%E4%B9%9F%20%E5%BC%98%E5%89%8D%E5%BA%97&query_place_id=ChIJo5JECpcBm18RQHxW1RF6jaM"
+}

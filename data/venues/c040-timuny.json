@@ -1,0 +1,40 @@
+{
+  "id": "c040-timuny",
+  "type": "venue",
+  "country": "JP",
+  "status": "verified",
+  "sources": [
+    {
+      "url": "http://www.timuny.net/",
+      "supports": "Pages listed in source_urls (checked by Gemini web and Maps search).",
+      "accessed": "2027-01-01"
+    }
+  ],
+  "verified_by": "Samin",
+  "verified_on": "2027-01-01",
+  "updated": "2027-01-01",
+  "name_en": "Timuny",
+  "name_jp": "ティムニー",
+  "kind": "cafe",
+  "cluster_id": "c040",
+  "google_place_id": "ChIJhebDEHWjGWARaWwCqqB8WJY",
+  "address_jp": "神奈川県足柄下郡箱根町湯本706-32 1F･2F",
+  "lat": 35.232964,
+  "lng": 139.10379,
+  "coord_source": "gsi",
+  "nearest_hotel_ids": [
+    "hakone-suimeisou-hotel",
+    "yumoto-station-hotel-mirahakone"
+  ],
+  "walk_min_from_hotel": null,
+  "price_band": "budget",
+  "hours_note": "10:00-17:30",
+  "closed_days": "Wed",
+  "reservation_needed": "no",
+  "reservation_url": null,
+  "solo_friendly": true,
+  "vegetarian_option": null,
+  "anime_ids": [],
+  "why_pick": "Warm, photogenic two-story cafe just off the station shopping street for recharging with coffee and sweets after visiting EVA-YA.",
+  "map_url": "https://www.google.com/maps/search/?api=1&query=%E3%83%86%E3%82%A3%E3%83%A0%E3%83%8B%E3%83%BC&query_place_id=ChIJhebDEHWjGWARaWwCqqB8WJY"
+}

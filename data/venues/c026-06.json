@@ -1,0 +1,42 @@
+{
+  "id": "c026-06",
+  "type": "venue",
+  "country": "JP",
+  "status": "verified",
+  "sources": [
+    {
+      "url": "https://www.instagram.com/fukujutei.mifune",
+      "supports": "Pages listed in source_urls (checked by Gemini web and Maps search).",
+      "accessed": "2027-01-01"
+    },
+    {
+      "url": "https://retty.me/area/PRE43/ARE142/SUB14201/LND8730/",
+      "supports": "Pages listed in source_urls (checked by Gemini web and Maps search).",
+      "accessed": "2027-01-01"
+    }
+  ],
+  "verified_by": "Samin",
+  "verified_on": "2027-01-01",
+  "updated": "2027-01-01",
+  "name_en": "Fukujutei",
+  "name_jp": "福寿亭",
+  "kind": "restaurant",
+  "cluster_id": "c026",
+  "google_place_id": "ChIJZ7IQgVPtQDURLRyOKD0tqJU",
+  "address_jp": "熊本県上益城郡御船町辺田見370-1",
+  "lat": 32.709644,
+  "lng": 130.802704,
+  "coord_source": "gsi",
+  "nearest_hotel_ids": [],
+  "walk_min_from_hotel": null,
+  "price_band": "budget",
+  "hours_note": "11:00-14:50",
+  "closed_days": "Tue",
+  "reservation_needed": "no",
+  "reservation_url": null,
+  "solo_friendly": true,
+  "vegetarian_option": null,
+  "anime_ids": [],
+  "why_pick": "Popular local teishoku diner with fast service and filling yakiniku and curry lunches.",
+  "map_url": "https://www.google.com/maps/search/?api=1&query=%E7%A6%8F%E5%AF%BF%E4%BA%AD&query_place_id=ChIJZ7IQgVPtQDURLRyOKD0tqJU"
+}

@@ -1,0 +1,39 @@
+{
+  "id": "hobby-shop-sunny",
+  "type": "venue",
+  "country": "JP",
+  "status": "verified",
+  "sources": [
+    {
+      "url": "https://www.hobbyshop-sunny.co.jp/",
+      "supports": "Pages listed in source_urls (checked by Gemini web and Maps search).",
+      "accessed": "2027-01-01"
+    }
+  ],
+  "verified_by": "Samin",
+  "verified_on": "2027-01-01",
+  "updated": "2027-01-01",
+  "name_en": "Hobby Shop Sunny",
+  "name_jp": "ホビーショップ サニー",
+  "kind": "shop-otaku",
+  "cluster_id": "c007",
+  "google_place_id": "ChIJLf0UK2rzGGAReQYoIN9_2_k",
+  "address_jp": "東京都世田谷区北沢2-12-1",
+  "lat": 35.660633,
+  "lng": 139.668304,
+  "coord_source": "gsi",
+  "nearest_hotel_ids": [
+    "mustard-hotel-shimokitazawa"
+  ],
+  "walk_min_from_hotel": null,
+  "price_band": "budget",
+  "hours_note": "Mon-Tue, Thu-Sun 11:00-20:00",
+  "closed_days": "Wednesdays",
+  "reservation_needed": "no",
+  "reservation_url": null,
+  "solo_friendly": true,
+  "vegetarian_option": null,
+  "anime_ids": [],
+  "why_pick": "Long-running Setagaya hobby shop stocking plastic models and hobby supplies right near Shimokitazawa Station.",
+  "map_url": "https://www.google.com/maps/search/?api=1&query=%E3%83%9B%E3%83%93%E3%83%BC%E3%82%B7%E3%83%A7%E3%83%83%E3%83%97%20%E3%82%B5%E3%83%8B%E3%83%BC&query_place_id=ChIJLf0UK2rzGGAReQYoIN9_2_k"
+}

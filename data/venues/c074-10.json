@@ -1,0 +1,37 @@
+{
+  "id": "c074-10",
+  "type": "venue",
+  "country": "JP",
+  "status": "verified",
+  "sources": [
+    {
+      "url": "http://www.gero-purin.com/",
+      "supports": "Pages listed in source_urls (checked by Gemini web and Maps search).",
+      "accessed": "2027-01-01"
+    }
+  ],
+  "verified_by": "Samin",
+  "verified_on": "2027-01-01",
+  "updated": "2027-01-01",
+  "name_en": "Gero Pudding",
+  "name_jp": "下呂プリン",
+  "kind": "cafe",
+  "cluster_id": "c074",
+  "google_place_id": "ChIJHWG-sfbbAmARZEqYOryEo_A",
+  "address_jp": "岐阜県下呂市湯之島545-1",
+  "lat": null,
+  "lng": null,
+  "coord_source": "none",
+  "nearest_hotel_ids": [],
+  "walk_min_from_hotel": null,
+  "price_band": "budget",
+  "hours_note": "Mon-Wed, Sat-Sun 10:00-17:00; Thu 10:00-15:00",
+  "closed_days": "Fri",
+  "reservation_needed": "no",
+  "reservation_url": null,
+  "solo_friendly": true,
+  "vegetarian_option": null,
+  "anime_ids": [],
+  "why_pick": "Specialty pudding shop with a bath-themed eat-in corner right along the main promenade.",
+  "map_url": "https://www.google.com/maps/search/?api=1&query=%E4%B8%8B%E5%91%82%E3%83%97%E3%83%AA%E3%83%B3&query_place_id=ChIJHWG-sfbbAmARZEqYOryEo_A"
+}

@@ -1,0 +1,36 @@
+{
+  "id": "c022-v001",
+  "type": "venue",
+  "country": "JP",
+  "status": "verified",
+  "sources": [
+    {
+      "url": "https://salmonnoodlekyoto.com/",
+      "supports": "Pages listed in source_urls (checked by Gemini web and Maps search).",
+      "accessed": "2027-01-01"
+    }
+  ],
+  "verified_by": "Samin",
+  "verified_on": "2027-01-01",
+  "updated": "2027-01-01",
+  "name_en": "Salmon Noodle Kyoto",
+  "name_jp": "サーモンnoodle京都 伏見稲荷店",
+  "kind": "ramen",
+  "cluster_id": "c022",
+  "google_place_id": "ChIJ-RDv-qMPAWARuaLhuB3NoTk",
+  "address_jp": "京都府京都市伏見区深草稲荷御前町76番地2",
+  "lat": 34.966545,
+  "lng": 135.771164,
+  "coord_source": "gsi",
+  "nearest_hotel_ids": [],
+  "walk_min_from_hotel": null,
+  "price_band": "budget",
+  "hours_note": "10:00-20:00",
+  "reservation_needed": "no",
+  "reservation_url": null,
+  "solo_friendly": true,
+  "vegetarian_option": null,
+  "anime_ids": [],
+  "why_pick": "A quick salmon-broth ramen stop right by Inari Station for solo fans refueling after a shrine walk.",
+  "map_url": "https://www.google.com/maps/search/?api=1&query=%E3%82%B5%E3%83%BC%E3%83%A2%E3%83%B3noodle%E4%BA%AC%E9%83%BD%20%E4%BC%8F%E8%A6%8B%E7%A8%B2%E8%8D%B7%E5%BA%97&query_place_id=ChIJ-RDv-qMPAWARuaLhuB3NoTk"
+}

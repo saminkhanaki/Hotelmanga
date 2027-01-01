@@ -1,0 +1,36 @@
+{
+  "id": "c036-010",
+  "type": "venue",
+  "country": "JP",
+  "status": "verified",
+  "sources": [
+    {
+      "url": "https://s.tabelog.com/gunma/A1004/A100402/10022740/",
+      "supports": "Pages listed in source_urls (checked by Gemini web and Maps search).",
+      "accessed": "2027-01-01"
+    }
+  ],
+  "verified_by": "Samin",
+  "verified_on": "2027-01-01",
+  "updated": "2027-01-01",
+  "name_en": "Cafe Tsuki no Kao",
+  "name_jp": "Cafe Tsuki no Kao",
+  "kind": "cafe",
+  "cluster_id": "c036",
+  "google_place_id": "ChIJfZ7mV0fnHWARtmjBCf9GZek",
+  "address_jp": "群馬県吾妻郡草津町草津132-1",
+  "lat": 36.623016,
+  "lng": 138.59845,
+  "coord_source": "gsi",
+  "nearest_hotel_ids": [],
+  "walk_min_from_hotel": null,
+  "price_band": "budget",
+  "hours_note": "Mon-Sun 09:00-16:30",
+  "reservation_needed": "no",
+  "reservation_url": null,
+  "solo_friendly": true,
+  "vegetarian_option": null,
+  "anime_ids": [],
+  "why_pick": "Morning-to-afternoon cafe for resting feet and planning the next route leg.",
+  "map_url": "https://www.google.com/maps/search/?api=1&query=Cafe%20Tsuki%20no%20Kao&query_place_id=ChIJfZ7mV0fnHWARtmjBCf9GZek"
+}

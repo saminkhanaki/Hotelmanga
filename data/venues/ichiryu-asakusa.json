@@ -1,0 +1,39 @@
+{
+  "id": "ichiryu-asakusa",
+  "type": "venue",
+  "country": "JP",
+  "status": "verified",
+  "sources": [
+    {
+      "url": "https://1dragon.jp/",
+      "supports": "Pages listed in source_urls (checked by Gemini web and Maps search).",
+      "accessed": "2027-01-01"
+    }
+  ],
+  "verified_by": "Samin",
+  "verified_on": "2027-01-01",
+  "updated": "2027-01-01",
+  "name_en": "Ichiryu",
+  "name_jp": "一竜",
+  "kind": "ramen",
+  "cluster_id": "c004",
+  "google_place_id": "ChIJ32U8zUOPGGARrEFlWPsFJlI",
+  "address_jp": "東京都台東区浅草2丁目35-16",
+  "lat": 35.713539,
+  "lng": 139.797913,
+  "coord_source": "gsi",
+  "nearest_hotel_ids": [
+    "ryokan-asakusa-shigetsu",
+    "saunaland-asakusa"
+  ],
+  "walk_min_from_hotel": null,
+  "price_band": "budget",
+  "hours_note": "morning until midnight",
+  "reservation_needed": "no",
+  "reservation_url": null,
+  "solo_friendly": true,
+  "vegetarian_option": null,
+  "anime_ids": [],
+  "why_pick": "Late-night Asakusa ramen stop near Senso-ji open until midnight for flexible solo dining.",
+  "map_url": "https://www.google.com/maps/search/?api=1&query=%E4%B8%80%E7%AB%9C&query_place_id=ChIJ32U8zUOPGGARrEFlWPsFJlI"
+}

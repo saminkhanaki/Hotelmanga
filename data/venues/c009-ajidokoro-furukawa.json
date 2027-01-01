@@ -1,0 +1,37 @@
+{
+  "id": "c009-ajidokoro-furukawa",
+  "type": "venue",
+  "country": "JP",
+  "status": "verified",
+  "sources": [
+    {
+      "url": "http://ajidokoro.jp/index.html",
+      "supports": "Pages listed in source_urls (checked by Gemini web and Maps search).",
+      "accessed": "2027-01-01"
+    }
+  ],
+  "verified_by": "Samin",
+  "verified_on": "2027-01-01",
+  "updated": "2027-01-01",
+  "name_en": "Ajidokoro Furukawa",
+  "kind": "restaurant",
+  "cluster_id": "c009",
+  "google_place_id": "ChIJzXtD_O-gAmARFVkHQrWsDuk",
+  "address_jp": "岐阜県飛騨市古川町壱之町11-3",
+  "lat": 36.235817,
+  "lng": 137.185303,
+  "coord_source": "gsi",
+  "nearest_hotel_ids": [
+    "hida-tomoe-hotel"
+  ],
+  "walk_min_from_hotel": null,
+  "price_band": "budget",
+  "hours_note": "Daily 08:30-14:00",
+  "reservation_needed": "no",
+  "reservation_url": null,
+  "solo_friendly": true,
+  "vegetarian_option": null,
+  "anime_ids": [],
+  "why_pick": "Well-known morning and lunch spot in Hida-Furukawa for local comfort food before visiting the library.",
+  "map_url": "https://www.google.com/maps/search/?api=1&query=Ajidokoro%20Furukawa&query_place_id=ChIJzXtD_O-gAmARFVkHQrWsDuk"
+}

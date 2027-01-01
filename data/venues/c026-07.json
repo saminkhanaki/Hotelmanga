@@ -1,0 +1,37 @@
+{
+  "id": "c026-07",
+  "type": "venue",
+  "country": "JP",
+  "status": "verified",
+  "sources": [
+    {
+      "url": "https://retty.me/area/PRE43/ARE142/SUB14201/LND8730/",
+      "supports": "Pages listed in source_urls (checked by Gemini web and Maps search).",
+      "accessed": "2027-01-01"
+    }
+  ],
+  "verified_by": "Samin",
+  "verified_on": "2027-01-01",
+  "updated": "2027-01-01",
+  "name_en": "Kitchen Fuji",
+  "name_jp": "キッチンふじ",
+  "kind": "restaurant",
+  "cluster_id": "c026",
+  "google_place_id": "ChIJ67z_t1ftQDURHUHiM_1NCZU",
+  "address_jp": "熊本県上益城郡御船町滝川119-1",
+  "lat": 32.715904,
+  "lng": 130.797867,
+  "coord_source": "gsi",
+  "nearest_hotel_ids": [],
+  "walk_min_from_hotel": null,
+  "price_band": "mid",
+  "hours_note": "11:00-14:00, 17:30-20:00",
+  "closed_days": "Mon",
+  "reservation_needed": "no",
+  "reservation_url": null,
+  "solo_friendly": true,
+  "vegetarian_option": null,
+  "anime_ids": [],
+  "why_pick": "Classic yoshoku diner serving hamburg steaks, pork ginger, and hearty western plates.",
+  "map_url": "https://www.google.com/maps/search/?api=1&query=%E3%82%AD%E3%83%83%E3%83%81%E3%83%B3%E3%81%B5%E3%81%98&query_place_id=ChIJ67z_t1ftQDURHUHiM_1NCZU"
+}

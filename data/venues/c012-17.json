@@ -1,0 +1,39 @@
+{
+  "id": "c012-17",
+  "type": "venue",
+  "country": "JP",
+  "status": "verified",
+  "sources": [
+    {
+      "url": "https://www.bar-libre-ginza.com/",
+      "supports": "Pages listed in source_urls (checked by Gemini web and Maps search).",
+      "accessed": "2027-01-01"
+    }
+  ],
+  "verified_by": "Samin",
+  "verified_on": "2027-01-01",
+  "updated": "2027-01-01",
+  "name_en": "Bar LIBRE GINZA",
+  "name_jp": "Bar LIBRE GINZA",
+  "kind": "bar",
+  "cluster_id": "c012",
+  "google_place_id": "ChIJbzrh61uLGGARWvPJAO_2qWE",
+  "address_jp": "〒104-0061 東京都中央区銀座1丁目6-6 ARROWS B1F",
+  "lat": 35.674538,
+  "lng": 139.767731,
+  "coord_source": "gsi",
+  "nearest_hotel_ids": [
+    "hyatt-centric-ginza-tokyo",
+    "ginza-bellevue-hotel"
+  ],
+  "walk_min_from_hotel": null,
+  "price_band": "mid",
+  "hours_note": "Daily 16:00-23:30",
+  "reservation_needed": "recommended",
+  "reservation_url": null,
+  "solo_friendly": true,
+  "vegetarian_option": null,
+  "anime_ids": [],
+  "why_pick": "Welcoming craft cocktail bar in Ginza 1-chome offering early-evening seating and creative seasonal drinks near the anime hub.",
+  "map_url": "https://www.google.com/maps/search/?api=1&query=Bar%20LIBRE%20GINZA&query_place_id=ChIJbzrh61uLGGARWvPJAO_2qWE"
+}

@@ -1,0 +1,39 @@
+{
+  "id": "c069-02",
+  "type": "venue",
+  "country": "JP",
+  "status": "verified",
+  "sources": [
+    {
+      "url": "https://ys-holdings.co.jp/nagasakichanmen/",
+      "supports": "Pages listed in source_urls (checked by Gemini web and Maps search).",
+      "accessed": "2027-01-01"
+    }
+  ],
+  "verified_by": "Samin",
+  "verified_on": "2027-01-01",
+  "updated": "2027-01-01",
+  "name_en": "Nagasaki Chanmen Yamaguchi Ube",
+  "name_jp": "長崎ちゃんめん 山口宇部店",
+  "kind": "ramen",
+  "cluster_id": "c069",
+  "google_place_id": "ChIJ24C8BySBQzURmSxnU9nNSNA",
+  "address_jp": "山口県宇部市浜町2丁目7-14",
+  "lat": 33.966637,
+  "lng": 131.235107,
+  "coord_source": "gsi",
+  "nearest_hotel_ids": [
+    "business-hotel-access",
+    "ab-hotel-ubeshinkawa"
+  ],
+  "walk_min_from_hotel": null,
+  "price_band": "budget",
+  "hours_note": "Mon-Sun 11:00-15:00, 17:00-22:00",
+  "reservation_needed": "no",
+  "reservation_url": null,
+  "solo_friendly": true,
+  "vegetarian_option": null,
+  "anime_ids": [],
+  "why_pick": "Filling noodle chain option near Ube-Shinkawa well suited for quick solo meals.",
+  "map_url": "https://www.google.com/maps/search/?api=1&query=%E9%95%B7%E5%B4%8E%E3%81%A1%E3%82%83%E3%82%93%E3%82%81%E3%82%93%20%E5%B1%B1%E5%8F%A3%E5%AE%87%E9%83%A8%E5%BA%97&query_place_id=ChIJ24C8BySBQzURmSxnU9nNSNA"
+}

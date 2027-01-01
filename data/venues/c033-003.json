@@ -1,0 +1,39 @@
+{
+  "id": "c033-003",
+  "type": "venue",
+  "country": "JP",
+  "status": "verified",
+  "sources": [
+    {
+      "url": "https://tabelog.com/en/oita/A4404/A440404/44001406/",
+      "supports": "Pages listed in source_urls (checked by Gemini web and Maps search).",
+      "accessed": "2027-01-01"
+    }
+  ],
+  "verified_by": "Samin",
+  "verified_on": "2027-01-01",
+  "updated": "2027-01-01",
+  "name_en": "Wakaya",
+  "name_jp": "わかや",
+  "kind": "izakaya",
+  "cluster_id": "c033",
+  "google_place_id": null,
+  "address_jp": "大分県玖珠郡玖珠町塚脇291",
+  "lat": null,
+  "lng": null,
+  "coord_source": "none",
+  "nearest_hotel_ids": [],
+  "walk_min_from_hotel": null,
+  "price_band": "mid",
+  "hours_note": "17:30-22:00",
+  "closed_days": "Wed",
+  "reservation_needed": "recommended",
+  "reservation_url": null,
+  "solo_friendly": true,
+  "vegetarian_option": null,
+  "anime_ids": [
+    "suzume"
+  ],
+  "why_pick": "Counter and private rooms serving Kyushu chicken grill near the Bungo-Mori rail corridor.",
+  "map_url": "https://www.google.com/maps/search/?api=1&query=%E3%82%8F%E3%81%8B%E3%82%84"
+}

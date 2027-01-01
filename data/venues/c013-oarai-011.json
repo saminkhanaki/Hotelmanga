@@ -1,0 +1,41 @@
+{
+  "id": "c013-oarai-011",
+  "type": "venue",
+  "country": "JP",
+  "status": "verified",
+  "sources": [
+    {
+      "url": "https://www.instagram.com/tsukacafe2026/",
+      "supports": "Pages listed in source_urls (checked by Gemini web and Maps search).",
+      "accessed": "2027-01-01"
+    }
+  ],
+  "verified_by": "Samin",
+  "verified_on": "2027-01-01",
+  "updated": "2027-01-01",
+  "name_en": "TSUKACAFE",
+  "name_jp": "TSUKACAFE",
+  "kind": "cafe",
+  "cluster_id": "c013",
+  "google_place_id": null,
+  "address_jp": "〒311-1305 茨城県東茨城郡大洗町港中央１１−２",
+  "lat": 36.309238,
+  "lng": 140.568924,
+  "coord_source": "gsi",
+  "nearest_hotel_ids": [
+    "ryokan-sakanaya-honten"
+  ],
+  "walk_min_from_hotel": null,
+  "price_band": "mid",
+  "hours_note": "Mon-Tue, Thu, Sun 09:00-19:00; Fri-Sat 09:00-22:00",
+  "closed_days": "Wed",
+  "reservation_needed": "no",
+  "reservation_url": null,
+  "solo_friendly": true,
+  "vegetarian_option": null,
+  "anime_ids": [
+    "girls-und-panzer"
+  ],
+  "why_pick": "Waterfront-adjacent cafe in Minatochuo with evening hours on weekends.",
+  "map_url": "https://www.google.com/maps/search/?api=1&query=TSUKACAFE"
+}

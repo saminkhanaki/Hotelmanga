@@ -1,0 +1,39 @@
+{
+  "id": "c061-014",
+  "type": "venue",
+  "country": "JP",
+  "status": "verified",
+  "sources": [
+    {
+      "url": "https://tug-b.com/",
+      "supports": "Pages listed in source_urls (checked by Gemini web and Maps search).",
+      "accessed": "2027-01-01"
+    }
+  ],
+  "verified_by": "Samin",
+  "verified_on": "2027-01-01",
+  "updated": "2027-01-01",
+  "name_en": "Tug-B Bar Otaru",
+  "name_jp": "Tug-B Bar 小樽",
+  "kind": "bar",
+  "cluster_id": "c061",
+  "google_place_id": "ChIJPePNX5PhCl8RSBPTXeB_e1E",
+  "address_jp": "北海道小樽市花園3-1-5",
+  "lat": 43.191154,
+  "lng": 141.001526,
+  "coord_source": "gsi",
+  "nearest_hotel_ids": [
+    "plum-house"
+  ],
+  "walk_min_from_hotel": null,
+  "price_band": "mid",
+  "hours_note": "Mon 19:00-24:00; Tue-Thu 18:00-24:00; Fri-Sat 18:00-02:00",
+  "closed_days": "Sun",
+  "reservation_needed": "no",
+  "reservation_url": null,
+  "solo_friendly": true,
+  "vegetarian_option": null,
+  "anime_ids": [],
+  "why_pick": "Evening bar in Hanazono suited to solo nightcaps after a day of Otaru sightseeing.",
+  "map_url": "https://www.google.com/maps/search/?api=1&query=Tug-B%20Bar%20%E5%B0%8F%E6%A8%BD&query_place_id=ChIJPePNX5PhCl8RSBPTXeB_e1E"
+}

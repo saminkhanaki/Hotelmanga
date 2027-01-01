@@ -1,0 +1,46 @@
+{
+  "id": "c011-v001",
+  "type": "venue",
+  "country": "JP",
+  "status": "verified",
+  "sources": [
+    {
+      "url": "https://www.chintatsusoba.jp/",
+      "supports": "Pages listed in source_urls (checked by Gemini web and Maps search).",
+      "accessed": "2027-01-01"
+    },
+    {
+      "url": "https://retty.me/area/PRE11/ARE487/SUB4803/LCAT1/CAT350/",
+      "supports": "Pages listed in source_urls (checked by Gemini web and Maps search).",
+      "accessed": "2027-01-01"
+    }
+  ],
+  "verified_by": "Samin",
+  "verified_on": "2027-01-01",
+  "updated": "2027-01-01",
+  "name_en": "Chintatsu Soba Dangozaka",
+  "name_jp": "珍達そば 団子坂店",
+  "kind": "ramen",
+  "cluster_id": "c011",
+  "google_place_id": "ChIJpdpCCNXLHmARMPlkgbuNzlY",
+  "address_jp": "埼玉県秩父市東町23-4",
+  "lat": 35.991879,
+  "lng": 139.084213,
+  "coord_source": "gsi",
+  "nearest_hotel_ids": [
+    "hotel-38114383"
+  ],
+  "walk_min_from_hotel": null,
+  "price_band": "budget",
+  "hours_note": "Mon-Tue/Thu-Fri 11:00-16:00; Sat-Sun 11:00-19:00",
+  "closed_days": "Wed",
+  "reservation_needed": "no",
+  "reservation_url": null,
+  "solo_friendly": true,
+  "vegetarian_option": null,
+  "anime_ids": [
+    "anohana"
+  ],
+  "why_pick": "Iconic Chichibu noodle shop serving green-onion ramen and soba right near the Banba-dori pilgrimage route.",
+  "map_url": "https://www.google.com/maps/search/?api=1&query=%E7%8F%8D%E9%81%94%E3%81%9D%E3%81%B0%20%E5%9B%A3%E5%AD%90%E5%9D%82%E5%BA%97&query_place_id=ChIJpdpCCNXLHmARMPlkgbuNzlY"
+}

@@ -1,0 +1,37 @@
+{
+  "id": "c036-008",
+  "type": "venue",
+  "country": "JP",
+  "status": "verified",
+  "sources": [
+    {
+      "url": "https://sarrasin-kusatsu.com/",
+      "supports": "Pages listed in source_urls (checked by Gemini web and Maps search).",
+      "accessed": "2027-01-01"
+    }
+  ],
+  "verified_by": "Samin",
+  "verified_on": "2027-01-01",
+  "updated": "2027-01-01",
+  "name_en": "Sarrasin Kusatsu",
+  "name_jp": "サラザン草津",
+  "kind": "street-food",
+  "cluster_id": "c036",
+  "google_place_id": "ChIJPeeBqu7nHWARWOAd_-VXokE",
+  "address_jp": "群馬県吾妻郡草津町草津524-77",
+  "lat": 36.625629,
+  "lng": 138.590759,
+  "coord_source": "gsi",
+  "nearest_hotel_ids": [],
+  "walk_min_from_hotel": null,
+  "price_band": "budget",
+  "hours_note": "Mon, Thu-Sun 11:00-15:00, 17:30-20:30; Tue 11:00-15:00",
+  "closed_days": "Wed",
+  "reservation_needed": "no",
+  "reservation_url": null,
+  "solo_friendly": true,
+  "vegetarian_option": null,
+  "anime_ids": [],
+  "why_pick": "Casual walkable eatery near the town centre for a quick bite between hot-spring stops.",
+  "map_url": "https://www.google.com/maps/search/?api=1&query=%E3%82%B5%E3%83%A9%E3%82%B6%E3%83%B3%E8%8D%89%E6%B4%A5&query_place_id=ChIJPeeBqu7nHWARWOAd_-VXokE"
+}

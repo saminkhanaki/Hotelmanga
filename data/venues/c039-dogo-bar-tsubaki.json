@@ -1,0 +1,42 @@
+{
+  "id": "c039-dogo-bar-tsubaki",
+  "type": "venue",
+  "country": "JP",
+  "status": "verified",
+  "sources": [
+    {
+      "url": "https://bar-tsubaki.jp/",
+      "supports": "Pages listed in source_urls (checked by Gemini web and Maps search).",
+      "accessed": "2027-01-01"
+    }
+  ],
+  "verified_by": "Samin",
+  "verified_on": "2027-01-01",
+  "updated": "2027-01-01",
+  "name_en": "Bar TSUBAKI",
+  "name_jp": "Bar TSUBAKI カクテル＆ウィスキー バー",
+  "kind": "bar",
+  "cluster_id": "c039",
+  "google_place_id": "ChIJY4_TeVHlTzURck7y0xgZbt4",
+  "address_jp": "愛媛県松山市道後多幸町1-1 エグレット道後201",
+  "lat": 33.852421,
+  "lng": 132.784454,
+  "coord_source": "gsi",
+  "nearest_hotel_ids": [
+    "hotel-patio-dogo",
+    "dogo-onsen-yamatoya-honten"
+  ],
+  "walk_min_from_hotel": null,
+  "price_band": "mid",
+  "hours_note": "Mon-Tue/Thu-Fri 17:00-01:00; Sat-Sun 15:00-01:00",
+  "closed_days": "Wed",
+  "reservation_needed": "no",
+  "reservation_url": null,
+  "solo_friendly": true,
+  "vegetarian_option": null,
+  "anime_ids": [
+    "spirited-away"
+  ],
+  "why_pick": "Refined cocktail and whisky bar in Egret Dogo offering quiet late-night drinks near Dogo Onsen Station.",
+  "map_url": "https://www.google.com/maps/search/?api=1&query=Bar%20TSUBAKI%20%E3%82%AB%E3%82%AF%E3%83%86%E3%83%AB%EF%BC%86%E3%82%A6%E3%82%A3%E3%82%B9%E3%82%AD%E3%83%BC%20%E3%83%90%E3%83%BC&query_place_id=ChIJY4_TeVHlTzURck7y0xgZbt4"
+}

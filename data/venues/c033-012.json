@@ -1,0 +1,39 @@
+{
+  "id": "c033-012",
+  "type": "venue",
+  "country": "JP",
+  "status": "verified",
+  "sources": [
+    {
+      "url": "https://www.yufuin-wasaku.com/",
+      "supports": "Pages listed in source_urls (checked by Gemini web and Maps search).",
+      "accessed": "2027-01-01"
+    }
+  ],
+  "verified_by": "Samin",
+  "verified_on": "2027-01-01",
+  "updated": "2027-01-01",
+  "name_en": "Wasaku",
+  "name_jp": "わさぐ",
+  "kind": "izakaya",
+  "cluster_id": "c033",
+  "google_place_id": null,
+  "address_jp": "大分県由布市湯布院町川上3064-4",
+  "lat": null,
+  "lng": null,
+  "coord_source": "none",
+  "nearest_hotel_ids": [],
+  "walk_min_from_hotel": null,
+  "price_band": "mid",
+  "hours_note": "17:00-22:30",
+  "closed_days": "Thu",
+  "reservation_needed": "recommended",
+  "reservation_url": null,
+  "solo_friendly": true,
+  "vegetarian_option": null,
+  "anime_ids": [
+    "suzume"
+  ],
+  "why_pick": "Evening izakaya option in Yufu for travellers staying overnight in the prefecture.",
+  "map_url": "https://www.google.com/maps/search/?api=1&query=%E3%82%8F%E3%81%95%E3%81%90"
+}

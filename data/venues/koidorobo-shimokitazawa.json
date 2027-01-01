@@ -1,0 +1,38 @@
+{
+  "id": "koidorobo-shimokitazawa",
+  "type": "venue",
+  "country": "JP",
+  "status": "verified",
+  "sources": [
+    {
+      "url": "https://www.hotpepper.jp/strJ003410044/",
+      "supports": "Pages listed in source_urls (checked by Gemini web and Maps search).",
+      "accessed": "2027-01-01"
+    }
+  ],
+  "verified_by": "Samin",
+  "verified_on": "2027-01-01",
+  "updated": "2027-01-01",
+  "name_en": "Koidorobo",
+  "name_jp": "恋泥棒 下北沢店",
+  "kind": "izakaya",
+  "cluster_id": "c007",
+  "google_place_id": "ChIJtXG0PEHzGGARdviUs_lQRCk",
+  "address_jp": "東京都世田谷区北沢2-19-13 丸石ビル 2F",
+  "lat": 35.660854,
+  "lng": 139.667526,
+  "coord_source": "gsi",
+  "nearest_hotel_ids": [
+    "mustard-hotel-shimokitazawa"
+  ],
+  "walk_min_from_hotel": null,
+  "price_band": "mid",
+  "hours_note": "Mon-Thu 17:00-00:00, Fri 17:00-04:00, Sat 11:30-15:00/17:00-04:00, Sun 11:30-15:00/17:00-00:00",
+  "reservation_needed": "no",
+  "reservation_url": null,
+  "solo_friendly": true,
+  "vegetarian_option": null,
+  "anime_ids": [],
+  "why_pick": "Late-night izakaya option for unwinding after evening gigs or subculture shopping in Shimokitazawa.",
+  "map_url": "https://www.google.com/maps/search/?api=1&query=%E6%81%8B%E6%B3%A5%E6%A3%92%20%E4%B8%8B%E5%8C%97%E6%B2%A2%E5%BA%97&query_place_id=ChIJtXG0PEHzGGARdviUs_lQRCk"
+}

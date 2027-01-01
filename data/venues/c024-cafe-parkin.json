@@ -1,0 +1,38 @@
+{
+  "id": "c024-cafe-parkin",
+  "type": "venue",
+  "country": "JP",
+  "status": "verified",
+  "sources": [
+    {
+      "url": "https://www.narutokanko.co.jp/parkin/",
+      "supports": "Pages listed in source_urls (checked by Gemini web and Maps search).",
+      "accessed": "2027-01-01"
+    }
+  ],
+  "verified_by": "Samin",
+  "verified_on": "2027-01-01",
+  "updated": "2027-01-01",
+  "name_en": "Cafe Parkin",
+  "name_jp": "カフェ パークイン",
+  "kind": "cafe",
+  "cluster_id": "c024",
+  "google_place_id": "ChIJFSGjxrNhUzURj30xyHaZzxs",
+  "address_jp": "徳島県鳴門市鳴門町土佐泊浦字福池65-65-20",
+  "lat": 34.232246,
+  "lng": 134.637192,
+  "coord_source": "gsi",
+  "nearest_hotel_ids": [
+    "naruto-grand-hotel"
+  ],
+  "walk_min_from_hotel": null,
+  "price_band": "budget",
+  "hours_note": "Mon-Sun 9:00-16:30",
+  "reservation_needed": "no",
+  "reservation_url": null,
+  "solo_friendly": true,
+  "vegetarian_option": null,
+  "anime_ids": [],
+  "why_pick": "Convenient rest cafe at Eska Hill Naruto inside Naruto Park for coffee, light snacks, and soft serve between sights.",
+  "map_url": "https://www.google.com/maps/search/?api=1&query=%E3%82%AB%E3%83%95%E3%82%A7%20%E3%83%91%E3%83%BC%E3%82%AF%E3%82%A4%E3%83%B3&query_place_id=ChIJFSGjxrNhUzURj30xyHaZzxs"
+}

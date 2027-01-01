@@ -1,0 +1,38 @@
+{
+  "id": "naochan-ramen-shimokitazawa",
+  "type": "venue",
+  "country": "JP",
+  "status": "verified",
+  "sources": [
+    {
+      "url": "https://www.instagram.com/naochanramen/",
+      "supports": "Pages listed in source_urls (checked by Gemini web and Maps search).",
+      "accessed": "2027-01-01"
+    }
+  ],
+  "verified_by": "Samin",
+  "verified_on": "2027-01-01",
+  "updated": "2027-01-01",
+  "name_en": "Shimokitazawa Naochan Ramen",
+  "name_jp": "下北沢 なおちゃんラーメン",
+  "kind": "ramen",
+  "cluster_id": "c007",
+  "google_place_id": "ChIJc_WT1DTzGGART2vEztUbZyU",
+  "address_jp": "東京都世田谷区北沢2-12-7",
+  "lat": 35.661018,
+  "lng": 139.667618,
+  "coord_source": "gsi",
+  "nearest_hotel_ids": [
+    "mustard-hotel-shimokitazawa"
+  ],
+  "walk_min_from_hotel": null,
+  "price_band": "budget",
+  "hours_note": "Mon-Fri 11:00-22:00, Sat-Sun 10:00-22:00",
+  "reservation_needed": "no",
+  "reservation_url": null,
+  "solo_friendly": true,
+  "vegetarian_option": null,
+  "anime_ids": [],
+  "why_pick": "Quick, solo-friendly local ramen counter right in central Kitazawa for a fast meal between shops.",
+  "map_url": "https://www.google.com/maps/search/?api=1&query=%E4%B8%8B%E5%8C%97%E6%B2%A2%20%E3%81%AA%E3%81%8A%E3%81%A1%E3%82%83%E3%82%93%E3%83%A9%E3%83%BC%E3%83%A1%E3%83%B3&query_place_id=ChIJc_WT1DTzGGART2vEztUbZyU"
+}

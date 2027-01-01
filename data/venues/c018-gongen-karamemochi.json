@@ -1,0 +1,38 @@
+{
+  "id": "c018-gongen-karamemochi",
+  "type": "venue",
+  "country": "JP",
+  "status": "verified",
+  "sources": [
+    {
+      "url": "https://www.hakone.or.jp/1887",
+      "supports": "Pages listed in source_urls (checked by Gemini web and Maps search).",
+      "accessed": "2027-01-01"
+    }
+  ],
+  "verified_by": "Samin",
+  "verified_on": "2027-01-01",
+  "updated": "2027-01-01",
+  "name_en": "Gongen Karamemochi",
+  "name_jp": "権現からめもち",
+  "kind": "street-food",
+  "cluster_id": "c018",
+  "google_place_id": "ChIJE9RVUYqYGWARQ6XiH2HJxPY",
+  "address_jp": "神奈川県足柄下郡箱根町元箱根80-1",
+  "lat": 35.207062,
+  "lng": 139.021118,
+  "coord_source": "gsi",
+  "nearest_hotel_ids": [
+    "hakone-shichifukusou"
+  ],
+  "walk_min_from_hotel": null,
+  "price_band": "budget",
+  "hours_note": "Mon-Sun 10:00-16:00",
+  "reservation_needed": "no",
+  "reservation_url": null,
+  "solo_friendly": true,
+  "vegetarian_option": null,
+  "anime_ids": [],
+  "why_pick": "Famous Hakone Shrine teahouse serving fresh handmade mochi snacks, perfect for an energizing traditional treat right after climbing the shrine steps.",
+  "map_url": "https://www.google.com/maps/search/?api=1&query=%E6%A8%A9%E7%8F%BE%E3%81%8B%E3%82%89%E3%82%81%E3%82%82%E3%81%A1&query_place_id=ChIJE9RVUYqYGWARQ6XiH2HJxPY"
+}

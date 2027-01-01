@@ -1,0 +1,40 @@
+{
+  "id": "c070-03",
+  "type": "venue",
+  "country": "JP",
+  "status": "verified",
+  "sources": [
+    {
+      "url": "https://www.instagram.com/noodlefactory.life",
+      "supports": "Pages listed in source_urls (checked by Gemini web and Maps search).",
+      "accessed": "2027-01-01"
+    }
+  ],
+  "verified_by": "Samin",
+  "verified_on": "2027-01-01",
+  "updated": "2027-01-01",
+  "name_en": "Noodle Factory Life",
+  "name_jp": "Noodle Factory Life",
+  "kind": "ramen",
+  "cluster_id": "c070",
+  "google_place_id": "ChIJN97BsB-nRjURVhK1RJoi03Y",
+  "address_jp": "大分県別府市元町5-8",
+  "lat": 33.277615,
+  "lng": 131.503922,
+  "coord_source": "gsi",
+  "nearest_hotel_ids": [
+    "amane-resort-gahama",
+    "beppu-nagomitsuki"
+  ],
+  "walk_min_from_hotel": null,
+  "price_band": "budget",
+  "hours_note": "Tue 19:00-00:30; Wed-Sun 11:30-13:30, 19:00-00:30",
+  "closed_days": "Mon",
+  "reservation_needed": "no",
+  "reservation_url": null,
+  "solo_friendly": true,
+  "vegetarian_option": null,
+  "anime_ids": [],
+  "why_pick": "Modern noodle bar in Motomachi offering lunch and late-evening bowls after hot spring walks.",
+  "map_url": "https://www.google.com/maps/search/?api=1&query=Noodle%20Factory%20Life&query_place_id=ChIJN97BsB-nRjURVhK1RJoi03Y"
+}

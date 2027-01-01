@@ -1,0 +1,41 @@
+{
+  "id": "c068-05",
+  "type": "venue",
+  "country": "JP",
+  "status": "verified",
+  "sources": [
+    {
+      "url": "https://kojitsucoffee.jp/",
+      "supports": "Pages listed in source_urls (checked by Gemini web and Maps search).",
+      "accessed": "2027-01-01"
+    },
+    {
+      "url": "https://retty.me/area/PRE20/ARE273/SUB55905/100001503383/",
+      "supports": "Pages listed in source_urls (checked by Gemini web and Maps search).",
+      "accessed": "2027-01-01"
+    }
+  ],
+  "verified_by": "Samin",
+  "verified_on": "2027-01-01",
+  "updated": "2027-01-01",
+  "name_en": "Good Day Coffee & Bar (Kojitsu Coffee)",
+  "name_jp": "好日珈琲",
+  "kind": "cafe",
+  "cluster_id": "c068",
+  "google_place_id": "ChIJLVEm0763HGARxbXbthXePMo",
+  "address_jp": "長野県木曽郡南木曽町吾妻805-イ-2",
+  "lat": 35.565105,
+  "lng": 137.603958,
+  "coord_source": "gsi",
+  "nearest_hotel_ids": [],
+  "walk_min_from_hotel": null,
+  "price_band": "budget",
+  "hours_note": "Mon-Sun 08:30-16:00",
+  "reservation_needed": "no",
+  "reservation_url": null,
+  "solo_friendly": true,
+  "vegetarian_option": null,
+  "anime_ids": [],
+  "why_pick": "Specialty coffee and light daytime bar stop convenient for Nakasendo walkers.",
+  "map_url": "https://www.google.com/maps/search/?api=1&query=%E5%A5%BD%E6%97%A5%E7%8F%88%E7%90%B2&query_place_id=ChIJLVEm0763HGARxbXbthXePMo"
+}

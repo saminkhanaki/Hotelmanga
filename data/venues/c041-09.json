@@ -1,0 +1,37 @@
+{
+  "id": "c041-09",
+  "type": "venue",
+  "country": "JP",
+  "status": "verified",
+  "sources": [
+    {
+      "url": "https://tabelog.com/gifu/A2104/A210401/21019330/",
+      "supports": "Pages listed in source_urls (checked by Gemini web and Maps search).",
+      "accessed": "2027-01-01"
+    }
+  ],
+  "verified_by": "Samin",
+  "verified_on": "2027-01-01",
+  "updated": "2027-01-01",
+  "name_en": "Hida Beef Baya",
+  "name_jp": "飛騨牛 馬や",
+  "kind": "street-food",
+  "cluster_id": "c041",
+  "google_place_id": "ChIJv7ESQUW7AmAR2EBRr8228ps",
+  "address_jp": "岐阜県高山市裏町19-5",
+  "lat": 36.146049,
+  "lng": 137.252243,
+  "coord_source": "gsi",
+  "nearest_hotel_ids": [],
+  "walk_min_from_hotel": null,
+  "price_band": "budget",
+  "hours_note": "13:00-19:00",
+  "closed_days": "Mon",
+  "reservation_needed": "no",
+  "reservation_url": null,
+  "solo_friendly": true,
+  "vegetarian_option": null,
+  "anime_ids": [],
+  "why_pick": "Quick Uramachi stop for affordable Hida beef snacks between central Takayama sights.",
+  "map_url": "https://www.google.com/maps/search/?api=1&query=%E9%A3%9B%E9%A8%A8%E7%89%9B%20%E9%A6%AC%E3%82%84&query_place_id=ChIJv7ESQUW7AmAR2EBRr8228ps"
+}

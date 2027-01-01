@@ -1,0 +1,46 @@
+{
+  "id": "c013-oarai-007",
+  "type": "venue",
+  "country": "JP",
+  "status": "verified",
+  "sources": [
+    {
+      "url": "https://twitter.com/YyTbz",
+      "supports": "Pages listed in source_urls (checked by Gemini web and Maps search).",
+      "accessed": "2027-01-01"
+    },
+    {
+      "url": "https://s.tabelog.com/en/ibaraki/A0801/A080102/rstLst/MC0101/",
+      "supports": "Pages listed in source_urls (checked by Gemini web and Maps search).",
+      "accessed": "2027-01-01"
+    }
+  ],
+  "verified_by": "Samin",
+  "verified_on": "2027-01-01",
+  "updated": "2027-01-01",
+  "name_en": "Ramen Shokudo Fujinoya",
+  "name_jp": "ラーメン食堂 藤乃屋",
+  "kind": "ramen",
+  "cluster_id": "c013",
+  "google_place_id": null,
+  "address_jp": "〒311-1305 茨城県東茨城郡大洗町港中央１７−３",
+  "lat": 36.309811,
+  "lng": 140.568039,
+  "coord_source": "gsi",
+  "nearest_hotel_ids": [
+    "ryokan-sakanaya-honten"
+  ],
+  "walk_min_from_hotel": null,
+  "price_band": "budget",
+  "hours_note": "Mon, Thu-Sun 11:00-14:00, 17:00-21:00; Tue 11:00-14:00",
+  "closed_days": "Wed",
+  "reservation_needed": "no",
+  "reservation_url": null,
+  "solo_friendly": true,
+  "vegetarian_option": null,
+  "anime_ids": [
+    "girls-und-panzer"
+  ],
+  "why_pick": "Budget-friendly ramen and diner staple in Oarai for solo fans.",
+  "map_url": "https://www.google.com/maps/search/?api=1&query=%E3%83%A9%E3%83%BC%E3%83%A1%E3%83%B3%E9%A3%9F%E5%A0%82%20%E8%97%A4%E4%B9%83%E5%B1%8B"
+}

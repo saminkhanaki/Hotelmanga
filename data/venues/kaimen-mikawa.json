@@ -1,0 +1,38 @@
+{
+  "id": "kaimen-mikawa",
+  "type": "venue",
+  "country": "JP",
+  "status": "verified",
+  "sources": [
+    {
+      "url": "https://x.com/kaimenmikawa",
+      "supports": "Pages listed in source_urls (checked by Gemini web and Maps search).",
+      "accessed": "2027-01-01"
+    }
+  ],
+  "verified_by": "Samin",
+  "verified_on": "2027-01-01",
+  "updated": "2027-01-01",
+  "name_en": "Kaimen Mikawa",
+  "name_jp": "貝麺 みかわ",
+  "kind": "ramen",
+  "cluster_id": "c007",
+  "google_place_id": "ChIJOccpu1vzGGARtjxv9rYPt7k",
+  "address_jp": "東京都世田谷区北沢2-25-4",
+  "lat": 35.661777,
+  "lng": 139.666687,
+  "coord_source": "gsi",
+  "nearest_hotel_ids": [
+    "mustard-hotel-shimokitazawa"
+  ],
+  "walk_min_from_hotel": null,
+  "price_band": "budget",
+  "hours_note": "Mon-Sun 11:00-15:00, 17:00-21:00",
+  "reservation_needed": "no",
+  "reservation_url": null,
+  "solo_friendly": true,
+  "vegetarian_option": null,
+  "anime_ids": [],
+  "why_pick": "Highly rated shellfish-broth ramen shop offering a distinct Setagaya stop between Shimokitazawa walks.",
+  "map_url": "https://www.google.com/maps/search/?api=1&query=%E8%B2%9D%E9%BA%BA%20%E3%81%BF%E3%81%8B%E3%82%8F&query_place_id=ChIJOccpu1vzGGARtjxv9rYPt7k"
+}

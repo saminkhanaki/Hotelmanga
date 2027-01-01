@@ -1,0 +1,44 @@
+{
+  "id": "menya-shirakawa",
+  "type": "venue",
+  "country": "JP",
+  "status": "verified",
+  "sources": [
+    {
+      "url": "https://menya-shirakawa.com/",
+      "supports": "Official site and travel guide confirm ramen style and address",
+      "accessed": "2027-01-01"
+    },
+    {
+      "url": "https://www.machiya-inn-japan.com/blog/hida-takayama-ramen-and-our-local-favorite-restaurants/",
+      "supports": "Official site and travel guide confirm ramen style and address",
+      "accessed": "2027-01-01"
+    }
+  ],
+  "verified_by": "Samin",
+  "verified_on": "2027-01-01",
+  "updated": "2027-01-01",
+  "name_en": "Menya Shirakawa",
+  "kind": "ramen",
+  "cluster_id": "c002",
+  "google_place_id": "ChIJsbN1Z9e6AmARGlw7K3DKCrE",
+  "address_jp": "岐阜県高山市相生町56-2",
+  "lat": 36.142513,
+  "lng": 137.256607,
+  "coord_source": "gsi",
+  "nearest_hotel_ids": [
+    "hotel-alpha-one-takayama",
+    "hotel-51371237"
+  ],
+  "walk_min_from_hotel": 6,
+  "price_band": "budget",
+  "hours_note": "lunchtime",
+  "closed_days": "Tuesdays",
+  "reservation_needed": "no",
+  "reservation_url": null,
+  "solo_friendly": true,
+  "vegetarian_option": null,
+  "anime_ids": [],
+  "why_pick": "Classic Takayama-style ramen shop frequently mentioned by visitors.",
+  "map_url": "https://www.google.com/maps/search/?api=1&query=Menya%20Shirakawa&query_place_id=ChIJsbN1Z9e6AmARGlw7K3DKCrE"
+}

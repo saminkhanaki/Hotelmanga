@@ -1,0 +1,40 @@
+{
+  "id": "c044-noboruya-sake",
+  "type": "venue",
+  "country": "JP",
+  "status": "verified",
+  "sources": [
+    {
+      "url": "https://tochigijizakekan-noboruyahonten.foodre.jp/",
+      "supports": "Pages listed in source_urls (checked by Gemini web and Maps search).",
+      "accessed": "2027-01-01"
+    }
+  ],
+  "verified_by": "Samin",
+  "verified_on": "2027-01-01",
+  "updated": "2027-01-01",
+  "name_en": "Noboruya Tochigi Local Sake Hall",
+  "name_jp": "とちぎ地酒館 登屋本店",
+  "kind": "bar",
+  "cluster_id": "c044",
+  "google_place_id": "ChIJVSRU2zCfH2ARz563KggyWDY",
+  "address_jp": "栃木県日光市鬼怒川温泉大原1060",
+  "lat": 36.826321,
+  "lng": 139.716064,
+  "coord_source": "gsi",
+  "nearest_hotel_ids": [
+    "kinugawa-hotel-mikazuki",
+    "kinugawa-kanaya-hotel"
+  ],
+  "walk_min_from_hotel": null,
+  "price_band": "budget",
+  "hours_note": "09:30-18:00",
+  "closed_days": "Wed",
+  "reservation_needed": "no",
+  "reservation_url": null,
+  "solo_friendly": true,
+  "vegetarian_option": null,
+  "anime_ids": [],
+  "why_pick": "Casual daytime tasting hall featuring Tochigi craft sake, great for sampling local bottles or picking up themed souvenirs.",
+  "map_url": "https://www.google.com/maps/search/?api=1&query=%E3%81%A8%E3%81%A1%E3%81%8E%E5%9C%B0%E9%85%92%E9%A4%A8%20%E7%99%BB%E5%B1%8B%E6%9C%AC%E5%BA%97&query_place_id=ChIJVSRU2zCfH2ARz563KggyWDY"
+}

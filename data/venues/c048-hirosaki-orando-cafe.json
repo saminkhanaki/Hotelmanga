@@ -1,0 +1,40 @@
+{
+  "id": "c048-hirosaki-orando-cafe",
+  "type": "venue",
+  "country": "JP",
+  "status": "verified",
+  "sources": [
+    {
+      "url": "https://www.hirosakiorando.com/",
+      "supports": "Pages listed in source_urls (checked by Gemini web and Maps search).",
+      "accessed": "2027-01-01"
+    }
+  ],
+  "verified_by": "Samin",
+  "verified_on": "2027-01-01",
+  "updated": "2027-01-01",
+  "name_en": "HIROSAKI ORANDO Cafe",
+  "name_jp": "弘前オランド カフェ",
+  "kind": "cafe",
+  "cluster_id": "c048",
+  "google_place_id": "ChIJAcFHPUsBm18RhpuPwBxvfNM",
+  "address_jp": "青森県弘前市百石町47-2",
+  "lat": 40.605122,
+  "lng": 140.473373,
+  "coord_source": "gsi",
+  "nearest_hotel_ids": [
+    "hirosaki-grand-hotel-bbh-hotel-group",
+    "asahi-sauna-capsule-inn-hirosaki"
+  ],
+  "walk_min_from_hotel": null,
+  "price_band": "budget",
+  "hours_note": "11:00-18:00 (Fri also 18:00-21:00)",
+  "closed_days": "Wed|Thu",
+  "reservation_needed": "no",
+  "reservation_url": null,
+  "solo_friendly": true,
+  "vegetarian_option": null,
+  "anime_ids": [],
+  "why_pick": "Creative gallery-cafe on Hyakkokumachi welcoming solo visitors and local art fans.",
+  "map_url": "https://www.google.com/maps/search/?api=1&query=%E5%BC%98%E5%89%8D%E3%82%AA%E3%83%A9%E3%83%B3%E3%83%89%20%E3%82%AB%E3%83%95%E3%82%A7&query_place_id=ChIJAcFHPUsBm18RhpuPwBxvfNM"
+}

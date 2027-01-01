@@ -1,0 +1,41 @@
+{
+  "id": "c039-dogo-shirasagi-coffee",
+  "type": "venue",
+  "country": "JP",
+  "status": "verified",
+  "sources": [
+    {
+      "url": "https://shirasagicoffee.com/",
+      "supports": "Pages listed in source_urls (checked by Gemini web and Maps search).",
+      "accessed": "2027-01-01"
+    }
+  ],
+  "verified_by": "Samin",
+  "verified_on": "2027-01-01",
+  "updated": "2027-01-01",
+  "name_en": "Shirasagi Coffee",
+  "name_jp": "シラサギコーヒー",
+  "kind": "cafe",
+  "cluster_id": "c039",
+  "google_place_id": "ChIJswtCXB_lTzURif7l0YtlCqo",
+  "address_jp": "愛媛県松山市道後湯之町12-1",
+  "lat": 33.850719,
+  "lng": 132.785187,
+  "coord_source": "gsi",
+  "nearest_hotel_ids": [
+    "hotel-patio-dogo",
+    "dogo-onsen-yamatoya-honten"
+  ],
+  "walk_min_from_hotel": null,
+  "price_band": "budget",
+  "hours_note": "Mon-Sun 09:00-18:00",
+  "reservation_needed": "no",
+  "reservation_url": null,
+  "solo_friendly": true,
+  "vegetarian_option": null,
+  "anime_ids": [
+    "spirited-away"
+  ],
+  "why_pick": "Specialty coffee shop named after the legendary white heron of Dogo Onsen, great for a morning brew before sightseeing.",
+  "map_url": "https://www.google.com/maps/search/?api=1&query=%E3%82%B7%E3%83%A9%E3%82%B5%E3%82%AE%E3%82%B3%E3%83%BC%E3%83%92%E3%83%BC&query_place_id=ChIJswtCXB_lTzURif7l0YtlCqo"
+}

@@ -1,0 +1,40 @@
+{
+  "id": "izakaya-maruichi",
+  "type": "venue",
+  "country": "JP",
+  "status": "verified",
+  "sources": [
+    {
+      "url": "https://www.google.com/maps/place//data=!4m2!3m1!1s0x6002bbc64eedbd1f:0x7faec231defb6a3c",
+      "supports": "Maps listing verifies hours and closed days",
+      "accessed": "2027-01-01"
+    }
+  ],
+  "verified_by": "Samin",
+  "verified_on": "2027-01-01",
+  "updated": "2027-01-01",
+  "name_en": "居酒屋まる一",
+  "name_jp": "居酒屋まる一",
+  "kind": "izakaya",
+  "cluster_id": "c002",
+  "google_place_id": "ChIJH73tTsa7AmARPGr73jHCrn8",
+  "address_jp": "岐阜県高山市花里町5丁目21",
+  "lat": 36.140938,
+  "lng": 137.252396,
+  "coord_source": "gsi",
+  "nearest_hotel_ids": [
+    "hotel-51371237",
+    "hotel-alpha-one-takayama"
+  ],
+  "walk_min_from_hotel": 7,
+  "price_band": "mid",
+  "hours_note": "evenings",
+  "closed_days": "Mondays|Sundays",
+  "reservation_needed": "recommended",
+  "reservation_url": null,
+  "solo_friendly": true,
+  "vegetarian_option": null,
+  "anime_ids": [],
+  "why_pick": "Evening izakaya option for winding down after a pilgrimage walk.",
+  "map_url": "https://www.google.com/maps/search/?api=1&query=%E5%B1%85%E9%85%92%E5%B1%8B%E3%81%BE%E3%82%8B%E4%B8%80&query_place_id=ChIJH73tTsa7AmARPGr73jHCrn8"
+}

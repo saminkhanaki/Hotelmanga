@@ -1,0 +1,40 @@
+{
+  "id": "c013-oarai-010",
+  "type": "venue",
+  "country": "JP",
+  "status": "verified",
+  "sources": [
+    {
+      "url": "https://x.com/kissa_bronze",
+      "supports": "Pages listed in source_urls (checked by Gemini web and Maps search).",
+      "accessed": "2027-01-01"
+    }
+  ],
+  "verified_by": "Samin",
+  "verified_on": "2027-01-01",
+  "updated": "2027-01-01",
+  "name_en": "Kissa Bronze",
+  "name_jp": "軽食喫茶 ブロンズ",
+  "kind": "cafe",
+  "cluster_id": "c013",
+  "google_place_id": null,
+  "address_jp": "〒311-1301 茨城県東茨城郡大洗町磯浜町６８４",
+  "lat": 36.314308,
+  "lng": 140.575531,
+  "coord_source": "gsi",
+  "nearest_hotel_ids": [
+    "ryokan-sakanaya-honten"
+  ],
+  "walk_min_from_hotel": null,
+  "price_band": "budget",
+  "hours_note": "Mon-Sun 11:00-14:00, 16:00-18:00",
+  "reservation_needed": "no",
+  "reservation_url": null,
+  "solo_friendly": true,
+  "vegetarian_option": null,
+  "anime_ids": [
+    "girls-und-panzer"
+  ],
+  "why_pick": "Classic kissaten coffee and light-meal stop along an Oarai pilgrimage route.",
+  "map_url": "https://www.google.com/maps/search/?api=1&query=%E8%BB%BD%E9%A3%9F%E5%96%AB%E8%8C%B6%20%E3%83%96%E3%83%AD%E3%83%B3%E3%82%BA"
+}

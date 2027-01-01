@@ -1,0 +1,37 @@
+{
+  "id": "c032-c03",
+  "type": "venue",
+  "country": "JP",
+  "status": "verified",
+  "sources": [
+    {
+      "url": "https://www.instagram.com/cafe_cinq_1210/",
+      "supports": "Pages listed in source_urls (checked by Gemini web and Maps search).",
+      "accessed": "2027-01-01"
+    }
+  ],
+  "verified_by": "Samin",
+  "verified_on": "2027-01-01",
+  "updated": "2027-01-01",
+  "name_en": "Cafe CINQ",
+  "name_jp": "カフェ CINQ サンク",
+  "kind": "cafe",
+  "cluster_id": "c032",
+  "google_place_id": "ChIJX8XpvkKFGWARsrZ9Fl3fmjQ",
+  "address_jp": "静岡県沼津市添地町73 大興ビル2F",
+  "lat": 35.101505,
+  "lng": 138.856827,
+  "coord_source": "gsi",
+  "nearest_hotel_ids": [],
+  "walk_min_from_hotel": null,
+  "price_band": "budget",
+  "hours_note": "11:30-18:00",
+  "closed_days": "Wed",
+  "reservation_needed": "no",
+  "reservation_url": null,
+  "solo_friendly": true,
+  "vegetarian_option": null,
+  "anime_ids": [],
+  "why_pick": "Relaxed second-floor cafe in Soechicho right near Gamers Numazu, great for a mid-walk coffee break.",
+  "map_url": "https://www.google.com/maps/search/?api=1&query=%E3%82%AB%E3%83%95%E3%82%A7%20CINQ%20%E3%82%B5%E3%83%B3%E3%82%AF&query_place_id=ChIJX8XpvkKFGWARsrZ9Fl3fmjQ"
+}

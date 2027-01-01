@@ -1,0 +1,39 @@
+{
+  "id": "komefuku-shijo-karasuma",
+  "type": "venue",
+  "country": "JP",
+  "status": "verified",
+  "sources": [
+    {
+      "url": "https://fun-no1.com/business/restrant/komefuku/",
+      "supports": "Pages listed in source_urls (checked by Gemini web and Maps search).",
+      "accessed": "2027-01-01"
+    }
+  ],
+  "verified_by": "Samin",
+  "verified_on": "2027-01-01",
+  "updated": "2027-01-01",
+  "name_en": "Komefuku Shijo Karasuma",
+  "name_jp": "米福 四条烏丸店",
+  "kind": "izakaya",
+  "cluster_id": "c014",
+  "google_place_id": "ChIJXaBqC5oIAWAR7_GiaJPX9Bs",
+  "address_jp": "〒604-8143 京都府京都市中京区阪東屋町658 都証券ビル 1F",
+  "lat": 35.004482,
+  "lng": 135.760773,
+  "coord_source": "gsi",
+  "nearest_hotel_ids": [
+    "hotel-monterey-kyoto",
+    "candeo-hotels-kyoto-karasuma-rokkaku"
+  ],
+  "walk_min_from_hotel": null,
+  "price_band": "mid",
+  "hours_note": "Mon-Sun 11:30-15:00, 17:00-23:00",
+  "reservation_needed": "recommended",
+  "reservation_url": null,
+  "solo_friendly": true,
+  "vegetarian_option": null,
+  "anime_ids": [],
+  "why_pick": "Cozy wood-lined tempura and seafood izakaya with counter seating that welcomes solo diners alongside small groups.",
+  "map_url": "https://www.google.com/maps/search/?api=1&query=%E7%B1%B3%E7%A6%8F%20%E5%9B%9B%E6%9D%A1%E7%83%8F%E4%B8%B8%E5%BA%97&query_place_id=ChIJXaBqC5oIAWAR7_GiaJPX9Bs"
+}

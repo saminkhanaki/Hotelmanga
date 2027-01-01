@@ -1,0 +1,39 @@
+{
+  "id": "aladdin-takayama",
+  "type": "venue",
+  "country": "JP",
+  "status": "verified",
+  "sources": [
+    {
+      "url": "https://aladdin-toyhobby.jimdofree.com/",
+      "supports": "Official hobby shop site and Maps listing confirm location and hours",
+      "accessed": "2027-01-01"
+    }
+  ],
+  "verified_by": "Samin",
+  "verified_on": "2027-01-01",
+  "updated": "2027-01-01",
+  "name_en": "Aladdin",
+  "kind": "shop-otaku",
+  "cluster_id": "c002",
+  "google_place_id": "ChIJ871u4Na6AmARO4lAfi6KsQs",
+  "address_jp": "岐阜県高山市本町3丁目36",
+  "lat": 36.144367,
+  "lng": 137.256851,
+  "coord_source": "gsi",
+  "nearest_hotel_ids": [
+    "honjin-hiranoya-kachoan",
+    "hotel-alpha-one-takayama"
+  ],
+  "walk_min_from_hotel": 5,
+  "price_band": "budget",
+  "hours_note": "daytime until evening",
+  "closed_days": "Tuesdays",
+  "reservation_needed": "no",
+  "reservation_url": null,
+  "solo_friendly": true,
+  "vegetarian_option": null,
+  "anime_ids": [],
+  "why_pick": "Local toy and hobby shop in central Takayama worth a quick browse.",
+  "map_url": "https://www.google.com/maps/search/?api=1&query=Aladdin&query_place_id=ChIJ871u4Na6AmARO4lAfi6KsQs"
+}

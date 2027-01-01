@@ -1,0 +1,38 @@
+{
+  "id": "c009-fukuzenji-soba",
+  "type": "venue",
+  "country": "JP",
+  "status": "verified",
+  "sources": [
+    {
+      "url": "https://www.hida-kankou.jp/gourmet/1000000066/",
+      "supports": "Pages listed in source_urls (checked by Gemini web and Maps search).",
+      "accessed": "2027-01-01"
+    }
+  ],
+  "verified_by": "Samin",
+  "verified_on": "2027-01-01",
+  "updated": "2027-01-01",
+  "name_en": "Fukuzenji Soba",
+  "kind": "restaurant",
+  "cluster_id": "c009",
+  "google_place_id": "ChIJ93yu8O-gAmARi6I9q35feW8",
+  "address_jp": "岐阜県飛騨市古川町壱之町10-1",
+  "lat": 36.236073,
+  "lng": 137.185883,
+  "coord_source": "gsi",
+  "nearest_hotel_ids": [
+    "hida-tomoe-hotel"
+  ],
+  "walk_min_from_hotel": null,
+  "price_band": "budget",
+  "hours_note": "Wed-Sun 10:30-14:00",
+  "closed_days": "Mon, Tue",
+  "reservation_needed": "no",
+  "reservation_url": null,
+  "solo_friendly": true,
+  "vegetarian_option": null,
+  "anime_ids": [],
+  "why_pick": "Traditional soba shop on Ichinomachi for a light, fast lunch on your Hida-Furukawa walk.",
+  "map_url": "https://www.google.com/maps/search/?api=1&query=Fukuzenji%20Soba&query_place_id=ChIJ93yu8O-gAmARi6I9q35feW8"
+}

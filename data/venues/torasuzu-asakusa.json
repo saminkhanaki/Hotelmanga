@@ -1,0 +1,44 @@
+{
+  "id": "torasuzu-asakusa",
+  "type": "venue",
+  "country": "JP",
+  "status": "verified",
+  "sources": [
+    {
+      "url": "https://torasuzu.owst.jp/",
+      "supports": "Pages listed in source_urls (checked by Gemini web and Maps search).",
+      "accessed": "2027-01-01"
+    },
+    {
+      "url": "https://tabelog.com/en/tokyo/A1311/A131102/rstLst/bar/",
+      "supports": "Pages listed in source_urls (checked by Gemini web and Maps search).",
+      "accessed": "2027-01-01"
+    }
+  ],
+  "verified_by": "Samin",
+  "verified_on": "2027-01-01",
+  "updated": "2027-01-01",
+  "name_en": "TORASUZU",
+  "name_jp": "虎すず",
+  "kind": "izakaya",
+  "cluster_id": "c004",
+  "google_place_id": "ChIJMUdfwEKPGGARwLIFMSSel0c",
+  "address_jp": "東京都台東区浅草1丁目2-13",
+  "lat": 35.711094,
+  "lng": 139.796951,
+  "coord_source": "gsi",
+  "nearest_hotel_ids": [
+    "asakusa-tobu-hotel",
+    "the-gate-hotel-kaminarimon-by-hulic"
+  ],
+  "walk_min_from_hotel": null,
+  "price_band": "mid",
+  "hours_note": "lunch to late evening",
+  "reservation_needed": "recommended",
+  "reservation_url": null,
+  "solo_friendly": true,
+  "vegetarian_option": null,
+  "anime_ids": [],
+  "why_pick": "Casual Asakusa izakaya with multilingual photo menus, digital ordering, and credit card acceptance.",
+  "map_url": "https://www.google.com/maps/search/?api=1&query=%E8%99%8E%E3%81%99%E3%81%9A&query_place_id=ChIJMUdfwEKPGGARwLIFMSSel0c"
+}

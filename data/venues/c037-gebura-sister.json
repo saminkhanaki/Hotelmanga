@@ -1,0 +1,38 @@
+{
+  "id": "c037-gebura-sister",
+  "type": "venue",
+  "country": "JP",
+  "status": "verified",
+  "sources": [
+    {
+      "url": "https://gebura.jp/",
+      "supports": "Pages listed in source_urls (checked by Gemini web and Maps search).",
+      "accessed": "2027-01-01"
+    }
+  ],
+  "verified_by": "Samin",
+  "verified_on": "2027-01-01",
+  "updated": "2027-01-01",
+  "name_en": "GEBURA SISTER",
+  "name_jp": "GEBURA SISTER",
+  "kind": "bar",
+  "cluster_id": "c037",
+  "google_place_id": "ChIJr8xcgZ-xWjURagMCUnTZ6ko",
+  "address_jp": "広島県廿日市市宮島町1128-2",
+  "lat": 34.298687,
+  "lng": 132.32135,
+  "coord_source": "gsi",
+  "nearest_hotel_ids": [
+    "hotel-miyajima-villa"
+  ],
+  "walk_min_from_hotel": null,
+  "price_band": "budget",
+  "hours_note": "10:00-17:00 (Sat 10:00-17:30)",
+  "reservation_needed": "no",
+  "reservation_url": null,
+  "solo_friendly": true,
+  "vegetarian_option": null,
+  "anime_ids": [],
+  "why_pick": "Casual standing bar and takeout lemon-sour shop known for affordable refills with Hiroshima lemons.",
+  "map_url": "https://www.google.com/maps/search/?api=1&query=GEBURA%20SISTER&query_place_id=ChIJr8xcgZ-xWjURagMCUnTZ6ko"
+}

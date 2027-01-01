@@ -1,0 +1,37 @@
+{
+  "id": "c041-04",
+  "type": "venue",
+  "country": "JP",
+  "status": "verified",
+  "sources": [
+    {
+      "url": "http://www.le-midi.jp/m/",
+      "supports": "Pages listed in source_urls (checked by Gemini web and Maps search).",
+      "accessed": "2027-01-01"
+    }
+  ],
+  "verified_by": "Samin",
+  "verified_on": "2027-01-01",
+  "updated": "2027-01-01",
+  "name_en": "Chuka Soba Senmon Ten M",
+  "name_jp": "中華そば専門店 M",
+  "kind": "ramen",
+  "cluster_id": "c041",
+  "google_place_id": "ChIJndstJ9q6AmARvVVQzq_lWJw",
+  "address_jp": "岐阜県高山市本町2丁目10",
+  "lat": 36.141575,
+  "lng": 137.258331,
+  "coord_source": "gsi",
+  "nearest_hotel_ids": [],
+  "walk_min_from_hotel": null,
+  "price_band": "mid",
+  "hours_note": "11:00-14:30, 17:30-20:00",
+  "closed_days": "Thu",
+  "reservation_needed": "no",
+  "reservation_url": null,
+  "solo_friendly": true,
+  "vegetarian_option": null,
+  "anime_ids": [],
+  "why_pick": "Intimate noodle shop serving Takayama-style ramen and soba with rich Hida beef or wild boar broth.",
+  "map_url": "https://www.google.com/maps/search/?api=1&query=%E4%B8%AD%E8%8F%AF%E3%81%9D%E3%81%B0%E5%B0%82%E9%96%80%E5%BA%97%20M&query_place_id=ChIJndstJ9q6AmARvVVQzq_lWJw"
+}

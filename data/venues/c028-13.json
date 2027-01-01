@@ -1,0 +1,41 @@
+{
+  "id": "c028-13",
+  "type": "venue",
+  "country": "JP",
+  "status": "verified",
+  "sources": [
+    {
+      "url": "https://www.lawson.co.jp/index.html",
+      "supports": "Pages listed in source_urls (checked by Gemini web and Maps search).",
+      "accessed": "2027-01-01"
+    },
+    {
+      "url": "https://mapfan.com/genres/15/43/428",
+      "supports": "Pages listed in source_urls (checked by Gemini web and Maps search).",
+      "accessed": "2027-01-01"
+    }
+  ],
+  "verified_by": "Samin",
+  "verified_on": "2027-01-01",
+  "updated": "2027-01-01",
+  "name_en": "Lawson Aso Takamori",
+  "name_jp": "ローソン 阿蘇高森店",
+  "kind": "konbini-pick",
+  "cluster_id": "c028",
+  "google_place_id": "ChIJr33E-2DXQDUR_2mlsDQCW8g",
+  "address_jp": "熊本県阿蘇郡高森町高森字里木2188-1",
+  "lat": 32.820675,
+  "lng": 131.130829,
+  "coord_source": "gsi",
+  "nearest_hotel_ids": [],
+  "walk_min_from_hotel": null,
+  "price_band": "budget",
+  "hours_note": "Open 24 hours",
+  "reservation_needed": "no",
+  "reservation_url": null,
+  "solo_friendly": true,
+  "vegetarian_option": null,
+  "anime_ids": [],
+  "why_pick": "24-hour convenience stop in Takamori for supplies and ticketing around the One Piece route.",
+  "map_url": "https://www.google.com/maps/search/?api=1&query=%E3%83%AD%E3%83%BC%E3%82%BD%E3%83%B3%20%E9%98%BF%E8%98%87%E9%AB%98%E6%A3%AE%E5%BA%97&query_place_id=ChIJr33E-2DXQDUR_2mlsDQCW8g"
+}

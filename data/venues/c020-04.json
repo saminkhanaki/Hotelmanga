@@ -1,0 +1,37 @@
+{
+  "id": "c020-04",
+  "type": "venue",
+  "country": "JP",
+  "status": "verified",
+  "sources": [
+    {
+      "url": "https://www.instagram.com/goldennoodles_samurai/",
+      "supports": "Pages listed in source_urls (checked by Gemini web and Maps search).",
+      "accessed": "2027-01-01"
+    }
+  ],
+  "verified_by": "Samin",
+  "verified_on": "2027-01-01",
+  "updated": "2027-01-01",
+  "name_en": "GOLDEN NOODLES Samurai Hita Honten",
+  "name_jp": "GOLDEN NOODLES サムライ日田本店",
+  "kind": "ramen",
+  "cluster_id": "c020",
+  "google_place_id": "ChIJ2SGQxJhrQTURrL_ntSHf1-Y",
+  "address_jp": "大分県日田市隈1丁目4-2",
+  "lat": 33.312637,
+  "lng": 130.932297,
+  "coord_source": "gsi",
+  "nearest_hotel_ids": [],
+  "walk_min_from_hotel": null,
+  "price_band": "budget",
+  "hours_note": "11:00-14:30; 18:00-20:00 (Fri-Sat until 21:00)",
+  "closed_days": "Wed",
+  "reservation_needed": "no",
+  "reservation_url": null,
+  "solo_friendly": true,
+  "vegetarian_option": null,
+  "anime_ids": [],
+  "why_pick": "Casual ramen spot in Kuma offering both lunch and dinner service for flexible trip pacing.",
+  "map_url": "https://www.google.com/maps/search/?api=1&query=GOLDEN%20NOODLES%20%E3%82%B5%E3%83%A0%E3%83%A9%E3%82%A4%E6%97%A5%E7%94%B0%E6%9C%AC%E5%BA%97&query_place_id=ChIJ2SGQxJhrQTURrL_ntSHf1-Y"
+}

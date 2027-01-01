@@ -1,0 +1,41 @@
+{
+  "id": "c010-03",
+  "type": "venue",
+  "country": "JP",
+  "status": "verified",
+  "sources": [
+    {
+      "url": "http://enoshima-koya.com/",
+      "supports": "Pages listed in source_urls (checked by Gemini web and Maps search).",
+      "accessed": "2027-01-01"
+    },
+    {
+      "url": "https://www.timeout.com/tokyo/things-to-do/enoshima-things-to-do-attractions-restaurants-cafes-shops",
+      "supports": "Pages listed in source_urls (checked by Gemini web and Maps search).",
+      "accessed": "2027-01-01"
+    }
+  ],
+  "verified_by": "Samin",
+  "verified_on": "2027-01-01",
+  "updated": "2027-01-01",
+  "name_en": "Enoshima Koya",
+  "name_jp": "江の島小屋",
+  "kind": "restaurant",
+  "cluster_id": "c010",
+  "google_place_id": "ChIJv1XggPxOGGARLQSeehZgtgw",
+  "address_jp": "神奈川県藤沢市片瀬海岸2-20-12",
+  "lat": 35.307617,
+  "lng": 139.482346,
+  "coord_source": "gsi",
+  "nearest_hotel_ids": [],
+  "walk_min_from_hotel": null,
+  "price_band": "mid",
+  "hours_note": "08:00-20:00 (Tue-Wed 08:00-17:00)",
+  "reservation_needed": "no",
+  "reservation_url": null,
+  "solo_friendly": null,
+  "vegetarian_option": null,
+  "anime_ids": [],
+  "why_pick": "Famous seafood bowl and fishermen's breakfast spot across from the island, ideal for starting an early anime pilgrimage morning.",
+  "map_url": "https://www.google.com/maps/search/?api=1&query=%E6%B1%9F%E3%81%AE%E5%B3%B6%E5%B0%8F%E5%B1%8B&query_place_id=ChIJv1XggPxOGGARLQSeehZgtgw"
+}

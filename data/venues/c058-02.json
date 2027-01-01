@@ -1,0 +1,37 @@
+{
+  "id": "c058-02",
+  "type": "venue",
+  "country": "JP",
+  "status": "verified",
+  "sources": [
+    {
+      "url": "https://nagi.or.jp/gourmet/",
+      "supports": "Pages listed in source_urls (checked by Gemini web and Maps search).",
+      "accessed": "2027-01-01"
+    }
+  ],
+  "verified_by": "Samin",
+  "verified_on": "2027-01-01",
+  "updated": "2027-01-01",
+  "name_en": "Oshokujidokoro Sawa",
+  "name_jp": "お食事処 さわ",
+  "kind": "restaurant",
+  "cluster_id": "c058",
+  "google_place_id": null,
+  "address_jp": "岡山県勝田郡奈義町豊沢263-10",
+  "lat": 35.124622,
+  "lng": 134.174881,
+  "coord_source": "gsi",
+  "nearest_hotel_ids": [],
+  "walk_min_from_hotel": null,
+  "price_band": "budget",
+  "hours_note": "Mon-Sun 11:00-21:00 (LO 20:30)",
+  "closed_days": "Wed",
+  "reservation_needed": "no",
+  "reservation_url": null,
+  "solo_friendly": true,
+  "vegetarian_option": null,
+  "anime_ids": [],
+  "why_pick": "Long-running Chinese-style diner with filling set meals and tantanmen suited to solo anime-trip days.",
+  "map_url": "https://www.google.com/maps/search/?api=1&query=%E3%81%8A%E9%A3%9F%E4%BA%8B%E5%87%A6%20%E3%81%95%E3%82%8F"
+}

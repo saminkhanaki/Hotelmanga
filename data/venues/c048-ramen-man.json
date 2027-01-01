@@ -1,0 +1,40 @@
+{
+  "id": "c048-ramen-man",
+  "type": "venue",
+  "country": "JP",
+  "status": "verified",
+  "sources": [
+    {
+      "url": "https://www.hirosaki-kajimachi.com/",
+      "supports": "Pages listed in source_urls (checked by Gemini web and Maps search).",
+      "accessed": "2027-01-01"
+    }
+  ],
+  "verified_by": "Samin",
+  "verified_on": "2027-01-01",
+  "updated": "2027-01-01",
+  "name_en": "Ramen Man",
+  "name_jp": "麺屋 ラーメンマン",
+  "kind": "ramen",
+  "cluster_id": "c048",
+  "google_place_id": "ChIJE9NmCQYBm18RRhZhq2GnMQo",
+  "address_jp": "青森県弘前市元大工町20-1",
+  "lat": 40.601658,
+  "lng": 140.465759,
+  "coord_source": "gsi",
+  "nearest_hotel_ids": [
+    "ishiba-ryokan",
+    "hirosaki-grand-hotel-bbh-hotel-group"
+  ],
+  "walk_min_from_hotel": null,
+  "price_band": "budget",
+  "hours_note": "11:00-14:00",
+  "closed_days": "Sun",
+  "reservation_needed": "no",
+  "reservation_url": null,
+  "solo_friendly": true,
+  "vegetarian_option": null,
+  "anime_ids": [],
+  "why_pick": "Popular daytime-only Hirosaki ramen shop convenient before exploring Hirosaki Park.",
+  "map_url": "https://www.google.com/maps/search/?api=1&query=%E9%BA%BA%E5%B1%8B%20%E3%83%A9%E3%83%BC%E3%83%A1%E3%83%B3%E3%83%9E%E3%83%B3&query_place_id=ChIJE9NmCQYBm18RRhZhq2GnMQo"
+}

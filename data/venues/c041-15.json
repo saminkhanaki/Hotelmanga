@@ -1,0 +1,36 @@
+{
+  "id": "c041-15",
+  "type": "venue",
+  "country": "JP",
+  "status": "verified",
+  "sources": [
+    {
+      "url": "https://age3sando.com/",
+      "supports": "Pages listed in source_urls (checked by Gemini web and Maps search).",
+      "accessed": "2027-01-01"
+    }
+  ],
+  "verified_by": "Samin",
+  "verified_on": "2027-01-01",
+  "updated": "2027-01-01",
+  "name_en": "Age.3 HIDA TAKAYAMA",
+  "name_jp": "Age.3 HIDA TAKAYAMA",
+  "kind": "cafe",
+  "cluster_id": "c041",
+  "google_place_id": "ChIJsYSeVOi7AmARQVh28AhuDIU",
+  "address_jp": "岐阜県高山市本町2丁目80",
+  "lat": 36.141644,
+  "lng": 137.257996,
+  "coord_source": "gsi",
+  "nearest_hotel_ids": [],
+  "walk_min_from_hotel": null,
+  "price_band": "budget",
+  "hours_note": "09:00-18:00",
+  "reservation_needed": "no",
+  "reservation_url": null,
+  "solo_friendly": true,
+  "vegetarian_option": null,
+  "anime_ids": [],
+  "why_pick": "Bright Honmachi cafe specializing in Japanese fried-bread sandwiches and quick sweet breaks.",
+  "map_url": "https://www.google.com/maps/search/?api=1&query=Age.3%20HIDA%20TAKAYAMA&query_place_id=ChIJsYSeVOi7AmARQVh28AhuDIU"
+}

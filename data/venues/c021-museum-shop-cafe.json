@@ -1,0 +1,36 @@
+{
+  "id": "c021-museum-shop-cafe",
+  "type": "venue",
+  "country": "JP",
+  "status": "verified",
+  "sources": [
+    {
+      "url": "https://www.tatemonoen.jp/shisetsu/shop.php",
+      "supports": "Pages listed in source_urls (checked by Gemini web and Maps search).",
+      "accessed": "2027-01-01"
+    }
+  ],
+  "verified_by": "Samin",
+  "verified_on": "2027-01-01",
+  "updated": "2027-01-01",
+  "name_en": "Museum Shop and Cafe",
+  "name_jp": "ミュージアムショップ＆カフェ",
+  "kind": "cafe",
+  "cluster_id": "c021",
+  "google_place_id": "ChIJdyQT9evlGGARE3VD3VaqL98",
+  "address_jp": "東京都小金井市桜町3-7",
+  "lat": 35.716274,
+  "lng": 139.512238,
+  "coord_source": "gsi",
+  "nearest_hotel_ids": [],
+  "walk_min_from_hotel": null,
+  "price_band": "budget",
+  "hours_note": "Mon-Sun 09:30-16:30",
+  "reservation_needed": "no",
+  "reservation_url": null,
+  "solo_friendly": true,
+  "vegetarian_option": null,
+  "anime_ids": [],
+  "why_pick": "On-site museum shop and cafe where you can grab drinks and browse architectural books and souvenirs.",
+  "map_url": "https://www.google.com/maps/search/?api=1&query=%E3%83%9F%E3%83%A5%E3%83%BC%E3%82%B8%E3%82%A2%E3%83%A0%E3%82%B7%E3%83%A7%E3%83%83%E3%83%97%EF%BC%86%E3%82%AB%E3%83%95%E3%82%A7&query_place_id=ChIJdyQT9evlGGARE3VD3VaqL98"
+}

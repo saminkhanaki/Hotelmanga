@@ -1,0 +1,36 @@
+{
+  "id": "c063-06",
+  "type": "venue",
+  "country": "JP",
+  "status": "verified",
+  "sources": [
+    {
+      "url": "https://www.cafepot.net/",
+      "supports": "Pages listed in source_urls (checked by Gemini web and Maps search).",
+      "accessed": "2027-01-01"
+    }
+  ],
+  "verified_by": "Samin",
+  "verified_on": "2027-01-01",
+  "updated": "2027-01-01",
+  "name_en": "Cafe Pot",
+  "kind": "cafe",
+  "cluster_id": "c063",
+  "google_place_id": "ChIJbzVmocpsHGARrUI0m04RA6c",
+  "address_jp": "山梨県北杜市高根町五町田609",
+  "lat": null,
+  "lng": null,
+  "coord_source": "none",
+  "nearest_hotel_ids": [],
+  "walk_min_from_hotel": null,
+  "price_band": "budget",
+  "hours_note": "Wed-Thu, Sat-Sun 11:30-17:00",
+  "closed_days": "Mon|Tue|Fri",
+  "reservation_needed": "no",
+  "reservation_url": null,
+  "solo_friendly": true,
+  "vegetarian_option": null,
+  "anime_ids": [],
+  "why_pick": "Quiet countryside cafe in Takane for afternoon coffee and rest.",
+  "map_url": "https://www.google.com/maps/search/?api=1&query=Cafe%20Pot&query_place_id=ChIJbzVmocpsHGARrUI0m04RA6c"
+}

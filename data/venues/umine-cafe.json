@@ -1,0 +1,46 @@
+{
+  "id": "umine-cafe",
+  "type": "venue",
+  "country": "JP",
+  "status": "verified",
+  "sources": [
+    {
+      "url": "http://www.marinepark.jp/restaurant/",
+      "supports": "Park restaurant page and Maps listing confirm address, hours, and closed days",
+      "accessed": "2027-01-01"
+    },
+    {
+      "url": "https://www.google.com/maps/place//data=!4m2!3m1!1s0x6019920330238327:0xabf5b14c1da4b70",
+      "supports": "Park restaurant page and Maps listing confirm address, hours, and closed days",
+      "accessed": "2027-01-01"
+    }
+  ],
+  "verified_by": "Samin",
+  "verified_on": "2027-01-01",
+  "updated": "2027-01-01",
+  "name_en": "Umine Cafe",
+  "name_jp": "うみねCafe",
+  "kind": "cafe",
+  "cluster_id": "c003",
+  "google_place_id": "ChIJJ4MjMAOSGWARcEvawRRbvwo",
+  "address_jp": "静岡県沼津市内浦重寺186",
+  "lat": 35.033142,
+  "lng": 138.888184,
+  "coord_source": "gsi",
+  "nearest_hotel_ids": [
+    "awashima-hotel"
+  ],
+  "walk_min_from_hotel": null,
+  "price_band": "budget",
+  "hours_note": "daytime only",
+  "closed_days": "Mondays|Fridays",
+  "reservation_needed": "no",
+  "reservation_url": null,
+  "solo_friendly": true,
+  "vegetarian_option": null,
+  "anime_ids": [
+    "love-live-sunshine"
+  ],
+  "why_pick": "Seaside cafe inside Awashima Marine Park convenient for a drink break between island pilgrimage stops.",
+  "map_url": "https://www.google.com/maps/search/?api=1&query=%E3%81%86%E3%81%BF%E3%81%ADCafe&query_place_id=ChIJJ4MjMAOSGWARcEvawRRbvwo"
+}

@@ -1,0 +1,38 @@
+{
+  "id": "kissa-ray",
+  "type": "venue",
+  "country": "JP",
+  "status": "verified",
+  "sources": [
+    {
+      "url": "https://www.instagram.com/kissa_ray/",
+      "supports": "Pages listed in source_urls (checked by Gemini web and Maps search).",
+      "accessed": "2027-01-01"
+    }
+  ],
+  "verified_by": "Samin",
+  "verified_on": "2027-01-01",
+  "updated": "2027-01-01",
+  "name_en": "Kissa Ray",
+  "name_jp": "喫茶レイ",
+  "kind": "cafe",
+  "cluster_id": "c007",
+  "google_place_id": "ChIJC5-ZVUjzGGAR9nSrK8ySsG4",
+  "address_jp": "東京都世田谷区北沢3-20-13 フローラ松美 1F",
+  "lat": 35.663975,
+  "lng": 139.66983,
+  "coord_source": "gsi",
+  "nearest_hotel_ids": [
+    "mustard-hotel-shimokitazawa"
+  ],
+  "walk_min_from_hotel": null,
+  "price_band": "budget",
+  "hours_note": "Mon-Fri 09:00-19:00, Sat-Sun 09:00-21:00",
+  "reservation_needed": "no",
+  "reservation_url": null,
+  "solo_friendly": true,
+  "vegetarian_option": null,
+  "anime_ids": [],
+  "why_pick": "Neighborhood kissaten-style cafe in Kitazawa for coffee and a quiet break during an anime pilgrimage walk.",
+  "map_url": "https://www.google.com/maps/search/?api=1&query=%E5%96%AB%E8%8C%B6%E3%83%AC%E3%82%A4&query_place_id=ChIJC5-ZVUjzGGAR9nSrK8ySsG4"
+}

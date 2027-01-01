@@ -1,0 +1,39 @@
+{
+  "id": "c016-ramen-miyako-gion",
+  "type": "venue",
+  "country": "JP",
+  "status": "verified",
+  "sources": [
+    {
+      "url": "http://ramen-miyako.com/about/index.html",
+      "supports": "Pages listed in source_urls (checked by Gemini web and Maps search).",
+      "accessed": "2027-01-01"
+    }
+  ],
+  "verified_by": "Samin",
+  "verified_on": "2027-01-01",
+  "updated": "2027-01-01",
+  "name_en": "Ramen Miyako Gion Main Shop",
+  "name_jp": "ラーメンみそら 祇園本店",
+  "kind": "ramen",
+  "cluster_id": "c016",
+  "google_place_id": "ChIJk3eyU8IIAWARNRCPyXM9A30",
+  "address_jp": "京都府京都市東山区祇園町北側303",
+  "lat": 35.004776,
+  "lng": 135.779053,
+  "coord_source": "gsi",
+  "nearest_hotel_ids": [
+    "hiz-hotel-gion-shirakawa",
+    "gion-ryokan-karaku"
+  ],
+  "walk_min_from_hotel": null,
+  "price_band": "budget",
+  "hours_note": "11:00-22:00 (Fri -03:00, Sat -00:00)",
+  "reservation_needed": "no",
+  "reservation_url": null,
+  "solo_friendly": true,
+  "vegetarian_option": null,
+  "anime_ids": [],
+  "why_pick": "Late-night friendly ramen mainstay on Gionmachi Kitagawa ideal after evening bar-hopping or arcade runs.",
+  "map_url": "https://www.google.com/maps/search/?api=1&query=%E3%83%A9%E3%83%BC%E3%83%A1%E3%83%B3%E3%81%BF%E3%81%9D%E3%82%89%20%E7%A5%87%E5%9C%92%E6%9C%AC%E5%BA%97&query_place_id=ChIJk3eyU8IIAWARNRCPyXM9A30"
+}

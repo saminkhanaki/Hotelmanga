@@ -1,0 +1,40 @@
+{
+  "id": "c042-08",
+  "type": "venue",
+  "country": "JP",
+  "status": "verified",
+  "sources": [
+    {
+      "url": "https://kemuri-kouenji.com/",
+      "supports": "Pages listed in source_urls (checked by Gemini web and Maps search).",
+      "accessed": "2027-01-01"
+    }
+  ],
+  "verified_by": "Samin",
+  "verified_on": "2027-01-01",
+  "updated": "2027-01-01",
+  "name_en": "Yakitori Izakaya Kemuri Koenji",
+  "name_jp": "やきとり酒場 煙 高円寺",
+  "kind": "street-food",
+  "cluster_id": "c042",
+  "google_place_id": null,
+  "address_jp": "東京都杉並区高円寺北3-22-3 デルコホームズ高円寺 2F",
+  "lat": 35.705551,
+  "lng": 139.648941,
+  "coord_source": "gsi",
+  "nearest_hotel_ids": [
+    "guest-house-koenji-junjo-hotel",
+    "hotel-ark-tower-koenji",
+    "jr-east-hotel-mets-koenji"
+  ],
+  "walk_min_from_hotel": null,
+  "price_band": "mid",
+  "hours_note": "Mon-Fri 17:00-24:00, Sat-Sun 15:00-24:00",
+  "reservation_needed": "recommended",
+  "reservation_url": null,
+  "solo_friendly": true,
+  "vegetarian_option": null,
+  "anime_ids": [],
+  "why_pick": "Skewered yakitori counter in Koenji-kita capturing classic shotengai street-food energy.",
+  "map_url": "https://www.google.com/maps/search/?api=1&query=%E3%82%84%E3%81%8D%E3%81%A8%E3%82%8A%E9%85%92%E5%A0%B4%20%E7%85%99%20%E9%AB%98%E5%86%86%E5%AF%BA"
+}

@@ -1,0 +1,41 @@
+{
+  "id": "c039-dogo-rilakkuma-shop",
+  "type": "venue",
+  "country": "JP",
+  "status": "verified",
+  "sources": [
+    {
+      "url": "https://rilakkumasabo.jp/",
+      "supports": "Pages listed in source_urls (checked by Gemini web and Maps search).",
+      "accessed": "2027-01-01"
+    }
+  ],
+  "verified_by": "Samin",
+  "verified_on": "2027-01-01",
+  "updated": "2027-01-01",
+  "name_en": "Rilakkuma Dogo Onsen Shop",
+  "name_jp": "りらっくまの湯 道後店",
+  "kind": "shop-otaku",
+  "cluster_id": "c039",
+  "google_place_id": "ChIJyw33-DznTzURmEqldCLJ_ZM",
+  "address_jp": "愛媛県松山市道後湯之町13-20",
+  "lat": 33.852016,
+  "lng": 132.786041,
+  "coord_source": "gsi",
+  "nearest_hotel_ids": [
+    "hotel-patio-dogo",
+    "dogo-onsen-yamatoya-honten"
+  ],
+  "walk_min_from_hotel": null,
+  "price_band": "budget",
+  "hours_note": "Mon-Sun 10:00-18:00",
+  "reservation_needed": "no",
+  "reservation_url": null,
+  "solo_friendly": true,
+  "vegetarian_option": null,
+  "anime_ids": [
+    "spirited-away"
+  ],
+  "why_pick": "Character goods shop selling exclusive Dogo Onsen-themed plushies and souvenirs right beside the arcade.",
+  "map_url": "https://www.google.com/maps/search/?api=1&query=%E3%82%8A%E3%82%89%E3%81%A3%E3%81%8F%E3%81%BE%E3%81%AE%E6%B9%AF%20%E9%81%93%E5%BE%8C%E5%BA%97&query_place_id=ChIJyw33-DznTzURmEqldCLJ_ZM"
+}

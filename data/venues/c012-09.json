@@ -1,0 +1,39 @@
+{
+  "id": "c012-09",
+  "type": "venue",
+  "country": "JP",
+  "status": "verified",
+  "sources": [
+    {
+      "url": "http://麹蔵銀座.com/",
+      "supports": "Pages listed in source_urls (checked by Gemini web and Maps search).",
+      "accessed": "2027-01-01"
+    }
+  ],
+  "verified_by": "Samin",
+  "verified_on": "2027-01-01",
+  "updated": "2027-01-01",
+  "name_en": "Kojigura Ginza",
+  "name_jp": "麹蔵 銀座店",
+  "kind": "izakaya",
+  "cluster_id": "c012",
+  "google_place_id": "ChIJW692OuSLGGARFCvVIn-dbRk",
+  "address_jp": "〒104-0061 東京都中央区銀座3丁目4-6 正隆銀座ビル B1F",
+  "lat": 35.672867,
+  "lng": 139.765961,
+  "coord_source": "gsi",
+  "nearest_hotel_ids": [
+    "hyatt-centric-ginza-tokyo",
+    "ginza-bellevue-hotel"
+  ],
+  "walk_min_from_hotel": null,
+  "price_band": "mid",
+  "hours_note": "Mon-Fri 11:30-15:00/17:00-23:00, Sat-Sun 11:30-22:00",
+  "reservation_needed": "no",
+  "reservation_url": null,
+  "solo_friendly": true,
+  "vegetarian_option": null,
+  "anime_ids": [],
+  "why_pick": "Kyushu-style izakaya right in Ginza 3-chome serving affordable lunch sets and evening shochu flights near the shrine.",
+  "map_url": "https://www.google.com/maps/search/?api=1&query=%E9%BA%B9%E8%94%B5%20%E9%8A%80%E5%BA%A7%E5%BA%97&query_place_id=ChIJW692OuSLGGARFCvVIn-dbRk"
+}

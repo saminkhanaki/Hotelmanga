@@ -1,0 +1,39 @@
+{
+  "id": "c044-horaiken",
+  "type": "venue",
+  "country": "JP",
+  "status": "verified",
+  "sources": [
+    {
+      "url": "https://www.nap-camp.com/mag/66345",
+      "supports": "Pages listed in source_urls (checked by Gemini web and Maps search).",
+      "accessed": "2027-01-01"
+    }
+  ],
+  "verified_by": "Samin",
+  "verified_on": "2027-01-01",
+  "updated": "2027-01-01",
+  "name_en": "Horaiken",
+  "name_jp": "宝来軒",
+  "kind": "ramen",
+  "cluster_id": "c044",
+  "google_place_id": "ChIJ20wRfzOfH2ARJwYx9leJbFw",
+  "address_jp": "栃木県日光市鬼怒川温泉滝438",
+  "lat": 36.831215,
+  "lng": 139.716721,
+  "coord_source": "gsi",
+  "nearest_hotel_ids": [
+    "kinugawa-onsen-hotel",
+    "kinugawa-kanaya-hotel"
+  ],
+  "walk_min_from_hotel": null,
+  "price_band": "budget",
+  "hours_note": "11:00-14:00",
+  "reservation_needed": "no",
+  "reservation_url": null,
+  "solo_friendly": true,
+  "vegetarian_option": null,
+  "anime_ids": [],
+  "why_pick": "Classic midday ramen and Chinese-diner spot tucked in the hot-spring quarter with quick counter-friendly lunches.",
+  "map_url": "https://www.google.com/maps/search/?api=1&query=%E5%AE%9D%E6%9D%A5%E8%BB%92&query_place_id=ChIJ20wRfzOfH2ARJwYx9leJbFw"
+}

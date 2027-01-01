@@ -1,0 +1,45 @@
+{
+  "id": "c050-ikaho-crepe-cream",
+  "type": "venue",
+  "country": "JP",
+  "status": "verified",
+  "sources": [
+    {
+      "url": "https://www.instagram.com/cream_ikaho",
+      "supports": "Pages listed in source_urls (checked by Gemini web and Maps search).",
+      "accessed": "2027-01-01"
+    },
+    {
+      "url": "https://we-love.gunma.jp/kanko/ikahoasobi",
+      "supports": "Pages listed in source_urls (checked by Gemini web and Maps search).",
+      "accessed": "2027-01-01"
+    }
+  ],
+  "verified_by": "Samin",
+  "verified_on": "2027-01-01",
+  "updated": "2027-01-01",
+  "name_en": "Ikaho Crepe CREAM",
+  "name_jp": "伊香保クレープ CREAM",
+  "kind": "street-food",
+  "cluster_id": "c050",
+  "google_place_id": "ChIJH_Hzp3ljHmARalbS-SYy39E",
+  "address_jp": "群馬県渋川市伊香保町伊香保78",
+  "lat": 36.499046,
+  "lng": 138.916779,
+  "coord_source": "gsi",
+  "nearest_hotel_ids": [
+    "ikaho-onsen-kokuya",
+    "mimatsukan",
+    "hotel-kogure"
+  ],
+  "walk_min_from_hotel": null,
+  "price_band": "budget",
+  "hours_note": "Mon-Sun 10:00-18:00",
+  "reservation_needed": "no",
+  "reservation_url": null,
+  "solo_friendly": true,
+  "vegetarian_option": null,
+  "anime_ids": [],
+  "why_pick": "Popular crepe stand on the lower stone steps serving photogenic sweet crepes to fuel your climb.",
+  "map_url": "https://www.google.com/maps/search/?api=1&query=%E4%BC%8A%E9%A6%99%E4%BF%9D%E3%82%AF%E3%83%AC%E3%83%BC%E3%83%97%20CREAM&query_place_id=ChIJH_Hzp3ljHmARalbS-SYy39E"
+}

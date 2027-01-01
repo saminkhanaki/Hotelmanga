@@ -1,0 +1,39 @@
+{
+  "id": "c051-01",
+  "type": "venue",
+  "country": "JP",
+  "status": "verified",
+  "sources": [
+    {
+      "url": "https://iyakankouryokan.com/",
+      "supports": "Pages listed in source_urls (checked by Gemini web and Maps search).",
+      "accessed": "2027-01-01"
+    }
+  ],
+  "verified_by": "Samin",
+  "verified_on": "2027-01-01",
+  "updated": "2027-01-01",
+  "name_en": "Yamasato",
+  "name_jp": "やま里",
+  "kind": "restaurant",
+  "cluster_id": "c051",
+  "google_place_id": "ChIJqTSoXtMmUjURJNhRxE7Sp_I",
+  "address_jp": "徳島県三好市西祖谷山村善徳161",
+  "lat": 33.895092,
+  "lng": 133.845047,
+  "coord_source": "gsi",
+  "nearest_hotel_ids": [
+    "iya-kankou-ryokan",
+    "guesthouse-kazurabashi"
+  ],
+  "walk_min_from_hotel": null,
+  "price_band": "mid",
+  "hours_note": "11:30-20:00",
+  "reservation_needed": "recommended",
+  "reservation_url": null,
+  "solo_friendly": true,
+  "vegetarian_option": null,
+  "anime_ids": [],
+  "why_pick": "Convenient valley-side meal base next to Kazurabashi for recharging between bridge crossings.",
+  "map_url": "https://www.google.com/maps/search/?api=1&query=%E3%82%84%E3%81%BE%E9%87%8C&query_place_id=ChIJqTSoXtMmUjURJNhRxE7Sp_I"
+}

@@ -1,0 +1,37 @@
+{
+  "id": "c062-01",
+  "type": "venue",
+  "country": "JP",
+  "status": "verified",
+  "sources": [
+    {
+      "url": "https://www.nap-camp.com/mag/59967",
+      "supports": "Pages listed in source_urls (checked by Gemini web and Maps search).",
+      "accessed": "2027-01-01"
+    }
+  ],
+  "verified_by": "Samin",
+  "verified_on": "2027-01-01",
+  "updated": "2027-01-01",
+  "name_en": "Shinkyotei",
+  "name_jp": "新京亭",
+  "kind": "ramen",
+  "cluster_id": "c062",
+  "google_place_id": null,
+  "address_jp": "長野県飯田市中央通り4-14",
+  "lat": null,
+  "lng": null,
+  "coord_source": "none",
+  "nearest_hotel_ids": [],
+  "walk_min_from_hotel": null,
+  "price_band": "budget",
+  "hours_note": "Mon-Tue, Thu-Sun 10:00-20:00",
+  "closed_days": "Wed",
+  "reservation_needed": "no",
+  "reservation_url": null,
+  "solo_friendly": true,
+  "vegetarian_option": null,
+  "anime_ids": [],
+  "why_pick": "A classic Iida ramen shop serving straightforward bowls right on Chuo-dori near the city centre.",
+  "map_url": "https://www.google.com/maps/search/?api=1&query=%E6%96%B0%E4%BA%AC%E4%BA%AD"
+}

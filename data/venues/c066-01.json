@@ -1,0 +1,37 @@
+{
+  "id": "c066-01",
+  "type": "venue",
+  "country": "JP",
+  "status": "verified",
+  "sources": [
+    {
+      "url": "https://www.instagram.com/butayarou2022/",
+      "supports": "Pages listed in source_urls (checked by Gemini web and Maps search).",
+      "accessed": "2027-01-01"
+    }
+  ],
+  "verified_by": "Samin",
+  "verified_on": "2027-01-01",
+  "updated": "2027-01-01",
+  "name_en": "Butayaro",
+  "name_jp": "豚野郎",
+  "kind": "ramen",
+  "cluster_id": "c066",
+  "google_place_id": "ChIJqdMNNgCViF8RubwrboHl4ds",
+  "address_jp": "宮城県気仙沼市魚市場前4-5 みしおね横丁",
+  "lat": null,
+  "lng": null,
+  "coord_source": "none",
+  "nearest_hotel_ids": [],
+  "walk_min_from_hotel": null,
+  "price_band": "budget",
+  "hours_note": "Mon, Wed-Sun 11:00-14:00, 17:00-20:00",
+  "closed_days": "Tue",
+  "reservation_needed": "no",
+  "reservation_url": null,
+  "solo_friendly": true,
+  "vegetarian_option": null,
+  "anime_ids": [],
+  "why_pick": "Hearty pork ramen stop in Mishione Yokocho suited to budget-minded travelers.",
+  "map_url": "https://www.google.com/maps/search/?api=1&query=%E8%B1%9A%E9%87%8E%E9%83%8E&query_place_id=ChIJqdMNNgCViF8RubwrboHl4ds"
+}

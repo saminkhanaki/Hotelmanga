@@ -1,0 +1,40 @@
+{
+  "id": "c051-05",
+  "type": "venue",
+  "country": "JP",
+  "status": "verified",
+  "sources": [
+    {
+      "url": "https://s.tabelog.com/en/tokushima/A3604/A360401/36005655/",
+      "supports": "Pages listed in source_urls (checked by Gemini web and Maps search).",
+      "accessed": "2027-01-01"
+    }
+  ],
+  "verified_by": "Samin",
+  "verified_on": "2027-01-01",
+  "updated": "2027-01-01",
+  "name_en": "Kazurabashitei",
+  "name_jp": "かずら橋亭",
+  "kind": "restaurant",
+  "cluster_id": "c051",
+  "google_place_id": "ChIJObc6JhknUjURYmn5q3NKG4c",
+  "address_jp": "徳島県三好市西祖谷山村善徳162-1",
+  "lat": 33.895092,
+  "lng": 133.845047,
+  "coord_source": "gsi",
+  "nearest_hotel_ids": [
+    "guesthouse-kazurabashi",
+    "iya-kankou-ryokan"
+  ],
+  "walk_min_from_hotel": null,
+  "price_band": "budget",
+  "hours_note": "09:00-17:00",
+  "closed_days": "Tue",
+  "reservation_needed": "no",
+  "reservation_url": null,
+  "solo_friendly": true,
+  "vegetarian_option": null,
+  "anime_ids": [],
+  "why_pick": "Forest-edge cafe beside the vine bridge that fits a quiet coffee break after the crossing.",
+  "map_url": "https://www.google.com/maps/search/?api=1&query=%E3%81%8B%E3%81%9A%E3%82%89%E6%A9%8B%E4%BA%AD&query_place_id=ChIJObc6JhknUjURYmn5q3NKG4c"
+}

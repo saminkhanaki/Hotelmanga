@@ -1,0 +1,40 @@
+{
+  "id": "c048-cafe-buruman",
+  "type": "venue",
+  "country": "JP",
+  "status": "verified",
+  "sources": [
+    {
+      "url": "https://www.instagram.com/official_buruman/",
+      "supports": "Pages listed in source_urls (checked by Gemini web and Maps search).",
+      "accessed": "2027-01-01"
+    }
+  ],
+  "verified_by": "Samin",
+  "verified_on": "2027-01-01",
+  "updated": "2027-01-01",
+  "name_en": "Cafe Buruman",
+  "name_jp": "可否屋 葡瑠満",
+  "kind": "cafe",
+  "cluster_id": "c048",
+  "google_place_id": "ChIJS-RfccEBm18RHW2z04PaWz8",
+  "address_jp": "青森県弘前市下白銀町17-39",
+  "lat": 40.606205,
+  "lng": 140.468658,
+  "coord_source": "gsi",
+  "nearest_hotel_ids": [
+    "ishiba-ryokan",
+    "hirosaki-grand-hotel-bbh-hotel-group"
+  ],
+  "walk_min_from_hotel": null,
+  "price_band": "budget",
+  "hours_note": "10:00-17:00",
+  "closed_days": "Mon|Tue",
+  "reservation_needed": "no",
+  "reservation_url": null,
+  "solo_friendly": true,
+  "vegetarian_option": null,
+  "anime_ids": [],
+  "why_pick": "Old-school kissaten cafe serving Hirosaki apple pies and cheesecakes right by Hirosaki Castle.",
+  "map_url": "https://www.google.com/maps/search/?api=1&query=%E5%8F%AF%E5%90%A6%E5%B1%8B%20%E8%91%A1%E7%91%A0%E6%BA%80&query_place_id=ChIJS-RfccEBm18RHW2z04PaWz8"
+}

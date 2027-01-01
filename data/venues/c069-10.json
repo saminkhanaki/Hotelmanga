@@ -1,0 +1,40 @@
+{
+  "id": "c069-10",
+  "type": "venue",
+  "country": "JP",
+  "status": "verified",
+  "sources": [
+    {
+      "url": "http://gaiaexaxon.com/polecafe/",
+      "supports": "Pages listed in source_urls (checked by Gemini web and Maps search).",
+      "accessed": "2027-01-01"
+    }
+  ],
+  "verified_by": "Samin",
+  "verified_on": "2027-01-01",
+  "updated": "2027-01-01",
+  "name_en": "Pole Pole Cafe",
+  "name_jp": "ポレポレカフェ",
+  "kind": "cafe",
+  "cluster_id": "c069",
+  "google_place_id": "ChIJM2dU-dWAQzURmUUd-CwjBM0",
+  "address_jp": "山口県宇部市中央町3-8-20",
+  "lat": 33.955299,
+  "lng": 131.241043,
+  "coord_source": "gsi",
+  "nearest_hotel_ids": [
+    "international-hotel-ube",
+    "hotel-new-gaea-ube"
+  ],
+  "walk_min_from_hotel": null,
+  "price_band": "budget",
+  "hours_note": "Mon-Sat 11:00-18:00",
+  "closed_days": "Sun",
+  "reservation_needed": "no",
+  "reservation_url": null,
+  "solo_friendly": true,
+  "vegetarian_option": null,
+  "anime_ids": [],
+  "why_pick": "Daytime neighborhood cafe in Chuocho for a quiet break between stops.",
+  "map_url": "https://www.google.com/maps/search/?api=1&query=%E3%83%9D%E3%83%AC%E3%83%9D%E3%83%AC%E3%82%AB%E3%83%95%E3%82%A7&query_place_id=ChIJM2dU-dWAQzURmUUd-CwjBM0"
+}
