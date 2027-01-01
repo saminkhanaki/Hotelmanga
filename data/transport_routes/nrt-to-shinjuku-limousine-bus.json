@@ -1,0 +1,36 @@
+{
+  "id": "nrt-to-shinjuku-limousine-bus",
+  "type": "transport_route",
+  "country": "JP",
+  "status": "verified",
+  "sources": [
+    {
+      "url": "https://www.rome2rio.com/s/Tokyo-Narita-Airport-NRT/Numazu-Station",
+      "supports": "Rome2Rio and LuggAgent prove 110 min duration and 3600 yen fare to Shinjuku | Limousine Bus official baggage page proves two-bag limit and size/weight caps",
+      "accessed": "2026-12-21"
+    },
+    {
+      "url": "https://luggagent.com/travel-guide/narita-haneda-airport-to-tokyo-hotel-luggage",
+      "supports": "Rome2Rio and LuggAgent prove 110 min duration and 3600 yen fare to Shinjuku | Limousine Bus official baggage page proves two-bag limit and size/weight caps",
+      "accessed": "2026-12-21"
+    },
+    {
+      "url": "https://www.limousinebus.co.jp/en/guide/terms/baggage/",
+      "supports": "Rome2Rio and LuggAgent prove 110 min duration and 3600 yen fare to Shinjuku | Limousine Bus official baggage page proves two-bag limit and size/weight caps",
+      "accessed": "2026-12-21"
+    }
+  ],
+  "verified_by": "Samin",
+  "verified_on": "2027-01-01",
+  "updated": "2027-01-01",
+  "from_airport": "NRT",
+  "to_area": "Shinjuku",
+  "mode": "limousine-bus",
+  "typical_minutes": 110,
+  "cost_jpy_min": 3600,
+  "cost_jpy_max": 3600,
+  "howto_note": "Board the Airport Limousine Bus directly outside the Narita arrival lobby bound for Shinjuku Station West Exit or major Shinjuku hotels. Buy tickets at the Airport Limousine counter in the arrivals hall or via ticket machines.",
+  "booking_url": null,
+  "luggage_note": "Up to two checked suitcases per passenger are stored in the under-bus luggage hold (max 50 x 60 x 120 cm and 30 kg per bag).",
+  "last_checked": "2026-12-21"
+}

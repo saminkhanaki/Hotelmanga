@@ -1,0 +1,42 @@
+{
+  "id": "fuk-to-hakata-train",
+  "type": "transport_route",
+  "country": "JP",
+  "status": "verified",
+  "sources": [
+    {
+      "url": "https://www.fukuoka-airport.jp/en/target/beginner.html",
+      "supports": "Fukuoka Airport and Subway map prove 5 min ride and Domestic Terminal access | Shuttle timetable proves free bus until 23:19 | MATCHA proves 260 yen adult subway fare.",
+      "accessed": "2026-12-21"
+    },
+    {
+      "url": "https://www.fukuoka-airport.jp/en/access/bus2.html",
+      "supports": "Fukuoka Airport and Subway map prove 5 min ride and Domestic Terminal access | Shuttle timetable proves free bus until 23:19 | MATCHA proves 260 yen adult subway fare.",
+      "accessed": "2026-12-21"
+    },
+    {
+      "url": "https://subway.city.fukuoka.lg.jp/eng/route/deta/map.pdf",
+      "supports": "Fukuoka Airport and Subway map prove 5 min ride and Domestic Terminal access | Shuttle timetable proves free bus until 23:19 | MATCHA proves 260 yen adult subway fare.",
+      "accessed": "2026-12-21"
+    },
+    {
+      "url": "https://matcha-jp.com/en/1135",
+      "supports": "Fukuoka Airport and Subway map prove 5 min ride and Domestic Terminal access | Shuttle timetable proves free bus until 23:19 | MATCHA proves 260 yen adult subway fare.",
+      "accessed": "2026-12-21"
+    }
+  ],
+  "verified_by": "Samin",
+  "verified_on": "2027-01-01",
+  "updated": "2027-01-01",
+  "from_airport": "FUK",
+  "to_area": "Hakata Station",
+  "mode": "train",
+  "typical_minutes": 5,
+  "cost_jpy_min": 260,
+  "cost_jpy_max": 260,
+  "howto_note": "Take the Fukuoka City Subway Kuko Line from Fukuokakuko Station beneath the Domestic Terminal directly to Hakata Station. International Terminal arrivals must first take the free inter-terminal shuttle bus to the Domestic Terminal before boarding the subway.",
+  "booking_url": null,
+  "late_night_note": "The free inter-terminal shuttle bus operates departures as late as 23:19.",
+  "luggage_note": "Domestic Terminal elevators go straight to the underground subway | inter-terminal shuttle buses have wheelchair ramps and front or back door boarding.",
+  "last_checked": "2026-12-21"
+}

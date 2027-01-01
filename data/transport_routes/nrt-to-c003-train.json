@@ -1,0 +1,51 @@
+{
+  "id": "nrt-to-c003-train",
+  "type": "transport_route",
+  "country": "JP",
+  "status": "verified",
+  "sources": [
+    {
+      "url": "https://www.jreast.co.jp/en/multi/nex/tickets/",
+      "supports": "JR East proves N'EX fare to Tokyo (3140 yen) | SmartEX and Ekitan prove Tokyo to Mishima Shinkansen fares (4070 unreserved to 4400 reserved) | Rome2Rio proves total route duration (142 min) and Mishima to Numazu local fare (130 to 260 yen) | Trip.com proves Shinkansen oversized luggage rule",
+      "accessed": "2026-12-21"
+    },
+    {
+      "url": "https://smart-ex.jp/en/product/plan/service/pdf/service_fares_reserved.pdf",
+      "supports": "JR East proves N'EX fare to Tokyo (3140 yen) | SmartEX and Ekitan prove Tokyo to Mishima Shinkansen fares (4070 unreserved to 4400 reserved) | Rome2Rio proves total route duration (142 min) and Mishima to Numazu local fare (130 to 260 yen) | Trip.com proves Shinkansen oversized luggage rule",
+      "accessed": "2026-12-21"
+    },
+    {
+      "url": "https://ekitan.com/en/planner/shinkansen/section/tokyo/mishima/hikari",
+      "supports": "JR East proves N'EX fare to Tokyo (3140 yen) | SmartEX and Ekitan prove Tokyo to Mishima Shinkansen fares (4070 unreserved to 4400 reserved) | Rome2Rio proves total route duration (142 min) and Mishima to Numazu local fare (130 to 260 yen) | Trip.com proves Shinkansen oversized luggage rule",
+      "accessed": "2026-12-21"
+    },
+    {
+      "url": "https://www.rome2rio.com/s/Tokyo-Narita-Airport-NRT/Numazu",
+      "supports": "JR East proves N'EX fare to Tokyo (3140 yen) | SmartEX and Ekitan prove Tokyo to Mishima Shinkansen fares (4070 unreserved to 4400 reserved) | Rome2Rio proves total route duration (142 min) and Mishima to Numazu local fare (130 to 260 yen) | Trip.com proves Shinkansen oversized luggage rule",
+      "accessed": "2026-12-21"
+    },
+    {
+      "url": "https://www.rome2rio.com/s/Mishima/Numazu",
+      "supports": "JR East proves N'EX fare to Tokyo (3140 yen) | SmartEX and Ekitan prove Tokyo to Mishima Shinkansen fares (4070 unreserved to 4400 reserved) | Rome2Rio proves total route duration (142 min) and Mishima to Numazu local fare (130 to 260 yen) | Trip.com proves Shinkansen oversized luggage rule",
+      "accessed": "2026-12-21"
+    },
+    {
+      "url": "https://www.trip.com/trains/japan/route/mishima-to-numazu/",
+      "supports": "JR East proves N'EX fare to Tokyo (3140 yen) | SmartEX and Ekitan prove Tokyo to Mishima Shinkansen fares (4070 unreserved to 4400 reserved) | Rome2Rio proves total route duration (142 min) and Mishima to Numazu local fare (130 to 260 yen) | Trip.com proves Shinkansen oversized luggage rule",
+      "accessed": "2026-12-21"
+    }
+  ],
+  "verified_by": "Samin",
+  "verified_on": "2027-01-01",
+  "updated": "2027-01-01",
+  "from_airport": "NRT",
+  "to_area": "c003",
+  "mode": "train",
+  "typical_minutes": 142,
+  "cost_jpy_min": 7340,
+  "cost_jpy_max": 7800,
+  "howto_note": "Ride the JR Narita Express from Narita Airport to Tokyo Station. Transfer to the JR Central Tokaido Shinkansen (Kodama or Hikari) to Mishima Station. Take the local JR Tokaido Line one stop to Numazu Station. Buy JR tickets at the Narita JR East Travel Service Center or book the Shinkansen leg via SmartEX.",
+  "booking_url": "https://www.jreast.co.jp/en/multi/nex/tickets/",
+  "luggage_note": "Narita Express has dedicated luggage areas in every car. On the Tokaido Shinkansen you must reserve an oversized baggage seat in advance for suitcases measuring 160 to 250 cm total or pay a 1000 yen fee.",
+  "last_checked": "2026-12-21"
+}

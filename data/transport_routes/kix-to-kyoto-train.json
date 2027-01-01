@@ -1,0 +1,36 @@
+{
+  "id": "kix-to-kyoto-train",
+  "type": "transport_route",
+  "country": "JP",
+  "status": "verified",
+  "sources": [
+    {
+      "url": "https://www.westjr.co.jp/travel-information/en/tickets-passes/oneway/haruka/",
+      "supports": "JR West page proves 2700 yen HARUKA One-way Ticket and online booking | KIX train page proves approx 75 min direct ride | Ekitan proves regular 3060 to 4360 yen fares and evening timetable.",
+      "accessed": "2026-12-21"
+    },
+    {
+      "url": "https://www.kansai-airport.or.jp/en/access/from-airport/train",
+      "supports": "JR West page proves 2700 yen HARUKA One-way Ticket and online booking | KIX train page proves approx 75 min direct ride | Ekitan proves regular 3060 to 4360 yen fares and evening timetable.",
+      "accessed": "2026-12-21"
+    },
+    {
+      "url": "https://ekitan.com/en/article/haruka-jikoku-ryoukin",
+      "supports": "JR West page proves 2700 yen HARUKA One-way Ticket and online booking | KIX train page proves approx 75 min direct ride | Ekitan proves regular 3060 to 4360 yen fares and evening timetable.",
+      "accessed": "2026-12-21"
+    }
+  ],
+  "verified_by": "Samin",
+  "verified_on": "2027-01-01",
+  "updated": "2027-01-01",
+  "from_airport": "KIX",
+  "to_area": "Kyoto Station",
+  "mode": "train",
+  "typical_minutes": 75,
+  "cost_jpy_min": 2700,
+  "cost_jpy_max": 4360,
+  "howto_note": "Board the JR West Limited Express HARUKA directly from Kansai-Airport Station to Kyoto Station with no transfers. Buy tickets through JR-WEST Online Train Reservation | green ticket machines | or station ticket offices. Short-term foreign visitors can purchase the discounted 2700 yen HARUKA One-way Ticket online and pick it up using an IC-chip passport.",
+  "booking_url": "https://www.westjr.co.jp/travel-information/en/tickets-passes/oneway/haruka/",
+  "late_night_note": "HARUKA runs roughly every 30 minutes with late evening departures around 21:14 to Kyoto | after 22:00 consider the KATE limousine bus which runs later.",
+  "last_checked": "2026-12-21"
+}

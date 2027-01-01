@@ -1,0 +1,39 @@
+{
+  "id": "jr-west-kansai-area-pass",
+  "type": "ticket_link",
+  "country": "JP",
+  "status": "verified",
+  "sources": [
+    {
+      "url": "https://www.westjr.co.jp/global/en/ticket/overview/",
+      "supports": "Official JR-WEST pages prove 1-month advance booking window, passport requirement for pickup, and Kansai Area Pass 1-to-4-day price range",
+      "accessed": "2026-12-19"
+    },
+    {
+      "url": "https://www.westjr.co.jp/global/en/ticket/westqr/kansaiarea/",
+      "supports": "Official JR-WEST pages prove 1-month advance booking window, passport requirement for pickup, and Kansai Area Pass 1-to-4-day price range",
+      "accessed": "2026-12-19"
+    },
+    {
+      "url": "https://www.westjr.co.jp/travel-information/en/tickets-passes/jrwest-rail-pass/kansai_sanin/",
+      "supports": "Official JR-WEST pages prove 1-month advance booking window, passport requirement for pickup, and Kansai Area Pass 1-to-4-day price range",
+      "accessed": "2026-12-19"
+    }
+  ],
+  "verified_by": "Samin",
+  "verified_on": "2027-01-01",
+  "updated": "2027-01-01",
+  "target_type": "transport",
+  "target_id": null,
+  "target_name": "JR-WEST Kansai Area Pass",
+  "title": "JR-WEST Online Train Reservation & Kansai Area Pass",
+  "official_url": "https://www.westjr.co.jp/global/en/ticket/overview/",
+  "affiliate_url": null,
+  "sale_opens_rule": "Purchasable up to 1 month before first day of use starting at 10:00 JST on the same day of the prior month",
+  "sells_out_risk": "low",
+  "needs_passport_name": true,
+  "price_note": "Adult 2,700 to 6,700 JPY for 1 to 4 days (WEST QR Kansai Area Pass)",
+  "language_note": "English page available",
+  "book_how_far_ahead": "1 month",
+  "last_checked": "2026-12-19"
+}

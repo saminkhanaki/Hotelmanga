@@ -1,0 +1,42 @@
+{
+  "id": "rally-izu-gateway-kannami",
+  "type": "event",
+  "country": "JP",
+  "status": "verified",
+  "sources": [
+    {
+      "url": "https://shizuoka-anime.com/stamprally2026",
+      "supports": "Official rally page lists this spot with its hours, closed days and price ; the spot's own site is listed as its official site. The rally dates come from the official site top page.",
+      "accessed": "2027-01-01"
+    },
+    {
+      "url": "https://www.izugateway.com/",
+      "supports": "Official rally page lists this spot with its hours, closed days and price ; the spot's own site is listed as its official site. The rally dates come from the official site top page.",
+      "accessed": "2027-01-01"
+    },
+    {
+      "url": "https://shizuoka-anime.com/",
+      "supports": "Official rally page lists this spot with its hours, closed days and price ; the spot's own site is listed as its official site. The rally dates come from the official site top page.",
+      "accessed": "2027-01-01"
+    }
+  ],
+  "verified_by": "Samin",
+  "verified_on": "2027-01-01",
+  "updated": "2027-01-01",
+  "notes": "Roadside station at the north gate of the Izu peninsula. Open all year. Dates are those of the whole rally.",
+  "name": "Shizuoka stamp rally spot: Izu Gateway Kannami (roadside station)",
+  "kind": "pilgrimage-stamp-rally",
+  "anime_ids": [],
+  "city": "Kannami",
+  "prefecture": "Shizuoka",
+  "venue": "道の駅 伊豆ゲートウェイ函南",
+  "recurrence": "one-off",
+  "start": "2026-11-06",
+  "end": "2027-02-28",
+  "typical_month": 11,
+  "official_url": "https://shizuoka-anime.com/stamprally2026",
+  "confirmed_for_year": 2026,
+  "ticket_url": null,
+  "hours_note": "9:00 to 18:00",
+  "parent_event_id": "shizuoka-anime-model-spot-stamp-rally"
+}

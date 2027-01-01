@@ -1,0 +1,29 @@
+{
+  "id": "shibuya-sky-admission",
+  "type": "ticket_link",
+  "country": "JP",
+  "status": "verified",
+  "sources": [
+    {
+      "url": "https://www.shibuya-scramble-square.com/sky/ticket/",
+      "supports": "Official ticket page proves 2-week advance window, time-tiered adult prices, and that counter sells out when web stock is gone",
+      "accessed": "2026-12-19"
+    }
+  ],
+  "verified_by": "Samin",
+  "verified_on": "2027-01-01",
+  "updated": "2027-01-01",
+  "target_type": "venue",
+  "target_id": null,
+  "target_name": "Shibuya Sky",
+  "title": "Shibuya Sky Observatory Timed Entry",
+  "official_url": "https://www.shibuya-scramble-square.com/sky/ticket/",
+  "affiliate_url": null,
+  "sale_opens_rule": "Sold up to 2 weeks ahead of the visit date; counter only sells remaining stock",
+  "sells_out_risk": "high",
+  "needs_passport_name": null,
+  "price_note": "Adult 2,700 JPY before 15:00 or 3,400 JPY from 15:00 online; 300 JPY more at counter",
+  "language_note": "Japanese main ticket page with dedicated purchase link for international customers",
+  "book_how_far_ahead": "2 weeks",
+  "last_checked": "2026-12-19"
+}

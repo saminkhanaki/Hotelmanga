@@ -1,0 +1,36 @@
+{
+  "id": "hnd-to-shinjuku-limousine-bus",
+  "type": "transport_route",
+  "country": "JP",
+  "status": "verified",
+  "sources": [
+    {
+      "url": "https://www.rome2rio.com/s/Tokyo-Haneda-Airport-HND/Shinjuku-Station",
+      "supports": "Rome2Rio and Trip.com prove 40 min typical duration and 1400 yen adult fare | Limousine Bus official baggage page proves two-suitcase hold limit",
+      "accessed": "2026-12-21"
+    },
+    {
+      "url": "https://www.trip.com/transport/airport-station/haneda-airport-to-shinjuku-station.html",
+      "supports": "Rome2Rio and Trip.com prove 40 min typical duration and 1400 yen adult fare | Limousine Bus official baggage page proves two-suitcase hold limit",
+      "accessed": "2026-12-21"
+    },
+    {
+      "url": "https://www.limousinebus.co.jp/en/guide/terms/baggage/",
+      "supports": "Rome2Rio and Trip.com prove 40 min typical duration and 1400 yen adult fare | Limousine Bus official baggage page proves two-suitcase hold limit",
+      "accessed": "2026-12-21"
+    }
+  ],
+  "verified_by": "Samin",
+  "verified_on": "2027-01-01",
+  "updated": "2027-01-01",
+  "from_airport": "HND",
+  "to_area": "Shinjuku",
+  "mode": "limousine-bus",
+  "typical_minutes": 40,
+  "cost_jpy_min": 1400,
+  "cost_jpy_max": 1400,
+  "howto_note": "Take the direct Airport Limousine Bus from the Haneda Airport arrivals bus stops to Shinjuku Station West Exit or Busta Shinjuku. Purchase tickets at the bus ticket counter or vending machines in the arrivals lobby.",
+  "booking_url": null,
+  "luggage_note": "Up to two checked suitcases per passenger go in the under-bus hold (max 50 x 60 x 120 cm and 30 kg each) with no stairs or train transfers.",
+  "last_checked": "2026-12-21"
+}

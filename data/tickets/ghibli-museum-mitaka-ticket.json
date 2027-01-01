@@ -1,0 +1,34 @@
+{
+  "id": "ghibli-museum-mitaka-ticket",
+  "type": "ticket_link",
+  "country": "JP",
+  "status": "verified",
+  "sources": [
+    {
+      "url": "https://www.ghibli-museum.jp/en/tickets/",
+      "supports": "Official museum ticket page states advance-only policy, prices, and 10th-of-month 10:00 JST release; Lawson Ticket English store link verified.",
+      "accessed": "2026-12-19"
+    },
+    {
+      "url": "https://www.lawson.co.jp/ghibli_museum/english.html",
+      "supports": "Official museum ticket page states advance-only policy, prices, and 10th-of-month 10:00 JST release; Lawson Ticket English store link verified.",
+      "accessed": "2026-12-19"
+    }
+  ],
+  "verified_by": "Samin",
+  "verified_on": "2027-01-01",
+  "updated": "2027-01-01",
+  "target_type": "venue",
+  "target_id": null,
+  "target_name": "Ghibli Museum, Mitaka",
+  "title": "Ghibli Museum, Mitaka - Official Advance Tickets (Lawson Ticket)",
+  "official_url": "https://www.lawson.co.jp/ghibli_museum/english.html",
+  "affiliate_url": null,
+  "sale_opens_rule": "10th of each month, 10:00 JST, for the following month",
+  "sells_out_risk": "high",
+  "needs_passport_name": true,
+  "price_note": "JPY 100 to 1,000 by age; under 4 free",
+  "language_note": "English page available",
+  "book_how_far_ahead": "1 month",
+  "last_checked": "2026-12-19"
+}

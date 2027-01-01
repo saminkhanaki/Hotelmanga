@@ -1,0 +1,37 @@
+{
+  "id": "nrt-to-tokyo-station-train",
+  "type": "transport_route",
+  "country": "JP",
+  "status": "verified",
+  "sources": [
+    {
+      "url": "https://www.jreast.co.jp/en/multi/nex/tickets/",
+      "supports": "JR East proves official N'EX fares (3140 yen Ordinary and 3910 yen Green Car) and booking page | Klook proves latest departure around 21:44 | LuggAgent proves ~60 min duration and onboard luggage racks",
+      "accessed": "2026-12-21"
+    },
+    {
+      "url": "https://www.klook.com/japan-rail/narita-airport-terminal-1-station/tokyo-station/",
+      "supports": "JR East proves official N'EX fares (3140 yen Ordinary and 3910 yen Green Car) and booking page | Klook proves latest departure around 21:44 | LuggAgent proves ~60 min duration and onboard luggage racks",
+      "accessed": "2026-12-21"
+    },
+    {
+      "url": "https://luggagent.com/travel-guide/narita-haneda-airport-to-tokyo-hotel-luggage",
+      "supports": "JR East proves official N'EX fares (3140 yen Ordinary and 3910 yen Green Car) and booking page | Klook proves latest departure around 21:44 | LuggAgent proves ~60 min duration and onboard luggage racks",
+      "accessed": "2026-12-21"
+    }
+  ],
+  "verified_by": "Samin",
+  "verified_on": "2027-01-01",
+  "updated": "2027-01-01",
+  "from_airport": "NRT",
+  "to_area": "Tokyo Station",
+  "mode": "train",
+  "typical_minutes": 60,
+  "cost_jpy_min": 3140,
+  "cost_jpy_max": 3910,
+  "howto_note": "Board the direct JR Narita Express (N'EX) from Narita Airport Terminal 1 or Terminal 2-3 Station straight to Tokyo Station. Purchase reserved-seat tickets at JR East ticket machines or the JR East Travel Service Center in the airport basement or online.",
+  "booking_url": "https://www.jreast.co.jp/en/multi/nex/tickets/",
+  "late_night_note": "The last Narita Express departs Terminal 1 around 21:44; after 22:00 take a late-night airport bus or taxi.",
+  "luggage_note": "All seats are reserved and each car includes dedicated luggage storage areas for large suitcases.",
+  "last_checked": "2026-12-21"
+}

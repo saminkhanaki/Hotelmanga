@@ -1,0 +1,30 @@
+{
+  "id": "tokyo-marathon-2027",
+  "type": "event",
+  "country": "JP",
+  "status": "verified",
+  "sources": [
+    {
+      "url": "https://www.marathon.tokyo/en/",
+      "supports": "Official site gives the race date 7 March 2027 and the Friendship Run on 6 March",
+      "accessed": "2027-01-01"
+    }
+  ],
+  "verified_by": "Samin",
+  "verified_on": "2027-01-01",
+  "updated": "2027-01-01",
+  "notes": "Race day is 7 March 2027; the Friendship Run is 6 March. Expect road closures and crowded trains in central Tokyo on race day.",
+  "name": "Tokyo Marathon 2027",
+  "kind": "festival",
+  "anime_ids": [],
+  "city": "Tokyo",
+  "prefecture": "Tokyo",
+  "venue": "Tokyo streets (race route)",
+  "recurrence": "annual",
+  "start": "2027-03-07",
+  "end": "2027-03-07",
+  "typical_month": 3,
+  "official_url": "https://www.marathon.tokyo/en/",
+  "confirmed_for_year": 2027,
+  "ticket_url": null
+}

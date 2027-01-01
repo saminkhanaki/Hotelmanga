@@ -1,0 +1,46 @@
+{
+  "id": "cts-to-sapporo-limousine-bus",
+  "type": "transport_route",
+  "country": "JP",
+  "status": "verified",
+  "sources": [
+    {
+      "url": "https://www.hokto.co.jp/en/sapporo-chitose/",
+      "supports": "Hokuto Kotsu pages prove 77 to 87 min duration and 1500 yen adult fare | Chuo Bus page proves 10-min intervals and VISA or JCB payment | New Chitose page proves stops 14 22 and 84 | Trip.com proves under-bus luggage storage.",
+      "accessed": "2026-12-21"
+    },
+    {
+      "url": "https://www.hokto.co.jp/en/souen-chitose/",
+      "supports": "Hokuto Kotsu pages prove 77 to 87 min duration and 1500 yen adult fare | Chuo Bus page proves 10-min intervals and VISA or JCB payment | New Chitose page proves stops 14 22 and 84 | Trip.com proves under-bus luggage storage.",
+      "accessed": "2026-12-21"
+    },
+    {
+      "url": "https://www.chuo-bus.co.jp/language/en.html",
+      "supports": "Hokuto Kotsu pages prove 77 to 87 min duration and 1500 yen adult fare | Chuo Bus page proves 10-min intervals and VISA or JCB payment | New Chitose page proves stops 14 22 and 84 | Trip.com proves under-bus luggage storage.",
+      "accessed": "2026-12-21"
+    },
+    {
+      "url": "https://www.hokkaido-airports.com/en/new-chitose/access/bus/",
+      "supports": "Hokuto Kotsu pages prove 77 to 87 min duration and 1500 yen adult fare | Chuo Bus page proves 10-min intervals and VISA or JCB payment | New Chitose page proves stops 14 22 and 84 | Trip.com proves under-bus luggage storage.",
+      "accessed": "2026-12-21"
+    },
+    {
+      "url": "https://www.trip.com/transport/airport-station/new-chitose-airport-to-sapporo-station.html",
+      "supports": "Hokuto Kotsu pages prove 77 to 87 min duration and 1500 yen adult fare | Chuo Bus page proves 10-min intervals and VISA or JCB payment | New Chitose page proves stops 14 22 and 84 | Trip.com proves under-bus luggage storage.",
+      "accessed": "2026-12-21"
+    }
+  ],
+  "verified_by": "Samin",
+  "verified_on": "2027-01-01",
+  "updated": "2027-01-01",
+  "from_airport": "CTS",
+  "to_area": "Sapporo Station",
+  "mode": "limousine-bus",
+  "typical_minutes": 77,
+  "cost_jpy_min": 1500,
+  "cost_jpy_max": 1500,
+  "howto_note": "Board an airport limousine bus jointly operated by Hokkaido Chuo Bus and Hokuto Kotsu from Domestic Terminal stops 14 or 22 | or International Terminal stop 84 | bound for Sapporo Station. Buses run at roughly 10-minute intervals and accept selected credit cards such as VISA and JCB.",
+  "booking_url": "https://www.hokto.co.jp/en/sapporo-chitose/",
+  "luggage_note": "Suitcases are stored in the luggage compartment underneath the bus.",
+  "last_checked": "2026-12-21"
+}

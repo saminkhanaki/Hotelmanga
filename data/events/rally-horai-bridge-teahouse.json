@@ -1,0 +1,45 @@
+{
+  "id": "rally-horai-bridge-teahouse",
+  "type": "event",
+  "country": "JP",
+  "status": "verified",
+  "sources": [
+    {
+      "url": "https://shizuoka-anime.com/stamprally2026",
+      "supports": "Official rally page lists this spot with its hours, closed days and price ; the spot's own site is listed as its official site. The rally dates come from the official site top page.",
+      "accessed": "2027-01-01"
+    },
+    {
+      "url": "https://www.city.shimada.shizuoka.jp/kanko-docs/horai.html",
+      "supports": "Official rally page lists this spot with its hours, closed days and price ; the spot's own site is listed as its official site. The rally dates come from the official site top page.",
+      "accessed": "2027-01-01"
+    },
+    {
+      "url": "https://shizuoka-anime.com/",
+      "supports": "Official rally page lists this spot with its hours, closed days and price ; the spot's own site is listed as its official site. The rally dates come from the official site top page.",
+      "accessed": "2027-01-01"
+    }
+  ],
+  "verified_by": "Samin",
+  "verified_on": "2027-01-01",
+  "updated": "2027-01-01",
+  "notes": "Teahouse at the Horai Bridge, a long wooden footbridge. Dates are those of the whole rally.",
+  "name": "Shizuoka stamp rally spot: Horai Bridge 897.4 Teahouse",
+  "kind": "pilgrimage-stamp-rally",
+  "anime_ids": [
+    "laid-back-camp"
+  ],
+  "city": "Shimada",
+  "prefecture": "Shizuoka",
+  "venue": "蓬莱橋897.4茶屋",
+  "recurrence": "one-off",
+  "start": "2026-11-06",
+  "end": "2027-02-28",
+  "typical_month": 11,
+  "official_url": "https://shizuoka-anime.com/stamprally2026",
+  "confirmed_for_year": 2026,
+  "ticket_url": null,
+  "hours_note": "9:00 to 17:00 (Apr to Nov), 9:00 to 16:00 (Dec to Mar)",
+  "closed_days": "1 Jan",
+  "parent_event_id": "shizuoka-anime-model-spot-stamp-rally"
+}

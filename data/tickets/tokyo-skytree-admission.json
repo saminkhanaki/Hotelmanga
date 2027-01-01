@@ -1,0 +1,34 @@
+{
+  "id": "tokyo-skytree-admission",
+  "type": "ticket_link",
+  "country": "JP",
+  "status": "verified",
+  "sources": [
+    {
+      "url": "https://global-official-ticket.tokyo-skytree.jp/en/faq",
+      "supports": "FAQ proves release schedule, online purchase URL, and sellout warning; ticket page proves pricing bands and 500 JPY counter fee",
+      "accessed": "2026-12-19"
+    },
+    {
+      "url": "https://en.tokyo-skytree.jp/ticket/",
+      "supports": "FAQ proves release schedule, online purchase URL, and sellout warning; ticket page proves pricing bands and 500 JPY counter fee",
+      "accessed": "2026-12-19"
+    }
+  ],
+  "verified_by": "Samin",
+  "verified_on": "2027-01-01",
+  "updated": "2027-01-01",
+  "target_type": "venue",
+  "target_id": null,
+  "target_name": "Tokyo Skytree",
+  "title": "Tokyo Skytree Observation Deck Admission",
+  "official_url": "https://global-official-ticket.tokyo-skytree.jp/en/home",
+  "affiliate_url": null,
+  "sale_opens_rule": "Opens on the 1st of the month 1 or 2 months before the visit date depending on ticket type",
+  "sells_out_risk": "high",
+  "needs_passport_name": null,
+  "price_note": "Around 2,500 to 4,000+ JPY depending on deck and plan; 500 JPY extra fee at on-site counter",
+  "language_note": "English page available",
+  "book_how_far_ahead": "1 to 2 months",
+  "last_checked": "2026-12-19"
+}

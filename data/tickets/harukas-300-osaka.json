@@ -1,0 +1,34 @@
+{
+  "id": "harukas-300-osaka",
+  "type": "ticket_link",
+  "country": "JP",
+  "status": "verified",
+  "sources": [
+    {
+      "url": "https://www.abenoharukas-300.jp/observatory/ticket/",
+      "supports": "Official ticket and information pages prove advance web discount deadline, adult prices, and same-day availability",
+      "accessed": "2026-12-19"
+    },
+    {
+      "url": "https://www.abenoharukas-300.jp/observatory/information.html",
+      "supports": "Official ticket and information pages prove advance web discount deadline, adult prices, and same-day availability",
+      "accessed": "2026-12-19"
+    }
+  ],
+  "verified_by": "Samin",
+  "verified_on": "2027-01-01",
+  "updated": "2027-01-01",
+  "target_type": "venue",
+  "target_id": null,
+  "target_name": "Harukas 300 (Abeno Harukas)",
+  "title": "Harukas 300 Observatory Admission",
+  "official_url": "https://www.abenoharukas-300.jp/observatory/ticket/",
+  "affiliate_url": null,
+  "sale_opens_rule": "Discounted advance web e-tickets sold until the day before visit; same-day tickets sold online and at 16F counter",
+  "sells_out_risk": "low",
+  "needs_passport_name": null,
+  "price_note": "Adult 1,980 JPY advance web ticket or 2,200 JPY same-day ticket",
+  "language_note": "Japanese official ticket page",
+  "book_how_far_ahead": "1 day to 1 week",
+  "last_checked": "2026-12-19"
+}

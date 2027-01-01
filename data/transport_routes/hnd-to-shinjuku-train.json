@@ -1,0 +1,36 @@
+{
+  "id": "hnd-to-shinjuku-train",
+  "type": "transport_route",
+  "country": "JP",
+  "status": "verified",
+  "sources": [
+    {
+      "url": "https://www.trip.com/transport/airport-station/haneda-airport-to-shinjuku-station.html",
+      "supports": "Trip.com proves 45 min total time and 610 yen (Keikyu+JR) to 720 yen (Monorail+JR) fares | Haneda Tokyo Access proves Keikyu route | LuggAgent proves transfer walking note",
+      "accessed": "2026-12-21"
+    },
+    {
+      "url": "https://www.haneda-tokyo-access.com/en/ride/fares.html",
+      "supports": "Trip.com proves 45 min total time and 610 yen (Keikyu+JR) to 720 yen (Monorail+JR) fares | Haneda Tokyo Access proves Keikyu route | LuggAgent proves transfer walking note",
+      "accessed": "2026-12-21"
+    },
+    {
+      "url": "https://luggagent.com/travel-guide/narita-haneda-airport-to-tokyo-hotel-luggage",
+      "supports": "Trip.com proves 45 min total time and 610 yen (Keikyu+JR) to 720 yen (Monorail+JR) fares | Haneda Tokyo Access proves Keikyu route | LuggAgent proves transfer walking note",
+      "accessed": "2026-12-21"
+    }
+  ],
+  "verified_by": "Samin",
+  "verified_on": "2027-01-01",
+  "updated": "2027-01-01",
+  "from_airport": "HND",
+  "to_area": "Shinjuku",
+  "mode": "train",
+  "typical_minutes": 45,
+  "cost_jpy_min": 610,
+  "cost_jpy_max": 720,
+  "howto_note": "Ride the Keikyu Airport Line from Haneda Airport to Shinagawa Station and transfer to the JR Yamanote Line to Shinjuku Station (alternatively take the Tokyo Monorail to Hamamatsucho then JR Yamanote). Pay with an IC card like Suica or PASMO or buy paper tickets at the airport station machines.",
+  "booking_url": null,
+  "luggage_note": "Transferring at Shinagawa or Hamamatsucho involves walking between platforms with luggage.",
+  "last_checked": "2026-12-21"
+}

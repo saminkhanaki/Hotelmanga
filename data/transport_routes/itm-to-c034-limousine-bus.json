@@ -1,0 +1,31 @@
+{
+  "id": "itm-to-c034-limousine-bus",
+  "type": "transport_route",
+  "country": "JP",
+  "status": "verified",
+  "sources": [
+    {
+      "url": "https://www.osaka-airport.co.jp/en/access/from-airport/bus",
+      "supports": "Osaka Itami Airport page proves Bus Stop 10 Hankyu Kanko Bus operator and approx 30 min ride | AsiaAirportBus proves 730 yen adult fare and 21:05 last bus.",
+      "accessed": "2026-12-21"
+    },
+    {
+      "url": "https://asiaairportbus.com/en/jp/itm/namba-via-ocat",
+      "supports": "Osaka Itami Airport page proves Bus Stop 10 Hankyu Kanko Bus operator and approx 30 min ride | AsiaAirportBus proves 730 yen adult fare and 21:05 last bus.",
+      "accessed": "2026-12-21"
+    }
+  ],
+  "verified_by": "Samin",
+  "verified_on": "2027-01-01",
+  "updated": "2027-01-01",
+  "from_airport": "ITM",
+  "to_area": "c034",
+  "mode": "limousine-bus",
+  "typical_minutes": 30,
+  "cost_jpy_min": 730,
+  "cost_jpy_max": 730,
+  "howto_note": "Board the Hankyu Kanko Bus airport limousine from Bus Stop 10 at Osaka Itami Airport bound for Namba Station. Direct and via JR Namba OCAT buses run throughout the day.",
+  "booking_url": null,
+  "late_night_note": "The last bus from Itami Airport to Namba Station departs at 21:05 | after 22:00 no airport bus runs so take a taxi.",
+  "last_checked": "2026-12-21"
+}

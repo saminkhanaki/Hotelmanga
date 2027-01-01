@@ -1,0 +1,25 @@
+{
+  "id": "ngo-to-nagoya-taxi",
+  "type": "transport_route",
+  "country": "JP",
+  "status": "verified",
+  "sources": [
+    {
+      "url": "https://www.centrair.jp/en/access/taxi.html",
+      "supports": "Centrair official taxi page proves 50 min transit time | 16000 yen reference fare to Nagoya Station | and separate customer-paid freeway tolls.",
+      "accessed": "2026-12-21"
+    }
+  ],
+  "verified_by": "Samin",
+  "verified_on": "2027-01-01",
+  "updated": "2027-01-01",
+  "from_airport": "NGO",
+  "to_area": "Nagoya Station",
+  "mode": "taxi",
+  "typical_minutes": 50,
+  "cost_jpy_min": 16000,
+  "cost_jpy_max": 16000,
+  "howto_note": "Take a taxi from Chubu Centrair International Airport directly to Nagoya Station. Freeway tolls including the Centrair Bridge are paid separately by the passenger on top of the estimated 16000 yen fare.",
+  "booking_url": null,
+  "last_checked": "2026-12-21"
+}

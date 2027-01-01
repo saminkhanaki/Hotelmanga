@@ -1,0 +1,35 @@
+{
+  "id": "golden-week-2027",
+  "type": "event",
+  "country": "JP",
+  "status": "verified",
+  "sources": [
+    {
+      "url": "https://www8.cao.go.jp/chosei/shukujitsu/gaiyou.html",
+      "supports": "Cabinet Office list of 2027 holidays and the japan-guide list of annual events",
+      "accessed": "2027-01-01"
+    },
+    {
+      "url": "https://www.japan-guide.com/e/e2062.html",
+      "supports": "Cabinet Office list of 2027 holidays and the japan-guide list of annual events",
+      "accessed": "2027-01-01"
+    }
+  ],
+  "verified_by": "Samin",
+  "verified_on": "2027-01-01",
+  "updated": "2027-01-01",
+  "notes": "National holidays on 29 Apr and 3, 4, 5 May; 30 Apr to 2 May are not holidays in 2027, so many people take extra days off. Hotels, trains and sights are crowded and expensive.",
+  "name": "Golden Week 2027",
+  "kind": "festival",
+  "anime_ids": [],
+  "city": "Nationwide",
+  "prefecture": "Nationwide",
+  "venue": "Nationwide",
+  "recurrence": "annual",
+  "start": "2027-04-29",
+  "end": "2027-05-05",
+  "typical_month": 4,
+  "official_url": null,
+  "confirmed_for_year": 2027,
+  "ticket_url": null
+}

@@ -1,0 +1,29 @@
+{
+  "id": "tokyo-tower-top-deck",
+  "type": "ticket_link",
+  "country": "JP",
+  "status": "verified",
+  "sources": [
+    {
+      "url": "https://tdt.tokyotower.co.jp/en/topdecktour/ticket/",
+      "supports": "Official Top Deck Tour ticket page proves timed-entry requirement, online vs counter rates, and cancellation rules; sellout risk judged medium due to 15-minute slot capacity",
+      "accessed": "2026-12-19"
+    }
+  ],
+  "verified_by": "Samin",
+  "verified_on": "2027-01-01",
+  "updated": "2027-01-01",
+  "target_type": "venue",
+  "target_id": null,
+  "target_name": "Tokyo Tower",
+  "title": "Tokyo Tower Top Deck Tour",
+  "official_url": "https://tdt.tokyotower.co.jp/en/topdecktour/ticket/",
+  "affiliate_url": null,
+  "sale_opens_rule": "Advance timed-entry reservations accepted based on availability including same day",
+  "sells_out_risk": "medium",
+  "needs_passport_name": null,
+  "price_note": "Adult 3,300 JPY online or 3,500 JPY at counter; Diamond Tour 7,000 JPY",
+  "language_note": "English page available",
+  "book_how_far_ahead": "1 to 2 weeks",
+  "last_checked": "2026-12-19"
+}

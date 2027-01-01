@@ -1,0 +1,39 @@
+{
+  "id": "smartex-shinkansen-reserved",
+  "type": "ticket_link",
+  "country": "JP",
+  "status": "verified",
+  "sources": [
+    {
+      "url": "https://smart-ex.jp/en/lp/app/",
+      "supports": "Official SmartEX pages prove 1-year pre-request and 1-month confirmed booking windows, zero service fee, and all-reserved peak Nozomi periods",
+      "accessed": "2026-12-19"
+    },
+    {
+      "url": "https://smart-ex.jp/en/reservation/useful/accept_time/",
+      "supports": "Official SmartEX pages prove 1-year pre-request and 1-month confirmed booking windows, zero service fee, and all-reserved peak Nozomi periods",
+      "accessed": "2026-12-19"
+    },
+    {
+      "url": "https://smart-ex.jp/en/faq/category/detail/?id=459",
+      "supports": "Official SmartEX pages prove 1-year pre-request and 1-month confirmed booking windows, zero service fee, and all-reserved peak Nozomi periods",
+      "accessed": "2026-12-19"
+    }
+  ],
+  "verified_by": "Samin",
+  "verified_on": "2027-01-01",
+  "updated": "2027-01-01",
+  "target_type": "transport",
+  "target_id": null,
+  "target_name": "Tokaido-Sanyo-Kyushu Shinkansen",
+  "title": "SmartEX Shinkansen Reserved Seats",
+  "official_url": "https://smart-ex.jp/en/lp/app/",
+  "affiliate_url": null,
+  "sale_opens_rule": "Pre-requests open 1 year ahead at 05:30 JST; confirmed seat sales open 1 month before boarding at 10:00 JST until 4 minutes before departure",
+  "sells_out_risk": "high",
+  "needs_passport_name": null,
+  "price_note": "Varies by route and distance; no service fee on official site",
+  "language_note": "English page available",
+  "book_how_far_ahead": "1 month",
+  "last_checked": "2026-12-19"
+}

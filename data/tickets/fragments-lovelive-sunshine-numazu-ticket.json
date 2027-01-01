@@ -1,0 +1,39 @@
+{
+  "id": "fragments-lovelive-sunshine-numazu-ticket",
+  "type": "ticket_link",
+  "country": "JP",
+  "status": "verified",
+  "sources": [
+    {
+      "url": "https://fragments-lovelive.com/",
+      "supports": "Official site and ticket page give the dates, prices, timed entry, e+ for Japan, KKday for overseas, and no sales at the venue",
+      "accessed": "2026-12-22"
+    },
+    {
+      "url": "https://fragments-lovelive.com/ticket.html",
+      "supports": "Official site and ticket page give the dates, prices, timed entry, e+ for Japan, KKday for overseas, and no sales at the venue",
+      "accessed": "2026-12-22"
+    },
+    {
+      "url": "https://eplus.jp/lovelive/exh/",
+      "supports": "Official site and ticket page give the dates, prices, timed entry, e+ for Japan, KKday for overseas, and no sales at the venue",
+      "accessed": "2026-12-22"
+    }
+  ],
+  "verified_by": "Samin",
+  "verified_on": "2027-01-01",
+  "updated": "2027-01-01",
+  "target_type": "event",
+  "target_id": null,
+  "target_name": "FR@GMENTS of LoveLive! Sunshine!! (Numazu)",
+  "title": "FR@GMENTS of LoveLive! Sunshine!! admission tickets (e+ in Japan, KKday overseas)",
+  "official_url": "https://fragments-lovelive.com/ticket.html",
+  "affiliate_url": null,
+  "sale_opens_rule": "Advance sale from 2 Nov 2026 21:00 to 18 Feb 2027; no tickets are sold at the venue",
+  "sells_out_risk": "medium",
+  "needs_passport_name": null,
+  "price_note": "Advance 1,700 yen; day-of 1,800 yen (tax included); disability discount available; preschoolers free",
+  "language_note": "KKday is the ticket seller for overseas residents",
+  "book_how_far_ahead": "Buy in advance; the exhibition runs 19 Feb to 23 Mar 2027 with hourly timed entry",
+  "last_checked": "2026-12-22"
+}

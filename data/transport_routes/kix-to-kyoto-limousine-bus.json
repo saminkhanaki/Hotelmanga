@@ -1,0 +1,37 @@
+{
+  "id": "kix-to-kyoto-limousine-bus",
+  "type": "transport_route",
+  "country": "JP",
+  "status": "verified",
+  "sources": [
+    {
+      "url": "https://www.kate.co.jp/en/timetable/detail/KY",
+      "supports": "KATE timetable proves 2800 yen one-way fare and 85 to 90 min duration | KATE guide proves 2-bag trunk limit | Lanytrip proves late Terminal 1 departure around 23:20.",
+      "accessed": "2026-12-21"
+    },
+    {
+      "url": "https://www.kate.co.jp/en/guide/",
+      "supports": "KATE timetable proves 2800 yen one-way fare and 85 to 90 min duration | KATE guide proves 2-bag trunk limit | Lanytrip proves late Terminal 1 departure around 23:20.",
+      "accessed": "2026-12-21"
+    },
+    {
+      "url": "https://www.lanytrip.com/en/blogs/japan-travel/kix-to-kyoto-2027",
+      "supports": "KATE timetable proves 2800 yen one-way fare and 85 to 90 min duration | KATE guide proves 2-bag trunk limit | Lanytrip proves late Terminal 1 departure around 23:20.",
+      "accessed": "2026-12-21"
+    }
+  ],
+  "verified_by": "Samin",
+  "verified_on": "2027-01-01",
+  "updated": "2027-01-01",
+  "from_airport": "KIX",
+  "to_area": "Kyoto Station",
+  "mode": "limousine-bus",
+  "typical_minutes": 85,
+  "cost_jpy_min": 2800,
+  "cost_jpy_max": 2800,
+  "howto_note": "Take the Kansai Airport Transportation Enterprise limousine bus from KIX Terminal 1 or Terminal 2 directly to Kyoto Station Hachijyoguchi. Check the airport bus stop guide for ticket window locations before boarding.",
+  "booking_url": "https://www.kate.co.jp/en/timetable/detail/KY",
+  "late_night_note": "Late buses depart Terminal 1 past 22:00 with final runs listed around 23:05 to 23:20.",
+  "luggage_note": "Up to 2 pieces of luggage per passenger can be stored in the under-bus trunk compartment | avoid placing breakable items in checked bags.",
+  "last_checked": "2026-12-21"
+}

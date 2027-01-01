@@ -1,0 +1,31 @@
+{
+  "id": "itm-to-kyoto-limousine-bus",
+  "type": "transport_route",
+  "country": "JP",
+  "status": "verified",
+  "sources": [
+    {
+      "url": "https://www.osaka-airport.co.jp/en/access/from-airport/bus",
+      "supports": "Osaka Itami Airport page proves Bus Stop 2 Hankyu Kanko Bus operator and approx 50 min duration | AsiaAirportBus proves 1500 yen adult fare and 21:15 last bus.",
+      "accessed": "2026-12-21"
+    },
+    {
+      "url": "https://asiaairportbus.com/en/jp/itm/kyoto-station",
+      "supports": "Osaka Itami Airport page proves Bus Stop 2 Hankyu Kanko Bus operator and approx 50 min duration | AsiaAirportBus proves 1500 yen adult fare and 21:15 last bus.",
+      "accessed": "2026-12-21"
+    }
+  ],
+  "verified_by": "Samin",
+  "verified_on": "2027-01-01",
+  "updated": "2027-01-01",
+  "from_airport": "ITM",
+  "to_area": "Kyoto Station",
+  "mode": "limousine-bus",
+  "typical_minutes": 50,
+  "cost_jpy_min": 1500,
+  "cost_jpy_max": 1500,
+  "howto_note": "Board the Hankyu Kanko Bus limousine from Bus Stop 2 at Osaka Itami Airport directly to Kyoto Station Hachijo Exit. Buses run roughly every 30 minutes with no train transfers needed.",
+  "booking_url": null,
+  "late_night_note": "The last bus from Itami Airport to Kyoto Station departs at 21:15 | after 22:00 take a taxi.",
+  "last_checked": "2026-12-21"
+}

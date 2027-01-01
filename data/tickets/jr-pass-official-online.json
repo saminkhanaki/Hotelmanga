@@ -1,0 +1,39 @@
+{
+  "id": "jr-pass-official-online",
+  "type": "ticket_link",
+  "country": "JP",
+  "status": "verified",
+  "sources": [
+    {
+      "url": "https://japanrailpass.net/en/purchase/online/",
+      "supports": "Official JR Pass pages prove online purchase hours, passport number requirement, pass durations, and peak-season seat reservation warnings",
+      "accessed": "2026-12-19"
+    },
+    {
+      "url": "https://japanrailpass.net/en/about_jrp/",
+      "supports": "Official JR Pass pages prove online purchase hours, passport number requirement, pass durations, and peak-season seat reservation warnings",
+      "accessed": "2026-12-19"
+    },
+    {
+      "url": "https://japanrailpass.net/en/use/reserved-seat-reservation/",
+      "supports": "Official JR Pass pages prove online purchase hours, passport number requirement, pass durations, and peak-season seat reservation warnings",
+      "accessed": "2026-12-19"
+    }
+  ],
+  "verified_by": "Samin",
+  "verified_on": "2027-01-01",
+  "updated": "2027-01-01",
+  "target_type": "transport",
+  "target_id": null,
+  "target_name": "Japan Rail Pass",
+  "title": "JAPAN RAIL PASS Official Online Purchase",
+  "official_url": "https://japanrailpass.net/en/purchase/online/",
+  "affiliate_url": null,
+  "sale_opens_rule": "Sold online year-round from 04:00 to 23:30 JST; reserved seats can be booked online after purchase",
+  "sells_out_risk": "low",
+  "needs_passport_name": true,
+  "price_note": "7-day, 14-day, or 21-day passes; adult 7-day ordinary starts around 50,000 JPY",
+  "language_note": "English page available",
+  "book_how_far_ahead": "1 month",
+  "last_checked": "2026-12-19"
+}

@@ -1,0 +1,34 @@
+{
+  "id": "ghibli-park-valley-of-witches-buildings",
+  "type": "ticket_link",
+  "country": "JP",
+  "status": "verified",
+  "sources": [
+    {
+      "url": "https://ghibli-park.jp/en/ticket/",
+      "supports": "Official ticket page lists building ticket prices and same-day Valley of Witches rule; guide clarifies wristband/entry mechanics.",
+      "accessed": "2026-12-19"
+    },
+    {
+      "url": "https://ghibli-museum.com/guides/ghibli-park-entry-times-and-house-tickets/",
+      "supports": "Official ticket page lists building ticket prices and same-day Valley of Witches rule; guide clarifies wristband/entry mechanics.",
+      "accessed": "2026-12-19"
+    }
+  ],
+  "verified_by": "Samin",
+  "verified_on": "2027-01-01",
+  "updated": "2027-01-01",
+  "target_type": "venue",
+  "target_id": null,
+  "target_name": "Ghibli Park - Valley of Witches",
+  "title": "Ghibli Park - Valley of Witches Interiors (Same-Day / Premium)",
+  "official_url": "https://ghibli-park.jp/en/ticket/",
+  "affiliate_url": null,
+  "sale_opens_rule": "Included in Premium pass; limited same-day building tickets on site for Standard holders",
+  "sells_out_risk": "medium",
+  "needs_passport_name": true,
+  "price_note": "Okino Residence JPY 400; Howl's Castle JPY 1,000; House of Witches JPY 400 (children half)",
+  "language_note": "English page available",
+  "book_how_far_ahead": "2 months",
+  "last_checked": "2026-12-19"
+}

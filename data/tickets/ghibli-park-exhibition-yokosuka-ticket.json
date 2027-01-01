@@ -1,0 +1,28 @@
+{
+  "id": "ghibli-park-exhibition-yokosuka-ticket",
+  "type": "ticket_link",
+  "country": "JP",
+  "status": "verified",
+  "sources": [
+    {
+      "url": "https://matcha-jp.com/jp/27970",
+      "supports": "Article gives the dates, prices, the sales start of 27 Nov 2026 12:00, the official ticket page and Lawson Ticket as a second seller, and the 30-minute time slots",
+      "accessed": "2026-12-22"
+    }
+  ],
+  "verified_by": "Samin",
+  "verified_on": "2027-01-01",
+  "updated": "2027-01-01",
+  "target_type": "event",
+  "target_id": "2027-ghibli-park-exhibition-yokosuka",
+  "target_name": "Ghibli Park Exhibition (Yokosuka)",
+  "title": "Ghibli Park Exhibition at Yokosuka Museum of Art: timed tickets",
+  "official_url": "https://ghiblipark-exhibition.jp/yokosuka/ticket/",
+  "affiliate_url": null,
+  "sale_opens_rule": "Sales opened 27 Nov 2026 at 12:00 JST; tickets are for 30-minute timed slots and must be reserved before the visit",
+  "sells_out_risk": "high",
+  "needs_passport_name": null,
+  "price_note": "General 2,000 yen; junior high and high school 1,600 yen; elementary 1,000 yen; under school age free (tax included); disability ticket 1,000 yen",
+  "book_how_far_ahead": "Reserve a slot before you go; popular dates will fill",
+  "last_checked": "2026-12-22"
+}

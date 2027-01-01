@@ -1,0 +1,34 @@
+{
+  "id": "tokyo-city-view-roppongi",
+  "type": "ticket_link",
+  "country": "JP",
+  "status": "verified",
+  "sources": [
+    {
+      "url": "https://tcv.roppongihills.com/en/",
+      "supports": "Official site proves observation deck overview; Roppongi Hills info page proves online advance sales window and adult price bands; sellout risk judged medium as timed slots are used",
+      "accessed": "2026-12-19"
+    },
+    {
+      "url": "https://art-view.roppongihills.com/en/info/",
+      "supports": "Official site proves observation deck overview; Roppongi Hills info page proves online advance sales window and adult price bands; sellout risk judged medium as timed slots are used",
+      "accessed": "2026-12-19"
+    }
+  ],
+  "verified_by": "Samin",
+  "verified_on": "2027-01-01",
+  "updated": "2027-01-01",
+  "target_type": "venue",
+  "target_id": null,
+  "target_name": "Tokyo City View (Roppongi Hills)",
+  "title": "Tokyo City View 52F Observation Deck",
+  "official_url": "https://tcv.roppongihills.com/en/",
+  "affiliate_url": null,
+  "sale_opens_rule": "Sold online in advance by exhibition period up until last admission on the visit day",
+  "sells_out_risk": "medium",
+  "needs_passport_name": null,
+  "price_note": "Roughly 2,200 to 3,000 JPY for adults depending on exhibition and combo tickets",
+  "language_note": "English page available",
+  "book_how_far_ahead": "1 to 2 weeks",
+  "last_checked": "2026-12-19"
+}

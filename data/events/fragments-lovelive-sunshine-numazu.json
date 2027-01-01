@@ -1,0 +1,44 @@
+{
+  "id": "fragments-lovelive-sunshine-numazu",
+  "type": "event",
+  "country": "JP",
+  "status": "verified",
+  "sources": [
+    {
+      "url": "https://fragments-lovelive.com/",
+      "supports": "Official site confirms dates, hours, no closed days, venue address, 1-min walk from JR Numazu Station South Exit, and overview; official ticket page confirms tax-included prices, timed entry, online-only sales via e+ (Japan) and KKday (overseas), and no venue sales; e+ confirms dates, hours, no closed days, venue, timed slots, and prices.",
+      "accessed": "2027-01-01"
+    },
+    {
+      "url": "https://fragments-lovelive.com/ticket.html",
+      "supports": "Official site confirms dates, hours, no closed days, venue address, 1-min walk from JR Numazu Station South Exit, and overview; official ticket page confirms tax-included prices, timed entry, online-only sales via e+ (Japan) and KKday (overseas), and no venue sales; e+ confirms dates, hours, no closed days, venue, timed slots, and prices.",
+      "accessed": "2027-01-01"
+    },
+    {
+      "url": "https://eplus.jp/lovelive/exh/",
+      "supports": "Official site confirms dates, hours, no closed days, venue address, 1-min walk from JR Numazu Station South Exit, and overview; official ticket page confirms tax-included prices, timed entry, online-only sales via e+ (Japan) and KKday (overseas), and no venue sales; e+ confirms dates, hours, no closed days, venue, timed slots, and prices.",
+      "accessed": "2027-01-01"
+    }
+  ],
+  "verified_by": "Samin",
+  "verified_on": "2027-01-01",
+  "updated": "2027-01-01",
+  "notes": "An art exhibition featuring new illustrations of Aqours by 111 artists depicting locations across Numazu and Shizuoka Prefecture. Attendees receive a limited pilgrimage tour map at entry, and a collaborating JR Central Tokaido Shinkansen stamp rally is also planned.",
+  "name": "FR@GMENTS of LoveLive! Sunshine!!",
+  "kind": "exhibition",
+  "anime_ids": [
+    "love-live-sunshine"
+  ],
+  "city": "Numazu",
+  "prefecture": "Shizuoka",
+  "venue": "Numazu Rakuun 8F, 3-4-1 Otemachi (1-min walk from JR Numazu Station South Exit)",
+  "recurrence": "one-off",
+  "start": "2027-02-19",
+  "end": "2027-03-23",
+  "typical_month": 2,
+  "official_url": "https://fragments-lovelive.com/",
+  "confirmed_for_year": 2027,
+  "ticket_url": "https://eplus.jp/lovelive/exh/",
+  "hours_note": "10:00-18:00 (last entry 17:00); hourly timed-entry slots 10:00-17:00",
+  "price_note": "Advance 1,700 JPY, day-of 1,800 JPY (tax included); 50% disability discount (850 JPY / 900 JPY for holder + 1 companion); preschoolers free; online-only (e+ in Japan, KKday for overseas residents; no venue sales)"
+}

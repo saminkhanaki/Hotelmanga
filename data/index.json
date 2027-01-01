@@ -6,12 +6,12 @@
   "anime": 25,
   "locations": 245,
   "hotels": 2078,
-  "events": 45,
+  "events": 79,
   "walk_pairs": 889,
   "clusters": 75,
   "venues": 862,
-  "tickets": 0,
-  "transport_routes": 0
+  "tickets": 19,
+  "transport_routes": 19
  },
  "filters": {
   "anime": [
@@ -29,7 +29,7 @@
     "title_jp": "進撃の巨人",
     "location_count": 5,
     "hotel_count": 656,
-    "event_count": 1
+    "event_count": 2
    },
    {
     "id": "bocchi-the-rock",
@@ -37,7 +37,7 @@
     "title_jp": "ぼっち・ざ・ろっく！",
     "location_count": 5,
     "hotel_count": 317,
-    "event_count": 1
+    "event_count": 2
    },
    {
     "id": "death-note",
@@ -85,7 +85,7 @@
     "title_jp": "呪術廻戦",
     "location_count": 5,
     "hotel_count": 302,
-    "event_count": 1
+    "event_count": 2
    },
    {
     "id": "k-on",
@@ -101,7 +101,7 @@
     "title_jp": "ゆるキャン△",
     "location_count": 5,
     "hotel_count": 522,
-    "event_count": 1
+    "event_count": 6
    },
    {
     "id": "love-live-sunshine",
@@ -109,7 +109,7 @@
     "title_jp": "ラブライブ！サンシャイン!!",
     "location_count": 11,
     "hotel_count": 66,
-    "event_count": 3
+    "event_count": 9
    },
    {
     "id": "lucky-star",
@@ -141,7 +141,7 @@
     "title_jp": "新世紀エヴァンゲリオン",
     "location_count": 6,
     "hotel_count": 798,
-    "event_count": 3
+    "event_count": 4
    },
    {
     "id": "one-piece",
@@ -165,7 +165,7 @@
     "title_jp": "美少女戦士セーラームーン",
     "location_count": 6,
     "hotel_count": 304,
-    "event_count": 0
+    "event_count": 1
    },
    {
     "id": "slam-dunk",
@@ -499,7 +499,7 @@
     "city": "Numazu",
     "hotel_count": 32,
     "location_count": 10,
-    "event_count": 3
+    "event_count": 6
    },
    {
     "id": "Kanagawa/Kawasaki",
@@ -547,7 +547,7 @@
     "city": "Kakegawa",
     "hotel_count": 34,
     "location_count": 1,
-    "event_count": 0
+    "event_count": 1
    },
    {
     "id": "Yamagata/Obanazawa",
@@ -995,7 +995,7 @@
     "city": "Tokyo",
     "hotel_count": 10,
     "location_count": 0,
-    "event_count": 0
+    "event_count": 1
    },
    {
     "id": "Hyogo/Minamiawaji",
@@ -1307,7 +1307,7 @@
     "city": "Osaka",
     "hotel_count": 1,
     "location_count": 2,
-    "event_count": 1
+    "event_count": 3
    },
    {
     "id": "Saitama/Ageo",
@@ -1371,7 +1371,7 @@
     "city": "Fukuoka",
     "hotel_count": 2,
     "location_count": 0,
-    "event_count": 2
+    "event_count": 3
    },
    {
     "id": "Fukuoka/Ukiha",
@@ -1603,7 +1603,7 @@
     "city": "Yokohama",
     "hotel_count": 1,
     "location_count": 0,
-    "event_count": 0
+    "event_count": 1
    },
    {
     "id": "Kanagawa/Zushi",
@@ -1763,7 +1763,7 @@
     "city": "Fujinomiya",
     "hotel_count": 1,
     "location_count": 0,
-    "event_count": 0
+    "event_count": 1
    },
    {
     "id": "Shizuoka/Hamamatsu",
@@ -1771,7 +1771,7 @@
     "city": "Hamamatsu",
     "hotel_count": 1,
     "location_count": 0,
-    "event_count": 0
+    "event_count": 2
    },
    {
     "id": "Shizuoka/Shimizu",
@@ -1950,12 +1950,84 @@
     "event_count": 1
    },
    {
+    "id": "Nationwide/Nationwide",
+    "prefecture": "Nationwide",
+    "city": "Nationwide",
+    "hotel_count": 0,
+    "location_count": 0,
+    "event_count": 12
+   },
+   {
     "id": "Osaka/Hirakata",
     "prefecture": "Osaka",
     "city": "Hirakata",
     "hotel_count": 0,
     "location_count": 0,
     "event_count": 1
+   },
+   {
+    "id": "Shizuoka/Ito",
+    "prefecture": "Shizuoka",
+    "city": "Ito",
+    "hotel_count": 0,
+    "location_count": 0,
+    "event_count": 1
+   },
+   {
+    "id": "Shizuoka/Izu",
+    "prefecture": "Shizuoka",
+    "city": "Izu",
+    "hotel_count": 0,
+    "location_count": 0,
+    "event_count": 1
+   },
+   {
+    "id": "Shizuoka/Kannami",
+    "prefecture": "Shizuoka",
+    "city": "Kannami",
+    "hotel_count": 0,
+    "location_count": 0,
+    "event_count": 1
+   },
+   {
+    "id": "Shizuoka/Kosai",
+    "prefecture": "Shizuoka",
+    "city": "Kosai",
+    "hotel_count": 0,
+    "location_count": 0,
+    "event_count": 1
+   },
+   {
+    "id": "Shizuoka/Matsuzaki",
+    "prefecture": "Shizuoka",
+    "city": "Matsuzaki",
+    "hotel_count": 0,
+    "location_count": 0,
+    "event_count": 1
+   },
+   {
+    "id": "Shizuoka/Nishiizu",
+    "prefecture": "Shizuoka",
+    "city": "Nishiizu",
+    "hotel_count": 0,
+    "location_count": 0,
+    "event_count": 1
+   },
+   {
+    "id": "Shizuoka/Shimada",
+    "prefecture": "Shizuoka",
+    "city": "Shimada",
+    "hotel_count": 0,
+    "location_count": 0,
+    "event_count": 1
+   },
+   {
+    "id": "Shizuoka/Shizuoka",
+    "prefecture": "Shizuoka",
+    "city": "Shizuoka",
+    "hotel_count": 0,
+    "location_count": 0,
+    "event_count": 3
    },
    {
     "id": "Tokyo/Koto",
@@ -63436,6 +63508,7 @@
     "zaimokuza-seasons"
    ],
    "event_ids": [
+    "mappa-exhibition-fukuoka-2027",
     "shingeki-no-hita-stamp-rally"
    ]
   },
@@ -63779,6 +63852,7 @@
     "yotel-tokyo-ginza"
    ],
    "event_ids": [
+    "kessoku-band-asia-tour-2027-osaka",
     "shimokitazawa-curry-festival"
    ]
   },
@@ -66352,7 +66426,8 @@
     "yotel-tokyo-ginza"
    ],
    "event_ids": [
-    "2026-jujutsu-kaisen-final-exhibition-shinjuku"
+    "2026-jujutsu-kaisen-final-exhibition-shinjuku",
+    "mappa-exhibition-fukuoka-2027"
    ]
   },
   {
@@ -67180,6 +67255,11 @@
     "zaimokuza-seasons"
    ],
    "event_ids": [
+    "rally-dogashima-shokudo",
+    "rally-fujisan-hongu-sengen-taisha",
+    "rally-hamamatsu-nagisaen",
+    "rally-horai-bridge-teahouse",
+    "rally-ito-marine-town",
     "shizuoka-anime-model-spot-stamp-rally"
    ]
   },
@@ -67279,8 +67359,14 @@
     "yasuda-ryokan"
    ],
    "event_ids": [
+    "fragments-lovelive-sunshine-numazu",
     "love-live-numazu-ai-matsuri",
     "numazu-summer-matsuri-hanabi",
+    "rally-izu-matsuzaki-roadside-station",
+    "rally-kaikokan-imagire",
+    "rally-numazu-tourist-information",
+    "rally-sanoura-information-center",
+    "rally-shizuoka-sengen-shrine",
     "shizuoka-anime-model-spot-stamp-rally"
    ]
   },
@@ -70380,6 +70466,7 @@
    ],
    "event_ids": [
     "2026-all-of-evangelion-osaka",
+    "rally-tenryu-futamata-station",
     "shizuoka-anime-model-spot-stamp-rally",
     "ube-machijuu-evangelion"
    ]
@@ -70998,7 +71085,9 @@
     "washington-r-b-hotel-otsukaeki-kitaguchi",
     "yotel-tokyo-ginza"
    ],
-   "event_ids": []
+   "event_ids": [
+    "universal-cool-japan-2027-sailor-moon"
+   ]
   },
   {
    "id": "slam-dunk",
@@ -74619,8 +74708,11 @@
    ],
    "cluster_hotel_count": 37,
    "events": [
+    "fragments-lovelive-sunshine-numazu",
     "love-live-numazu-ai-matsuri",
     "numazu-summer-matsuri-hanabi",
+    "rally-numazu-tourist-information",
+    "rally-sanoura-information-center",
     "shizuoka-anime-model-spot-stamp-rally"
    ]
   },
@@ -75679,7 +75771,9 @@
    ],
    "cluster_hotel_count": 6,
    "events": [
-    "animejapan"
+    "animejapan",
+    "kessoku-band-asia-tour-2027-osaka",
+    "universal-cool-japan-2027-sailor-moon"
    ]
   },
   {
@@ -77069,7 +77163,9 @@
     "c049"
    ],
    "cluster_hotel_count": 128,
-   "events": []
+   "events": [
+    "rally-kakegawa-kachoen"
+   ]
   },
   {
    "id": "hyouka-kissa-o-katsu",
@@ -79112,8 +79208,11 @@
    ],
    "cluster_hotel_count": 37,
    "events": [
+    "fragments-lovelive-sunshine-numazu",
     "love-live-numazu-ai-matsuri",
     "numazu-summer-matsuri-hanabi",
+    "rally-numazu-tourist-information",
+    "rally-sanoura-information-center",
     "shizuoka-anime-model-spot-stamp-rally"
    ]
   },
@@ -79174,8 +79273,11 @@
    ],
    "cluster_hotel_count": 37,
    "events": [
+    "fragments-lovelive-sunshine-numazu",
     "love-live-numazu-ai-matsuri",
     "numazu-summer-matsuri-hanabi",
+    "rally-numazu-tourist-information",
+    "rally-sanoura-information-center",
     "shizuoka-anime-model-spot-stamp-rally"
    ]
   },
@@ -79205,8 +79307,11 @@
    ],
    "cluster_hotel_count": 38,
    "events": [
+    "fragments-lovelive-sunshine-numazu",
     "love-live-numazu-ai-matsuri",
     "numazu-summer-matsuri-hanabi",
+    "rally-numazu-tourist-information",
+    "rally-sanoura-information-center",
     "shizuoka-anime-model-spot-stamp-rally"
    ]
   },
@@ -79236,8 +79341,11 @@
    ],
    "cluster_hotel_count": 38,
    "events": [
+    "fragments-lovelive-sunshine-numazu",
     "love-live-numazu-ai-matsuri",
     "numazu-summer-matsuri-hanabi",
+    "rally-numazu-tourist-information",
+    "rally-sanoura-information-center",
     "shizuoka-anime-model-spot-stamp-rally"
    ]
   },
@@ -79519,8 +79627,11 @@
    ],
    "cluster_hotel_count": 37,
    "events": [
+    "fragments-lovelive-sunshine-numazu",
     "love-live-numazu-ai-matsuri",
     "numazu-summer-matsuri-hanabi",
+    "rally-numazu-tourist-information",
+    "rally-sanoura-information-center",
     "shizuoka-anime-model-spot-stamp-rally"
    ]
   },
@@ -79622,8 +79733,11 @@
    ],
    "cluster_hotel_count": 37,
    "events": [
+    "fragments-lovelive-sunshine-numazu",
     "love-live-numazu-ai-matsuri",
     "numazu-summer-matsuri-hanabi",
+    "rally-numazu-tourist-information",
+    "rally-sanoura-information-center",
     "shizuoka-anime-model-spot-stamp-rally"
    ]
   },
@@ -80360,8 +80474,11 @@
    ],
    "cluster_hotel_count": 38,
    "events": [
+    "fragments-lovelive-sunshine-numazu",
     "love-live-numazu-ai-matsuri",
     "numazu-summer-matsuri-hanabi",
+    "rally-numazu-tourist-information",
+    "rally-sanoura-information-center",
     "shizuoka-anime-model-spot-stamp-rally"
    ]
   },
@@ -80391,8 +80508,11 @@
    ],
    "cluster_hotel_count": 38,
    "events": [
+    "fragments-lovelive-sunshine-numazu",
     "love-live-numazu-ai-matsuri",
     "numazu-summer-matsuri-hanabi",
+    "rally-numazu-tourist-information",
+    "rally-sanoura-information-center",
     "shizuoka-anime-model-spot-stamp-rally"
    ]
   },
@@ -80789,7 +80909,9 @@
    ],
    "cluster_hotel_count": 6,
    "events": [
-    "animejapan"
+    "animejapan",
+    "kessoku-band-asia-tour-2027-osaka",
+    "universal-cool-japan-2027-sailor-moon"
    ]
   },
   {
@@ -85365,8 +85487,11 @@
    ],
    "cluster_hotel_count": 37,
    "events": [
+    "fragments-lovelive-sunshine-numazu",
     "love-live-numazu-ai-matsuri",
     "numazu-summer-matsuri-hanabi",
+    "rally-numazu-tourist-information",
+    "rally-sanoura-information-center",
     "shizuoka-anime-model-spot-stamp-rally"
    ]
   },
@@ -314347,6 +314472,24 @@
    "confirmed_for_year": 2026
   },
   {
+   "id": "black-friday-2027-japan",
+   "name": "Black Friday sales",
+   "kind": "festival",
+   "anime_ids": [],
+   "city": "Nationwide",
+   "prefecture": "Nationwide",
+   "venue": "Online shops and big stores",
+   "lat": null,
+   "lng": null,
+   "recurrence": "annual",
+   "start": "2027-11-26",
+   "end": "2027-11-26",
+   "typical_month": 11,
+   "official_url": null,
+   "ticket_url": null,
+   "confirmed_for_year": 2027
+  },
+  {
    "id": "chichibu-night-festival",
    "name": "Chichibu Night Festival",
    "kind": "festival",
@@ -314385,6 +314528,24 @@
    "confirmed_for_year": 2026
   },
   {
+   "id": "christmas-2027-japan",
+   "name": "Christmas (Japan)",
+   "kind": "festival",
+   "anime_ids": [],
+   "city": "Nationwide",
+   "prefecture": "Nationwide",
+   "venue": "Streets, malls and theme parks",
+   "lat": null,
+   "lng": null,
+   "recurrence": "annual",
+   "start": "2027-12-24",
+   "end": "2027-12-25",
+   "typical_month": 12,
+   "official_url": null,
+   "ticket_url": null,
+   "confirmed_for_year": 2027
+  },
+  {
    "id": "comic-market-summer",
    "name": "Comic Market (summer edition)",
    "kind": "convention",
@@ -314419,6 +314580,24 @@
    "official_url": "https://www.comiket.co.jp/",
    "ticket_url": null,
    "confirmed_for_year": 2026
+  },
+  {
+   "id": "coming-of-age-day-2027",
+   "name": "Coming of Age Day",
+   "kind": "festival",
+   "anime_ids": [],
+   "city": "Nationwide",
+   "prefecture": "Nationwide",
+   "venue": "Local ceremonies",
+   "lat": null,
+   "lng": null,
+   "recurrence": "annual",
+   "start": "2027-01-11",
+   "end": "2027-01-11",
+   "typical_month": 1,
+   "official_url": null,
+   "ticket_url": null,
+   "confirmed_for_year": 2027
   },
   {
    "id": "enoshima-tenno-matsuri",
@@ -314479,6 +314658,28 @@
    "confirmed_for_year": 2026
   },
   {
+   "id": "fragments-lovelive-sunshine-numazu",
+   "name": "FR@GMENTS of LoveLive! Sunshine!!",
+   "kind": "exhibition",
+   "anime_ids": [
+    "love-live-sunshine"
+   ],
+   "city": "Numazu",
+   "prefecture": "Shizuoka",
+   "venue": "Numazu Rakuun 8F, 3-4-1 Otemachi (1-min walk from JR Numazu Station South Exit)",
+   "lat": null,
+   "lng": null,
+   "recurrence": "one-off",
+   "start": "2027-02-19",
+   "end": "2027-03-23",
+   "typical_month": 2,
+   "official_url": "https://fragments-lovelive.com/",
+   "ticket_url": "https://eplus.jp/lovelive/exh/",
+   "confirmed_for_year": 2027,
+   "hours_note": "10:00-18:00 (last entry 17:00); hourly timed-entry slots 10:00-17:00",
+   "price_note": "Advance 1,700 JPY, day-of 1,800 JPY (tax included); 50% disability discount (850 JPY / 900 JPY for holder + 1 companion); preschoolers free; online-only (e+ in Japan, KKday for overseas residents; no venue sales)"
+  },
+  {
    "id": "gion-matsuri",
    "name": "Gion Matsuri (Gion Festival)",
    "kind": "festival",
@@ -314495,6 +314696,43 @@
    "official_url": "https://ja.kyoto.travel/event/major/gion/",
    "ticket_url": null,
    "confirmed_for_year": 2026
+  },
+  {
+   "id": "golden-week-2027",
+   "name": "Golden Week 2027",
+   "kind": "festival",
+   "anime_ids": [],
+   "city": "Nationwide",
+   "prefecture": "Nationwide",
+   "venue": "Nationwide",
+   "lat": null,
+   "lng": null,
+   "recurrence": "annual",
+   "start": "2027-04-29",
+   "end": "2027-05-05",
+   "typical_month": 4,
+   "official_url": null,
+   "ticket_url": null,
+   "confirmed_for_year": 2027
+  },
+  {
+   "id": "green-expo-2027-yokohama",
+   "name": "GREEN x EXPO 2027 Yokohama (international horticultural exhibition)",
+   "kind": "festival",
+   "anime_ids": [],
+   "city": "Yokohama",
+   "prefecture": "Kanagawa",
+   "venue": "Kamiseya, Yokohama",
+   "lat": null,
+   "lng": null,
+   "recurrence": "one-off",
+   "start": "2027-03-19",
+   "end": "2027-09-26",
+   "typical_month": 3,
+   "official_url": "https://www.expo2027yokohama.or.jp/en/",
+   "ticket_url": null,
+   "confirmed_for_year": 2027,
+   "price_note": "Ticket prices not listed on the English front page; advance tickets until 18 Mar 2027"
   },
   {
    "id": "gujo-odori",
@@ -314553,6 +314791,24 @@
    "confirmed_for_year": 2026
   },
   {
+   "id": "hinamatsuri-2027",
+   "name": "Hinamatsuri (Doll's Festival)",
+   "kind": "festival",
+   "anime_ids": [],
+   "city": "Nationwide",
+   "prefecture": "Nationwide",
+   "venue": "Homes, shrines and towns",
+   "lat": null,
+   "lng": null,
+   "recurrence": "annual",
+   "start": "2027-03-03",
+   "end": "2027-03-03",
+   "typical_month": 3,
+   "official_url": null,
+   "ticket_url": null,
+   "confirmed_for_year": 2027
+  },
+  {
    "id": "jump-festa",
    "name": "Jump Festa",
    "kind": "convention",
@@ -314589,6 +314845,28 @@
    "official_url": "https://www.trip-kamakura.com/subsite/detail.php?id=8",
    "ticket_url": null,
    "confirmed_for_year": 2026
+  },
+  {
+   "id": "kessoku-band-asia-tour-2027-osaka",
+   "name": "Kessoku Band Asia Tour 2027 To Asia: Osaka",
+   "kind": "festival",
+   "anime_ids": [
+    "bocchi-the-rock"
+   ],
+   "city": "Osaka",
+   "prefecture": "Osaka",
+   "venue": "インテックス大阪",
+   "lat": null,
+   "lng": null,
+   "recurrence": "one-off",
+   "start": "2027-03-13",
+   "end": "2027-03-14",
+   "typical_month": 3,
+   "official_url": null,
+   "ticket_url": null,
+   "confirmed_for_year": 2027,
+   "hours_note": "Day 1 doors 16:30, show 18:00; Day 2 doors 11:30, show 13:00",
+   "price_note": "Reserved seat 13,000 yen; rear standing 9,800 yen (tax included)"
   },
   {
    "id": "kisho-jinja-reitaisai",
@@ -314708,6 +314986,30 @@
    "confirmed_for_year": 2026
   },
   {
+   "id": "mappa-exhibition-fukuoka-2027",
+   "name": "MAPPA exhibition (Fukuoka)",
+   "kind": "exhibition",
+   "anime_ids": [
+    "jujutsu-kaisen",
+    "attack-on-titan"
+   ],
+   "city": "Fukuoka",
+   "prefecture": "Fukuoka",
+   "venue": "福岡アジア美術館 (Fukuoka Asia Art Museum), 3-1 Shimokawabata-machi, Hakata-ku",
+   "lat": null,
+   "lng": null,
+   "recurrence": "one-off",
+   "start": "2027-01-30",
+   "end": "2027-03-28",
+   "typical_month": 1,
+   "official_url": null,
+   "ticket_url": null,
+   "confirmed_for_year": 2027,
+   "hours_note": "9:30 to 18:00, last entry 17:30; open to 20:00 on Fridays and Saturdays (last entry 19:30); 30 and 31 Jan are timed entry all day",
+   "closed_days": "Wednesdays (next weekday if Wednesday is a holiday)",
+   "price_note": "Advance 2,000 yen general / 1,600 yen university and high school / 1,200 yen junior high and elementary; same-day 2,200 / 1,800 / 1,400 yen; preschool free; goods-set tickets from 4,000 yen"
+  },
+  {
    "id": "naruto-jump-festa-stage",
    "name": "Jump Festa NARUTO Super Stage",
    "kind": "convention",
@@ -314726,6 +315028,24 @@
    "official_url": "https://naruto-official.com/news/01_2696",
    "ticket_url": null,
    "confirmed_for_year": 2026
+  },
+  {
+   "id": "new-years-eve-omisoka-2027",
+   "name": "New Year's Eve (Omisoka)",
+   "kind": "festival",
+   "anime_ids": [],
+   "city": "Nationwide",
+   "prefecture": "Nationwide",
+   "venue": "Temples and city centres",
+   "lat": null,
+   "lng": null,
+   "recurrence": "annual",
+   "start": "2027-12-31",
+   "end": "2027-12-31",
+   "typical_month": 12,
+   "official_url": null,
+   "ticket_url": null,
+   "confirmed_for_year": 2027
   },
   {
    "id": "niconico-chokaigi",
@@ -314786,6 +315106,24 @@
    "confirmed_for_year": 2026
   },
   {
+   "id": "obon-2027",
+   "name": "Obon",
+   "kind": "festival",
+   "anime_ids": [],
+   "city": "Nationwide",
+   "prefecture": "Nationwide",
+   "venue": "Nationwide",
+   "lat": null,
+   "lng": null,
+   "recurrence": "annual",
+   "start": "2027-08-13",
+   "end": "2027-08-15",
+   "typical_month": 8,
+   "official_url": null,
+   "ticket_url": null,
+   "confirmed_for_year": 2027
+  },
+  {
    "id": "one-piece-day",
    "name": "ONE PIECE DAY",
    "kind": "convention",
@@ -314804,6 +315142,405 @@
    "official_url": "https://onepiece-day.com/",
    "ticket_url": null,
    "confirmed_for_year": 2026
+  },
+  {
+   "id": "rally-chibi-maruko-chan-land",
+   "name": "Shizuoka stamp rally spot: Chibi Maruko-chan Land",
+   "kind": "pilgrimage-stamp-rally",
+   "anime_ids": [],
+   "city": "Shizuoka",
+   "prefecture": "Shizuoka",
+   "venue": "ちびまる子ちゃんランド",
+   "lat": null,
+   "lng": null,
+   "recurrence": "one-off",
+   "start": "2026-11-06",
+   "end": "2027-02-28",
+   "typical_month": 11,
+   "official_url": "https://shizuoka-anime.com/stamprally2026",
+   "ticket_url": null,
+   "confirmed_for_year": 2026,
+   "hours_note": "10:00 to 20:00, last entry 19:30",
+   "price_note": "Adults (junior high and up) 1,200 yen; children (age 3 to elementary) 700 yen; under 2 free",
+   "parent_event_id": "shizuoka-anime-model-spot-stamp-rally"
+  },
+  {
+   "id": "rally-dogashima-shokudo",
+   "name": "Shizuoka stamp rally spot: Dogashima Shokudo (fisherman's cafe)",
+   "kind": "pilgrimage-stamp-rally",
+   "anime_ids": [
+    "laid-back-camp"
+   ],
+   "city": "Nishiizu",
+   "prefecture": "Shizuoka",
+   "venue": "漁師カフェ「堂ヶ島食堂」",
+   "lat": null,
+   "lng": null,
+   "recurrence": "one-off",
+   "start": "2026-11-06",
+   "end": "2027-02-28",
+   "typical_month": 11,
+   "official_url": "https://shizuoka-anime.com/stamprally2026",
+   "ticket_url": null,
+   "confirmed_for_year": 2026,
+   "hours_note": "11:00 to 16:00, last order 15:30",
+   "closed_days": "Thursdays, plus some irregular closures",
+   "parent_event_id": "shizuoka-anime-model-spot-stamp-rally"
+  },
+  {
+   "id": "rally-fujisan-hongu-sengen-taisha",
+   "name": "Shizuoka stamp rally spot: Fujisan Hongu Sengen Taisha",
+   "kind": "pilgrimage-stamp-rally",
+   "anime_ids": [
+    "laid-back-camp"
+   ],
+   "city": "Fujinomiya",
+   "prefecture": "Shizuoka",
+   "venue": "富士山本宮浅間大社（観光案内所寄って宮）",
+   "lat": null,
+   "lng": null,
+   "recurrence": "one-off",
+   "start": "2026-11-06",
+   "end": "2027-02-28",
+   "typical_month": 11,
+   "official_url": "https://shizuoka-anime.com/stamprally2026",
+   "ticket_url": null,
+   "confirmed_for_year": 2026,
+   "hours_note": "Information desk 10:00 to 15:00",
+   "closed_days": "Information desk closed 27 Dec to 5 Jan",
+   "parent_event_id": "shizuoka-anime-model-spot-stamp-rally"
+  },
+  {
+   "id": "rally-georia-izu-geopark-museum",
+   "name": "Shizuoka stamp rally spot: GEORIA (Izu Peninsula Geopark Museum)",
+   "kind": "pilgrimage-stamp-rally",
+   "anime_ids": [],
+   "city": "Izu",
+   "prefecture": "Shizuoka",
+   "venue": "伊豆半島ジオパークミュージアム ジオリア",
+   "lat": null,
+   "lng": null,
+   "recurrence": "one-off",
+   "start": "2026-11-06",
+   "end": "2027-02-28",
+   "typical_month": 11,
+   "official_url": "https://shizuoka-anime.com/stamprally2026",
+   "ticket_url": null,
+   "confirmed_for_year": 2026,
+   "hours_note": "9:00 to 17:00, last entry 16:30",
+   "closed_days": "Wednesdays (next weekday if Wednesday is a holiday) and 29 Dec to 3 Jan",
+   "price_note": "free",
+   "parent_event_id": "shizuoka-anime-model-spot-stamp-rally"
+  },
+  {
+   "id": "rally-hamamatsu-nagisaen",
+   "name": "Shizuoka stamp rally spot: Hamamatsu Nagisaen",
+   "kind": "pilgrimage-stamp-rally",
+   "anime_ids": [
+    "laid-back-camp"
+   ],
+   "city": "Hamamatsu",
+   "prefecture": "Shizuoka",
+   "venue": "浜松市渚園",
+   "lat": null,
+   "lng": null,
+   "recurrence": "one-off",
+   "start": "2026-11-06",
+   "end": "2027-02-28",
+   "typical_month": 11,
+   "official_url": "https://shizuoka-anime.com/stamprally2026",
+   "ticket_url": null,
+   "confirmed_for_year": 2026,
+   "hours_note": "8:30 to 21:00",
+   "closed_days": "29 Dec to 3 Jan",
+   "price_note": "Grounds free; parking 400 yen",
+   "parent_event_id": "shizuoka-anime-model-spot-stamp-rally"
+  },
+  {
+   "id": "rally-horai-bridge-teahouse",
+   "name": "Shizuoka stamp rally spot: Horai Bridge 897.4 Teahouse",
+   "kind": "pilgrimage-stamp-rally",
+   "anime_ids": [
+    "laid-back-camp"
+   ],
+   "city": "Shimada",
+   "prefecture": "Shizuoka",
+   "venue": "蓬莱橋897.4茶屋",
+   "lat": null,
+   "lng": null,
+   "recurrence": "one-off",
+   "start": "2026-11-06",
+   "end": "2027-02-28",
+   "typical_month": 11,
+   "official_url": "https://shizuoka-anime.com/stamprally2026",
+   "ticket_url": null,
+   "confirmed_for_year": 2026,
+   "hours_note": "9:00 to 17:00 (Apr to Nov), 9:00 to 16:00 (Dec to Mar)",
+   "closed_days": "1 Jan",
+   "parent_event_id": "shizuoka-anime-model-spot-stamp-rally"
+  },
+  {
+   "id": "rally-ito-marine-town",
+   "name": "Shizuoka stamp rally spot: Ito Marine Town (roadside station)",
+   "kind": "pilgrimage-stamp-rally",
+   "anime_ids": [
+    "laid-back-camp"
+   ],
+   "city": "Ito",
+   "prefecture": "Shizuoka",
+   "venue": "道の駅 伊東マリンタウン",
+   "lat": null,
+   "lng": null,
+   "recurrence": "one-off",
+   "start": "2026-11-06",
+   "end": "2027-02-28",
+   "typical_month": 11,
+   "official_url": "https://shizuoka-anime.com/stamprally2026",
+   "ticket_url": null,
+   "confirmed_for_year": 2026,
+   "hours_note": "Information desk 9:00 to 18:00",
+   "price_note": "free",
+   "parent_event_id": "shizuoka-anime-model-spot-stamp-rally"
+  },
+  {
+   "id": "rally-izu-gateway-kannami",
+   "name": "Shizuoka stamp rally spot: Izu Gateway Kannami (roadside station)",
+   "kind": "pilgrimage-stamp-rally",
+   "anime_ids": [],
+   "city": "Kannami",
+   "prefecture": "Shizuoka",
+   "venue": "道の駅 伊豆ゲートウェイ函南",
+   "lat": null,
+   "lng": null,
+   "recurrence": "one-off",
+   "start": "2026-11-06",
+   "end": "2027-02-28",
+   "typical_month": 11,
+   "official_url": "https://shizuoka-anime.com/stamprally2026",
+   "ticket_url": null,
+   "confirmed_for_year": 2026,
+   "hours_note": "9:00 to 18:00",
+   "parent_event_id": "shizuoka-anime-model-spot-stamp-rally"
+  },
+  {
+   "id": "rally-izu-matsuzaki-roadside-station",
+   "name": "Shizuoka stamp rally spot: Izu Matsuzaki (Hana no Sanseien) roadside station",
+   "kind": "pilgrimage-stamp-rally",
+   "anime_ids": [
+    "love-live-sunshine"
+   ],
+   "city": "Matsuzaki",
+   "prefecture": "Shizuoka",
+   "venue": "道の駅 花の三聖苑伊豆松崎",
+   "lat": null,
+   "lng": null,
+   "recurrence": "one-off",
+   "start": "2026-11-06",
+   "end": "2027-02-28",
+   "typical_month": 11,
+   "official_url": "https://shizuoka-anime.com/stamprally2026",
+   "ticket_url": null,
+   "confirmed_for_year": 2026,
+   "hours_note": "Shop 9:00 to 17:00; restaurant 11:00 to 15:00, last order 14:30",
+   "closed_days": "Thursdays",
+   "parent_event_id": "shizuoka-anime-model-spot-stamp-rally"
+  },
+  {
+   "id": "rally-kaikokan-imagire",
+   "name": "Shizuoka stamp rally spot: Imagire Experience Village Kaikokan",
+   "kind": "pilgrimage-stamp-rally",
+   "anime_ids": [
+    "love-live-sunshine"
+   ],
+   "city": "Kosai",
+   "prefecture": "Shizuoka",
+   "venue": "今切体験の里 海湖館",
+   "lat": null,
+   "lng": null,
+   "recurrence": "one-off",
+   "start": "2026-11-06",
+   "end": "2027-02-28",
+   "typical_month": 11,
+   "official_url": "https://shizuoka-anime.com/stamprally2026",
+   "ticket_url": null,
+   "confirmed_for_year": 2026,
+   "hours_note": "9:00 to 17:00",
+   "closed_days": "Mondays (next business day if a holiday) and 29 Dec to 3 Jan",
+   "price_note": "Admission free; parking 400 yen per day (first 30 minutes free)",
+   "parent_event_id": "shizuoka-anime-model-spot-stamp-rally"
+  },
+  {
+   "id": "rally-kakegawa-kachoen",
+   "name": "Shizuoka stamp rally spot: Kakegawa Bird Garden",
+   "kind": "pilgrimage-stamp-rally",
+   "anime_ids": [],
+   "city": "Kakegawa",
+   "prefecture": "Shizuoka",
+   "venue": "掛川花鳥園",
+   "lat": null,
+   "lng": null,
+   "recurrence": "one-off",
+   "start": "2026-11-06",
+   "end": "2027-02-28",
+   "typical_month": 11,
+   "official_url": "https://shizuoka-anime.com/stamprally2026",
+   "ticket_url": null,
+   "confirmed_for_year": 2026,
+   "hours_note": "9:00 to 16:30, last entry 16:00",
+   "closed_days": "2nd to 4th Thursdays (open on holidays and busy periods)",
+   "price_note": "Adults 2,000 yen; children 1,000 yen; 65+ 1,700 yen",
+   "parent_event_id": "shizuoka-anime-model-spot-stamp-rally"
+  },
+  {
+   "id": "rally-numazu-tourist-information",
+   "name": "Shizuoka stamp rally spot: Numazu Tourist Information Center",
+   "kind": "pilgrimage-stamp-rally",
+   "anime_ids": [
+    "love-live-sunshine"
+   ],
+   "city": "Numazu",
+   "prefecture": "Shizuoka",
+   "venue": "沼津観光案内所",
+   "lat": null,
+   "lng": null,
+   "recurrence": "one-off",
+   "start": "2026-11-06",
+   "end": "2027-02-28",
+   "typical_month": 11,
+   "official_url": "https://shizuoka-anime.com/stamprally2026",
+   "ticket_url": null,
+   "confirmed_for_year": 2026,
+   "hours_note": "10:00 to 18:00",
+   "closed_days": "1 Jan",
+   "price_note": "free",
+   "parent_event_id": "shizuoka-anime-model-spot-stamp-rally"
+  },
+  {
+   "id": "rally-oiwake-yokan",
+   "name": "Shizuoka stamp rally spot: Oiwake Yokan main store",
+   "kind": "pilgrimage-stamp-rally",
+   "anime_ids": [],
+   "city": "Shizuoka",
+   "prefecture": "Shizuoka",
+   "venue": "追分羊かん 本店",
+   "lat": null,
+   "lng": null,
+   "recurrence": "one-off",
+   "start": "2026-11-06",
+   "end": "2027-02-28",
+   "typical_month": 11,
+   "official_url": "https://shizuoka-anime.com/stamprally2026",
+   "ticket_url": null,
+   "confirmed_for_year": 2026,
+   "hours_note": "9:30 to 15:30",
+   "closed_days": "Sundays and Mondays",
+   "parent_event_id": "shizuoka-anime-model-spot-stamp-rally"
+  },
+  {
+   "id": "rally-sanoura-information-center",
+   "name": "Shizuoka stamp rally spot: Sanoura General Information Center",
+   "kind": "pilgrimage-stamp-rally",
+   "anime_ids": [
+    "love-live-sunshine"
+   ],
+   "city": "Numazu",
+   "prefecture": "Shizuoka",
+   "venue": "三の浦総合案内所",
+   "lat": null,
+   "lng": null,
+   "recurrence": "one-off",
+   "start": "2026-11-06",
+   "end": "2027-02-28",
+   "typical_month": 11,
+   "official_url": "https://shizuoka-anime.com/stamprally2026",
+   "ticket_url": null,
+   "confirmed_for_year": 2026,
+   "hours_note": "9:00 to 17:00",
+   "closed_days": "29 Dec to 3 Jan",
+   "price_note": "free",
+   "parent_event_id": "shizuoka-anime-model-spot-stamp-rally"
+  },
+  {
+   "id": "rally-shizuoka-sengen-shrine",
+   "name": "Shizuoka stamp rally spot: Shizuoka Sengen (Asama) Shrine",
+   "kind": "pilgrimage-stamp-rally",
+   "anime_ids": [
+    "love-live-sunshine"
+   ],
+   "city": "Shizuoka",
+   "prefecture": "Shizuoka",
+   "venue": "静岡浅間神社",
+   "lat": null,
+   "lng": null,
+   "recurrence": "one-off",
+   "start": "2026-11-06",
+   "end": "2027-02-28",
+   "typical_month": 11,
+   "official_url": "https://shizuoka-anime.com/stamprally2026",
+   "ticket_url": null,
+   "confirmed_for_year": 2026,
+   "hours_note": "9:00 to 17:00",
+   "parent_event_id": "shizuoka-anime-model-spot-stamp-rally"
+  },
+  {
+   "id": "rally-tenryu-futamata-station",
+   "name": "Shizuoka stamp rally spot: Tenryu-Futamata Station (Tenryu Hamanako Railway)",
+   "kind": "pilgrimage-stamp-rally",
+   "anime_ids": [
+    "neon-genesis-evangelion"
+   ],
+   "city": "Hamamatsu",
+   "prefecture": "Shizuoka",
+   "venue": "天竜浜名湖鉄道 天竜二俣駅",
+   "lat": null,
+   "lng": null,
+   "recurrence": "one-off",
+   "start": "2026-11-06",
+   "end": "2027-02-28",
+   "typical_month": 11,
+   "official_url": "https://shizuoka-anime.com/stamprally2026",
+   "ticket_url": null,
+   "confirmed_for_year": 2026,
+   "hours_note": "9:00 to 16:00",
+   "price_note": "free",
+   "parent_event_id": "shizuoka-anime-model-spot-stamp-rally"
+  },
+  {
+   "id": "setsubun-2027",
+   "name": "Setsubun (bean-throwing festival)",
+   "kind": "festival",
+   "anime_ids": [],
+   "city": "Nationwide",
+   "prefecture": "Nationwide",
+   "venue": "Shrines and temples nationwide",
+   "lat": null,
+   "lng": null,
+   "recurrence": "annual",
+   "start": "2027-02-03",
+   "end": "2027-02-03",
+   "typical_month": 2,
+   "official_url": null,
+   "ticket_url": null,
+   "confirmed_for_year": 2027,
+   "price_note": "free (most shrines)"
+  },
+  {
+   "id": "shichi-go-san-2027",
+   "name": "Shichi-Go-San",
+   "kind": "festival",
+   "anime_ids": [],
+   "city": "Nationwide",
+   "prefecture": "Nationwide",
+   "venue": "Shrines nationwide",
+   "lat": null,
+   "lng": null,
+   "recurrence": "annual",
+   "start": "2027-11-15",
+   "end": "2027-11-15",
+   "typical_month": 11,
+   "official_url": null,
+   "ticket_url": null,
+   "confirmed_for_year": 2027
   },
   {
    "id": "shikaribetsu-kotan",
@@ -314928,6 +315665,24 @@
    "confirmed_for_year": 2026
   },
   {
+   "id": "tanabata-2027",
+   "name": "Tanabata (Star Festival)",
+   "kind": "festival",
+   "anime_ids": [],
+   "city": "Nationwide",
+   "prefecture": "Nationwide",
+   "venue": "Streets, shrines and shopping arcades",
+   "lat": null,
+   "lng": null,
+   "recurrence": "annual",
+   "start": "2027-07-07",
+   "end": "2027-07-07",
+   "typical_month": 7,
+   "official_url": null,
+   "ticket_url": null,
+   "confirmed_for_year": 2027
+  },
+  {
    "id": "tokyo-game-show",
    "name": "Tokyo Game Show",
    "kind": "exhibition",
@@ -314942,6 +315697,24 @@
    "end": "2027-09-20",
    "typical_month": 9,
    "official_url": "https://tgs.cesa.or.jp/",
+   "ticket_url": null,
+   "confirmed_for_year": 2027
+  },
+  {
+   "id": "tokyo-marathon-2027",
+   "name": "Tokyo Marathon 2027",
+   "kind": "festival",
+   "anime_ids": [],
+   "city": "Tokyo",
+   "prefecture": "Tokyo",
+   "venue": "Tokyo streets (race route)",
+   "lat": null,
+   "lng": null,
+   "recurrence": "annual",
+   "start": "2027-03-07",
+   "end": "2027-03-07",
+   "typical_month": 3,
+   "official_url": "https://www.marathon.tokyo/en/",
    "ticket_url": null,
    "confirmed_for_year": 2027
   },
@@ -314964,6 +315737,63 @@
    "official_url": "https://www.city.ube.yamaguchi.jp/kyouyou/event/1029387.html",
    "ticket_url": null,
    "confirmed_for_year": 2026
+  },
+  {
+   "id": "universal-cool-japan-2027-sailor-moon",
+   "name": "Universal Cool Japan 2027: Sailor Moon at USJ",
+   "kind": "festival",
+   "anime_ids": [
+    "sailor-moon"
+   ],
+   "city": "Osaka",
+   "prefecture": "Osaka",
+   "venue": "Universal Studios Japan",
+   "lat": null,
+   "lng": null,
+   "recurrence": "one-off",
+   "start": "2026-12-02",
+   "end": "2027-04-05",
+   "typical_month": 12,
+   "official_url": null,
+   "ticket_url": null,
+   "confirmed_for_year": 2027,
+   "price_note": "Park admission needed; no separate price stated on the press page"
+  },
+  {
+   "id": "valentines-day-2027",
+   "name": "Valentine's Day (Japan)",
+   "kind": "festival",
+   "anime_ids": [],
+   "city": "Nationwide",
+   "prefecture": "Nationwide",
+   "venue": "Shops and department stores",
+   "lat": null,
+   "lng": null,
+   "recurrence": "annual",
+   "start": "2027-02-14",
+   "end": "2027-02-14",
+   "typical_month": 2,
+   "official_url": null,
+   "ticket_url": null,
+   "confirmed_for_year": 2027
+  },
+  {
+   "id": "white-day-2027",
+   "name": "White Day (Japan)",
+   "kind": "festival",
+   "anime_ids": [],
+   "city": "Nationwide",
+   "prefecture": "Nationwide",
+   "venue": "Shops and department stores",
+   "lat": null,
+   "lng": null,
+   "recurrence": "annual",
+   "start": "2027-03-14",
+   "end": "2027-03-14",
+   "typical_month": 3,
+   "official_url": null,
+   "ticket_url": null,
+   "confirmed_for_year": 2027
   },
   {
    "id": "wonder-festival-summer",
@@ -334940,6 +335770,558 @@
    "map_url": "https://www.google.com/maps/search/?api=1&query=%E3%82%BC%E3%83%AD%E3%83%A4%20%E4%B8%B2%E7%84%BC%E3%81%8D%E3%83%BB%E7%85%AE%E9%87%8E%E8%8F%9C&query_place_id=ChIJG2T0rzfzGGARkEioUOhM57E"
   }
  ],
- "tickets": [],
- "transport_routes": []
+ "tickets": [
+  {
+   "id": "all-of-evangelion-hirakata-ticket",
+   "target_type": "event",
+   "target_id": "2026-all-of-evangelion-osaka",
+   "target_name": "ALL OF EVANGELION 30th Anniversary Exhibition (Osaka)",
+   "title": "ALL OF EVANGELION at Hirakata Park: advance tickets",
+   "official_url": "https://www.hirakatapark.co.jp/topics/ao-eva/",
+   "affiliate_url": null,
+   "sale_opens_rule": "Advance tickets are sold online through Asoview; the page does not state when sales opened. Opening day (18 Oct 2026) needed a timed ticket",
+   "sells_out_risk": "medium",
+   "needs_passport_name": null,
+   "price_note": "Day-of prices: adults 2,400 yen; junior high, high school and university 1,700 yen; age 4 to elementary 1,100 yen; 3 and under free. A combo ticket with park admission also exists",
+   "book_how_far_ahead": "Until the exhibition ends on 11 Jan 2027; book before the last weeks",
+   "last_checked": "2026-12-22"
+  },
+  {
+   "id": "fragments-lovelive-sunshine-numazu-ticket",
+   "target_type": "event",
+   "target_id": null,
+   "target_name": "FR@GMENTS of LoveLive! Sunshine!! (Numazu)",
+   "title": "FR@GMENTS of LoveLive! Sunshine!! admission tickets (e+ in Japan, KKday overseas)",
+   "official_url": "https://fragments-lovelive.com/ticket.html",
+   "affiliate_url": null,
+   "sale_opens_rule": "Advance sale from 2 Nov 2026 21:00 to 18 Feb 2027; no tickets are sold at the venue",
+   "sells_out_risk": "medium",
+   "needs_passport_name": null,
+   "price_note": "Advance 1,700 yen; day-of 1,800 yen (tax included); disability discount available; preschoolers free",
+   "language_note": "KKday is the ticket seller for overseas residents",
+   "book_how_far_ahead": "Buy in advance; the exhibition runs 19 Feb to 23 Mar 2027 with hourly timed entry",
+   "last_checked": "2026-12-22"
+  },
+  {
+   "id": "ghibli-museum-mitaka-ticket",
+   "target_type": "venue",
+   "target_id": null,
+   "target_name": "Ghibli Museum, Mitaka",
+   "title": "Ghibli Museum, Mitaka - Official Advance Tickets (Lawson Ticket)",
+   "official_url": "https://www.lawson.co.jp/ghibli_museum/english.html",
+   "affiliate_url": null,
+   "sale_opens_rule": "10th of each month, 10:00 JST, for the following month",
+   "sells_out_risk": "high",
+   "needs_passport_name": true,
+   "price_note": "JPY 100 to 1,000 by age; under 4 free",
+   "language_note": "English page available",
+   "book_how_far_ahead": "1 month",
+   "last_checked": "2026-12-19"
+  },
+  {
+   "id": "ghibli-park-exhibition-yokosuka-ticket",
+   "target_type": "event",
+   "target_id": "2027-ghibli-park-exhibition-yokosuka",
+   "target_name": "Ghibli Park Exhibition (Yokosuka)",
+   "title": "Ghibli Park Exhibition at Yokosuka Museum of Art: timed tickets",
+   "official_url": "https://ghiblipark-exhibition.jp/yokosuka/ticket/",
+   "affiliate_url": null,
+   "sale_opens_rule": "Sales opened 27 Nov 2026 at 12:00 JST; tickets are for 30-minute timed slots and must be reserved before the visit",
+   "sells_out_risk": "high",
+   "needs_passport_name": null,
+   "price_note": "General 2,000 yen; junior high and high school 1,600 yen; elementary 1,000 yen; under school age free (tax included); disability ticket 1,000 yen",
+   "book_how_far_ahead": "Reserve a slot before you go; popular dates will fill",
+   "last_checked": "2026-12-22"
+  },
+  {
+   "id": "ghibli-park-grand-warehouse-note",
+   "target_type": "venue",
+   "target_id": null,
+   "target_name": "Ghibli Park - Ghibli's Grand Warehouse",
+   "title": "Ghibli Park - Grand Warehouse Timed Entry (via O-Sanpo Day Pass)",
+   "official_url": "https://ghibli-park.jp/en/ticket/",
+   "affiliate_url": null,
+   "sale_opens_rule": "10th of each month, 14:00 JST, for two months ahead",
+   "sells_out_risk": "high",
+   "needs_passport_name": true,
+   "price_note": "Included in O-Sanpo Day Pass Standard (JPY 3,300-3,800) or Premium (JPY 7,300-7,800)",
+   "language_note": "English page available",
+   "book_how_far_ahead": "2 months",
+   "last_checked": "2026-12-19"
+  },
+  {
+   "id": "ghibli-park-overseas-ticket",
+   "target_type": "venue",
+   "target_id": null,
+   "target_name": "Ghibli Park",
+   "title": "Ghibli Park - Overseas Tickets (Day Pass Premium & Standard)",
+   "official_url": "https://ghibli-park.jp/en/ticket/",
+   "affiliate_url": null,
+   "sale_opens_rule": "10th of each month, 14:00 JST, for two months ahead",
+   "sells_out_risk": "high",
+   "needs_passport_name": true,
+   "price_note": "Day Pass Standard JPY 3,300-3,800; Premium JPY 7,300-7,800 (children 4-12 half price, under 4 free)",
+   "language_note": "English page available",
+   "book_how_far_ahead": "2 months",
+   "last_checked": "2026-12-19"
+  },
+  {
+   "id": "ghibli-park-valley-of-witches-buildings",
+   "target_type": "venue",
+   "target_id": null,
+   "target_name": "Ghibli Park - Valley of Witches",
+   "title": "Ghibli Park - Valley of Witches Interiors (Same-Day / Premium)",
+   "official_url": "https://ghibli-park.jp/en/ticket/",
+   "affiliate_url": null,
+   "sale_opens_rule": "Included in Premium pass; limited same-day building tickets on site for Standard holders",
+   "sells_out_risk": "medium",
+   "needs_passport_name": true,
+   "price_note": "Okino Residence JPY 400; Howl's Castle JPY 1,000; House of Witches JPY 400 (children half)",
+   "language_note": "English page available",
+   "book_how_far_ahead": "2 months",
+   "last_checked": "2026-12-19"
+  },
+  {
+   "id": "harukas-300-osaka",
+   "target_type": "venue",
+   "target_id": null,
+   "target_name": "Harukas 300 (Abeno Harukas)",
+   "title": "Harukas 300 Observatory Admission",
+   "official_url": "https://www.abenoharukas-300.jp/observatory/ticket/",
+   "affiliate_url": null,
+   "sale_opens_rule": "Discounted advance web e-tickets sold until the day before visit; same-day tickets sold online and at 16F counter",
+   "sells_out_risk": "low",
+   "needs_passport_name": null,
+   "price_note": "Adult 1,980 JPY advance web ticket or 2,200 JPY same-day ticket",
+   "language_note": "Japanese official ticket page",
+   "book_how_far_ahead": "1 day to 1 week",
+   "last_checked": "2026-12-19"
+  },
+  {
+   "id": "jr-pass-official-online",
+   "target_type": "transport",
+   "target_id": null,
+   "target_name": "Japan Rail Pass",
+   "title": "JAPAN RAIL PASS Official Online Purchase",
+   "official_url": "https://japanrailpass.net/en/purchase/online/",
+   "affiliate_url": null,
+   "sale_opens_rule": "Sold online year-round from 04:00 to 23:30 JST; reserved seats can be booked online after purchase",
+   "sells_out_risk": "low",
+   "needs_passport_name": true,
+   "price_note": "7-day, 14-day, or 21-day passes; adult 7-day ordinary starts around 50,000 JPY",
+   "language_note": "English page available",
+   "book_how_far_ahead": "1 month",
+   "last_checked": "2026-12-19"
+  },
+  {
+   "id": "jr-west-kansai-area-pass",
+   "target_type": "transport",
+   "target_id": null,
+   "target_name": "JR-WEST Kansai Area Pass",
+   "title": "JR-WEST Online Train Reservation & Kansai Area Pass",
+   "official_url": "https://www.westjr.co.jp/global/en/ticket/overview/",
+   "affiliate_url": null,
+   "sale_opens_rule": "Purchasable up to 1 month before first day of use starting at 10:00 JST on the same day of the prior month",
+   "sells_out_risk": "low",
+   "needs_passport_name": true,
+   "price_note": "Adult 2,700 to 6,700 JPY for 1 to 4 days (WEST QR Kansai Area Pass)",
+   "language_note": "English page available",
+   "book_how_far_ahead": "1 month",
+   "last_checked": "2026-12-19"
+  },
+  {
+   "id": "jujutsu-kaisen-final-exhibition-shinjuku-ticket",
+   "target_type": "event",
+   "target_id": "2026-jujutsu-kaisen-final-exhibition-shinjuku",
+   "target_name": "Jujutsu Kaisen Final Exhibition",
+   "title": "Jujutsu Kaisen Final Exhibition Shinjuku: timed paper tickets via e+",
+   "official_url": "https://eplus.jp/jujutsuten/",
+   "affiliate_url": null,
+   "sale_opens_rule": "Lotteries ran 5 to 18 Oct and 26 Oct to 8 Nov 2026; general first-come sale started 21 Nov 2026 at 12:00 JST",
+   "sells_out_risk": "high",
+   "needs_passport_name": null,
+   "price_note": "Price not listed on the page that was opened",
+   "book_how_far_ahead": "Timed-entry slots; the exhibition ends on 25 Jan 2027 and was closed on 1 Jan",
+   "last_checked": "2026-12-22"
+  },
+  {
+   "id": "shibuya-sky-admission",
+   "target_type": "venue",
+   "target_id": null,
+   "target_name": "Shibuya Sky",
+   "title": "Shibuya Sky Observatory Timed Entry",
+   "official_url": "https://www.shibuya-scramble-square.com/sky/ticket/",
+   "affiliate_url": null,
+   "sale_opens_rule": "Sold up to 2 weeks ahead of the visit date; counter only sells remaining stock",
+   "sells_out_risk": "high",
+   "needs_passport_name": null,
+   "price_note": "Adult 2,700 JPY before 15:00 or 3,400 JPY from 15:00 online; 300 JPY more at counter",
+   "language_note": "Japanese main ticket page with dedicated purchase link for international customers",
+   "book_how_far_ahead": "2 weeks",
+   "last_checked": "2026-12-19"
+  },
+  {
+   "id": "smartex-shinkansen-reserved",
+   "target_type": "transport",
+   "target_id": null,
+   "target_name": "Tokaido-Sanyo-Kyushu Shinkansen",
+   "title": "SmartEX Shinkansen Reserved Seats",
+   "official_url": "https://smart-ex.jp/en/lp/app/",
+   "affiliate_url": null,
+   "sale_opens_rule": "Pre-requests open 1 year ahead at 05:30 JST; confirmed seat sales open 1 month before boarding at 10:00 JST until 4 minutes before departure",
+   "sells_out_risk": "high",
+   "needs_passport_name": null,
+   "price_note": "Varies by route and distance; no service fee on official site",
+   "language_note": "English page available",
+   "book_how_far_ahead": "1 month",
+   "last_checked": "2026-12-19"
+  },
+  {
+   "id": "teamlab-borderless-azabudai-ticket",
+   "target_type": "venue",
+   "target_id": null,
+   "target_name": "teamLab Borderless (Azabudai Hills)",
+   "title": "teamLab Borderless TOKYO - Official Tickets",
+   "official_url": "https://www.teamlab.art/e/borderless-azabudai/",
+   "affiliate_url": null,
+   "sale_opens_rule": "Around the 1st of the month, two months ahead (per FAQ summary)",
+   "sells_out_risk": "high",
+   "needs_passport_name": null,
+   "price_note": "Adults JPY 3,400+ (dynamic pricing by date)",
+   "language_note": "English page available",
+   "book_how_far_ahead": "2 months",
+   "last_checked": "2026-12-19"
+  },
+  {
+   "id": "tokyo-city-view-roppongi",
+   "target_type": "venue",
+   "target_id": null,
+   "target_name": "Tokyo City View (Roppongi Hills)",
+   "title": "Tokyo City View 52F Observation Deck",
+   "official_url": "https://tcv.roppongihills.com/en/",
+   "affiliate_url": null,
+   "sale_opens_rule": "Sold online in advance by exhibition period up until last admission on the visit day",
+   "sells_out_risk": "medium",
+   "needs_passport_name": null,
+   "price_note": "Roughly 2,200 to 3,000 JPY for adults depending on exhibition and combo tickets",
+   "language_note": "English page available",
+   "book_how_far_ahead": "1 to 2 weeks",
+   "last_checked": "2026-12-19"
+  },
+  {
+   "id": "tokyo-skytree-admission",
+   "target_type": "venue",
+   "target_id": null,
+   "target_name": "Tokyo Skytree",
+   "title": "Tokyo Skytree Observation Deck Admission",
+   "official_url": "https://global-official-ticket.tokyo-skytree.jp/en/home",
+   "affiliate_url": null,
+   "sale_opens_rule": "Opens on the 1st of the month 1 or 2 months before the visit date depending on ticket type",
+   "sells_out_risk": "high",
+   "needs_passport_name": null,
+   "price_note": "Around 2,500 to 4,000+ JPY depending on deck and plan; 500 JPY extra fee at on-site counter",
+   "language_note": "English page available",
+   "book_how_far_ahead": "1 to 2 months",
+   "last_checked": "2026-12-19"
+  },
+  {
+   "id": "tokyo-tower-top-deck",
+   "target_type": "venue",
+   "target_id": null,
+   "target_name": "Tokyo Tower",
+   "title": "Tokyo Tower Top Deck Tour",
+   "official_url": "https://tdt.tokyotower.co.jp/en/topdecktour/ticket/",
+   "affiliate_url": null,
+   "sale_opens_rule": "Advance timed-entry reservations accepted based on availability including same day",
+   "sells_out_risk": "medium",
+   "needs_passport_name": null,
+   "price_note": "Adult 3,300 JPY online or 3,500 JPY at counter; Diamond Tour 7,000 JPY",
+   "language_note": "English page available",
+   "book_how_far_ahead": "1 to 2 weeks",
+   "last_checked": "2026-12-19"
+  },
+  {
+   "id": "usj-express-pass",
+   "target_type": "venue",
+   "target_id": null,
+   "target_name": "Universal Studios Japan",
+   "title": "Universal Studios Japan - Universal Express Pass",
+   "official_url": "https://www.usj.co.jp/web/en/us/tickets/express-pass",
+   "affiliate_url": null,
+   "sale_opens_rule": "No fixed monthly release date; advance online sales up to 3 months prior (Expo notice)",
+   "sells_out_risk": "high",
+   "needs_passport_name": null,
+   "price_note": "Variable dynamic pricing by date and attraction bundle; separate Studio Pass required",
+   "language_note": "English page available",
+   "book_how_far_ahead": "2-3 months",
+   "last_checked": "2026-12-19"
+  },
+  {
+   "id": "usj-studio-pass",
+   "target_type": "venue",
+   "target_id": null,
+   "target_name": "Universal Studios Japan",
+   "title": "Universal Studios Japan - Studio Pass (Park Entry)",
+   "official_url": "https://www.usj.co.jp/web/en/us/tickets",
+   "affiliate_url": null,
+   "sale_opens_rule": "No fixed monthly release date; advance online sales up to 3 months prior (Expo notice)",
+   "sells_out_risk": "medium",
+   "needs_passport_name": null,
+   "price_note": "Variable dynamic pricing by date (check calendar)",
+   "language_note": "English page available",
+   "book_how_far_ahead": "2-3 months",
+   "last_checked": "2026-12-19"
+  }
+ ],
+ "transport_routes": [
+  {
+   "id": "cts-to-sapporo-limousine-bus",
+   "from_airport": "CTS",
+   "to_area": "Sapporo Station",
+   "mode": "limousine-bus",
+   "typical_minutes": 77,
+   "cost_jpy_min": 1500,
+   "cost_jpy_max": 1500,
+   "howto_note": "Board an airport limousine bus jointly operated by Hokkaido Chuo Bus and Hokuto Kotsu from Domestic Terminal stops 14 or 22 | or International Terminal stop 84 | bound for Sapporo Station. Buses run at roughly 10-minute intervals and accept selected credit cards such as VISA and JCB.",
+   "booking_url": "https://www.hokto.co.jp/en/sapporo-chitose/",
+   "luggage_note": "Suitcases are stored in the luggage compartment underneath the bus.",
+   "last_checked": "2026-12-21"
+  },
+  {
+   "id": "cts-to-sapporo-train",
+   "from_airport": "CTS",
+   "to_area": "Sapporo Station",
+   "mode": "train",
+   "typical_minutes": 37,
+   "cost_jpy_min": 1230,
+   "cost_jpy_max": 2230,
+   "howto_note": "Go to JR New Chitose Airport Station on floor B1F of the Terminal Building and board a JR Hokkaido Rapid Airport train to Sapporo Station. Tap an IC card like Suica or buy a paper ticket for non-reserved cars 1-3 and 5-6 | reserve car 4 u-seat online via JR-EAST Train Reservation or at station machines.",
+   "booking_url": "https://www.jrhokkaido.co.jp/global/english/travel/airport.html",
+   "late_night_note": "Trains operate late into the evening with the latest departure listed at 23:21.",
+   "luggage_note": "Some Rapid Airport trains have designated luggage spaces | up to two free bags each within 250 cm total dimensions and 30 kg are permitted | Airporter also offers same-day luggage delivery to central Sapporo hotels.",
+   "last_checked": "2026-12-21"
+  },
+  {
+   "id": "fuk-to-hakata-limousine-bus",
+   "from_airport": "FUK",
+   "to_area": "Hakata Station",
+   "mode": "limousine-bus",
+   "typical_minutes": 18,
+   "cost_jpy_min": 400,
+   "cost_jpy_max": 400,
+   "howto_note": "Board the Nishitetsu Airport Bus directly at Fukuoka Airport International Terminal to reach Hakata Station Chikushi Exit without transferring to the Domestic Terminal. Eligible transport IC cards and contactless credit cards may offer a cashless discount.",
+   "booking_url": null,
+   "last_checked": "2026-12-21"
+  },
+  {
+   "id": "fuk-to-hakata-train",
+   "from_airport": "FUK",
+   "to_area": "Hakata Station",
+   "mode": "train",
+   "typical_minutes": 5,
+   "cost_jpy_min": 260,
+   "cost_jpy_max": 260,
+   "howto_note": "Take the Fukuoka City Subway Kuko Line from Fukuokakuko Station beneath the Domestic Terminal directly to Hakata Station. International Terminal arrivals must first take the free inter-terminal shuttle bus to the Domestic Terminal before boarding the subway.",
+   "booking_url": null,
+   "late_night_note": "The free inter-terminal shuttle bus operates departures as late as 23:19.",
+   "luggage_note": "Domestic Terminal elevators go straight to the underground subway | inter-terminal shuttle buses have wheelchair ramps and front or back door boarding.",
+   "last_checked": "2026-12-21"
+  },
+  {
+   "id": "hnd-to-c003-train",
+   "from_airport": "HND",
+   "to_area": "c003",
+   "mode": "train",
+   "typical_minutes": 153,
+   "cost_jpy_min": 4530,
+   "cost_jpy_max": 4990,
+   "howto_note": "Take the Keikyu Airport Line from Haneda Airport to Shinagawa Station (or Tokyo Monorail to Hamamatsucho then JR to Tokyo). Board the JR Central Tokaido Shinkansen to Mishima Station. Transfer to the JR Tokaido Line local train for one stop to Numazu Station. Buy Keikyu tickets at basement machines and Shinkansen tickets at Shinagawa JR counters or SmartEX.",
+   "booking_url": null,
+   "luggage_note": "On the Tokaido Shinkansen you must reserve an oversized baggage seat in advance for bags measuring 160 to 250 cm total or pay a 1000 yen fee.",
+   "last_checked": "2026-12-21"
+  },
+  {
+   "id": "hnd-to-c004-train",
+   "from_airport": "HND",
+   "to_area": "c004",
+   "mode": "train",
+   "typical_minutes": 36,
+   "cost_jpy_min": 610,
+   "cost_jpy_max": 650,
+   "howto_note": "Board a Keikyu Airport Line train at Haneda Airport that runs directly through onto the Toei Asakusa Line to Asakusa Station with zero transfers. Tap an IC card at the Keikyu gates or select the Toei Line button on the Keikyu ticket machine.",
+   "booking_url": null,
+   "luggage_note": "No transfers are needed if you board a direct through-service train to Asakusa.",
+   "last_checked": "2026-12-21"
+  },
+  {
+   "id": "hnd-to-shinjuku-limousine-bus",
+   "from_airport": "HND",
+   "to_area": "Shinjuku",
+   "mode": "limousine-bus",
+   "typical_minutes": 40,
+   "cost_jpy_min": 1400,
+   "cost_jpy_max": 1400,
+   "howto_note": "Take the direct Airport Limousine Bus from the Haneda Airport arrivals bus stops to Shinjuku Station West Exit or Busta Shinjuku. Purchase tickets at the bus ticket counter or vending machines in the arrivals lobby.",
+   "booking_url": null,
+   "luggage_note": "Up to two checked suitcases per passenger go in the under-bus hold (max 50 x 60 x 120 cm and 30 kg each) with no stairs or train transfers.",
+   "last_checked": "2026-12-21"
+  },
+  {
+   "id": "hnd-to-shinjuku-train",
+   "from_airport": "HND",
+   "to_area": "Shinjuku",
+   "mode": "train",
+   "typical_minutes": 45,
+   "cost_jpy_min": 610,
+   "cost_jpy_max": 720,
+   "howto_note": "Ride the Keikyu Airport Line from Haneda Airport to Shinagawa Station and transfer to the JR Yamanote Line to Shinjuku Station (alternatively take the Tokyo Monorail to Hamamatsucho then JR Yamanote). Pay with an IC card like Suica or PASMO or buy paper tickets at the airport station machines.",
+   "booking_url": null,
+   "luggage_note": "Transferring at Shinagawa or Hamamatsucho involves walking between platforms with luggage.",
+   "last_checked": "2026-12-21"
+  },
+  {
+   "id": "itm-to-c034-limousine-bus",
+   "from_airport": "ITM",
+   "to_area": "c034",
+   "mode": "limousine-bus",
+   "typical_minutes": 30,
+   "cost_jpy_min": 730,
+   "cost_jpy_max": 730,
+   "howto_note": "Board the Hankyu Kanko Bus airport limousine from Bus Stop 10 at Osaka Itami Airport bound for Namba Station. Direct and via JR Namba OCAT buses run throughout the day.",
+   "booking_url": null,
+   "late_night_note": "The last bus from Itami Airport to Namba Station departs at 21:05 | after 22:00 no airport bus runs so take a taxi.",
+   "last_checked": "2026-12-21"
+  },
+  {
+   "id": "itm-to-kyoto-limousine-bus",
+   "from_airport": "ITM",
+   "to_area": "Kyoto Station",
+   "mode": "limousine-bus",
+   "typical_minutes": 50,
+   "cost_jpy_min": 1500,
+   "cost_jpy_max": 1500,
+   "howto_note": "Board the Hankyu Kanko Bus limousine from Bus Stop 2 at Osaka Itami Airport directly to Kyoto Station Hachijo Exit. Buses run roughly every 30 minutes with no train transfers needed.",
+   "booking_url": null,
+   "late_night_note": "The last bus from Itami Airport to Kyoto Station departs at 21:15 | after 22:00 take a taxi.",
+   "last_checked": "2026-12-21"
+  },
+  {
+   "id": "kix-to-c034-train",
+   "from_airport": "KIX",
+   "to_area": "c034",
+   "mode": "train",
+   "typical_minutes": 39,
+   "cost_jpy_min": 1490,
+   "cost_jpy_max": 1880,
+   "howto_note": "Ride the Nankai Airport Line Limited Express Rapi:t or Airport Express from Kansai-Airport Station directly to Nankai Namba Station. Buy tickets at station machines or counters | reserve Rapi:t seats via the Nankai Limited Express Ticketless Service for 150 yen off the express fee. Buying the express ticket on board adds a 300 yen surcharge.",
+   "booking_url": "https://www.nankai.co.jp/en_railway/traffic/express/rapit.html",
+   "late_night_note": "Rapi:t runs past 22:00 with departures up to 22:55 | Airport Express runs until around 23:02.",
+   "luggage_note": "Rapi:t offers all-reserved seating with dedicated space that makes storing large suitcases easy.",
+   "last_checked": "2026-12-21"
+  },
+  {
+   "id": "kix-to-kyoto-limousine-bus",
+   "from_airport": "KIX",
+   "to_area": "Kyoto Station",
+   "mode": "limousine-bus",
+   "typical_minutes": 85,
+   "cost_jpy_min": 2800,
+   "cost_jpy_max": 2800,
+   "howto_note": "Take the Kansai Airport Transportation Enterprise limousine bus from KIX Terminal 1 or Terminal 2 directly to Kyoto Station Hachijyoguchi. Check the airport bus stop guide for ticket window locations before boarding.",
+   "booking_url": "https://www.kate.co.jp/en/timetable/detail/KY",
+   "late_night_note": "Late buses depart Terminal 1 past 22:00 with final runs listed around 23:05 to 23:20.",
+   "luggage_note": "Up to 2 pieces of luggage per passenger can be stored in the under-bus trunk compartment | avoid placing breakable items in checked bags.",
+   "last_checked": "2026-12-21"
+  },
+  {
+   "id": "kix-to-kyoto-train",
+   "from_airport": "KIX",
+   "to_area": "Kyoto Station",
+   "mode": "train",
+   "typical_minutes": 75,
+   "cost_jpy_min": 2700,
+   "cost_jpy_max": 4360,
+   "howto_note": "Board the JR West Limited Express HARUKA directly from Kansai-Airport Station to Kyoto Station with no transfers. Buy tickets through JR-WEST Online Train Reservation | green ticket machines | or station ticket offices. Short-term foreign visitors can purchase the discounted 2700 yen HARUKA One-way Ticket online and pick it up using an IC-chip passport.",
+   "booking_url": "https://www.westjr.co.jp/travel-information/en/tickets-passes/oneway/haruka/",
+   "late_night_note": "HARUKA runs roughly every 30 minutes with late evening departures around 21:14 to Kyoto | after 22:00 consider the KATE limousine bus which runs later.",
+   "last_checked": "2026-12-21"
+  },
+  {
+   "id": "ngo-to-nagoya-taxi",
+   "from_airport": "NGO",
+   "to_area": "Nagoya Station",
+   "mode": "taxi",
+   "typical_minutes": 50,
+   "cost_jpy_min": 16000,
+   "cost_jpy_max": 16000,
+   "howto_note": "Take a taxi from Chubu Centrair International Airport directly to Nagoya Station. Freeway tolls including the Centrair Bridge are paid separately by the passenger on top of the estimated 16000 yen fare.",
+   "booking_url": null,
+   "last_checked": "2026-12-21"
+  },
+  {
+   "id": "ngo-to-nagoya-train",
+   "from_airport": "NGO",
+   "to_area": "Nagoya Station",
+   "mode": "train",
+   "typical_minutes": 28,
+   "cost_jpy_min": 890,
+   "cost_jpy_max": 1340,
+   "howto_note": "Walk step-free from the terminal to Access Plaza and board the Meitetsu Airport Line to Meitetsu Nagoya Station. For the all-reserved μ-SKY train you must buy both an 890 yen basic ticket and a 450 yen μ-Ticket at touch-panel machines | ticket offices | or the ticketless service.",
+   "booking_url": "https://www.centrair.jp/en/access/train.html",
+   "luggage_note": "The airport train station connects to the passenger terminal via Access Plaza with no stairs.",
+   "last_checked": "2026-12-21"
+  },
+  {
+   "id": "nrt-to-c003-train",
+   "from_airport": "NRT",
+   "to_area": "c003",
+   "mode": "train",
+   "typical_minutes": 142,
+   "cost_jpy_min": 7340,
+   "cost_jpy_max": 7800,
+   "howto_note": "Ride the JR Narita Express from Narita Airport to Tokyo Station. Transfer to the JR Central Tokaido Shinkansen (Kodama or Hikari) to Mishima Station. Take the local JR Tokaido Line one stop to Numazu Station. Buy JR tickets at the Narita JR East Travel Service Center or book the Shinkansen leg via SmartEX.",
+   "booking_url": "https://www.jreast.co.jp/en/multi/nex/tickets/",
+   "luggage_note": "Narita Express has dedicated luggage areas in every car. On the Tokaido Shinkansen you must reserve an oversized baggage seat in advance for suitcases measuring 160 to 250 cm total or pay a 1000 yen fee.",
+   "last_checked": "2026-12-21"
+  },
+  {
+   "id": "nrt-to-c004-train",
+   "from_airport": "NRT",
+   "to_area": "c004",
+   "mode": "train",
+   "typical_minutes": 55,
+   "cost_jpy_min": 1276,
+   "cost_jpy_max": 1380,
+   "howto_note": "Take the Keisei Access Express directly from Narita Airport Terminal 1 or Terminal 2-3 Station to Asakusa Station with no transfers. Tap a Suica or PASMO IC card at the Keisei gates or buy a cash paper ticket at the basement Keisei ticket machines.",
+   "booking_url": null,
+   "last_checked": "2026-12-21"
+  },
+  {
+   "id": "nrt-to-shinjuku-limousine-bus",
+   "from_airport": "NRT",
+   "to_area": "Shinjuku",
+   "mode": "limousine-bus",
+   "typical_minutes": 110,
+   "cost_jpy_min": 3600,
+   "cost_jpy_max": 3600,
+   "howto_note": "Board the Airport Limousine Bus directly outside the Narita arrival lobby bound for Shinjuku Station West Exit or major Shinjuku hotels. Buy tickets at the Airport Limousine counter in the arrivals hall or via ticket machines.",
+   "booking_url": null,
+   "luggage_note": "Up to two checked suitcases per passenger are stored in the under-bus luggage hold (max 50 x 60 x 120 cm and 30 kg per bag).",
+   "last_checked": "2026-12-21"
+  },
+  {
+   "id": "nrt-to-tokyo-station-train",
+   "from_airport": "NRT",
+   "to_area": "Tokyo Station",
+   "mode": "train",
+   "typical_minutes": 60,
+   "cost_jpy_min": 3140,
+   "cost_jpy_max": 3910,
+   "howto_note": "Board the direct JR Narita Express (N'EX) from Narita Airport Terminal 1 or Terminal 2-3 Station straight to Tokyo Station. Purchase reserved-seat tickets at JR East ticket machines or the JR East Travel Service Center in the airport basement or online.",
+   "booking_url": "https://www.jreast.co.jp/en/multi/nex/tickets/",
+   "late_night_note": "The last Narita Express departs Terminal 1 around 21:44; after 22:00 take a late-night airport bus or taxi.",
+   "luggage_note": "All seats are reserved and each car includes dedicated luggage storage areas for large suitcases.",
+   "last_checked": "2026-12-21"
+  }
+ ]
 }

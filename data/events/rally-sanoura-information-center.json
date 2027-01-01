@@ -1,0 +1,41 @@
+{
+  "id": "rally-sanoura-information-center",
+  "type": "event",
+  "country": "JP",
+  "status": "verified",
+  "sources": [
+    {
+      "url": "https://shizuoka-anime.com/stamprally2026",
+      "supports": "Official rally page lists this spot with its hours, closed days and price; no own site is listed. The rally dates come from the official site top page.",
+      "accessed": "2027-01-01"
+    },
+    {
+      "url": "https://shizuoka-anime.com/",
+      "supports": "Official rally page lists this spot with its hours, closed days and price; no own site is listed. The rally dates come from the official site top page.",
+      "accessed": "2027-01-01"
+    }
+  ],
+  "verified_by": "Samin",
+  "verified_on": "2027-01-01",
+  "updated": "2027-01-01",
+  "notes": "In Uchiura, the area that inspired the anime. No official website listed. Dates are those of the whole rally.",
+  "name": "Shizuoka stamp rally spot: Sanoura General Information Center",
+  "kind": "pilgrimage-stamp-rally",
+  "anime_ids": [
+    "love-live-sunshine"
+  ],
+  "city": "Numazu",
+  "prefecture": "Shizuoka",
+  "venue": "三の浦総合案内所",
+  "recurrence": "one-off",
+  "start": "2026-11-06",
+  "end": "2027-02-28",
+  "typical_month": 11,
+  "official_url": "https://shizuoka-anime.com/stamprally2026",
+  "confirmed_for_year": 2026,
+  "ticket_url": null,
+  "hours_note": "9:00 to 17:00",
+  "closed_days": "29 Dec to 3 Jan",
+  "price_note": "free",
+  "parent_event_id": "shizuoka-anime-model-spot-stamp-rally"
+}

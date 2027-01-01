@@ -1,0 +1,28 @@
+{
+  "id": "all-of-evangelion-hirakata-ticket",
+  "type": "ticket_link",
+  "country": "JP",
+  "status": "verified",
+  "sources": [
+    {
+      "url": "https://happyell.co.jp/event/eva-hirakata",
+      "supports": "Event page gives the period, the hours, the day-of prices, the Asoview sale and the park info page",
+      "accessed": "2026-12-22"
+    }
+  ],
+  "verified_by": "Samin",
+  "verified_on": "2027-01-01",
+  "updated": "2027-01-01",
+  "target_type": "event",
+  "target_id": "2026-all-of-evangelion-osaka",
+  "target_name": "ALL OF EVANGELION 30th Anniversary Exhibition (Osaka)",
+  "title": "ALL OF EVANGELION at Hirakata Park: advance tickets",
+  "official_url": "https://www.hirakatapark.co.jp/topics/ao-eva/",
+  "affiliate_url": null,
+  "sale_opens_rule": "Advance tickets are sold online through Asoview; the page does not state when sales opened. Opening day (18 Oct 2026) needed a timed ticket",
+  "sells_out_risk": "medium",
+  "needs_passport_name": null,
+  "price_note": "Day-of prices: adults 2,400 yen; junior high, high school and university 1,700 yen; age 4 to elementary 1,100 yen; 3 and under free. A combo ticket with park admission also exists",
+  "book_how_far_ahead": "Until the exhibition ends on 11 Jan 2027; book before the last weeks",
+  "last_checked": "2026-12-22"
+}

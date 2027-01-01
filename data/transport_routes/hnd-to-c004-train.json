@@ -1,0 +1,36 @@
+{
+  "id": "hnd-to-c004-train",
+  "type": "transport_route",
+  "country": "JP",
+  "status": "verified",
+  "sources": [
+    {
+      "url": "https://www.haneda-tokyo-access.com/en/ride/fares.html",
+      "supports": "Haneda Tokyo Access proves 34 to 37 min ride time and Toei Line ticket button | AskJapanNotes proves 610 to 650 yen adult fare and 36 min duration | LuggAgent proves no-transfer luggage convenience",
+      "accessed": "2026-12-21"
+    },
+    {
+      "url": "https://commu-city.mapfan.com/foreign/en/qa/from-haneda-airport-to-asakusa-station",
+      "supports": "Haneda Tokyo Access proves 34 to 37 min ride time and Toei Line ticket button | AskJapanNotes proves 610 to 650 yen adult fare and 36 min duration | LuggAgent proves no-transfer luggage convenience",
+      "accessed": "2026-12-21"
+    },
+    {
+      "url": "https://luggagent.com/travel-guide/narita-haneda-airport-to-tokyo-hotel-luggage",
+      "supports": "Haneda Tokyo Access proves 34 to 37 min ride time and Toei Line ticket button | AskJapanNotes proves 610 to 650 yen adult fare and 36 min duration | LuggAgent proves no-transfer luggage convenience",
+      "accessed": "2026-12-21"
+    }
+  ],
+  "verified_by": "Samin",
+  "verified_on": "2027-01-01",
+  "updated": "2027-01-01",
+  "from_airport": "HND",
+  "to_area": "c004",
+  "mode": "train",
+  "typical_minutes": 36,
+  "cost_jpy_min": 610,
+  "cost_jpy_max": 650,
+  "howto_note": "Board a Keikyu Airport Line train at Haneda Airport that runs directly through onto the Toei Asakusa Line to Asakusa Station with zero transfers. Tap an IC card at the Keikyu gates or select the Toei Line button on the Keikyu ticket machine.",
+  "booking_url": null,
+  "luggage_note": "No transfers are needed if you board a direct through-service train to Asakusa.",
+  "last_checked": "2026-12-21"
+}

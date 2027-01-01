@@ -1,0 +1,36 @@
+{
+  "id": "ngo-to-nagoya-train",
+  "type": "transport_route",
+  "country": "JP",
+  "status": "verified",
+  "sources": [
+    {
+      "url": "https://www.centrair.jp/en/access/train.html",
+      "supports": "Centrair and Meitetsu pages prove 28 min μ-SKY travel time and step-free Access Plaza link | Ekitan proves 890 yen basic fare plus 450 yen μ-Ticket totaling 1340 yen.",
+      "accessed": "2026-12-21"
+    },
+    {
+      "url": "https://www.meitetsu.co.jp/exp-nagoya/eng/1270186_8916.html",
+      "supports": "Centrair and Meitetsu pages prove 28 min μ-SKY travel time and step-free Access Plaza link | Ekitan proves 890 yen basic fare plus 450 yen μ-Ticket totaling 1340 yen.",
+      "accessed": "2026-12-21"
+    },
+    {
+      "url": "https://ekitan.com/en/article/musky-jikoku-ryoukin",
+      "supports": "Centrair and Meitetsu pages prove 28 min μ-SKY travel time and step-free Access Plaza link | Ekitan proves 890 yen basic fare plus 450 yen μ-Ticket totaling 1340 yen.",
+      "accessed": "2026-12-21"
+    }
+  ],
+  "verified_by": "Samin",
+  "verified_on": "2027-01-01",
+  "updated": "2027-01-01",
+  "from_airport": "NGO",
+  "to_area": "Nagoya Station",
+  "mode": "train",
+  "typical_minutes": 28,
+  "cost_jpy_min": 890,
+  "cost_jpy_max": 1340,
+  "howto_note": "Walk step-free from the terminal to Access Plaza and board the Meitetsu Airport Line to Meitetsu Nagoya Station. For the all-reserved μ-SKY train you must buy both an 890 yen basic ticket and a 450 yen μ-Ticket at touch-panel machines | ticket offices | or the ticketless service.",
+  "booking_url": "https://www.centrair.jp/en/access/train.html",
+  "luggage_note": "The airport train station connects to the passenger terminal via Access Plaza with no stairs.",
+  "last_checked": "2026-12-21"
+}

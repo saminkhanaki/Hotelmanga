@@ -1,0 +1,30 @@
+{
+  "id": "nrt-to-c004-train",
+  "type": "transport_route",
+  "country": "JP",
+  "status": "verified",
+  "sources": [
+    {
+      "url": "https://www.keisei.co.jp/keisei/tetudou/skyliner/us/traffic/express_fares.php",
+      "supports": "Keisei official page proves Access Express IC fare (1276 yen) and paper fare | Japan Trails proves 50 to 60 min ride time and 1380 yen paper ticket fare as of late 2026",
+      "accessed": "2026-12-21"
+    },
+    {
+      "url": "https://japan-trails.com/media/the-access-express/",
+      "supports": "Keisei official page proves Access Express IC fare (1276 yen) and paper fare | Japan Trails proves 50 to 60 min ride time and 1380 yen paper ticket fare as of late 2026",
+      "accessed": "2026-12-21"
+    }
+  ],
+  "verified_by": "Samin",
+  "verified_on": "2027-01-01",
+  "updated": "2027-01-01",
+  "from_airport": "NRT",
+  "to_area": "c004",
+  "mode": "train",
+  "typical_minutes": 55,
+  "cost_jpy_min": 1276,
+  "cost_jpy_max": 1380,
+  "howto_note": "Take the Keisei Access Express directly from Narita Airport Terminal 1 or Terminal 2-3 Station to Asakusa Station with no transfers. Tap a Suica or PASMO IC card at the Keisei gates or buy a cash paper ticket at the basement Keisei ticket machines.",
+  "booking_url": null,
+  "last_checked": "2026-12-21"
+}

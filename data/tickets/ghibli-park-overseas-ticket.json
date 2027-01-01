@@ -1,0 +1,29 @@
+{
+  "id": "ghibli-park-overseas-ticket",
+  "type": "ticket_link",
+  "country": "JP",
+  "status": "verified",
+  "sources": [
+    {
+      "url": "https://ghibli-park.jp/en/ticket/",
+      "supports": "Official overseas ticket page lists February 2027 sales opening Dec 10, 2026 at 14:00 JST, pass types, prices, and ID requirement.",
+      "accessed": "2026-12-19"
+    }
+  ],
+  "verified_by": "Samin",
+  "verified_on": "2027-01-01",
+  "updated": "2027-01-01",
+  "target_type": "venue",
+  "target_id": null,
+  "target_name": "Ghibli Park",
+  "title": "Ghibli Park - Overseas Tickets (Day Pass Premium & Standard)",
+  "official_url": "https://ghibli-park.jp/en/ticket/",
+  "affiliate_url": null,
+  "sale_opens_rule": "10th of each month, 14:00 JST, for two months ahead",
+  "sells_out_risk": "high",
+  "needs_passport_name": true,
+  "price_note": "Day Pass Standard JPY 3,300-3,800; Premium JPY 7,300-7,800 (children 4-12 half price, under 4 free)",
+  "language_note": "English page available",
+  "book_how_far_ahead": "2 months",
+  "last_checked": "2026-12-19"
+}

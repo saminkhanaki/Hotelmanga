@@ -1,0 +1,42 @@
+{
+  "id": "kix-to-c034-train",
+  "type": "transport_route",
+  "country": "JP",
+  "status": "verified",
+  "sources": [
+    {
+      "url": "https://www.nankai.co.jp/en_railway/traffic/express/rapit.html",
+      "supports": "Nankai Rapi:t page proves seat fees and ticketless discount | KIX train page proves 34 to 43 min travel times | Ekitan proves 1670 to 1880 yen Rapi:t fares and 22:55 late train | Nankai discount page proves 1490 yen Rapi:t one-way ticket.",
+      "accessed": "2026-12-21"
+    },
+    {
+      "url": "https://www.kansai-airport.or.jp/en/access/from-airport/train",
+      "supports": "Nankai Rapi:t page proves seat fees and ticketless discount | KIX train page proves 34 to 43 min travel times | Ekitan proves 1670 to 1880 yen Rapi:t fares and 22:55 late train | Nankai discount page proves 1490 yen Rapi:t one-way ticket.",
+      "accessed": "2026-12-21"
+    },
+    {
+      "url": "https://ekitan.com/en/planner/limited-express/section/exm-110151/exs-110151002/sf-5130/st-5728",
+      "supports": "Nankai Rapi:t page proves seat fees and ticketless discount | KIX train page proves 34 to 43 min travel times | Ekitan proves 1670 to 1880 yen Rapi:t fares and 22:55 late train | Nankai discount page proves 1490 yen Rapi:t one-way ticket.",
+      "accessed": "2026-12-21"
+    },
+    {
+      "url": "https://www.nankai.co.jp/en/community/natts/odekake/rapit-express-airport-discount/?utm_source=fmo_en&utm_medium=redirect&utm_campaign=rapit-express-airport-discount",
+      "supports": "Nankai Rapi:t page proves seat fees and ticketless discount | KIX train page proves 34 to 43 min travel times | Ekitan proves 1670 to 1880 yen Rapi:t fares and 22:55 late train | Nankai discount page proves 1490 yen Rapi:t one-way ticket.",
+      "accessed": "2026-12-21"
+    }
+  ],
+  "verified_by": "Samin",
+  "verified_on": "2027-01-01",
+  "updated": "2027-01-01",
+  "from_airport": "KIX",
+  "to_area": "c034",
+  "mode": "train",
+  "typical_minutes": 39,
+  "cost_jpy_min": 1490,
+  "cost_jpy_max": 1880,
+  "howto_note": "Ride the Nankai Airport Line Limited Express Rapi:t or Airport Express from Kansai-Airport Station directly to Nankai Namba Station. Buy tickets at station machines or counters | reserve Rapi:t seats via the Nankai Limited Express Ticketless Service for 150 yen off the express fee. Buying the express ticket on board adds a 300 yen surcharge.",
+  "booking_url": "https://www.nankai.co.jp/en_railway/traffic/express/rapit.html",
+  "late_night_note": "Rapi:t runs past 22:00 with departures up to 22:55 | Airport Express runs until around 23:02.",
+  "luggage_note": "Rapi:t offers all-reserved seating with dedicated space that makes storing large suitcases easy.",
+  "last_checked": "2026-12-21"
+}

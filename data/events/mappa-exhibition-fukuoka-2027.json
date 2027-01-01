@@ -1,0 +1,36 @@
+{
+  "id": "mappa-exhibition-fukuoka-2027",
+  "type": "event",
+  "country": "JP",
+  "status": "verified",
+  "sources": [
+    {
+      "url": "https://bestcalendar.jp/press/172252",
+      "supports": "Press listing gives the venue, dates, hours, closed days, prices and featured titles",
+      "accessed": "2027-01-01"
+    }
+  ],
+  "verified_by": "Samin",
+  "verified_on": "2027-01-01",
+  "updated": "2027-01-01",
+  "notes": "Shows work from the studio behind Jujutsu Kaisen and Attack on Titan The Final Season, plus Chainsaw Man Reze Arc. Advance sales close 29 Jan 2027 23:59; same-day tickets may not be sold if the advance quota fills. Early period to 2 Mar, late period from 4 Mar.",
+  "name": "MAPPA exhibition (Fukuoka)",
+  "kind": "exhibition",
+  "anime_ids": [
+    "jujutsu-kaisen",
+    "attack-on-titan"
+  ],
+  "city": "Fukuoka",
+  "prefecture": "Fukuoka",
+  "venue": "福岡アジア美術館 (Fukuoka Asia Art Museum), 3-1 Shimokawabata-machi, Hakata-ku",
+  "recurrence": "one-off",
+  "start": "2027-01-30",
+  "end": "2027-03-28",
+  "typical_month": 1,
+  "official_url": null,
+  "confirmed_for_year": 2027,
+  "ticket_url": null,
+  "hours_note": "9:30 to 18:00, last entry 17:30; open to 20:00 on Fridays and Saturdays (last entry 19:30); 30 and 31 Jan are timed entry all day",
+  "closed_days": "Wednesdays (next weekday if Wednesday is a holiday)",
+  "price_note": "Advance 2,000 yen general / 1,600 yen university and high school / 1,200 yen junior high and elementary; same-day 2,200 / 1,800 / 1,400 yen; preschool free; goods-set tickets from 4,000 yen"
+}

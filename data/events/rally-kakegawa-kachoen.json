@@ -1,0 +1,44 @@
+{
+  "id": "rally-kakegawa-kachoen",
+  "type": "event",
+  "country": "JP",
+  "status": "verified",
+  "sources": [
+    {
+      "url": "https://shizuoka-anime.com/stamprally2026",
+      "supports": "Official rally page lists this spot with its hours, closed days and price ; the spot's own site is listed as its official site. The rally dates come from the official site top page.",
+      "accessed": "2027-01-01"
+    },
+    {
+      "url": "https://k-hana-tori.com",
+      "supports": "Official rally page lists this spot with its hours, closed days and price ; the spot's own site is listed as its official site. The rally dates come from the official site top page.",
+      "accessed": "2027-01-01"
+    },
+    {
+      "url": "https://shizuoka-anime.com/",
+      "supports": "Official rally page lists this spot with its hours, closed days and price ; the spot's own site is listed as its official site. The rally dates come from the official site top page.",
+      "accessed": "2027-01-01"
+    }
+  ],
+  "verified_by": "Samin",
+  "verified_on": "2027-01-01",
+  "updated": "2027-01-01",
+  "notes": "Paid entry. Bird park with indoor flower garden. Dates are those of the whole rally.",
+  "name": "Shizuoka stamp rally spot: Kakegawa Bird Garden",
+  "kind": "pilgrimage-stamp-rally",
+  "anime_ids": [],
+  "city": "Kakegawa",
+  "prefecture": "Shizuoka",
+  "venue": "掛川花鳥園",
+  "recurrence": "one-off",
+  "start": "2026-11-06",
+  "end": "2027-02-28",
+  "typical_month": 11,
+  "official_url": "https://shizuoka-anime.com/stamprally2026",
+  "confirmed_for_year": 2026,
+  "ticket_url": null,
+  "hours_note": "9:00 to 16:30, last entry 16:00",
+  "closed_days": "2nd to 4th Thursdays (open on holidays and busy periods)",
+  "price_note": "Adults 2,000 yen; children 1,000 yen; 65+ 1,700 yen",
+  "parent_event_id": "shizuoka-anime-model-spot-stamp-rally"
+}

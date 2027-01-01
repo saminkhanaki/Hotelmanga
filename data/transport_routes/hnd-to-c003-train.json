@@ -1,0 +1,51 @@
+{
+  "id": "hnd-to-c003-train",
+  "type": "transport_route",
+  "country": "JP",
+  "status": "verified",
+  "sources": [
+    {
+      "url": "https://www.haneda-tokyo-access.com/en/ride/fares.html",
+      "supports": "Haneda Tokyo Access proves Keikyu transfer to Shinagawa | SmartEX and Ekitan prove Shinagawa to Mishima Shinkansen fare (4070 to 4400 yen) | Rome2Rio proves overall HND to Numazu train time (153 min) and Mishima to Numazu fare (130 to 260 yen) | Trip.com proves Shinkansen luggage policy",
+      "accessed": "2026-12-21"
+    },
+    {
+      "url": "https://smart-ex.jp/en/product/plan/service/pdf/service_fares_reserved.pdf",
+      "supports": "Haneda Tokyo Access proves Keikyu transfer to Shinagawa | SmartEX and Ekitan prove Shinagawa to Mishima Shinkansen fare (4070 to 4400 yen) | Rome2Rio proves overall HND to Numazu train time (153 min) and Mishima to Numazu fare (130 to 260 yen) | Trip.com proves Shinkansen luggage policy",
+      "accessed": "2026-12-21"
+    },
+    {
+      "url": "https://ekitan.com/en/planner/shinkansen/section/tokyo/mishima/hikari",
+      "supports": "Haneda Tokyo Access proves Keikyu transfer to Shinagawa | SmartEX and Ekitan prove Shinagawa to Mishima Shinkansen fare (4070 to 4400 yen) | Rome2Rio proves overall HND to Numazu train time (153 min) and Mishima to Numazu fare (130 to 260 yen) | Trip.com proves Shinkansen luggage policy",
+      "accessed": "2026-12-21"
+    },
+    {
+      "url": "https://www.rome2rio.com/s/Tokyo-Haneda-Airport-HND/Numazu-Station",
+      "supports": "Haneda Tokyo Access proves Keikyu transfer to Shinagawa | SmartEX and Ekitan prove Shinagawa to Mishima Shinkansen fare (4070 to 4400 yen) | Rome2Rio proves overall HND to Numazu train time (153 min) and Mishima to Numazu fare (130 to 260 yen) | Trip.com proves Shinkansen luggage policy",
+      "accessed": "2026-12-21"
+    },
+    {
+      "url": "https://www.rome2rio.com/s/Mishima/Numazu",
+      "supports": "Haneda Tokyo Access proves Keikyu transfer to Shinagawa | SmartEX and Ekitan prove Shinagawa to Mishima Shinkansen fare (4070 to 4400 yen) | Rome2Rio proves overall HND to Numazu train time (153 min) and Mishima to Numazu fare (130 to 260 yen) | Trip.com proves Shinkansen luggage policy",
+      "accessed": "2026-12-21"
+    },
+    {
+      "url": "https://www.trip.com/trains/japan/route/mishima-to-numazu/",
+      "supports": "Haneda Tokyo Access proves Keikyu transfer to Shinagawa | SmartEX and Ekitan prove Shinagawa to Mishima Shinkansen fare (4070 to 4400 yen) | Rome2Rio proves overall HND to Numazu train time (153 min) and Mishima to Numazu fare (130 to 260 yen) | Trip.com proves Shinkansen luggage policy",
+      "accessed": "2026-12-21"
+    }
+  ],
+  "verified_by": "Samin",
+  "verified_on": "2027-01-01",
+  "updated": "2027-01-01",
+  "from_airport": "HND",
+  "to_area": "c003",
+  "mode": "train",
+  "typical_minutes": 153,
+  "cost_jpy_min": 4530,
+  "cost_jpy_max": 4990,
+  "howto_note": "Take the Keikyu Airport Line from Haneda Airport to Shinagawa Station (or Tokyo Monorail to Hamamatsucho then JR to Tokyo). Board the JR Central Tokaido Shinkansen to Mishima Station. Transfer to the JR Tokaido Line local train for one stop to Numazu Station. Buy Keikyu tickets at basement machines and Shinkansen tickets at Shinagawa JR counters or SmartEX.",
+  "booking_url": null,
+  "luggage_note": "On the Tokaido Shinkansen you must reserve an oversized baggage seat in advance for bags measuring 160 to 250 cm total or pay a 1000 yen fee.",
+  "last_checked": "2026-12-21"
+}

@@ -29,10 +29,9 @@ test('reference trip: pack has flight window, usable time, rules and the stamp r
   assert.ok(p.calendar.some((d) => d.date === '2027-02-11') === false, 'only days of the trip');
 });
 
-test('missing bank parts are named, not hidden: tickets and transfers empty today, venues now filled', () => {
+test('missing bank parts are named, not hidden: the bank is filled, so venues, tickets and transfers are not missing', () => {
   const p = buildDataPack({ idx: pidx, matrix, brief: refBrief, window: refWin, live: live() });
-  for (const m of ['tickets', 'airport_transfers'] as const) assert.ok(p.missing.includes(m), m);
-  assert.ok(!p.missing.includes('venues'), 'venues are in the bank now');
+  for (const m of ['venues', 'tickets', 'airport_transfers'] as const) assert.ok(!p.missing.includes(m), m);
   assert.ok(p.events.every((e) => e.ticket_slot === null));
 });
 

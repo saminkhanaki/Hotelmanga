@@ -1,0 +1,30 @@
+{
+  "id": "fuk-to-hakata-limousine-bus",
+  "type": "transport_route",
+  "country": "JP",
+  "status": "verified",
+  "sources": [
+    {
+      "url": "https://www.nishitetsu.jp/en/access/",
+      "supports": "Nishitetsu official access page proves 400 yen adult fare and approx 18 min ride from International Terminal to Hakata Station | JGO confirms Chikushi Exit stop and cashless discounts.",
+      "accessed": "2026-12-21"
+    },
+    {
+      "url": "https://www.bbqgo.jp/en/guide/fukuoka-airport-to-hakata/",
+      "supports": "Nishitetsu official access page proves 400 yen adult fare and approx 18 min ride from International Terminal to Hakata Station | JGO confirms Chikushi Exit stop and cashless discounts.",
+      "accessed": "2026-12-21"
+    }
+  ],
+  "verified_by": "Samin",
+  "verified_on": "2027-01-01",
+  "updated": "2027-01-01",
+  "from_airport": "FUK",
+  "to_area": "Hakata Station",
+  "mode": "limousine-bus",
+  "typical_minutes": 18,
+  "cost_jpy_min": 400,
+  "cost_jpy_max": 400,
+  "howto_note": "Board the Nishitetsu Airport Bus directly at Fukuoka Airport International Terminal to reach Hakata Station Chikushi Exit without transferring to the Domestic Terminal. Eligible transport IC cards and contactless credit cards may offer a cashless discount.",
+  "booking_url": null,
+  "last_checked": "2026-12-21"
+}
